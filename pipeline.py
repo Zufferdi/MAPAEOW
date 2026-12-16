@@ -37,7 +37,7 @@ from tqdm import tqdm
 # ----------------------------------------------------------------------
 # Config
 # ----------------------------------------------------------------------
-WP_API_BASE = "https://public-api.wordpress.com/wp/v2/sites/alleyesonwagner.org"
+WP_API_BASE = "https://alleyesonwagner.org/wp-json/wp/v2"
 USER_AGENT = "INPACT-InvestigationMapper/1.0 (research; contact tips.aeow@proton.me)"
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 NOMINATIM_DELAY = 1.1
