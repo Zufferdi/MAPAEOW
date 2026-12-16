@@ -2274,7 +2274,7 @@
           <div class="about-section-title">Crédits & contact</div>
           <p><strong>Enquêtes</strong> : All Eyes On Wagner / INPACT</p>
           <p><strong>Pipeline et interface</strong> : projet open source sur <a href="https://github.com/Zufferdi/MAPAEOW" target="_blank" rel="noopener">github.com/Zufferdi/MAPAEOW</a>. Pour signaler une erreur ou suggérer une amélioration, ouvrir une issue sur GitHub.</p>
-          <p><strong>Sources cartographiques</strong> : <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>, <a href="https://carto.com/" target="_blank" rel="noopener">CartoDB Dark Matter</a>, <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.</p>
+          <p><strong>Sources cartographiques</strong> : <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>, <a href="https://www.esri.com/" target="_blank" rel="noopener">Esri</a> (fond Dark Gray Canvas), <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.</p>
           <p><strong>Modèles d'extraction</strong> : <a href="https://spacy.io" target="_blank" rel="noopener">spaCy</a> (NER multilingue), <a href="https://nominatim.org/" target="_blank" rel="noopener">Nominatim</a> (géocodage), <a href="https://www.anthropic.com/" target="_blank" rel="noopener">Claude</a> (résumés thématiques).</p>
         </div>
       </div>
@@ -2321,7 +2321,7 @@
           <div class="about-section-title">Credits & contact</div>
           <p><strong>Investigations</strong>: All Eyes On Wagner / INPACT</p>
           <p><strong>Pipeline and interface</strong>: open source project at <a href="https://github.com/Zufferdi/MAPAEOW" target="_blank" rel="noopener">github.com/Zufferdi/MAPAEOW</a>. To report an error or suggest an improvement, open an issue on GitHub.</p>
-          <p><strong>Cartographic sources</strong>: <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>, <a href="https://carto.com/" target="_blank" rel="noopener">CartoDB Dark Matter</a>, <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.</p>
+          <p><strong>Cartographic sources</strong>: <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>, <a href="https://www.esri.com/" target="_blank" rel="noopener">Esri</a> (Dark Gray Canvas), <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.</p>
           <p><strong>Extraction models</strong>: <a href="https://spacy.io" target="_blank" rel="noopener">spaCy</a> (multilingual NER), <a href="https://nominatim.org/" target="_blank" rel="noopener">Nominatim</a> (geocoding), <a href="https://www.anthropic.com/" target="_blank" rel="noopener">Claude</a> (thematic summaries).</p>
         </div>
       </div>
@@ -3126,12 +3126,12 @@ function initMap() {
     worldCopyJump: true, zoomControl: false, attributionControl: true,
   });
   L.control.zoom({ position: 'bottomright' }).addTo(map);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png', {
-    attribution: '© OSM · © CartoDB · INPACT',
-    subdomains: 'abcd', maxZoom: 19,
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+    attribution: '© Esri · © OpenStreetMap · INPACT',
+    maxZoom: 16,
   }).addTo(map);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}{r}.png', {
-    subdomains: 'abcd', maxZoom: 19, pane: 'shadowPane',
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 16, pane: 'shadowPane',
   }).addTo(map);
   markerLayer = L.layerGroup().addTo(map);
   linkLayer = L.layerGroup();
