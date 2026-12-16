@@ -37,7 +37,7 @@ from tqdm import tqdm
 # ----------------------------------------------------------------------
 # Config
 # ----------------------------------------------------------------------
-WP_API_BASE = "https://alleyesonwagner.org/wp-json/wp/v2"
+WP_API_BASE = "https://alleyesonwagner.org/?rest_route=/wp/v2"
 USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 NOMINATIM_DELAY = 1.1
@@ -222,6 +222,7 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
             batch = r.json()
         except Exception as e:
             print(f"  [WARN] Reponse non-JSON (status={r.status_code}, content-type={r.headers.get('content-type','?')})")
+            print(f"  [WARN] Headers reponse : {dict(r.headers)}")
             print(f"  [WARN] Debut du contenu : {r.text[:500]!r}")
             raise
         if not batch:
