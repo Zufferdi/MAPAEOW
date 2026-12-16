@@ -169,7 +169,10 @@ def fetch_categories() -> dict[int, str]:
         r = requests.get(
             f"{WP_API_BASE}/categories",
             params={"per_page": 20, "page": page, "_fields": "id,name"},
-            headers={"User-Agent": USER_AGENT},
+            headers={
+                "User-Agent": USER_AGENT,
+                "Accept": "application/json",
+            },
             timeout=HTTP_TIMEOUT,
         )
         if r.status_code == 400:
@@ -178,13 +181,15 @@ def fetch_categories() -> dict[int, str]:
         try:
             batch = r.json()
         except Exception as e:
-            print(f"  ⚠ Réponse non-JSON (status={r.status_code}, content-type={r.headers.get('content-type','?')})")
-            print(f"  ⚠ Début du contenu : {r.text[:500]!r}")
+            print(f"  [WARN] Reponse non-JSON (status={r.status_code}, content-type={r.headers.get('content-type','?')})")
+            print(f"  [WARN] Debut du contenu : {r.text[:500]!r}")
             raise
         if not batch:
             break
         for c in batch:
             cats[c["id"]] = html_module.unescape(c["name"])
+        if len(batch) < 20:
+            break
         page += 1
     return cats
 
@@ -204,7 +209,10 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
                 "per_page": 20, "page": page,
                 "_fields": "id,date,link,slug,title,categories,content,excerpt",
             },
-            headers={"User-Agent": USER_AGENT},
+            headers={
+                "User-Agent": USER_AGENT,
+                "Accept": "application/json",
+            },
             timeout=HTTP_TIMEOUT,
         )
         if r.status_code == 400:
@@ -213,13 +221,13 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
         try:
             batch = r.json()
         except Exception as e:
-            print(f"  ⚠ Réponse non-JSON (status={r.status_code}, content-type={r.headers.get('content-type','?')})")
-            print(f"  ⚠ Début du contenu : {r.text[:500]!r}")
+            print(f"  [WARN] Reponse non-JSON (status={r.status_code}, content-type={r.headers.get('content-type','?')})")
+            print(f"  [WARN] Debut du contenu : {r.text[:500]!r}")
             raise
         if not batch:
             break
         posts.extend(batch)
-        print(f"  · page {page} : {len(batch)} articles (cumul {len(posts)})")
+        print(f"  page {page} : {len(batch)} articles (cumul {len(posts)})")
         if len(batch) < 20:
             break
         page += 1
@@ -228,6 +236,7 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
     CACHE_DIR.mkdir(exist_ok=True)
     ARTICLES_CACHE.write_text(json.dumps(posts, ensure_ascii=False), "utf-8")
     return posts
+    
 
 def post_to_article(post: dict, categories: dict[int, str]) -> Article:
     title = clean_html(post["title"]["rendered"])
