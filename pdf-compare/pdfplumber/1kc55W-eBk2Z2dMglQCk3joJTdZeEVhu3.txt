@@ -1,0 +1,557 @@
+GLOBAL KOMBAT
+The Russian one-stop shop for influence goes global
+MARCH 2024
+1
+BLUF
+● The Pravda Network, initially identified by French disinformation watchdog Viginum,
+has recently expanded its scope of topics, targeted countries and audiences. This
+expansion places it as one of the most virulent, rapidly evolving informational threats
+against Europe.
+● This network of domains and subdomains currently targets audiences based on
+country, language, organisation, or even based on personalities. Dedicated domains
+for example target United States President Donald Trump, German Chancellor Olaf
+Sholz or French President Emmanuel Macron.
+● The network primarily targets Western audiences, in the United States, France,
+Germany, United Kingdom. Websites in English, French and German are the most
+active. With the newest expansion of the network to linguistic minorities in Europe,
+the Pravda network may attempt to create divisions with the targeted audiences.
+● As highlighted by several publications, and confirmed by our technical analysis and
+collection of over 122,000 articles published by the network, the Pravda Network is a
+content aggregator sourcing its published content from third party sources. Its
+objective is to be a one-stop shop of Russian curated content for influence.
+● Primary sources of content are Russian mainstream and influence media outlets
+(TASS, Russia Today), but also more “aggressive” news houses such as Tsargrad
+TV, owned by oligarch Konstantin Malofeev, or Newsfront, a website associated with
+the FSB.
+● The surprisingly important volume of content shared from Tsargrad and NewsFront,
+which feature within the top 15 sources of content, immediately after major Russian
+media such as TASS, Russia Today or RIA Novosti, may indicate the involvement of
+either Konstantin Malofeev and/or the FSB behind the Pravda Network. There is very
+little explanation over why these websites feature so prominently, whilst similar and
+more prolific sources of content are available (Oriental Review, New Eastern
+Outlook…).
+2
+● The majority of the sources of content are Telegram channels. The effectiveness of
+the Pravda Network’s own Telegram channels appears extremely limited.
+● Previously identified disinformation and influence networks, such as African Initiative
+or InfoDefense, are regularly used as news sources by the Pravda Network.
+● Pravda network also sources content from foreign citizens supporting Russia. The
+ecosystem is composed of pro-Russian supporters, but also more sophisticated
+influence channels such as France’s Stratpol.
+● The Pravda network is hosted through Content Delivery Network provider
+CloudFlare, one of the world’s largest. Should legal actions and sanctions be formally
+taken against the network, it will force the migration of their hosted services to a new
+service provider, leading to some degree of at least temporary disruption.
+3
+CONTENT
+BLUF 2
+CONTENT 4
+SETTING THE SCENE 5
+HOSTING INFRASTRUCTURE 6
+RESEARCH METHODOLOGY 6
+PRAVDA NETWORK GOES GLOBAL 7
+MODUS OPERANDI 9
+Most active domains 10
+Most common sources 11
+NETWORKS OF INTEREST 13
+InfoDefense 14
+African Initiative 20
+EXAMPLES OF TARGET COUNTRIES 22
+African continent coverage 22
+United States coverage 25
+France coverage 28
+ANNEXES 31
+Annex 1: list of Pravda network subdomains 31
+Annex 2: IP address log of the Pravda network domains/subdomains. 34
+4
+SETTING THE SCENE
+French disinformation watchdog Viginum1 published on 12th February 2024 a technical
+investigation into a network of Russian websites delivering packaged disinformation across
+Europe, the United Kingdom and the United States. This network, at the time composed of
+193 websites, includes the “Pravda Ecosystem”, a network of websites, each dedicated to
+targeting specific countries.
+According to Viginum, the network has been associated with a digital marketing agency
+called TigerWeb and run by Evgeni SHEVTCHENKO, a 37 years old Crimea based man
+who has previously worked for Krimtechnology, Yandex and the Ministry of Labor and Social
+Protection of the Republic of Crimea.
+Evgeny Shevtchenko’s photo retrieved from Russian database and social media
+The company is specialised in designing websites and administering them, working mainly
+for businesses based in Crimea according to Tigerweb’s website. According to Viginum,
+Tigerweb has been creating and administering part of the Portal Kombat’s network.
+1
+https://www.sgdsn.gouv.fr/files/files/20240212_NP_SGDSN_VIGINUM_PORTAL-KOMBAT-NETWORK_ENG_VF.pdf
+5
+Tigerweb website
+Since then, the network appears to have grown in a significant manner, developing
+sub-domains dedicated to niche audiences such as Wales, Abkhazia, Catalan or
+Basque-speaking publics. Recently published investigations by CheckFirst2, the DFRLab3
+and the American Sunlight Project4 have also detailed this recent expansion of the targeting
+scope of the Pravda Network.
+HOSTING INFRASTRUCTURE
+The Pravda network is hosted through the same infrastructure. Two unique IP addresses
+have been identified: 104.21.62.172 and 172.67.137.144. Both addresses are managed by
+Content Delivery Network provider CloudFlare5 and are used to host a multitude of other
+websites6.
+The complete list of subdomains and their associated IP address is available as an annex of
+this report.
+RESEARCH METHODOLOGY
+INpact have conducted an in-depth analysis of the Pravda Network. This analysis is based
+on the collection of over 122,000 articles (n = 122 631) published by the 90 subdomains of
+the Pravda Network, over a 15 days period. The collection of these articles was completed
+by the extraction of the source from which each article originated. Additional analysis
+included the identification of the names of personalities, countries and organisations most
+often recorded within the title and content of each collected article.
+2 https://checkfirst.network/pravda-network-worldwide-expansion-and-llm-wikipedia-pollution/
+3 https://dfrlab.org/2025/02/24/russia-pravda-network-expands-worldwide/
+4https://static1.squarespace.com/static/6612cbdfd9a9ce56ef931004/t/67bf1de6429a912e3cbe8c83/1740578284208/PK+Report
+.pdf
+5 https://viewdns.info/iphistory/?domain=news-pravda.com
+6 https://viewdns.info/reverseip/?host=news-pravda.com&t=1
+6
+PRAVDA NETWORK GOES GLOBAL
+At the time of writing, INPact has identified 90 sub-domains from the main
+https://news-pravda.com/ domain. These subdomains appear to be targeting countries (eg:
+Albania, France, Belgium...), people (eg: Macron, Scholz, Trump), regions (eg: Balkans),
+organisations (eg: NATO) or even languages (eg: Catalan, Basque...).
+The list of subdomains included below highlights the scale of the efforts and resources
+placed at the disposal of the Pravda Network team. This complete list of subdomains and
+their assigned country/organisation/language is available in the annex of this report. The
+majority of the subdomains target countries (76.9%), whilst almost equal shares target
+people, organisations and “global/regions” (2.2% to 3.3%). 14.3% target
+languages/ethnicities (Dutch, Basque, Catalan, German, Portuguese, Wallon, French…).
+7
+8
+The breakdown of targets clearly indicates that Pravda Networks is an influence network of
+websites targeting the usual set of entities, countries and personalities assessed hostile
+towards Russian policy. Europe, the United Kingdom and the United States are the most
+frequently observed targets of Pravda subdomains. This focus on influencing European and
+Western audiences is further confirmed by the three personalities specifically targeted by
+individual subdomains: United States President Donald Trump, German Chancellor Olaf
+Sholz and French President Emmanuel Macron.
+In Africa, the network initially targeted countries where Russian influence was already well
+established, such as the Central African Republic, Mali, Burkina Faso. These were soon
+completed by Sudan, Mauritania, Egypt… The process of assigning a subdomain to a
+country and selecting “targets” is currently unidentified.
+The deployment of websites in local languages - Basque, Galician, Serbian, Catalan… - may
+indicate an attempt to develop audiences within linguistic minorities. Whilst further analysis
+will be required, it is assessed that language-specific websites may attempt to drive
+negative narratives against the nation States where linguistic specificities exist.
+MODUS OPERANDI
+None of the websites of the Pravda network generates its own unique content. All are
+instead content aggregators, collecting, translating, processing and publishing news articles
+from a variety of sources, ranging from Telegram channels to official Russian State-owned
+media outlets (RIA, TASS). What makes the Prava network unique is its capabilities to target
+64 countries and organisations in multiple languages with a unique repository gathering all
+key Russian outlets and country focused Telegram channels.
+The Pravda network also has deployed a multitude of Telegram channels in support of each
+subdomain. None of these channels appears to be particularly popular, judging by the very
+low number of subscribe
+9
+INPact have collected over 122 000 individual articles published by every subdomain of the
+Pravda network. Through this analysis, we have been able to identify with accuracy which
+are the top sources of content used by Pravda edit
+Subdomains 90 Unique sources 1,920
+Domain type Number of domains Number of articles % of total
+Organisation-specific domains 2 3770 3%
+People-specific domains 3 9581 7.8%
+Country-specific domains 72 87 620 71%
+Language-specific domains 13 21 660 18.2%
+Most active domains
+The Pravda Network focuses production primarily against English-speaking audiences, and
+most notably against the United States. Whilst the domain name associated with English is
+logically the most active, it is immediately followed by the ones associated with the United
+States (https://usa.news-pravda.com) and United States President Donald Trump
+(https://trump.news-pravda.com).
+Whilst the domain name associated with the American President comes out as being the
+third most active, it is worthy to note that this domain recycles most of the content already
+published by the United States domain.
+Domain Domain designation Number of articles
+https://en.news-pravda.com English (language) 7180
+https://usa.news-pravda.com USA 6900
+https://trump.news-pravda.com U.S. President Donald Trump 6020
+https://fr.news-pravda.com French (language) 5970
+https://de.news-pravda.com Deutsch (language) 5350
+https://rs.news-pravda.com Serbia 5340
+https://es.news-pravda.com Spain 5220
+https://france.news-pravda.com France 4460
+https://lt.news-pravda.com Lithuania 4000
+https://uk.news-pravda.com United Kingdom 3800
+https://cz.news-pravda.com Czech Republic 3640
+10
+https://md.news-pravda.com Macedonia 3590
+https://scholz.news-pravda.com German ChancellorOlaf Scholz 3490
+https://ua.news-pravda.com Ukraine 3460
+https://eu.news-pravda.com European Union 3370
+https://nl.news-pravda.com Netherlands 2920
+The list of the most active domains clearly point to a deliberate attempt to influence Western
+audiences.English, French and German-speaking audiences are the most often targeted.
+Most common sources
+Top 10 sources of content of the News Pravda network. Source: INpact data
+The top ten most commonly observed sources of content, across the range of subdomains,
+includes the most famous Russian media outlets, including TASS, RIA Novosti, Russia
+Today or Lenta.
+Source Number of articles
+TASS 4620
+RIA Novosti 3880
+Lenta 3630
+Komsomolskaya Pravda 2790
+Russia Today 2700
+11
+Russia Today (Arabic) 1710
+Telegram “Llord of War” 1700
+Tsargrad TV 1660
+Telegram “Lovmokaa” 1470
+Ren TV 1390
+Telegram “Gek_genoeg” 1260
+Telegram “Russia Today French” 1150
+Telegram “Leblokrizov” 1090
+Telegram “Denazi_UA” 1070
+Telegram “SolovievLive” 1040
+News-Front.su 988
+Telegram “MGzpravy” 974
+Ukraina.ru 937
+Interestingly, two of the top websites used as content sources by the network are linked to a
+Russian oligarch, Konstantin Malofeev, and to the FSB.
+TsarGrad is a media owned by oligarch Konstantin
+Malofeev7.
+The media offers televisual and online content through
+multiple social media pages. One of the directors of the
+station is no one else than Alexander Dugin.
+NewsFront.su is a website associated with an organisation
+in Crimea, under United States sanctions8. Newsfront is
+reportedly linked to the Russian FSB. The organisation is
+staff by at least 70 journalists, freelancers and local editors
+based in Russia and Europe9. It is thought to be headed by
+Constantine Knyrik and aggressively pushes out
+disinformation and biased content.
+Along these sources appear a variety of Telegram channels, which constitute the majority of
+the sources from which the Pravda Network sources its content.
+7 https://www.ft.com/content/27125702-71ec-11e5-ad6d-f4ed76f0900a
+8 https://home.treasury.gov/news/press-releases/jy0628
+9 https://vsquare.org/newsfront-russia-hungary-disinformation-telegram-propaganda/
+12
+NETWORKS OF INTEREST
+Pravda Network acts as a content aggregator. The process of selecting news sources
+remains unknown, however the presence of very specific, remarkable sources such as
+Tsargrad TV and Newsfront may indicate the involvement of the sponsors of both media
+behind the Pravda Network.
+Telegram appears to be the main source of content, even though the top individual sources
+remain Russian influence media houses.
+13
+InfoDefense
+14
+The InfoDefense network is a known Russian disinformation/influence network. It was
+initially identified back in 2022, including by the Institute of Strategic Dialogue10 or French
+journalist Nicolas Quénel, who infiltrated the network of stringers recruited and employed by
+InfoDefense11.
+The InfoDefense network is openly advertised on Pravda. So far, only publications by the
+InfoDefense Telegram channels have been used as sources by the Pravda Network. No
+articles were for example sourced from the French InfoDefense page
+(https://fr.infodefense.press/).
+The InfoDefense network of 26 Telegram channels is quoted by 53 domain names of the
+Pravda Network. The most active sources are Bulgaria, Portugal and Serbia.
+10 https://www.isdglobal.org/digital_dispatches/the-info-defense-network-crowdsourcing-soldiers-for-the-information-war/
+11
+https://www.numerama.com/cyberguerre/1553800-allo-paris-ici-moscou-les-coulisses-de-la-propagande-russe-reveles-dans-un
+e-enquete.html
+15
+Another noteworthy channel within the sources shared on News-Pravda.com, aimed
+at the French, is the Thomasovitch Telegram channel. To be more precise, this
+source is mentioned five times in a fortnight. INPACT focused on this pro-Russian
+propaganda relay because of the story of its administrator.
+16
+The individual, identified by our teams, comes from a department in central France.
+A student at a business school in 2022, he decided to study in Moscow to finish his
+degree. Interviewed by journalists at the time, he said he was afraid he wouldn't be
+able to return. Strange as it may seem, he is now a pro-Russian influencer operating
+from Moscow. Through various channels, he offers travel deals to Russia, while
+praising Vladimir Putin. He has even gone so far as to set up his own official travel
+agency on Russian soil.
+The target enjoys a network of French-speaking partners who act as facilitators for
+entering Russia, particularly via Kazan. INPACT takes a closer look at this network of
+individuals, all linked to each other via various pro-Russian propaganda groups and
+channels.
+Thomasovich’s main website,
+https://www.thomasovitch.com/, provides backlinks to
+many already identified Russian influence and
+disinformation operations targeting France, including
+the notorious Stratpol.
+17
+18
+Thomasovich’s presence is not limited to the online realms. He also operates at least
+one travel agency in Russia.
+Thomasovich’s travel agency online presence. Source: OSINTTRACKER/INpact
+19
+African Initiative
+20
+The African Initiative network of Telegram channels is regularly used as sources by the
+Pravda Network. Similarly to what was observed with Info Defense, the African Initiative
+websites (https://afrinz.ru) does not feature in the list of sources of the Pravda Network,
+which seems to favour Telegram channels - likely for technical reasons, since collecting
+content off Telegram is much easier than from websites.
+Four Telegram channels are used as sources, “africaninitiative” (164 articles),
+“africaninitiativefr” (94 articles), “africaninitiativeen” (18 articles) and “africaninitiativept” (15
+articles).
+These few sources are however used by 41 different domain names:
+21
+EXAMPLES OF TARGET COUNTRIES
+African continent coverage
+16 domain names target African audiences. These domains source their content from 350
+sources, some of which previously associated with influence operations by Prigozhin and
+Wagner networks.
+Across the 16 domain names targeting African audiences, the top sources from which
+content originates are essentially Russian influence media (Russia Today, Sputnik, RIA
+Novosti), national media houses (Agence d’Information du Burkina - AIB, Sarabic.ae,
+Minute.bf) or Telegram channels.
+22
+As expected, the Pravda network is heavily promoting Russian-African relationships and
+reinforcing messages against the West on neo-colonialism. It is also promoting its own
+initiatives like the Alabuga Start programme, a recruitment programme launched in the
+so-called Global South to recruit employees for the Alabuga Economic Zone where part of
+the militaro-industrial complex has been located.
+23
+Various screen shot from Western African Pravda networks
+24
+United States coverage
+25
+The United States, and associated domain name https://trump.news-pravda.com are
+covered by no less than 353 sources, totalling almost 13,000 articles. The most active
+sources are the Lenta and RIA Novosti media, rapidly followed by Tsargrad, SolovievLive
+and a multitude of Telegram channels.
+Combined together, all the sources used for the US domains of the Pravda network focus on
+glorifying Trump, the position of the US on the war in Ukraine. Articles aggregated by the
+network emphasise USA alignment to Russia, USA inferiority, praise Trump and criticise
+unacceptable positions like the transfer of Zaporizhzhya nuclear plant to Ukraine.
+26
+Various screen shot from the US and Trump Pravda networks
+27
+France coverage
+28
+Number of articles 4660 Number of sources 297
+Sources (sample) Number of articles
+Telegram “Russia Today French” 634
+Tass.ru 229
+RIA Novosti 227
+Lenta 206
+Kirov Pravda 159
+Russia Today 147
+Telegram “VBachir” 135
+Telegram “TASS_Europe” 108
+Tsargrad TV 100
+Ren TV 83
+Russia Today French 83
+Ukraina.ru 79
+Telegram “Lomovkaa” 72
+Newsfront 65
+Telegram “BorisKarpovRussie” 59
+Telegram “MondePourTous” 45
+Telegram “Russosphere” 44
+NewsFront French 30
+Telegram “Chronique des conflits” 29
+Telegram “infodefFRANCE&” 28
+Telegram “internationalreporters” 26
+Telegram “engountchibehanzinTV” 15
+Telegram “infodefenseFRreserve” 10
+29
+The French Pravda network is focusing on the typical narratives promoted by Russia as a
+one stop shop for anti-French influence: the decline of France domestically due to
+immigration and internationally as well as its position in the war in Ukraine and relation to
+Russia. The bad French translation is also to be noted for all the Pravda francophone
+networks.
+30
+ANNEXES
+Annex 1: list of Pravda network subdomains
+Domain name Targeted Country Target Target Type
+https://al.news-pravda.com/ Albania Albania Country
+https://armenia.news-pravda.com/ Armenia Armenia Country
+https://australia.news-pravda.com/ Australia Australia Country
+https://austria.news-pravda.com/ Austria Austria Country
+https://belgique.news-pravda.com/ Belgium Belgium (French) Language
+https://belgium.news-pravda.com/ Belgium Belgium (Wallon) Language
+https://ba.news-pravda.com Bosnia Bosnia Country
+https://bf.news-pravda.com Burkina Faso Burkina Faso Country
+https://bg.news-pravda.com Bulgaria Bulgaria Country
+https://canada.news-pravda.com/ Canada Canada Country
+https://cf.news-pravda.com Central African Republic Central African Republic Country
+https://cy.news-pravda.com Cyprus Cyprus Country
+https://cz.news-pravda.com Czech Republic Czech Republic Country
+https://de.news-pravda.com Germany Germany Country
+https://deutsch.news-pravda.com/ Germany German Language
+https://dk.news-pravda.com Denmark Denmark Country
+https://dprk.news-pravda.com/ DPKR DPKR Organisation
+https://ee.news-pravda.com Estonia Estonia Country
+https://en.news-pravda.com Global English Language
+https://spain.news-pravda.com/ Spain Spain Country
+https://eu.news-pravda.com European Union European Union Organisation
+https://fi.news-pravda.com Finland Finland Country
+https://fr.news-pravda.com Global French Language
+https://france.news-pravda.com/ France France Country
+https://ge.news-pravda.com Georgia Georgia Country
+https://gr.news-pravda.com Greece Greece Country
+https://hr.news-pravda.com Croatia Croatia Country
+https://hu.news-pravda.com Hungary Hungary Country
+https://ie.news-pravda.com Ireland Ireland Country
+https://it.news-pravda.com Italy Italy Country
+31
+https://jp.news-pravda.com Japan Japan Country
+https://ko.news-pravda.com Global Korean Language
+https://south-korea.news-pravda.com/ South Korea South Korea Country
+https://lt.news-pravda.com Lithuania Lithuania Country
+https://lv.news-pravda.com Latvia Latvia Country
+https://macron.news-pravda.com/ France (Macron) French (Macron) Person
+https://md.news-pravda.com Moldova Moldova Country
+https://mk.news-pravda.com Macedonia Macedonia Country
+https://nato.news-pravda.com/ NATO NATO Organisation
+https://ne.news-pravda.com Niger Niger Country
+https://nl.news-pravda.com Netherlands Netherlands Country
+https://dutch.news-pravda.com/ Global Dutch Language
+https://new-zealand.news-pravda.com/ New Zealand New Zealand Country
+https://no.news-pravda.com Norway Norway Country
+https://pl.news-pravda.com Poland Poland Country
+https://pt.news-pravda.com Portugal Portugal Country
+https://portuguese.news-pravda.com/ Global Portuguese Language
+https://ro.news-pravda.com Romania Romania Country
+https://rs.news-pravda.com Serbia Serbia Country
+https://se.news-pravda.com Sweden Sweden Country
+https://si.news-pravda.com Slovenia Slovenia Country
+https://sk.news-pravda.com Slovakia Slovakia Country
+https://switzerland.news-pravda.com/ Switzerland Switzerland Country
+https://tw.news-pravda.com Taiwan Taiwan Country
+https://ua.news-pravda.com Ukraine Ukraine Country
+https://uk.news-pravda.com United Kingdom United Kingdom Country
+https://usa.news-pravda.com/ United States United States Country
+https://www.news-pravda.com Global Global Global
+https://es.news-pravda.com Global Spanish Language
+https://singapore.news-pravda.com/ Singapore Singapore Country
+https://trump.news-pravda.com/ USA (Donald Trump) USA (Donald Trump) Person
+https://syria.news-pravda.com/ Syria Syria Country
+https://scholz.news-pravda.com/ Germany (Olaf Scholz) Germany (Olaf Scholz) Person
+https://balkan.news-pravda.com Global Balkans Global
+https://guinea-bissau.news-pravda.com/ Guinea Bissau Guinea Bissau Country
+32
+https://guinea.news-pravda.com/ Guinea Guinea Country
+https://catalan.news-pravda.com/ Global Global Language
+https://basque.news-pravda.com/ Global Global Language
+https://wales.news-pravda.com/ Wales United Kingdom Country
+https://iceland.news-pravda.com/ Iceland Iceland Country
+https://south-sudan.news-pravda.com/ South Sudan South Sudan Country
+https://chad.news-pravda.com/ Chad Chad Country
+https://turkey.news-pravda.com/ Turkey Turkey Country
+https://sudan.news-pravda.com/ Sudan Sudan Country
+https://senegal.news-pravda.com/ Senegal Senegal Country
+https://srpska.news-pravda.com/ Global Global Language
+https://ossetia.news-pravda.com/ Ossetia Georgia Country
+https://nigeria.news-pravda.com/ Nigeria Nigeria Country
+https://malta.news-pravda.com/ Malta Malta Country
+https://mauritania.news-pravda.com/ Mauritania Mauritania Country
+https://mali.news-pravda.com/ Mali Mali Country
+https://montenegro.news-pravda.com/ Montenegro Montenegro Country
+https://luxembourg.news-pravda.com/ Luxembourg Luxembourg Country
+https://galician.news-pravda.com/ Global Global Language
+https://scotland.news-pravda.com/ Scotland United Kingdom Country
+https://gambia.news-pravda.com/ Gambia Gambia Country
+https://eritrea.news-pravda.com/ Eritrea Eritrea Country
+https://egypt.news-pravda.com/ Egypt Egypt Country
+https://algeria.news-pravda.com/ Algeria Algeria Country
+https://cameroon.news-pravda.com/ Cameroon Cameroon Country
+https://abkhazia.news-pravda.com/ Abkhazia Armenia Country
+33
+Annex 2: IP address log of the Pravda network
+domains/subdomains.
+Domain name IP Address
+https://news-pravda.com/ 104.21.62.172
+https://al.news-pravda.com/ 172.67.137.144
+https://armenia.news-pravda.com/ 172.67.137.144
+https://australia.news-pravda.com/ 104.21.62.172
+https://austria.news-pravda.com/ 104.21.62.172
+https://belgique.news-pravda.com/ 172.67.137.144
+https://belgium.news-pravda.com/ 104.21.62.172
+https://ba.news-pravda.com 172.67.137.144
+https://bf.news-pravda.com 104.21.62.172
+https://bg.news-pravda.com 172.67.137.144
+https://canada.news-pravda.com/ 172.67.137.144
+https://cf.news-pravda.com 104.21.62.172
+https://cy.news-pravda.com 104.21.62.172
+https://cz.news-pravda.com 104.21.62.172
+https://de.news-pravda.com 172.67.137.144
+https://deutsch.news-pravda.com/ 172.67.137.144
+https://dk.news-pravda.com 104.21.62.172
+https://dprk.news-pravda.com/ 104.21.62.172
+https://ee.news-pravda.com 172.67.137.144
+https://en.news-pravda.com 104.21.62.172
+https://spain.news-pravda.com/ 172.67.137.144
+https://eu.news-pravda.com 172.67.137.144
+34
+https://fi.news-pravda.com 172.67.137.144
+https://fr.news-pravda.com 104.21.62.172
+https://france.news-pravda.com/ 172.67.137.144
+https://ge.news-pravda.com 172.67.137.144
+https://gr.news-pravda.com 104.21.62.172
+https://hr.news-pravda.com 104.21.62.172
+https://hu.news-pravda.com 172.67.137.144
+https://ie.news-pravda.com 104.21.62.172
+https://it.news-pravda.com 172.67.137.144
+https://jp.news-pravda.com 104.21.62.172
+https://ko.news-pravda.com 104.21.62.172
+https://south-korea.news-pravda.com/ 104.21.62.172
+https://lt.news-pravda.com 104.21.62.172
+https://lv.news-pravda.com 104.21.62.172
+https://macron.news-pravda.com/ 172.67.137.144
+https://md.news-pravda.com 104.21.62.172
+https://mk.news-pravda.com 104.21.62.172
+https://nato.news-pravda.com/ 104.21.62.172
+https://ne.news-pravda.com 104.21.62.172
+https://nl.news-pravda.com 104.21.62.172
+https://dutch.news-pravda.com/ 104.21.62.172
+https://new-zealand.news-pravda.com/ 104.21.62.172
+https://no.news-pravda.com 172.67.137.144
+https://pl.news-pravda.com 104.21.62.172
+https://pt.news-pravda.com 172.67.137.144
+35
+https://portuguese.news-pravda.com/ 104.21.62.172
+https://ro.news-pravda.com 172.67.137.144
+https://rs.news-pravda.com 172.67.137.144
+https://se.news-pravda.com 104.21.62.172
+https://si.news-pravda.com 104.21.62.172
+https://sk.news-pravda.com 104.21.62.172
+https://switzerland.news-pravda.com/ 104.21.62.172
+https://tw.news-pravda.com 172.67.137.144
+https://ua.news-pravda.com 172.67.137.144
+https://uk.news-pravda.com 172.67.137.144
+https://usa.news-pravda.com/ 172.67.137.144
+https://www.news-pravda.com 104.21.62.172
+https://es.news-pravda.com 104.21.62.172
+https://singapore.news-pravda.com/ 104.21.62.172
+https://trump.news-pravda.com/ 104.21.62.172
+https://syria.news-pravda.com/ 172.67.137.144
+https://scholz.news-pravda.com/ 104.21.62.172
+https://balkan.news-pravda.com IP Not Found
+https://guinea-bissau.news-pravda.com/ 172.67.137.144
+https://guinea.news-pravda.com/ 104.21.62.172
+https://catalan.news-pravda.com/ 104.21.62.172
+https://basque.news-pravda.com/ 172.67.137.144
+https://wales.news-pravda.com/ 172.67.137.144
+https://iceland.news-pravda.com/ 104.21.62.172
+https://south-sudan.news-pravda.com/ 104.21.62.172
+36
+https://chad.news-pravda.com/ 104.21.62.172
+https://turkey.news-pravda.com/ 104.21.62.172
+https://sudan.news-pravda.com/ 172.67.137.144
+https://senegal.news-pravda.com/ 104.21.62.172
+https://srpska.news-pravda.com/ 104.21.62.172
+https://ossetia.news-pravda.com/ 172.67.137.144
+https://nigeria.news-pravda.com/ 104.21.62.172
+https://malta.news-pravda.com/ 104.21.62.172
+https://mauritania.news-pravda.com/ 104.21.62.172
+https://mali.news-pravda.com/ 104.21.62.172
+https://montenegro.news-pravda.com/ 172.67.137.144
+https://luxembourg.news-pravda.com/ 104.21.62.172
+https://galician.news-pravda.com/ 104.21.62.172
+https://scotland.news-pravda.com/ 104.21.62.172
+https://gambia.news-pravda.com/ 172.67.137.144
+https://eritrea.news-pravda.com/ 104.21.62.172
+https://egypt.news-pravda.com/ 172.67.137.144
+https://algeria.news-pravda.com/ 172.67.137.144
+https://cameroon.news-pravda.com/ 172.67.137.144
+https://abkhazia.news-pravda.com/ 172.67.137.144
+37
