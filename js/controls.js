@@ -1,0 +1,360 @@
+'use strict';
+// MAPAEOW — Recherche, boutons, tour guidé, comparaison, modales, raccourcis
+
+// ============================================================
+// SEARCH (avec raccourci /)
+// ============================================================
+function setupSearch() {
+  const input = document.getElementById('search');
+  const wrap = input.closest('.search-wrap');
+
+  // Crée le dropdown s'il n'existe pas
+  let dropdown = document.getElementById('search-dropdown');
+  if (!dropdown) {
+    dropdown = document.createElement('div');
+    dropdown.id = 'search-dropdown';
+    dropdown.className = 'search-dropdown';
+    wrap.appendChild(dropdown);
+  }
+
+  // Recherche insensible à la casse et aux accents (« geneve » trouve Genève)
+  const fold = normalizeForMatch;
+  const has = (text, q) => fold(text).includes(q);
+
+  function buildResults(query) {
+    const q = fold(query);
+    if (q.length < 2) return { places: [], entities: [], articles: [] };
+    const { places } = getFilteredData();
+
+    // Lieux : nom / pays match (les noms qui commencent par la saisie d'abord)
+    const placesMatched = places
+      .filter(p => has(p.name, q) || has(p.country, q))
+      .sort((a, b) => (fold(b.name).startsWith(q) - fold(a.name).startsWith(q)) || (b.articles.length - a.articles.length))
+      .slice(0, 5);
+
+    // Entités : nom (FR ou EN) / notes match (depuis ENTITIES global)
+    const entitiesMatched = ENTITIES && ENTITIES.entities
+      ? ENTITIES.entities
+          .filter(e => has(e.name, q) || has(e.name_en, q) || has(e.notes, q))
+          .slice(0, 5)
+      : [];
+
+    // Articles : titre / excerpt match
+    const articlesMatched = (DATA.articles || [])
+      .filter(a => has(a.title, q) || has(a.excerpt, q))
+      .slice(0, 4);
+
+    return { places: placesMatched, entities: entitiesMatched, articles: articlesMatched };
+  }
+
+  function renderDropdown(query) {
+    const { places, entities, articles } = buildResults(query);
+    if (places.length === 0 && entities.length === 0 && articles.length === 0) {
+      dropdown.classList.remove('open');
+      dropdown.innerHTML = '';
+      return;
+    }
+    let html = '';
+    if (places.length) {
+      html += `<div class="search-section-label">${t('search_places')}</div>`;
+      html += places.map(p => `<button class="search-item" data-action="place" data-id="${escapeHtml(p.id)}">
+        <span class="search-icon">●</span>
+        <span class="search-name">${escapeHtml(p.name)}</span>
+        <span class="search-meta">${escapeHtml(p.country || '')} · ${p.articles.length}</span>
+      </button>`).join('');
+    }
+    if (entities.length) {
+      html += `<div class="search-section-label">${t('search_entities')}</div>`;
+      html += entities.map(e => {
+        const dotClass = e.type === 'PERSON' ? 'person' : 'org';
+        return `<button class="search-item" data-action="entity" data-key="${escapeHtml(e.key)}">
+          <span class="search-icon-dot ${dotClass}"></span>
+          <span class="search-name">${escapeHtml(e.name)}</span>
+          <span class="search-meta">${e.type === 'PERSON' ? t('entity_person') : t('entity_org')} · ${e.count}</span>
+        </button>`;
+      }).join('');
+    }
+    if (articles.length) {
+      html += `<div class="search-section-label">${t('search_articles')}</div>`;
+      html += articles.map(a => `<a class="search-item" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">
+        <span class="search-icon">▢</span>
+        <span class="search-name">${escapeHtml(a.title || '')}</span>
+        <span class="search-meta">${escapeHtml(a.lang.toUpperCase())} · ${escapeHtml(a.date.slice(0, 7))}</span>
+      </a>`).join('');
+    }
+    dropdown.innerHTML = html;
+    dropdown.classList.add('open');
+
+    // Attach handlers
+    dropdown.querySelectorAll('button.search-item').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const action = btn.dataset.action;
+        if (action === 'place') {
+          selectPlace(btn.dataset.id);
+          input.value = '';
+          dropdown.classList.remove('open');
+        } else if (action === 'entity') {
+          window.open(`./entities/?#entity=${encodeURIComponent(btn.dataset.key)}`, '_blank');
+        }
+      });
+    });
+  }
+
+  input.addEventListener('input', e => {
+    renderDropdown(e.target.value);
+  });
+  input.addEventListener('focus', e => {
+    if (e.target.value.length >= 2) renderDropdown(e.target.value);
+  });
+  input.addEventListener('keydown', e => {
+    if (e.key === 'Enter') {
+      const q = fold(e.target.value);
+      if (q.length < 2) return;  // champ vide : ne sélectionne rien
+      const match = buildResults(q).places[0];
+      if (match) {
+        selectPlace(match.id);
+        input.value = match.name;
+        dropdown.classList.remove('open');
+      }
+    }
+    if (e.key === 'Escape') {
+      input.value = '';
+      input.blur();
+      dropdown.classList.remove('open');
+      clearSelection();
+    }
+  });
+  // Click outside : ferme dropdown
+  document.addEventListener('click', e => {
+    if (!wrap.contains(e.target)) dropdown.classList.remove('open');
+  });
+}
+
+// ============================================================
+// LAYER TOGGLES
+// ============================================================
+function setupToggles() {
+  document.querySelectorAll('[data-layer]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const layer = btn.dataset.layer;
+      state.layers[layer] = !state.layers[layer];
+      btn.classList.toggle('active', state.layers[layer]);
+      render();
+      writeUrlState();
+    });
+  });
+}
+
+// ============================================================
+// RESET
+// ============================================================
+function setupReset() {
+  document.getElementById('reset-btn').addEventListener('click', () => {
+    state.filters.categories.clear();
+    state.filters.languages.clear();
+    state.filters.dateRange = null;
+    state.filters.dateRange2 = null;
+    state.showCountries = false;
+    document.getElementById('toggle-countries').classList.remove('active');
+    if (state.compareMode) toggleCompareMode();
+    render();
+    writeUrlState();
+  });
+}
+
+function setupCountriesToggle() {
+  const btn = document.getElementById('toggle-countries');
+  if (!btn) return;
+  btn.classList.toggle('active', state.showCountries);
+  btn.addEventListener('click', () => {
+    state.showCountries = !state.showCountries;
+    btn.classList.toggle('active', state.showCountries);
+    render();
+    writeUrlState();
+  });
+}
+
+// ============================================================
+// COLLAPSIBLES
+// ============================================================
+function setupCollapsibles() {
+  const legend = document.getElementById('legend');
+  const legendHeader = document.getElementById('legend-header');
+  const legendToggle = document.getElementById('legend-toggle');
+  legendHeader.addEventListener('click', () => {
+    const collapsed = legend.classList.toggle('collapsed');
+    legendToggle.textContent = collapsed ? '+' : '−';
+  });
+
+  const tp = document.getElementById('top-places');
+  const tpHeader = tp.querySelector('.top-places-header');
+  const tpToggle = document.getElementById('top-places-toggle');
+  tpHeader.addEventListener('click', () => {
+    const collapsed = tp.classList.toggle('collapsed');
+    if (tpToggle) tpToggle.textContent = collapsed ? '+' : '−';
+  });
+}
+
+// ============================================================
+// TOUR GUIDÉ
+// ============================================================
+const TOUR_STEP_DURATION = 6500;
+
+function startTour() {
+  // On garde le filtre de langue (version FR / EN) mais on retire les autres filtres,
+  // puis on visite les lieux les plus cités parmi ceux affichés sur la carte.
+  state.filters.categories.clear();
+  state.filters.dateRange = null;
+  if (state.compareMode) toggleCompareMode();
+  const top = getFilteredData().places
+    .filter(p => state.showCountries || !isCountry(p))
+    .sort((a, b) => b.articles.length - a.articles.length)
+    .slice(0, 6);
+  if (top.length < 2) { render(); return; }
+  state.tour.active = true;
+  state.tour.places = top;
+  state.tour.index = -1;
+  document.getElementById('tour-btn').classList.add('active');
+  document.getElementById('tour-indicator').classList.add('active');
+  document.getElementById('tour-total').textContent = top.length;
+  render();
+  tourNext();
+}
+
+function tourNext() {
+  if (!state.tour.active) return;
+  state.tour.index++;
+  if (state.tour.index >= state.tour.places.length) {
+    stopTour();
+    return;
+  }
+  const place = state.tour.places[state.tour.index];
+  document.getElementById('tour-step').textContent = state.tour.index + 1;
+  selectPlace(place.id);
+  state.tour.timer = setTimeout(tourNext, TOUR_STEP_DURATION);
+}
+
+function stopTour() {
+  state.tour.active = false;
+  if (state.tour.timer) { clearTimeout(state.tour.timer); state.tour.timer = null; }
+  document.getElementById('tour-btn').classList.remove('active');
+  document.getElementById('tour-indicator').classList.remove('active');
+}
+
+function setupTour() {
+  document.getElementById('tour-btn').addEventListener('click', () => {
+    if (state.tour.active) stopTour();
+    else startTour();
+  });
+  document.getElementById('tour-stop').addEventListener('click', stopTour);
+}
+
+// ============================================================
+// COMPARE MODE
+// ============================================================
+function toggleCompareMode() {
+  state.compareMode = !state.compareMode;
+  document.getElementById('compare-btn').classList.toggle('active', state.compareMode);
+  if (state.compareMode) {
+    // Initialise avec deux moitiés de la plage de données
+    const allDates = DATA.articles.map(a => a.date).sort();
+    if (!allDates.length) { state.compareMode = false; return; }
+    const first = allDates[0], last = allDates[allDates.length-1];
+    const midMs = (new Date(first).getTime() + new Date(last).getTime()) / 2;
+    const midISO = new Date(midMs).toISOString().slice(0, 10);
+    state.filters.dateRange = [first, midISO];
+    state.filters.dateRange2 = [midISO, last];
+    showToast(t('toast_compare_on'));
+  } else {
+    state.filters.dateRange2 = null;
+  }
+  render();
+  writeUrlState();
+}
+
+// ============================================================
+// MODALE RACCOURCIS
+// ============================================================
+function setupShortcutsModal() {
+  const modal = document.getElementById('shortcuts-modal');
+  const open = () => modal.classList.add('open');
+  const close = () => modal.classList.remove('open');
+  // Accès depuis la fenêtre « À propos » (le bouton ? de l'en-tête a été retiré)
+  document.querySelectorAll('.open-shortcuts').forEach(btn => btn.addEventListener('click', () => {
+    document.getElementById('about-modal').classList.remove('open');
+    open();
+  }));
+  document.getElementById('shortcuts-close').addEventListener('click', close);
+  modal.addEventListener('click', e => { if (e.target === modal) close(); });
+}
+
+// ============================================================
+// MODALE À PROPOS / MÉTHODOLOGIE
+// ============================================================
+function setupAboutModal() {
+  const modal = document.getElementById('about-modal');
+  const open = () => {
+    // Sync le contenu avec la langue active
+    modal.querySelectorAll('[data-lang-content]').forEach(el => {
+      el.style.display = el.getAttribute('data-lang-content') === CURRENT_LANG ? '' : 'none';
+    });
+    modal.classList.add('open');
+  };
+  const close = () => modal.classList.remove('open');
+  document.getElementById('about-btn').addEventListener('click', open);
+  document.getElementById('about-close').addEventListener('click', close);
+  modal.addEventListener('click', e => { if (e.target === modal) close(); });
+}
+
+// ============================================================
+// RACCOURCIS CLAVIER (feature 5)
+// ============================================================
+function setupKeyboardShortcuts() {
+  document.addEventListener('keydown', e => {
+    // Laisser passer les raccourcis du navigateur (Ctrl+C, Cmd+R, Ctrl+L…)
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    // Ne pas intercepter si dans un input
+    if (e.target.matches('input, textarea, select')) {
+      // Sauf Escape qui est géré par l'input lui-même
+      return;
+    }
+    // Escape global : ferme modale puis désélection
+    if (e.key === 'Escape') {
+      const modal = document.getElementById('shortcuts-modal');
+      if (modal.classList.contains('open')) { modal.classList.remove('open'); return; }
+      const aboutModal = document.getElementById('about-modal');
+      if (aboutModal.classList.contains('open')) { aboutModal.classList.remove('open'); return; }
+      if (state.tour.active) { stopTour(); return; }
+      if (state.selectedPlaceId) clearSelection();
+      return;
+    }
+    // /
+    if (e.key === '/') {
+      e.preventDefault();
+      document.getElementById('search').focus();
+      return;
+    }
+    // ?
+    if (e.key === '?') {
+      e.preventDefault();
+      document.getElementById('shortcuts-modal').classList.add('open');
+      return;
+    }
+    const k = e.key.toLowerCase();
+    if (k === 'h') { state.layers.heat = !state.layers.heat; document.querySelector('[data-layer="heat"]').classList.toggle('active', state.layers.heat); render(); writeUrlState(); }
+    else if (k === 'm') { state.layers.markers = !state.layers.markers; document.querySelector('[data-layer="markers"]').classList.toggle('active', state.layers.markers); render(); writeUrlState(); }
+    else if (k === 'l') { state.layers.links = !state.layers.links; document.querySelector('[data-layer="links"]').classList.toggle('active', state.layers.links); render(); writeUrlState(); }
+    else if (k === 't') { if (state.tour.active) stopTour(); else startTour(); }
+    else if (k === 'c') { toggleCompareMode(); }
+    else if (k === 's') { state.sidebarTab = state.sidebarTab === 'stats' ? 'place' : 'stats'; render(); writeUrlState(); }
+    else if (k === 'r') { document.getElementById('reset-btn').click(); }
+    else if (k === 'p') { document.getElementById('toggle-countries').click(); }
+  });
+}
+
+// ============================================================
+// HELPERS
+// ============================================================
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}

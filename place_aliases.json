@@ -108,8 +108,7 @@
     "the United Arab Emirates": "Émirats arabes unis",
     "république de centrafrique": "République centrafricaine",
     "République de Centrafrique": "République centrafricaine",
-    "Moyen-Orient": "the Middle East",
-    "Moyen Orient": "the Middle East",
+    "Moyen Orient": "Moyen-Orient",
     "Asia": "Asie",
     "asia": "Asie",
     "Belgium": "Belgique",
@@ -155,7 +154,16 @@
     "Bois Rouge": "Bangui",
     "bois rouge": "Bangui",
     "Georgia": "Géorgie",
-    "Géorgie": "Géorgie"
+    "Géorgie": "Géorgie",
+    "the Middle East": "Moyen-Orient",
+    "Middle East": "Moyen-Orient",
+    "le Moyen-Orient": "Moyen-Orient",
+    "Northern Mali": "Nord du Mali",
+    "northern Mali": "Nord du Mali",
+    "nord du Mali": "Nord du Mali",
+    "Segou": "Ségou",
+    "Geneva": "Genève",
+    "Kassaï": "Kassai"
   },
   "blacklist": [
     "afp",
@@ -186,6 +194,7 @@
     "central africa",
     "central asia",
     "centre",
+    "concord",
     "continent africain",
     "de l'est",
     "de l'ouest",
@@ -201,6 +210,7 @@
     "eu",
     "europe",
     "europeans",
+    "evropolis",
     "facebook",
     "fama",
     "famas",
@@ -219,6 +229,7 @@
     "jnim",
     "juillet",
     "juin",
+    "kalinka",
     "kremlin",
     "l'afrique",
     "latin america",
@@ -255,6 +266,7 @@
     "red sea",
     "reuters",
     "rfi",
+    "rosatom",
     "russes",
     "russians",
     "russie afrique",
@@ -298,16 +310,6 @@
       "lng": 41.0,
       "country": "—"
     },
-    "the Middle East": {
-      "lat": 29.0,
-      "lng": 41.0,
-      "country": "—"
-    },
-    "Middle East": {
-      "lat": 29.0,
-      "lng": 41.0,
-      "country": "—"
-    },
     "Gaza": {
       "lat": 31.5017,
       "lng": 34.4668,
@@ -333,11 +335,6 @@
       "lng": 36.2765,
       "country": "Syrie"
     },
-    "Northern Mali": {
-      "lat": 18.5,
-      "lng": 1.5,
-      "country": "Mali"
-    },
     "Niger": {
       "lat": 17.6078,
       "lng": 8.0817,
@@ -349,9 +346,9 @@
       "country": "République démocratique du Congo"
     },
     "Kassai": {
-      "lat": -3.5,
-      "lng": 16.2,
-      "country": "République démocratique du Congo"
+      "lat": 4.39,
+      "lng": 18.59,
+      "country": "République centrafricaine"
     },
     "Tatarstan": {
       "lat": 55.798,
@@ -368,16 +365,6 @@
       "lng": 39.343,
       "country": "Russie"
     },
-    "Rosatom": {
-      "lat": 55.7395,
-      "lng": 37.6238,
-      "country": "Russie"
-    },
-    "Evropolis": {
-      "lat": 59.955,
-      "lng": 30.385,
-      "country": "Russie"
-    },
     "Maroc": {
       "lat": 31.7917,
       "lng": -7.0926,
@@ -392,11 +379,6 @@
       "lat": 31.16,
       "lng": 16.68,
       "country": "Libye"
-    },
-    "Concord": {
-      "lat": 59.9275,
-      "lng": 30.353,
-      "country": "Russie"
     },
     "Le Caire": {
       "lat": 30.0444,
@@ -443,15 +425,25 @@
       "lng": 6.1432,
       "country": "Suisse"
     },
-    "Geneva": {
-      "lat": 46.2044,
-      "lng": 6.1432,
-      "country": "Suisse"
-    },
     "Géorgie": {
       "lat": 42.3154,
       "lng": 43.3569,
       "country": "Géorgie"
+    },
+    "Nord du Mali": {
+      "lat": 18.5,
+      "lng": 1.5,
+      "country": "Mali"
+    },
+    "Moscou": {
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "country": "Russie"
+    },
+    "Gourma": {
+      "lat": 15.6,
+      "lng": -1.6,
+      "country": "Mali"
     }
   }
 }
