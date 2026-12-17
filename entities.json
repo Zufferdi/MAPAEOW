@@ -2458,6 +2458,11 @@
           "count": 3
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 3
+        },
+        {
           "place": "Belgique",
           "place_id": "belgique",
           "count": 3
@@ -6160,6 +6165,11 @@
           "place": "Sochi",
           "place_id": "sochi",
           "count": 1
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
         }
       ],
       "first_seen": "2022-12-02",
@@ -7476,6 +7486,11 @@
           "count": 1
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
+        },
+        {
           "place": "Danemark",
           "place_id": "danemark",
           "count": 1
@@ -7613,6 +7628,11 @@
           "count": 3
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 3
+        },
+        {
           "place": "Ukraine",
           "place_id": "ukraine",
           "count": 2
@@ -7675,6 +7695,11 @@
         {
           "place": "Petropavlovsk-Kamchatsky",
           "place_id": "petropavlovsk-kamchatsky",
+          "count": 2
+        },
+        {
+          "place": "Evropolis",
+          "place_id": "evropolis",
           "count": 2
         },
         {
@@ -7847,6 +7872,11 @@
         {
           "place": "Biélorussie",
           "place_id": "bielorussie",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 2
         },
         {
@@ -8608,7 +8638,7 @@
           "count": 2
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 2
         }
@@ -9035,8 +9065,8 @@
           "count": 2
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 2
         },
         {
@@ -9216,8 +9246,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
@@ -9238,6 +9268,11 @@
         {
           "place": "Inde",
           "place_id": "inde",
+          "count": 1
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 1
         },
         {
@@ -9377,6 +9412,11 @@
           "count": 3
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 3
+        },
+        {
           "place": "Ukraine",
           "place_id": "ukraine",
           "count": 2
@@ -9414,6 +9454,11 @@
         {
           "place": "Petropavlovsk-Kamchatsky",
           "place_id": "petropavlovsk-kamchatsky",
+          "count": 2
+        },
+        {
+          "place": "Evropolis",
+          "place_id": "evropolis",
           "count": 2
         },
         {
@@ -9543,6 +9588,11 @@
           "count": 4
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 4
+        },
+        {
           "place": "Ukraine",
           "place_id": "ukraine",
           "count": 3
@@ -9590,6 +9640,11 @@
         {
           "place": "Petropavlovsk-Kamchatsky",
           "place_id": "petropavlovsk-kamchatsky",
+          "count": 2
+        },
+        {
+          "place": "Evropolis",
+          "place_id": "evropolis",
           "count": 2
         },
         {
@@ -9829,7 +9884,7 @@
           "count": 2
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 2
         },
@@ -10074,8 +10129,8 @@
           "count": 1
         },
         {
-          "place": "Nord du Mali",
-          "place_id": "nord-du-mali",
+          "place": "Northern Mali",
+          "place_id": "northern-mali",
           "count": 1
         }
       ],
@@ -10279,7 +10334,7 @@
           "count": 2
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 2
         },
@@ -10944,7 +10999,7 @@
           "count": 2
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 2
         },
@@ -13189,8 +13244,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
@@ -13216,6 +13271,11 @@
         {
           "place": "Tanzanie",
           "place_id": "tanzanie",
+          "count": 1
+        },
+        {
+          "place": "Rosatom",
+          "place_id": "rosatom",
           "count": 1
         },
         {
@@ -13664,6 +13724,11 @@
           "count": 1
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
+        },
+        {
           "place": "Casablanca",
           "place_id": "casablanca",
           "count": 1
@@ -13879,6 +13944,11 @@
           "count": 1
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
+        },
+        {
           "place": "Tobrouk",
           "place_id": "tobrouk",
           "count": 1
@@ -14059,8 +14129,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         }
       ],
@@ -14199,6 +14269,11 @@
           "count": 2
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 2
+        },
+        {
           "place": "Tessalit",
           "place_id": "tessalit",
           "count": 1
@@ -14309,6 +14384,11 @@
           "count": 3
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 3
+        },
+        {
           "place": "Ukraine",
           "place_id": "ukraine",
           "count": 2
@@ -14401,6 +14481,11 @@
         {
           "place": "Petropavlovsk-Kamchatsky",
           "place_id": "petropavlovsk-kamchatsky",
+          "count": 1
+        },
+        {
+          "place": "Evropolis",
+          "place_id": "evropolis",
           "count": 1
         }
       ],
@@ -14559,6 +14644,11 @@
           "count": 2
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 2
+        },
+        {
           "place": "Molkino",
           "place_id": "molkino",
           "count": 2
@@ -14604,7 +14694,7 @@
           "count": 2
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 2
         },
@@ -14804,7 +14894,7 @@
           "count": 2
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 2
         },
@@ -15048,7 +15138,7 @@
           "count": 2
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 2
         },
@@ -15282,8 +15372,8 @@
           "count": 1
         },
         {
-          "place": "Nord du Mali",
-          "place_id": "nord-du-mali",
+          "place": "Northern Mali",
+          "place_id": "northern-mali",
           "count": 1
         }
       ],
@@ -15506,8 +15596,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         }
       ],
@@ -15924,7 +16014,7 @@
           "count": 2
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 2
         },
@@ -16148,7 +16238,7 @@
           "count": 2
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 2
         },
@@ -19652,8 +19742,8 @@
           "count": 1
         },
         {
-          "place": "Nord du Mali",
-          "place_id": "nord-du-mali",
+          "place": "Northern Mali",
+          "place_id": "northern-mali",
           "count": 1
         }
       ],
@@ -20318,6 +20408,11 @@
           "count": 2
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 2
+        },
+        {
           "place": "Tessalit",
           "place_id": "tessalit",
           "count": 1
@@ -20454,6 +20549,11 @@
         {
           "place": "Syrie",
           "place_id": "syrie",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 2
         },
         {
@@ -20685,8 +20785,8 @@
           "count": 1
         },
         {
-          "place": "Nord du Mali",
-          "place_id": "nord-du-mali",
+          "place": "Northern Mali",
+          "place_id": "northern-mali",
           "count": 1
         },
         {
@@ -20856,6 +20956,11 @@
         {
           "place": "Genève",
           "place_id": "geneve",
+          "count": 1
+        },
+        {
+          "place": "Geneva",
+          "place_id": "geneva",
           "count": 1
         },
         {
@@ -21274,6 +21379,11 @@
         {
           "place": "Sochi",
           "place_id": "sochi",
+          "count": 1
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 1
         },
         {
@@ -36587,8 +36697,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
@@ -36765,8 +36875,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
@@ -36943,8 +37053,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
@@ -37121,8 +37231,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
@@ -37299,8 +37409,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
@@ -37477,8 +37587,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
@@ -37655,8 +37765,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
@@ -37833,8 +37943,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
@@ -38011,8 +38121,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
@@ -38189,8 +38299,8 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
@@ -38379,6 +38489,11 @@
           "place": "Bangladesh",
           "place_id": "bangladesh",
           "count": 1
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
         }
       ],
       "first_seen": "2023-10-06",
@@ -38512,6 +38627,11 @@
           "place": "Koupéla",
           "place_id": "koupela",
           "count": 2
+        },
+        {
+          "place": "Rosatom",
+          "place_id": "rosatom",
+          "count": 1
         }
       ],
       "first_seen": "2025-11-30",
@@ -42013,13 +42133,18 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
           "place": "Mexique",
           "place_id": "mexique",
+          "count": 1
+        },
+        {
+          "place": "Rosatom",
+          "place_id": "rosatom",
           "count": 1
         }
       ],
@@ -42191,13 +42316,18 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
           "place": "Mexique",
           "place_id": "mexique",
+          "count": 1
+        },
+        {
+          "place": "Rosatom",
+          "place_id": "rosatom",
           "count": 1
         }
       ],
@@ -42369,13 +42499,18 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
           "place": "Mexique",
           "place_id": "mexique",
+          "count": 1
+        },
+        {
+          "place": "Rosatom",
+          "place_id": "rosatom",
           "count": 1
         }
       ],
@@ -42547,13 +42682,18 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
           "place": "Mexique",
           "place_id": "mexique",
+          "count": 1
+        },
+        {
+          "place": "Rosatom",
+          "place_id": "rosatom",
           "count": 1
         }
       ],
@@ -42725,13 +42865,18 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
           "place": "Mexique",
           "place_id": "mexique",
+          "count": 1
+        },
+        {
+          "place": "Rosatom",
+          "place_id": "rosatom",
           "count": 1
         }
       ],
@@ -42903,13 +43048,18 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
           "place": "Mexique",
           "place_id": "mexique",
+          "count": 1
+        },
+        {
+          "place": "Rosatom",
+          "place_id": "rosatom",
           "count": 1
         }
       ],
@@ -43081,13 +43231,18 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
           "place": "Mexique",
           "place_id": "mexique",
+          "count": 1
+        },
+        {
+          "place": "Rosatom",
+          "place_id": "rosatom",
           "count": 1
         }
       ],
@@ -43259,13 +43414,18 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
           "place": "Mexique",
           "place_id": "mexique",
+          "count": 1
+        },
+        {
+          "place": "Rosatom",
+          "place_id": "rosatom",
           "count": 1
         }
       ],
@@ -43437,13 +43597,18 @@
           "count": 1
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         },
         {
           "place": "Mexique",
           "place_id": "mexique",
+          "count": 1
+        },
+        {
+          "place": "Rosatom",
+          "place_id": "rosatom",
           "count": 1
         }
       ],
@@ -43566,6 +43731,11 @@
         {
           "place": "Sochi",
           "place_id": "sochi",
+          "count": 1
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 1
         }
       ],
@@ -44586,6 +44756,11 @@
           "count": 1
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
+        },
+        {
           "place": "Tobrouk",
           "place_id": "tobrouk",
           "count": 1
@@ -44966,8 +45141,8 @@
           "count": 2
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         }
       ],
@@ -45099,8 +45274,8 @@
           "count": 2
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         }
       ],
@@ -45232,8 +45407,8 @@
           "count": 2
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         }
       ],
@@ -45365,8 +45540,8 @@
           "count": 2
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         }
       ],
@@ -45498,8 +45673,8 @@
           "count": 2
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         }
       ],
@@ -45631,8 +45806,8 @@
           "count": 2
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         }
       ],
@@ -45764,8 +45939,8 @@
           "count": 2
         },
         {
-          "place": "Moyen-Orient",
-          "place_id": "moyen-orient",
+          "place": "the Middle East",
+          "place_id": "the-middle-east",
           "count": 1
         }
       ],
@@ -46598,6 +46773,11 @@
           "count": 2
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 2
+        },
+        {
           "place": "Tessalit",
           "place_id": "tessalit",
           "count": 1
@@ -46723,6 +46903,11 @@
         {
           "place": "Biélorussie",
           "place_id": "bielorussie",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 2
         },
         {
@@ -46854,6 +47039,11 @@
           "count": 2
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 2
+        },
+        {
           "place": "Tessalit",
           "place_id": "tessalit",
           "count": 1
@@ -46979,6 +47169,11 @@
         {
           "place": "Biélorussie",
           "place_id": "bielorussie",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 2
         },
         {
@@ -47110,6 +47305,11 @@
           "count": 2
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 2
+        },
+        {
           "place": "Tessalit",
           "place_id": "tessalit",
           "count": 1
@@ -47235,6 +47435,11 @@
         {
           "place": "Biélorussie",
           "place_id": "bielorussie",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 2
         },
         {
@@ -47366,6 +47571,11 @@
           "count": 2
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 2
+        },
+        {
           "place": "Tessalit",
           "place_id": "tessalit",
           "count": 1
@@ -47491,6 +47701,11 @@
         {
           "place": "Biélorussie",
           "place_id": "bielorussie",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 2
         },
         {
@@ -47622,6 +47837,11 @@
           "count": 2
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 2
+        },
+        {
           "place": "Tessalit",
           "place_id": "tessalit",
           "count": 1
@@ -47747,6 +47967,11 @@
         {
           "place": "Biélorussie",
           "place_id": "bielorussie",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 2
         },
         {
@@ -47878,6 +48103,11 @@
           "count": 2
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 2
+        },
+        {
           "place": "Tessalit",
           "place_id": "tessalit",
           "count": 1
@@ -48003,6 +48233,11 @@
         {
           "place": "Biélorussie",
           "place_id": "bielorussie",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 2
         },
         {
@@ -48134,6 +48369,11 @@
           "count": 2
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 2
+        },
+        {
           "place": "Tessalit",
           "place_id": "tessalit",
           "count": 1
@@ -48259,6 +48499,11 @@
         {
           "place": "Biélorussie",
           "place_id": "bielorussie",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 2
         },
         {
@@ -48390,6 +48635,11 @@
           "count": 2
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 2
+        },
+        {
           "place": "Tessalit",
           "place_id": "tessalit",
           "count": 1
@@ -48515,6 +48765,11 @@
         {
           "place": "Biélorussie",
           "place_id": "bielorussie",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 2
         },
         {
@@ -48646,6 +48901,11 @@
           "count": 2
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 2
+        },
+        {
           "place": "Tessalit",
           "place_id": "tessalit",
           "count": 1
@@ -48771,6 +49031,11 @@
         {
           "place": "Biélorussie",
           "place_id": "bielorussie",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
           "count": 2
         },
         {
@@ -48932,8 +49197,8 @@
           "count": 1
         },
         {
-          "place": "Nord du Mali",
-          "place_id": "nord-du-mali",
+          "place": "Northern Mali",
+          "place_id": "northern-mali",
           "count": 1
         }
       ],
@@ -49080,8 +49345,8 @@
           "count": 1
         },
         {
-          "place": "Nord du Mali",
-          "place_id": "nord-du-mali",
+          "place": "Northern Mali",
+          "place_id": "northern-mali",
           "count": 1
         }
       ],
@@ -49228,8 +49493,8 @@
           "count": 1
         },
         {
-          "place": "Nord du Mali",
-          "place_id": "nord-du-mali",
+          "place": "Northern Mali",
+          "place_id": "northern-mali",
           "count": 1
         }
       ],
@@ -49427,6 +49692,11 @@
         {
           "place": "Petropavlovsk-Kamchatsky",
           "place_id": "petropavlovsk-kamchatsky",
+          "count": 1
+        },
+        {
+          "place": "Evropolis",
+          "place_id": "evropolis",
           "count": 1
         }
       ],
@@ -51055,6 +51325,16 @@
           "place": "Petropavlovsk-Kamchatsky",
           "place_id": "petropavlovsk-kamchatsky",
           "count": 2
+        },
+        {
+          "place": "Evropolis",
+          "place_id": "evropolis",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
         }
       ],
       "first_seen": "2024-04-25",
@@ -51178,6 +51458,16 @@
           "place": "Petropavlovsk-Kamchatsky",
           "place_id": "petropavlovsk-kamchatsky",
           "count": 2
+        },
+        {
+          "place": "Evropolis",
+          "place_id": "evropolis",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
         }
       ],
       "first_seen": "2024-04-25",
@@ -51301,6 +51591,16 @@
           "place": "Petropavlovsk-Kamchatsky",
           "place_id": "petropavlovsk-kamchatsky",
           "count": 2
+        },
+        {
+          "place": "Evropolis",
+          "place_id": "evropolis",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
         }
       ],
       "first_seen": "2024-04-25",
@@ -51424,6 +51724,16 @@
           "place": "Petropavlovsk-Kamchatsky",
           "place_id": "petropavlovsk-kamchatsky",
           "count": 2
+        },
+        {
+          "place": "Evropolis",
+          "place_id": "evropolis",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
         }
       ],
       "first_seen": "2024-04-25",
@@ -51547,6 +51857,16 @@
           "place": "Petropavlovsk-Kamchatsky",
           "place_id": "petropavlovsk-kamchatsky",
           "count": 2
+        },
+        {
+          "place": "Evropolis",
+          "place_id": "evropolis",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
         }
       ],
       "first_seen": "2024-04-25",
@@ -51670,6 +51990,16 @@
           "place": "Petropavlovsk-Kamchatsky",
           "place_id": "petropavlovsk-kamchatsky",
           "count": 2
+        },
+        {
+          "place": "Evropolis",
+          "place_id": "evropolis",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
         }
       ],
       "first_seen": "2024-04-25",
@@ -51793,6 +52123,16 @@
           "place": "Petropavlovsk-Kamchatsky",
           "place_id": "petropavlovsk-kamchatsky",
           "count": 2
+        },
+        {
+          "place": "Evropolis",
+          "place_id": "evropolis",
+          "count": 2
+        },
+        {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
         }
       ],
       "first_seen": "2024-04-25",
@@ -51927,6 +52267,11 @@
           "count": 1
         },
         {
+          "place": "Concord",
+          "place_id": "concord",
+          "count": 1
+        },
+        {
           "place": "Belgique",
           "place_id": "belgique",
           "count": 1
@@ -52055,6 +52400,11 @@
           "count": 1
         },
         {
+          "place": "Geneva",
+          "place_id": "geneva",
+          "count": 1
+        },
+        {
           "place": "Kassai",
           "place_id": "kassai",
           "count": 1
@@ -52175,6 +52525,11 @@
         {
           "place": "Genève",
           "place_id": "geneve",
+          "count": 1
+        },
+        {
+          "place": "Geneva",
+          "place_id": "geneva",
           "count": 1
         },
         {
@@ -52301,6 +52656,11 @@
           "count": 1
         },
         {
+          "place": "Geneva",
+          "place_id": "geneva",
+          "count": 1
+        },
+        {
           "place": "Kassai",
           "place_id": "kassai",
           "count": 1
@@ -52421,6 +52781,11 @@
         {
           "place": "Genève",
           "place_id": "geneve",
+          "count": 1
+        },
+        {
+          "place": "Geneva",
+          "place_id": "geneva",
           "count": 1
         },
         {
@@ -52547,6 +52912,11 @@
           "count": 1
         },
         {
+          "place": "Geneva",
+          "place_id": "geneva",
+          "count": 1
+        },
+        {
           "place": "Kassai",
           "place_id": "kassai",
           "count": 1
@@ -52667,6 +53037,11 @@
         {
           "place": "Genève",
           "place_id": "geneve",
+          "count": 1
+        },
+        {
+          "place": "Geneva",
+          "place_id": "geneva",
           "count": 1
         },
         {
@@ -55304,7 +55679,7 @@
           "count": 2
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 2
         },
@@ -55536,7 +55911,7 @@
           "count": 1
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 1
         }
@@ -55719,7 +56094,7 @@
           "count": 2
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 2
         },
@@ -55942,7 +56317,7 @@
           "count": 2
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 2
         },
@@ -56204,7 +56579,7 @@
           "count": 1
         },
         {
-          "place": "Ségou",
+          "place": "Segou",
           "place_id": "segou",
           "count": 1
         }

@@ -3,7 +3,7 @@
     "generated": "2026-12-17",
     "source": "https://alleyesonwagner.org/?rest_route=/wp/v2",
     "articles_count": 103,
-    "places_count": 194,
+    "places_count": 199,
     "languages": {
       "fr": 52,
       "en": 49,
@@ -1124,8 +1124,8 @@
       "id": "moscou",
       "name": "Moscou",
       "country": "Russie",
-      "lat": 55.7558,
-      "lng": 37.6173,
+      "lat": 55.625578,
+      "lng": 37.6063916,
       "articles": [
         "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
         "after-wagner-russias-spin-doctors-take-over-in-africa",
@@ -2216,8 +2216,8 @@
       ]
     },
     {
-      "id": "moyen-orient",
-      "name": "Moyen-Orient",
+      "id": "the-middle-east",
+      "name": "the Middle East",
       "country": "—",
       "lat": 29.0,
       "lng": 41.0,
@@ -2244,6 +2244,21 @@
         "the-madmax-uranium-express-le-convoi-de-tous-les-dangers",
         "the-madmax-uranium-express-the-convoy-of-all-dangers",
         "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
+      ]
+    },
+    {
+      "id": "concord",
+      "name": "Concord",
+      "country": "Russie",
+      "lat": 59.9275,
+      "lng": 30.353,
+      "articles": [
+        "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
+        "gru-inc-chasse-les-actifs-petroliers-de-prigojine-en-syrie",
+        "influence-as-a-service-lillustration-de-la-dame-de-sochi",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
+        "wagner-like-nobodys-business",
+        "wagner-peau-de-chagrin"
       ]
     },
     {
@@ -3435,6 +3450,17 @@
       ]
     },
     {
+      "id": "evropolis",
+      "name": "Evropolis",
+      "country": "Russie",
+      "lat": 59.955,
+      "lng": 30.385,
+      "articles": [
+        "gru-inc-chasse-les-actifs-petroliers-de-prigojine-en-syrie",
+        "gru-inc-hunting-for-prigozhins-oil-assets-in-syria"
+      ]
+    },
+    {
       "id": "farcha",
       "name": "Farcha",
       "country": "Tchad",
@@ -3470,9 +3496,9 @@
     {
       "id": "gourma",
       "name": "Gourma",
-      "country": "Mali",
-      "lat": 15.6,
-      "lng": -1.6,
+      "country": "Burkina Faso",
+      "lat": 12.2278267,
+      "lng": 0.5472078,
       "articles": [
         "africa-flop",
         "un-an-de-wagner-au-mali"
@@ -3534,11 +3560,22 @@
       ]
     },
     {
+      "id": "kalinka",
+      "name": "Kalinka",
+      "country": "Slovaquie",
+      "lat": 48.4938486,
+      "lng": 19.2786675,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
       "id": "kassai",
       "name": "Kassai",
-      "country": "République centrafricaine",
-      "lat": 4.39,
-      "lng": 18.59,
+      "country": "République démocratique du Congo",
+      "lat": -3.5,
+      "lng": 16.2,
       "articles": [
         "denis-pavlov-the-man-in-bangui",
         "wood-for-mercenaries-on-the-road-to-international-markets"
@@ -3677,8 +3714,8 @@
       ]
     },
     {
-      "id": "nord-du-mali",
-      "name": "Nord du Mali",
+      "id": "northern-mali",
+      "name": "Northern Mali",
       "country": "Mali",
       "lat": 18.5,
       "lng": 1.5,
@@ -3765,6 +3802,17 @@
       ]
     },
     {
+      "id": "rosatom",
+      "name": "Rosatom",
+      "country": "Russie",
+      "lat": 55.7395,
+      "lng": 37.6238,
+      "articles": [
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "the-madmax-uranium-express-the-convoy-of-all-dangers"
+      ]
+    },
+    {
       "id": "rostov",
       "name": "Rostov",
       "country": "Russie",
@@ -3788,7 +3836,7 @@
     },
     {
       "id": "segou",
-      "name": "Ségou",
+      "name": "Segou",
       "country": "Mali",
       "lat": 13.441518,
       "lng": -6.268147,
@@ -3963,14 +4011,23 @@
       ]
     },
     {
+      "id": "geneva",
+      "name": "Geneva",
+      "country": "Suisse",
+      "lat": 46.2044,
+      "lng": 6.1432,
+      "articles": [
+        "denis-pavlov-the-man-in-bangui"
+      ]
+    },
+    {
       "id": "geneve",
       "name": "Genève",
       "country": "Suisse",
       "lat": 46.2044,
       "lng": 6.1432,
       "articles": [
-        "denis-pavlov-lhomme-de-bangui",
-        "denis-pavlov-the-man-in-bangui"
+        "denis-pavlov-lhomme-de-bangui"
       ]
     }
   ]
