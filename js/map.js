@@ -86,12 +86,12 @@ const I18N = {
     sidebar_emerging: "↑ Émergent",
     sidebar_copy_link: "Copier le lien",
     sidebar_related_entities: "Personnes & organisations citées",
-    sidebar_summary_label: "Synthèse thématique",
+    sidebar_summary_label: "Synthèse générée par IA",
     sidebar_open_index: "VOIR L'INDEX",
     sidebar_copied: "Copié !",
     sidebar_read: "Lire l'enquête →",
     sidebar_no_articles_lang: "Aucune enquête disponible en français pour ce lieu.",
-    sidebar_show_other_lang: "Voir les enquêtes en anglais",
+    sidebar_show_other_lang: "Voir les enquêtes dans d'autres langues",
 
     // Stats panel
     stats_section_monthly: "Enquêtes par mois",
@@ -129,6 +129,14 @@ const I18N = {
     kbd_countries: "Afficher / cacher les pays",
     kbd_reset: "Réinitialiser tous les filtres",
     kbd_help: "Afficher cette aide",
+
+    // Accessibilité / erreurs
+    aria_close: "Fermer",
+    aria_collapse: "Réduire",
+    aria_shortcuts_hint: "Raccourcis (touche ?)",
+    load_error_title: "Les données de la carte n'ont pas pu être chargées",
+    load_error_text: "Vérifiez votre connexion puis rechargez la page. Si le problème persiste, les enquêtes restent consultables sur alleyesonwagner.org.",
+    load_error_retry: "Recharger",
 
     // Landing
     landing_eyebrow: "All Eyes On Wagner · INPACT",
@@ -221,12 +229,12 @@ const I18N = {
     sidebar_emerging: "↑ Emerging",
     sidebar_copy_link: "Copy link",
     sidebar_related_entities: "People & organizations cited",
-    sidebar_summary_label: "Thematic summary",
+    sidebar_summary_label: "AI-generated summary",
     sidebar_open_index: "OPEN INDEX",
     sidebar_copied: "Copied!",
     sidebar_read: "Read the investigation →",
     sidebar_no_articles_lang: "No investigation available in English for this location.",
-    sidebar_show_other_lang: "Show investigations in French",
+    sidebar_show_other_lang: "Show investigations in other languages",
 
     stats_section_monthly: "Investigations per month",
     stats_section_categories: "Categories",
@@ -260,6 +268,13 @@ const I18N = {
     kbd_countries: "Show / hide countries",
     kbd_reset: "Reset all filters",
     kbd_help: "Show this help",
+
+    aria_close: "Close",
+    aria_collapse: "Collapse",
+    aria_shortcuts_hint: "Shortcuts (? key)",
+    load_error_title: "The map data could not be loaded",
+    load_error_text: "Check your connection and reload the page. If the problem persists, the investigations are still available on alleyesonwagner.org.",
+    load_error_retry: "Reload",
 
     landing_eyebrow: "All Eyes On Wagner · INPACT",
     landing_title_html: "Mapping the <em>investigations</em>",
@@ -295,6 +310,10 @@ function applyI18n() {
   // Placeholder
   document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
     el.placeholder = t(el.getAttribute('data-i18n-placeholder'));
+  });
+  // aria-label (lecteurs d'écran)
+  document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+    el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria')));
   });
   // Title (tooltip natif)
   document.querySelectorAll('[data-i18n-title]').forEach(el => {
@@ -335,13 +354,24 @@ function setLanguage(lang) {
   }
 }
 
-function detectInitialLang() {
-  // 1. URL ?lang=
+// Langue de l'interface demandée par l'URL : #ui=fr|en.
+// Compatibilité : les anciens liens n'avaient que #lang=fr|en (une seule langue),
+// qui servait à la fois de langue d'interface et de filtre.
+function urlUiLang() {
   try {
     const params = new URLSearchParams(window.location.hash.slice(1));
-    const ulang = params.get('lang');
-    if (ulang === 'fr' || ulang === 'en') return ulang;
+    const ui = params.get('ui');
+    if (ui === 'fr' || ui === 'en') return ui;
+    const legacy = params.get('lang');
+    if (legacy === 'fr' || legacy === 'en') return legacy;
   } catch (e) {}
+  return null;
+}
+
+function detectInitialLang() {
+  // 1. URL #ui= (ou ancien #lang=)
+  const fromUrl = urlUiLang();
+  if (fromUrl) return fromUrl;
   // 2. localStorage
   try {
     const saved = localStorage.getItem('inpact_lang');
@@ -418,11 +448,8 @@ function hideLanding() {
 }
 
 function shouldSkipLanding() {
-  // Skip si lang explicitement dans l'URL ou si le user a déjà choisi
-  try {
-    const params = new URLSearchParams(window.location.hash.slice(1));
-    if (params.get('lang') === 'fr' || params.get('lang') === 'en') return true;
-  } catch (e) {}
+  // Skip si la langue est explicitement dans l'URL ou si le user a déjà choisi
+  if (urlUiLang()) return true;
   try {
     if (localStorage.getItem('inpact_lang')) return true;
   } catch (e) {}
@@ -452,12 +479,30 @@ function setupLangSwitch() {
 async function loadData() {
   try {
     const res = await fetch('./data.json', { cache: 'no-store' });
-    if (res.ok) return await res.json();
+    if (res.ok) {
+      const data = await res.json();
+      if (data && Array.isArray(data.articles) && Array.isArray(data.places)) return data;
+    }
   } catch (e) {}
-  const inline = document.getElementById('inpact-data').textContent
-    .replace(/^[\s\S]*?\/\*DATA_START\*\//, '')
-    .replace(/\/\*DATA_END\*\/[\s\S]*$/, '');
-  return JSON.parse(inline);
+  return null;  // l'appelant affiche un message d'erreur (jamais de données factices)
+}
+
+function showLoadError() {
+  const box = document.createElement('div');
+  box.className = 'load-error';
+  box.setAttribute('role', 'alert');
+  box.innerHTML = `
+    <div class="load-error-card">
+      <h2>${escapeHtml(t('load_error_title'))}</h2>
+      <p>${escapeHtml(t('load_error_text'))}</p>
+      <button type="button">${escapeHtml(t('load_error_retry'))}</button>
+    </div>`;
+  box.querySelector('button').addEventListener('click', () => window.location.reload());
+  document.body.appendChild(box);
+  const splash = document.getElementById('splash');
+  if (splash) splash.classList.add('hidden');
+  const landing = document.getElementById('landing');
+  if (landing) landing.remove();
 }
 
 async function loadEntities() {
@@ -517,13 +562,27 @@ let cooccLinkRefs = [];   // pour highlight focus narrative
 // ============================================================
 // Un lieu est considéré comme "pays" quand son nom = son champ country
 // (insensible à la casse et aux accents légers comme États-Unis vs États-Unis d'Amérique)
+// Minuscules, sans accents, apostrophes unifiées : « Nigéria » = « Nigeria »,
+// « Côte d’Ivoire » = « Côte d'Ivoire »
 function normalizeForMatch(s) {
-  return (s || '').toLowerCase().trim();
+  return (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[’`´]/g, "'").toLowerCase().trim();
 }
+// Noms de pays écrits différemment dans les enquêtes et chez Nominatim
+const COUNTRY_NAME_EQUIV = {
+  'bielorussie': 'belarus',
+  'uzbekistan': 'ouzbekistan',
+  'vatican': 'cite du vatican',
+};
 function isCountry(place) {
-  if (!place || !place.country || place.country === '—') return false;
-  const name = normalizeForMatch(place.name);
+  if (!place) return false;
+  // Si le pipeline fournit le type de lieu, il fait foi
+  if (place.kind) return place.kind === 'country' || place.kind === 'region';
+  // Grandes zones sans pays (Asie, Moyen-Orient, Golfe) : traitées comme les pays
+  if (!place.country || place.country === '—') return true;
+  let name = normalizeForMatch(place.name);
   const country = normalizeForMatch(place.country);
+  name = COUNTRY_NAME_EQUIV[name] || name;
   if (name === country) return true;
   // Cas "États-Unis" name vs "États-Unis d'Amérique" country
   if (country.startsWith(name + ' ') || country.startsWith(name + '-')) return true;
@@ -563,6 +622,7 @@ function writeUrlState() {
   urlSyncPending = requestAnimationFrame(() => {
     urlSyncPending = null;
     const params = new URLSearchParams();
+    params.set('ui', CURRENT_LANG);
     if (state.selectedPlaceId) params.set('place', state.selectedPlaceId);
     if (state.filters.categories.size) params.set('cat', [...state.filters.categories].join(','));
     if (state.filters.languages.size) params.set('lang', [...state.filters.languages].join(','));
@@ -639,7 +699,10 @@ function animateCounter(targetNum, label, duration = 1100) {
   });
 }
 
+let splashStarted = false;
 async function runSplash() {
+  if (splashStarted) return;
+  splashStarted = true;
   await new Promise(r => setTimeout(r, 1200));
   await animateCounter(DATA.articles.length, t('splash_articles'));
   await new Promise(r => setTimeout(r, 250));
@@ -704,7 +767,8 @@ function getFilteredData(range) {
 function computeHotPlaces(filteredPlaces) {
   // Recalculé à chaque render selon les filtres actifs (langues, catégories, dates)
   // Un lieu est "hot" s'il est dans le top 5% des mentions sur la vue filtrée
-  const source = filteredPlaces || DATA.places;
+  // (les pays et grandes zones n'entrent dans le calcul que s'ils sont affichés)
+  const source = (filteredPlaces || DATA.places).filter(p => state.showCountries || !isCountry(p));
   const sorted = [...source].sort((a, b) => b.articles.length - a.articles.length);
   const cutoff = Math.max(1, Math.ceil(sorted.length * 0.05));
   state.hotPlaceIds = new Set(sorted.slice(0, cutoff).map(p => p.id));
@@ -943,7 +1007,7 @@ function renderLinks(filteredPlaces) {
         className, interactive: true }
     );
     polyline.bindTooltip(
-      `<strong>${escapeHtml(link.a.name)} ↔ ${escapeHtml(link.b.name)}</strong><div class="meta">${link.weight} enquête${link.weight>1?'s':''}</div>`,
+      `<strong>${escapeHtml(link.a.name)} ↔ ${escapeHtml(link.b.name)}</strong><div class="meta">${link.weight} ${link.weight > 1 ? t('tooltip_many') : t('tooltip_one')}</div>`,
       { sticky: true }
     );
     polyline.addTo(linkLayer);
@@ -1300,7 +1364,7 @@ function renderSidebar(place) {
   sidebar.innerHTML = `
     ${buildSidebarTabs()}
     <div class="sidebar-header">
-      <button class="close-btn" id="sidebar-close" aria-label="Fermer">✕</button>
+      <button class="close-btn" id="sidebar-close" aria-label="${t('aria_close')}">✕</button>
       <div class="crumb">${t('sidebar_crumb')}</div>
       <h2>${escapeHtml(place.name)}${isEmerging ? `<span class="emerging-tag">${t('sidebar_emerging')}</span>` : ''}</h2>
       <div class="country">${escapeHtml(place.country)}</div>
@@ -1354,7 +1418,7 @@ function clearSelection() {
   renderMarkers(places);
   renderLinks(places);
   document.querySelectorAll('.top-place-row').forEach(row => row.classList.remove('selected'));
-  if (state.sidebarTab === 'stats') renderStatsPanel(places, new Set(places.flatMap(p => p.articles)));
+  if (state.sidebarTab === 'stats') renderStatsPanel(places, getFilteredData().validArticleIds);
   else renderEmptySidebar();
   writeUrlState();
 }
@@ -1556,26 +1620,31 @@ function setupSearch() {
     wrap.appendChild(dropdown);
   }
 
+  // Recherche insensible à la casse et aux accents (« geneve » trouve Genève)
+  const fold = normalizeForMatch;
+  const has = (text, q) => fold(text).includes(q);
+
   function buildResults(query) {
-    const q = query.toLowerCase().trim();
+    const q = fold(query);
     if (q.length < 2) return { places: [], entities: [], articles: [] };
     const { places } = getFilteredData();
 
-    // Lieux : nom / pays match
+    // Lieux : nom / pays match (les noms qui commencent par la saisie d'abord)
     const placesMatched = places
-      .filter(p => p.name.toLowerCase().includes(q) || (p.country || '').toLowerCase().includes(q))
+      .filter(p => has(p.name, q) || has(p.country, q))
+      .sort((a, b) => (fold(b.name).startsWith(q) - fold(a.name).startsWith(q)) || (b.articles.length - a.articles.length))
       .slice(0, 5);
 
-    // Entités : nom / notes match (depuis ENTITIES global)
+    // Entités : nom (FR ou EN) / notes match (depuis ENTITIES global)
     const entitiesMatched = ENTITIES && ENTITIES.entities
       ? ENTITIES.entities
-          .filter(e => e.name.toLowerCase().includes(q) || (e.notes || '').toLowerCase().includes(q))
+          .filter(e => has(e.name, q) || has(e.name_en, q) || has(e.notes, q))
           .slice(0, 5)
       : [];
 
     // Articles : titre / excerpt match
     const articlesMatched = (DATA.articles || [])
-      .filter(a => (a.title || '').toLowerCase().includes(q) || (a.excerpt || '').toLowerCase().includes(q))
+      .filter(a => has(a.title, q) || has(a.excerpt, q))
       .slice(0, 4);
 
     return { places: placesMatched, entities: entitiesMatched, articles: articlesMatched };
@@ -1642,9 +1711,9 @@ function setupSearch() {
   });
   input.addEventListener('keydown', e => {
     if (e.key === 'Enter') {
-      const q = e.target.value.toLowerCase().trim();
-      const { places } = getFilteredData();
-      const match = places.find(p => p.name.toLowerCase().includes(q));
+      const q = fold(e.target.value);
+      if (q.length < 2) return;  // champ vide : ne sélectionne rien
+      const match = buildResults(q).places[0];
       if (match) {
         selectPlace(match.id);
         input.value = match.name;
@@ -1735,18 +1804,22 @@ function setupCollapsibles() {
 const TOUR_STEP_DURATION = 6500;
 
 function startTour() {
-  const top = [...DATA.places].sort((a, b) => b.articles.length - a.articles.length).slice(0, 6);
-  if (top.length < 2) return;
+  // On garde le filtre de langue (version FR / EN) mais on retire les autres filtres,
+  // puis on visite les lieux les plus cités parmi ceux affichés sur la carte.
+  state.filters.categories.clear();
+  state.filters.dateRange = null;
+  if (state.compareMode) toggleCompareMode();
+  const top = getFilteredData().places
+    .filter(p => state.showCountries || !isCountry(p))
+    .sort((a, b) => b.articles.length - a.articles.length)
+    .slice(0, 6);
+  if (top.length < 2) { render(); return; }
   state.tour.active = true;
   state.tour.places = top;
   state.tour.index = -1;
   document.getElementById('tour-btn').classList.add('active');
   document.getElementById('tour-indicator').classList.add('active');
   document.getElementById('tour-total').textContent = top.length;
-  state.filters.categories.clear();
-  state.filters.languages.clear();
-  state.filters.dateRange = null;
-  if (state.compareMode) toggleCompareMode();
   render();
   tourNext();
 }
@@ -1837,6 +1910,8 @@ function setupAboutModal() {
 // ============================================================
 function setupKeyboardShortcuts() {
   document.addEventListener('keydown', e => {
+    // Laisser passer les raccourcis du navigateur (Ctrl+C, Cmd+R, Ctrl+L…)
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
     // Ne pas intercepter si dans un input
     if (e.target.matches('input, textarea, select')) {
       // Sauf Escape qui est géré par l'input lui-même
@@ -2260,6 +2335,7 @@ function setupCompareBtn() {
     loadEntities(),
     loadSummaries(),
   ]);
+  if (!dataResult) { showLoadError(); return; }
   DATA = dataResult;
   ENTITIES = entitiesResult;
   SUMMARIES = summariesResult;

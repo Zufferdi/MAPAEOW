@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>INPACT · All Eyes On Wagner — Cartographie des enquêtes</title>
 <meta name="description" content="Cartographie interactive des enquêtes All Eyes On Wagner / INPACT sur l'influence russe en Afrique, en Europe et au-delà. 100+ enquêtes, 200+ lieux.">
 
@@ -45,7 +45,8 @@
   integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
   integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-<script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+<script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"
+  integrity="sha256-65UqrlgGoRAnKfKRuriH3eeDrOhZgZo1SCenduc+SGo=" crossorigin=""></script>
 
 <link rel="stylesheet" href="./css/map.css">
 </head>
@@ -174,7 +175,7 @@
   <div class="modal" role="dialog" aria-labelledby="shortcuts-title">
     <div class="modal-header">
       <h3 id="shortcuts-title" data-i18n="shortcuts_title">Raccourcis clavier</h3>
-      <button class="modal-close" id="shortcuts-close" aria-label="Fermer">✕</button>
+      <button class="modal-close" id="shortcuts-close" aria-label="Fermer" data-i18n-aria="aria_close">✕</button>
     </div>
     <div class="modal-body">
       <div class="shortcut-row"><div class="shortcut-keys"><kbd>/</kbd></div><div class="shortcut-desc" data-i18n="kbd_search">Recherche</div></div>
@@ -196,7 +197,7 @@
   <div class="modal modal-large" role="dialog" aria-labelledby="about-title">
     <div class="modal-header">
       <h3 id="about-title" data-i18n="about_title">À propos · Méthodologie</h3>
-      <button class="modal-close" id="about-close" aria-label="Fermer">✕</button>
+      <button class="modal-close" id="about-close" aria-label="Fermer" data-i18n-aria="aria_close">✕</button>
     </div>
     <div class="modal-body about-body">
       <!-- FR -->
@@ -329,8 +330,8 @@
         <button id="compare-btn" class="compare-btn" data-i18n="layer_compare">Compare</button>
         <button id="tour-btn" class="tour-btn" data-i18n="layer_tour">Tour</button>
       </div>
-      <button class="icon-btn" id="help-btn" aria-label="Raccourcis clavier" title="Raccourcis (touche ?)">?</button>
-      <button class="icon-btn" id="about-btn" aria-label="À propos" data-i18n-title="about_title" title="À propos · Méthodologie">i</button>
+      <button class="icon-btn" id="help-btn" aria-label="Raccourcis clavier" data-i18n-aria="shortcuts_title" title="Raccourcis (touche ?)" data-i18n-title="aria_shortcuts_hint">?</button>
+      <button class="icon-btn" id="about-btn" aria-label="À propos" data-i18n-aria="about_title" data-i18n-title="about_title" title="À propos · Méthodologie">i</button>
       <a href="./entities/" class="header-link-index" data-i18n-title="header_index_title" title="Index des personnes & organisations">
         <span data-i18n="header_index">Index</span>
         <span class="header-link-arrow">↗</span>
@@ -367,14 +368,14 @@
       <div class="top-places" id="top-places">
         <div class="top-places-header">
           <span class="top-places-title" data-i18n="top_places_title">Lieux les plus mentionnés</span>
-          <button class="top-places-toggle" id="top-places-toggle" aria-label="Réduire">−</button>
+          <button class="top-places-toggle" id="top-places-toggle" aria-label="Réduire" data-i18n-aria="aria_collapse">−</button>
         </div>
         <div class="top-places-list" id="top-places-list"></div>
       </div>
       <div class="legend" id="legend">
         <div class="legend-header" id="legend-header">
           <span class="legend-title" data-i18n="legend_title">Légende</span>
-          <button class="legend-toggle" id="legend-toggle" aria-label="Replier">−</button>
+          <button class="legend-toggle" id="legend-toggle" aria-label="Replier" data-i18n-aria="aria_collapse">−</button>
         </div>
         <div class="legend-body">
           <div class="legend-section">
@@ -418,31 +419,6 @@
   </div>
 </div>
 
-<!-- Données embarquées (fallback) -->
-<script id="inpact-data" type="application/json">
-/*DATA_START*/
-{
-  "_meta": {"generated": "2026-04-30", "source": "https://alleyesonwagner.org", "note": "Échantillon démo"},
-  "articles": [
-    {"id": "africa-flop-saison-2", "title": "AFRICA FLOP, SAISON 2", "url": "https://alleyesonwagner.org/2026/04/28/africa-flop-saison-2/", "date": "2026-04-28", "category": "AEOW", "lang": "fr", "excerpt": "Bilan d'un an de l'Africa Corps au Mali, des attaques coordonnées du 25 avril 2026 par le FLA et le JNIM contre Bamako, Kidal, Gao, Mopti, Sévaré et Kati."},
-    {"id": "africa-flop-2025", "title": "AFRICA FLOP", "url": "https://alleyesonwagner.org/2025/06/17/africa-flop/", "date": "2025-06-17", "category": "AEOW", "lang": "fr", "excerpt": "Premiers déploiements difficiles de l'Africa Corps avec 2500 hommes répartis sur une vingtaine de bases au Mali."},
-    {"id": "alabuga-fr", "title": "Alabuga", "url": "https://alleyesonwagner.org/", "date": "2026-04-19", "category": "Russia & Partners", "lang": "fr", "excerpt": "Démo."},
-    {"id": "russia-security-forum", "title": "Forum Sécurité Russie", "url": "https://alleyesonwagner.org/", "date": "2026-04-29", "category": "Hybrid Warfare", "lang": "fr", "excerpt": "Démo."},
-    {"id": "demo-2024", "title": "Hybrid Operations 2024", "url": "https://alleyesonwagner.org/", "date": "2024-12-20", "category": "Hybrid Warfare", "lang": "en", "excerpt": "Démo."},
-    {"id": "demo-arms", "title": "Strategic arms networks", "url": "https://alleyesonwagner.org/", "date": "2025-11-15", "category": "Strategic arms and Disruptive Tech", "lang": "fr", "excerpt": "Démo."}
-  ],
-  "places": [
-    {"id": "kidal", "name": "Kidal", "country": "Mali", "lat": 18.4411, "lng": 1.4078, "articles": ["africa-flop-saison-2", "africa-flop-2025", "demo-2024"]},
-    {"id": "bamako", "name": "Bamako", "country": "Mali", "lat": 12.6392, "lng": -8.0029, "articles": ["africa-flop-saison-2", "africa-flop-2025", "demo-2024"]},
-    {"id": "gao", "name": "Gao", "country": "Mali", "lat": 16.2667, "lng": -0.05, "articles": ["africa-flop-saison-2", "africa-flop-2025"]},
-    {"id": "moscow", "name": "Moscou", "country": "Russie", "lat": 55.7558, "lng": 37.6173, "articles": ["russia-security-forum", "alabuga-fr", "demo-arms"]},
-    {"id": "alabuga", "name": "Alabuga", "country": "Russie", "lat": 55.7402, "lng": 52.0584, "articles": ["alabuga-fr", "demo-arms"]},
-    {"id": "niger", "name": "Niger", "country": "Niger", "lat": 17.6078, "lng": 8.0817, "articles": ["africa-flop-saison-2", "africa-flop-2025", "demo-2024"]},
-    {"id": "burkina-faso", "name": "Burkina Faso", "country": "Burkina Faso", "lat": 12.2383, "lng": -1.5616, "articles": ["africa-flop-saison-2", "africa-flop-2025", "demo-2024"]}
-  ]
-}
-/*DATA_END*/
-</script>
 
 <script src="./js/map.js"></script>
 

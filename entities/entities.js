@@ -257,6 +257,7 @@ function initFilters() {
   });
   // Slash pour focus search
   document.addEventListener('keydown', e => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;  // raccourcis du navigateur
     if (e.key === '/' && document.activeElement !== searchInput) {
       e.preventDefault();
       searchInput.focus();
@@ -431,7 +432,7 @@ function renderDetail() {
         // Récupère le résumé dans la langue active, fallback sur l'autre
         const text = sum[LANG] || sum.fr || sum.en;
         if (!text) return '';
-        const label = LANG === 'en' ? 'AI-generated summary (check the investigations)' : 'Synthèse générée par IA (à vérifier dans les enquêtes)';
+        const label = LANG === 'en' ? 'AI-generated summary' : 'Synthèse générée par IA';
         return `
         <div class="detail-section">
           <div class="detail-section-title">${label}</div>

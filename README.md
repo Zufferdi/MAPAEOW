@@ -21,11 +21,13 @@ Voir [`USAGE.md`](./USAGE.md) pour le mode d'emploi.
 
 ```
 MAPAEOW/
-├── index.html              # Application complète (HTML+CSS+JS, 4000+ lignes, autonome)
+├── index.html              # Carte : structure HTML
+├── css/map.css             # Carte : styles
+├── js/map.js               # Carte : application (filtres, timeline, sidebar…)
 ├── data.json               # Données générées par le pipeline
 ├── pipeline.py             # Scraper WP + NER + géocodage + extraction PDF
 ├── place_aliases.json      # Curation manuelle (aliases, blacklist, overrides)
-├── entities/index.html     # Index des personnes et organisations
+├── entities/               # Index des personnes et organisations (index.html, entities.css, entities.js)
 ├── entities.json           # Entités extraites (NER) + co-mentions
 ├── entities_curation.json  # Curation manuelle des entités (alias, notes, blacklist)
 ├── entity_summaries.json   # Résumés contextuels d'entités (Claude API)
@@ -48,7 +50,8 @@ MAPAEOW/
     └── reports.json        # Cache des PDFs Google Drive extraits
 ```
 
-`index.html` est volontairement **autonome** (pas de bundler, pas de framework).
+La carte reste volontairement **sans outil de build** (pas de bundler, pas de framework) :
+HTML, CSS et JS sont de simples fichiers statiques servis tels quels par GitHub Pages.
 Toutes les libs viennent de CDN (Leaflet + leaflet.heat + Google Fonts).
 
 ### Pipeline de données

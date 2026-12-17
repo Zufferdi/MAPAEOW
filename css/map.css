@@ -2030,3 +2030,42 @@ main {
   .landing-tutorial { padding: 16px 0; margin-bottom: 28px; }
   .landing-tutorial-list li { font-size: 13px; gap: 10px; }
 }
+
+/* Message affiché si data.json ne peut pas être chargé */
+.load-error {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: var(--bg);
+  z-index: 10000;
+}
+.load-error-card {
+  max-width: 460px;
+  text-align: center;
+}
+.load-error-card h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+.load-error-card p {
+  color: var(--text-dim);
+  line-height: 1.6;
+  margin: 0 0 24px;
+}
+.load-error-card button {
+  font-family: var(--mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  background: transparent;
+  border: 1px solid var(--accent);
+  padding: 10px 20px;
+  cursor: pointer;
+}
+.load-error-card button:hover { background: var(--accent-soft); }
