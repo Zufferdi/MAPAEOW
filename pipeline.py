@@ -23,6 +23,7 @@ import argparse
 import html as html_module
 import io
 import json
+import os
 import re
 import sys
 import time
@@ -44,6 +45,12 @@ WP_API_BASE = "https://alleyesonwagner.org/wp-json/wp/v2"
 USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 NOMINATIM_DELAY = 1.1
+# La politique d'usage de Nominatim exige un User-Agent qui identifie l'application
+# (pas un navigateur générique). Distinct de USER_AGENT, utilisé pour le site WordPress.
+NOMINATIM_USER_AGENT = "MAPAEOW/1.0 (+https://github.com/Zufferdi/MAPAEOW)"
+NOMINATIM_MAX_FAILURES = 5   # échecs consécutifs avant de considérer Nominatim indisponible
+# Garde-fou : on ne publie pas si la carte ou l'index perd brutalement de sa substance.
+MAX_DROP_RATIO = 0.30        # baisse maximale tolérée d'un run à l'autre (30 %)
 HTTP_TIMEOUT = 30
 # Rythme d'appel au site WordPress : l'hébergeur accepte moins de 2 requêtes/s.
 # On reste à 1 requête/s maximum, avec une marge de sécurité.
@@ -636,25 +643,49 @@ def save_geocode_cache(cache: dict) -> None:
     GEOCODE_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2), "utf-8")
 
 
-def geocode(name: str, cache: dict) -> dict | None:
-    """Retourne {lat, lng, country, type, class, display} ou None."""
+_nominatim_failures = 0
+
+
+def geocode(name: str, cache: dict, fallback: dict | None = None) -> dict | None:
+    """Retourne {lat, lng, country, type, class, display} ou None.
+
+    Seule une réponse valide de Nominatim est mise en cache (y compris « aucun
+    résultat »). Un refus ou une erreur (429, 403, page HTML, réseau…) n'est JAMAIS
+    enregistré : on renvoie alors l'ancienne valeur connue (`fallback`), pour ne pas
+    effacer de bonnes coordonnées. Après plusieurs échecs consécutifs, on cesse
+    d'interroger Nominatim pour ce run.
+    """
+    global _nominatim_failures
     key = name.lower()
     if key in cache:
         return cache[key]
+    old = (fallback or {}).get(key)
+    if _nominatim_failures >= NOMINATIM_MAX_FAILURES:
+        if old is not None:
+            cache[key] = old
+        return old
     try:
         r = requests.get(
             NOMINATIM_URL,
             params={"q": name, "format": "json", "limit": 1, "addressdetails": 1, "accept-language": "fr,en"},
-            headers={"User-Agent": USER_AGENT},
+            headers={"User-Agent": NOMINATIM_USER_AGENT},
             timeout=HTTP_TIMEOUT,
         )
         time.sleep(NOMINATIM_DELAY)
         r.raise_for_status()
+        if "json" not in r.headers.get("content-type", "").lower():
+            raise ValueError(f"réponse non-JSON ({r.headers.get('content-type', '?')})")
         data = r.json()
+        _nominatim_failures = 0
     except Exception as e:
-        print(f"  ⚠  géocodage {name!r} : {e}")
-        cache[key] = None
-        return None
+        _nominatim_failures += 1
+        print(f"  ⚠  géocodage {name!r} : {e} — ancienne valeur conservée")
+        if _nominatim_failures == NOMINATIM_MAX_FAILURES:
+            print(f"::warning title=Nominatim indisponible::{NOMINATIM_MAX_FAILURES} échecs consécutifs, "
+                  f"le run continue avec le cache de géocodage existant.")
+        if old is not None:
+            cache[key] = old
+        return old
     if not data:
         cache[key] = None
         return None
@@ -904,6 +935,31 @@ def write_entities_outputs(entities: dict, articles_count: int) -> None:
 
 
 # ----------------------------------------------------------------------
+# Garde-fou de publication
+# ----------------------------------------------------------------------
+def guard_against_drop(path: Path, field_name: str, new_count: int, label: str) -> None:
+    """Arrête le run (sans rien écrire) si le nombre d'éléments chute brutalement.
+
+    Protège la carte publiée contre un service externe en panne ou un blocage
+    (ex. : Nominatim refusant GitHub, qui avait fait passer la carte de 193 à 27 lieux).
+    Pour publier quand même une baisse voulue : variable d'environnement ALLOW_DROP=1.
+    """
+    if os.environ.get("ALLOW_DROP") == "1" or not path.exists():
+        return
+    try:
+        old_count = len(json.loads(path.read_text("utf-8")).get(field_name, []))
+    except Exception:
+        return
+    if old_count and new_count < old_count * (1 - MAX_DROP_RATIO):
+        msg = (f"{path} : {new_count} {label} contre {old_count} au run précédent "
+               f"(baisse de plus de {int(MAX_DROP_RATIO * 100)} %). Rien n'est publié. "
+               f"Vérifiez les avertissements ci-dessus (Nominatim, WordPress, Drive). "
+               f"Si la baisse est voulue, relancez avec ALLOW_DROP=1.")
+        print(f"::error title=Baisse anormale, publication annulée::{msg}")
+        raise SystemExit(1)
+
+
+# ----------------------------------------------------------------------
 # Pipeline principal
 # ----------------------------------------------------------------------
 def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
@@ -1046,7 +1102,10 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
         dropped_freq = 0
 
     # Étape 3 : géocodage + filtre type Nominatim
-    geocode_cache = {} if regeocode else load_geocode_cache()
+    # Avec --regeocode, on ré-interroge Nominatim mais l'ancien cache sert de secours
+    # si un lieu ne peut pas être géocodé (refus, erreur réseau…).
+    previous_geocode = load_geocode_cache()
+    geocode_cache = {} if regeocode else dict(previous_geocode)
     geocoded: list[Place] = []
     rejected_by_type: list[tuple[str, str, str]] = []  # (name, class, type)
     print(f"\n[geo] géocodage Nominatim (≈1 req/s, {len(place_to_articles)} lieux)…")
@@ -1060,7 +1119,7 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
                     articles=sorted(set(art_ids)),
                 ))
                 continue
-            res = geocode(name, geocode_cache)
+            res = geocode(name, geocode_cache, fallback=previous_geocode)
             if not res:
                 continue
             # Filtre type Nominatim : on ne garde que villes / régions / pays
@@ -1075,7 +1134,10 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
                 articles=sorted(set(art_ids)),
             ))
     finally:
-        save_geocode_cache(geocode_cache)
+        save_geocode_cache(
+            # Nominatim indisponible : on garde tout l'ancien cache, complété du nouveau
+            {**previous_geocode, **geocode_cache} if _nominatim_failures >= NOMINATIM_MAX_FAILURES
+            else geocode_cache)
 
     print(f"\n[geo] {len(geocoded)} lieux géocodés et retenus")
     if rejected_by_type:
@@ -1112,6 +1174,7 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
         "articles": [a.to_public() for a in articles],
         "places": [asdict(p) for p in sorted(geocoded, key=lambda x: -len(x.articles))],
     }
+    guard_against_drop(OUTPUT_FILE, "places", len(geocoded), "lieux")
     OUTPUT_FILE.write_text(json.dumps(out, ensure_ascii=False, indent=2), "utf-8")
     print(f"\n✓ {OUTPUT_FILE} écrit ({len(geocoded)} lieux, {len(articles)} enquêtes, "
           f"dont {n_enriched} enrichi(s) par PDF)")
@@ -1202,6 +1265,7 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
         },
         "entities": sorted(filtered_entities.values(), key=lambda e: -e["count"]),
     }
+    guard_against_drop(ENTITIES_FILE, "entities", len(filtered_entities), "entités")
     ENTITIES_FILE.write_text(json.dumps(entities_out, ensure_ascii=False, indent=2), "utf-8")
     print(f"✓ {ENTITIES_FILE} écrit ({len(filtered_entities)} entités)")
 

@@ -4,11 +4,15 @@ on:
   workflow_dispatch:
     inputs:
       regeocode:
-        description: "Ré-géocoder tout (vide le cache Nominatim)"
+        description: "Ré-géocoder tout auprès de Nominatim (rarement utile ; l'ancien cache sert de secours)"
         type: boolean
         default: false
       refresh:
         description: "Re-télécharger les articles (vide le cache WP)"
+        type: boolean
+        default: false
+      allow_drop:
+        description: "Publier même si la carte ou l'index perd plus de 30 % (baisse voulue uniquement)"
         type: boolean
         default: false
       min_mentions:
@@ -86,6 +90,9 @@ jobs:
           python -m spacy download xx_ent_wiki_sm
 
       - name: Run pipeline
+        env:
+          # Garde-fou : le pipeline refuse de publier une baisse > 30 % sauf si coché
+          ALLOW_DROP: ${{ github.event.inputs.allow_drop == 'true' && '1' || '0' }}
         run: |
           set -x
           ARGS="--min-mentions ${{ github.event.inputs.min_mentions || '2' }}"
