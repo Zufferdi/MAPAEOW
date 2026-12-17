@@ -137,6 +137,14 @@ Chaque entrée est indexée par le nom normalisé (minuscules, sans ponctuation)
   garder l'ancien nom en alias, sinon une fiche en double réapparaît.
 - **`keep: false`** + **`_motif`** : entité exclue de l'index, avec la raison.
 - **`_blacklist`** : liste compacte de bruit d'extraction (fragments, lieux, objets).
+- **`homonyms`** : quand un même nom désigne deux personnes, on indique les articles
+  où il désigne l'autre personne, qui a sa propre entrée :
+  ```json
+  "mohamed abdulsalam": {
+    "homonyms": {"mohamed abdulsalam ash-shukri": ["anatomy-of-deception-engineering-covert-influence-operations"]}
+  }
+  ```
+  Les identifiants d'articles sont les « slugs » visibles dans leur URL.
 
 Règles de l'index : seules les personnes et organisations jouant un rôle dans les
 réseaux documentés y figurent. Sont exclus les journalistes et chercheurs cités comme

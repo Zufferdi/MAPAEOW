@@ -315,6 +315,33 @@ def clean_html(html: str) -> str:
 # ----------------------------------------------------------------------
 # Google Drive — extraction des PDFs liés dans les articles
 # ----------------------------------------------------------------------
+# Méthode d'extraction du texte des PDF. pdfplumber respecte bien mieux les espaces
+# que pypdf (5 fois moins de mots collés sur les rapports AEOW, comparaison de déc. 2026)
+# et est sous licence MIT. Les entrées du cache extraites avec une autre méthode sont
+# ré-extraites automatiquement une fois.
+PDF_EXTRACTOR = "pdfplumber"
+
+
+def extract_pdf_text(buf: io.BytesIO) -> str:
+    """Texte d'un PDF : pdfplumber, avec repli sur pypdf si besoin."""
+    try:
+        import pdfplumber
+        with pdfplumber.open(buf) as pdf:
+            pages = []
+            for page in pdf.pages:
+                try:
+                    pages.append(page.extract_text(x_tolerance=1.5) or "")
+                except Exception:
+                    pages.append("")
+        text = "\n".join(pages)
+    except Exception as e:
+        print(f"  ⚠  pdfplumber indisponible ou en échec ({e}), repli sur pypdf")
+        from pypdf import PdfReader
+        buf.seek(0)
+        text = "\n".join((p.extract_text() or "") for p in PdfReader(buf).pages)
+    return re.sub(r"\s+", " ", text).strip()
+
+
 def load_reports_cache() -> dict:
     """Cache des textes déjà extraits, keyé par ID Drive."""
     if REPORTS_CACHE.exists():
@@ -330,12 +357,6 @@ def save_reports_cache(cache: dict) -> None:
 def fetch_drive_pdf_text(file_id: str) -> str:
     """Télécharge un PDF public depuis Google Drive et en extrait le texte.
     Retourne '' en cas d'échec (PDF privé, fichier non-PDF, etc.)."""
-    try:
-        from pypdf import PdfReader
-    except ImportError:
-        print("⚠  pypdf non installé : pip install pypdf")
-        return ""
-
     base_url = f"https://drive.google.com/uc?export=download&id={file_id}"
     sess = requests.Session()
     try:
@@ -390,16 +411,7 @@ def fetch_drive_pdf_text(file_id: str) -> str:
 
     # Extraire le texte
     try:
-        reader = PdfReader(buf)
-        pages = []
-        for p in reader.pages:
-            try:
-                pages.append(p.extract_text() or "")
-            except Exception:
-                pages.append("")
-        text = "\n".join(pages)
-        text = re.sub(r"\s+", " ", text).strip()
-        return text
+        return extract_pdf_text(buf)
     except Exception as e:
         print(f"  ⚠  parsing PDF {file_id!r} échec : {e}")
         return ""
@@ -441,7 +453,8 @@ def enrich_articles_with_drive_reports(articles: list, raw_posts: list[dict],
 
         added = []
         for fid in drive_ids:
-            if fid in reports_cache and not refresh:
+            cached_ok = fid in reports_cache and reports_cache[fid].get("extractor") == PDF_EXTRACTOR
+            if cached_ok and not refresh:
                 # Déjà extrait
                 cached = reports_cache[fid]
                 if cached.get("text") and clean_report_text(cached["text"]):
@@ -449,8 +462,15 @@ def enrich_articles_with_drive_reports(articles: list, raw_posts: list[dict],
             else:
                 print(f"[drive] téléchargement PDF {fid} (article : {art.id})")
                 text = fetch_drive_pdf_text(fid)
+                old = reports_cache.get(fid, {})
+                if not text and old.get("text"):
+                    # Téléchargement raté : on garde l'ancien texte (re-tenté au prochain run)
+                    print(f"  ↳ échec, ancien texte conservé pour {fid}")
+                    added.append(clean_report_text(old["text"]))
+                    continue
                 reports_cache[fid] = {
                     "text": text,
+                    "extractor": PDF_EXTRACTOR,
                     "extracted_at": time.strftime("%Y-%m-%d"),
                     "article_slug": art.id,
                     "char_count": len(text),
@@ -933,6 +953,14 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
     ner = NERModels()
     aliases, blacklist, overrides = load_aliases_and_blacklist()
     entity_curation = load_entities_curation()
+    # Homonymes : "homonyms": {"clé cible": [slugs d'articles]} dans l'entrée d'une entité.
+    # Dans ces articles, le nom désigne la personne de la clé cible, pas celle de l'entrée.
+    homonym_map: dict[tuple[str, str], str] = {}
+    for key, info in entity_curation.items():
+        if isinstance(info, dict):
+            for target, slugs in (info.get("homonyms") or {}).items():
+                for slug in slugs:
+                    homonym_map[(key, slug)] = target
     # Liste noire compacte (bruit d'extraction, lieux, objets) : "_blacklist": [clés]
     entity_blacklist = {normalize_entity_key(x) for x in entity_curation.get("_blacklist", [])}
     # Reverse alias map pour entités
@@ -964,6 +992,7 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
             if not norm or norm in DEFAULT_ENTITY_BLACKLIST or norm in entity_blacklist:
                 continue
             canonical_key = entity_alias_to_key.get(norm, norm)
+            canonical_key = homonym_map.get((canonical_key, art.id), canonical_key)
             curated = entity_curation.get(canonical_key, {})
             if isinstance(curated, dict) and curated.get("keep") is False:
                 continue

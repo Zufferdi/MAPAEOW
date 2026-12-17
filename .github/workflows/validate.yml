@@ -40,7 +40,7 @@ jobs:
           python - <<'PY'
           import json, sys
           errs = []
-          for name, allowed in [("entities_curation.json", {"keep", "aliases", "canonical_name", "name_en", "type", "notes", "_motif"}),
+          for name, allowed in [("entities_curation.json", {"keep", "aliases", "canonical_name", "name_en", "type", "notes", "_motif", "homonyms"}),
                                 ("sanctions_curation.json", {"confirm", "reject", "note"})]:
               data = json.load(open(name, encoding="utf-8"))
               for key, val in data.items():
@@ -52,6 +52,9 @@ jobs:
                   extra = set(val) - allowed
                   if extra:
                       errs.append(f"{name} › {key!r} : champ(s) inconnu(s) {sorted(extra)} (faute de frappe ?)")
+                  for target in (val.get("homonyms") or {}):
+                      if not isinstance(data.get(target), dict):
+                          errs.append(f"{name} › {key!r} : homonyme {target!r} sans entrée propre (nom, note)")
                   if val.get("type") not in (None, "PERSON", "ORG"):
                       errs.append(f"{name} › {key!r} : type doit être PERSON ou ORG")
           print("\n".join(errs) or "Curation cohérente.")
