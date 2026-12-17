@@ -3,7 +3,7 @@
     "generated": "2026-12-17",
     "source": "https://alleyesonwagner.org/wp-json/wp/v2",
     "articles_count": 103,
-    "places_count": 27,
+    "places_count": 193,
     "languages": {
       "fr": 52,
       "en": 49,
@@ -16,7 +16,7 @@
     },
     "filter_stats": {
       "dropped_by_frequency": 1051,
-      "dropped_by_type": 0
+      "dropped_by_type": 17
     },
     "reports": {
       "articles_with_drive_pdfs": 17,
@@ -954,6 +954,174 @@
   ],
   "places": [
     {
+      "id": "russie",
+      "name": "Russie",
+      "country": "Russie",
+      "lat": 64.6863136,
+      "lng": 97.7453061,
+      "articles": [
+        "%d0%b0%d1%84%d1%80%d0%b8%d0%ba%d0%b0%d0%bd%d1%81%d0%ba%d0%b0%d1%8f-%d0%bf%d0%be%d0%bb%d0%b8%d1%82%d0%be%d0%bb%d0%be%d0%b3%d0%b8%d1%8f-%d1%82%d0%b8%d1%85%d0%be%d0%b5-%d0%bd%d0%b0%d1%81%d1%82%d1%83",
+        "%d0%ba%d0%be%d0%bf%d0%b0%d0%b9-%d0%ba%d0%be%d0%bf%d0%b0%d0%b9-%d0%b4%d0%b5%d1%82%d0%ba%d0%b0-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b5-%d0%b7%d0%be%d0%bb%d0%be%d1%82%d1%8b%d0%b5-%d1%81%d0%ba%d0%b0",
+        "3-ans-au-dela-de-lukraine",
+        "3-years-beyond-ukraine",
+        "a-madagascar-la-russie-relance-son-operation-seduction-armes-drones-culture-et-offres-financieres-orchestrees-par-ses-emissaires",
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "africa-flop",
+        "africa-flop-saison-2",
+        "africa-politology-loffensive-feutree-de-moscou",
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "al-khadim-airbase-an-essential-russian-outpost-in-libya",
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "allez-creuse-bebe-contes-russes-de-lor-en-afrique-centrale",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "architecture-du-silence-comment-la-russie-censure-son-internet",
+        "beyond-the-sahelian-illusion",
+        "burkina-faso-under-influence",
+        "campagne-de-recrutement-en-ukraine-et-sur-la-zone-afrique-moyen-orient",
+        "car-prigozhins-blood-diamonds",
+        "come-follow-the-redwood-trees-tracking-wagners-forestry-business-in-car",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "denis-pavlov-lhomme-de-bangui",
+        "denis-pavlov-the-man-in-bangui",
+        "dig-dig-baby-russian-gold-tales-in-central-africa",
+        "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
+        "disarray-in-azawad",
+        "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
+        "faces-of-the-gpci-network",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "global-kombat",
+        "gru-inc-chasse-les-actifs-petroliers-de-prigojine-en-syrie",
+        "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
+        "hit-and-sunk",
+        "in-niamey-the-nighttime-attack-that-reveals-russian-involvement",
+        "influence-as-a-service-lillustration-de-la-dame-de-sochi",
+        "la-base-aerienne-dal-khadim-un-avant-poste-russe-incontournable-en-libye",
+        "la-chasse-continue",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "le-burkina-faso-sous-influence",
+        "le-business-du-desespoir",
+        "le-double-jeu-de-moscou-au-yemen",
+        "le-forum-international-sur-la-securite-de-la-russie-le-temps-de-la-confrontation",
+        "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
+        "les-visages-du-reseau-gpci",
+        "libya-wagner-groups-logistics-platform",
+        "libye-plateforme-logistique-du-groupe-wagner",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "moscow-double-dealing-in-yemen",
+        "objectif-mediterranee-pour-african-corps",
+        "one-year-of-wagner-in-mali",
+        "opa-russe-sur-le-burkina",
+        "ordre-de-debandade-en-azawad",
+        "pioneer-asipovichy-base-commander-for-wagner-in-belarus",
+        "pioneer-commandant-de-la-base-dasipovichy-pour-wagner-en-bielorussie",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan",
+        "projet-putin-2024",
+        "putin-2024-project",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "recruitment-campaigns-in-ukraine-and-africa-middle-east",
+        "recruitment-of-africans-in-ukraine-governments-act-in-the-face-of-growing-evidence",
+        "reorganisation-du-groupe-wagner-a-lere-post-prigojine",
+        "russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine",
+        "russias-international-security-forum-time-for-confrontation",
+        "russias-renewed-charm-for-madagascar-weapons-drones-culture-and-financial-propositions-delivered-by-top-henchmen",
+        "russie-afrique-un-forum-en-demi-teinte-a-lombre-de-la-guerre-en-ukraine",
+        "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran",
+        "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert",
+        "spaghetti-de-lampedusa",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "the-business-of-despair",
+        "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
+        "the-legacy-of-influence-the-south-african-chapter",
+        "the-madmax-uranium-express-le-convoi-de-tous-les-dangers",
+        "the-madmax-uranium-express-the-convoy-of-all-dangers",
+        "touche-coule",
+        "un-an-de-wagner-au-mali",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
+        "wagner-group-reorganisation-in-the-post-prigozhin-era",
+        "wagner-legion-istra-le-retour-des-veterans-en-concert",
+        "wagner-legion-istra-the-return-of-veterans-in-concert",
+        "wagner-like-nobodys-business",
+        "wagner-peau-de-chagrin",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "ukraine",
+      "name": "Ukraine",
+      "country": "Ukraine",
+      "lat": 49.4871968,
+      "lng": 31.2718321,
+      "articles": [
+        "3-ans-au-dela-de-lukraine",
+        "3-years-beyond-ukraine",
+        "a-madagascar-la-russie-relance-son-operation-seduction-armes-drones-culture-et-offres-financieres-orchestrees-par-ses-emissaires",
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "architecture-du-silence-comment-la-russie-censure-son-internet",
+        "burkina-faso-under-influence",
+        "campagne-de-recrutement-en-ukraine-et-sur-la-zone-afrique-moyen-orient",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "disarray-in-azawad",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "global-kombat",
+        "gru-inc-chasse-les-actifs-petroliers-de-prigojine-en-syrie",
+        "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
+        "influence-as-a-service-lillustration-de-la-dame-de-sochi",
+        "la-chasse-continue",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "le-burkina-faso-sous-influence",
+        "le-business-du-desespoir",
+        "le-double-jeu-de-moscou-au-yemen",
+        "le-forum-international-sur-la-securite-de-la-russie-le-temps-de-la-confrontation",
+        "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
+        "libya-wagner-groups-logistics-platform",
+        "libye-plateforme-logistique-du-groupe-wagner",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "moscow-double-dealing-in-yemen",
+        "objectif-mediterranee-pour-african-corps",
+        "one-year-of-wagner-in-mali",
+        "opa-russe-sur-le-burkina",
+        "ordre-de-debandade-en-azawad",
+        "pioneer-asipovichy-base-commander-for-wagner-in-belarus",
+        "pioneer-commandant-de-la-base-dasipovichy-pour-wagner-en-bielorussie",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan",
+        "projet-putin-2024",
+        "putin-2024-project",
+        "recruitment-campaigns-in-ukraine-and-africa-middle-east",
+        "recruitment-of-africans-in-ukraine-governments-act-in-the-face-of-growing-evidence",
+        "russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine",
+        "russias-international-security-forum-time-for-confrontation",
+        "russias-renewed-charm-for-madagascar-weapons-drones-culture-and-financial-propositions-delivered-by-top-henchmen",
+        "russie-afrique-un-forum-en-demi-teinte-a-lombre-de-la-guerre-en-ukraine",
+        "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran",
+        "spaghetti-de-lampedusa",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "the-business-of-despair",
+        "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
+        "un-an-de-wagner-au-mali",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
+        "wagner-legion-istra-le-retour-des-veterans-en-concert",
+        "wagner-legion-istra-the-return-of-veterans-in-concert",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
       "id": "moscou",
       "name": "Moscou",
       "country": "Russie",
@@ -1012,6 +1180,299 @@
         "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
         "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
         "wagner-group-reorganisation-in-the-post-prigozhin-era"
+      ]
+    },
+    {
+      "id": "republique-centrafricaine",
+      "name": "République centrafricaine",
+      "country": "République centrafricaine",
+      "lat": 7.0323598,
+      "lng": 19.9981227,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "africa-politology-loffensive-feutree-de-moscou",
+        "al-khadim-airbase-an-essential-russian-outpost-in-libya",
+        "allez-creuse-bebe-contes-russes-de-lor-en-afrique-centrale",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "beyond-the-sahelian-illusion",
+        "burkina-faso-under-influence",
+        "car-prigozhins-blood-diamonds",
+        "come-follow-the-redwood-trees-tracking-wagners-forestry-business-in-car",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "denis-pavlov-lhomme-de-bangui",
+        "denis-pavlov-the-man-in-bangui",
+        "dig-dig-baby-russian-gold-tales-in-central-africa",
+        "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
+        "disarray-in-azawad",
+        "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
+        "faces-of-the-gpci-network",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "global-kombat",
+        "gru-inc-chasse-les-actifs-petroliers-de-prigojine-en-syrie",
+        "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
+        "la-base-aerienne-dal-khadim-un-avant-poste-russe-incontournable-en-libye",
+        "la-chasse-continue",
+        "le-burkina-faso-sous-influence",
+        "le-forum-international-sur-la-securite-de-la-russie-le-temps-de-la-confrontation",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
+        "les-visages-du-reseau-gpci",
+        "libya-wagner-groups-logistics-platform",
+        "libye-plateforme-logistique-du-groupe-wagner",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "one-year-of-wagner-in-mali",
+        "ordre-de-debandade-en-azawad",
+        "pioneer-asipovichy-base-commander-for-wagner-in-belarus",
+        "pioneer-commandant-de-la-base-dasipovichy-pour-wagner-en-bielorussie",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "russie-afrique-un-forum-en-demi-teinte-a-lombre-de-la-guerre-en-ukraine",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "un-an-de-wagner-au-mali",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
+        "wagner-like-nobodys-business",
+        "wagner-peau-de-chagrin",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "mali",
+      "name": "Mali",
+      "country": "Mali",
+      "lat": 16.3700359,
+      "lng": -2.2900239,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "africa-corps-au-mali",
+        "africa-flop",
+        "africa-flop-saison-2",
+        "africa-politology-loffensive-feutree-de-moscou",
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "beyond-the-sahelian-illusion",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "disarray-in-azawad",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "global-kombat",
+        "gold-thirst",
+        "goni-habe-civilian-massacre-and-influence-operation",
+        "goni-habe-entre-massacre-civil-et-operation-dinfluence",
+        "gru-inc-chasse-les-actifs-petroliers-de-prigojine-en-syrie",
+        "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
+        "human-rights-abuses-status-report-feb-2022",
+        "la-chasse-continue",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "lazawad-caillou-dans-la-botte-russe",
+        "le-business-du-desespoir",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
+        "libye-plateforme-logistique-du-groupe-wagner",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "one-year-of-wagner-in-mali",
+        "ordre-de-debandade-en-azawad",
+        "point-a-date-fevrier-2022-abus-de-droits-humains",
+        "russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine",
+        "russie-afrique-un-forum-en-demi-teinte-a-lombre-de-la-guerre-en-ukraine",
+        "the-business-of-despair",
+        "the-serma-yirma-killings-why-documenting-is-important",
+        "un-an-de-wagner-au-mali",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
+        "wagner-legion-istra-le-retour-des-veterans-en-concert",
+        "wagner-legion-istra-the-return-of-veterans-in-concert",
+        "wagner-like-nobodys-business",
+        "wagner-peau-de-chagrin"
+      ]
+    },
+    {
+      "id": "syrie",
+      "name": "Syrie",
+      "country": "Syrie",
+      "lat": 34.6401861,
+      "lng": 39.0494106,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "africa-flop",
+        "car-prigozhins-blood-diamonds",
+        "disarray-in-azawad",
+        "following-the-syrian-money-and-circling-back-to-torture",
+        "global-kombat",
+        "gold-thirst",
+        "gru-inc-chasse-les-actifs-petroliers-de-prigojine-en-syrie",
+        "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
+        "human-rights-abuses-status-report-feb-2022",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
+        "libya-wagner-groups-logistics-platform",
+        "libye-plateforme-logistique-du-groupe-wagner",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "objectif-mediterranee-pour-african-corps",
+        "one-year-of-wagner-in-mali",
+        "ordre-de-debandade-en-azawad",
+        "pioneer-asipovichy-base-commander-for-wagner-in-belarus",
+        "pioneer-commandant-de-la-base-dasipovichy-pour-wagner-en-bielorussie",
+        "point-a-date-fevrier-2022-abus-de-droits-humains",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "spaghetti-de-lampedusa",
+        "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
+        "un-an-de-wagner-au-mali",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
+        "wagner-like-nobodys-business",
+        "wagner-peau-de-chagrin",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "soudan",
+      "name": "Soudan",
+      "country": "Soudan",
+      "lat": 14.5844444,
+      "lng": 29.4917691,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "al-khadim-airbase-an-essential-russian-outpost-in-libya",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "car-prigozhins-blood-diamonds",
+        "come-follow-the-redwood-trees-tracking-wagners-forestry-business-in-car",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "denis-pavlov-lhomme-de-bangui",
+        "denis-pavlov-the-man-in-bangui",
+        "disarray-in-azawad",
+        "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "global-kombat",
+        "la-base-aerienne-dal-khadim-un-avant-poste-russe-incontournable-en-libye",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "libya-wagner-groups-logistics-platform",
+        "libye-plateforme-logistique-du-groupe-wagner",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "objectif-mediterranee-pour-african-corps",
+        "ordre-de-debandade-en-azawad",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine",
+        "russie-afrique-un-forum-en-demi-teinte-a-lombre-de-la-guerre-en-ukraine",
+        "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
+        "wagner-like-nobodys-business",
+        "wagner-peau-de-chagrin",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "etats-unis",
+      "name": "États-Unis",
+      "country": "États-Unis d'Amérique",
+      "lat": 39.7837304,
+      "lng": -100.445882,
+      "articles": [
+        "a-madagascar-la-russie-relance-son-operation-seduction-armes-drones-culture-et-offres-financieres-orchestrees-par-ses-emissaires",
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "architecture-du-silence-comment-la-russie-censure-son-internet",
+        "beyond-the-sahelian-illusion",
+        "car-prigozhins-blood-diamonds",
+        "china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "global-kombat",
+        "hit-and-sunk",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "le-burkina-faso-sous-influence",
+        "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "opa-russe-sur-le-burkina",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
+        "touche-coule",
+        "un-an-de-wagner-au-mali",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
+      ]
+    },
+    {
+      "id": "libye",
+      "name": "Libye",
+      "country": "Libye",
+      "lat": 26.8234472,
+      "lng": 18.1236723,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "africa-flop",
+        "africa-flop-saison-2",
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "al-khadim-airbase-an-essential-russian-outpost-in-libya",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "disarray-in-azawad",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "human-rights-abuses-status-report-feb-2022",
+        "la-base-aerienne-dal-khadim-un-avant-poste-russe-incontournable-en-libye",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
+        "libya-wagner-groups-logistics-platform",
+        "libye-plateforme-logistique-du-groupe-wagner",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "objectif-mediterranee-pour-african-corps",
+        "ordre-de-debandade-en-azawad",
+        "point-a-date-fevrier-2022-abus-de-droits-humains",
+        "spaghetti-de-lampedusa",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
+        "wagner-legion-istra-le-retour-des-veterans-en-concert",
+        "wagner-legion-istra-the-return-of-veterans-in-concert"
+      ]
+    },
+    {
+      "id": "burkina-faso",
+      "name": "Burkina Faso",
+      "country": "Burkina Faso",
+      "lat": 12.0753083,
+      "lng": -1.6880314,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "africa-flop",
+        "africa-flop-saison-2",
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "beyond-the-sahelian-illusion",
+        "burkina-faso-under-influence",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "faces-of-the-gpci-network",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "global-kombat",
+        "le-burkina-faso-sous-influence",
+        "les-visages-du-reseau-gpci",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "opa-russe-sur-le-burkina",
+        "russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine",
+        "russie-afrique-un-forum-en-demi-teinte-a-lombre-de-la-guerre-en-ukraine",
+        "the-madmax-uranium-express-le-convoi-de-tous-les-dangers",
+        "the-madmax-uranium-express-the-convoy-of-all-dangers",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
+        "wagner-legion-istra-le-retour-des-veterans-en-concert",
+        "wagner-legion-istra-the-return-of-veterans-in-concert"
       ]
     },
     {
@@ -1083,6 +1544,210 @@
       ]
     },
     {
+      "id": "bamako",
+      "name": "Bamako",
+      "country": "Mali",
+      "lat": 12.649319,
+      "lng": -8.000337,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "a-niamey-lattaque-nocturne-qui-revele-lengagement-russe",
+        "africa-flop",
+        "africa-flop-saison-2",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "beyond-the-sahelian-illusion",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "in-niamey-the-nighttime-attack-that-reveals-russian-involvement",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "lazawad-caillou-dans-la-botte-russe",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "one-year-of-wagner-in-mali",
+        "un-an-de-wagner-au-mali",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
+      ]
+    },
+    {
+      "id": "chine",
+      "name": "Chine",
+      "country": "Chine",
+      "lat": 35.000074,
+      "lng": 104.999927,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "hit-and-sunk",
+        "la-chasse-continue",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan",
+        "spaghetti-de-lampedusa",
+        "the-legacy-of-influence-the-south-african-chapter",
+        "touche-coule",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "bielorussie",
+      "name": "Biélorussie",
+      "country": "Bélarus",
+      "lat": 53.4250605,
+      "lng": 27.6971358,
+      "articles": [
+        "disarray-in-azawad",
+        "la-chasse-continue",
+        "le-business-du-desespoir",
+        "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "objectif-mediterranee-pour-african-corps",
+        "ordre-de-debandade-en-azawad",
+        "pioneer-asipovichy-base-commander-for-wagner-in-belarus",
+        "pioneer-commandant-de-la-base-dasipovichy-pour-wagner-en-bielorussie",
+        "spaghetti-de-lampedusa",
+        "the-business-of-despair",
+        "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
+        "wagner-like-nobodys-business",
+        "wagner-peau-de-chagrin"
+      ]
+    },
+    {
+      "id": "togo",
+      "name": "Togo",
+      "country": "Togo",
+      "lat": 8.7800265,
+      "lng": 1.0199765,
+      "articles": [
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "beyond-the-sahelian-illusion",
+        "burkina-faso-under-influence",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "faces-of-the-gpci-network",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "le-burkina-faso-sous-influence",
+        "le-business-du-desespoir",
+        "les-visages-du-reseau-gpci",
+        "russie-afrique-un-forum-en-demi-teinte-a-lombre-de-la-guerre-en-ukraine",
+        "the-business-of-despair",
+        "the-madmax-uranium-express-le-convoi-de-tous-les-dangers",
+        "the-madmax-uranium-express-the-convoy-of-all-dangers"
+      ]
+    },
+    {
+      "id": "cameroun",
+      "name": "Cameroun",
+      "country": "Cameroun",
+      "lat": 4.6125522,
+      "lng": 13.1535811,
+      "articles": [
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "car-prigozhins-blood-diamonds",
+        "le-business-du-desespoir",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "recruitment-of-africans-in-ukraine-governments-act-in-the-face-of-growing-evidence",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "the-business-of-despair",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
+        "wagner-peau-de-chagrin",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "egypte",
+      "name": "Égypte",
+      "country": "Égypte",
+      "lat": 26.2540493,
+      "lng": 29.2675469,
+      "articles": [
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "global-kombat",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "le-business-du-desespoir",
+        "libya-wagner-groups-logistics-platform",
+        "libye-plateforme-logistique-du-groupe-wagner",
+        "recruitment-of-africans-in-ukraine-governments-act-in-the-face-of-growing-evidence",
+        "russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine",
+        "russie-afrique-un-forum-en-demi-teinte-a-lombre-de-la-guerre-en-ukraine",
+        "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "algerie",
+      "name": "Algérie",
+      "country": "Algérie",
+      "lat": 28.0000272,
+      "lng": 2.9999825,
+      "articles": [
+        "africa-flop-saison-2",
+        "disarray-in-azawad",
+        "global-kombat",
+        "gold-thirst",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "objectif-mediterranee-pour-african-corps",
+        "ordre-de-debandade-en-azawad",
+        "recruitment-of-africans-in-ukraine-governments-act-in-the-face-of-growing-evidence",
+        "russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine",
+        "russie-afrique-un-forum-en-demi-teinte-a-lombre-de-la-guerre-en-ukraine",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "bangui",
+      "name": "Bangui",
+      "country": "République centrafricaine",
+      "lat": 4.3635118,
+      "lng": 18.5835913,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "car-prigozhins-blood-diamonds",
+        "come-follow-the-redwood-trees-tracking-wagners-forestry-business-in-car",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "denis-pavlov-lhomme-de-bangui",
+        "denis-pavlov-the-man-in-bangui",
+        "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "la-chasse-continue",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "iran",
+      "name": "Iran",
+      "country": "Iran",
+      "lat": 32.6475314,
+      "lng": 54.5643516,
+      "articles": [
+        "3-ans-au-dela-de-lukraine",
+        "3-years-beyond-ukraine",
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "hit-and-sunk",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan",
+        "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran",
+        "touche-coule"
+      ]
+    },
+    {
       "id": "kidal",
       "name": "Kidal",
       "country": "Mali",
@@ -1125,6 +1790,26 @@
       ]
     },
     {
+      "id": "afrique-du-sud",
+      "name": "Afrique du Sud",
+      "country": "Afrique du Sud",
+      "lat": -28.8166236,
+      "lng": 24.991639,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "le-business-du-desespoir",
+        "recruitment-of-africans-in-ukraine-governments-act-in-the-face-of-growing-evidence",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "the-business-of-despair",
+        "the-legacy-of-influence-the-south-african-chapter",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
+      ]
+    },
+    {
       "id": "asie",
       "name": "Asie",
       "country": "—",
@@ -1142,6 +1827,121 @@
         "russias-international-security-forum-time-for-confrontation",
         "russias-renewed-charm-for-madagascar-weapons-drones-culture-and-financial-propositions-delivered-by-top-henchmen",
         "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers"
+      ]
+    },
+    {
+      "id": "cote-d-ivoire",
+      "name": "Côte d'Ivoire",
+      "country": "Côte d’Ivoire",
+      "lat": 7.9897371,
+      "lng": -5.5679458,
+      "articles": [
+        "africa-flop-saison-2",
+        "burkina-faso-under-influence",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "faces-of-the-gpci-network",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "influence-as-a-service-lillustration-de-la-dame-de-sochi",
+        "le-burkina-faso-sous-influence",
+        "le-business-du-desespoir",
+        "les-visages-du-reseau-gpci",
+        "the-business-of-despair",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
+      ]
+    },
+    {
+      "id": "alabuga",
+      "name": "Alabuga",
+      "country": "Russie",
+      "lat": 55.7577131,
+      "lng": 52.0539938,
+      "articles": [
+        "a-madagascar-la-russie-relance-son-operation-seduction-armes-drones-culture-et-offres-financieres-orchestrees-par-ses-emissaires",
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "global-kombat",
+        "le-business-du-desespoir",
+        "russias-renewed-charm-for-madagascar-weapons-drones-culture-and-financial-propositions-delivered-by-top-henchmen",
+        "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "dubai",
+      "name": "Dubaï",
+      "country": "Émirats arabes unis",
+      "lat": 25.2296341,
+      "lng": 55.289585,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "car-prigozhins-blood-diamonds",
+        "gold-thirst",
+        "le-business-du-desespoir",
+        "le-double-jeu-de-moscou-au-yemen",
+        "moscow-double-dealing-in-yemen",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "the-business-of-despair",
+        "the-legacy-of-influence-the-south-african-chapter",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
+      ]
+    },
+    {
+      "id": "kazakhstan",
+      "name": "Kazakhstan",
+      "country": "Kazakhstan",
+      "lat": 48.1012954,
+      "lng": 66.7780818,
+      "articles": [
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "architecture-du-silence-comment-la-russie-censure-son-internet",
+        "le-business-du-desespoir",
+        "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes",
+        "the-business-of-despair",
+        "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
+      ]
+    },
+    {
+      "id": "kirghizistan",
+      "name": "Kirghizistan",
+      "country": "Kirghizistan",
+      "lat": 41.5089324,
+      "lng": 74.724091,
+      "articles": [
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "architecture-du-silence-comment-la-russie-censure-son-internet",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "le-business-du-desespoir",
+        "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes",
+        "the-business-of-despair",
+        "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers"
+      ]
+    },
+    {
+      "id": "madagascar",
+      "name": "Madagascar",
+      "country": "Madagascar",
+      "lat": -18.9249604,
+      "lng": 46.4416422,
+      "articles": [
+        "a-madagascar-la-russie-relance-son-operation-seduction-armes-drones-culture-et-offres-financieres-orchestrees-par-ses-emissaires",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "russias-renewed-charm-for-madagascar-weapons-drones-culture-and-financial-propositions-delivered-by-top-henchmen",
+        "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
       ]
     },
     {
@@ -1164,6 +1964,80 @@
       ]
     },
     {
+      "id": "tchad",
+      "name": "Tchad",
+      "country": "Tchad",
+      "lat": 15.6134137,
+      "lng": 19.0156172,
+      "articles": [
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "car-prigozhins-blood-diamonds",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "gold-thirst",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "spaghetti-de-lampedusa"
+      ]
+    },
+    {
+      "id": "zimbabwe",
+      "name": "Zimbabwe",
+      "country": "Zimbabwe",
+      "lat": -18.4554963,
+      "lng": 29.7468414,
+      "articles": [
+        "a-madagascar-la-russie-relance-son-operation-seduction-armes-drones-culture-et-offres-financieres-orchestrees-par-ses-emissaires",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "le-business-du-desespoir",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan",
+        "russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine",
+        "russias-renewed-charm-for-madagascar-weapons-drones-culture-and-financial-propositions-delivered-by-top-henchmen",
+        "russie-afrique-un-forum-en-demi-teinte-a-lombre-de-la-guerre-en-ukraine",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "allemagne",
+      "name": "Allemagne",
+      "country": "Allemagne",
+      "lat": 51.1638175,
+      "lng": 10.4478313,
+      "articles": [
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "global-kombat",
+        "le-business-du-desespoir",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "one-year-of-wagner-in-mali",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "the-business-of-despair",
+        "un-an-de-wagner-au-mali",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "country": "France",
+      "lat": 48.8588897,
+      "lng": 2.320041,
+      "articles": [
+        "africa-politology-loffensive-feutree-de-moscou",
+        "car-prigozhins-blood-diamonds",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "denis-pavlov-lhomme-de-bangui",
+        "denis-pavlov-the-man-in-bangui",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
+      ]
+    },
+    {
       "id": "saint-petersbourg",
       "name": "Saint-Pétersbourg",
       "country": "Russie",
@@ -1179,6 +2053,169 @@
         "wagner-like-nobodys-business",
         "wagner-peau-de-chagrin",
         "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "republique-democratique-du-congo",
+      "name": "République démocratique du Congo",
+      "country": "République démocratique du Congo",
+      "lat": -2.9814344,
+      "lng": 23.8222636,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "allez-creuse-bebe-contes-russes-de-lor-en-afrique-centrale",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "car-prigozhins-blood-diamonds",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
+      ]
+    },
+    {
+      "id": "senegal",
+      "name": "Sénégal",
+      "country": "Sénégal",
+      "lat": 14.4750607,
+      "lng": -14.4529612,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "africa-flop-saison-2",
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "le-business-du-desespoir",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
+      ]
+    },
+    {
+      "id": "washington",
+      "name": "Washington",
+      "country": "États-Unis d'Amérique",
+      "lat": 38.8950982,
+      "lng": -77.0363849,
+      "articles": [
+        "china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia",
+        "hit-and-sunk",
+        "le-forum-international-sur-la-securite-de-la-russie-le-temps-de-la-confrontation",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "russias-international-security-forum-time-for-confrontation",
+        "the-madmax-uranium-express-le-convoi-de-tous-les-dangers",
+        "the-madmax-uranium-express-the-convoy-of-all-dangers",
+        "touche-coule"
+      ]
+    },
+    {
+      "id": "abidjan",
+      "name": "Abidjan",
+      "country": "Côte d’Ivoire",
+      "lat": 5.320357,
+      "lng": -4.016107,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "goni-habe-civilian-massacre-and-influence-operation",
+        "goni-habe-entre-massacre-civil-et-operation-dinfluence",
+        "influence-as-a-service-lillustration-de-la-dame-de-sochi",
+        "one-year-of-wagner-in-mali",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "bruxelles",
+      "name": "Bruxelles",
+      "country": "Belgique",
+      "lat": 50.8467372,
+      "lng": 4.352493,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "denis-pavlov-lhomme-de-bangui",
+        "denis-pavlov-the-man-in-bangui",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "le-forum-international-sur-la-securite-de-la-russie-le-temps-de-la-confrontation",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "russias-international-security-forum-time-for-confrontation"
+      ]
+    },
+    {
+      "id": "benin",
+      "name": "Bénin",
+      "country": "Bénin",
+      "lat": 9.5293472,
+      "lng": 2.2584408,
+      "articles": [
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan",
+        "the-business-of-despair",
+        "the-madmax-uranium-express-le-convoi-de-tous-les-dangers",
+        "the-madmax-uranium-express-the-convoy-of-all-dangers"
+      ]
+    },
+    {
+      "id": "coree-du-nord",
+      "name": "Corée du Nord",
+      "country": "Corée du Nord",
+      "lat": 40.3736611,
+      "lng": 127.0870417,
+      "articles": [
+        "3-ans-au-dela-de-lukraine",
+        "3-years-beyond-ukraine",
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan"
+      ]
+    },
+    {
+      "id": "ghana",
+      "name": "Ghana",
+      "country": "Ghana",
+      "lat": 8.0300284,
+      "lng": -1.0800271,
+      "articles": [
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "beyond-the-sahelian-illusion",
+        "le-business-du-desespoir",
+        "recruitment-of-africans-in-ukraine-governments-act-in-the-face-of-growing-evidence",
+        "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "guinee",
+      "name": "Guinée",
+      "country": "Guinée",
+      "lat": 10.7226226,
+      "lng": -10.7083587,
+      "articles": [
+        "africa-flop",
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "beyond-the-sahelian-illusion",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "opa-russe-sur-le-burkina"
+      ]
+    },
+    {
+      "id": "mauritanie",
+      "name": "Mauritanie",
+      "country": "Mauritanie",
+      "lat": 20.2540382,
+      "lng": -9.2399263,
+      "articles": [
+        "global-kombat",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "objectif-mediterranee-pour-african-corps",
+        "one-year-of-wagner-in-mali",
+        "russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine",
+        "russie-afrique-un-forum-en-demi-teinte-a-lombre-de-la-guerre-en-ukraine",
+        "un-an-de-wagner-au-mali"
       ]
     },
     {
@@ -1198,6 +2235,100 @@
       ]
     },
     {
+      "id": "pekin",
+      "name": "Pékin",
+      "country": "Chine",
+      "lat": 39.9057136,
+      "lng": 116.3912972,
+      "articles": [
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia",
+        "influence-as-a-service-lillustration-de-la-dame-de-sochi",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan"
+      ]
+    },
+    {
+      "id": "tripoli",
+      "name": "Tripoli",
+      "country": "Libye",
+      "lat": 32.896672,
+      "lng": 13.1777923,
+      "articles": [
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "libya-wagner-groups-logistics-platform",
+        "libye-plateforme-logistique-du-groupe-wagner",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "objectif-mediterranee-pour-african-corps",
+        "spaghetti-de-lampedusa"
+      ]
+    },
+    {
+      "id": "turquie",
+      "name": "Turquie",
+      "country": "Turquie",
+      "lat": 39.294076,
+      "lng": 35.2316631,
+      "articles": [
+        "africa-flop-saison-2",
+        "beyond-the-sahelian-illusion",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "yemen",
+      "name": "Yémen",
+      "country": "Yémen",
+      "lat": 16.3471243,
+      "lng": 47.8915271,
+      "articles": [
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "le-double-jeu-de-moscou-au-yemen",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "moscow-double-dealing-in-yemen",
+        "objectif-mediterranee-pour-african-corps",
+        "touche-coule"
+      ]
+    },
+    {
+      "id": "arlit",
+      "name": "Arlit",
+      "country": "Niger",
+      "lat": 18.739079,
+      "lng": 7.393331,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "a-niamey-lattaque-nocturne-qui-revele-lengagement-russe",
+        "in-niamey-the-nighttime-attack-that-reveals-russian-involvement",
+        "the-madmax-uranium-express-le-convoi-de-tous-les-dangers",
+        "the-madmax-uranium-express-the-convoy-of-all-dangers",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
+      ]
+    },
+    {
+      "id": "irak",
+      "name": "Irak",
+      "country": "Irak",
+      "lat": 33.0955793,
+      "lng": 44.1749775,
+      "articles": [
+        "le-business-du-desespoir",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "objectif-mediterranee-pour-african-corps",
+        "one-year-of-wagner-in-mali",
+        "the-business-of-despair",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
       "id": "le-caire",
       "name": "Le Caire",
       "country": "Égypte",
@@ -1210,6 +2341,180 @@
         "russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine",
         "russie-afrique-un-forum-en-demi-teinte-a-lombre-de-la-guerre-en-ukraine",
         "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "liban",
+      "name": "Liban",
+      "country": "Liban",
+      "lat": 33.8750629,
+      "lng": 35.843409,
+      "articles": [
+        "car-prigozhins-blood-diamonds",
+        "gru-inc-chasse-les-actifs-petroliers-de-prigojine-en-syrie",
+        "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
+        "hit-and-sunk",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "touche-coule"
+      ]
+    },
+    {
+      "id": "lome",
+      "name": "Lomé",
+      "country": "Togo",
+      "lat": 6.130419,
+      "lng": 1.215829,
+      "articles": [
+        "burkina-faso-under-influence",
+        "faces-of-the-gpci-network",
+        "le-burkina-faso-sous-influence",
+        "les-visages-du-reseau-gpci",
+        "the-madmax-uranium-express-le-convoi-de-tous-les-dangers",
+        "the-madmax-uranium-express-the-convoy-of-all-dangers"
+      ]
+    },
+    {
+      "id": "namibie",
+      "name": "Namibie",
+      "country": "Namibie",
+      "lat": -23.2335499,
+      "lng": 17.3231107,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
+      ]
+    },
+    {
+      "id": "niamey",
+      "name": "Niamey",
+      "country": "Niger",
+      "lat": 13.524834,
+      "lng": 2.109823,
+      "articles": [
+        "a-niamey-lattaque-nocturne-qui-revele-lengagement-russe",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "in-niamey-the-nighttime-attack-that-reveals-russian-involvement",
+        "the-madmax-uranium-express-le-convoi-de-tous-les-dangers",
+        "the-madmax-uranium-express-the-convoy-of-all-dangers"
+      ]
+    },
+    {
+      "id": "ouagadougou",
+      "name": "Ouagadougou",
+      "country": "Burkina Faso",
+      "lat": 12.3681873,
+      "lng": -1.5270944,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "opa-russe-sur-le-burkina",
+        "the-madmax-uranium-express-le-convoi-de-tous-les-dangers",
+        "the-madmax-uranium-express-the-convoy-of-all-dangers",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
+      ]
+    },
+    {
+      "id": "ethiopie",
+      "name": "Éthiopie",
+      "country": "Éthiopie",
+      "lat": 10.2116702,
+      "lng": 38.6521203,
+      "articles": [
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine",
+        "russie-afrique-un-forum-en-demi-teinte-a-lombre-de-la-guerre-en-ukraine",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
+      ]
+    },
+    {
+      "id": "angola",
+      "name": "Angola",
+      "country": "Angola",
+      "lat": -11.8775768,
+      "lng": 17.5691241,
+      "articles": [
+        "africa-politology-loffensive-feutree-de-moscou",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
+      "id": "belgique",
+      "name": "Belgique",
+      "country": "Belgique",
+      "lat": 50.6402809,
+      "lng": 4.6667145,
+      "articles": [
+        "car-prigozhins-blood-diamonds",
+        "denis-pavlov-lhomme-de-bangui",
+        "denis-pavlov-the-man-in-bangui",
+        "global-kombat",
+        "rca-les-diamants-de-sang-de-prigojine"
+      ]
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "country": "Allemagne",
+      "lat": 52.5173885,
+      "lng": 13.3951309,
+      "articles": [
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "influence-as-a-service-lillustration-de-la-dame-de-sochi"
+      ]
+    },
+    {
+      "id": "casablanca",
+      "name": "Casablanca",
+      "country": "Maroc",
+      "lat": 33.5945144,
+      "lng": -7.6200284,
+      "articles": [
+        "burkina-faso-under-influence",
+        "faces-of-the-gpci-network",
+        "le-burkina-faso-sous-influence",
+        "les-visages-du-reseau-gpci",
+        "rca-les-diamants-de-sang-de-prigojine"
+      ]
+    },
+    {
+      "id": "chypre",
+      "name": "Chypre",
+      "country": "Chypre",
+      "lat": 34.9823018,
+      "lng": 33.1451285,
+      "articles": [
+        "global-kombat",
+        "libya-wagner-groups-logistics-platform",
+        "libye-plateforme-logistique-du-groupe-wagner",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "objectif-mediterranee-pour-african-corps"
+      ]
+    },
+    {
+      "id": "conakry",
+      "name": "Conakry",
+      "country": "Guinée",
+      "lat": 9.5170602,
+      "lng": -13.6998434,
+      "articles": [
+        "africa-flop",
+        "africa-flop-saison-2",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie"
       ]
     },
     {
@@ -1227,6 +2532,90 @@
       ]
     },
     {
+      "id": "hong-kong",
+      "name": "Hong Kong",
+      "country": "Chine",
+      "lat": 22.3492155,
+      "lng": 114.1857978,
+      "articles": [
+        "car-prigozhins-blood-diamonds",
+        "china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia",
+        "gru-inc-chasse-les-actifs-petroliers-de-prigojine-en-syrie",
+        "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
+        "rca-les-diamants-de-sang-de-prigojine"
+      ]
+    },
+    {
+      "id": "inde",
+      "name": "Inde",
+      "country": "Inde",
+      "lat": 22.3511148,
+      "lng": 78.6677428,
+      "articles": [
+        "car-prigozhins-blood-diamonds",
+        "china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "rca-les-diamants-de-sang-de-prigojine"
+      ]
+    },
+    {
+      "id": "israel",
+      "name": "Israël",
+      "country": "Israël",
+      "lat": 30.8124247,
+      "lng": 34.8594762,
+      "articles": [
+        "hit-and-sunk",
+        "le-double-jeu-de-moscou-au-yemen",
+        "moscow-double-dealing-in-yemen",
+        "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran",
+        "touche-coule"
+      ]
+    },
+    {
+      "id": "italie",
+      "name": "Italie",
+      "country": "Italie",
+      "lat": 42.6384261,
+      "lng": 12.674297,
+      "articles": [
+        "architecture-du-silence-comment-la-russie-censure-son-internet",
+        "global-kombat",
+        "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers"
+      ]
+    },
+    {
+      "id": "kenya",
+      "name": "Kenya",
+      "country": "Kenya",
+      "lat": 1.4419683,
+      "lng": 38.4313975,
+      "articles": [
+        "le-business-du-desespoir",
+        "recruitment-of-africans-in-ukraine-governments-act-in-the-face-of-growing-evidence",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "the-business-of-despair",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
+      ]
+    },
+    {
+      "id": "madrid",
+      "name": "Madrid",
+      "country": "Espagne",
+      "lat": 40.416782,
+      "lng": -3.703507,
+      "articles": [
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "one-year-of-wagner-in-mali"
+      ]
+    },
+    {
       "id": "molkino",
       "name": "Molkino",
       "country": "Russie",
@@ -1238,6 +2627,194 @@
         "pioneer-commandant-de-la-base-dasipovichy-pour-wagner-en-bielorussie",
         "recruitment-campaigns-in-ukraine-and-africa-middle-east",
         "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "nigeria",
+      "name": "Nigeria",
+      "country": "Nigéria",
+      "lat": 9.6000359,
+      "lng": 7.9999721,
+      "articles": [
+        "a-madagascar-la-russie-relance-son-operation-seduction-armes-drones-culture-et-offres-financieres-orchestrees-par-ses-emissaires",
+        "gold-thirst",
+        "russias-renewed-charm-for-madagascar-weapons-drones-culture-and-financial-propositions-delivered-by-top-henchmen",
+        "the-business-of-despair",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
+      ]
+    },
+    {
+      "id": "royaume-uni",
+      "name": "Royaume-Uni",
+      "country": "Royaume-Uni",
+      "lat": 54.7023545,
+      "lng": -3.2765753,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "global-kombat",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan",
+        "touche-coule",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
+      ]
+    },
+    {
+      "id": "suisse",
+      "name": "Suisse",
+      "country": "Suisse",
+      "lat": 46.7985624,
+      "lng": 8.2319736,
+      "articles": [
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "global-kombat",
+        "influence-as-a-service-lillustration-de-la-dame-de-sochi",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
+      ]
+    },
+    {
+      "id": "tanzanie",
+      "name": "Tanzanie",
+      "country": "Tanzanie",
+      "lat": -6.5247123,
+      "lng": 35.7878438,
+      "articles": [
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
+      ]
+    },
+    {
+      "id": "tessalit",
+      "name": "Tessalit",
+      "country": "Mali",
+      "lat": 20.2019542,
+      "lng": 1.0124531,
+      "articles": [
+        "africa-corps-au-mali",
+        "africa-flop",
+        "disarray-in-azawad",
+        "ordre-de-debandade-en-azawad",
+        "wagner-peau-de-chagrin"
+      ]
+    },
+    {
+      "id": "zambie",
+      "name": "Zambie",
+      "country": "Zambie",
+      "lat": -14.5189121,
+      "lng": 27.5589884,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "le-business-du-desespoir",
+        "the-business-of-despair",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
+      ]
+    },
+    {
+      "id": "afghanistan",
+      "name": "Afghanistan",
+      "country": "Afghanistan",
+      "lat": 33.7680065,
+      "lng": 66.2385139,
+      "articles": [
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique"
+      ]
+    },
+    {
+      "id": "anefis",
+      "name": "Anefis",
+      "country": "Mali",
+      "lat": 18.04589,
+      "lng": 0.602897,
+      "articles": [
+        "africa-flop",
+        "disarray-in-azawad",
+        "lazawad-caillou-dans-la-botte-russe",
+        "ordre-de-debandade-en-azawad"
+      ]
+    },
+    {
+      "id": "arabie-saoudite",
+      "name": "Arabie saoudite",
+      "country": "Arabie saoudite",
+      "lat": 25.6242618,
+      "lng": 42.3528328,
+      "articles": [
+        "le-double-jeu-de-moscou-au-yemen",
+        "libya-wagner-groups-logistics-platform",
+        "libye-plateforme-logistique-du-groupe-wagner",
+        "moscow-double-dealing-in-yemen"
+      ]
+    },
+    {
+      "id": "benghazi",
+      "name": "Benghazi",
+      "country": "Libye",
+      "lat": 32.1200168,
+      "lng": 20.0812174,
+      "articles": [
+        "al-khadim-airbase-an-essential-russian-outpost-in-libya",
+        "la-base-aerienne-dal-khadim-un-avant-poste-russe-incontournable-en-libye",
+        "objectif-mediterranee-pour-african-corps",
+        "spaghetti-de-lampedusa"
+      ]
+    },
+    {
+      "id": "bolivie",
+      "name": "Bolivie",
+      "country": "Bolivie",
+      "lat": -17.0568696,
+      "lng": -64.9912286,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
+      ]
+    },
+    {
+      "id": "bulgarie",
+      "name": "Bulgarie",
+      "country": "Bulgarie",
+      "lat": 42.6073975,
+      "lng": 25.4856617,
+      "articles": [
+        "global-kombat",
+        "le-business-du-desespoir",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "canada",
+      "name": "Canada",
+      "country": "Canada",
+      "lat": 61.0666922,
+      "lng": -107.991707,
+      "articles": [
+        "global-kombat",
+        "le-business-du-desespoir",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "estonie",
+      "name": "Estonie",
+      "country": "Estonie",
+      "lat": 58.7523778,
+      "lng": 25.3319078,
+      "articles": [
+        "global-kombat",
+        "le-business-du-desespoir",
+        "the-business-of-despair",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
       ]
     },
     {
@@ -1254,6 +2831,110 @@
       ]
     },
     {
+      "id": "gouni-habe",
+      "name": "Gouni-Habé",
+      "country": "Mali",
+      "lat": 14.1154785,
+      "lng": -3.9750676,
+      "articles": [
+        "goni-habe-civilian-massacre-and-influence-operation",
+        "goni-habe-entre-massacre-civil-et-operation-dinfluence",
+        "one-year-of-wagner-in-mali",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "guinee-equatoriale",
+      "name": "Guinée équatoriale",
+      "country": "Guinée équatoriale",
+      "lat": 1.613172,
+      "lng": 10.5170357,
+      "articles": [
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "love-me-alone-russias-no-rivals-doctrine"
+      ]
+    },
+    {
+      "id": "lobaye",
+      "name": "Lobaye",
+      "country": "République centrafricaine",
+      "lat": 4.1034548,
+      "lng": 17.5653592,
+      "articles": [
+        "car-prigozhins-blood-diamonds",
+        "come-follow-the-redwood-trees-tracking-wagners-forestry-business-in-car",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "mopti",
+      "name": "Mopti",
+      "country": "Mali",
+      "lat": 14.514489,
+      "lng": -3.6464581,
+      "articles": [
+        "africa-flop-saison-2",
+        "one-year-of-wagner-in-mali",
+        "the-serma-yirma-killings-why-documenting-is-important",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "mumbai",
+      "name": "Mumbai",
+      "country": "Inde",
+      "lat": 19.054999,
+      "lng": 72.8692035,
+      "articles": [
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "car-prigozhins-blood-diamonds",
+        "china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia"
+      ]
+    },
+    {
+      "id": "oman",
+      "name": "Oman",
+      "country": "Oman",
+      "lat": 21.0000287,
+      "lng": 57.0036901,
+      "articles": [
+        "le-double-jeu-de-moscou-au-yemen",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "moscow-double-dealing-in-yemen",
+        "objectif-mediterranee-pour-african-corps"
+      ]
+    },
+    {
+      "id": "sofara",
+      "name": "Sofara",
+      "country": "Mali",
+      "lat": 14.0171201,
+      "lng": -4.2312194,
+      "articles": [
+        "goni-habe-civilian-massacre-and-influence-operation",
+        "goni-habe-entre-massacre-civil-et-operation-dinfluence",
+        "one-year-of-wagner-in-mali",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "somalie",
+      "name": "Somalie",
+      "country": "Somalie",
+      "lat": 8.3676771,
+      "lng": 49.083416,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
+      ]
+    },
+    {
       "id": "tatarstan",
       "name": "Tatarstan",
       "country": "Russie",
@@ -1267,6 +2948,68 @@
       ]
     },
     {
+      "id": "tunisie",
+      "name": "Tunisie",
+      "country": "Tunisie",
+      "lat": 33.8439408,
+      "lng": 9.400138,
+      "articles": [
+        "le-business-du-desespoir",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "objectif-mediterranee-pour-african-corps",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "vienne",
+      "name": "Vienne",
+      "country": "Autriche",
+      "lat": 48.2083537,
+      "lng": 16.3725042,
+      "articles": [
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
+      "id": "argentine",
+      "name": "Argentine",
+      "country": "Argentine",
+      "lat": -34.9964963,
+      "lng": -64.9672817,
+      "articles": [
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa"
+      ]
+    },
+    {
+      "id": "bahrein",
+      "name": "Bahreïn",
+      "country": "Bahreïn",
+      "lat": 26.1551249,
+      "lng": 50.5344606,
+      "articles": [
+        "architecture-du-silence-comment-la-russie-censure-son-internet",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan"
+      ]
+    },
+    {
+      "id": "cuba",
+      "name": "Cuba",
+      "country": "Cuba",
+      "lat": 23.0131338,
+      "lng": -80.8328748,
+      "articles": [
+        "le-business-du-desespoir",
+        "the-business-of-despair",
+        "the-legacy-of-influence-the-south-african-chapter"
+      ]
+    },
+    {
       "id": "damas",
       "name": "Damas",
       "country": "Syrie",
@@ -1276,6 +3019,42 @@
         "gru-inc-chasse-les-actifs-petroliers-de-prigojine-en-syrie",
         "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
         "la-libye-de-la-deuxieme-chance-pour-la-russie"
+      ]
+    },
+    {
+      "id": "douala",
+      "name": "Douala",
+      "country": "Cameroun",
+      "lat": 4.0429389,
+      "lng": 9.7062018,
+      "articles": [
+        "car-prigozhins-blood-diamonds",
+        "rca-les-diamants-de-sang-de-prigojine",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "douentza",
+      "name": "Douentza",
+      "country": "Mali",
+      "lat": 15.0068749,
+      "lng": -2.9529649,
+      "articles": [
+        "one-year-of-wagner-in-mali",
+        "the-serma-yirma-killings-why-documenting-is-important",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "espagne",
+      "name": "Espagne",
+      "country": "Espagne",
+      "lat": 39.3260685,
+      "lng": -4.8379791,
+      "articles": [
+        "global-kombat",
+        "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes",
+        "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers"
       ]
     },
     {
@@ -1303,6 +3082,421 @@
       ]
     },
     {
+      "id": "japon",
+      "name": "Japon",
+      "country": "Japon",
+      "lat": 36.5748441,
+      "lng": 139.2394179,
+      "articles": [
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "global-kombat",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "johannesburg",
+      "name": "Johannesburg",
+      "country": "Afrique du Sud",
+      "lat": -26.205,
+      "lng": 28.049722,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "the-legacy-of-influence-the-south-african-chapter",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
+      ]
+    },
+    {
+      "id": "jufra",
+      "name": "Jufra",
+      "country": "Libye",
+      "lat": 28.0055724,
+      "lng": 16.7430292,
+      "articles": [
+        "libye-plateforme-logistique-du-groupe-wagner",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "objectif-mediterranee-pour-african-corps"
+      ]
+    },
+    {
+      "id": "kiev",
+      "name": "Kiev",
+      "country": "Ukraine",
+      "lat": 50.4500336,
+      "lng": 30.5241361,
+      "articles": [
+        "le-forum-international-sur-la-securite-de-la-russie-le-temps-de-la-confrontation",
+        "recruitment-of-africans-in-ukraine-governments-act-in-the-face-of-growing-evidence",
+        "russias-international-security-forum-time-for-confrontation"
+      ]
+    },
+    {
+      "id": "lettonie",
+      "name": "Lettonie",
+      "country": "Lettonie",
+      "lat": 56.8406494,
+      "lng": 24.7537645,
+      "articles": [
+        "global-kombat",
+        "le-business-du-desespoir",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "londres",
+      "name": "Londres",
+      "country": "Royaume-Uni",
+      "lat": 51.5074456,
+      "lng": -0.1277653,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "love-me-alone-russias-no-rivals-doctrine",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
+      ]
+    },
+    {
+      "id": "luxembourg",
+      "name": "Luxembourg",
+      "country": "Luxembourg",
+      "lat": 49.8158683,
+      "lng": 6.1296751,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "global-kombat",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner"
+      ]
+    },
+    {
+      "id": "mozambique",
+      "name": "Mozambique",
+      "country": "Mozambique",
+      "lat": -19.302233,
+      "lng": 34.9144977,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "the-legacy-of-influence-the-south-african-chapter",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
+      ]
+    },
+    {
+      "id": "nairobi",
+      "name": "Nairobi",
+      "country": "Kenya",
+      "lat": -1.2890006,
+      "lng": 36.8172812,
+      "articles": [
+        "le-business-du-desespoir",
+        "recruitment-of-africans-in-ukraine-governments-act-in-the-face-of-growing-evidence",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "pakistan",
+      "name": "Pakistan",
+      "country": "Pakistan",
+      "lat": 30.3308401,
+      "lng": 71.247499,
+      "articles": [
+        "architecture-du-silence-comment-la-russie-censure-son-internet",
+        "gold-thirst",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "pays-bas",
+      "name": "Pays-Bas",
+      "country": "Pays-Bas",
+      "lat": 52.2434979,
+      "lng": 5.6343227,
+      "articles": [
+        "global-kombat",
+        "le-business-du-desespoir",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "pologne",
+      "name": "Pologne",
+      "country": "Pologne",
+      "lat": 52.215933,
+      "lng": 19.134422,
+      "articles": [
+        "global-kombat",
+        "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes",
+        "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers"
+      ]
+    },
+    {
+      "id": "prague",
+      "name": "Prague",
+      "country": "Tchéquie",
+      "lat": 50.0874654,
+      "lng": 14.4212535,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "la-chasse-continue"
+      ]
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "country": "Italie",
+      "lat": 41.8933203,
+      "lng": 12.4829321,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa"
+      ]
+    },
+    {
+      "id": "sochi",
+      "name": "Sochi",
+      "country": "Russie",
+      "lat": 43.5854823,
+      "lng": 39.723109,
+      "articles": [
+        "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
+        "influence-as-a-service-lillustration-de-la-dame-de-sochi",
+        "mediterranean-sea-objective-for-the-african-corps"
+      ]
+    },
+    {
+      "id": "taiwan",
+      "name": "Taiwan",
+      "country": "Taïwan",
+      "lat": 23.9739374,
+      "lng": 120.9820179,
+      "articles": [
+        "china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia",
+        "global-kombat",
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan"
+      ]
+    },
+    {
+      "id": "tobrouk",
+      "name": "Tobrouk",
+      "country": "Libye",
+      "lat": 32.0773764,
+      "lng": 23.9599988,
+      "articles": [
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "objectif-mediterranee-pour-african-corps",
+        "spaghetti-de-lampedusa"
+      ]
+    },
+    {
+      "id": "teheran",
+      "name": "Téhéran",
+      "country": "Iran",
+      "lat": 35.6892523,
+      "lng": 51.3896004,
+      "articles": [
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran"
+      ]
+    },
+    {
+      "id": "uzbekistan",
+      "name": "Uzbekistan",
+      "country": "Ouzbékistan",
+      "lat": 41.32373,
+      "lng": 63.9528098,
+      "articles": [
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert"
+      ]
+    },
+    {
+      "id": "accra",
+      "name": "Accra",
+      "country": "Ghana",
+      "lat": 5.5571096,
+      "lng": -0.2012376,
+      "articles": [
+        "le-business-du-desespoir",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "aden",
+      "name": "Aden",
+      "country": "Yémen",
+      "lat": 12.789585,
+      "lng": 45.028504,
+      "articles": [
+        "le-double-jeu-de-moscou-au-yemen",
+        "moscow-double-dealing-in-yemen"
+      ]
+    },
+    {
+      "id": "aguelhok",
+      "name": "Aguelhok",
+      "country": "Mali",
+      "lat": 19.4641919,
+      "lng": 0.8573623,
+      "articles": [
+        "africa-flop",
+        "ordre-de-debandade-en-azawad"
+      ]
+    },
+    {
+      "id": "amman",
+      "name": "Amman",
+      "country": "Jordanie",
+      "lat": 31.9515694,
+      "lng": 35.9239625,
+      "articles": [
+        "le-double-jeu-de-moscou-au-yemen",
+        "moscow-double-dealing-in-yemen"
+      ]
+    },
+    {
+      "id": "antananarivo",
+      "name": "Antananarivo",
+      "country": "Madagascar",
+      "lat": -18.9100122,
+      "lng": 47.5255809,
+      "articles": [
+        "a-madagascar-la-russie-relance-son-operation-seduction-armes-drones-culture-et-offres-financieres-orchestrees-par-ses-emissaires",
+        "russias-renewed-charm-for-madagascar-weapons-drones-culture-and-financial-propositions-delivered-by-top-henchmen"
+      ]
+    },
+    {
+      "id": "ariana",
+      "name": "Ariana",
+      "country": "Tunisie",
+      "lat": 36.9685735,
+      "lng": 10.1219855,
+      "articles": [
+        "le-business-du-desespoir",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "bangkok",
+      "name": "Bangkok",
+      "country": "Thaïlande",
+      "lat": 13.7524938,
+      "lng": 100.4935089,
+      "articles": [
+        "car-prigozhins-blood-diamonds",
+        "rca-les-diamants-de-sang-de-prigojine"
+      ]
+    },
+    {
+      "id": "bangladesh",
+      "name": "Bangladesh",
+      "country": "Bangladesh",
+      "lat": 24.4769288,
+      "lng": 90.2934413,
+      "articles": [
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan"
+      ]
+    },
+    {
+      "id": "barcelone",
+      "name": "Barcelone",
+      "country": "Espagne",
+      "lat": 41.3825802,
+      "lng": 2.177073,
+      "articles": [
+        "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
+        "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes"
+      ]
+    },
+    {
+      "id": "bishkek",
+      "name": "Bishkek",
+      "country": "Kirghizistan",
+      "lat": 42.8761424,
+      "lng": 74.6036724,
+      "articles": [
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique"
+      ]
+    },
+    {
+      "id": "botswana",
+      "name": "Botswana",
+      "country": "Botswana",
+      "lat": -23.1681782,
+      "lng": 24.5928742,
+      "articles": [
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan"
+      ]
+    },
+    {
+      "id": "bratislava",
+      "name": "Bratislava",
+      "country": "Slovaquie",
+      "lat": 48.1359085,
+      "lng": 17.1597441,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
+      "id": "budapest",
+      "name": "Budapest",
+      "country": "Hongrie",
+      "lat": 47.4813896,
+      "lng": 19.1457723,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
+      "id": "chisinau",
+      "name": "Chișinău",
+      "country": "Moldavie",
+      "lat": 47.0245117,
+      "lng": 28.8322923,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
+      "id": "cocody",
+      "name": "Cocody",
+      "country": "Côte d’Ivoire",
+      "lat": 5.357367,
+      "lng": -3.994934,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
+      "id": "dakar",
+      "name": "Dakar",
+      "country": "Sénégal",
+      "lat": 14.693425,
+      "lng": -17.447938,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
+      "id": "danemark",
+      "name": "Danemark",
+      "country": "Danemark",
+      "lat": 55.670249,
+      "lng": 10.3333283,
+      "articles": [
+        "global-kombat",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
       "id": "donbass",
       "name": "Donbass",
       "country": "Ukraine",
@@ -1322,6 +3516,17 @@
       "articles": [
         "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
         "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
+      "id": "gambie",
+      "name": "Gambie",
+      "country": "Gambie",
+      "lat": 13.470062,
+      "lng": -15.4900464,
+      "articles": [
+        "recruitment-of-africans-in-ukraine-governments-act-in-the-face-of-growing-evidence",
+        "the-business-of-despair"
       ]
     },
     {
@@ -1347,6 +3552,50 @@
       ]
     },
     {
+      "id": "hombori",
+      "name": "Hombori",
+      "country": "Mali",
+      "lat": 15.2831164,
+      "lng": -1.6990741,
+      "articles": [
+        "one-year-of-wagner-in-mali",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "homs",
+      "name": "Homs",
+      "country": "Syrie",
+      "lat": 34.7333334,
+      "lng": 36.7166667,
+      "articles": [
+        "following-the-syrian-money-and-circling-back-to-torture",
+        "la-libye-de-la-deuxieme-chance-pour-la-russie"
+      ]
+    },
+    {
+      "id": "izhevsk",
+      "name": "Izhevsk",
+      "country": "Russie",
+      "lat": 56.8605175,
+      "lng": 53.1977307,
+      "articles": [
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat"
+      ]
+    },
+    {
+      "id": "jordanie",
+      "name": "Jordanie",
+      "country": "Jordanie",
+      "lat": 31.1667049,
+      "lng": 36.941628,
+      "articles": [
+        "architecture-du-silence-comment-la-russie-censure-son-internet",
+        "objectif-mediterranee-pour-african-corps"
+      ]
+    },
+    {
       "id": "kassai",
       "name": "Kassai",
       "country": "République centrafricaine",
@@ -1355,6 +3604,72 @@
       "articles": [
         "denis-pavlov-the-man-in-bangui",
         "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "klishchiivka",
+      "name": "Klishchiivka",
+      "country": "Ukraine",
+      "lat": 48.5279,
+      "lng": 37.95828,
+      "articles": [
+        "le-business-du-desespoir",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "koupela",
+      "name": "Koupéla",
+      "country": "Burkina Faso",
+      "lat": 12.178932,
+      "lng": -0.3539332,
+      "articles": [
+        "the-madmax-uranium-express-le-convoi-de-tous-les-dangers",
+        "the-madmax-uranium-express-the-convoy-of-all-dangers"
+      ]
+    },
+    {
+      "id": "krasnokamensk",
+      "name": "Krasnokamensk",
+      "country": "Russie",
+      "lat": 50.096992,
+      "lng": 118.041344,
+      "articles": [
+        "le-business-du-desespoir",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "kumasi",
+      "name": "Kumasi",
+      "country": "Ghana",
+      "lat": 6.6985605,
+      "lng": -1.6233086,
+      "articles": [
+        "le-business-du-desespoir",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "malabo",
+      "name": "Malabo",
+      "country": "Guinée équatoriale",
+      "lat": 3.741877,
+      "lng": 8.7740663,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
+      "id": "mexique",
+      "name": "Mexique",
+      "country": "Mexique",
+      "lat": 23.6585116,
+      "lng": -102.0077097,
+      "articles": [
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "architecture-du-silence-comment-la-russie-censure-son-internet"
       ]
     },
     {
@@ -1369,11 +3684,55 @@
       ]
     },
     {
+      "id": "mourmansk",
+      "name": "Mourmansk",
+      "country": "Russie",
+      "lat": 68.970665,
+      "lng": 33.07497,
+      "articles": [
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "wagner-peau-de-chagrin"
+      ]
+    },
+    {
+      "id": "muscat",
+      "name": "Muscat",
+      "country": "Oman",
+      "lat": 23.6123628,
+      "lng": 58.5938134,
+      "articles": [
+        "le-double-jeu-de-moscou-au-yemen",
+        "moscow-double-dealing-in-yemen"
+      ]
+    },
+    {
+      "id": "menaka",
+      "name": "Ménaka",
+      "country": "Mali",
+      "lat": 15.9167,
+      "lng": 2.4,
+      "articles": [
+        "africa-flop",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
       "id": "nampala",
       "name": "Nampala",
       "country": "Mali",
       "lat": 14.86,
       "lng": -5.69,
+      "articles": [
+        "one-year-of-wagner-in-mali",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "nasiriyah",
+      "name": "Nasiriyah",
+      "country": "Irak",
+      "lat": 31.0439957,
+      "lng": 46.2399386,
       "articles": [
         "one-year-of-wagner-in-mali",
         "un-an-de-wagner-au-mali"
@@ -1391,6 +3750,61 @@
       ]
     },
     {
+      "id": "ndjamena",
+      "name": "N’Djamena",
+      "country": "Tchad",
+      "lat": 12.1191543,
+      "lng": 15.0502758,
+      "articles": [
+        "anatomy-of-deception-engineering-covert-influence-operations",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
+      "id": "petropavlovsk-kamchatsky",
+      "name": "Petropavlovsk-Kamchatsky",
+      "country": "Russie",
+      "lat": 53.0199838,
+      "lng": 158.6471356,
+      "articles": [
+        "gru-inc-chasse-les-actifs-petroliers-de-prigojine-en-syrie",
+        "gru-inc-hunting-for-prigozhins-oil-assets-in-syria"
+      ]
+    },
+    {
+      "id": "philippines",
+      "name": "Philippines",
+      "country": "Philippines",
+      "lat": 12.7503486,
+      "lng": 122.7312101,
+      "articles": [
+        "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes",
+        "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers"
+      ]
+    },
+    {
+      "id": "port-harcourt",
+      "name": "Port Harcourt",
+      "country": "Nigéria",
+      "lat": 4.7676576,
+      "lng": 7.0188527,
+      "articles": [
+        "le-business-du-desespoir",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "pyongyang",
+      "name": "Pyongyang",
+      "country": "Corée du Nord",
+      "lat": 39.0167979,
+      "lng": 125.7473609,
+      "articles": [
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat"
+      ]
+    },
+    {
       "id": "qardabiyah",
       "name": "Qardabiyah",
       "country": "Libye",
@@ -1402,6 +3816,39 @@
       ]
     },
     {
+      "id": "qatar",
+      "name": "Qatar",
+      "country": "Qatar",
+      "lat": 25.3336984,
+      "lng": 51.2295295,
+      "articles": [
+        "le-business-du-desespoir",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "rostov",
+      "name": "Rostov",
+      "country": "Russie",
+      "lat": 47.2222596,
+      "lng": 39.7198736,
+      "articles": [
+        "al-khadim-airbase-an-essential-russian-outpost-in-libya",
+        "la-base-aerienne-dal-khadim-un-avant-poste-russe-incontournable-en-libye"
+      ]
+    },
+    {
+      "id": "sanaa",
+      "name": "Sanaa",
+      "country": "Yémen",
+      "lat": 15.35,
+      "lng": 44.2,
+      "articles": [
+        "hit-and-sunk",
+        "touche-coule"
+      ]
+    },
+    {
       "id": "serma",
       "name": "Serma",
       "country": "Mali",
@@ -1410,6 +3857,160 @@
       "articles": [
         "the-serma-yirma-killings-why-documenting-is-important",
         "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "seychelles",
+      "name": "Seychelles",
+      "country": "Seychelles",
+      "lat": -4.6574977,
+      "lng": 55.4540146,
+      "articles": [
+        "a-madagascar-la-russie-relance-son-operation-seduction-armes-drones-culture-et-offres-financieres-orchestrees-par-ses-emissaires",
+        "russias-renewed-charm-for-madagascar-weapons-drones-culture-and-financial-propositions-delivered-by-top-henchmen"
+      ]
+    },
+    {
+      "id": "shanghai",
+      "name": "Shanghai",
+      "country": "Chine",
+      "lat": 31.2312707,
+      "lng": 121.4700152,
+      "articles": [
+        "come-follow-the-redwood-trees-tracking-wagners-forestry-business-in-car",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "sierra-leone",
+      "name": "Sierra Leone",
+      "country": "Sierra Leone",
+      "lat": 8.6400349,
+      "lng": -11.8400269,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
+      "id": "sloviansk",
+      "name": "Sloviansk",
+      "country": "Ukraine",
+      "lat": 48.8522691,
+      "lng": 37.6058241,
+      "articles": [
+        "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
+        "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
+      "id": "sri-lanka",
+      "name": "Sri Lanka",
+      "country": "Sri Lanka",
+      "lat": 7.5554942,
+      "lng": 80.7137847,
+      "articles": [
+        "le-business-du-desespoir",
+        "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "sevare",
+      "name": "Sévaré",
+      "country": "Mali",
+      "lat": 14.5224127,
+      "lng": -4.0921345,
+      "articles": [
+        "africa-flop-saison-2",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "taraz",
+      "name": "Taraz",
+      "country": "Kazakhstan",
+      "lat": 42.8778381,
+      "lng": 71.3519903,
+      "articles": [
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat"
+      ]
+    },
+    {
+      "id": "tartous",
+      "name": "Tartous",
+      "country": "Syrie",
+      "lat": 34.8936225,
+      "lng": 35.885167,
+      "articles": [
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "objectif-mediterranee-pour-african-corps"
+      ]
+    },
+    {
+      "id": "tenenkou",
+      "name": "Tenenkou",
+      "country": "Mali",
+      "lat": 14.4547633,
+      "lng": -4.9164995,
+      "articles": [
+        "one-year-of-wagner-in-mali",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "tenkodogo",
+      "name": "Tenkodogo",
+      "country": "Burkina Faso",
+      "lat": 11.7828079,
+      "lng": -0.3651416,
+      "articles": [
+        "the-madmax-uranium-express-le-convoi-de-tous-les-dangers",
+        "the-madmax-uranium-express-the-convoy-of-all-dangers"
+      ]
+    },
+    {
+      "id": "tombouctou",
+      "name": "Tombouctou",
+      "country": "Mali",
+      "lat": 16.7719091,
+      "lng": -3.0087272,
+      "articles": [
+        "lazawad-caillou-dans-la-botte-russe",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "urumqi",
+      "name": "Urumqi",
+      "country": "Chine",
+      "lat": 43.8244074,
+      "lng": 87.6139038,
+      "articles": [
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat"
+      ]
+    },
+    {
+      "id": "vatican",
+      "name": "Vatican",
+      "country": "Cité du Vatican",
+      "lat": 41.903411,
+      "lng": 12.4528527,
+      "articles": [
+        "le-forum-international-sur-la-securite-de-la-russie-le-temps-de-la-confrontation",
+        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa"
+      ]
+    },
+    {
+      "id": "venezuela",
+      "name": "Venezuela",
+      "country": "Venezuela",
+      "lat": 8.0018709,
+      "lng": -66.1109318,
+      "articles": [
+        "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+        "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
       ]
     }
   ]
