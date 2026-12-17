@@ -890,6 +890,14 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
     ner = NERModels()
     aliases, blacklist, overrides = load_aliases_and_blacklist()
     entity_curation = load_entities_curation()
+    # Homonymes : "homonyms": {"clé cible": [slugs d'articles]} dans l'entrée d'une entité.
+    # Dans ces articles, le nom désigne la personne de la clé cible, pas celle de l'entrée.
+    homonym_map: dict[tuple[str, str], str] = {}
+    for key, info in entity_curation.items():
+        if isinstance(info, dict):
+            for target, slugs in (info.get("homonyms") or {}).items():
+                for slug in slugs:
+                    homonym_map[(key, slug)] = target
     # Liste noire compacte (bruit d'extraction, lieux, objets) : "_blacklist": [clés]
     entity_blacklist = {normalize_entity_key(x) for x in entity_curation.get("_blacklist", [])}
     # Reverse alias map pour entités
@@ -921,6 +929,7 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
             if not norm or norm in DEFAULT_ENTITY_BLACKLIST or norm in entity_blacklist:
                 continue
             canonical_key = entity_alias_to_key.get(norm, norm)
+            canonical_key = homonym_map.get((canonical_key, art.id), canonical_key)
             curated = entity_curation.get(canonical_key, {})
             if isinstance(curated, dict) and curated.get("keep") is False:
                 continue

@@ -1933,10 +1933,11 @@
     "keep": true,
     "canonical_name": "Andrey Ivanov (« Kep »)",
     "name_en": "Andrey Ivanov (“Kep”)",
-    "notes": "Membre de l'équipe Wagner entrée au Mali en 2021, il prend la tête du bataillon au Mali après la défaite de Tin Zaouatine (2024).",
+    "notes": "Membre de l'équipe Wagner entrée au Mali en 2021, chargé de négocier l'accès aux mines d'or ; il prend la tête du bataillon au Mali après la défaite de Tin Zaouatine (2024). Sanctionné par le Trésor américain en juin 2023 pour ce rôle auprès de la junte.",
     "aliases": [
       "Andrey Ivanov (« Kep »)",
-      "Andrey Ivanov (“Kep”)"
+      "Andrey Ivanov (“Kep”)",
+      "Andrei Ivanov"
     ]
   },
   "nikita fedyanin": {
@@ -2832,8 +2833,19 @@
   },
   "mohamed abdulsalam": {
     "keep": true,
-    "canonical_name": "Mohamed Abdulsalam",
-    "notes": "Attention, deux personnes portent ce nom dans le corpus : le porte-parole et négociateur en chef des Houthis, qui conduit une délégation à Moscou en janvier 2024, et Mohamed Abdulsalam ash-Shukri, gouverneur de la Banque centrale de Libye, sujet d'un mémo d'Africa Politology."
+    "canonical_name": "Mohamed Abdulsalam (porte-parole des Houthis)",
+    "notes": "Porte-parole et négociateur en chef des Houthis, basé à Oman ; il conduit en janvier 2024 une délégation à Moscou reçue par le vice-ministre Mikhaïl Bogdanov. Sanctionné par les États-Unis.",
+    "name_en": "Mohamed Abdulsalam (Houthi spokesman)",
+    "homonyms": {
+      "mohamed abdulsalam ash-shukri": [
+        "anatomie-dune-manipulation-les-rouages-des-operations-dinfluence-clandestines",
+        "anatomy-of-deception-engineering-covert-influence-operations"
+      ]
+    },
+    "aliases": [
+      "Mohamed Abdulsalam (porte-parole des Houthis)",
+      "Mohamed Abdulsalam (Houthi spokesman)"
+    ]
   },
   "catrosa reactiv": {
     "keep": true,
@@ -3895,5 +3907,16 @@
       "Al-Qaïda"
     ],
     "notes": "Réseau djihadiste international auquel est affilié le JNIM au Sahel."
+  },
+  "mohamed abdulsalam ash-shukri": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Mohamed Abdulsalam ash-Shukri",
+    "name_en": "Mohamed Abdulsalam al-Shukri",
+    "aliases": [
+      "Mohamed Abdulsalam ash-Shukri",
+      "Mohamed Abdulsalam al-Shukri"
+    ],
+    "notes": "Gouverneur de la Banque centrale de Libye, sujet d'un mémo d'analyse rédigé par Africa Politology en octobre 2024 : cité comme cible d'étude, pas comme membre du réseau."
   }
 }

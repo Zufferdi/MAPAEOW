@@ -241,9 +241,11 @@
     "reject": []
   },
   "andrey ivanov": {
-    "confirm": [],
+    "confirm": [
+      "Q120854390"
+    ],
     "reject": [],
-    "note": "À VÉRIFIER : Quatre homonymes et aucune date de naissance connue pour « Kep » : impossible de trancher."
+    "note": "L'enquête « Gold Thirst » précise qu'Andrei Ivanov « Kep » a été sanctionné par le Trésor américain en juin 2023 comme responsable de Wagner négociant l'accès aux mines avec la junte malienne : c'est l'entrée OFAC Q120854390 (désignation du 27/06/2023). Les autres homonymes restent à rejeter s'ils réapparaissent."
   },
   "valery chekalov": {
     "confirm": [
@@ -276,9 +278,11 @@
     "reject": []
   },
   "mohamed abdulsalam": {
-    "confirm": [],
+    "confirm": [
+      "NK-jJEkaMJQQndx6WPhpDYcD8"
+    ],
     "reject": [],
-    "note": "À VÉRIFIER : Deux personnes portent ce nom dans le corpus ; la correspondance (Yémen/Oman) vise le porte-parole houthi."
+    "note": "Porte-parole houthi basé à Oman (OFAC 2025). Fiche désormais séparée du gouverneur de la Banque centrale libyenne (règle homonyms), le badge ne concerne plus que lui."
   },
   "internet research agency": {
     "confirm": [
