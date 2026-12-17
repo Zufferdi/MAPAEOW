@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Actualiser les articles · Carte AEOW</title>
+<link rel="icon" type="image/x-icon" href="./favicon.ico">
+<style>
+  :root {
+    --bg: #0a0b0e; --bg-elev: #13151a; --bg-elev-2: #1a1d24;
+    --border: #262932; --text: #e6e7ea; --text-dim: #a3a7b1; --text-faint: #80848f;
+    --accent: #ff8a3d; --accent-soft: rgba(255,138,61,0.12);
+    --ok: #9aff8a; --err: #ff6b6b;
+    --sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 28px; font-weight: 600; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .lead { color: var(--text-dim); margin: 0 0 36px; }
+  .card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 22px 24px; margin-bottom: 18px; }
+  .card h2 { font-size: 13px; font-family: var(--mono); font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 12px; }
+  .card p { margin: 0 0 12px; color: var(--text-dim); }
+  label { display: block; font-size: 13px; color: var(--text-dim); margin-bottom: 6px; }
+  input[type=password] { width: 100%; padding: 10px 12px; background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 6px; font-family: var(--mono); font-size: 13px; }
+  input:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 12px; }
+  button { font: inherit; font-weight: 600; padding: 10px 18px; border-radius: 6px; border: 1px solid var(--border); background: var(--bg-elev-2); color: var(--text); cursor: pointer; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #111; }
+  button:disabled { opacity: 0.45; cursor: not-allowed; }
+  .link-btn { background: none; border: none; padding: 0; color: var(--text-faint); font-weight: 400; text-decoration: underline; cursor: pointer; font-size: 13px; }
+  .status { font-family: var(--mono); font-size: 13px; color: var(--text-dim); white-space: pre-wrap; margin-top: 14px; min-height: 1.5em; }
+  .status.ok { color: var(--ok); } .status.err { color: var(--err); }
+  ul.list { list-style: none; padding: 0; margin: 12px 0 0; font-size: 14px; }
+  ul.list li { padding: 7px 0; border-top: 1px solid var(--border); display: flex; gap: 14px; }
+  ul.list .d { font-family: var(--mono); font-size: 12px; color: var(--text-faint); white-space: nowrap; padding-top: 2px; }
+  ul.list .tag { font-family: var(--mono); font-size: 11px; color: var(--accent); white-space: nowrap; padding-top: 3px; }
+  details { color: var(--text-dim); font-size: 14px; }
+  details summary { cursor: pointer; color: var(--text); }
+  details ol { padding-left: 20px; } details li { margin: 6px 0; }
+  code { font-family: var(--mono); font-size: 12.5px; background: var(--bg); padding: 1px 5px; border-radius: 4px; }
+  a { color: var(--accent); }
+  .saved { font-size: 13px; color: var(--ok); }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Actualiser les articles</h1>
+  <p class="lead">Récupère les articles publiés sur alleyesonwagner.org depuis votre navigateur, puis les envoie au dépôt GitHub. La carte se met ensuite à jour toute seule (environ 10 minutes).</p>
+
+  <section class="card" id="token-card">
+    <h2>1 · Clé GitHub</h2>
+    <div id="token-saved" class="hidden">
+      <span class="saved">✓ Clé enregistrée dans ce navigateur.</span>
+      <button class="link-btn" id="token-forget" type="button">Oublier la clé</button>
+    </div>
+    <div id="token-form">
+      <p>Une seule fois par navigateur. La clé reste sur cet ordinateur, elle n'est envoyée qu'à GitHub.</p>
+      <label for="token">Clé d'accès (commence par <code>github_pat_</code>)</label>
+      <input type="password" id="token" autocomplete="off" spellcheck="false">
+      <div class="row"><button type="button" id="token-save">Enregistrer la clé</button></div>
+      <details style="margin-top:14px">
+        <summary>Comment créer la clé (2 minutes)</summary>
+        <ol>
+          <li>Connecté à GitHub, ouvrez <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a>.</li>
+          <li><strong>Token name</strong> : « Actualiser carte AEOW ». <strong>Expiration</strong> : 1 an.</li>
+          <li><strong>Repository access</strong> : « Only select repositories » → <strong>Zufferdi/MAPAEOW</strong>.</li>
+          <li><strong>Permissions</strong> → Repository permissions → <strong>Contents</strong> : « Read and write ». Rien d'autre.</li>
+          <li><strong>Generate token</strong>, copiez la clé et collez-la ci-dessus.</li>
+        </ol>
+      </details>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>2 · Vérifier les nouveaux articles</h2>
+    <p>Interroge le site au rythme d'une requête par seconde (environ 10 secondes).</p>
+    <div class="row"><button type="button" class="primary" id="check">Vérifier</button></div>
+    <div class="status" id="check-status" role="status" aria-live="polite"></div>
+    <ul class="list" id="changes"></ul>
+  </section>
+
+  <section class="card">
+    <h2>3 · Envoyer sur GitHub</h2>
+    <p>Enregistre les articles dans le dépôt ; la mise à jour de la carte démarre automatiquement.</p>
+    <div class="row"><button type="button" class="primary" id="send" disabled>Envoyer</button></div>
+    <div class="status" id="send-status" role="status" aria-live="polite"></div>
+  </section>
+</main>
+
+<script>
+(() => {
+  // Adresses (modifiables par paramètre d'URL pour les tests : ?wp=…&gh=…)
+  const qs = new URLSearchParams(location.search);
+  const WP = qs.get('wp') || 'https://alleyesonwagner.org/wp-json/wp/v2';
+  const GH = qs.get('gh') || 'https://api.github.com';
+  const REPO = 'Zufferdi/MAPAEOW';
+  const BRANCH = 'main';
+  const FIELDS = 'id,date,modified,link,slug,title,categories,content,excerpt';
+  const PER_PAGE = 20;
+  const MIN_INTERVAL = 1100;   // ms entre deux requêtes au site (limite hébergeur : < 2 req/s)
+  const TOKEN_KEY = 'mapaeow_gh_token';
+
+  const $ = id => document.getElementById(id);
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  let state = null;   // { posts, cats, newPosts, changed }
+
+  // ---------- clé GitHub ----------
+  function getToken() { try { return localStorage.getItem(TOKEN_KEY) || ''; } catch (e) { return ''; } }
+  function setToken(v) { try { v ? localStorage.setItem(TOKEN_KEY, v) : localStorage.removeItem(TOKEN_KEY); } catch (e) {} }
+  let memToken = getToken();
+  function refreshTokenUI() {
+    const has = !!memToken;
+    $('token-saved').classList.toggle('hidden', !has);
+    $('token-form').classList.toggle('hidden', has);
+    $('send').disabled = !(has && state && (state.newPosts.length || state.changed.length));
+  }
+  $('token-save').onclick = () => {
+    const v = $('token').value.trim();
+    if (!v) return;
+    memToken = v; setToken(v); $('token').value = ''; refreshTokenUI();
+  };
+  $('token-forget').onclick = () => { memToken = ''; setToken(''); refreshTokenUI(); };
+
+  // ---------- site WordPress (1 requête / 1,1 s) ----------
+  let last = 0;
+  async function wpGet(path, params) {
+    const url = `${WP}/${path}?${new URLSearchParams(params)}`;
+    let delay = 5000;
+    for (let attempt = 0; attempt <= 4; attempt++) {
+      const wait = MIN_INTERVAL - (Date.now() - last);
+      if (wait > 0) await sleep(wait);
+      last = Date.now();
+      let r;
+      try { r = await fetch(url, { headers: { Accept: 'application/json' } }); }
+      catch (e) {
+        if (attempt === 4) throw new Error("impossible de joindre le site (réseau, ou le site n'autorise pas cette page à le lire).");
+        await sleep(delay); delay *= 2; continue;
+      }
+      if (r.status === 400) return [];                       // au-delà de la dernière page
+      if ((r.status === 429 || r.status === 503) && attempt < 4) {
+        const ra = parseInt(r.headers.get('Retry-After') || '', 10);
+        await sleep(Number.isFinite(ra) ? ra * 1000 : delay); delay *= 2; continue;
+      }
+      if (!r.ok) throw new Error(`le site a répondu ${r.status}.`);
+      if (!(r.headers.get('content-type') || '').includes('json'))
+        throw new Error('le site a renvoyé une page web au lieu des données.');
+      return r.json();
+    }
+  }
+  async function wpAll(path, params, onPage) {
+    const items = [];
+    for (let page = 1; ; page++) {
+      const batch = await wpGet(path, { ...params, per_page: PER_PAGE, page });
+      if (!batch.length) break;
+      items.push(...batch);
+      if (onPage) onPage(page, items.length);
+      if (batch.length < PER_PAGE) break;
+    }
+    return items;
+  }
+
+  // ---------- GitHub ----------
+  function ghHeaders(extra) {
+    const h = { 'X-GitHub-Api-Version': '2022-11-28', ...extra };
+    if (memToken) h.Authorization = `Bearer ${memToken}`;
+    return h;
+  }
+  async function ghFile(path) {
+    const url = `${GH}/repos/${REPO}/contents/${path}?ref=${BRANCH}`;
+    const meta = await fetch(url, { headers: ghHeaders({ Accept: 'application/vnd.github.object+json' }) });
+    if (meta.status === 404) return { sha: null, text: null };
+    if (!meta.ok) throw ghError(meta.status);
+    const { sha } = await meta.json();
+    const raw = await fetch(url, { headers: ghHeaders({ Accept: 'application/vnd.github.raw+json' }) });
+    if (!raw.ok) throw ghError(raw.status);
+    return { sha, text: await raw.text() };
+  }
+  function b64utf8(str) {
+    const bytes = new TextEncoder().encode(str);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    return btoa(bin);
+  }
+  async function ghPut(path, text, message) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const { sha } = await ghFile(path);
+      const r = await fetch(`${GH}/repos/${REPO}/contents/${path}`, {
+        method: 'PUT',
+        headers: ghHeaders({ Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' }),
+        body: JSON.stringify({ message, content: b64utf8(text), branch: BRANCH, ...(sha ? { sha } : {}) }),
+      });
+      if (r.ok) return;
+      if (r.status === 409 && attempt === 0) continue;       // fichier modifié entre-temps : on reprend
+      throw ghError(r.status);
+    }
+  }
+  function ghError(code) {
+    const m = {
+      401: 'clé GitHub invalide ou expirée : oubliez-la et enregistrez-en une nouvelle.',
+      403: 'la clé GitHub n\'a pas le droit d\'écrire : vérifiez « Contents : Read and write » sur Zufferdi/MAPAEOW.',
+      404: 'dépôt introuvable avec cette clé : vérifiez qu\'elle donne accès à Zufferdi/MAPAEOW.',
+      422: 'GitHub a refusé le fichier.',
+    };
+    return new Error(m[code] || `GitHub a répondu ${code}.`);
+  }
+
+  // ---------- comparaison ----------
+  const rendered = v => (v && typeof v === 'object') ? (v.rendered || '') : String(v || '');
+  const titleOf = p => { const d = document.createElement('div'); d.innerHTML = rendered(p.title); return d.textContent.trim(); };
+  const fp = p => rendered(p.title) + '\u0000' + rendered(p.content);
+
+  function setStatus(id, text, kind) { const el = $(id); el.textContent = text; el.className = 'status' + (kind ? ' ' + kind : ''); }
+
+  $('check').onclick = async () => {
+    $('check').disabled = true; $('send').disabled = true; $('changes').innerHTML = ''; state = null;
+    setStatus('send-status', '');
+    try {
+      setStatus('check-status', 'Lecture des articles déjà sur la carte…');
+      const cur = await ghFile('cache/articles.json');
+      const old = cur.text ? JSON.parse(cur.text) : [];
+      const oldBySlug = new Map(old.map(p => [p.slug, p]));
+
+      setStatus('check-status', 'Interrogation du site…');
+      const cats = await wpAll('categories', { _fields: 'id,name' });
+      const posts = await wpAll('posts', { _fields: FIELDS },
+        (page, n) => setStatus('check-status', `Interrogation du site… page ${page} (${n} articles)`));
+
+      if (old.length && posts.length < old.length) {
+        setStatus('check-status', `Le site renvoie ${posts.length} articles, contre ${old.length} sur la carte. Rien ne sera envoyé : réessayez plus tard.`, 'err');
+        return;
+      }
+      const newPosts = posts.filter(p => !oldBySlug.has(p.slug));
+      const changed = posts.filter(p => oldBySlug.has(p.slug) && fp(p) !== fp(oldBySlug.get(p.slug)));
+      state = { posts, cats, newPosts, changed };
+
+      const ul = $('changes');
+      const add = (p, tag) => {
+        const li = document.createElement('li');
+        li.innerHTML = '<span class="d"></span><span class="tag"></span><span class="t"></span>';
+        li.querySelector('.d').textContent = (p.date || '').slice(0, 10);
+        li.querySelector('.tag').textContent = tag;
+        li.querySelector('.t').textContent = titleOf(p);
+        ul.appendChild(li);
+      };
+      newPosts.slice().sort((a, b) => (a.date || '').localeCompare(b.date || '')).forEach(p => add(p, 'nouveau'));
+      changed.forEach(p => add(p, 'modifié'));
+
+      if (!newPosts.length && !changed.length) setStatus('check-status', `✓ ${posts.length} articles : la carte est déjà à jour.`, 'ok');
+      else setStatus('check-status', `✓ ${posts.length} articles sur le site (${old.length} sur la carte) : ${newPosts.length} nouveau(x), ${changed.length} modifié(s).` + (memToken ? '' : '\nEnregistrez une clé GitHub (étape 1) pour les envoyer.'), 'ok');
+    } catch (e) {
+      setStatus('check-status', '✗ ' + e.message, 'err');
+    } finally {
+      $('check').disabled = false; refreshTokenUI();
+    }
+  };
+
+  $('send').onclick = async () => {
+    if (!state) return;
+    $('send').disabled = true; $('check').disabled = true;
+    try {
+      const n = state.newPosts.length, m = state.changed.length;
+      const cats = Object.fromEntries(state.cats.map(c => [String(c.id), c.name]));
+      setStatus('send-status', 'Envoi des catégories…');
+      await ghPut('cache/categories.json', JSON.stringify(cats), '📰 Actualisation des catégories');
+      setStatus('send-status', 'Envoi des articles…');
+      await ghPut('cache/articles.json', JSON.stringify(state.posts),
+        `📰 Actualisation des articles (${n} nouveau(x), ${m} modifié(s))`);
+      $('send-status').className = 'status ok';
+      $('send-status').innerHTML = '✓ Envoyé. La carte se met à jour (environ 10 minutes) : <a target="_blank" rel="noopener" href="https://github.com/Zufferdi/MAPAEOW/actions">suivre dans Actions</a>.';
+      state = null; $('changes').innerHTML = '';
+    } catch (e) {
+      setStatus('send-status', '✗ ' + e.message, 'err');
+      $('send').disabled = false;
+    } finally {
+      $('check').disabled = false;
+    }
+  };
+
+  refreshTokenUI();
+})();
+</script>
+</body>
+</html>

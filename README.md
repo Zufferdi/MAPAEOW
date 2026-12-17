@@ -121,7 +121,7 @@ Le commit automatique met à jour `data.json` et les fichiers du cache.
 ### Actualiser les articles
 
 Le site refuse son API aux serveurs de GitHub. Les nouveaux articles se récupèrent
-depuis un ordinateur de l'équipe avec `python actualiser_articles.py --envoyer`
+depuis un ordinateur de l'équipe : page [actualiser.html](https://zufferdi.github.io/MAPAEOW/actualiser.html) (un clic, rien à installer) ou `python actualiser_articles.py --envoyer`
 (voir [ACTUALISER.md](ACTUALISER.md)) ; l'envoi de `cache/articles.json` déclenche
 la mise à jour de la carte. Hors option `refresh`, le pipeline n'appelle plus le site.
 
