@@ -1,0 +1,676 @@
+'use strict';
+
+// ============================================================
+// STATE
+// ============================================================
+const state = {
+  entities: [],
+  meta: {},
+  filters: {
+    types: new Set(),         // 'PERSON', 'ORG'
+    langs: new Set(),          // 'fr', 'en', 'ru'
+    onlySanctioned: false,
+    search: '',
+  },
+  selectedKey: null,
+};
+
+let sanctionsByKey = {};       // ../sanctions.json, uniquement status=confirmed
+let sanctionsMeta = {};
+let articlesById = {};         // chargé depuis ../data.json pour avoir les titres/dates
+let placesById = {};
+let allPlaces = [];            // array de tous les lieux (pour recherche unifiée)
+let allArticles = [];          // array de tous les articles (pour recherche unifiée)
+let entitySummaries = {};      // chargé depuis ../entity_summaries.json (résumés Claude API)
+
+// Langue active (synchronisée avec la carte via localStorage)
+let LANG = 'fr';
+try {
+  const stored = localStorage.getItem('inpact_lang');
+  if (stored === 'fr' || stored === 'en') LANG = stored;
+} catch (e) {}
+
+// Libellés de l'interface (FR / EN)
+const UI = {
+  fr: { person: 'Personne', org: 'Organisation', persons: 'Personnes', orgs: 'Organisations',
+        mentions: 'Mentions', places: 'Lieux liés', ents: 'Entités liées', period: 'Période',
+        langs: 'Langues', coPlaces: 'Lieux co-mentionnés', coEnts: 'Entités co-mentionnées',
+        inv1: 'enquête', invN: 'enquêtes', back: '← Retour', print: 'Exporter / Imprimer', copy: 'Copier le lien',
+        copied: '✓ Copié', entities: 'entités', none: 'Aucune entité ne correspond aux filtres.',
+        pick: 'Sélectionne une entité pour voir sa fiche, ses articles et ses liens.',
+        search: 'Rechercher une personne, une organisation…' },
+  en: { person: 'Person', org: 'Organization', persons: 'People', orgs: 'Organizations',
+        mentions: 'Mentions', places: 'Related places', ents: 'Related entities', period: 'Period',
+        langs: 'Languages', coPlaces: 'Co-mentioned places', coEnts: 'Co-mentioned entities',
+        inv1: 'investigation', invN: 'investigations', back: '← Back', print: 'Export / Print', copy: 'Copy link',
+        copied: '✓ Copied', entities: 'entities', none: 'No entity matches the filters.',
+        pick: 'Select an entity to see its card, articles and links.',
+        search: 'Search for a person, an organization…' },
+};
+function u(k) { return (UI[LANG] || UI.fr)[k]; }
+
+// Nom affiché selon la langue (name = français, name_en = anglais si différent)
+function displayName(e) {
+  return (LANG === 'en' && e && e.name_en) || (e && e.name) || '';
+}
+
+// ============================================================
+// LOAD
+// ============================================================
+async function loadAll() {
+  try {
+    // Charge en parallèle : entities.json, data.json (titres articles + lieux), entity_summaries.json (résumés Claude API)
+    const [entitiesResp, dataResp, summariesResp, sanctionsResp] = await Promise.all([
+      fetch('../entities.json').catch(() => null),
+      fetch('../data.json').catch(() => null),
+      fetch('../entity_summaries.json').catch(() => null),
+      fetch('../sanctions.json').catch(() => null),
+    ]);
+    if (!entitiesResp || !entitiesResp.ok) {
+      throw new Error("entities.json introuvable. Lance d'abord pipeline.py.");
+    }
+    const entitiesData = await entitiesResp.json();
+    state.entities = entitiesData.entities || [];
+    state.meta = entitiesData._meta || {};
+
+    if (dataResp && dataResp.ok) {
+      const data = await dataResp.json();
+      allArticles = data.articles || [];
+      allPlaces = data.places || [];
+      articlesById = Object.fromEntries(allArticles.map(a => [a.id, a]));
+      placesById = Object.fromEntries(allPlaces.map(p => [p.id, p]));
+    }
+
+    if (summariesResp && summariesResp.ok) {
+      const sumData = await summariesResp.json();
+      entitySummaries = sumData.summaries || {};
+    }
+
+    // Sanctions : on n'affiche QUE les correspondances validées à la main.
+    // Les "candidate" (simple homonymie possible) restent dans sanctions_review.md.
+    if (sanctionsResp && sanctionsResp.ok) {
+      const sData = await sanctionsResp.json();
+      sanctionsMeta = sData._meta || {};
+      Object.entries(sData.entities || {}).forEach(([k, v]) => {
+        if (v && v.status === 'confirmed' && (v.matches || []).length) sanctionsByKey[k] = v;
+      });
+    }
+
+    initFilters();
+    render();
+  } catch (e) {
+    document.getElementById('list-pane').innerHTML =
+      `<div class="list-empty">⚠ Erreur de chargement<br><br>${escapeHtml(e.message)}</div>`;
+  }
+}
+
+// ============================================================
+// FILTERS
+// ============================================================
+function initFilters() {
+  // Types : compte
+  const typeCounts = { PERSON: 0, ORG: 0 };
+  const langCounts = {};
+  state.entities.forEach(e => {
+    typeCounts[e.type] = (typeCounts[e.type] || 0) + 1;
+    Object.keys(e.langs || {}).forEach(lang => {
+      langCounts[lang] = (langCounts[lang] || 0) + 1;
+    });
+  });
+
+  const typesEl = document.getElementById('type-chips');
+  typesEl.innerHTML = '';
+  [['PERSON', u('persons')], ['ORG', u('orgs')]].forEach(([key, label]) => {
+    const btn = document.createElement('button');
+    btn.className = 'chip';
+    btn.dataset.type = key;
+    btn.innerHTML = `<span>${label}</span><span class="chip-count">${typeCounts[key] || 0}</span>`;
+    btn.addEventListener('click', () => {
+      if (state.filters.types.has(key)) state.filters.types.delete(key);
+      else state.filters.types.add(key);
+      render();
+    });
+    typesEl.appendChild(btn);
+  });
+
+  const langsEl = document.getElementById('lang-chips');
+  langsEl.innerHTML = '';
+  const langLabels = { fr: 'FR', en: 'EN', ru: 'RU', ar: 'AR' };
+  Object.entries(langCounts).sort((a,b) => b[1]-a[1]).forEach(([lang, count]) => {
+    const btn = document.createElement('button');
+    btn.className = 'chip';
+    btn.dataset.lang = lang;
+    btn.innerHTML = `<span>${langLabels[lang] || lang.toUpperCase()}</span><span class="chip-count">${count}</span>`;
+    btn.addEventListener('click', () => {
+      if (state.filters.langs.has(lang)) state.filters.langs.delete(lang);
+      else state.filters.langs.add(lang);
+      render();
+    });
+    langsEl.appendChild(btn);
+  });
+
+
+  // Sanctions chip
+  const sanctionChip = document.querySelector('[data-sanctioned="1"]');
+  const sanctionCount = state.entities.filter(e => sanctionsByKey[e.key]).length;
+  document.getElementById('sanction-count').textContent = sanctionCount;
+  if (!sanctionCount) {
+    // Aucune sanction validée : on masque tout le groupe « Statut »
+    ['status-divider', 'status-label', 'status-chips'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.style.display = 'none';
+    });
+  }
+  sanctionChip.addEventListener('click', () => {
+    state.filters.onlySanctioned = !state.filters.onlySanctioned;
+    render();
+  });
+
+  // Search
+  const searchInput = document.getElementById('search-input');
+  const searchClear = document.getElementById('search-clear');
+  // Initialise depuis l'URL (permaliens)
+  if (state.filters.search) {
+    searchInput.value = state.filters.search;
+    searchClear.classList.add('visible');
+  }
+
+  // Crée le dropdown unifié sous le champ de recherche
+  let searchDropdown = document.getElementById('search-dropdown-unified');
+  if (!searchDropdown) {
+    searchDropdown = document.createElement('div');
+    searchDropdown.id = 'search-dropdown-unified';
+    searchDropdown.className = 'search-dropdown';
+    searchInput.parentElement.appendChild(searchDropdown);
+  }
+
+  function buildUnifiedResults(query) {
+    const q = query.toLowerCase().trim();
+    if (q.length < 2) return { places: [], articles: [] };
+
+    // Lieux : nom / pays
+    const places = allPlaces
+      .filter(p => p.name.toLowerCase().includes(q) || (p.country || '').toLowerCase().includes(q))
+      .sort((a, b) => (b.articles?.length || 0) - (a.articles?.length || 0))
+      .slice(0, 5);
+
+    // Articles : titre / excerpt
+    const articles = allArticles
+      .filter(a => (a.title || '').toLowerCase().includes(q) || (a.excerpt || '').toLowerCase().includes(q))
+      .slice(0, 4);
+
+    return { places, articles };
+  }
+
+  function renderUnifiedDropdown(query) {
+    const { places, articles } = buildUnifiedResults(query);
+    if (places.length === 0 && articles.length === 0) {
+      searchDropdown.classList.remove('open');
+      searchDropdown.innerHTML = '';
+      return;
+    }
+    let html = '';
+    if (places.length) {
+      const label = LANG === 'en' ? 'Places (open in map)' : 'Lieux (ouvrir sur la carte)';
+      html += `<div class="search-section-label">${label}</div>`;
+      html += places.map(p => `<a class="search-item" href="../#place=${encodeURIComponent(p.id)}" target="_blank" rel="noopener">
+        <span class="search-item-icon">●</span>
+        <span class="search-item-name">${escapeHtml(p.name)}</span>
+        <span class="search-item-meta">${escapeHtml(p.country || '')} · ${p.articles?.length || 0}</span>
+      </a>`).join('');
+    }
+    if (articles.length) {
+      const label = LANG === 'en' ? 'Investigations' : 'Enquêtes';
+      html += `<div class="search-section-label">${label}</div>`;
+      html += articles.map(a => `<a class="search-item" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">
+        <span class="search-item-icon">▢</span>
+        <span class="search-item-name">${escapeHtml(a.title || '')}</span>
+        <span class="search-item-meta">${escapeHtml((a.lang || '').toUpperCase())} · ${escapeHtml((a.date || '').slice(0, 7))}</span>
+      </a>`).join('');
+    }
+    searchDropdown.innerHTML = html;
+    searchDropdown.classList.add('open');
+  }
+
+  searchInput.addEventListener('input', e => {
+    state.filters.search = e.target.value.toLowerCase();
+    searchClear.classList.toggle('visible', state.filters.search.length > 0);
+    render();
+    renderUnifiedDropdown(e.target.value);
+  });
+  searchInput.addEventListener('focus', e => {
+    if (e.target.value.length >= 2) renderUnifiedDropdown(e.target.value);
+  });
+  searchClear.addEventListener('click', () => {
+    searchInput.value = '';
+    state.filters.search = '';
+    searchClear.classList.remove('visible');
+    searchDropdown.classList.remove('open');
+    searchInput.focus();
+    render();
+  });
+  // Click outside : ferme dropdown (sans vider la recherche)
+  document.addEventListener('click', e => {
+    if (!searchInput.parentElement.contains(e.target)) {
+      searchDropdown.classList.remove('open');
+    }
+  });
+  // Slash pour focus search
+  document.addEventListener('keydown', e => {
+    if (e.key === '/' && document.activeElement !== searchInput) {
+      e.preventDefault();
+      searchInput.focus();
+    }
+    if (e.key === 'Escape') {
+      if (searchDropdown.classList.contains('open')) {
+        searchDropdown.classList.remove('open');
+        return;
+      }
+      if (state.selectedKey) {
+        state.selectedKey = null;
+        render();
+      }
+    }
+  });
+}
+
+function applyFilters(entities) {
+  const f = state.filters;
+  return entities.filter(e => {
+    if (f.types.size && !f.types.has(e.type)) return false;
+    if (f.langs.size) {
+      const has = Object.keys(e.langs || {}).some(l => f.langs.has(l));
+      if (!has) return false;
+    }
+    if (f.onlySanctioned && !sanctionsByKey[e.key]) return false;
+    if (f.search) {
+      const haystack = (e.name + ' ' + (e.name_en || '') + ' ' + (e.notes || '')).toLowerCase();
+      if (!haystack.includes(f.search)) return false;
+    }
+    return true;
+  });
+}
+
+// ============================================================
+// RENDER
+// ============================================================
+function render() {
+  // Reflect chip active states
+  document.querySelectorAll('[data-type]').forEach(c => {
+    c.classList.toggle('active', state.filters.types.has(c.dataset.type));
+  });
+  document.querySelectorAll('[data-lang]').forEach(c => {
+    c.classList.toggle('active', state.filters.langs.has(c.dataset.lang));
+  });
+  document.querySelector('[data-sanctioned="1"]').classList.toggle('active', state.filters.onlySanctioned);
+
+  const filtered = applyFilters(state.entities);
+  document.getElementById('filter-status').textContent =
+    filtered.length === state.entities.length
+      ? `${filtered.length} ${u('entities')}`
+      : `${filtered.length} / ${state.entities.length} ${u('entities')}`;
+
+  renderList(filtered);
+  renderDetail();
+  writeUrlState();
+}
+
+function renderList(entities) {
+  const pane = document.getElementById('list-pane');
+  if (!entities.length) {
+    pane.innerHTML = `<div class="list-empty">${u('none')}</div>`;
+    return;
+  }
+  // On limite l'affichage initial pour les perfs (mais le scroll va bien jusqu'à 5000)
+  const max = 500;
+  const slice = entities.slice(0, max);
+  pane.innerHTML = slice.map(e => {
+    const langPills = Object.keys(e.langs || {})
+      .sort()
+      .map(l => `<span class="lang-pill">${escapeHtml(l)}</span>`)
+      .join('');
+    const isSelected = e.key === state.selectedKey;
+    const typeClass = e.type === 'PERSON' ? 'person' : 'org';
+    const typeLetter = e.type === 'PERSON' ? 'P' : 'O';
+    const sanctionFlag = sanctionsByKey[e.key]
+      ? `<span class="sanction-flag">● ${LANG === 'en' ? 'sanctioned' : 'sanctionnée'}</span>` : '';
+    return `<div class="entity-row${isSelected ? ' selected' : ''}" data-key="${escapeHtml(e.key)}">
+      <div class="entity-type-badge ${typeClass}" title="${e.type}">${typeLetter}</div>
+      <div class="entity-main">
+        <div class="entity-name">${escapeHtml(displayName(e))}</div>
+        <div class="entity-meta">
+          <span>${e.type === 'PERSON' ? u('person') : u('org')}</span>
+          ${e.first_seen ? `<span>${e.first_seen.slice(0,4)}${e.last_seen && e.last_seen.slice(0,4) !== e.first_seen.slice(0,4) ? '–' + e.last_seen.slice(0,4) : ''}</span>` : ''}
+          ${sanctionFlag}
+        </div>
+      </div>
+      <div class="entity-langs">${langPills}</div>
+      <div class="entity-count">${e.count}</div>
+    </div>`;
+  }).join('') + (entities.length > max
+    ? `<div class="list-empty">Plus de ${max} entités. Affine la recherche pour voir le reste.</div>`
+    : '');
+  pane.querySelectorAll('.entity-row').forEach(row => {
+    row.addEventListener('click', () => {
+      state.selectedKey = row.dataset.key;
+      render();
+      // Sur mobile, afficher le detail-pane
+      document.getElementById('detail-pane').classList.add('open');
+    });
+  });
+}
+
+function renderDetail() {
+  const pane = document.getElementById('detail-pane');
+  const ent = state.entities.find(e => e.key === state.selectedKey);
+  if (!ent) {
+    pane.classList.add('empty');
+    pane.classList.remove('open');
+    pane.innerHTML = `<div class="detail-empty-text">${u('pick')}</div>`;
+    return;
+  }
+  pane.classList.remove('empty');
+
+  // Articles enrichis (titre, date, catégorie, langue, url) via articlesById
+  const articles = (ent.articles || [])
+    .map(id => articlesById[id])
+    .filter(Boolean)
+    .sort((a, b) => b.date.localeCompare(a.date));
+
+  // Lieux co-mentionnés
+  const coPlaces = ent.co_places || [];
+  // Entités co-mentionnées
+  const coEntities = ent.co_entities || [];
+
+  const langPills = Object.entries(ent.langs || {})
+    .sort((a,b) => b[1]-a[1])
+    .map(([l, c]) => `<span class="lang-pill">${escapeHtml(l)} · ${c}</span>`)
+    .join(' ');
+
+  const dateRange = ent.first_seen
+    ? (ent.first_seen === ent.last_seen
+        ? formatDate(ent.first_seen)
+        : `${formatDate(ent.first_seen)} → ${formatDate(ent.last_seen)}`)
+    : '—';
+
+  pane.innerHTML = `
+    <button class="detail-back" id="detail-back">${u('back')}</button>
+    <div class="detail-inner">
+      <div class="detail-eyebrow">${ent.type === 'PERSON' ? u('person') : u('org')}</div>
+      <h1 class="detail-name">${escapeHtml(displayName(ent))}</h1>
+
+      <div class="detail-stats">
+        <div>
+          <div class="detail-stat-num">${ent.count}</div>
+          <div class="detail-stat-label">${u('mentions')}</div>
+        </div>
+        <div>
+          <div class="detail-stat-num">${(coPlaces).length}</div>
+          <div class="detail-stat-label">${u('places')}</div>
+        </div>
+        <div>
+          <div class="detail-stat-num">${coEntities.length}</div>
+          <div class="detail-stat-label">${u('ents')}</div>
+        </div>
+        <div style="flex:1"></div>
+        <div style="text-align:right">
+          <div class="detail-stat-label" style="margin-bottom:4px">${u('period')}</div>
+          <div style="font-family:var(--mono);font-size:12px;color:var(--text-dim)">${dateRange}</div>
+        </div>
+      </div>
+
+      ${ent.notes ? `
+      <div class="detail-section">
+        <div class="detail-section-title">${LANG === 'en' ? 'Editorial note (in French)' : 'Note éditoriale'}</div>
+        <div class="detail-notes">${escapeHtml(ent.notes)}</div>
+      </div>` : ''}
+
+      ${(() => {
+        const sum = entitySummaries[ent.key];
+        if (!sum) return '';
+        // Récupère le résumé dans la langue active, fallback sur l'autre
+        const text = sum[LANG] || sum.fr || sum.en;
+        if (!text) return '';
+        const label = LANG === 'en' ? 'AI-generated summary (check the investigations)' : 'Synthèse générée par IA (à vérifier dans les enquêtes)';
+        return `
+        <div class="detail-section">
+          <div class="detail-section-title">${label}</div>
+          <div class="detail-summary">${escapeHtml(text)}</div>
+        </div>`;
+      })()}
+
+      ${(() => {
+        const sanc = sanctionsByKey[ent.key];
+        if (!sanc) return '';
+        const en = LANG === 'en';
+        return `
+        <div class="detail-section">
+          <div class="detail-section-title">${en ? 'Sanctions' : 'Sanctions'}</div>
+          <div class="sanction-list">
+            ${sanc.matches.map(m => `
+              <a class="sanction-card" href="${escapeHtml(m.url)}" target="_blank" rel="noopener">
+                <div class="sanction-card-name">${escapeHtml(m.name)}</div>
+                <div class="sanction-card-lists">${(m.datasets || []).map(escapeHtml).join('<br>')}</div>
+              </a>`).join('')}
+          </div>
+          <div class="sanction-source">
+            ${en ? 'Source' : 'Source'} : <a href="https://www.opensanctions.org/" target="_blank" rel="noopener">OpenSanctions</a>
+            (CC BY-NC 4.0)${sanctionsMeta.generated ? ` · ${en ? 'checked' : 'vérifié le'} ${escapeHtml(sanctionsMeta.generated)}` : ''}
+          </div>
+        </div>`;
+      })()}
+
+      ${langPills ? `
+      <div class="detail-section">
+        <div class="detail-section-title">${u('langs')}</div>
+        ${langPills}
+      </div>` : ''}
+
+      ${coPlaces.length ? `
+      <div class="detail-section">
+        <div class="detail-section-title">${u('coPlaces')}</div>
+        <div class="related-pills">
+          ${coPlaces.slice(0, 20).map(cp => `
+            <a class="related-pill" href="../#place=${encodeURIComponent(cp.place_id || '')}" target="_blank" rel="noopener">
+              ${escapeHtml(cp.place)}
+              <span class="count">${cp.count}</span>
+            </a>
+          `).join('')}
+        </div>
+      </div>` : ''}
+
+      ${coEntities.length ? `
+      <div class="detail-section">
+        <div class="detail-section-title">${u('coEnts')}</div>
+        <div class="related-pills">
+          ${coEntities.slice(0, 15).map(ce => {
+            const otherEnt = state.entities.find(x => x.key === ce.key);
+            const otherType = otherEnt ? otherEnt.type : 'PERSON';
+            return `<button class="related-pill entity" data-type="${otherType}" data-jump-key="${escapeHtml(ce.key)}">
+              ${escapeHtml(displayName(otherEnt) || ce.name)}
+              <span class="count">${ce.count}</span>
+            </button>`;
+          }).join('')}
+        </div>
+      </div>` : ''}
+
+      <div class="detail-section">
+        <div class="detail-section-title">${articles.length} ${articles.length === 1 ? u('inv1') : u('invN')}</div>
+        <div class="detail-articles">
+          ${articles.map(a => `
+            <a class="article-card" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">
+              <div class="article-meta">
+                <span class="article-category">${escapeHtml(a.category || '—')}</span>
+                <span>${formatDate(a.date)} · ${escapeHtml((a.lang || '').toUpperCase())}</span>
+              </div>
+              <div class="article-title">${escapeHtml(a.title || '(sans titre)')}</div>
+            </a>
+          `).join('')}
+        </div>
+      </div>
+
+      <div class="detail-actions">
+        <button class="action-btn primary" id="action-print">${u('print')}</button>
+        <button class="action-btn" id="action-copy">${u('copy')}</button>
+      </div>
+    </div>
+  `;
+
+  // Wire actions
+  document.getElementById('action-print').addEventListener('click', () => window.print());
+  document.getElementById('action-copy').addEventListener('click', () => {
+    const url = `${window.location.origin}${window.location.pathname}#entity=${encodeURIComponent(ent.key)}`;
+    navigator.clipboard.writeText(url).then(() => {
+      const btn = document.getElementById('action-copy');
+      const original = btn.textContent;
+      btn.textContent = u('copied');
+      setTimeout(() => { btn.textContent = original; }, 1500);
+    }).catch(() => {});
+  });
+  document.getElementById('detail-back').addEventListener('click', () => {
+    pane.classList.remove('open');
+  });
+  pane.querySelectorAll('[data-jump-key]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.selectedKey = btn.dataset.jumpKey;
+      render();
+      pane.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+}
+
+// ============================================================
+// HELPERS
+// ============================================================
+function escapeHtml(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+const monthsFR = ['JAN', 'FÉV', 'MAR', 'AVR', 'MAI', 'JUIN', 'JUIL', 'AOÛT', 'SEPT', 'OCT', 'NOV', 'DÉC'];
+function formatDate(iso) {
+  if (!iso) return '—';
+  const [y, m, d] = iso.split('-');
+  if (!y || !m) return iso;
+  const monthIdx = parseInt(m, 10) - 1;
+  const month = monthsFR[monthIdx] || m;
+  return `${parseInt(d || '1', 10)} ${month} ${y}`;
+}
+
+// ============================================================
+// URL STATE SYNC (lecture / écriture pour permaliens)
+// ============================================================
+function readUrlState() {
+  // Hash : entity sélectionnée (utilise # pour ne pas casser le partage)
+  const params = new URLSearchParams(window.location.hash.slice(1));
+  if (params.has('entity')) {
+    state.selectedKey = params.get('entity');
+  }
+  // Query string : filtres
+  const qparams = new URLSearchParams(window.location.search);
+  if (qparams.has('type')) {
+    qparams.get('type').split(',').forEach(t => {
+      if (t === 'PERSON' || t === 'ORG') state.filters.types.add(t);
+    });
+  }
+  if (qparams.has('lang')) {
+    qparams.get('lang').split(',').forEach(l => {
+      if (l) state.filters.langs.add(l);
+    });
+  }
+
+  if (qparams.get('sanctioned') === '1') {
+    state.filters.onlySanctioned = true;
+  }
+  if (qparams.has('q')) {
+    state.filters.search = qparams.get('q').toLowerCase();
+  }
+}
+
+function writeUrlState() {
+  const qparams = new URLSearchParams();
+  if (state.filters.types.size) {
+    qparams.set('type', [...state.filters.types].join(','));
+  }
+  if (state.filters.langs.size) {
+    qparams.set('lang', [...state.filters.langs].join(','));
+  }
+
+  if (state.filters.onlySanctioned) {
+    qparams.set('sanctioned', '1');
+  }
+  if (state.filters.search) {
+    qparams.set('q', state.filters.search);
+  }
+  const search = qparams.toString();
+  const hash = state.selectedKey ? `#entity=${encodeURIComponent(state.selectedKey)}` : '';
+  const newUrl = window.location.pathname
+    + (search ? '?' + search : '')
+    + hash;
+  // Évite les history.pushState qui spam l'historique du browser
+  window.history.replaceState(null, '', newUrl);
+}
+
+// ============================================================
+// LANGUAGE SWITCH (synchronisé avec la carte via localStorage)
+// ============================================================
+function applyLanguageSwitch() {
+  // Met à jour les boutons du switch
+  document.querySelectorAll('[data-set-lang]').forEach(b => {
+    b.classList.toggle('active', b.dataset.setLang === LANG);
+  });
+
+  // Met à jour le label "Carte" en EN
+  const mapLabel = document.getElementById('header-link-map-label');
+  if (mapLabel) mapLabel.textContent = LANG === 'en' ? 'Map' : 'Carte';
+
+  // Place les chips Type/Statut en EN si besoin (basique, pour le switch initial)
+  document.querySelectorAll('.filter-label').forEach(el => {
+    const txt = el.textContent.trim();
+    if (LANG === 'en') {
+      if (txt === 'Type') el.textContent = 'Type';
+      else if (txt === 'Langue') el.textContent = 'Language';
+      else if (txt === 'Statut') el.textContent = 'Status';
+    } else {
+      if (txt === 'Type') el.textContent = 'Type';
+      else if (txt === 'Language') el.textContent = 'Langue';
+      else if (txt === 'Status') el.textContent = 'Statut';
+    }
+  });
+
+  // Libellés des chips de type et du champ de recherche
+  document.querySelectorAll('[data-type] > span:first-child').forEach(el => {
+    const chip = el.parentElement;
+    if (chip.classList.contains('chip')) el.textContent = chip.dataset.type === 'PERSON' ? u('persons') : u('orgs');
+  });
+  const searchEl = document.getElementById('search-input');
+  if (searchEl) searchEl.placeholder = u('search');
+
+  // Mémorise dans localStorage (sera lu par la carte)
+  try { localStorage.setItem('inpact_lang', LANG); } catch (e) {}
+
+  // Document lang attribute
+  document.documentElement.lang = LANG;
+}
+
+function setupLanguageSwitch() {
+  document.querySelectorAll('[data-set-lang]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      LANG = btn.dataset.setLang;
+      applyLanguageSwitch();
+      render();  // re-render pour mettre à jour les résumés
+    });
+  });
+  applyLanguageSwitch();
+}
+
+// ============================================================
+// BOOT
+// ============================================================
+readUrlState();
+setupLanguageSwitch();
+loadAll();
