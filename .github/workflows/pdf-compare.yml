@@ -1,0 +1,28 @@
+name: PDF extraction comparison (temporaire)
+
+on:
+  push:
+    branches: [pdf-extraction-test]
+    paths: ["tools/compare_pdf_extraction.py", ".github/workflows/pdf-compare.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: pip install requests "pypdf>=4" pymupdf pdfplumber
+      - run: python -u tools/compare_pdf_extraction.py
+      - name: Commit des résultats sur la branche de test
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pdf-compare
+          git commit -m "Résultats de la comparaison PDF" || exit 0
+          git push
