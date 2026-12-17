@@ -43,6 +43,10 @@ on:
         description: "Min. mentions pour générer un résumé d'entité (défaut: 2)"
         type: string
         default: "2"
+      match_sanctions:
+        description: "Croiser les entités avec les listes de sanctions (OpenSanctions)"
+        type: boolean
+        default: true
   schedule:
     - cron: "0 4 * * 1"
 
@@ -157,6 +161,15 @@ jobs:
             python -u generate_entity_summaries.py --lang "$LANG" $MODE_ARGS
           done
 
+      - name: Match sanctions (OpenSanctions)
+        # Sur schedule : toujours. Sur dispatch : selon input (défaut oui).
+        # Non bloquant : si OpenSanctions est indisponible, la carte est quand même mise à jour.
+        if: |
+          github.event_name == 'schedule' ||
+          github.event.inputs.match_sanctions != 'false'
+        continue-on-error: true
+        run: python -u match_sanctions.py
+
       - name: Inspect outputs
         if: always()
         run: |
@@ -170,6 +183,8 @@ jobs:
           [ -f place_summaries.json ] && python -c "import json; print(json.dumps(json.load(open('place_summaries.json'))['_meta'], indent=2))" || echo "place_summaries.json absent"
           echo "=== entity_summaries.json _meta ==="
           [ -f entity_summaries.json ] && python -c "import json; print(json.dumps(json.load(open('entity_summaries.json'))['_meta'], indent=2))" || echo "entity_summaries.json absent"
+          echo "=== sanctions.json _meta ==="
+          [ -f sanctions.json ] && python -c "import json; print(json.dumps(json.load(open('sanctions.json'))['_meta'], indent=2))" || echo "sanctions.json absent"
           echo "=== cache/ ==="
           [ -d cache ] && ls -la cache/ || echo "cache/ absent"
 
@@ -184,6 +199,8 @@ jobs:
           [ -f entities_curation.json ] && git add entities_curation.json
           [ -f place_summaries.json ] && git add place_summaries.json
           [ -f entity_summaries.json ] && git add entity_summaries.json
+          [ -f sanctions.json ] && git add sanctions.json
+          [ -f sanctions_review.md ] && git add sanctions_review.md
           [ -d cache ] && git ls-files --others --exclude-standard cache/ | xargs -r git add
           [ -d cache ] && git add -u cache/
           [ -f place_aliases.json ] && git add place_aliases.json
