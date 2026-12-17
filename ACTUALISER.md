@@ -9,6 +9,27 @@ lieux, entités, résumés, sanctions, publication de la carte.
 on attend : le script récupère à chaque fois **tous** les articles, y compris
 ceux publiés entre-temps et ceux modifiés depuis.
 
+## Méthode la plus simple : la page « Actualiser »
+
+Ouvrir **https://zufferdi.github.io/MAPAEOW/actualiser.html**, puis :
+
+1. **La première fois seulement** : créer une clé GitHub et la coller dans la page
+   (la page explique comment : 2 minutes). Elle reste enregistrée dans ce navigateur.
+2. Cliquer **Vérifier** : la page liste les articles nouveaux et modifiés.
+3. Cliquer **Envoyer** : la carte se met à jour toute seule (environ 10 minutes).
+
+Rien à installer. C'est votre navigateur qui interroge le site, au rythme d'une
+requête par seconde, depuis votre connexion : le filtre de l'hébergeur l'accepte.
+
+La clé ne donne accès qu'au contenu de ce dépôt. Elle n'est envoyée qu'à GitHub
+et reste dans le navigateur où elle a été enregistrée (bouton « Oublier la clé »
+pour l'effacer, par exemple sur un ordinateur partagé).
+
+Si la page affiche « impossible de joindre le site », le site n'autorise pas
+cette lecture depuis une autre page : utiliser alors le script ci-dessous.
+
+## Ou avec le script Python
+
 ## Ce qu'il faut (une seule fois)
 
 - **Python 3.8 ou plus** : python.org/downloads (sous Windows, cocher
