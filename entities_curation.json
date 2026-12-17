@@ -12,6 +12,7 @@
     "ag ahmed",
     "airbus",
     "akademika anokhina",
+    "akm",
     "al jufra",
     "al kadim",
     "al marj",
@@ -36,6 +37,7 @@
     "azawad",
     "baché",
     "bangui 4ème ardt 4ème ardt gobongo 6",
+    "barrickcom",
     "basedonmobiledata",
     "bauteile von sprengsätzen",
     "bayraktar",
@@ -48,6 +50,7 @@
     "blaise pascal",
     "blanc rouge",
     "boda",
+    "boganda",
     "bokar sangarérussie-mali",
     "boni camp",
     "boni camp100",
@@ -73,7 +76,9 @@
     "dasgewehr",
     "dass diese einrichtung",
     "datenquelle zubewahren",
+    "ddc",
     "dead",
+    "dead body 1",
     "department of treasury",
     "deuten darauf hin",
     "diallo",
@@ -106,6 +111,7 @@
     "gelegentlich",
     "gerjon",
     "gewalt",
+    "gia",
     "goni",
     "goni habé",
     "gossi",
@@ -152,6 +158,7 @@
     "lefusil",
     "lepremier",
     "liter m",
+    "lotan",
     "m sall",
     "maersk",
     "magazinfür diese",
@@ -191,10 +198,13 @@
     "ngotto",
     "nia ouro",
     "oleinikova",
+    "origine étrangères",
     "osh",
     "ouattara",
     "pantsir",
     "passnummer",
+    "photo 3",
+    "photo 4",
     "planche",
     "primakov",
     "private military company",
@@ -222,10 +232,12 @@
     "samuel",
     "savestedoubléekaki",
     "schnell",
+    "sdfa",
     "seewassim nasr",
     "serge",
     "sesprincipales activitésdanslepayset",
     "seth",
+    "sgs gems",
     "shahed",
     "skripal",
     "sofara",
@@ -263,9 +275,12 @@
     "vhf",
     "volkoff",
     "vyacheslav",
+    "wagner mercenaries",
+    "wagner se",
     "warnung",
     "western central africa",
     "wing loong",
+    "wmb",
     "worden waren",
     "yirma",
     "zivilbevölkerung",
@@ -316,7 +331,9 @@
       "Yevgeny Prigozhin's",
       "Prigojine -",
       "Prigozhine",
-      "Evgueni Prigojine"
+      "Evgueni Prigojine",
+      "eugène prigojine",
+      "Eugène Prigojine"
     ],
     "notes": "Fondateur de Wagner Group et de Concord Catering. Architecte de l'Internet Research Agency (Olgino). Mort dans un crash d'avion le 23 août 2023, deux mois après sa mutinerie contre le commandement militaire russe.",
     "name_en": "Yevgeny Prigozhin"
@@ -492,7 +509,9 @@
       "Dmitri Sytyi",
       "Dmitry Sytyi",
       "Sytyi",
-      "Dimitry Sytyi"
+      "Dimitry Sytyi",
+      "Wagner Dimitry Sytyi",
+      "wagner dimitry sytyi"
     ],
     "notes": "Cadre de l'écosystème Prigojine en Centrafrique, responsable d'Africa Politology et de la Russian House à Bangui."
   },
@@ -1107,7 +1126,13 @@
     "keep": true,
     "type": "ORG",
     "canonical_name": "DIRPA",
-    "notes": "Direction de l'Information et des Relations Publiques de l'Armée malienne, principal canal de communication officielle de la junte sur les opérations militaires."
+    "notes": "Direction de l'Information et des Relations Publiques de l'Armée malienne, principal canal de communication officielle de la junte sur les opérations militaires.",
+    "aliases": [
+      "the Malian Armed Forces Communication Department",
+      "the malian armed forces communication department",
+      "Direction de la Communication des Forces Armées Maliennes",
+      "direction de la communication des forces armées maliennes"
+    ]
   },
   "msf": {
     "keep": false
@@ -1409,7 +1434,11 @@
     "keep": true,
     "type": "ORG",
     "canonical_name": "Afrique Media",
-    "notes": "Chaîne TV pan-africaine basée à Yaoundé (Cameroun), reconnue pour ses positions pro-russes et anti-occidentales. Principal relais audiovisuel du discours pro-Wagner en Afrique francophone."
+    "notes": "Chaîne TV pan-africaine basée à Yaoundé (Cameroun), reconnue pour ses positions pro-russes et anti-occidentales. Principal relais audiovisuel du discours pro-Wagner en Afrique francophone.",
+    "aliases": [
+      "afrique média",
+      "Afrique Média"
+    ]
   },
   "patriot media": {
     "keep": true,
@@ -1453,7 +1482,9 @@
     "canonical_name": "Methè Media",
     "aliases": [
       "MethèMedia",
-      "Methè Media"
+      "Methè Media",
+      "commandant methè media",
+      "Commandant Methè Media"
     ],
     "notes": "Média identifié dans l'écosystème d'influence pro-russe en Afrique."
   },
@@ -1614,7 +1645,11 @@
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Hamadoun Kouffa",
-    "notes": "Prédicateur peul malien, fondateur du Front de Libération du Macina (intégré au JNIM), chef djihadiste majeur dans le centre du Mali."
+    "notes": "Prédicateur peul malien, fondateur du Front de Libération du Macina (intégré au JNIM), chef djihadiste majeur dans le centre du Mali.",
+    "aliases": [
+      "Kouffa",
+      "kouffa"
+    ]
   },
   "abdoulaye maiga": {
     "keep": true,
@@ -1815,7 +1850,11 @@
     "keep": true,
     "canonical_name": "Lengo Songo",
     "type": "ORG",
-    "notes": "Média centrafricain (radio) faisant partie de l'appareil de diffusion d'Africa Politology, repris sous contrôle du SVR."
+    "notes": "Média centrafricain (radio) faisant partie de l'appareil de diffusion d'Africa Politology, repris sous contrôle du SVR.",
+    "aliases": [
+      "Radio Lengo Songo",
+      "radio lengo songo"
+    ]
   },
   "internet research agency": {
     "keep": true,
@@ -2091,7 +2130,11 @@
   "lakhta park premium llc": {
     "keep": true,
     "canonical_name": "Lakhta Park Premium LLC",
-    "notes": "Société immobilière du groupe Concord conservée par Pavel Prigojine."
+    "notes": "Société immobilière du groupe Concord conservée par Pavel Prigojine.",
+    "aliases": [
+      "lakhta park premium",
+      "Lakhta Park Premium"
+    ]
   },
   "agat llc": {
     "keep": true,
@@ -2283,7 +2326,11 @@
     "keep": true,
     "canonical_name": "Yumna Investment",
     "type": "ORG",
-    "notes": "Agence kényane de recrutement saisonnier impliquée dans des offres d'emploi déguisées pour la Russie."
+    "notes": "Agence kényane de recrutement saisonnier impliquée dans des offres d'emploi déguisées pour la Russie.",
+    "aliases": [
+      "yumna investment co ltd5253",
+      "Yumna Investment Co Ltd52,53"
+    ]
   },
   "nana adjei acheampong": {
     "keep": true,
@@ -2392,10 +2439,12 @@
     "canonical_name": "Groupe des patriotes du Mali",
     "name_en": "Malian Patriotic Group",
     "type": "ORG",
-    "notes": "Groupe militant aligné sur Moscou, partenaire de la Maison russe au Mali.",
+    "notes": "Groupe militant malien aligné sur Moscou (aussi appelé Groupement des patriotes), qui lance dès 2016-2017 une pétition réclamant une intervention russe contre le terrorisme ; partenaire de la Maison russe au Mali.",
     "aliases": [
       "Groupe des patriotes du Mali",
-      "Malian Patriotic Group"
+      "Malian Patriotic Group",
+      "le groupement des patriotes",
+      "Le Groupement des Patriotes"
     ]
   },
   "le patriote politologue": {
@@ -3003,7 +3052,9 @@
     "type": "ORG",
     "notes": "Armée chinoise, fondatrice de Poly Technologies, qui achète du transfert de technologie militaire en Russie.",
     "aliases": [
-      "People's Liberation Army"
+      "People's Liberation Army",
+      "Armée Populaire",
+      "armée populaire"
     ]
   },
   "cetc international": {
@@ -3117,7 +3168,9 @@
     "notes": "Ancien officier du GRU, cofondateur et commandant militaire de Wagner ; mort avec Prigojine dans le crash d'avion du 23 août 2023.",
     "aliases": [
       "Dmitri Uktin",
-      "dmitri uktin"
+      "dmitri uktin",
+      "dmitri ukti",
+      "Dmitri Ukti"
     ]
   },
   "saber jendoubi": {
@@ -3470,5 +3523,377 @@
       "see Wassim Nasr",
       "seeWassim Nasr"
     ]
+  },
+  "konstantin malofeev": {
+    "keep": true,
+    "canonical_name": "Konstantin Malofeïev",
+    "type": "PERSON",
+    "notes": "Oligarque russe proche du Kremlin, soutien affiché de l'orthodoxie conservatrice ; présenté avec Prigojine comme l'un des deux entrepreneurs d'influence qui ont exporté l'Église orthodoxe russe en Afrique.",
+    "name_en": "Konstantin Malofeev",
+    "aliases": [
+      "Konstantin Malofeïev"
+    ]
+  },
+  "sopa-ci": {
+    "keep": true,
+    "canonical_name": "SOPA-CI (Solidarité panafricaniste Côte d'Ivoire)",
+    "type": "ORG",
+    "notes": "Plateforme d'organisations pro-russes lancée le 24 février 2024 à Abidjan et dirigée par Eric Danon ; la SOTOVPOA en est membre.",
+    "name_en": "SOPA-CI (Pan-Africanist Solidarity Côte d'Ivoire)",
+    "aliases": [
+      "SOPA-CI (Solidarité panafricaniste Côte d'Ivoire)",
+      "SOPA-CI (Pan-Africanist Solidarity Côte d'Ivoire)"
+    ]
+  },
+  "fédération nationale des ivoiriens": {
+    "keep": true,
+    "canonical_name": "Fédération nationale des Ivoiriens d'origine étrangère",
+    "type": "ORG",
+    "notes": "Organisation créée par Harouna Douamba, rattachée au réseau GPCI.",
+    "aliases": [
+      "Fédération nationale des Ivoiriens d'origine étrangère",
+      "the fédération nationale des ivoiriens",
+      "the Fédération Nationale des Ivoiriens"
+    ]
+  },
+  "the information and communication office": {
+    "keep": true,
+    "canonical_name": "Bureau d'information et de communication (BIC, RCA)",
+    "type": "ORG",
+    "notes": "Centre d'influence installé par Wagner au sein de la présidence centrafricaine, où a travaillé Harouna Douamba.",
+    "name_en": "Information and Communication Office (BIC, CAR)",
+    "aliases": [
+      "Bureau d'information et de communication (BIC, RCA)",
+      "Information and Communication Office (BIC, CAR)"
+    ]
+  },
+  "cpc": {
+    "keep": true,
+    "canonical_name": "Coalition des patriotes pour le changement (CPC)",
+    "type": "ORG",
+    "notes": "Coalition rebelle centrafricaine formée fin 2020 autour de François Bozizé, combattue par les FACA et Wagner.",
+    "name_en": "Coalition of Patriots for Change (CPC)",
+    "aliases": [
+      "Coalition des patriotes pour le changement (CPC)",
+      "Coalition of Patriots for Change (CPC)"
+    ]
+  },
+  "cma": {
+    "keep": true,
+    "canonical_name": "Coordination des mouvements de l'Azawad (CMA)",
+    "type": "ORG",
+    "notes": "Coalition de groupes armés du nord du Mali, signataire de l'accord d'Alger de 2015 ; ses axes de circulation se retrouvent au contact des positions de Wagner après le départ de Barkhane.",
+    "name_en": "Coordination of Azawad Movements (CMA)",
+    "aliases": [
+      "Coordination des mouvements de l'Azawad (CMA)",
+      "Coordination of Azawad Movements (CMA)"
+    ]
+  },
+  "gspr": {
+    "keep": true,
+    "canonical_name": "GSPR (sécurité de la présidence centrafricaine)",
+    "type": "ORG",
+    "notes": "Unité spéciale des FACA chargée de la sécurité de la présidence centrafricaine.",
+    "name_en": "GSPR (Central African presidential security)",
+    "aliases": [
+      "GSPR (sécurité de la présidence centrafricaine)",
+      "GSPR (Central African presidential security)"
+    ]
+  },
+  "viktor popov": {
+    "keep": true,
+    "canonical_name": "Viktor Popov",
+    "type": "PERSON",
+    "notes": "Géologue russe chargé par Wagner de prospecter des mines d'or au Mali depuis 2021 (permis visés : Fekola, Loulo-Gounkoto)."
+  },
+  "alexander zalichev": {
+    "keep": true,
+    "canonical_name": "Alexander Zalichev",
+    "type": "PERSON",
+    "notes": "Champion de tir et tireur d'élite russe, listé comme mercenaire de Wagner en Centrafrique ; photographié aux côtés de Dimitri Sytyi et d'Evgeny Kopot."
+  },
+  "spetsagregat llc": {
+    "keep": true,
+    "canonical_name": "Spetsagregat LLC",
+    "type": "ORG",
+    "notes": "Fournisseur russe des camions forestiers importés par Bois Rouge (données commerciales 2021-2022)."
+  },
+  "soinvest llc": {
+    "keep": true,
+    "canonical_name": "Soinvest LLC",
+    "type": "ORG",
+    "notes": "Société dirigée par Lioubov Prigojina, reliée par un même numéro de téléphone au réseau logistique de Wagner."
+  },
+  "muzey chocolad llc": {
+    "keep": true,
+    "canonical_name": "Muzey Chocolad LLC",
+    "type": "ORG",
+    "notes": "Société dirigée par Lioubov Prigojina, reliée par un même numéro de téléphone au réseau logistique de Wagner."
+  },
+  "magazin kupsov": {
+    "keep": true,
+    "canonical_name": "Magazin Kupsov Elisevykh LLC",
+    "type": "ORG",
+    "notes": "Société dirigée par Lioubov Prigojina, reliée par un même numéro de téléphone au réseau logistique de Wagner.",
+    "aliases": [
+      "Magazin Kupsov Elisevykh LLC",
+      "ELISEVYKH LLC",
+      "elisevykh llc"
+    ]
+  },
+  "concord llc": {
+    "keep": true,
+    "canonical_name": "Concord LLC",
+    "type": "ORG",
+    "notes": "Société dont Evgueni Prigojine est le bénéficiaire ultime, reliée au réseau logistique de Wagner par un même numéro de téléphone."
+  },
+  "ibrahim traoré": {
+    "keep": true,
+    "canonical_name": "Ibrahim Traoré",
+    "type": "PERSON",
+    "notes": "Capitaine, chef de la junte du Burkina Faso depuis le coup d'État de septembre 2022, partenaire de Moscou."
+  },
+  "ibrahim boubacar keïta": {
+    "keep": true,
+    "canonical_name": "Ibrahim Boubacar Keïta",
+    "type": "PERSON",
+    "notes": "Président du Mali de 2013 à 2020, renversé par le coup d'État militaire d'août 2020."
+  },
+  "synthesia": {
+    "keep": true,
+    "canonical_name": "Synthesia",
+    "type": "ORG",
+    "notes": "Société britannique de vidéos générées par IA, dont les services ont été utilisés pour produire une vidéo de propagande pro-Wagner au Burkina Faso."
+  },
+  "fekola": {
+    "keep": true,
+    "canonical_name": "Mine de Fekola",
+    "type": "ORG",
+    "notes": "Mine d'or malienne exploitée par B2Gold, l'un des trois permis convoités par Wagner selon AEOW.",
+    "name_en": "Fekola mine",
+    "aliases": [
+      "Mine de Fekola",
+      "Fekola mine"
+    ]
+  },
+  "justin harper": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "didier verbruggen": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "fatoumata diallo": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "boubacar diallo": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "amarana maiga": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "benjamin roger": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "elian peltier": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "sarah diffalah": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "thomas eydoux": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "vincent lamigeon": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "laurent lagneau": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "lassaad ben ahmed": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "paul lorgerie": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "didier françois": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "elvire ahonon": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "anton baev": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "ksenia emelyanova": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "moussa s camara": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "jonathan guiffard": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "ibrahima traoré": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "addo": {
+    "keep": false,
+    "_motif": "journaliste ou chercheur cité comme source"
+  },
+  "le soir": {
+    "keep": false,
+    "_motif": "média ou ONG cité comme source"
+  },
+  "der standaard": {
+    "keep": false,
+    "_motif": "média ou ONG cité comme source"
+  },
+  "al jazeera": {
+    "keep": false,
+    "_motif": "média ou ONG cité comme source"
+  },
+  "bamako news": {
+    "keep": false,
+    "_motif": "média ou ONG cité comme source"
+  },
+  "boni info": {
+    "keep": false,
+    "_motif": "média ou ONG cité comme source"
+  },
+  "kkf news": {
+    "keep": false,
+    "_motif": "média ou ONG cité comme source"
+  },
+  "voice of africa": {
+    "keep": false,
+    "_motif": "média ou ONG cité comme source"
+  },
+  "hrw": {
+    "keep": false,
+    "_motif": "média ou ONG cité comme source"
+  },
+  "human right watch": {
+    "keep": false,
+    "_motif": "média ou ONG cité comme source"
+  },
+  "msf western central africa": {
+    "keep": false,
+    "_motif": "média ou ONG cité comme source"
+  },
+  "icrc": {
+    "keep": false,
+    "_motif": "média ou ONG cité comme source"
+  },
+  "berger dicko": {
+    "keep": false,
+    "_motif": "compte de réseau social cité comme source"
+  },
+  "zouda ag doho": {
+    "keep": false,
+    "_motif": "compte de réseau social cité comme source"
+  },
+  "mohamed ag ahmed": {
+    "keep": false,
+    "_motif": "compte de réseau social cité comme source"
+  },
+  "agazawad amezar": {
+    "keep": false,
+    "_motif": "compte de réseau social cité comme source"
+  },
+  "ag rhissa": {
+    "keep": false,
+    "_motif": "compte de réseau social cité comme source"
+  },
+  "walid le berbère": {
+    "keep": false,
+    "_motif": "compte de réseau social cité comme source"
+  },
+  "welldone": {
+    "keep": false,
+    "_motif": "compte de réseau social cité comme source"
+  },
+  "ismael mohamed": {
+    "keep": false,
+    "_motif": "compte de réseau social cité comme source"
+  },
+  "alhassane ag anor": {
+    "keep": false,
+    "_motif": "victime"
+  },
+  "ali ghazi": {
+    "keep": false,
+    "_motif": "recrue"
+  },
+  "danil svyatokho": {
+    "keep": false,
+    "_motif": "simple présence"
+  },
+  "elizaveta antipova": {
+    "keep": false,
+    "_motif": "simple présence"
+  },
+  "dharmil shah": {
+    "keep": false,
+    "_motif": "mention incidente"
+  },
+  "société industries forestières de batalimo": {
+    "keep": false,
+    "_motif": "mention incidente"
+  },
+  "usaid": {
+    "keep": false,
+    "_motif": "institution générique"
+  },
+  "urss": {
+    "keep": false,
+    "_motif": "générique"
+  },
+  "us department of treasury": {
+    "keep": false,
+    "_motif": "institution générique"
+  },
+  "united nations general assembly": {
+    "keep": false,
+    "_motif": "institution générique"
+  },
+  "the ministry of foreign affairs": {
+    "keep": false,
+    "_motif": "générique"
+  },
+  "the fowler report": {
+    "keep": false,
+    "_motif": "document"
+  },
+  "al-qaeda": {
+    "keep": true,
+    "canonical_name": "Al-Qaïda",
+    "name_en": "Al-Qaeda",
+    "type": "ORG",
+    "aliases": [
+      "Al-Qaeda",
+      "Al Qaeda",
+      "Al-Qaïda"
+    ],
+    "notes": "Réseau djihadiste international auquel est affilié le JNIM au Sahel."
   }
 }
