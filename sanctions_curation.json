@@ -1,3 +1,708 @@
 {
-  "_doc": "Validation manuelle des correspondances sanctions (voir sanctions_review.md, régénéré chaque lundi). Pour chaque clé d'entité : 'confirm' = ids OpenSanctions vérifiés → badge public « Sanctionnée » ; 'reject' = homonymes écartés → ne reviennent plus en revue. Avant de confirmer : vérifier date de naissance, nationalité, fonctions. Exemple : \"evgeny prigozhin\": { \"confirm\": [\"<id OpenSanctions>\"], \"reject\": [] }"
+  "_doc": "Validation manuelle des correspondances sanctions (voir sanctions_review.md, régénéré chaque lundi). Pour chaque clé d'entité : 'confirm' = ids OpenSanctions vérifiés → badge public « Sanctionnée » ; 'reject' = homonymes écartés → ne reviennent plus en revue. Avant de confirmer : vérifier date de naissance, nationalité, fonctions. Exemple : \"evgeny prigozhin\": { \"confirm\": [\"<id OpenSanctions>\"], \"reject\": [] }",
+  "wagner group": {
+    "confirm": [
+      "Q36597284"
+    ],
+    "reject": []
+  },
+  "evgeny prigozhin": {
+    "confirm": [
+      "Q20850503"
+    ],
+    "reject": []
+  },
+  "ministere de la defense russe": {
+    "confirm": [
+      "NK-jCBHogZtpVVPHwmQRVADPp"
+    ],
+    "reject": [
+      "NK-VkpdU6qsegzvbmymCe92aw",
+      "NK-WQf9qpsNMirvpbyVUCvs7D",
+      "NK-Ymjdg2mDzGMXkx6MVVsPys"
+    ],
+    "note": "Seul le ministère russe est retenu ; Corée du Nord, Syrie et Birmanie écartés."
+  },
+  "vladimir putin": {
+    "confirm": [
+      "Q7747"
+    ],
+    "reject": []
+  },
+  "africa corps": {
+    "confirm": [],
+    "reject": [],
+    "note": "À VÉRIFIER : OpenSanctions renvoie à l'entité « PMC Wagner ». Rattacher l'Africa Corps à Wagner est un choix éditorial."
+  },
+  "gru": {
+    "confirm": [
+      "NK-NwUUM8xBNfFGFV7wEPWXRA"
+    ],
+    "reject": []
+  },
+  "africa politology": {
+    "confirm": [
+      "NK-LP3otBFWmLeTBqoAtUYC2u"
+    ],
+    "reject": []
+  },
+  "svr": {
+    "confirm": [
+      "NK-djB6yYr6UQPtgLAZwguYYw"
+    ],
+    "reject": [
+      "NK-oPMJFMsiZJptuYTonD6JrP"
+    ],
+    "note": "La 2e correspondance est le FSB, pas le SVR."
+  },
+  "fsb": {
+    "confirm": [
+      "NK-SV95ipkZgCiqjoerehGX8a"
+    ],
+    "reject": []
+  },
+  "dimitri sytyi": {
+    "confirm": [
+      "Q120851950"
+    ],
+    "reject": []
+  },
+  "yunus bek yevkurov": {
+    "confirm": [
+      "Q319464"
+    ],
+    "reject": []
+  },
+  "andrey averyanov": {
+    "confirm": [
+      "Q100742758"
+    ],
+    "reject": [
+      "NK-TNYvDpTbVGcWriCrncQkUC"
+    ],
+    "note": "Retenu : le général du GRU (né en 1967). Écarté : homonyme né en 1951."
+  },
+  "lobaye invest": {
+    "confirm": [
+      "NK-dorqgUMr4UGrdBxqQym9Uy"
+    ],
+    "reject": []
+  },
+  "africa initiative": {
+    "confirm": [
+      "NK-YS22PYvvRfnDqyrEGfQoJs"
+    ],
+    "reject": []
+  },
+  "rossotrudnichestvo": {
+    "confirm": [
+      "NK-aTjZ4DY4TEAXKefa3euuCR"
+    ],
+    "reject": []
+  },
+  "afric": {
+    "confirm": [
+      "NK-HJsoPsn5eEKJnEWKtwKyvA"
+    ],
+    "reject": []
+  },
+  "maxim shugaley": {
+    "confirm": [
+      "Q106574308"
+    ],
+    "reject": []
+  },
+  "viktor lukovenko": {
+    "confirm": [
+      "NK-PoWfnRWKSHBsmczF2ZYcxy"
+    ],
+    "reject": []
+  },
+  "diamville": {
+    "confirm": [
+      "NK-i6EsHE2J4LQFLRH9As8h9R"
+    ],
+    "reject": []
+  },
+  "nathalie yamb": {
+    "confirm": [
+      "Q79076564"
+    ],
+    "reject": []
+  },
+  "midas resources": {
+    "confirm": [
+      "NK-cfkU2bTQAFc4aXLNS63gR4"
+    ],
+    "reject": []
+  },
+  "mercury": {
+    "confirm": [],
+    "reject": [],
+    "note": "À VÉRIFIER : Nom générique ; vérifier sur la fiche OpenSanctions qu'il s'agit bien de la société de l'écosystème Prigojine."
+  },
+  "rybar": {
+    "confirm": [
+      "NK-YBCD6mMkmQtU2XSzNSJdUE"
+    ],
+    "reject": []
+  },
+  "fondation pour la protection des valeurs nationales": {
+    "confirm": [
+      "NK-A4hVTUZUHPfNBJRnrNykFD"
+    ],
+    "reject": []
+  },
+  "rostec": {
+    "confirm": [
+      "NK-kNULoiM7XfTYeWLtTZ4UHg"
+    ],
+    "reject": []
+  },
+  "m-finance": {
+    "confirm": [
+      "NK-Di6Ds2Ne6Ve3Ua7XyccKEH"
+    ],
+    "reject": []
+  },
+  "pavel prigozhin": {
+    "confirm": [
+      "Q117874883"
+    ],
+    "reject": []
+  },
+  "evro polis": {
+    "confirm": [
+      "NK-NsGS9qdjwtNXVGp86jcbya"
+    ],
+    "reject": []
+  },
+  "kgb": {
+    "confirm": [],
+    "reject": [
+      "NK-maSGBtr7UCuvn37EYCtCA8",
+      "NK-eJK4qfhdPtXN5mx4Pemas8"
+    ],
+    "note": "Correspondances avec le KGB biélorusse, pas le KGB soviétique."
+  },
+  "abbas djuma": {
+    "confirm": [
+      "NK-GHw6bfHe5qj6wyT9PvjWpP"
+    ],
+    "reject": []
+  },
+  "taliban": {
+    "confirm": [
+      "NK-oDK6CMPo9wpTDUHvWPw7VJ"
+    ],
+    "reject": []
+  },
+  "vitali perfilev": {
+    "confirm": [
+      "Q120852959"
+    ],
+    "reject": []
+  },
+  "evgeny primakov": {
+    "confirm": [
+      "Q21154033"
+    ],
+    "reject": []
+  },
+  "redut": {
+    "confirm": [
+      "NK-9iEp7sqxGYKEzvhd2qyeWC"
+    ],
+    "reject": []
+  },
+  "meroe gold": {
+    "confirm": [
+      "NK-aNhcoGCcsGn66cshpjkao3"
+    ],
+    "reject": [],
+    "note": "Meroe Gold est l'ancien nom d'Al-Sawlaj for Mining (même société, listée sous ce nom)."
+  },
+  "harouna douamba": {
+    "confirm": [
+      "NK-R7FCHb48NX4uiMyiQuq9X2"
+    ],
+    "reject": []
+  },
+  "sergey lavrov": {
+    "confirm": [
+      "Q58217"
+    ],
+    "reject": []
+  },
+  "houthis": {
+    "confirm": [
+      "NK-esY7fRZz5VPXwaZ5p7j7XM"
+    ],
+    "reject": []
+  },
+  "andrey ivanov": {
+    "confirm": [],
+    "reject": [],
+    "note": "À VÉRIFIER : Quatre homonymes et aucune date de naissance connue pour « Kep » : impossible de trancher."
+  },
+  "valery chekalov": {
+    "confirm": [
+      "Q121832833"
+    ],
+    "reject": []
+  },
+  "ivan maslov": {
+    "confirm": [
+      "Q120853457"
+    ],
+    "reject": []
+  },
+  "jnim": {
+    "confirm": [
+      "NK-mBBzoFiCVSvVraN7iG6JnK"
+    ],
+    "reject": []
+  },
+  "artem kureev": {
+    "confirm": [
+      "NK-jZR8cJUT7wvFHNZtuY7uCG"
+    ],
+    "reject": []
+  },
+  "sergey naryshkin": {
+    "confirm": [
+      "Q983654"
+    ],
+    "reject": []
+  },
+  "mohamed abdulsalam": {
+    "confirm": [],
+    "reject": [],
+    "note": "À VÉRIFIER : Deux personnes portent ce nom dans le corpus ; la correspondance (Yémen/Oman) vise le porte-parole houthi."
+  },
+  "internet research agency": {
+    "confirm": [
+      "NK-Vq4Xq9swNYFFJrbg23R7g2"
+    ],
+    "reject": []
+  },
+  "bashar al-assad": {
+    "confirm": [
+      "Q44329"
+    ],
+    "reject": []
+  },
+  "alexander lukashenko": {
+    "confirm": [
+      "Q2866"
+    ],
+    "reject": []
+  },
+  "mikhail potepkin": {
+    "confirm": [
+      "Q120852793"
+    ],
+    "reject": []
+  },
+  "concord management consulting llc": {
+    "confirm": [
+      "NK-TX6GGbek9aSsyvqZwnVAWe"
+    ],
+    "reject": []
+  },
+  "alexander ivanov": {
+    "confirm": [
+      "NK-nrEJ4HSXcCdvuur2wkKEef"
+    ],
+    "reject": [
+      "NK-MK2mLYtNahuW56YdHLfKZo",
+      "NK-jvrExaPKMuauns6XPiRuLn",
+      "NK-ky5VeqTXTf3yangZgwrQ9z",
+      "Q4195941"
+    ],
+    "note": "Retenu : le seul lié à la Centrafrique (pays cf, ru). Les quatre autres sont des homonymes russes."
+  },
+  "yana nikitina": {
+    "confirm": [],
+    "reject": [],
+    "note": "À VÉRIFIER : Une seule liste, nom courant ; rien ne relie cette fiche à la galaxie Prigojine."
+  },
+  "evgeny kopot": {
+    "confirm": [
+      "Q120854012"
+    ],
+    "reject": []
+  },
+  "alexander dugin": {
+    "confirm": [
+      "Q438839"
+    ],
+    "reject": []
+  },
+  "timur shagivaleev": {
+    "confirm": [
+      "Q133303535"
+    ],
+    "reject": []
+  },
+  "vtb": {
+    "confirm": [
+      "NK-mvzx7uNDj9jZf8EAxaHH2h"
+    ],
+    "reject": []
+  },
+  "mehrabi": {
+    "confirm": [
+      "NK-PkWxMZmyJUtAbq42UU4qmt"
+    ],
+    "reject": []
+  },
+  "ghassem damavandian": {
+    "confirm": [
+      "NK-UnNsPQciKZvVa5p9iC4ogP"
+    ],
+    "reject": []
+  },
+  "qods aviation industries": {
+    "confirm": [
+      "NK-e2UgHpngivKEyZU4epKYCR"
+    ],
+    "reject": []
+  },
+  "oje parvaz mado nafar company": {
+    "confirm": [
+      "NK-mhQiuCZKVuCaGFSoNF5Lh4"
+    ],
+    "reject": []
+  },
+  "alabuga polytech": {
+    "confirm": [],
+    "reject": [
+      "NK-jMRTqiJnfZAkef3gWzuWG8"
+    ],
+    "note": "Correspondance avec Poly Technologies (chinois), sans rapport."
+  },
+  "polina alexandrovna azarnykh": {
+    "confirm": [
+      "NK-Jux2ngKFQWriCUcnCcsifM"
+    ],
+    "reject": []
+  },
+  "mohamed abdou moussa": {
+    "confirm": [],
+    "reject": [
+      "Q125976"
+    ],
+    "note": "Correspondance avec Moussa Abou Marzouk (Hamas), autre personne."
+  },
+  "mikhail lyapin": {
+    "confirm": [
+      "NK-etfuqf2ZVsi7Dn6ogBibhb"
+    ],
+    "reject": []
+  },
+  "enangue holding": {
+    "confirm": [
+      "NK-gvMu8CawyUMuYmJYiQPJdE"
+    ],
+    "reject": []
+  },
+  "mikhail dorofeev": {
+    "confirm": [],
+    "reject": [],
+    "note": "À VÉRIFIER : Ni pays ni date de naissance ; vérifier qu'il s'agit du directeur adjoint de PSB."
+  },
+  "andrey andreev": {
+    "confirm": [],
+    "reject": [],
+    "note": "À VÉRIFIER : Deux homonymes sur une seule liste ukrainienne ; rien ne les relie à l'ambassadeur à Madagascar."
+  },
+  "dmitry savelyev": {
+    "confirm": [],
+    "reject": [],
+    "note": "À VÉRIFIER : Deux homonymes russes sur de nombreuses listes ; vérifier lequel est le député cité."
+  },
+  "poly technologies inc": {
+    "confirm": [
+      "NK-jMRTqiJnfZAkef3gWzuWG8"
+    ],
+    "reject": []
+  },
+  "norinco": {
+    "confirm": [
+      "NK-kJY4MbQsFGg3UZFtrgeLvj"
+    ],
+    "reject": []
+  },
+  "cetc international": {
+    "confirm": [],
+    "reject": [
+      "NK-2RKoyCtSc4TtadhDWFh93c",
+      "NK-MfkwKvHZMMdQXrDmiwMUY3"
+    ],
+    "note": "Noms proches seulement (ETCO, Cetto), autres sociétés."
+  },
+  "boris titov": {
+    "confirm": [
+      "Q4458247"
+    ],
+    "reject": []
+  },
+  "armée populaire de libération": {
+    "confirm": [],
+    "reject": [
+      "NK-nc3dCs7UE83rmzT3cVxkSd",
+      "in-mha-b49b90eb4659f6661cc0e5d5357c48bd525a7644"
+    ],
+    "note": "Correspondances avec le Sentier lumineux et un groupe indien, sans rapport."
+  },
+  "sts logistics llc": {
+    "confirm": [],
+    "reject": [
+      "NK-bLf5gdRPqvRrYsmG46UjBR",
+      "NK-nMBEFryzyvT33KRTiABtog"
+    ],
+    "note": "Noms proches seulement, autres sociétés."
+  },
+  "vlate logistik": {
+    "confirm": [
+      "NK-X2yH96a5XJisS5tHzECypS"
+    ],
+    "reject": []
+  },
+  "alexey oleksin": {
+    "confirm": [
+      "Q64438502"
+    ],
+    "reject": []
+  },
+  "nikolay vorobey": {
+    "confirm": [
+      "Q76009895"
+    ],
+    "reject": []
+  },
+  "alexander zaytsev": {
+    "confirm": [
+      "Q105406312"
+    ],
+    "reject": [
+      "ua-nsdc-37929-zajcev-oleksandr-volodimirovic"
+    ],
+    "note": "Retenu : l'homme d'affaires biélorusse. Écarté : homonyme russe."
+  },
+  "oleg gerasim": {
+    "confirm": [
+      "NK-aPzzmWQjDhtyYzWTq7FN3C"
+    ],
+    "reject": []
+  },
+  "oleg petrov": {
+    "confirm": [
+      "NK-efXUNRqZozuctSfZ5XHTp8"
+    ],
+    "reject": []
+  },
+  "oleg barabanov": {
+    "confirm": [
+      "NK-GQqdFU4Y9Er36ijN97b6q7"
+    ],
+    "reject": [
+      "NK-DPzzhTnmZbgEhdDoP6BXi3",
+      "NK-cwvRZ4G9SDddckYax83HpT"
+    ],
+    "note": "Retenu : le Biélorusse (Vlate Logistik). Écartés : deux homonymes russes."
+  },
+  "dmitry zamulevich": {
+    "confirm": [
+      "NK-jSgkQiaUnasWbqH3N8Dw3u"
+    ],
+    "reject": []
+  },
+  "vladimir arkadyev": {
+    "confirm": [
+      "NK-YNQ75M8TPsUsPTGMzPx2QN"
+    ],
+    "reject": []
+  },
+  "viktor boyarkin": {
+    "confirm": [
+      "NK-MbfWoP4nVQgLGXzQBbdToU"
+    ],
+    "reject": []
+  },
+  "oleg deripaska": {
+    "confirm": [
+      "Q315514"
+    ],
+    "reject": []
+  },
+  "denis shchukin": {
+    "confirm": [
+      "NK-RqmawdqfWd3kRjMXfQjb2r"
+    ],
+    "reject": []
+  },
+  "valery zakharov": {
+    "confirm": [
+      "Q120851503"
+    ],
+    "reject": []
+  },
+  "groupe panafricain": {
+    "confirm": [
+      "NK-KkBJxZBNPzeC9jp7FS2LCd"
+    ],
+    "reject": []
+  },
+  "hezbollah": {
+    "confirm": [
+      "NK-npdZSrDYbpdVnmUndsGzzA"
+    ],
+    "reject": []
+  },
+  "mikhail bogdanov": {
+    "confirm": [],
+    "reject": [],
+    "note": "À VÉRIFIER : Date de naissance 1954, alors que le vice-ministre est né en 1952 : probablement un homonyme."
+  },
+  "viktor bout": {
+    "confirm": [
+      "Q314650"
+    ],
+    "reject": []
+  },
+  "al jabri general trading investment": {
+    "confirm": [
+      "NK-cz2Rycc3RnYchJpgMAMtvX"
+    ],
+    "reject": []
+  },
+  "pavel korolev": {
+    "confirm": [],
+    "reject": [],
+    "note": "À VÉRIFIER : Né en 1960 selon la liste, ce qui cadre mal avec un troisième secrétaire d'ambassade."
+  },
+  "hamas": {
+    "confirm": [
+      "NK-mgmfKXHzsq6m7L7XsHFTWT"
+    ],
+    "reject": []
+  },
+  "ahmed mohamed yahya hamed": {
+    "confirm": [],
+    "reject": [
+      "Q4695928",
+      "NK-Xc9yUNZ3HnUfVV2ivHZnD2",
+      "iq-aml-f8b1d4c9d61aeb77a0449fba519bea950f4b7fda",
+      "iq-aml-487f368d34e51e7c5bd4e4309c6a15203b9277ab",
+      "NK-G4DsvsNKuZqK7XXTTjHb86"
+    ],
+    "note": "Cinq homonymes partiels, aucun ne correspond (pas yéménite, autres dates)."
+  },
+  "abdelmalek al-houthi": {
+    "confirm": [
+      "Q2558262"
+    ],
+    "reject": []
+  },
+  "hussein badr al-din al-houthi": {
+    "confirm": [],
+    "reject": [
+      "NK-ebCepkRVMwn4zpwWiuPLye"
+    ],
+    "note": "Correspondance avec Ali Husayn al-Houthi, autre personne."
+  },
+  "alexander kuznetov": {
+    "confirm": [
+      "Q120853746"
+    ],
+    "reject": []
+  },
+  "concord catering llc": {
+    "confirm": [
+      "NK-k6M7uhXvAF6eRpRSvJpezR"
+    ],
+    "reject": []
+  },
+  "aurum llc": {
+    "confirm": [],
+    "reject": [
+      "NK-SoyuUNT4SycLQu3TxumT2K"
+    ],
+    "note": "Correspondance avec une société cambodgienne, pas celle du groupe Concord."
+  },
+  "lakhta park premium llc": {
+    "confirm": [
+      "NK-KntAMfvwSkRmyKTZeR5aZB"
+    ],
+    "reject": []
+  },
+  "albert avdolyan": {
+    "confirm": [
+      "Q4055562"
+    ],
+    "reject": []
+  },
+  "m-invest": {
+    "confirm": [
+      "NK-e73udRQAFzxfRoqhqd3FRd"
+    ],
+    "reject": []
+  },
+  "aeroflot": {
+    "confirm": [
+      "NK-LVyjEWp4GKdvHCQBysu8tQ"
+    ],
+    "reject": []
+  },
+  "timur ivanov": {
+    "confirm": [
+      "Q4196341"
+    ],
+    "reject": []
+  },
+  "vladimir alekseev": {
+    "confirm": [
+      "Q109491354"
+    ],
+    "reject": [
+      "NK-iApBBnJhBSjK7iYMoCw7MW"
+    ],
+    "note": "Retenu : le premier chef adjoint du GRU. La 2e correspondance est une autre personne (Panyaev)."
+  },
+  "communauté des officiers pour la sécurité internationale": {
+    "confirm": [
+      "NK-dsSFcWjMRKkvB4MxEGfdwE"
+    ],
+    "reject": []
+  },
+  "francois bozize": {
+    "confirm": [
+      "Q57452"
+    ],
+    "reject": [
+      "Q3165388"
+    ],
+    "note": "Retenu : l'ancien président. Écarté : son fils Jean-Francis."
+  },
+  "agat llc": {
+    "confirm": [],
+    "reject": [
+      "NK-UJxUc8FhY9AUdCwfMam7hT"
+    ],
+    "note": "Correspondance avec l'institut de recherche MNII Agat, pas la société de Lioubov Prigojina."
+  },
+  "sewa sécurité services": {
+    "confirm": [
+      "NK-g4YnaxJbdXa7Cd2mpzrg84"
+    ],
+    "reject": []
+  },
+  "dmitri utkin": {
+    "confirm": [
+      "Q45666735"
+    ],
+    "reject": []
+  }
 }
