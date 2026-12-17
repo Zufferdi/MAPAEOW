@@ -251,6 +251,9 @@
           <p><strong>Modèles d'extraction</strong> : <a href="https://spacy.io" target="_blank" rel="noopener">spaCy</a> (NER multilingue), <a href="https://nominatim.org/" target="_blank" rel="noopener">Nominatim</a> (géocodage), <a href="https://www.anthropic.com/" target="_blank" rel="noopener">Claude</a> (résumés).</p>
           <p><strong>Sanctions</strong> : <a href="https://www.opensanctions.org" target="_blank" rel="noopener">OpenSanctions</a> (licence CC BY-NC 4.0).</p>
         </div>
+        <div class="about-section">
+          <button type="button" class="share-btn open-shortcuts">Raccourcis clavier (touche ?)</button>
+        </div>
       </div>
 
       <!-- EN -->
@@ -304,6 +307,9 @@
           <p><strong>Extraction models</strong>: <a href="https://spacy.io" target="_blank" rel="noopener">spaCy</a> (multilingual NER), <a href="https://nominatim.org/" target="_blank" rel="noopener">Nominatim</a> (geocoding), <a href="https://www.anthropic.com/" target="_blank" rel="noopener">Claude</a> (summaries).</p>
           <p><strong>Sanctions</strong>: <a href="https://www.opensanctions.org" target="_blank" rel="noopener">OpenSanctions</a> (CC BY-NC 4.0 licence).</p>
         </div>
+        <div class="about-section">
+          <button type="button" class="share-btn open-shortcuts">Keyboard shortcuts (? key)</button>
+        </div>
       </div>
     </div>
   </div>
@@ -323,14 +329,15 @@
         <input type="search" id="search" placeholder="Rechercher un lieu..." data-i18n-placeholder="search_placeholder">
         <kbd>/</kbd>
       </div>
-      <div class="toggle-group" role="group">
+      <div class="toggle-group" role="group" aria-label="Couches" data-i18n-aria="group_layers">
         <button data-layer="heat" class="active" data-i18n="layer_heatmap">Heatmap</button>
         <button data-layer="markers" class="active" data-i18n="layer_points">Points</button>
         <button data-layer="links" data-i18n="layer_links">Liens</button>
+      </div>
+      <div class="toggle-group" role="group" aria-label="Modes" data-i18n-aria="group_modes">
         <button id="compare-btn" class="compare-btn" data-i18n="layer_compare">Compare</button>
         <button id="tour-btn" class="tour-btn" data-i18n="layer_tour">Tour</button>
       </div>
-      <button class="icon-btn" id="help-btn" aria-label="Raccourcis clavier" data-i18n-aria="shortcuts_title" title="Raccourcis (touche ?)" data-i18n-title="aria_shortcuts_hint">?</button>
       <button class="icon-btn" id="about-btn" aria-label="À propos" data-i18n-aria="about_title" data-i18n-title="about_title" title="À propos · Méthodologie">i</button>
       <a href="./entities/" class="header-link-index" data-i18n-title="header_index_title" title="Index des personnes & organisations">
         <span data-i18n="header_index">Index</span>
@@ -356,7 +363,6 @@
     <span class="filter-label" data-i18n="filter_language">Langue</span>
     <div class="chips" id="language-chips"></div>
     <div class="filter-divider"></div>
-    <span class="filter-label" data-i18n="filter_show">Afficher</span>
     <button class="chip" id="toggle-countries" data-i18n="filter_countries">Pays</button>
     <div class="filter-divider"></div>
     <span class="filter-status" id="filter-status"></span>
@@ -365,6 +371,7 @@
 
   <main>
     <div id="map">
+      <div class="map-left-stack">
       <div class="top-places" id="top-places">
         <div class="top-places-header">
           <span class="top-places-title" data-i18n="top_places_title">Lieux les plus mentionnés</span>
@@ -379,9 +386,9 @@
         </div>
         <div class="legend-body">
           <div class="legend-section">
-            <div class="legend-section-label" data-i18n="legend_density">Densité d'enquêtes</div>
+            <div class="legend-section-label" data-i18n="legend_density">Zones les plus citées</div>
             <div class="legend-gradient"></div>
-            <div class="legend-gradient-labels"><span>1</span><span>10+</span></div>
+            <div class="legend-gradient-labels"><span>−</span><span>+</span></div>
           </div>
           <div class="legend-section">
             <div class="legend-section-label" data-i18n="legend_cooccurrence">Co-occurrence</div>
@@ -391,14 +398,19 @@
             </div>
           </div>
           <div class="legend-section">
-            <div class="legend-section-label" data-i18n="legend_places">Lieux</div>
+            <div class="legend-section-label" data-i18n="legend_size">Taille = nombre d'enquêtes</div>
+            <div class="legend-markers legend-sizes">
+              <div class="legend-marker-dot" style="width:7px;height:7px"></div><span>1</span>
+              <div class="legend-marker-dot" style="width:15px;height:15px"></div><span>5</span>
+              <div class="legend-marker-dot" style="width:24px;height:24px"></div><span>20</span>
+            </div>
             <div class="legend-markers">
-              <div class="legend-marker-dot" style="width:8px;height:8px"></div><span data-i18n="legend_standard">Standard</span>
-              <div class="legend-marker-dot" style="width:14px;height:14px"></div><span data-i18n="legend_hotspot">Hot spot</span>
-              <div class="legend-marker-dot emerging-dot" style="width:10px;height:10px"></div><span data-i18n="legend_emerging">Émergent</span>
+              <div class="legend-marker-dot hot-dot" style="width:11px;height:11px"></div><span data-i18n="legend_hotspot">Hot spot</span>
+              <div class="legend-marker-dot emerging-dot" style="width:11px;height:11px"></div><span data-i18n="legend_emerging">Émergent</span>
             </div>
           </div>
         </div>
+      </div>
       </div>
       <div class="tour-indicator" id="tour-indicator">
         <div class="tour-indicator-pulse"></div>

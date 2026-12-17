@@ -15,7 +15,7 @@ const I18N = {
     stat_places: "Lieux",
     stat_investigations: "Enquêtes",
     stat_mentions: "Mentions",
-    search_placeholder: "Rechercher un lieu, une personne, une enquête...",
+    search_placeholder: "Lieu, personne, enquête…",
     layer_heatmap: "Heatmap",
     layer_points: "Points",
     layer_links: "Liens",
@@ -46,7 +46,7 @@ const I18N = {
 
     // Légende
     legend_title: "Légende",
-    legend_density: "Densité d'enquêtes",
+    legend_density: "Zones les plus citées",
     legend_cooccurrence: "Co-occurrence",
     legend_link_one: "1 enquête",
     legend_link_many: "5+ enquêtes",
@@ -54,6 +54,7 @@ const I18N = {
     legend_standard: "Standard",
     legend_hotspot: "Hot spot",
     legend_emerging: "Émergent",
+    legend_size: "Taille = nombre d'enquêtes",
 
     // Tour
     tour_label: "Tour guidé",
@@ -85,6 +86,9 @@ const I18N = {
     sidebar_count_total: "sans filtre",
     sidebar_emerging: "↑ Émergent",
     sidebar_copy_link: "Copier le lien",
+    sidebar_period: "Période",
+    group_layers: "Couches",
+    group_modes: "Modes",
     sidebar_related_entities: "Personnes & organisations citées",
     sidebar_summary_label: "Synthèse générée par IA",
     sidebar_open_index: "VOIR L'INDEX",
@@ -164,7 +168,7 @@ const I18N = {
     stat_places: "Locations",
     stat_investigations: "Investigations",
     stat_mentions: "Mentions",
-    search_placeholder: "Search a place, person, investigation...",
+    search_placeholder: "Place, person, investigation…",
     layer_heatmap: "Heatmap",
     layer_points: "Points",
     layer_links: "Links",
@@ -192,7 +196,7 @@ const I18N = {
     top_places_emerging: "↑ Emerging",
 
     legend_title: "Legend",
-    legend_density: "Investigation density",
+    legend_density: "Most cited areas",
     legend_cooccurrence: "Co-occurrence",
     legend_link_one: "1 investigation",
     legend_link_many: "5+ investigations",
@@ -200,6 +204,7 @@ const I18N = {
     legend_standard: "Standard",
     legend_hotspot: "Hot spot",
     legend_emerging: "Emerging",
+    legend_size: "Size = number of investigations",
 
     tour_label: "Guided tour",
     tour_step_label: "step",
@@ -228,6 +233,9 @@ const I18N = {
     sidebar_count_total: "unfiltered",
     sidebar_emerging: "↑ Emerging",
     sidebar_copy_link: "Copy link",
+    sidebar_period: "Period",
+    group_layers: "Layers",
+    group_modes: "Modes",
     sidebar_related_entities: "People & organizations cited",
     sidebar_summary_label: "AI-generated summary",
     sidebar_open_index: "OPEN INDEX",
@@ -869,8 +877,8 @@ function renderHeatmap(filteredPlaces) {
   if (!placesForHeat.length) return;
   const points = placesForHeat.map(p => [p.lat, p.lng, Math.min(p.articles.length, 10)]);
   heatLayer = L.heatLayer(points, {
-    radius: 32, blur: 28, maxZoom: 8, minOpacity: 0.35,
-    gradient: { 0.0: '#1a4d8f', 0.3: '#5a8acc', 0.5: '#ffd166', 0.7: '#ff8a3d', 1.0: '#e85a5a' },
+    radius: 30, blur: 30, maxZoom: 8, minOpacity: 0.22, max: 10,
+    gradient: { 0.0: '#6b3412', 0.4: '#c2611f', 0.75: '#ff8a3d', 1.0: '#ffd2a8' },
   }).addTo(map);
 }
 
@@ -910,16 +918,24 @@ function buildTooltipHtml(place) {
   const tags = [`${articles.length} ${word}`, escapeHtml(place.country)];
   if (isHot) tags.push(t('tooltip_hotspot'));
   let html = `<strong>${escapeHtml(place.name)}</strong>`;
-  if (isEmerging) html += `<span class="tooltip-emerging" style="display:block;font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:.1em;margin-top:2px">${t('tooltip_emerging')}</span>`;
+  if (isEmerging) html += `<span class="tooltip-emerging" style="display:block;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin-top:2px">${t('tooltip_emerging')}</span>`;
   html += `<div class="meta">${tags.join(' · ')}</div>`;
   if (yearRange.length > 1) {
     html += `<div class="tooltip-sparkline">${sparkline}</div>`;
-    html += `<div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:9px;color:var(--text-faint);margin-top:2px"><span>${minYear}</span><span>${maxYear}</span></div>`;
+    html += `<div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--text-faint);margin-top:2px"><span>${minYear}</span><span>${maxYear}</span></div>`;
   }
   if (last) {
     html += `<div class="tooltip-recent">${t('tooltip_last')} : « ${escapeHtml(last.title.slice(0, 70))}${last.title.length > 70 ? '…' : ''} »</div>`;
   }
   return html;
+}
+
+// ============================================================
+// TAILLE DES POINTS : la surface suit le nombre d'enquêtes (racine carrée),
+// pour que Moscou (27) se distingue vraiment d'Alabuga (5).
+// ============================================================
+function markerSize(count) {
+  return Math.round(Math.min(7 + 4 * Math.sqrt(Math.max(count, 1) - 1), 38));
 }
 
 // ============================================================
@@ -945,7 +961,7 @@ function renderMarkers(filteredPlaces) {
     const placeIsCountry = isCountry(place);
     // Si pays et toggle off : on saute carrément (pas de marker du tout)
     if (placeIsCountry && !state.showCountries) return;
-    const size = Math.min(8 + count * 2.5, 20);
+    const size = markerSize(count);
     const isHot = state.hotPlaceIds.has(place.id);
     const isEmerging = state.emergingPlaceIds.has(place.id);
     const isSelected = place.id === state.selectedPlaceId;
@@ -1091,10 +1107,8 @@ function renderFilterBar() {
     const dyn = dynByCat[cat] || 0;
     const total = totalByCat[cat];
     const isZero = dyn === 0 && !isActive;
-    const countHtml = (dyn === total || isActive)
-      ? `<span class="count">${total}</span>`
-      : `<span class="count">${dyn}<span class="total"> / ${total}</span></span>`;
-    return `<button class="chip${isActive ? ' active' : ''}${isZero ? ' zero-results' : ''}" data-cat="${escapeHtml(cat)}">
+    const countHtml = `<span class="count">${isActive ? total : dyn}</span>`;
+    return `<button class="chip${isActive ? ' active' : ''}${isZero ? ' zero-results' : ''}" data-cat="${escapeHtml(cat)}" title="${dyn} / ${total}">
               ${escapeHtml(cat)}${countHtml}
             </button>`;
   }).join('');
@@ -1122,10 +1136,8 @@ function renderFilterBar() {
     const dyn = dynByLang[lang] || 0;
     const total = totalByLang[lang];
     const isZero = dyn === 0 && !isActive;
-    const countHtml = (dyn === total || isActive)
-      ? `<span class="count">${total}</span>`
-      : `<span class="count">${dyn}<span class="total"> / ${total}</span></span>`;
-    return `<button class="chip lang${isActive ? ' active' : ''}${isZero ? ' zero-results' : ''}" data-lang="${escapeHtml(lang)}">
+    const countHtml = `<span class="count">${isActive ? total : dyn}</span>`;
+    return `<button class="chip lang${isActive ? ' active' : ''}${isZero ? ' zero-results' : ''}" data-lang="${escapeHtml(lang)}" title="${dyn} / ${total}">
               ${langLabels[lang] || lang.toUpperCase()}${countHtml}
             </button>`;
   }).join('');
@@ -1144,12 +1156,10 @@ function renderFilterBar() {
   const filtersActive = state.filters.categories.size > 0 || state.filters.languages.size > 0 || state.filters.dateRange !== null;
   if (filtersActive) {
     const parts = [];
-    if (state.filters.categories.size) parts.push(`<strong>${state.filters.categories.size}</strong> ${t('filter_cat_short')}`);
-    if (state.filters.languages.size) parts.push(`<strong>${state.filters.languages.size}</strong> ${t('filter_lang_short')}`);
     if (state.filters.dateRange) {
       parts.push(`<strong>${state.filters.dateRange[0].slice(0,7)}</strong> → <strong>${state.filters.dateRange[1].slice(0,7)}</strong>`);
     }
-    status.innerHTML = `${t('filter_filters')} : ${parts.join(' · ')}`;
+    status.innerHTML = parts.join(' · ');
   } else {
     status.innerHTML = '';
   }
@@ -1247,6 +1257,12 @@ function fmtDate(d) {
   const months = CURRENT_LANG === 'en' ? monthsEN : monthsFR;
   return `${day} ${months[parseInt(m,10)-1]} ${y}`;
 }
+function fmtMonth(d) {
+  const [y, m] = d.split('-');
+  const monthsFR = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+  const monthsEN = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  return `${(CURRENT_LANG === 'en' ? monthsEN : monthsFR)[parseInt(m, 10) - 1]} ${y}`;
+}
 function fmtCoord(v, pos, neg) {
   return `${Math.abs(v).toFixed(4)}° ${v >= 0 ? pos : neg}`;
 }
@@ -1286,6 +1302,15 @@ function renderSidebar(place) {
   const isEmerging = state.emergingPlaceIds.has(place.id);
   const countWord = articlesInLang.length === 1 ? t('sidebar_count_one') : t('sidebar_count_many');
   const sidebar = document.getElementById('sidebar');
+
+  // Période couverte par les enquêtes qui citent le lieu (remplace les coordonnées)
+  const datesSorted = allArticles.map(a => a.date).sort();
+  let periodLine = '';
+  if (datesSorted.length) {
+    const first = fmtMonth(datesSorted[0]);
+    const last = fmtMonth(datesSorted[datesSorted.length - 1]);
+    periodLine = `<div class="period"><strong>${t('sidebar_period')}</strong>${first === last ? first : `${first} → ${last}`}</div>`;
+  }
 
   // Helper pour rendre une carte article
   const articleCard = a => `
@@ -1368,10 +1393,7 @@ function renderSidebar(place) {
       <div class="crumb">${t('sidebar_crumb')}</div>
       <h2>${escapeHtml(place.name)}${isEmerging ? `<span class="emerging-tag">${t('sidebar_emerging')}</span>` : ''}</h2>
       <div class="country">${escapeHtml(place.country)}</div>
-      <div class="coords">
-        <span><strong>LAT</strong>${fmtCoord(place.lat, 'N', 'S')}</span>
-        <span><strong>LNG</strong>${fmtCoord(place.lng, 'E', 'W')}</span>
-      </div>
+      ${periodLine}
       <div class="count">
         <strong>${articlesInLang.length}</strong>
         <span>${countWord}</span>
@@ -1882,7 +1904,11 @@ function setupShortcutsModal() {
   const modal = document.getElementById('shortcuts-modal');
   const open = () => modal.classList.add('open');
   const close = () => modal.classList.remove('open');
-  document.getElementById('help-btn').addEventListener('click', open);
+  // Accès depuis la fenêtre « À propos » (le bouton ? de l'en-tête a été retiré)
+  document.querySelectorAll('.open-shortcuts').forEach(btn => btn.addEventListener('click', () => {
+    document.getElementById('about-modal').classList.remove('open');
+    open();
+  }));
   document.getElementById('shortcuts-close').addEventListener('click', close);
   modal.addEventListener('click', e => { if (e.target === modal) close(); });
 }
@@ -2027,6 +2053,7 @@ const Timeline = (() => {
     const barW = innerW / bins.length;
 
     const range1 = state.filters.dateRange || domain;
+    const filtered = !!state.filters.dateRange || state.compareMode;
     const [leftIdx, rightIdx] = rangeIndices(range1);
     const range2 = state.filters.dateRange2;
     const [leftIdx2, rightIdx2] = range2 ? rangeIndices(range2) : [-1, -1];
@@ -2036,20 +2063,23 @@ const Timeline = (() => {
       const h = (b.count / maxCount) * innerH;
       const y = PAD_TOP + innerH - h;
       let cls = 'timeline-bar';
-      if (i >= leftIdx && i <= rightIdx) cls += ' in-range';
-      else if (range2 && i >= leftIdx2 && i <= rightIdx2) cls += ' in-range-2';
+      if (filtered) {
+        if (i >= leftIdx && i <= rightIdx) cls += ' in-range';
+        else if (range2 && i >= leftIdx2 && i <= rightIdx2) cls += ' in-range-2';
+        else cls += ' out-of-range';
+      }
       return `<rect class="${cls}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(barW - 1).toFixed(1)}" height="${h.toFixed(1)}" />`;
     }).join('');
 
     const tickYears = new Set();
     bins.forEach((b, i) => {
       const [yr, mo] = b.month.split('-');
-      if (mo === '01' || i === 0 || i === bins.length - 1) tickYears.add(`${i}|${yr}`);
+      if (mo === '01' || i === 0) tickYears.add(`${i}|${yr}`);
     });
     const ticks = [...tickYears].map(t => {
       const [i, yr] = t.split('|');
       const x = PAD_LEFT + parseInt(i, 10) * barW;
-      return `<text class="timeline-axis-tick" x="${x.toFixed(1)}" y="${(PAD_TOP - 8).toFixed(1)}" text-anchor="start">${yr}</text>`;
+      return `<text class="timeline-axis-tick" x="${x.toFixed(1)}" y="${(PAD_TOP + innerH + 19).toFixed(1)}" text-anchor="start">${yr}</text>`;
     }).join('');
 
     const handleW = 4, handleH = innerH + 12;
@@ -2059,7 +2089,7 @@ const Timeline = (() => {
     const selXa = PAD_LEFT + leftIdx * barW;
     const selXb = PAD_LEFT + (rightIdx + 1) * barW;
     const selW = Math.max(2, selXb - selXa);
-    let selRect = `<rect class="timeline-selection" data-range="1" x="${selXa.toFixed(1)}" y="${PAD_TOP - 4}" width="${selW.toFixed(1)}" height="${(innerH + 8).toFixed(1)}" />`;
+    let selRect = `<rect class="timeline-selection${filtered ? '' : ' full'}" data-range="1" x="${selXa.toFixed(1)}" y="${PAD_TOP - 4}" width="${selW.toFixed(1)}" height="${(innerH + 8).toFixed(1)}" />`;
     selRect += `<g class="handle-group" data-handle="left" data-range="1"><rect class="timeline-handle" x="${(selXa - handleW/2).toFixed(1)}" y="${handleY}" width="${handleW}" height="${handleH}" /></g>`;
     selRect += `<g class="handle-group" data-handle="right" data-range="1"><rect class="timeline-handle" x="${(selXb - handleW/2).toFixed(1)}" y="${handleY}" width="${handleW}" height="${handleH}" /></g>`;
 
