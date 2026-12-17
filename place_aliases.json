@@ -164,7 +164,8 @@
     "Segou": "Ségou",
     "Geneva": "Genève",
     "Kassaï": "Kassai",
-    "République Démocratique du Congo": "République démocratique du Congo"
+    "République Démocratique du Congo": "République démocratique du Congo",
+    "La Chine": "Chine"
   },
   "blacklist": [
     "afp",
@@ -303,7 +304,11 @@
     "youtube",
     "état",
     "état russe",
-    "états"
+    "états",
+    "la Terre",
+    "Terre",
+    "l’Europe",
+    "l'Europe"
   ],
   "overrides": {
     "Moyen-Orient": {
@@ -444,6 +449,16 @@
     "Gourma": {
       "lat": 15.6,
       "lng": -1.6,
+      "country": "Mali"
+    },
+    "Ndanga": {
+      "lat": 3.917753,
+      "lng": 17.154996,
+      "country": "République centrafricaine"
+    },
+    "Macina": {
+      "lat": 13.9617,
+      "lng": -5.3583,
       "country": "Mali"
     }
   }

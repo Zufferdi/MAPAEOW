@@ -99,8 +99,11 @@ STREET_BUILDING_PREFIXES = (
 ALLOWED_NOMINATIM_TYPES = {
     # places (le plus important)
     "country", "state", "region", "province", "county", "district",
-    "city", "town", "village", "hamlet", "municipality", "neighbourhood",
-    "suburb", "quarter", "borough", "locality", "island", "archipelago",
+    "city", "town", "village", "municipality", "island", "archipelago",
+    # Exclus volontairement : hamlet, neighbourhood, suburb, quarter, borough, locality.
+    # Sur la carte, ces types n'ont produit que des erreurs (« la Terre » -> hameau de
+    # Charente-Maritime, « La Chine » -> hameau breton, « l'Europe » -> quartier de Dinan,
+    # « Ndanga » -> faubourg angolais). Un vrai lieu de ce type passe par un override.
     "continent", "ocean", "sea", "bay",
     # boundary
     "administrative", "national_park", "protected_area",
