@@ -555,17 +555,6 @@
       },
       "en": "Moscow pursues dual engagement in Yemen, balancing reported support for Houthi armed group in their conflict against Israel and the West with formal diplomatic presence. Russia's strategy involves both direct militia partnerships and broader regional positioning, as Houthi maritime operations in the Red Sea intersect with Russian geopolitical interests in the Middle East and Mediterranean corridor."
     },
-    "the-middle-east": {
-      "fr": "Le Moyen-Orient apparaît dans ces enquêtes comme zone d'expansion des opérations russes au-delà de l'Ukraine, notamment à travers des rapprochements avec les Houthis au Yémen et des échanges d'armements impliquant la Chine et le groupe ROSTEC. La région figure également dans les dynamiques de recrutement de mercenaires et les opérations de désinformation menées par la Russie, en parallèle de ses activités en Afrique.",
-      "meta": {
-        "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-05-04",
-        "articles_count": 7,
-        "input_tokens": 1008,
-        "output_tokens": 74
-      },
-      "en": "The Middle East appears in investigations examining Russia's operational and strategic interests beyond Ukraine. Key themes include Moscow's diplomatic maneuvering in Yemen with Houthis, recruitment of foreign fighters for Russian forces, Russia's coordination with Chinese and other allies on military and financial support, and the deployment of political influence networks replacing direct military operations in contested regions."
-    },
     "arlit": {
       "fr": "Arlit représente un nœud critique dans les opérations russes au Niger, en tant que zone de transit pour le transport d'uranium vers le Togo à travers des territoires contrôlés par des groupes armés. La présence russe à proximité, révélée lors de l'attaque de l'aéroport de Niamey en janvier 2026, s'inscrit dans le cadre du contrôle exercé par les services de renseignement russes sur les réseaux d'influence héritées de Wagner.",
       "meta": {
@@ -576,17 +565,6 @@
         "output_tokens": 70
       },
       "en": "Arlit appears in investigations documenting Russian military and intelligence operations in Niger, particularly around uranium logistics and airbase presence. The location features in reporting on uranium convoys traversing terrorist-controlled zones toward Togo and the broader restructuring of Russian influence networks in the region following Wagner's operational transition to direct state intelligence control."
-    },
-    "concord": {
-      "fr": "Concord est le holding commercial de Yevgeny Prigozhin qui a structuré l'empire économique et militaire de Wagner en Afrique, en Syrie et ailleurs. Après la mort de Prigozhin, les enquêtes documentent le démantèlement de ce réseau de centaines de sociétés écrans et la redistribution de ses actifs entre services de sécurité russes, illustrant l'imbrication entre mercenariat privé et structures d'État russes.",
-      "meta": {
-        "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-05-04",
-        "articles_count": 6,
-        "input_tokens": 999,
-        "output_tokens": 97
-      },
-      "en": "Concord was the holding company at the center of Yevgeny Prigozhin's vast business empire, encompassing hundreds of companies used to operationalize Wagner Group activities across Africa and Syria. Following international sanctions and Prigozhin's death, investigations track the dismantling and reallocation of Concord's assets—including mercenary operations, oil ventures, and influence networks—across Russian state security services and front organizations."
     },
     "irak": {
       "fr": "L'Irak apparaît en contexte de recrutement de combattants étrangers pour l'armée russe, aux côtés d'autres régions du Moyen-Orient impliquées dans les opérations de Wagner et de l'Africa Corps. Les enquêtes documentent le déploiement stratégique russe en Méditerranée et au Sahel, où le groupe Wagner a mené des opérations militaires et des campagnes d'influence depuis 2023.",
@@ -1567,17 +1545,6 @@
       },
       "en": "Russian cultural centres in Budapest have been increasingly privatised and franchised to Russian organisations rather than remaining state-controlled soft power instruments. These entities operate in strategically important locations and rely on Russian nationals, serving as dual-purpose infrastructure for cultural promotion and hybrid operations."
     },
-    "burundi": {
-      "fr": "Le Burundi est un point de départ pour le recrutement de combattants africains engagés dans l'armée russe. Ces soldats étrangers, originaires de différents pays du continent, entreprennent des voyages organisés qui les mènent à combattre sous le drapeau russe, certains obtenant par la suite la nationalité russe.",
-      "meta": {
-        "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-05-04",
-        "articles_count": 2,
-        "input_tokens": 592,
-        "output_tokens": 57
-      },
-      "en": "Burundi features in investigations documenting African recruitment into Russian military forces. The articles trace how individuals from Burundi and across Africa became foreign fighters for the Russian army, traveling through recruitment networks that offered military service as an alternative path, with some obtaining Russian citizenship."
-    },
     "chisinau": {
       "fr": "Les Maisons russes à Chișinău fonctionnent comme centres culturels privatisés, servant d'instruments de soft power déguisé pour la promotion de la langue et de la culture russes auprès des populations locales. Ces structures, concédées en franchise à des organisations russes, représentent un vecteur de l'influence hybride russe dans un pays stratégiquement important pour Moscou.",
       "meta": {
@@ -1633,17 +1600,6 @@
       },
       "en": "The Donbass region served as a recruitment and operational hub for Wagner Group's expansion, with personnel deployed to Africa and the Middle East based on client demand and mercenary availability. African nationals were recruited to fight as foreign soldiers in the Russian army, some obtaining Russian passports, reflecting Wagner's transnational recruitment networks linking Eastern European conflict zones to African operations."
     },
-    "evropolis": {
-      "fr": "Evropolis apparaît dans les enquêtes portant sur le démantèlement des actifs du groupe Prigojine en Syrie, notamment ses opérations pétrolières. Les services de sécurité russes, en particulier le GRU, procèdent à la réorganisation et au contrôle de ces activités commerciales dans le contexte des sanctions internationales imposées à la Russie.",
-      "meta": {
-        "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-05-04",
-        "articles_count": 2,
-        "input_tokens": 614,
-        "output_tokens": 63
-      },
-      "en": "Evropolis appears in investigations examining the dismantling of assets previously controlled by Russian private military and business interests following international sanctions. The location features in reporting on how Russian security services took control of security operations and oil-related business interests at reduced valuations after geopolitical shifts in the region."
-    },
     "farcha": {
       "fr": "À Farcha, au Tchad, une maison russe fonctionne comme centre culturel, instrument de soft power prétendument dédié à la promotion de la langue et de la culture russes. Cette institution a été privatisée et confiée en franchise à des organisations russes, s'appuyant sur des ressortissants russes implantés dans ce pays d'importance stratégique pour les intérêts moscovites.",
       "meta": {
@@ -1676,17 +1632,6 @@
         "output_tokens": 61
       },
       "en": "Russian military engagement extends to the Gulf region through multiple channels: recruitment of foreign fighters from Africa into Russian armed forces, and strategic arms transfers to Iran including advanced air defense systems. These activities reflect Russia's broader military partnerships in the Middle East and its reliance on international personnel for military operations."
-    },
-    "gourma": {
-      "fr": "La région du Gourma au Burkina Faso est mentionnée en lien avec les opérations du groupe Wagner au Mali, notamment dans le contexte de l'expansion territoriale et des activités du groupe mercenaire dans la zone sahélienne. Les enquêtes documentent les violations de droits humains et les massacres rapportés dans cette région, ainsi que les campagnes d'influence accompagnant la présence de Wagner dans le Sahel.",
-      "meta": {
-        "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-05-04",
-        "articles_count": 2,
-        "input_tokens": 608,
-        "output_tokens": 66
-      },
-      "en": "Wagner Group mercenaries operate in Gourma as part of their broader presence in Mali, where they have been documented since approximately one year prior to reporting. The region features documented allegations of human rights violations and massacres associated with Wagner activities, alongside influence operations conducted by the group across Malian territory."
     },
     "hombori": {
       "fr": "Hombori figure dans les enquêtes sur la présence de Wagner au Mali, où le groupe a déployé des opérations militaires accompagnées d'une campagne d'influence publique. Le lieu illustre les violations des droits humains et les massacres documentés lors de l'expansion territoriale du groupe Wagner dans le pays.",
@@ -1742,28 +1687,6 @@
         "output_tokens": 58
       },
       "en": "Jordan appears in investigations documenting Russian hybrid operations and strategic positioning in the Eastern Mediterranean. The country features in discussions of Russian telecommunications infrastructure and digital censorship mechanisms, as well as in the context of Russian diplomatic and military engagement in Libya and broader Mediterranean affairs involving African Corps operations."
-    },
-    "kalinka": {
-      "fr": "Kalinka accueille une Maison russe, centre culturel initialement instrument de soft power étatique pour la promotion de la langue et de la culture russes. Ces structures ont progressivement été privatisées et confiées à des organisations russes, servant de points d'ancrage dans des pays jugés stratégiquement importants pour les intérêts russes.",
-      "meta": {
-        "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-05-04",
-        "articles_count": 2,
-        "input_tokens": 593,
-        "output_tokens": 61
-      },
-      "en": "Russian Houses in Kalinka served as cultural centres that were increasingly privatized and operated by Russian organizations, functioning as instruments of soft power beyond traditional state promotion. These facilities relied on Russian nationals in strategically important locations, illustrating broader patterns of privatized Russian influence networks in Central Europe."
-    },
-    "kassai": {
-      "fr": "La région de Kassai apparaît dans les enquêtes portant sur les activités du groupe Wagner en République démocratique du Congo, notamment en lien avec des opérations de formation et de présence militaire. Les investigations documentent également des activités d'exploitation de ressources naturelles, particulièrement le bois, impliquant des réseaux marchands internationaux connectés aux opérations de mercenaires.",
-      "meta": {
-        "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-05-04",
-        "articles_count": 2,
-        "input_tokens": 573,
-        "output_tokens": 52
-      },
-      "en": "Kassai appears in investigations documenting Wagner Group's presence and activities in the Central African Republic, including training operations and resource extraction networks. The location features in reporting on timber trade networks connected to mercenary operations and their integration into international markets."
     },
     "klishchiivka": {
       "fr": "Klishchiivka est un lieu de combat en Ukraine où combattent des soldats étrangers recrutés dans l'armée russe, issus de divers pays africains. Ces combattants étrangers intégrés à l'effort de guerre russe constituent un élément documenté des opérations militaires russes sur le territoire ukrainien.",
@@ -1897,17 +1820,6 @@
       },
       "en": "Wagner Group operatives deployed to Mali conducted military operations while allegations of human rights violations and massacres emerged across the country. Their expansion coincided with coordinated public influence campaigns, marking a documented pattern of Russian mercenary activity in West African conflict zones."
     },
-    "northern-mali": {
-      "fr": "Wagner et Africa Corps ont déployé des forces militaires en Afrique du Nord du Mali à partir de 2021, engagées dans des opérations contre les séparatistes de l'Azawad et dans la lutte pour le contrôle territorial, notamment de Kidal. Parallèlement, le groupe a tenté d'exploiter les ressources aurifères locales selon un modèle opérationnel développé en Centrafrique, avec des membres du groupe facilités par des personnalités officielles identifiées par des sanctions internationales.",
-      "meta": {
-        "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-05-04",
-        "articles_count": 2,
-        "input_tokens": 571,
-        "output_tokens": 63
-      },
-      "en": "Wagner Group operations in Northern Mali faced significant military setbacks, including the loss of units to separatist forces and the symbolic capture of Kidal. The group also attempted to expand into gold mining activities following its operational model from Central African Republic, though these efforts encountered obstacles and attracted international sanctions."
-    },
     "ndjamena": {
       "fr": "N'Djamena est identifiée comme un centre d'opérations pour des activités de Wagner Group et Africa Politology, révélées par des documents internes obtenus par un consortium d'enquêtes. La capitale tchadienne accueille également des structures de soft power russe, notamment des centres culturels russes, qui ont été progressivement privatisés et utilisés par des organisations russes pour consolider l'influence stratégique.",
       "meta": {
@@ -1985,17 +1897,6 @@
       },
       "en": "Qatar appears in investigations documenting recruitment networks for foreign fighters joining the Russian military. The location serves as a transit point in the journey of African recruits who are subsequently deployed to Russian forces, with some obtaining Russian citizenship upon enlistment."
     },
-    "rosatom": {
-      "fr": "Rosatom apparaît dans les enquêtes en lien avec des opérations logistiques d'uranium en Afrique de l'Ouest. L'entreprise russe est mentionnée comme acheteur potentiel d'uranium transporté de Niger vers Togo via des zones contrôlées par des groupes armés, dans un contexte où la Russie déploie des stratégies d'influence post-Wagner combinant consultants politiques et réseaux de lobbying.",
-      "meta": {
-        "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-05-04",
-        "articles_count": 2,
-        "input_tokens": 580,
-        "output_tokens": 68
-      },
-      "en": "Rosatom appears in investigations regarding Russian strategic interests in Africa beyond Wagner's military presence. The first article documents Russia's shift toward information operations and political influence networks, while the second tracks uranium transport from Niger to Togo through insecure territories, with Russian entities identified as potential purchasers of the commodity."
-    },
     "rostov": {
       "fr": "Rostov apparaît comme point de transit dans les réseaux logistiques reliant les opérations russes en Libye, notamment la base aérienne d'Al Khadim et les sites d'extraction minière contrôlés par Wagner. Les enquêtes documentent les mouvements de personnel russe impliqué dans l'exploitation des ressources naturelles libyennes, révélant les connexions entre les installations militaires et les activités extractives.",
       "meta": {
@@ -2017,17 +1918,6 @@
         "output_tokens": 69
       },
       "en": "Sanaa, the capital of Yemen, appears in investigations documenting maritime hybrid warfare in the Red Sea following October 7, 2023. The location features in coverage of Iranian-backed armed groups, including Houthi forces, that declared military support for Palestinian organizations and conducted operations affecting regional shipping and international waters."
-    },
-    "segou": {
-      "fr": "Ségou figure dans les enquêtes comme zone d'implantation du groupe Wagner au Mali, environ un an après l'arrivée des mercenaires dans le pays. La région est documentée dans le contexte des rapports de violations des droits humains et de massacres, ainsi que des campagnes d'influence publique menées parallèlement à l'expansion territoriale de Wagner.",
-      "meta": {
-        "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-05-04",
-        "articles_count": 2,
-        "input_tokens": 565,
-        "output_tokens": 60
-      },
-      "en": "Ségou appears in investigations documenting Wagner's operational presence in Mali following the group's arrival approximately one year prior. The location features in reports documenting humanitarian abuses and massacres across the country during this period, alongside Wagner's concurrent public influence campaign activities in the region."
     },
     "serma": {
       "fr": "Serma est le site d'un massacre documenté en mars-avril 2022, peu après l'arrivée du groupe Wagner au Mali. Les enquêtes établissent un lien entre la présence de Wagner et les violations des droits humains généralisées survenues dans le pays durant cette période, s'inscrivant dans une campagne de documentation des opérations du groupe mercenaire.",
@@ -2183,27 +2073,38 @@
       },
       "en": "Venezuela features in investigations documenting the transfer of Wagner Group's influence operations to Russian Foreign Intelligence (SVR) following Prigozhin's death. The country represents part of the broader network of Russian offensive operations in the Global South now managed directly by Russian state intelligence services."
     },
-    "geneva": {
-      "fr": "Les opérations du groupe Wagner en République centrafricaine ont impliqué des cadres russes basés à Genève, illustrant les connexions entre les structures mercenaires et les agences de renseignement russes. Le recrutement et la coordination des activités à partir de la Suisse reflètent l'infrastructure logistique et administrative mise en place pour soutenir les opérations russes en Afrique centrale.",
+    "moyen-orient": {
+      "fr": "Le Moyen-Orient apparaît dans ces enquêtes comme zone d'expansion des opérations russes au-delà de l'Ukraine, notamment à travers des rapprochements avec les Houthis au Yémen et des échanges d'armements impliquant la Chine et le groupe ROSTEC. La région figure également dans les dynamiques de recrutement de mercenaires et les opérations de désinformation menées par la Russie, en parallèle de ses activités en Afrique.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-05-04",
-        "articles_count": 1,
-        "input_tokens": 485,
-        "output_tokens": 67
+        "articles_count": 7,
+        "input_tokens": 1008,
+        "output_tokens": 74
       },
-      "en": "Geneva appears in this investigation as a reference point in the broader context of Russian state security operations in Central Africa. The investigation examines the transition of Russian influence from Wagner Group mercenary activities to SVR intelligence operations, with Geneva serving as a location relevant to understanding the institutional and strategic dimensions of Russian engagement in the region."
+      "en": "The Middle East appears in investigations examining Russia's operational and strategic interests beyond Ukraine. Key themes include Moscow's diplomatic maneuvering in Yemen with Houthis, recruitment of foreign fighters for Russian forces, Russia's coordination with Chinese and other allies on military and financial support, and the deployment of political influence networks replacing direct military operations in contested regions."
     },
-    "geneve": {
-      "fr": "Genève apparaît dans cette enquête dans le contexte des opérations du SVR russe et de ses connexions avec les activités en Centrafrique. Le lieu intervient dans les structures de coordination et de renseignement liées aux opérations russes hybrides en Afrique centrale, notamment autour des personnels formés et accompagnés par le groupe Wagner.",
+    "nord-du-mali": {
+      "fr": "Wagner et Africa Corps ont déployé des forces militaires en Afrique du Nord du Mali à partir de 2021, engagées dans des opérations contre les séparatistes de l'Azawad et dans la lutte pour le contrôle territorial, notamment de Kidal. Parallèlement, le groupe a tenté d'exploiter les ressources aurifères locales selon un modèle opérationnel développé en Centrafrique, avec des membres du groupe facilités par des personnalités officielles identifiées par des sanctions internationales.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-05-04",
-        "articles_count": 1,
-        "input_tokens": 505,
-        "output_tokens": 48
+        "articles_count": 2,
+        "input_tokens": 571,
+        "output_tokens": 63
       },
-      "en": "Geneva appears in relation to the Central African Republic's connections to Russian intelligence operations. The investigation examines SVR involvement and Wagner Group activities in the country, focusing on Russian state security structures behind mercenary operations in Central Africa."
+      "en": "Wagner Group operations in Northern Mali faced significant military setbacks, including the loss of units to separatist forces and the symbolic capture of Kidal. The group also attempted to expand into gold mining activities following its operational model from Central African Republic, though these efforts encountered obstacles and attracted international sanctions."
+    },
+    "segou": {
+      "fr": "Ségou figure dans les enquêtes comme zone d'implantation du groupe Wagner au Mali, environ un an après l'arrivée des mercenaires dans le pays. La région est documentée dans le contexte des rapports de violations des droits humains et de massacres, ainsi que des campagnes d'influence publique menées parallèlement à l'expansion territoriale de Wagner.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-05-04",
+        "articles_count": 2,
+        "input_tokens": 565,
+        "output_tokens": 60
+      },
+      "en": "Ségou appears in investigations documenting Wagner's operational presence in Mali following the group's arrival approximately one year prior. The location features in reports documenting humanitarian abuses and massacres across the country during this period, alongside Wagner's concurrent public influence campaign activities in the region."
     }
   }
 }
