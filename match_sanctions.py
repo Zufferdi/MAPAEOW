@@ -65,6 +65,16 @@ CACHE_CSV = Path("cache/opensanctions_targets.csv")
 SOURCE_URL = "https://data.opensanctions.org/datasets/latest/sanctions/targets.simple.csv"
 ENTITY_URL = "https://www.opensanctions.org/entities/{id}/"
 
+# Listes de contre-sanctions (un État visant des Occidentaux, ONG, journalistes…) :
+# y figurer ne signifie pas être sanctionné au sens où l'entend la page. Ignorées.
+COUNTER_SANCTION_LISTS = (
+    "Russia Personal Sanctions",      # liste russe visant des citoyens américains, etc.
+    "Russia Ministry of Foreign Affairs",
+    "Iran Sanctions List",
+    "China Sanctions Research",
+    "Belarus Counter",
+)
+
 # Schémas OpenSanctions compatibles avec nos types spaCy
 SCHEMAS = {
     "PERSON": {"Person"},
@@ -181,6 +191,10 @@ def load_targets(path: Path):
             kind = next((k for k, s in SCHEMAS.items() if schema in s), None)
             if not kind:
                 continue
+            datasets = split_multi(row.get("dataset") or row.get("datasets"))
+            real = [d for d in datasets if not any(c.lower() in d.lower() for c in COUNTER_SANCTION_LISTS)]
+            if datasets and not real:
+                continue
             names = [row.get("name", "")] + split_multi(row.get("aliases"))
             variants = []
             for n in names:
@@ -198,7 +212,7 @@ def load_targets(path: Path):
                 "variants": variants,
                 "countries": split_multi(row.get("countries")),
                 "birth_date": row.get("birth_date", "") or "",
-                "datasets": split_multi(row.get("dataset") or row.get("datasets")),
+                "datasets": real,
                 "sanctions": split_multi(row.get("sanctions"))[:5],
             })
             for toks in variants:
@@ -210,7 +224,7 @@ def load_targets(path: Path):
 
 def local_names(ent: dict, curation: dict) -> list[list[str]]:
     kind = ent["type"]
-    names = [ent.get("name", ""), ent.get("key", "")]
+    names = [ent.get("name", ""), ent.get("name_en", ""), ent.get("key", "")]
     cur = curation.get(ent["key"]) or {}
     if isinstance(cur, dict):
         names += [cur.get("canonical_name") or ""] + list(cur.get("aliases") or [])

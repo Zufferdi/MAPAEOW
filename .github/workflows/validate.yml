@@ -1,0 +1,61 @@
+name: Validate data files
+
+# Vérifie, à chaque modification, que les fichiers édités à la main sont valides,
+# pour éviter qu'une virgule oubliée fasse échouer la mise à jour du lundi.
+on:
+  push:
+    paths: ["**.json", "**.py", ".github/workflows/**"]
+  pull_request:
+    paths: ["**.json", "**.py", ".github/workflows/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: JSON valides
+        run: |
+          python - <<'PY'
+          import json, pathlib, sys
+          bad = []
+          for p in sorted(pathlib.Path(".").rglob("*.json")):
+              if ".git" in p.parts:
+                  continue
+              try:
+                  json.loads(p.read_text("utf-8"))
+              except Exception as e:
+                  bad.append(f"{p}: {e}")
+          print("\n".join(bad) or "Tous les fichiers JSON sont valides.")
+          sys.exit(1 if bad else 0)
+          PY
+      - name: Curation cohérente
+        run: |
+          python - <<'PY'
+          import json, sys
+          errs = []
+          for name, allowed in [("entities_curation.json", {"keep", "aliases", "canonical_name", "name_en", "type", "notes", "_motif"}),
+                                ("sanctions_curation.json", {"confirm", "reject", "note"})]:
+              data = json.load(open(name, encoding="utf-8"))
+              for key, val in data.items():
+                  if key.startswith("_"):
+                      continue
+                  if not isinstance(val, dict):
+                      errs.append(f"{name} › {key!r} : doit être un objet {{...}}")
+                      continue
+                  extra = set(val) - allowed
+                  if extra:
+                      errs.append(f"{name} › {key!r} : champ(s) inconnu(s) {sorted(extra)} (faute de frappe ?)")
+                  if val.get("type") not in (None, "PERSON", "ORG"):
+                      errs.append(f"{name} › {key!r} : type doit être PERSON ou ORG")
+          print("\n".join(errs) or "Curation cohérente.")
+          sys.exit(1 if errs else 0)
+          PY
+      - name: Scripts Python compilables
+        run: python -m py_compile *.py

@@ -32,6 +32,8 @@ from pathlib import Path
 
 import requests
 
+from passages import find_passages, load_corpus
+
 DATA_FILE = Path("data.json")
 ENTITIES_FILE = Path("entities.json")
 SUMMARIES_FILE = Path("entity_summaries.json")
@@ -48,14 +50,17 @@ MODELS = {
 # (différent du prompt lieux qui se concentre sur "pourquoi le lieu apparaît")
 SYSTEM_PROMPT_FR = """Tu es un assistant pour un projet de cartographie d'enquêtes journalistiques sur l'influence russe (Wagner, Africa Corps, opérations hybrides) en Afrique, en Europe et au-delà.
 
-Pour chaque entité (personne ou organisation), tu reçois une liste d'enquêtes (titre + excerpt) qui la mentionnent. Tu dois écrire un court résumé contextuel de 2 phrases (60-100 mots au total) qui répond à : « Comment cette entité apparaît dans les enquêtes ? »
+Pour chaque entité (personne ou organisation), tu reçois la liste des enquêtes qui la mentionnent et des PASSAGES extraits du texte intégral de ces enquêtes et de leurs rapports, là où l'entité est citée. Tu dois écrire un court résumé contextuel de 2 phrases (60-100 mots au total) qui répond à : « Comment cette entité apparaît dans les enquêtes ? »
 
 L'objectif n'est PAS de décrire qui est l'entité (cela existe déjà ailleurs), mais de **synthétiser ses apparitions concrètes** dans le corpus AEOW : quels théâtres / opérations / activités sont documentés, dans quelles enquêtes, sur quelles périodes.
 
 RÈGLES STRICTES :
 - Écris UNIQUEMENT en français. Toutes les enquêtes te sont fournies en EN ou FR mais le résumé est toujours en français.
 - Reste FACTUEL et DESCRIPTIF. Pas d'adjectifs spéculatifs, pas d'analyse politique.
-- N'invente RIEN qui ne soit pas dans les excerpts fournis. En cas de doute, reste vague.
+- N'invente RIEN qui ne soit pas dans les passages fournis. Si les passages ne décrivent pas le rôle de l'entité, dis-le en une phrase (« Les enquêtes la citent sans détailler son rôle. ») plutôt que de broder.
+- Une co-mention n'est pas un lien : n'affirme aucune relation qui ne soit pas écrite dans les passages.
+- Si les passages semblent désigner plusieurs personnes ou organisations portant le même nom, signale-le au lieu de les fusionner.
+- Nomme les services avec exactitude (le SVR est le Service des renseignements extérieurs, le FSB le Service fédéral de sécurité, le GRU le renseignement militaire).
 - Ne nomme aucun témoin, source, journaliste, ou personne qui apparaîtrait comme "victime", "survivant", ou "lanceur d'alerte". Tu peux nommer les figures publiques officielles.
 - Mentionne 1 à 3 thèmes ou théâtres récurrents (ex : "déploiement au Mali", "opérations d'influence via X", "logistique Wagner en Afrique de l'Ouest").
 - Si une seule enquête mentionne l'entité, fais une phrase courte (30-50 mots) qui résume sa mention.
@@ -65,14 +70,17 @@ RÈGLES STRICTES :
 
 SYSTEM_PROMPT_EN = """You are an assistant for a mapping project of journalistic investigations into Russian influence (Wagner, Africa Corps, hybrid operations) in Africa, Europe and beyond.
 
-For each entity (person or organization), you receive a list of investigations (title + excerpt) mentioning it. Write a short contextual summary of 2 sentences (60-100 words total) answering: "How does this entity appear in the investigations?"
+For each entity (person or organization), you receive the list of investigations mentioning it and PASSAGES extracted from the full text of these investigations and their reports, where the entity is cited. Write a short contextual summary of 2 sentences (60-100 words total) answering: "How does this entity appear in the investigations?"
 
 The goal is NOT to describe who the entity is (that exists elsewhere), but to **synthesize its concrete appearances** in the AEOW corpus: which theaters / operations / activities are documented, in which investigations, over which periods.
 
 STRICT RULES:
 - Write ONLY in English. All investigations are provided in EN or FR but the summary is always in English.
 - Stay FACTUAL and DESCRIPTIVE. No speculative adjectives, no political analysis.
-- Do NOT invent anything not in the provided excerpts. When in doubt, stay vague.
+- Do NOT invent anything not in the provided passages. If the passages do not describe the entity's role, say so in one sentence ("The investigations cite it without detailing its role.") rather than padding.
+- Co-mention is not a link: do not state any relationship that is not written in the passages.
+- If the passages seem to refer to several people or organisations with the same name, say so instead of merging them.
+- Name services accurately (the SVR is the Foreign Intelligence Service, the FSB the Federal Security Service, the GRU military intelligence).
 - Do not name witnesses, sources, journalists, or anyone appearing as "victim", "survivor" or "whistleblower". You may name public figures.
 - Mention 1 to 3 recurring themes or theaters (e.g., "deployment in Mali", "influence operations via X", "Wagner logistics in West Africa").
 - If only one article mentions the entity, write a short sentence (30-50 words).
@@ -81,8 +89,8 @@ STRICT RULES:
 - Output format: only the summary text, no preamble, no quotes, no title."""
 
 
-def build_user_prompt(entity: dict, articles: list[dict]) -> str:
-    """Construit le prompt avec les données de l'entité et de ses articles."""
+def build_user_prompt(entity: dict, articles: list[dict], passages: list[tuple[str, str]] | None = None) -> str:
+    """Construit le prompt avec les données de l'entité, ses articles et les passages qui la citent."""
     type_label = "Personne" if entity['type'] == 'PERSON' else "Organisation"
     lines = [
         f"ENTITÉ : {entity['name']}",
@@ -105,7 +113,14 @@ def build_user_prompt(entity: dict, articles: list[dict]) -> str:
         if excerpt:
             lines.append(f"    {excerpt}")
         lines.append("")
-    lines.append("Génère le résumé maintenant (texte brut, 2 phrases max, 60-100 mots, en français).")
+    if passages:
+        titles = {a.get("id"): (a.get("title") or "").strip() for a in articles}
+        lines.append("PASSAGES DU TEXTE INTÉGRAL QUI CITENT L'ENTITÉ :")
+        lines.append("")
+        for slug, snippet in passages:
+            lines.append(f"« {titles.get(slug, slug)} » : {snippet}")
+            lines.append("")
+    lines.append("Génère le résumé maintenant (texte brut, 2 phrases max, 60-100 mots), à partir des passages.")
     return "\n".join(lines)
 
 
@@ -114,7 +129,7 @@ def call_claude(api_key: str, model: str, system_prompt: str, user_prompt: str,
     """Appelle l'API Claude. Retourne (texte, usage_info)."""
     body = {
         "model": model,
-        "max_tokens": 200,
+        "max_tokens": 300,
         "system": system_prompt,
         "messages": [{"role": "user", "content": user_prompt}],
     }
@@ -161,6 +176,10 @@ def load_existing_summaries() -> dict:
 
 
 def save_summaries(summaries: dict) -> None:
+    # Retire les résumés d'entités qui ne sont plus dans l'index (exclues ou fusionnées)
+    if ENTITIES_FILE.exists():
+        keys = {e["key"] for e in json.loads(ENTITIES_FILE.read_text("utf-8")).get("entities", [])}
+        summaries["summaries"] = {k: v for k, v in summaries.get("summaries", {}).items() if k in keys}
     SUMMARIES_FILE.write_text(
         json.dumps(summaries, ensure_ascii=False, indent=2), "utf-8"
     )
@@ -231,13 +250,21 @@ def main() -> None:
     fails = 0
     started = time.time()
 
+    corpus = load_corpus()
+    curation = {}
+    if Path("entities_curation.json").exists():
+        curation = json.loads(Path("entities_curation.json").read_text("utf-8"))
+
     for i, entity in enumerate(entities, 1):
         article_ids = entity.get("articles", [])
         articles = [articles_by_id[aid] for aid in article_ids if aid in articles_by_id]
         if not articles:
             continue
 
-        prompt = build_user_prompt(entity, articles)
+        cur = curation.get(entity["key"]) if isinstance(curation.get(entity["key"]), dict) else {}
+        names = [entity["name"], entity.get("name_en", ""), *(cur.get("aliases") or [])]
+        passages = find_passages(corpus, article_ids, names)
+        prompt = build_user_prompt(entity, articles, passages)
         type_letter = "P" if entity['type'] == 'PERSON' else "O"
         print(f"[{i}/{len(entities)}] [{type_letter}] {entity['name']} ({len(articles)} enquêtes)…",
               flush=True)
