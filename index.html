@@ -2243,10 +2243,11 @@
         <div class="about-section">
           <div class="about-section-title">Ce que contient cette carte</div>
           <ul class="about-list">
-            <li>Plus de 100 enquêtes publiées par AEOW (en français, anglais, russe)</li>
+            <li>Plus de 100 articles publiés par AEOW en français, anglais et russe (une même enquête est souvent publiée en deux langues), ainsi que les rapports PDF qui les accompagnent</li>
             <li>Près de 200 lieux géolocalisés mentionnés dans ces enquêtes</li>
-            <li>Plus de 700 personnes et organisations indexées (<a href="./entities/">voir l'index</a>)</li>
-            <li>Des résumés thématiques générés par IA pour chaque lieu et entité majeure</li>
+            <li>Près de 300 personnes et organisations indexées, chacune avec une note éditoriale (<a href="./entities/">voir l'index</a>)</li>
+            <li>Des résumés générés par IA pour chaque lieu et chaque entité</li>
+            <li>Le croisement des entités avec les listes de sanctions internationales</li>
             <li>Mise à jour automatique chaque lundi</li>
           </ul>
         </div>
@@ -2254,8 +2255,10 @@
         <div class="about-section">
           <div class="about-section-title">Méthodologie technique</div>
           <p><strong>Pipeline d'extraction</strong> : récupération des articles via l'API WordPress, téléchargement des PDFs liés à Google Drive, extraction du texte, reconnaissance d'entités nommées (NER) multilingue via <em>spaCy</em>, géocodage des lieux via <em>Nominatim / OpenStreetMap</em>.</p>
-          <p><strong>Curation</strong> : un fichier de blacklist et de fusion manuelle est tenu à jour pour éliminer les faux positifs (artefacts d'extraction, mots communs, journalistes-sources) et fusionner les variantes orthographiques (FR/EN/RU/translittérations).</p>
-          <p><strong>Résumés IA</strong> : générés par <em>Claude Haiku</em> (Anthropic) avec des prompts stricts excluant l'invention, la spéculation, et la nomination de témoins ou sources protégées. Les résumés synthétisent uniquement les informations déjà publiées dans les enquêtes.</p>
+          <p><strong>Filtres et curation</strong> : un lieu ou une entité doit être cité dans au moins deux articles pour apparaître. Un fichier de curation tenu à la main écarte les faux positifs (artefacts d'extraction, lieux pris pour des personnes, journalistes et chercheurs cités comme sources) et fusionne les variantes orthographiques (FR/EN/RU/translittérations). Les personnes privées (recrues, victimes, témoins, faux profils) sont exclues de l'index, et les listes nominatives des rapports (nom et date de naissance) sont retirées automatiquement avant l'extraction.</p>
+          <p><strong>Notes éditoriales</strong> : chaque entité indexée porte une courte note qui résume son rôle tel qu'il est documenté dans les enquêtes, rédigée à partir du texte des articles et rapports (et, pour les entités sanctionnées, des motifs officiels de sanction).</p>
+          <p><strong>Résumés IA</strong> : générés par <em>Claude Haiku</em> (Anthropic) à partir des passages des articles et rapports qui citent le lieu ou l'entité, avec des consignes strictes excluant l'invention, la spéculation et la nomination de témoins ou de sources protégées. Ils sont signalés comme tels sur chaque fiche et peuvent contenir des erreurs.</p>
+          <p><strong>Sanctions</strong> : les entités sont comparées chaque semaine aux listes de sanctions réunies par <a href="https://www.opensanctions.org" target="_blank" rel="noopener">OpenSanctions</a> (UE, États-Unis, Royaume-Uni, Suisse, ONU…). Une correspondance de nom n'est affichée qu'après vérification manuelle de l'identité (date de naissance, nationalité, fonctions).</p>
           <p><strong>Reproductibilité</strong> : tout le code (pipeline, curation, génération de résumés, interface) est public sur <a href="https://github.com/Zufferdi/MAPAEOW" target="_blank" rel="noopener">GitHub</a> sous licence MIT.</p>
         </div>
 
@@ -2265,7 +2268,9 @@
             <li><strong>Couverture limitée</strong> : la carte ne reflète que les enquêtes publiées sur AEOW. Les enquêtes d'autres médias (Bellingcat, Le Monde, RFI, etc.) ne sont pas indexées ici.</li>
             <li><strong>Géocodage approximatif</strong> : certains lieux ambigus peuvent être mal localisés (homonymes entre pays). Les corrections manuelles sont en cours.</li>
             <li><strong>Vérification des résumés</strong> : les résumés IA-générés synthétisent les enquêtes mais ne les remplacent pas. Pour citation ou usage éditorial, vérifier dans les articles originaux (liés sur chaque fiche).</li>
-            <li><strong>Curation en cours</strong> : l'index entités contient encore du bruit résiduel (faux positifs en queue de liste). Le top du classement est curé manuellement.</li>
+            <li><strong>Co-mention n'est pas lien</strong> : deux noms ou deux lieux cités dans un même article sont présentés comme « liés », mais cette co-mention ne prouve aucune relation entre eux.</li>
+            <li><strong>Lieu cité n'est pas lieu d'activité</strong> : un lieu apparaît dès qu'il est mentionné, y compris en simple contexte (une capitale, un pays d'origine).</li>
+            <li><strong>Extraction automatique</strong> : malgré la curation, des erreurs d'extraction ou des homonymes peuvent subsister. Signalez-les via GitHub.</li>
             <li><strong>Notes éditoriales en français uniquement</strong> : les notes courtes sur les entités sont actuellement disponibles uniquement en français. Les résumés thématiques sont bilingues.</li>
           </ul>
         </div>
@@ -2275,7 +2280,8 @@
           <p><strong>Enquêtes</strong> : All Eyes On Wagner / INPACT</p>
           <p><strong>Pipeline et interface</strong> : projet open source sur <a href="https://github.com/Zufferdi/MAPAEOW" target="_blank" rel="noopener">github.com/Zufferdi/MAPAEOW</a>. Pour signaler une erreur ou suggérer une amélioration, ouvrir une issue sur GitHub.</p>
           <p><strong>Sources cartographiques</strong> : <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>, <a href="https://www.esri.com/" target="_blank" rel="noopener">Esri</a> (fond Dark Gray Canvas), <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.</p>
-          <p><strong>Modèles d'extraction</strong> : <a href="https://spacy.io" target="_blank" rel="noopener">spaCy</a> (NER multilingue), <a href="https://nominatim.org/" target="_blank" rel="noopener">Nominatim</a> (géocodage), <a href="https://www.anthropic.com/" target="_blank" rel="noopener">Claude</a> (résumés thématiques).</p>
+          <p><strong>Modèles d'extraction</strong> : <a href="https://spacy.io" target="_blank" rel="noopener">spaCy</a> (NER multilingue), <a href="https://nominatim.org/" target="_blank" rel="noopener">Nominatim</a> (géocodage), <a href="https://www.anthropic.com/" target="_blank" rel="noopener">Claude</a> (résumés).</p>
+          <p><strong>Sanctions</strong> : <a href="https://www.opensanctions.org" target="_blank" rel="noopener">OpenSanctions</a> (licence CC BY-NC 4.0).</p>
         </div>
       </div>
 
@@ -2290,10 +2296,11 @@
         <div class="about-section">
           <div class="about-section-title">What this map contains</div>
           <ul class="about-list">
-            <li>More than 100 investigations published by AEOW (French, English, Russian)</li>
+            <li>More than 100 articles published by AEOW in French, English and Russian (the same investigation is often published in two languages), along with their PDF reports</li>
             <li>Nearly 200 geolocated places mentioned in these investigations</li>
-            <li>More than 700 indexed people and organizations (<a href="./entities/">see the index</a>)</li>
-            <li>AI-generated thematic summaries for each major place and entity</li>
+            <li>Nearly 300 indexed people and organizations, each with an editorial note (<a href="./entities/">see the index</a>)</li>
+            <li>AI-generated summaries for every place and entity</li>
+            <li>Entities cross-checked against international sanctions lists</li>
             <li>Automatic update every Monday</li>
           </ul>
         </div>
@@ -2301,8 +2308,10 @@
         <div class="about-section">
           <div class="about-section-title">Technical methodology</div>
           <p><strong>Extraction pipeline</strong>: articles fetched via the WordPress API, linked PDFs downloaded from Google Drive, text extracted, multilingual named-entity recognition (NER) via <em>spaCy</em>, places geocoded via <em>Nominatim / OpenStreetMap</em>.</p>
-          <p><strong>Curation</strong>: a manual blacklist and merge file is maintained to remove false positives (extraction artifacts, common words, source journalists) and merge spelling variants (FR/EN/RU/transliterations).</p>
-          <p><strong>AI summaries</strong>: generated by <em>Claude Haiku</em> (Anthropic) with strict prompts excluding fabrication, speculation, and naming of protected witnesses or sources. Summaries synthesize only information already published in the investigations.</p>
+          <p><strong>Filters and curation</strong>: a place or entity must be cited in at least two articles to appear. A hand-maintained curation file removes false positives (extraction artifacts, places mistaken for people, journalists and researchers cited as sources) and merges spelling variants (FR/EN/RU/transliterations). Private individuals (recruits, victims, witnesses, fake profiles) are excluded from the index, and nominative lists in reports (name and date of birth) are removed automatically before extraction.</p>
+          <p><strong>Editorial notes</strong>: each indexed entity has a short note summarising its role as documented in the investigations, written from the text of the articles and reports (and, for sanctioned entities, from the official grounds for sanctions). Notes are in French.</p>
+          <p><strong>AI summaries</strong>: generated by <em>Claude Haiku</em> (Anthropic) from the passages of articles and reports that cite the place or entity, with strict instructions excluding fabrication, speculation and the naming of protected witnesses or sources. They are labelled as such on each card and may contain errors.</p>
+          <p><strong>Sanctions</strong>: entities are compared every week with the sanctions lists compiled by <a href="https://www.opensanctions.org" target="_blank" rel="noopener">OpenSanctions</a> (EU, US, UK, Switzerland, UN…). A name match is only shown after the identity has been checked by hand (date of birth, nationality, positions).</p>
           <p><strong>Reproducibility</strong>: all code (pipeline, curation, summary generation, interface) is publicly available on <a href="https://github.com/Zufferdi/MAPAEOW" target="_blank" rel="noopener">GitHub</a> under MIT license.</p>
         </div>
 
@@ -2312,7 +2321,9 @@
             <li><strong>Limited coverage</strong>: the map only reflects investigations published on AEOW. Investigations from other outlets (Bellingcat, Le Monde, RFI, etc.) are not indexed here.</li>
             <li><strong>Approximate geocoding</strong>: some ambiguous places may be incorrectly located (cross-country homonyms). Manual corrections are ongoing.</li>
             <li><strong>Summary verification</strong>: AI-generated summaries synthesize the investigations but do not replace them. For citation or editorial use, verify against the original articles (linked on each card).</li>
-            <li><strong>Ongoing curation</strong>: the entity index still contains residual noise (false positives at the tail). The top ranking is manually curated.</li>
+            <li><strong>Co-mention is not a link</strong>: two names or places cited in the same article are shown as “related”, but co-mention does not prove any relationship between them.</li>
+            <li><strong>A cited place is not a place of activity</strong>: a place appears as soon as it is mentioned, including as mere context (a capital, a country of origin).</li>
+            <li><strong>Automatic extraction</strong>: despite curation, extraction errors or homonyms may remain. Please report them on GitHub.</li>
             <li><strong>Editorial notes in French only</strong>: short editorial notes on entities are currently available in French only. Thematic summaries are bilingual.</li>
           </ul>
         </div>
@@ -2322,7 +2333,8 @@
           <p><strong>Investigations</strong>: All Eyes On Wagner / INPACT</p>
           <p><strong>Pipeline and interface</strong>: open source project at <a href="https://github.com/Zufferdi/MAPAEOW" target="_blank" rel="noopener">github.com/Zufferdi/MAPAEOW</a>. To report an error or suggest an improvement, open an issue on GitHub.</p>
           <p><strong>Cartographic sources</strong>: <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>, <a href="https://www.esri.com/" target="_blank" rel="noopener">Esri</a> (Dark Gray Canvas), <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.</p>
-          <p><strong>Extraction models</strong>: <a href="https://spacy.io" target="_blank" rel="noopener">spaCy</a> (multilingual NER), <a href="https://nominatim.org/" target="_blank" rel="noopener">Nominatim</a> (geocoding), <a href="https://www.anthropic.com/" target="_blank" rel="noopener">Claude</a> (thematic summaries).</p>
+          <p><strong>Extraction models</strong>: <a href="https://spacy.io" target="_blank" rel="noopener">spaCy</a> (multilingual NER), <a href="https://nominatim.org/" target="_blank" rel="noopener">Nominatim</a> (geocoding), <a href="https://www.anthropic.com/" target="_blank" rel="noopener">Claude</a> (summaries).</p>
+          <p><strong>Sanctions</strong>: <a href="https://www.opensanctions.org" target="_blank" rel="noopener">OpenSanctions</a> (CC BY-NC 4.0 licence).</p>
         </div>
       </div>
     </div>
@@ -3742,7 +3754,7 @@ function renderSidebar(place) {
           ${placeEntities.map(e => `
             <a href="${baseHref}#entity=${encodeURIComponent(e.key)}" target="_blank" rel="noopener" class="place-entity-pill" data-type="${e.type}">
               <span class="place-entity-dot"></span>
-              <span class="place-entity-name">${escapeHtml(e.name)}</span>
+              <span class="place-entity-name">${escapeHtml((CURRENT_LANG === 'en' && e.name_en) || e.name)}</span>
               <span class="place-entity-count">${e.count_at_place}</span>
             </a>
           `).join('')}
@@ -4741,6 +4753,7 @@ function setupCompareBtn() {
         entitiesByPlace[cp.place_id].push({
           key: e.key,
           name: e.name,
+          name_en: e.name_en || '',
           type: e.type,
           count_at_place: cp.count,
           total_count: e.count,

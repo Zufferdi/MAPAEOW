@@ -32,6 +32,8 @@ from pathlib import Path
 
 import requests
 
+from passages import find_passages, load_corpus
+
 DATA_FILE = Path("data.json")
 SUMMARIES_FILE = Path("place_summaries.json")
 
@@ -46,12 +48,12 @@ MODELS = {
 # Prompt système : strict, descriptif, sans hallucination, sans sensibilités politiques
 SYSTEM_PROMPT_FR = """Tu es un assistant pour un projet de cartographie d'enquêtes journalistiques sur l'influence russe (Wagner, Africa Corps, opérations hybrides) en Afrique, en Europe et au-delà.
 
-Pour chaque lieu, tu reçois une liste d'enquêtes (titre + excerpt) qui le mentionnent. Tu dois écrire un court résumé thématique de 2 phrases (60-100 mots au total) qui répond à : « Pourquoi ce lieu apparaît dans ces enquêtes ? »
+Pour chaque lieu, tu reçois la liste des enquêtes qui le mentionnent et des PASSAGES extraits du texte intégral de ces enquêtes et de leurs rapports, là où le lieu est cité. Tu dois écrire un court résumé thématique de 2 phrases (60-100 mots au total) qui répond à : « Pourquoi ce lieu apparaît dans ces enquêtes ? »
 
 RÈGLES STRICTES :
 - Écris UNIQUEMENT en français. Toutes les enquêtes te sont fournies en EN ou FR mais le résumé est toujours en français.
 - Reste FACTUEL et DESCRIPTIF. Pas d'adjectifs spéculatifs, pas d'analyse politique.
-- N'invente RIEN qui ne soit pas dans les excerpts fournis. En cas de doute, reste vague.
+- N'invente RIEN qui ne soit pas dans les passages fournis. Si le lieu n'est cité qu'en contexte (capitale, pays d'origine), dis-le simplement plutôt que de broder.
 - Ne nomme aucun témoin, source, journaliste, ou personne qui apparaîtrait comme "victime", "survivant", ou "lanceur d'alerte". Tu peux nommer les figures publiques officielles (chefs d'État, dirigeants Wagner, ministres).
 - Mentionne 1 à 3 thèmes ou acteurs récurrents (ex : "Wagner Group", "Africa Corps", "réseaux logistiques", "désinformation", "or", "drones turcs"…).
 - Si un seul article mentionne le lieu, fais une phrase courte (30-50 mots) qui résume le contenu.
@@ -61,12 +63,12 @@ RÈGLES STRICTES :
 
 SYSTEM_PROMPT_EN = """You are an assistant for a mapping project of journalistic investigations into Russian influence (Wagner, Africa Corps, hybrid operations) in Africa, Europe and beyond.
 
-For each location, you receive a list of investigations (title + excerpt) that mention it. Write a short thematic summary of 2 sentences (60-100 words total) answering: "Why does this location appear in these investigations?"
+For each location, you receive the list of investigations that mention it and PASSAGES extracted from the full text of these investigations and their reports, where the location is cited. Write a short thematic summary of 2 sentences (60-100 words total) answering: "Why does this location appear in these investigations?"
 
 STRICT RULES:
 - Write ONLY in English. All investigations are provided in EN or FR but the summary is always in English.
 - Stay FACTUAL and DESCRIPTIVE. No speculative adjectives, no political analysis.
-- Do NOT invent anything not in the provided excerpts. When in doubt, stay vague.
+- Do NOT invent anything not in the provided passages. If the location is only cited as context (a capital, a country of origin), say so simply rather than padding.
 - Do not name witnesses, sources, journalists, or anyone appearing as "victim", "survivor" or "whistleblower". You may name public figures (heads of state, Wagner leadership, ministers).
 - Mention 1 to 3 recurring themes or actors (e.g., "Wagner Group", "Africa Corps", "logistics networks", "disinformation", "gold", "Turkish drones"...).
 - If only one article mentions the location, write a short sentence (30-50 words) summarizing its content.
@@ -75,7 +77,7 @@ STRICT RULES:
 - Output format: only the summary text, no preamble, no quotes, no title."""
 
 
-def build_user_prompt(place: dict, articles: list[dict]) -> str:
+def build_user_prompt(place: dict, articles: list[dict], passages: list[tuple[str, str]] | None = None) -> str:
     """Construit le prompt user avec les données du lieu et de ses articles."""
     lines = [
         f"LIEU : {place['name']}",
@@ -94,6 +96,13 @@ def build_user_prompt(place: dict, articles: list[dict]) -> str:
         if excerpt:
             lines.append(f"    {excerpt}")
         lines.append("")
+    if passages:
+        titles = {a.get("id"): (a.get("title") or "").strip() for a in articles}
+        lines.append("PASSAGES DU TEXTE INTÉGRAL QUI CITENT LE LIEU :")
+        lines.append("")
+        for slug, snippet in passages:
+            lines.append(f"« {titles.get(slug, slug)} » : {snippet}")
+            lines.append("")
     lines.append("Génère le résumé maintenant (texte brut, 2 phrases max, 60-100 mots).")
     return "\n".join(lines)
 
@@ -220,13 +229,16 @@ def main() -> None:
     fails = 0
     started = time.time()
 
+    corpus = load_corpus()
+
     for i, place in enumerate(places, 1):
         article_ids = place.get("articles", [])
         articles = [articles_by_id[aid] for aid in article_ids if aid in articles_by_id]
         if not articles:
             continue
 
-        prompt = build_user_prompt(place, articles)
+        passages = find_passages(corpus, article_ids, [place["name"]])
+        prompt = build_user_prompt(place, articles, passages)
         print(f"[{i}/{len(places)}] {place['name']} ({len(articles)} enquêtes)…",
               flush=True)
 

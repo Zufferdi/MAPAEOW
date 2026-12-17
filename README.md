@@ -31,6 +31,7 @@ MAPAEOW/
 ├── entity_summaries.json   # Résumés contextuels d'entités (Claude API)
 ├── place_summaries.json    # Résumés thématiques des lieux (Claude API)
 ├── generate_summaries.py, generate_entity_summaries.py
+├── passages.py             # Texte intégral du corpus : passages pour les résumés, garde-fous
 ├── match_sanctions.py      # Croisement entités ↔ listes de sanctions (OpenSanctions)
 ├── sanctions_curation.json # Validation manuelle des correspondances sanctions
 ├── sanctions.json          # Résultat (seules les correspondances validées sont affichées)
@@ -39,7 +40,8 @@ MAPAEOW/
 ├── og-image.png            # Image OpenGraph (partage réseaux sociaux)
 ├── favicon.ico, *.png      # Favicons logo INPACT
 ├── .github/workflows/
-│   └── update-data.yml     # Run hebdomadaire (lundi 4h UTC)
+│   ├── update-data.yml     # Run hebdomadaire (lundi 4h UTC)
+│   └── validate.yml        # Vérification des fichiers JSON et de la curation
 └── cache/
     ├── articles.json       # Cache brut WP REST API
     ├── geocode.json        # Cache Nominatim (un appel par lieu unique)
@@ -111,6 +113,45 @@ Trois inputs disponibles :
 - `match_sanctions` : croiser les entités avec les listes de sanctions (défaut : oui)
 
 Le commit automatique met à jour `data.json` et les fichiers du cache.
+
+### Curer les entités (`entities_curation.json`)
+
+Chaque entrée est indexée par le nom normalisé (minuscules, sans ponctuation) :
+
+```json
+"svr": {
+  "keep": true,
+  "canonical_name": "SVR (Service des renseignements extérieurs)",
+  "name_en": "SVR (Foreign Intelligence Service)",
+  "type": "ORG",
+  "aliases": ["Foreign Intelligence Service", "Service de renseignement extérieur russe"],
+  "notes": "Note éditoriale en français, affichée sur la fiche."
+}
+```
+
+- **`canonical_name`** / **`name_en`** : nom affiché selon la langue de la page.
+- **`aliases`** : variantes fusionnées sous cette clé. Quand on renomme une entité,
+  garder l'ancien nom en alias, sinon une fiche en double réapparaît.
+- **`keep: false`** + **`_motif`** : entité exclue de l'index, avec la raison.
+- **`_blacklist`** : liste compacte de bruit d'extraction (fragments, lieux, objets).
+
+Règles de l'index : seules les personnes et organisations jouant un rôle dans les
+réseaux documentés y figurent. Sont exclus les journalistes et chercheurs cités comme
+sources, les témoins, victimes et recrues, les proches sans rôle documenté et les faux
+profils. `pipeline.py` applique aussi des garde-fous automatiques (module `passages.py`) :
+listes nominatives des rapports (nom + date de naissance) retirées avant l'extraction,
+rapports en allemand ignorés, appels de note collés aux noms supprimés, personnes
+désignées par un seul mot et lieux pris pour des entités écartés (sauf curation).
+
+Le workflow `validate.yml` vérifie à chaque modification que les fichiers JSON sont
+valides et que les champs de curation sont connus.
+
+### Résumés IA
+
+`generate_summaries.py` (lieux) et `generate_entity_summaries.py` (entités) envoient à
+Claude Haiku les passages du texte intégral (articles + rapports PDF du cache) qui
+citent le lieu ou l'entité, et non plus les seuls chapeaux. Après une modification
+importante de l'index, relancer le workflow avec la génération sur « tous ».
 
 ### Sanctions (OpenSanctions)
 
@@ -215,8 +256,8 @@ Détection côté front : `isCountry(place)` compare `place.name` et `place.coun
 
 ### Crédits
 
-- Carte : [Leaflet](https://leafletjs.com), tuiles
-  [CartoDB Dark Matter](https://carto.com/attributions),
+- Carte : [Leaflet](https://leafletjs.com), fond
+  [Esri Dark Gray Canvas](https://www.esri.com/),
   [OpenStreetMap](https://www.openstreetmap.org/copyright)
 - Heatmap : [Leaflet.heat](https://github.com/Leaflet/Leaflet.heat)
 - NER : [spaCy](https://spacy.io)

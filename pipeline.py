@@ -34,6 +34,8 @@ import requests
 from bs4 import BeautifulSoup
 from tqdm import tqdm
 
+from passages import clean_report_text  # garde-fous : rapports en allemand, listes nominatives
+
 # ----------------------------------------------------------------------
 # Config
 # ----------------------------------------------------------------------
@@ -393,8 +395,8 @@ def enrich_articles_with_drive_reports(articles: list, raw_posts: list[dict],
             if fid in reports_cache and not refresh:
                 # Déjà extrait
                 cached = reports_cache[fid]
-                if cached.get("text"):
-                    added.append(cached["text"])
+                if cached.get("text") and clean_report_text(cached["text"]):
+                    added.append(clean_report_text(cached["text"]))
             else:
                 print(f"[drive] téléchargement PDF {fid} (article : {art.id})")
                 text = fetch_drive_pdf_text(fid)
@@ -405,7 +407,8 @@ def enrich_articles_with_drive_reports(articles: list, raw_posts: list[dict],
                     "char_count": len(text),
                 }
                 if text:
-                    added.append(text)
+                    if clean_report_text(text):
+                        added.append(clean_report_text(text))
                     n_pdfs += 1
                 # Pause courtoisie entre downloads
                 time.sleep(1.0)
@@ -531,10 +534,21 @@ def extract_places_and_entities(article: Article, ner: NERModels,
             # Personnes / organisations
             elif label in {"PERSON", "PER", "ORG"}:
                 name = normalize_name(ent.text)
+                # Appel de note collé au nom (« Mikhail Lyapin46 » -> « Mikhail Lyapin »)
+                name = re.sub(r"(?<=[a-zà-ÿ])\d{1,3}$", "", name).strip()
                 if not (MIN_PLACE_LEN <= len(name) <= MAX_PLACE_LEN):
                     continue
                 # Type unifié : PERSON pour personnes (PER ou PERSON selon modèle), ORG pour orgs
                 ent_type = "PERSON" if label in {"PERSON", "PER"} else "ORG"
+                # Mots collés par l'extraction PDF : pour une personne, on sépare
+                # (« HamadounKouffa » -> « Hamadoun Kouffa ») ; sinon on écarte (« HabéinAbidjan »)
+                glued = re.compile(r"(?<=[a-zà-ÿ]{2})(?=[A-ZÀ-Þ][a-zà-ÿ])")
+                if any(glued.search(w) for w in name.split()):
+                    if ent_type != "PERSON":
+                        continue
+                    name = glued.sub(" ", name)
+                if any(len(w) > 22 for w in name.split()):
+                    continue
                 entity_hits.append((name, ent_type))
     return places, entity_hits
 
@@ -856,6 +870,8 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
     ner = NERModels()
     aliases, blacklist, overrides = load_aliases_and_blacklist()
     entity_curation = load_entities_curation()
+    # Liste noire compacte (bruit d'extraction, lieux, objets) : "_blacklist": [clés]
+    entity_blacklist = {normalize_entity_key(x) for x in entity_curation.get("_blacklist", [])}
     # Reverse alias map pour entités
     entity_alias_to_key: dict[str, str] = {}
     for key, info in entity_curation.items():
@@ -882,7 +898,7 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
         seen_names: dict[str, str] = {}  # key -> nom le mieux capitalisé vu
         for name, etype in entity_hits:
             norm = normalize_entity_key(name)
-            if not norm or norm in DEFAULT_ENTITY_BLACKLIST:
+            if not norm or norm in DEFAULT_ENTITY_BLACKLIST or norm in entity_blacklist:
                 continue
             canonical_key = entity_alias_to_key.get(norm, norm)
             curated = entity_curation.get(canonical_key, {})
@@ -908,6 +924,7 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
                     "count": 0,
                     "articles": [],
                     "langs": {},
+                    "name_en": curated.get("name_en", ""),
                     "notes": curated.get("notes", ""),
                     "curated": bool(curated),
                 }
@@ -1013,9 +1030,23 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
     print("\n[entities] finalisation…")
     # Filtre fréquence (mêmes règles que pour les lieux : >=min_mentions, sauf curées)
     before_ent = len(entity_data)
+    place_keys = {normalize_entity_key(p) for p in place_to_articles} | \
+                 {normalize_entity_key(p.name) for p in geocoded}
+
+    def is_noise(k: str, v: dict) -> bool:
+        if v["curated"]:
+            return False
+        # Un lieu pris pour une personne ou une organisation
+        if k in place_keys:
+            return True
+        # Personne désignée par un seul mot (« Traoré », « Francis ») : trop ambigu
+        if v["type"] == "PERSON" and len(k.split()) < 2:
+            return True
+        return False
+
     filtered_entities = {
         k: v for k, v in entity_data.items()
-        if v["count"] >= min_mentions or v["curated"]
+        if (v["count"] >= min_mentions or v["curated"]) and not is_noise(k, v)
     }
     dropped_ent = before_ent - len(filtered_entities)
     print(f"[entities] {dropped_ent} entités écartées (mentionnées < {min_mentions} fois et non curées)")

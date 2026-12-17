@@ -1,9 +1,286 @@
 {
-  "_doc": "Curation manuelle des entités. Une entité absente de ce fichier est gérée en mode auto. Le pipeline applique : (1) blacklist par défaut + 'keep:false' ici, (2) merge des 'aliases' sous une clé canonique, (3) force du 'type' et 'canonical_name' si présents, (4) injection des 'notes' dans la fiche.",
+  "_doc": "Curation manuelle des entités. Clé = nom normalisé. Champs : keep (false = exclure, avec _motif), aliases (variantes fusionnées sous cette clé), canonical_name (nom affiché en français), name_en (nom affiché en anglais), type (PERSON|ORG), notes (note éditoriale, en français). « _blacklist » : bruit d'extraction écarté sans motif détaillé. Les listes nominatives des rapports (nom + date de naissance) sont retirées automatiquement par pipeline.py.",
+  "_blacklist": [
+    "abamakocom",
+    "abba",
+    "abbildung",
+    "abdelmalek",
+    "académie militaire",
+    "adsong6",
+    "african corp",
+    "afrocom",
+    "ag ahmed",
+    "airbus",
+    "akademika anokhina",
+    "al jufra",
+    "al kadim",
+    "al marj",
+    "al-khadim",
+    "amezar",
+    "anderen objekten",
+    "andrei",
+    "anefis",
+    "ankunft",
+    "arabian business",
+    "arkan",
+    "army",
+    "armées maliennes",
+    "auch finanzielle",
+    "aucheinigepersonen",
+    "auchzwischender naseundder oberlippeist",
+    "auf bild",
+    "auf dem",
+    "auflistung",
+    "aus denen hervorgeht",
+    "ausweisung",
+    "azawad",
+    "baché",
+    "bangui 4ème ardt 4ème ardt gobongo 6",
+    "basedonmobiledata",
+    "bauteile von sprengsätzen",
+    "bayraktar",
+    "bazoum",
+    "bedrohung",
+    "ben the brain",
+    "betrachtet",
+    "bewohnerohnedie zustimmung",
+    "bild",
+    "blaise pascal",
+    "blanc rouge",
+    "boda",
+    "bokar sangarérussie-mali",
+    "boni camp",
+    "boni camp100",
+    "boughessa",
+    "bureau",
+    "burkinabe",
+    "burkinabè",
+    "cavina",
+    "celaa",
+    "chasiv yar",
+    "chepiga",
+    "chevrolet",
+    "christensen",
+    "cloudflare",
+    "commission",
+    "communication department",
+    "concord",
+    "conseil",
+    "crédit",
+    "côte divoire",
+    "da sie befürchten",
+    "darüber hinaus",
+    "dasgewehr",
+    "dass diese einrichtung",
+    "datenquelle zubewahren",
+    "dead",
+    "department of treasury",
+    "deuten darauf hin",
+    "diallo",
+    "diamville instagram",
+    "diaw",
+    "dicko",
+    "die massentötungen",
+    "diekommunikationsdirektiondermalischen armee",
+    "diese berichte",
+    "dieser bericht",
+    "dimitri",
+    "djamana",
+    "dmitri rysam",
+    "dmitri uktinmit",
+    "dogofry",
+    "donso",
+    "duhamel",
+    "déby",
+    "eine weitere",
+    "einschließlich ihrer telefone",
+    "equal times",
+    "eric",
+    "fahrzeugeder toten",
+    "france24",
+    "france2474",
+    "francis",
+    "fälle von menschenrechtsverletzungen",
+    "gaddafi",
+    "gefaltete matteg",
+    "gelegentlich",
+    "gerjon",
+    "gewalt",
+    "goni",
+    "goni habé",
+    "gossi",
+    "gouni",
+    "gouni habé",
+    "gouni-habé",
+    "grekhova",
+    "gruppe",
+    "gruppen",
+    "gueledie onoctober",
+    "habeneszunehmendschwieriger gemacht",
+    "habéinabidjan",
+    "hamed",
+    "harouna nikiéma",
+    "hose",
+    "ibrahimboubacar keïta",
+    "igor chachlik",
+    "importgenius",
+    "inder nähedesleichnamsbefindet",
+    "informationen",
+    "inhuman rights watch",
+    "inpactaeow",
+    "irina",
+    "is-s",
+    "issoufou",
+    "ivan gren",
+    "ivan miron vanya",
+    "jacke",
+    "join the russian army",
+    "jufra",
+    "justine",
+    "kandinsky",
+    "kategorien",
+    "kevin",
+    "khadim",
+    "khaled",
+    "kidal",
+    "killings",
+    "lagneau",
+    "lamy-pont",
+    "lanadiamanter",
+    "lavoisier",
+    "le22mars",
+    "lefusil",
+    "lepremier",
+    "liter m",
+    "m sall",
+    "maersk",
+    "magazinfür diese",
+    "mai",
+    "mann",
+    "maria",
+    "marks",
+    "massengräber",
+    "mbea",
+    "mehrere elemente",
+    "menaka",
+    "merinova",
+    "methè",
+    "ministre des affaires etrangères",
+    "miron",
+    "mobilfunkdaten",
+    "molkino",
+    "monde",
+    "moura",
+    "moura dasmassaker vonmouraist",
+    "moura themouramassacrehasbeenwell",
+    "moyen-orient",
+    "mukadi",
+    "musking",
+    "männer",
+    "märz2022",
+    "märzbeendet",
+    "n maroshkina",
+    "n tiam",
+    "naberezhnye chelny begishevo",
+    "nabil",
+    "nach angaben",
+    "nacional",
+    "nani",
+    "neben",
+    "nefedov",
+    "ngotto",
+    "nia ouro",
+    "oleinikova",
+    "osh",
+    "ouattara",
+    "pantsir",
+    "passnummer",
+    "planche",
+    "primakov",
+    "private military company",
+    "pro-junta",
+    "prud",
+    "quartz",
+    "recommandations",
+    "ressourcen",
+    "rferl",
+    "rodrigue",
+    "roger",
+    "rosatom",
+    "rouge",
+    "rougier",
+    "royal united",
+    "rrodyz",
+    "ruslan chlyan",
+    "russie",
+    "sadiq rossia",
+    "sahel",
+    "sahelzone",
+    "salisbury",
+    "saltykov",
+    "sam-ouandja",
+    "samuel",
+    "savestedoubléekaki",
+    "schnell",
+    "seewassim nasr",
+    "serge",
+    "sesprincipales activitésdanslepayset",
+    "seth",
+    "shahed",
+    "skripal",
+    "sofara",
+    "soldaten",
+    "somadougou",
+    "spetsnaz",
+    "sprengfalle zusammenstieß",
+    "state",
+    "stratconsult llc",
+    "sud global",
+    "sun shine",
+    "sébastien calvet mediapart",
+    "tanja",
+    "tarnung",
+    "technodinamika",
+    "tessalit",
+    "tessit",
+    "texas instruments",
+    "the dossier centre",
+    "the european investigative collaborations",
+    "thecoupthat",
+    "theother",
+    "todate",
+    "tomi dylan",
+    "traoré",
+    "trezzini",
+    "twoindividualsat",
+    "témoignagesà nia-ouro",
+    "töten",
+    "undated",
+    "union soviétique",
+    "vash detektiv",
+    "verwendungoffener",
+    "veröffentlicht wurde",
+    "vhf",
+    "volkoff",
+    "vyacheslav",
+    "warnung",
+    "western central africa",
+    "wing loong",
+    "worden waren",
+    "yirma",
+    "zivilbevölkerung",
+    "zudenfüßender leicheliegt",
+    "übernimmt",
+    "вагнер",
+    "вагнера",
+    "организации объединенных наций",
+    "павел",
+    "служба"
+  ],
   "wagner group": {
     "keep": true,
     "type": "ORG",
-    "canonical_name": "Wagner Group",
+    "canonical_name": "Groupe Wagner",
     "aliases": [
       "Wagner",
       "#Wagner",
@@ -20,12 +297,13 @@
       "the 'Wagner Group'",
       "Wagner/Prigozhin"
     ],
-    "notes": "Groupe paramilitaire russe fondé par Yevgeny Prigozhin, actif en Syrie, Libye, Mali, Centrafrique, Soudan, Ukraine. Officiellement dissous après la mort de Prigozhin en 2023, ses éléments ont été réorganisés sous l'Africa Corps."
+    "notes": "Groupe paramilitaire russe fondé par Yevgeny Prigojine, actif en Syrie, Libye, Mali, Centrafrique, Soudan, Ukraine. Officiellement dissous après la mort de Prigojine en 2023, ses éléments ont été réorganisés sous l'Africa Corps.",
+    "name_en": "Wagner Group"
   },
   "evgeny prigozhin": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Yevgeny Prigozhin",
+    "canonical_name": "Evgueni Prigojine",
     "aliases": [
       "Prigozhin",
       "Evgeny Prigozhin",
@@ -40,21 +318,23 @@
       "Prigozhine",
       "Evgueni Prigojine"
     ],
-    "notes": "Fondateur de Wagner Group et de Concord Catering. Architecte de l'Internet Research Agency (Olgino). Mort dans un crash d'avion le 23 août 2023, deux mois après sa mutinerie contre le commandement militaire russe."
+    "notes": "Fondateur de Wagner Group et de Concord Catering. Architecte de l'Internet Research Agency (Olgino). Mort dans un crash d'avion le 23 août 2023, deux mois après sa mutinerie contre le commandement militaire russe.",
+    "name_en": "Yevgeny Prigozhin"
   },
   "pavel prigozhin": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Pavel Prigozhin",
+    "canonical_name": "Pavel Prigojine",
     "aliases": [
       "Pavel Prigojine"
     ],
-    "notes": "Fils de Yevgeny Prigozhin, héritier présumé de l'empire Concord après la mort de son père."
+    "notes": "Fils de Yevgeny Prigojine, héritier présumé de l'empire Concord après la mort de son père.",
+    "name_en": "Pavel Prigozhin"
   },
   "vladimir putin": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Vladimir Putin",
+    "canonical_name": "Vladimir Poutine",
     "aliases": [
       "Vladimir POUTINE",
       "Vladimir Poutine",
@@ -63,7 +343,8 @@
       "Wladimir Putin",
       "Путин"
     ],
-    "notes": "Président de la Fédération de Russie depuis 2000 (à l'exception du mandat de Medvedev 2008-2012)."
+    "notes": "Président de la Fédération de Russie depuis 2000 (à l'exception du mandat de Medvedev 2008-2012).",
+    "name_en": "Vladimir Putin"
   },
   "africa corps": {
     "keep": true,
@@ -75,7 +356,7 @@
       "African Corps",
       "the Africa Corps"
     ],
-    "notes": "Force paramilitaire russe créée fin 2023 sous le contrôle direct du GRU pour reprendre les opérations africaines de Wagner (Mali, Burkina Faso, Niger, Centrafrique, Libye)."
+    "notes": "Force paramilitaire russe créée fin 2023 sous la tutelle du ministère de la Défense et du GRU pour reprendre les opérations africaines de Wagner (Mali, Burkina Faso, Niger, Centrafrique, Libye)."
   },
   "ministere de la defense russe": {
     "keep": true,
@@ -93,9 +374,12 @@
       "Russian Ministry of Defense",
       "Russian Defense Ministry",
       "Ministre de la Défense",
-      "Ministre russe de la Défense"
+      "Ministre russe de la Défense",
+      "Ministère de la Défense (Russie)",
+      "Ministry of Defence (Russia)"
     ],
-    "notes": "Ministère de la Défense de la Fédération de Russie. A absorbé une partie des opérations Wagner après 2023 via la création de l'Africa Corps."
+    "notes": "Ministère de la Défense de la Fédération de Russie. A absorbé une partie des opérations Wagner après 2023 via la création de l'Africa Corps.",
+    "name_en": "Ministry of Defence (Russia)"
   },
   "africa politology": {
     "keep": true,
@@ -106,7 +390,7 @@
       "Africa Politologie",
       "Politology"
     ],
-    "notes": "Société écran liée à l'écosystème Prigozhin / Concord, active en Centrafrique et au Mali pour des opérations d'influence."
+    "notes": "Société écran liée à l'écosystème Prigojine / Concord, active en Centrafrique et au Mali pour des opérations d'influence."
   },
   "lobaye invest": {
     "keep": true,
@@ -116,7 +400,7 @@
       "Lobaye Invest SARLU",
       "Lobaye"
     ],
-    "notes": "Société d'extraction d'or et de diamants en Centrafrique, vitrine économique du dispositif Prigozhin / Wagner en RCA."
+    "notes": "Société d'extraction d'or et de diamants en Centrafrique, vitrine économique du dispositif Prigojine / Wagner en RCA."
   },
   "diamville": {
     "keep": true,
@@ -125,26 +409,31 @@
     "aliases": [
       "Wagner Diamville"
     ],
-    "notes": "Société exportatrice de diamants liée à Wagner / Prigozhin en Centrafrique."
+    "notes": "Société exportatrice de diamants liée à Wagner / Prigojine en Centrafrique."
   },
   "andrey averyanov": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Andrey Averyanov",
+    "canonical_name": "Andreï Averianov",
     "aliases": [
       "Averyanov",
       "Andrei Averyanov",
-      "Andreï Averyanov"
+      "Andreï Averyanov",
+      "Andreï Averianov"
     ],
-    "notes": "Général russe du GRU, dirigeant présumé de l'unité 29155 et coordinateur de l'Africa Corps depuis 2023."
+    "notes": "Général russe du GRU, dirigeant présumé de l'unité 29155 et coordinateur de l'Africa Corps depuis 2023.",
+    "name_en": "Andrey Averyanov"
   },
   "denis pavlov": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Denis Pavlov",
     "aliases": [
-      "Pavlov"
-    ]
+      "Pavlov",
+      "Denis Vladimirovich Pavlov",
+      "denis vladimirovich pavlov"
+    ],
+    "notes": "Agent du SVR, auparavant en poste en Europe (Genève). Arrivé à Bangui en septembre 2023, il reprend le partenariat de sécurité avec la police centrafricaine et incarne la prise de contrôle par le SVR de l'appareil d'influence de Wagner."
   },
   "assimi goita": {
     "keep": true,
@@ -153,7 +442,8 @@
     "aliases": [
       "Assimi Goita",
       "Goïta",
-      "Goita"
+      "Goita",
+      "Assimi Goïta"
     ],
     "notes": "Chef de la junte militaire malienne issue du coup d'État de 2020, président de la transition."
   },
@@ -165,19 +455,23 @@
       "Touadéra",
       "Touadera",
       "Faustin Archange Touadéra",
-      "Président Touadéra"
+      "Président Touadéra",
+      "Faustin-Archange Touadéra"
     ],
     "notes": "Président de la République centrafricaine depuis 2016, allié majeur de Wagner / Africa Corps."
   },
   "yunus bek yevkurov": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Yunus-Bek Yevkurov",
+    "canonical_name": "Iounous-Bek Ievkourov",
     "aliases": [
       "Yunus Bek Yevkurov",
-      "Yevkurov"
+      "Yevkurov",
+      "Yunus-Bek Yevkurov",
+      "Iounous-Bek Ievkourov"
     ],
-    "notes": "Vice-ministre russe de la Défense, principal négociateur des opérations africaines post-Prigozhin."
+    "notes": "Vice-ministre russe de la Défense, principal négociateur des opérations africaines post-Prigojine.",
+    "name_en": "Yunus-Bek Yevkurov"
   },
   "haftar": {
     "keep": true,
@@ -200,7 +494,7 @@
       "Sytyi",
       "Dimitry Sytyi"
     ],
-    "notes": "Cadre de l'écosystème Prigozhin en Centrafrique, responsable d'Africa Politology et de la Russian House à Bangui."
+    "notes": "Cadre de l'écosystème Prigojine en Centrafrique, responsable d'Africa Politology et de la Russian House à Bangui."
   },
   "mali": {
     "keep": false
@@ -237,7 +531,11 @@
     "keep": true,
     "type": "ORG",
     "canonical_name": "Rossotrudnichestvo",
-    "notes": "Agence fédérale russe de coopération internationale (homologue d'Alliance française), mais utilisée comme façade pour des opérations d'influence soft power."
+    "notes": "Agence fédérale russe de coopération internationale (homologue d'Alliance française), mais utilisée comme façade pour des opérations d'influence soft power.",
+    "aliases": [
+      "rosstrudnichestvo",
+      "Rosstrudnichestvo"
+    ]
   },
   "redut": {
     "keep": true,
@@ -261,7 +559,7 @@
     "keep": true,
     "type": "ORG",
     "canonical_name": "Meroe Gold",
-    "notes": "Société d'exploitation aurifère au Soudan liée à l'écosystème Prigozhin / M-Invest, sanctionnée par l'OFAC."
+    "notes": "Société d'exploitation aurifère au Soudan liée à l'écosystème Prigojine / M-Invest, sanctionnée par l'OFAC."
   },
   "midas resources": {
     "keep": true,
@@ -270,7 +568,7 @@
     "aliases": [
       "Midas Ressources"
     ],
-    "notes": "Société minière liée au dispositif Wagner / Prigozhin, active en Centrafrique."
+    "notes": "Société minière liée au dispositif Wagner / Prigojine, active en Centrafrique."
   },
   "ndassima": {
     "keep": true,
@@ -291,24 +589,41 @@
   "gru": {
     "keep": true,
     "type": "ORG",
-    "canonical_name": "GRU",
+    "canonical_name": "GRU (renseignement militaire russe)",
     "aliases": [
       "G.R.U.",
-      "Главное разведывательное управление"
+      "Главное разведывательное управление",
+      "GRU (renseignement militaire russe)",
+      "GRU (Russian military intelligence)"
     ],
-    "notes": "Direction principale du renseignement militaire russe (Главное управление). Coordonnateur des opérations Africa Corps depuis 2023."
+    "notes": "Direction principale du renseignement militaire russe (Главное управление). Coordonnateur des opérations Africa Corps depuis 2023.",
+    "name_en": "GRU (Russian military intelligence)"
   },
   "fsb": {
     "keep": true,
     "type": "ORG",
-    "canonical_name": "FSB",
-    "notes": "Service fédéral de sécurité russe (Федеральная служба безопасности), héritier du KGB, en charge de la sécurité intérieure."
+    "canonical_name": "FSB (Service fédéral de sécurité)",
+    "notes": "Service fédéral de sécurité russe (Федеральная служба безопасности), héritier du KGB, en charge de la sécurité intérieure.",
+    "name_en": "FSB (Federal Security Service)",
+    "aliases": [
+      "FSB (Service fédéral de sécurité)",
+      "FSB (Federal Security Service)"
+    ]
   },
   "svr": {
     "keep": true,
     "type": "ORG",
-    "canonical_name": "SVR",
-    "notes": "Service de renseignement extérieur russe (Служба внешней разведки)."
+    "canonical_name": "SVR (Service des renseignements extérieurs)",
+    "notes": "Service des renseignements extérieurs de la Fédération de Russie (Служба внешней разведки), dirigé par Sergueï Narychkine. Il prend le contrôle de l'appareil d'influence de Wagner (Africa Politology) après la mort de Prigojine en 2023.",
+    "name_en": "SVR (Foreign Intelligence Service)",
+    "aliases": [
+      "Foreign Intelligence Service",
+      "foreign intelligence service",
+      "Service de renseignement extérieur russe",
+      "service de renseignement extérieur russe",
+      "SVR (Service des renseignements extérieurs)",
+      "SVR (Foreign Intelligence Service)"
+    ]
   },
   "excerpt": {
     "keep": false
@@ -433,16 +748,18 @@
   "russian house": {
     "keep": true,
     "type": "ORG",
-    "canonical_name": "Russian House (Maison russe)",
+    "canonical_name": "Maison russe",
     "aliases": [
       "Russian House",
       "the Russian House",
       "the \"Russian House",
       "Maison russe",
       "Russian Houses",
-      "the Russian House's"
+      "the Russian House's",
+      "Russian House (Maison russe)"
     ],
-    "notes": "Réseau de centres culturels russes utilisés comme vecteurs d'influence et de propagande, particulièrement actifs en Afrique francophone (Bangui, Bamako, etc.)."
+    "notes": "Réseau de centres culturels russes utilisés comme vecteurs d'influence et de propagande, particulièrement actifs en Afrique francophone (Bangui, Bamako, etc.).",
+    "name_en": "Russian House"
   },
   "faca": {
     "keep": true,
@@ -459,20 +776,13 @@
   "maxim shugaley": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Maxim Shugaley",
+    "canonical_name": "Maxime Chougaleï",
     "aliases": [
-      "Shugaley"
+      "Shugaley",
+      "Maxime Chougaleï"
     ],
-    "notes": "Sociologue russe lié à l'écosystème Prigozhin, arrêté en Libye en 2019 pour ingérence électorale, libéré en 2020. Cadre des opérations d'influence russes en Afrique."
-  },
-  "heavy industrial sarl": {
-    "keep": true,
-    "type": "ORG",
-    "canonical_name": "Heavy Industrial SARL",
-    "aliases": [
-      "HEAVY INDUSTRIAL",
-      "Heavy Industrial"
-    ]
+    "notes": "Sociologue russe lié à l'écosystème Prigojine, arrêté en Libye en 2019 pour ingérence électorale, libéré en 2020. Cadre des opérations d'influence russes en Afrique.",
+    "name_en": "Maxim Shugaley"
   },
   "evro polis": {
     "keep": true,
@@ -483,35 +793,30 @@
       "Evropolis LLC",
       "Evropolis"
     ],
-    "notes": "Société écran liée à Prigozhin, identifiée dans les contrats pétroliers et gaziers en Syrie (paiement Wagner en cash récupéré sur les champs reconquis)."
+    "notes": "Société écran liée à Prigojine, identifiée dans les contrats pétroliers et gaziers en Syrie (paiement Wagner en cash récupéré sur les champs reconquis)."
   },
   "mercury": {
     "keep": true,
     "type": "ORG",
-    "canonical_name": "Mercury",
+    "canonical_name": "Mercury LLC",
     "aliases": [
       "Mercury LLC",
       "Mercury Retail"
     ],
-    "notes": "Réseau de sociétés russes liées à l'écosystème Prigozhin / sphère financière proche du Kremlin."
-  },
-  "m finance": {
-    "keep": true,
-    "type": "ORG",
-    "canonical_name": "M-Finance",
-    "aliases": [
-      "M Finance",
-      "● M-Finance"
-    ]
+    "notes": "Société de l'écosystème Prigojine active dans le pétrole en Syrie et la restauration pour l'armée russe ; son actionnariat change de mains en 2024."
   },
   "houthis": {
     "keep": true,
     "type": "ORG",
-    "canonical_name": "Houthis",
+    "canonical_name": "Houthis (Ansar Allah)",
     "aliases": [
-      "Houthi"
+      "Houthi",
+      "ansarallah",
+      "Ansarallah",
+      "Houthis (Ansar Allah)"
     ],
-    "notes": "Mouvement Ansar Allah ('partisans de Dieu') : groupe armé chiite zaïdite contrôlant le nord-ouest du Yémen depuis 2014. Soutenu par l'Iran, ses opérations maritimes en mer Rouge depuis 2023 ont attiré l'intérêt opérationnel russe."
+    "notes": "Mouvement Ansar Allah ('partisans de Dieu') : groupe armé chiite zaïdite contrôlant le nord-ouest du Yémen depuis 2014. Soutenu par l'Iran, ses opérations maritimes en mer Rouge depuis 2023 ont attiré l'intérêt opérationnel russe.",
+    "name_en": "Houthis (Ansar Allah)"
   },
   "donald trump": {
     "keep": true,
@@ -520,13 +825,13 @@
     "aliases": [
       "Trump"
     ],
-    "notes": "47e président des États-Unis (élu novembre 2024). Mentionné dans le contexte des relations US-Russie et Mercosur."
+    "notes": "47e président des États-Unis, investi en janvier 2025 ; cité dans le contexte des relations entre Washington et Moscou."
   },
   "afric": {
     "keep": true,
     "type": "ORG",
     "canonical_name": "AFRIC",
-    "notes": "Association of Free Research and International Cooperation : think tank pro-russe basé à Bruxelles, lié à l'écosystème Prigozhin, actif dans la production de discours pseudo-académiques pro-Wagner en Afrique."
+    "notes": "Association of Free Research and International Cooperation : think tank pro-russe basé à Bruxelles, lié à l'écosystème Prigojine, actif dans la production de discours pseudo-académiques pro-Wagner en Afrique."
   },
   "yandex": {
     "keep": false
@@ -747,32 +1052,56 @@
   "fama": {
     "keep": true,
     "type": "ORG",
-    "canonical_name": "FAMA",
-    "notes": "Forces Armées Maliennes, formées et encadrées par les instructeurs Wagner depuis 2021."
+    "canonical_name": "Forces armées maliennes (FAMa)",
+    "notes": "Armée malienne, partenaire de Wagner depuis fin 2021 puis d'Africa Corps.",
+    "name_en": "Malian Armed Forces (FAMa)",
+    "aliases": [
+      "Forces Armées Maliennes",
+      "forces armées maliennes",
+      "Forces armées maliennes (FAMa)",
+      "Malian Armed Forces (FAMa)"
+    ]
   },
   "lna": {
     "keep": true,
     "type": "ORG",
-    "canonical_name": "Libyan National Army (LNA)",
+    "canonical_name": "Armée nationale libyenne (ANL)",
     "aliases": [
       "LNA",
       "ANL",
       "Armée Nationale Libyenne",
-      "the Libyan National Army"
+      "the Libyan National Army",
+      "Libyan National Army (LNA)",
+      "Armée nationale libyenne (ANL)"
     ],
-    "notes": "Armée nationale libyenne dirigée par le maréchal Khalifa Haftar, basée en Cyrénaïque. Soutenue par la Russie via Wagner depuis 2018."
+    "notes": "Armée nationale libyenne dirigée par le maréchal Khalifa Haftar, basée en Cyrénaïque. Soutenue par la Russie via Wagner depuis 2018.",
+    "name_en": "Libyan National Army (LNA)"
   },
   "eigs": {
     "keep": true,
     "type": "ORG",
-    "canonical_name": "EIGS",
-    "notes": "État islamique au Grand Sahara (ISGS), branche du groupe État islamique active au Niger, Mali et Burkina Faso depuis 2015."
+    "canonical_name": "État islamique au Sahel (ex-EIGS)",
+    "notes": "Branche sahélienne du groupe État islamique (ancien État islamique au Grand Sahara), active au Niger, au Mali et au Burkina Faso depuis 2015, rivale du JNIM.",
+    "name_en": "Islamic State Sahel Province (ex-ISGS)",
+    "aliases": [
+      "etat islamique",
+      "Etat Islamique",
+      "État islamique au Sahel (ex-EIGS)",
+      "Islamic State Sahel Province (ex-ISGS)"
+    ]
   },
   "fla": {
     "keep": true,
     "type": "ORG",
-    "canonical_name": "FLA",
-    "notes": "Front de Libération de l'Azawad : coalition de groupes armés touaregs au nord du Mali, en conflit ouvert avec la junte de Bamako et Wagner depuis 2023."
+    "canonical_name": "Front de libération de l'Azawad (FLA)",
+    "notes": "Coalition séparatiste touarègue du nord du Mali, dirigée par Alghabass Ag Intallah, en conflit ouvert avec la junte et ses partenaires russes ; elle inflige à Wagner la défaite de Tin Zaouatine (juillet 2024) et mène avec le JNIM les attaques d'avril 2026.",
+    "name_en": "Azawad Liberation Front (FLA)",
+    "aliases": [
+      "front de libération de lazawad",
+      "Front de Libération de l’Azawad",
+      "Front de libération de l'Azawad (FLA)",
+      "Azawad Liberation Front (FLA)"
+    ]
   },
   "dirpa": {
     "keep": true,
@@ -792,7 +1121,7 @@
       "AREVA",
       "Areva"
     ],
-    "notes": "Groupe nucléaire français (ex-Areva), exploitant historique des mines d'uranium d'Arlit et Imouraren au Niger. Ses concessions ont été suspendues par la junte nigérienne en 2024."
+    "notes": "Groupe nucléaire français (ex-Areva), exploitant historique de l'uranium nigérien. La junte lui retire le permis d'Imouraren en 2024 et annonce en juin 2025 la nationalisation de SOMAIR."
   },
   "vtb": {
     "keep": true,
@@ -914,7 +1243,7 @@
       "M Finance",
       "● M-Finance"
     ],
-    "notes": "Société financière liée au dispositif Wagner / Prigozhin."
+    "notes": "Société financière liée au dispositif Wagner / Prigojine."
   },
   "abdelmalek al-houthi": {
     "keep": true,
@@ -934,17 +1263,22 @@
   "timur ivanov": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Timur Ivanov",
-    "notes": "Vice-ministre russe de la Défense (2016-2024), arrêté en avril 2024 pour corruption, allié historique de Sergueï Choïgou."
+    "canonical_name": "Timour Ivanov",
+    "notes": "Vice-ministre russe de la Défense (2016-2024), proche de Sergueï Choïgou ; arrêté en avril 2024 et condamné en 2025 pour corruption.",
+    "name_en": "Timur Ivanov",
+    "aliases": [
+      "Timour Ivanov"
+    ]
   },
   "rajoelina": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Andry Rajoelina",
     "aliases": [
-      "Rajoelina"
+      "Rajoelina",
+      "Andry Rajoelina"
     ],
-    "notes": "Président de Madagascar depuis 2019, élections 2018 marquées par l'ingérence Wagner et les opérations d'influence Africa Politology."
+    "notes": "Président de Madagascar (2009-2014, puis de 2019 à octobre 2025), renversé après des semaines de manifestations par l'unité militaire CAPSAT de Michael Randrianirina. L'élection de 2018 a été marquée par l'ingérence de l'écosystème Prigojine."
   },
   "politology": {
     "keep": false
@@ -1005,52 +1339,71 @@
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Yulia Afanasyeva Berg",
-    "notes": "Cadre des opérations d'influence russes en Afrique liée à l'écosystème Prigozhin."
+    "notes": "Cadre des opérations d'influence russes en Afrique liée à l'écosystème Prigojine.",
+    "aliases": [
+      "afanasyeva",
+      "Afanasyeva"
+    ]
   },
   "vitali perfilev": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Vitali Perfilev",
-    "notes": "Conseiller à la sécurité du président centrafricain Touadéra, cadre Wagner / Africa Corps en RCA."
+    "notes": "Conseiller à la sécurité du président centrafricain Touadéra, cadre Wagner / Africa Corps en RCA.",
+    "aliases": [
+      "perfilev",
+      "Perfilev"
+    ]
   },
   "valery chekalov": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Valery Chekalov",
-    "notes": "Cadre logistique de Wagner, mort dans le crash d'avion du 23 août 2023 avec Yevgeny Prigozhin et Dmitri Utkin."
+    "notes": "Cadre logistique de Wagner, mort dans le crash d'avion du 23 août 2023 avec Yevgeny Prigojine et Dmitri Utkin."
   },
   "ivan maslov": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Ivan Maslov",
-    "notes": "Commandant Wagner au Mali à partir de 2021, sanctionné par le Trésor américain en 2023."
+    "notes": "Commandant de Wagner au Mali à partir de 2021 ; sanctionné par l'UE (février 2023) et par le Trésor américain (2023).",
+    "aliases": [
+      "maslov",
+      "Maslov"
+    ]
   },
   "mikhail potepkin": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Mikhail Potepkin",
-    "notes": "Cadre Wagner / Prigozhin au Soudan, géré M-Invest pour les opérations aurifères."
+    "notes": "Cadre Wagner / Prigojine au Soudan, géré M-Invest pour les opérations aurifères."
   },
   "evgeny primakov": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Evgeny Primakov",
+    "canonical_name": "Evgueni Primakov",
     "aliases": [
-      "Evgueny Primakov"
+      "Evgueny Primakov",
+      "Evgueni Primakov",
+      "Yevgeny Primakov"
     ],
-    "notes": "Petit-fils du Premier ministre russe Yevgeny Primakov, à la tête de Rossotrudnichestvo (agence de coopération internationale russe) depuis 2020."
+    "notes": "Petit-fils de l'ancien Premier ministre russe Evgueni Primakov ; a dirigé Rossotrudnichestvo à partir de 2020 (présenté comme ancien chef de l'agence par l'UE en septembre 2026).",
+    "name_en": "Yevgeny Primakov"
   },
   "nathalie yamb": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Nathalie Yamb",
-    "notes": "Activiste suisso-camerounaise pro-russe, sanctionnée par l'UE en 2023 pour des activités d'influence pro-Wagner / pro-Russie en Afrique."
+    "notes": "Activiste suisso-camerounaise pro-russe, présente au sommet de Sotchi en 2019 ; sanctionnée par l'UE en juin 2025 pour des activités de déstabilisation au profit de la Russie en Afrique.",
+    "aliases": [
+      "yamb",
+      "Yamb"
+    ]
   },
   "artem kureev": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Artem Kureev",
-    "notes": "Cadre russe d'Africa Politology / écosystème Prigozhin en Centrafrique."
+    "notes": "Cadre russe de l'écosystème Prigojine (Africa Politology) en Centrafrique ; présenté par l'UE, qui l'a sanctionné en décembre 2024, comme agent du FSB impliqué dans des campagnes de désinformation."
   },
   "afrique media": {
     "keep": true,
@@ -1062,7 +1415,7 @@
     "keep": true,
     "type": "ORG",
     "canonical_name": "Patriot Media",
-    "notes": "Holding média de Yevgeny Prigozhin, regroupant RIA FAN ('Federal News Agency') et plusieurs sites de désinformation. Fermé après la mort de Prigozhin en 2023."
+    "notes": "Holding média de Yevgeny Prigojine, regroupant RIA FAN ('Federal News Agency') et plusieurs sites de désinformation. Fermé après la mort de Prigojine en 2023."
   },
   "sahel liberty news": {
     "keep": true,
@@ -1099,7 +1452,8 @@
     "type": "ORG",
     "canonical_name": "Methè Media",
     "aliases": [
-      "MethèMedia"
+      "MethèMedia",
+      "Methè Media"
     ],
     "notes": "Média identifié dans l'écosystème d'influence pro-russe en Afrique."
   },
@@ -1151,9 +1505,11 @@
     "canonical_name": "Sergueï Lavrov",
     "aliases": [
       "Sergey Lavrov",
-      "Lavrov"
+      "Lavrov",
+      "Sergueï Lavrov"
     ],
-    "notes": "Ministre russe des Affaires étrangères depuis 2004. Architecte officiel de la diplomatie russe en Afrique post-Wagner."
+    "notes": "Ministre russe des Affaires étrangères depuis 2004. Architecte officiel de la diplomatie russe en Afrique post-Wagner.",
+    "name_en": "Sergey Lavrov"
   },
   "sergey naryshkin": {
     "keep": true,
@@ -1164,13 +1520,18 @@
       "Sergueï Narychkine",
       "Naryshkin"
     ],
-    "notes": "Directeur du Service de renseignement extérieur russe (SVR) depuis 2016."
+    "notes": "Directeur du Service de renseignement extérieur russe (SVR) depuis 2016.",
+    "name_en": "Sergey Naryshkin"
   },
   "mikhail bogdanov": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Mikhail Bogdanov",
-    "notes": "Vice-ministre russe des Affaires étrangères et représentant spécial du président pour le Moyen-Orient et l'Afrique. 'Monsieur Afrique' de la diplomatie russe."
+    "canonical_name": "Mikhaïl Bogdanov",
+    "notes": "Vice-ministre russe des Affaires étrangères et représentant spécial du président pour le Moyen-Orient et l'Afrique. 'Monsieur Afrique' de la diplomatie russe.",
+    "name_en": "Mikhail Bogdanov",
+    "aliases": [
+      "Mikhaïl Bogdanov"
+    ]
   },
   "boris titov": {
     "keep": true,
@@ -1182,7 +1543,11 @@
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Oleg Deripaska",
-    "notes": "Oligarque russe, propriétaire de Rusal et En+. Sanctionné par l'OFAC en 2018, identifié dans plusieurs montages liés à Wagner et aux opérations d'influence russes."
+    "notes": "Oligarque russe, propriétaire de Rusal et En+. Sanctionné par l'OFAC en 2018, identifié dans plusieurs montages liés à Wagner et aux opérations d'influence russes.",
+    "aliases": [
+      "Deripaska",
+      "deripaska"
+    ]
   },
   "viktor bout": {
     "keep": true,
@@ -1193,8 +1558,12 @@
   "alexander dugin": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Alexander Dugin",
-    "notes": "Idéologue russe de l'eurasisme, figure intellectuelle proche du Kremlin, mentor revendiqué de plusieurs cadres du discours pro-russe en Afrique et en Europe."
+    "canonical_name": "Alexandre Douguine",
+    "notes": "Idéologue russe de l'eurasisme, figure intellectuelle proche du Kremlin, mentor revendiqué de plusieurs cadres du discours pro-russe en Afrique et en Europe.",
+    "name_en": "Alexander Dugin",
+    "aliases": [
+      "Alexandre Douguine"
+    ]
   },
   "bashar al-assad": {
     "keep": true,
@@ -1202,9 +1571,11 @@
     "canonical_name": "Bachar el-Assad",
     "aliases": [
       "Bashar Al-Assad",
-      "Bachar al-Assad"
+      "Bachar al-Assad",
+      "Bachar el-Assad"
     ],
-    "notes": "Président de la République arabe syrienne de 2000 à décembre 2024, allié majeur de la Russie qui est intervenue militairement à ses côtés à partir de 2015 (avec engagement de Wagner)."
+    "notes": "Président de la République arabe syrienne de 2000 à décembre 2024, allié majeur de la Russie qui est intervenue militairement à ses côtés à partir de 2015 (avec engagement de Wagner).",
+    "name_en": "Bashar al-Assad"
   },
   "alexander lukashenko": {
     "keep": true,
@@ -1212,15 +1583,20 @@
     "canonical_name": "Alexandre Loukachenko",
     "aliases": [
       "Alexander Lukashenko",
-      "Loukachenko"
+      "Loukachenko",
+      "Alexandre Loukachenko"
     ],
-    "notes": "Président de Biélorussie depuis 1994, principal allié de Vladimir Poutine en Europe orientale. A médié l'arrêt de la mutinerie Wagner en juin 2023."
+    "notes": "Président de Biélorussie depuis 1994, principal allié de Vladimir Poutine en Europe orientale. A médié l'arrêt de la mutinerie Wagner en juin 2023.",
+    "name_en": "Alexander Lukashenko"
   },
   "francois bozize": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "François Bozizé",
-    "notes": "Président de la République centrafricaine de 2003 à 2013, renversé par les rebelles Séléka. Tente un retour politique dans un pays désormais sous influence Wagner."
+    "notes": "Président de la République centrafricaine de 2003 à 2013, renversé par la Séléka. Chef de la coalition rebelle CPC depuis 2020, il vit en exil.",
+    "aliases": [
+      "François Bozizé"
+    ]
   },
   "omar bashir": {
     "keep": true,
@@ -1228,9 +1604,11 @@
     "canonical_name": "Omar el-Béchir",
     "aliases": [
       "Omar Bashir",
-      "Omar al-Bashir"
+      "Omar al-Bashir",
+      "Omar el-Béchir"
     ],
-    "notes": "Président du Soudan de 1989 à 2019, sous mandat d'arrêt de la CPI pour génocide au Darfour. Renversé par un coup d'État. Sa période a vu l'arrivée des opérations Wagner aurifères au Soudan."
+    "notes": "Président du Soudan de 1989 à 2019, sous mandat d'arrêt de la CPI pour génocide au Darfour. Renversé par un coup d'État. Sa période a vu l'arrivée des opérations Wagner aurifères au Soudan.",
+    "name_en": "Omar al-Bashir"
   },
   "hamadoun kouffa": {
     "keep": true,
@@ -1243,7 +1621,8 @@
     "type": "PERSON",
     "canonical_name": "Abdoulaye Maïga",
     "aliases": [
-      "Abdoulaye Maiga"
+      "Abdoulaye Maiga",
+      "Abdoulaye Maïga"
     ],
     "notes": "Premier ministre du Mali depuis 2024 sous la junte d'Assimi Goïta, ancien ministre porte-parole connu pour ses discours anti-occidentaux."
   },
@@ -1251,13 +1630,21 @@
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Abdourahamane Tchiani",
-    "notes": "Général nigérien, chef de la junte militaire issue du coup d'État du 26 juillet 2023, président du Conseil National pour la Sauvegarde de la Patrie (CNSP)."
+    "notes": "Général nigérien, chef de la junte militaire issue du coup d'État du 26 juillet 2023, président du Conseil National pour la Sauvegarde de la Patrie (CNSP).",
+    "aliases": [
+      "tiani",
+      "Tiani"
+    ]
   },
   "mikhail khodorkovsky": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Mikhail Khodorkovsky",
-    "notes": "Ex-PDG de Yukos, ex-oligarque russe en exil depuis 2013, principal financier de l'opposition à Vladimir Poutine. Le Dossier Center qu'il finance a publié plusieurs enquêtes sur Wagner."
+    "canonical_name": "Mikhaïl Khodorkovski",
+    "notes": "Ex-PDG de Yukos, ex-oligarque russe en exil depuis 2013, principal financier de l'opposition à Vladimir Poutine. Le Dossier Center qu'il finance a publié plusieurs enquêtes sur Wagner.",
+    "name_en": "Mikhail Khodorkovsky",
+    "aliases": [
+      "Mikhaïl Khodorkovski"
+    ]
   },
   "emmanuel macron": {
     "keep": false
@@ -1270,5 +1657,1818 @@
   },
   "eric danon": {
     "keep": false
+  },
+  "viktor lukovenko": {
+    "keep": true,
+    "canonical_name": "Viktor Lukovenko",
+    "notes": "Propagandiste de l'écosystème Prigojine, cadre d'Africa Politology. Ancien détenu (prison de Butyrka, colonie IK-8) ayant opéré sous le nom de Viktor Vasilev ; figure de proue d'African Initiative, il lance en avril 2023 la Central Asian Initiative depuis Bichkek et y est arrêté pour espionnage en 2025."
+  },
+  "ksenia valeryevna soboleva": {
+    "keep": true,
+    "canonical_name": "Ksenia Valeryevna Soboleva",
+    "notes": "Employée d'Africa Politology : en août 2024, elle commande la création de faux comptes Facebook et paie des chaînes Telegram pro-russes pour amplifier les récits de l'organisation."
+  },
+  "dina trumm": {
+    "keep": true,
+    "canonical_name": "Dina Trumm",
+    "notes": "Citée comme effectuant, pour Africa Politology, des paiements à des comptes Telegram pro-russes."
+  },
+  "abbas djuma": {
+    "keep": true,
+    "canonical_name": "Abbas Djuma",
+    "notes": "Journaliste russe active sur Telegram (61 000 abonnés en août 2024), rémunérée par Africa Politology selon les archives internes ; sanctionnée par les États-Unis."
+  },
+  "evgenya pavlova": {
+    "keep": true,
+    "canonical_name": "Evgenya Pavlova",
+    "notes": "Épouse de Denis Pavlov (née Merinova), a travaillé avec lui à Genève et occupé des fonctions administratives au sein de l'unité 35690 du FSB selon des bases de données russes."
+  },
+  "ilya savelyev": {
+    "keep": true,
+    "canonical_name": "Ilya Savelyev",
+    "notes": "Officier assurant la liaison entre Africa Politology et le SVR, en contact régulier avec la direction de l'organisation ; passé par le département Monnaies et finances d'un ministère."
+  },
+  "dmitry faddeev": {
+    "keep": true,
+    "canonical_name": "Dmitry Faddeev",
+    "notes": "Officier du SVR identifié dans l'enquête sur la prise de contrôle d'Africa Politology par le renseignement extérieur russe.",
+    "aliases": [
+      "Faddeev",
+      "faddeev"
+    ]
+  },
+  "artem vitalievich gorniy": {
+    "keep": true,
+    "canonical_name": "Artem Vitalievich Gorniy",
+    "notes": "L'un des trois dirigeants du réseau Africa Politology, passé par le Soudan avec Wagner ; il gère notamment le déménagement des bureaux de l'organisation à Saint-Pétersbourg en 2024.",
+    "aliases": [
+      "Artem Gorniy",
+      "artem gorniy",
+      "artem vitalievich gorny",
+      "Artem Vitalievich Gorny",
+      "Gorniy",
+      "gorniy",
+      "gornyi",
+      "Gornyi"
+    ]
+  },
+  "sergey vasilyevich mashkevich": {
+    "keep": true,
+    "canonical_name": "Sergey Vasilyevich Mashkevich",
+    "notes": "Présenté comme le chef d'Africa Politology après la mort de Prigojine, interlocuteur du SVR ; ancien de Wagner au Soudan.",
+    "aliases": [
+      "Sergey Mashkevich",
+      "sergey mashkevich",
+      "mashkevich",
+      "Mashkevich"
+    ]
+  },
+  "sergei sergeyevich klyukin": {
+    "keep": true,
+    "canonical_name": "Sergei Sergeyevich Klyukin",
+    "notes": "L'un des trois dirigeants du réseau Africa Politology, ancien de Wagner au Soudan.",
+    "aliases": [
+      "klyukin",
+      "Klyukin"
+    ]
+  },
+  "svetlana petrova": {
+    "keep": true,
+    "canonical_name": "Svetlana Petrova",
+    "notes": "Dirigeante d'une société écran utilisée dans le montage contractuel d'Africa Politology."
+  },
+  "alexander prokhorov": {
+    "keep": true,
+    "canonical_name": "Alexander Prokhorov",
+    "notes": "Directeur d'Intertechtrade, sans aucune trace dans les bases de l'administration russe (passeport jamais utilisé) : profil typique de prête-nom."
+  },
+  "intertechtrade": {
+    "keep": true,
+    "canonical_name": "Intertechtrade",
+    "type": "ORG",
+    "notes": "Société signataire en décembre 2024 d'un contrat avec Inter SAS, révélé par Forbidden Stories, dans le dispositif d'Africa Politology."
+  },
+  "lev lakshtanov": {
+    "keep": true,
+    "canonical_name": "Lev Lakshtanov",
+    "notes": "Ressortissant russe arrêté en Angola en août 2025 avec Igor Ratchin pour « financement du terrorisme » et opération de déstabilisation, dans le cadre des activités d'Africa Politology."
+  },
+  "igor ratchin": {
+    "keep": true,
+    "canonical_name": "Igor Ratchin",
+    "notes": "Ressortissant russe arrêté en Angola en août 2025 avec Lev Lakshtanov, dans le cadre des activités d'Africa Politology."
+  },
+  "samer sueifan": {
+    "keep": true,
+    "canonical_name": "Samer Sueifan",
+    "notes": "Traducteur et « sociologue » de la Fondation pour la protection des valeurs nationales, aux côtés de Maxim Shugaley : arrêté en Libye en 2019 (campagne pour Saif al-Islam Kadhafi) puis au Tchad en septembre 2024.",
+    "aliases": [
+      "samer sueyfan",
+      "Samer Sueyfan",
+      "Samir Sufyan",
+      "samir sufyan",
+      "Sufyan",
+      "sufyan"
+    ]
+  },
+  "fondation pour la protection des valeurs nationales": {
+    "keep": true,
+    "canonical_name": "Fondation pour la protection des valeurs nationales",
+    "name_en": "Foundation for the Defence of National Values",
+    "type": "ORG",
+    "notes": "Structure de Maxim Shugaley rattachée à l'écosystème Prigojine, utilisée comme vitrine « sociologique » pour des campagnes électorales et d'influence (Libye, Tchad, Mali).",
+    "aliases": [
+      "The Foundation for the Protection of National Values14",
+      "the foundation for the protection of national values14",
+      "Foundation for the Defence of National Values",
+      "The Foundation for the Protection of National Values"
+    ]
+  },
+  "guy marius sagna": {
+    "keep": true,
+    "canonical_name": "Guy Marius Sagna",
+    "notes": "Panafricaniste et député sénégalais, sujet d'un mémo d'analyse rédigé par Africa Politology en octobre 2024 : il est cité comme cible d'étude, pas comme membre du réseau."
+  },
+  "independent patriots for change": {
+    "keep": true,
+    "canonical_name": "Independent Patriots for Change",
+    "type": "ORG",
+    "notes": "Parti d'opposition zambien, visé par une allégation de financement britannique diffusée dans le cadre des opérations d'influence étudiées : cité comme cible."
+  },
+  "recep tayyip erdoğan": {
+    "keep": true,
+    "canonical_name": "Recep Tayyip Erdoğan",
+    "notes": "Président turc, sujet d'un mémo stratégique d'octobre 2024 (« Strategic Workplan on Turkey ») retrouvé dans les archives d'Africa Politology."
+  },
+  "the gru special actions service": {
+    "keep": true,
+    "canonical_name": "Service des actions spéciales du GRU",
+    "name_en": "GRU Special Actions Service",
+    "type": "ORG",
+    "notes": "Service du GRU dont AEOW estime qu'il porte la nouvelle marque Africa Corps, présentée officieusement comme une société militaire privée.",
+    "aliases": [
+      "Service des actions spéciales du GRU",
+      "GRU Special Actions Service"
+    ]
+  },
+  "lengo songo": {
+    "keep": true,
+    "canonical_name": "Lengo Songo",
+    "type": "ORG",
+    "notes": "Média centrafricain (radio) faisant partie de l'appareil de diffusion d'Africa Politology, repris sous contrôle du SVR."
+  },
+  "internet research agency": {
+    "keep": true,
+    "canonical_name": "Internet Research Agency",
+    "notes": "« Usine à trolls » de Prigojine à Saint-Pétersbourg ; ses réseaux de comptes soutenant les Forces de soutien rapide soudanaises ont été supprimés par Facebook en 2021."
+  },
+  "andrey gromov": {
+    "keep": true,
+    "canonical_name": "Andrey Gromov",
+    "notes": "Fondateur en 2020 de GR Group, agence de relations publiques et de lobbying international au service d'intérêts russes en Afrique.",
+    "aliases": [
+      "gromov",
+      "Gromov"
+    ]
+  },
+  "gr group": {
+    "keep": true,
+    "canonical_name": "GR Group",
+    "type": "ORG",
+    "notes": "Agence de lobbying commercial et de conseil politique fondée à Moscou en 2020 par Andrey Gromov ; l'une des nouvelles structures d'influence russe en Afrique après Wagner."
+  },
+  "bureau legint": {
+    "keep": true,
+    "canonical_name": "Bureau Legint",
+    "type": "ORG",
+    "notes": "Façade commerciale du GRU selon INPACT, pilotée par Viktor Boyarkin et présentée publiquement par Anastasia Samarkina."
+  },
+  "viktor boyarkin": {
+    "keep": true,
+    "canonical_name": "Viktor Boyarkin",
+    "notes": "Officier du GRU, ancien bras droit d'Oleg Deripaska, impliqué dans l'ingérence au Monténégro ; présent au Mali dès septembre 2023, il pilote le Bureau Legint."
+  },
+  "anastasia samarkina": {
+    "keep": true,
+    "canonical_name": "Anastasia Samarkina",
+    "notes": "Directrice générale du Bureau Legint, nommée par Viktor Boyarkin (parente éloignée de son épouse) pour en assurer la façade publique et diplomatique."
+  },
+  "yevgeny sosonkin": {
+    "keep": true,
+    "canonical_name": "Yevgeny Sosonkin",
+    "notes": "Officier, directeur exécutif d'un conseil d'affaires pour la Libye créé dans l'écosystème des nouvelles structures d'influence russes."
+  },
+  "afrin records": {
+    "keep": true,
+    "canonical_name": "AFRIN Records",
+    "type": "ORG",
+    "notes": "Organisation locale née du programme d'African Initiative, chargée de promouvoir une image favorable de Moscou."
+  },
+  "denis shchukin": {
+    "keep": true,
+    "canonical_name": "Denis Shchukin",
+    "notes": "Cofondateur avec Mikhaïl Zvintchouk de Rybar, chaîne Telegram devenue organisation médiatique militaire russe."
+  },
+  "rybar africa": {
+    "keep": true,
+    "canonical_name": "Rybar Africa",
+    "type": "ORG",
+    "notes": "Déclinaison africaine de Rybar, qui relaie et justifie les opérations russes au Sahel (Africa Corps)."
+  },
+  "alexander kuznetov": {
+    "keep": true,
+    "canonical_name": "Alexander Kuznetsov (« Ratibor »)",
+    "name_en": "Alexander Kuznetsov (“Ratibor”)",
+    "notes": "Vétéran du Wagner historique, commandant de Wagner Legion Istra (grade de lieutenant-colonel).",
+    "aliases": [
+      "Alexander Kuznetsov (« Ratibor »)",
+      "Alexander Kuznetsov (“Ratibor”)"
+    ]
+  },
+  "tatiana vitusheva": {
+    "keep": true,
+    "canonical_name": "Tatiana Vitusheva",
+    "notes": "Administratrice citée dans l'enquête sur Wagner Legion Istra, révélatrice de la reprise de la marque Wagner par le ministère de la Défense."
+  },
+  "andrey ivanov": {
+    "keep": true,
+    "canonical_name": "Andrey Ivanov (« Kep »)",
+    "name_en": "Andrey Ivanov (“Kep”)",
+    "notes": "Membre de l'équipe Wagner entrée au Mali en 2021, il prend la tête du bataillon au Mali après la défaite de Tin Zaouatine (2024).",
+    "aliases": [
+      "Andrey Ivanov (« Kep »)",
+      "Andrey Ivanov (“Kep”)"
+    ]
+  },
+  "nikita fedyanin": {
+    "keep": true,
+    "canonical_name": "Nikita Fedyanin",
+    "notes": "Influenceur pro-guerre lié à une chaîne Telegram de la galaxie Wagner, tué lors de l'embuscade de Tin Zaouatine (juillet 2024)."
+  },
+  "denis anatolevich dmitrov": {
+    "keep": true,
+    "canonical_name": "Denis Anatolevich Dmitrov",
+    "notes": "Membre de Wagner (indicatifs Pekhota / Gurokhen) identifié par AEOW dans des documents confidentiels sur le Mali ; ancien fantassin passé par la Libye et la Syrie."
+  },
+  "dmitry olegovich boud": {
+    "keep": true,
+    "canonical_name": "Dmitry Olegovich Boud",
+    "notes": "Membre de Wagner (matricule M-0123, alias Volchok) identifié dans les documents sur le Mali, ancien du ministère de la Défense."
+  },
+  "serguey nechaev": {
+    "keep": true,
+    "canonical_name": "Serguey Nechaev (« Prud »)",
+    "name_en": "Serguey Nechaev (“Prud”)",
+    "notes": "Ancien des forces spéciales SOBR, identifié par AEOW comme « Prud », chef de groupes du 13e détachement d'assaut au Mali (Anefis, Kidal, Aguelhok).",
+    "aliases": [
+      "Serguey Shevchenko",
+      "serguey shevchenko",
+      "Serguey Nechaev (« Prud »)",
+      "Serguey Nechaev (“Prud”)"
+    ]
+  },
+  "ruslan petrovich zaprudskiy": {
+    "keep": true,
+    "canonical_name": "Ruslan Petrovich Zaprudskiy (« Rusich »)",
+    "name_en": "Ruslan Petrovich Zaprudskiy (“Rusich”)",
+    "notes": "Commandant de longue date du 13e détachement d'assaut de Wagner.",
+    "aliases": [
+      "Ruslan Petrovich Zaprudskiy (« Rusich »)",
+      "Ruslan Petrovich Zaprudskiy (“Rusich”)"
+    ]
+  },
+  "maxim kukol": {
+    "keep": true,
+    "canonical_name": "Maxim Kukol",
+    "notes": "Militaire russe de 28 ans identifié derrière le compte « Arkan », dans l'enquête sur le redéploiement d'Africa Corps en Méditerranée.",
+    "aliases": [
+      "Kukol",
+      "kukol"
+    ]
+  },
+  "alexander ivanov": {
+    "keep": true,
+    "canonical_name": "Alexander Ivanov",
+    "notes": "Directeur de la Communauté des officiers pour la sécurité internationale (COSI), vitrine des « instructeurs » russes formant les forces centrafricaines."
+  },
+  "communauté des officiers pour la sécurité internationale": {
+    "keep": true,
+    "canonical_name": "Communauté des officiers pour la sécurité internationale (COSI)",
+    "name_en": "Officers Union for International Security (COSI)",
+    "type": "ORG",
+    "notes": "Structure dirigée par Alexander Ivanov servant de façade aux « instructeurs » russes de Wagner en Centrafrique ; sanctionnée (OFAC, Royaume-Uni).",
+    "aliases": [
+      "Communauté des officiers pour la sécurité internationale (COSI)",
+      "Officers Union for International Security (COSI)"
+    ]
+  },
+  "konstantin myrzoyants": {
+    "keep": true,
+    "canonical_name": "Konstantin Myrzoyants",
+    "notes": "Lié à la société militaire Redut, photographié lors de rencontres officielles russo-centrafricaines."
+  },
+  "valery golubsov": {
+    "keep": true,
+    "canonical_name": "Valery Golubsov",
+    "notes": "Attaché militaire de l'ambassade de Russie au Soudan, présent lors des rencontres de défense russo-centrafricaines."
+  },
+  "the united hearts movement": {
+    "keep": true,
+    "canonical_name": "Mouvement Cœurs unis (MCU)",
+    "name_en": "United Hearts Movement (MCU)",
+    "type": "ORG",
+    "notes": "Parti du président centrafricain Touadéra, dont Harouna Douamba a dirigé la campagne numérique en 2021.",
+    "aliases": [
+      "Mouvement Cœurs unis (MCU)",
+      "United Hearts Movement (MCU)"
+    ]
+  },
+  "direction générale de la police nationale centrafricaine": {
+    "keep": true,
+    "canonical_name": "Direction générale de la police nationale centrafricaine",
+    "name_en": "Central African National Police",
+    "type": "ORG",
+    "notes": "Partenaire du dispositif sécuritaire russe en RCA, dont la gestion passe à Denis Pavlov (SVR) après 2023.",
+    "aliases": [
+      "Central African National Police"
+    ]
+  },
+  "bienvenu zokoué": {
+    "keep": true,
+    "canonical_name": "Bienvenu Zokoué",
+    "notes": "Directeur général de la police centrafricaine, interlocuteur régulier de Vitali Perfilev selon Jeune Afrique."
+  },
+  "henri wanzet-linguissara": {
+    "keep": true,
+    "canonical_name": "Henri Wanzet-Linguissara",
+    "notes": "Chef du renseignement à la présidence centrafricaine, cité parmi les relais de Wagner à Bangui."
+  },
+  "landry ulrich dépôt": {
+    "keep": true,
+    "canonical_name": "Landry Ulrich Dépôt",
+    "notes": "Général, directeur général de la gendarmerie centrafricaine, photographié aux côtés des instructeurs russes en 2023."
+  },
+  "léopold mboli-fatran": {
+    "keep": true,
+    "canonical_name": "Léopold Mboli-Fatran",
+    "notes": "Ministre centrafricain des Mines qui annonce en 2020 l'arrivée d'une nouvelle société russe dans les pierres précieuses."
+  },
+  "svetlana troitskaia": {
+    "keep": true,
+    "canonical_name": "Svetlana Troitskaia",
+    "notes": "Gemmologue russe active en Centrafrique dans le négoce de diamants lié à Wagner (Diamville), passée par l'Université russe de prospection géologique."
+  },
+  "bienvenu patrick setem bonguende": {
+    "keep": true,
+    "canonical_name": "Bienvenu Patrick Setem Bonguende",
+    "type": "PERSON",
+    "notes": "Directeur officiel centrafricain de Diamville selon le registre du commerce, présenté comme prête-nom de Wagner."
+  },
+  "anastasie naneth yakoïma": {
+    "keep": true,
+    "canonical_name": "Anastasie Naneth Yakoïma",
+    "notes": "Directrice d'une société enregistrée le même jour que Diamville au registre centrafricain (mars 2019)."
+  },
+  "stella kougue ibanga": {
+    "keep": true,
+    "canonical_name": "Stella Kougue Ibanga",
+    "type": "PERSON",
+    "notes": "Directrice de Mining Industries sarlu, société de Wagner en Centrafrique sanctionnée par l'OFAC."
+  },
+  "ripperwood": {
+    "keep": true,
+    "canonical_name": "Ripperwood",
+    "type": "ORG",
+    "notes": "Société forestière qui remplace Wood International / Bois Rouge dans la réorganisation des activités de Wagner en Centrafrique."
+  },
+  "artem tolmachev": {
+    "keep": true,
+    "canonical_name": "Artem Tolmachev",
+    "notes": "Premier directeur commercial de Bois Rouge, passé par deux sociétés de Prigojine (Service K, M-Finance)."
+  },
+  "concord management consulting llc": {
+    "keep": true,
+    "canonical_name": "Concord Management & Consulting",
+    "notes": "Société phare de la holding Concord de Prigojine ; Pavel Prigojine y transfère une participation via un trust en novembre 2023.",
+    "aliases": [
+      "Concord Management",
+      "concord management",
+      "Concord Management & Consulting"
+    ]
+  },
+  "concord catering llc": {
+    "keep": true,
+    "canonical_name": "Concord Catering",
+    "notes": "Société de restauration de Prigojine, cœur historique de la holding Concord et des contrats avec le ministère de la Défense.",
+    "aliases": [
+      "Concord Catering"
+    ]
+  },
+  "concord m llc": {
+    "keep": true,
+    "canonical_name": "Concord M LLC",
+    "type": "ORG",
+    "notes": "Société de la holding Concord contrôlée de fait par Pavel Prigojine fin 2023."
+  },
+  "aurum llc": {
+    "keep": true,
+    "canonical_name": "Aurum LLC",
+    "type": "ORG",
+    "notes": "Société du groupe Concord dont Pavel Prigojine est majoritaire fin 2023 ; Evgeny Prigojine en est retiré des actionnaires en 2024."
+  },
+  "ritm llc": {
+    "keep": true,
+    "canonical_name": "Ritm LLC",
+    "type": "ORG",
+    "notes": "Société du groupe Concord dont Evgeny Prigojine est retiré des actionnaires en mars-avril 2024."
+  },
+  "redstars llc": {
+    "keep": true,
+    "canonical_name": "RedStars LLC",
+    "type": "ORG",
+    "notes": "Société de l'hôtel Red Stars à Saint-Pétersbourg, restée sous le contrôle de Veronica Prigojina."
+  },
+  "lakhta park premium llc": {
+    "keep": true,
+    "canonical_name": "Lakhta Park Premium LLC",
+    "notes": "Société immobilière du groupe Concord conservée par Pavel Prigojine."
+  },
+  "agat llc": {
+    "keep": true,
+    "canonical_name": "AGAT LLC",
+    "type": "ORG",
+    "notes": "Société dirigée par Lioubov Prigojina (mère de Prigojine), reliée par un même numéro de téléphone au réseau de sociétés logistiques de Wagner."
+  },
+  "monolit llc": {
+    "keep": true,
+    "canonical_name": "MONOLIT LLC",
+    "type": "ORG",
+    "notes": "Société dirigée par Lioubov Prigojina, reliée au réseau logistique de Wagner."
+  },
+  "nika fruit llc": {
+    "keep": true,
+    "canonical_name": "Nika Fruit LLC",
+    "type": "ORG",
+    "notes": "Société historique de la galaxie Prigojine, liée à la location de satellites chinois."
+  },
+  "pitanya plant llc": {
+    "keep": true,
+    "canonical_name": "Pitanya Plant LLC",
+    "type": "ORG",
+    "notes": "Société de restauration de Concord ; son usine de Yanino (100 000 rations par jour pour l'armée) est vendue en 2024 au groupe d'Andrey Shokin."
+  },
+  "andrey shokin": {
+    "keep": true,
+    "canonical_name": "Andrey Shokin",
+    "notes": "Homme d'affaires dont le groupe RBE rachète en 2024 l'usine de Yanino et reprend les contrats de restauration de Concord."
+  },
+  "albert avdolyan": {
+    "keep": true,
+    "canonical_name": "Albert Avdolyan",
+    "notes": "Milliardaire russe cité parmi les propriétaires de la zone où se trouvent des actifs de l'ex-empire Prigojine à Saint-Pétersbourg."
+  },
+  "vladislav vladimirovich pisarenok": {
+    "keep": true,
+    "canonical_name": "Vladislav Vladimirovich Pisarenok",
+    "notes": "Nommé directeur général de Concord Management & Consulting et de Concord Catering en décembre 2023 ; profil atypique, passé par une agence de détectives dirigée par un ancien du FSB.",
+    "aliases": [
+      "vladislav pisarenok",
+      "Vladislav Pisarenok"
+    ]
+  },
+  "dmitri efimov": {
+    "keep": true,
+    "canonical_name": "Dmitri Efimov",
+    "notes": "Ancien du FSB, dirige l'agence de détectives privés Vash Detektiv, où a travaillé le nouveau patron de Concord."
+  },
+  "denis larin": {
+    "keep": true,
+    "canonical_name": "Denis Larin",
+    "notes": "Directeur de la société Neva depuis décembre 2023, ancien du ministère de l'Intérieur à Saint-Pétersbourg."
+  },
+  "anna sergeyeva": {
+    "keep": true,
+    "canonical_name": "Anna Sergeyeva",
+    "notes": "Reprend en juillet 2024 l'actionnariat de Mercury LLC (pétrole en Syrie, restauration pour l'armée)."
+  },
+  "vladimir zlenko": {
+    "keep": true,
+    "canonical_name": "Vladimir Zlenko",
+    "notes": "Devient actionnaire de Velada LLC (pétrole en Syrie) fin 2023, dans la reprise des actifs syriens de Prigojine."
+  },
+  "dmitry zelenkovsky": {
+    "keep": true,
+    "canonical_name": "Dmitry Zelenkovsky",
+    "notes": "Nommé directeur d'Evro Polis en octobre 2023, venu d'une société pétrolière (Samotlorneftepromkhim)."
+  },
+  "general petroleum corp": {
+    "keep": true,
+    "canonical_name": "General Petroleum Corp",
+    "notes": "Société pétrolière publique syrienne, contractante d'Evro Polis (25 % des revenus pétroliers contre la sécurisation des champs)."
+  },
+  "maxim yurevich grekhov": {
+    "keep": true,
+    "canonical_name": "Maxim Yurevich Grekhov",
+    "notes": "Officier du GRU sous couverture, ancien chef de la représentation d'Aeroflot à Hong Kong ; crée en 2023 RPOST-M, impliquée dans la reprise des actifs pétroliers de Prigojine en Syrie.",
+    "aliases": [
+      "maxim grekhov",
+      "Maxim Grekhov",
+      "Grekhov",
+      "grekhov"
+    ]
+  },
+  "denis kazarin": {
+    "keep": true,
+    "canonical_name": "Denis Kazarin",
+    "notes": "Prédécesseur de Maxim Grekhov à la tête de la représentation asiatique d'Aeroflot, également présenté comme agent du GRU par The Insider."
+  },
+  "aeroflot": {
+    "keep": true,
+    "canonical_name": "Aeroflot",
+    "notes": "Compagnie aérienne russe dont des bureaux à l'étranger ont servi de couverture à des officiers du GRU (The Insider)."
+  },
+  "vladimir alekseev": {
+    "keep": true,
+    "canonical_name": "Vladimir Alekseev",
+    "notes": "Général, premier chef adjoint du GRU, cité dans la reprise par le renseignement militaire des actifs de Prigojine en Syrie."
+  },
+  "lev dengov": {
+    "keep": true,
+    "canonical_name": "Lev Dengov",
+    "notes": "Homme d'affaires tchétchène, vitrine diplomatique de la présence de Wagner en Libye à partir de 2018."
+  },
+  "alabuga start": {
+    "keep": true,
+    "canonical_name": "Alabuga Start",
+    "type": "ORG",
+    "notes": "Campagne de recrutement de la zone économique spéciale d'Alabuga, présentée comme une offre de mobilité professionnelle mais alimentant la production de drones militaires."
+  },
+  "alabuga polytech": {
+    "keep": true,
+    "canonical_name": "Alabuga Polytech",
+    "type": "ORG",
+    "notes": "Établissement de formation de la ZES d'Alabuga ; des applications de rencontre ont servi à y attirer des étudiants africains, envoyés aussi se former en Iran.",
+    "aliases": [
+      "Polytech",
+      "polytech"
+    ]
+  },
+  "timur shagivaleev": {
+    "keep": true,
+    "canonical_name": "Timur Shagivaleev",
+    "notes": "Directeur général de la zone économique spéciale d'Alabuga, qui revendique la localisation de 90 % de la production de drones."
+  },
+  "mehrabi": {
+    "keep": true,
+    "canonical_name": "Abdollah Mehrabi",
+    "notes": "Chef de l'Organisation de recherche et de djihad pour l'autosuffisance de la force aérospatiale des Gardiens de la révolution, à la tête d'une délégation iranienne à Alabuga en 2023.",
+    "aliases": [
+      "Abdollah Mehrabi"
+    ]
+  },
+  "ghassem damavandian": {
+    "keep": true,
+    "canonical_name": "Ghassem Damavandian",
+    "notes": "Directeur général de Qods Aviation Industries, membre de la délégation iranienne à Alabuga."
+  },
+  "qods aviation industries": {
+    "keep": true,
+    "canonical_name": "Qods Aviation Industries",
+    "notes": "Industriel iranien de drones militaires, impliqué dans le transfert de technologie vers Alabuga."
+  },
+  "oje parvaz mado nafar company": {
+    "keep": true,
+    "canonical_name": "Oje Parvaz Mado Nafar Company",
+    "type": "ORG",
+    "notes": "Société iranienne fournissant des moteurs pour les drones Shahed ; Abdollah Mehrabi en est actionnaire minoritaire."
+  },
+  "juhang aviation technology": {
+    "keep": true,
+    "canonical_name": "Juhang Aviation Technology",
+    "notes": "Société chinoise fournissant des services logistiques à l'industrie de défense russe (Alabuga)."
+  },
+  "polina alexandrovna azarnykh": {
+    "keep": true,
+    "canonical_name": "Polina Alexandrovna Azarnykh",
+    "notes": "Ancienne enseignante qui anime la chaîne Sadiq Rossia et recrute des hommes, surtout du Moyen-Orient, pour l'armée russe (BBC) ; sanctionnée par le Royaume-Uni."
+  },
+  "mikhail lyapin": {
+    "keep": true,
+    "canonical_name": "Mikhail Lyapin",
+    "notes": "Homme d'affaires russe installé à Nairobi, arrêté puis expulsé du Kenya après le démantèlement d'un réseau de recrutement pour l'armée russe ; sanctionné par le Royaume-Uni.",
+    "aliases": [
+      "mikhail lyapin46",
+      "Mikhail Lyapin46"
+    ]
+  },
+  "edward kamau gituku": {
+    "keep": true,
+    "canonical_name": "Edward Kamau Gituku",
+    "notes": "Gérant du partenariat entre deux agences kényanes de faux emplois recrutant pour l'armée russe ; arrêté par la police kényane."
+  },
+  "festus omambia": {
+    "keep": true,
+    "canonical_name": "Festus Omambia",
+    "notes": "Directeur de l'agence kényane Global Face HR, impliquée dans le recrutement pour l'armée russe ; arrêté pour fraude en mars 2025."
+  },
+  "wings recruitment agency limited": {
+    "keep": true,
+    "canonical_name": "Wings Recruitment Agency",
+    "notes": "Agence kényane publiant des offres d'emploi présentées pour le Kazakhstan mais destinées à l'armée russe.",
+    "aliases": [
+      "Wings Recruitment Agency"
+    ]
+  },
+  "yumna investment": {
+    "keep": true,
+    "canonical_name": "Yumna Investment",
+    "type": "ORG",
+    "notes": "Agence kényane de recrutement saisonnier impliquée dans des offres d'emploi déguisées pour la Russie."
+  },
+  "nana adjei acheampong": {
+    "keep": true,
+    "canonical_name": "Nana Adjei Acheampong",
+    "notes": "Homme d'affaires ghanéen lié à une agence de voyages et de recrutement impliquée dans l'envoi de combattants vers la Russie."
+  },
+  "enangue holding": {
+    "keep": true,
+    "canonical_name": "Enangue Holding",
+    "notes": "Structure camerounaise dirigée par Michel Ateba, acteur clé de la promotion des départs vers la Russie ; sanctionnée par le Royaume-Uni.",
+    "aliases": [
+      "enangue holding55",
+      "Enangue Holding55"
+    ]
+  },
+  "michel ateba": {
+    "keep": true,
+    "canonical_name": "Michel Ateba",
+    "notes": "Dirigeant camerounais d'Enangue Holding, promoteur des relations bilatérales avec la Russie et des départs de jeunes Africains."
+  },
+  "emile parfait simb": {
+    "keep": true,
+    "canonical_name": "Emile Parfait Simb",
+    "notes": "Homme d'affaires camerounais (médias, cryptomonnaie) dont les structures relaient la communication russe."
+  },
+  "maryam feudjio": {
+    "keep": true,
+    "canonical_name": "Maryam Feudjio",
+    "notes": "Journaliste de RT et du groupe Simb, présentée comme relais de la communication russe en Afrique."
+  },
+  "hope travel sarl": {
+    "keep": true,
+    "canonical_name": "Hope Travel SARL",
+    "type": "ORG",
+    "notes": "Agence de voyages dirigée par Mukadi, facilitant le départ de Congolais engagés comme soldats pour la Russie."
+  },
+  "rhema group": {
+    "keep": true,
+    "canonical_name": "Rhema Group",
+    "type": "ORG",
+    "notes": "Société camerounaise envoyant des hommes combattre dans l'armée russe en Ukraine."
+  },
+  "sergey habibi travel": {
+    "keep": true,
+    "canonical_name": "Sergey Habibi Travel",
+    "type": "ORG",
+    "notes": "Agence (chaîne Telegram) organisant des voyages d'Africains vers la Biélorussie et la Russie, avec offres de contrats militaires."
+  },
+  "mohamed abdou moussa": {
+    "keep": true,
+    "canonical_name": "Mohamed Abdou Moussa",
+    "notes": "Égyptien installé en Russie, créateur du site Tasaheel, qui attire des étudiants africains finissant au front."
+  },
+  "boris alexandrovich malikov": {
+    "keep": true,
+    "canonical_name": "Boris Alexandrovich Malikov",
+    "notes": "Ressortissant russe publiant des offres d'engagement dans l'armée russe sur des groupes WhatsApp kényans ; se dit lié au FSB, ce qu'INPACT dément.",
+    "aliases": [
+      "Boris Malikov Malikov",
+      "boris malikov malikov",
+      "malikov",
+      "Malikov"
+    ]
+  },
+  "denis vladimirovich alexandrov": {
+    "keep": true,
+    "canonical_name": "Denis Vladimirovich Alexandrov",
+    "notes": "Présenté comme instructeur du centre de formation, contact indiqué sur les lettres d'enrôlement des recrues africaines."
+  },
+  "duduzile zuma-sambudla": {
+    "keep": true,
+    "canonical_name": "Duduzile Zuma-Sambudla",
+    "notes": "Fille de l'ex-président sud-africain Jacob Zuma, démissionnaire du Parlement après des accusations d'avoir facilité des recrutements pour l'armée russe."
+  },
+  "al jabri general trading investment": {
+    "keep": true,
+    "canonical_name": "Al Jabri General Trading & Investment",
+    "notes": "Société yéménite gérant un réseau de trafic d'hommes envoyés combattre pour la Russie, propriété d'un ancien commandant houthi ; sanctionnée par les États-Unis."
+  },
+  "aliou tounkara": {
+    "keep": true,
+    "canonical_name": "Aliou Tounkara",
+    "notes": "Membre du Conseil national de transition malien, directeur de la Maison russe de Bamako, qu'il transforme en lieu d'affaires publiques.",
+    "aliases": [
+      "tounkara",
+      "Tounkara"
+    ]
+  },
+  "oumar diallo": {
+    "keep": true,
+    "canonical_name": "Oumar Diallo",
+    "notes": "Chef de cabinet du Premier ministre malien, cité parmi les officiels assistant aux événements de la Maison russe."
+  },
+  "mariam diarra savané": {
+    "keep": true,
+    "canonical_name": "Mariam Diarra Savané",
+    "notes": "Vice-présidente de la commission des affaires étrangères du Parlement malien, citée parmi les officiels présents à la Maison russe."
+  },
+  "mahmadou bah": {
+    "keep": true,
+    "canonical_name": "Mahmadou Bah",
+    "notes": "Blogueur malien, dirige La Perspective sahélienne, émanation d'African Initiative."
+  },
+  "le groupe des patriotes du mali": {
+    "keep": true,
+    "canonical_name": "Groupe des patriotes du Mali",
+    "name_en": "Malian Patriotic Group",
+    "type": "ORG",
+    "notes": "Groupe militant aligné sur Moscou, partenaire de la Maison russe au Mali.",
+    "aliases": [
+      "Groupe des patriotes du Mali",
+      "Malian Patriotic Group"
+    ]
+  },
+  "le patriote politologue": {
+    "keep": true,
+    "canonical_name": "Le Patriote Politologue",
+    "type": "ORG",
+    "notes": "Influenceur malien relayant la propagande pro-russe au Burkina Faso (2023)."
+  },
+  "yerewolo": {
+    "keep": true,
+    "canonical_name": "Yerewolo Debout sur les remparts",
+    "name_en": "Yerewolo Debout sur les Remparts",
+    "type": "ORG",
+    "notes": "ONG panafricaine malienne qui réclame dès janvier 2021 le départ des troupes françaises, puis relaie la présence de Wagner.",
+    "aliases": [
+      "Yerewolo Debout sur les remparts",
+      "Yerewolo Debout sur les Remparts"
+    ]
+  },
+  "natalia krasovskaya": {
+    "keep": true,
+    "canonical_name": "Natalia Krasovskaya",
+    "notes": "Docteure en psychologie à la Douma, codirige le Centre de diplomatie publique qui ouvre une Maison russe au Burkina Faso (2024).",
+    "aliases": [
+      "Natalia Krasosvkaya",
+      "natalia krasosvkaya"
+    ]
+  },
+  "leonid isaev": {
+    "keep": true,
+    "canonical_name": "Leonid Isaev",
+    "notes": "Universitaire (Haute École d'économie), codirige le Centre de diplomatie publique et la Maison russe du Burkina Faso."
+  },
+  "galina guerasimova": {
+    "keep": true,
+    "canonical_name": "Galina Guerasimova",
+    "notes": "Codirige le Centre de diplomatie publique à l'origine de la Maison russe du Burkina Faso."
+  },
+  "eveguenya tikhonova": {
+    "keep": true,
+    "canonical_name": "Eveguenya Tikhonova",
+    "type": "PERSON",
+    "notes": "Dirige la Maison russe intégrée au Centre de diplomatie publique au Burkina Faso."
+  },
+  "dmitry savelyev": {
+    "keep": true,
+    "canonical_name": "Dmitry Savelyev",
+    "notes": "Député à la Douma, présent à la signature de l'accord avec Rossotrudnichestvo pour ouvrir des Maisons russes partenaires (avril 2024)."
+  },
+  "sylvain takoué": {
+    "keep": true,
+    "canonical_name": "Sylvain Takoué",
+    "notes": "Ivoirien, fondateur de SOTOVPOA (« Soutien total à Vladimir Poutine en Afrique »), soutenu par l'ambassade et la Maison russe."
+  },
+  "amitié burkina russie": {
+    "keep": true,
+    "canonical_name": "Amitié Burkina-Russie",
+    "name_en": "Burkina-Russia Friendship",
+    "type": "ORG",
+    "notes": "Groupe militant membre de la coalition SOTOVPOA.",
+    "aliases": [
+      "Amitié Burkina-Russie",
+      "Burkina-Russia Friendship"
+    ]
+  },
+  "collectif des leaders panafricains": {
+    "keep": true,
+    "canonical_name": "Collectif des leaders panafricains",
+    "type": "ORG",
+    "notes": "Organisation burkinabè qui appelle dès août 2023 à l'arrivée du groupe Wagner."
+  },
+  "aka kossougro": {
+    "keep": true,
+    "canonical_name": "Aka Kossougro",
+    "notes": "Dirige l'URPANAF-CI, branche ivoirienne d'un réseau panafricaniste pro-russe."
+  },
+  "urpanaf-ci": {
+    "keep": true,
+    "canonical_name": "URPANAF-CI",
+    "notes": "Branche ivoirienne d'un réseau panafricaniste pro-russe, dirigée par Aka Kossougro."
+  },
+  "danon eric": {
+    "keep": true,
+    "canonical_name": "Eric Danon",
+    "notes": "Dirige la SOPA-CI et le groupe JEPA-CI, réseaux panafricanistes pro-russes en Côte d'Ivoire.",
+    "aliases": [
+      "Eric Danon"
+    ]
+  },
+  "ahoua don mello": {
+    "keep": true,
+    "canonical_name": "Ahoua Don Mello",
+    "notes": "Personnalité politique ivoirienne proche de Laurent Gbagbo, présentée comme vice-président des BRICS, soutien de réseaux pro-russes en Côte d'Ivoire."
+  },
+  "mohamed dicko": {
+    "keep": true,
+    "canonical_name": "Mohamed Dicko",
+    "notes": "Dirige « Ensemble main dans la main », émanation d'African Initiative au Niger."
+  },
+  "maria tikhonova": {
+    "keep": true,
+    "canonical_name": "Maria Tikhonova",
+    "notes": "Secrétaire générale d'une association russe d'Abidjan active dans le milieu universitaire."
+  },
+  "tatiana rakitina": {
+    "keep": true,
+    "canonical_name": "Tatiana Rakitina",
+    "notes": "Présidente d'une association russe d'Abidjan active dans le milieu universitaire."
+  },
+  "elena boychuk": {
+    "keep": true,
+    "canonical_name": "Elena Boychuk",
+    "notes": "Professeure de l'Université d'État de Iaroslavl, principale personne-ressource de la coopération universitaire russe en Côte d'Ivoire.",
+    "aliases": [
+      "boychuk",
+      "Boychuk"
+    ]
+  },
+  "larissa kryukova": {
+    "keep": true,
+    "canonical_name": "Larissa Kryukova",
+    "notes": "Directrice officielle du centre culturel russe Kalinka à Dakar, épouse de l'ancien ambassadeur Sergueï Krioukov."
+  },
+  "oumy sene": {
+    "keep": true,
+    "canonical_name": "Oumy Sène",
+    "notes": "Adjointe et véritable animatrice du centre culturel Kalinka à Dakar, relayée par les médias de propagande russes.",
+    "aliases": [
+      "sene oumy",
+      "Sene Oumy",
+      "Oumy Sène"
+    ]
+  },
+  "sagam international": {
+    "keep": true,
+    "canonical_name": "Sagam International",
+    "type": "ORG",
+    "notes": "Société sénégalaise de sécurité privée citée parmi les partenaires locaux du centre culturel Kalinka."
+  },
+  "nathalia zhagladovna tiam": {
+    "keep": true,
+    "canonical_name": "Nathalia Zhagladovna Tiam",
+    "notes": "Dirige le KCOPC de Dakar (organisation des compatriotes), qui promeut le mouvement PARADE."
+  },
+  "elena branson": {
+    "keep": true,
+    "canonical_name": "Elena Branson",
+    "notes": "Russo-Américaine, fondatrice du réseau de compatriotes dont la branche américaine a fermé en 2021 ; accusée par le FBI en 2022 de travailler pour le GRU."
+  },
+  "mahamat issa ali": {
+    "keep": true,
+    "canonical_name": "Mahamat Issa Ali",
+    "notes": "Dirige la branche tchadienne du mouvement PARADE."
+  },
+  "parade international": {
+    "keep": true,
+    "canonical_name": "PARADE International",
+    "notes": "Mouvement mondial lié aux Maisons russes et au réseau GPCI, possiblement soutenu par les ambassades russes."
+  },
+  "groupe panafricain": {
+    "keep": true,
+    "canonical_name": "GPCI (Groupe panafricain pour le commerce et l'investissement)",
+    "name_en": "GPCI (Pan-African Group for Trade and Investment)",
+    "type": "ORG",
+    "notes": "Important réseau d'influence médiatique russe en Afrique identifié par AEOW en février 2023 (sites coordonnés, mêmes adresses IP).",
+    "aliases": [
+      "GPCI (Groupe panafricain pour le commerce et l'investissement)",
+      "GPCI (Pan-African Group for Trade and Investment)"
+    ]
+  },
+  "harouna douamba": {
+    "keep": true,
+    "canonical_name": "Harouna Douamba",
+    "notes": "Homme d'affaires ivoirien, dirigeant historique du réseau GPCI ; organise des campagnes anti-françaises en Centrafrique dès 2018 et la campagne numérique du parti de Touadéra en 2021.",
+    "aliases": [
+      "Douamba",
+      "douamba"
+    ]
+  },
+  "aimons notre afrique": {
+    "keep": true,
+    "canonical_name": "Aimons notre Afrique",
+    "notes": "ONG fondée en 2011 par Harouna Douamba en Côte d'Ivoire, très probablement financée par Lobaye Invest (Wagner) ; canal de propagande du réseau GPCI."
+  },
+  "coalition afrique engagée": {
+    "keep": true,
+    "canonical_name": "Coalition Afrique engagée (CAE)",
+    "type": "ORG",
+    "notes": "Organisation créée par Harouna Douamba, rattachée au réseau GPCI.",
+    "aliases": [
+      "Coalition Afrique engagée (CAE)"
+    ]
+  },
+  "afrik times": {
+    "keep": true,
+    "canonical_name": "Afrik Times",
+    "type": "ORG",
+    "notes": "Site et page du réseau GPCI, créés de façon coordonnée avec d'autres médias sur les mêmes adresses IP."
+  },
+  "bss holding": {
+    "keep": true,
+    "canonical_name": "BSS Holding",
+    "type": "ORG",
+    "notes": "Conglomérat burkinabè de services de sécurité dirigé par Harouna Nikiéma, soupçonné d'avoir servi de bureau de soutien au GPCI."
+  },
+  "burval se": {
+    "keep": true,
+    "canonical_name": "Burval SE",
+    "type": "ORG",
+    "notes": "Société du consortium BSS Holding liée à des contenus du réseau GPCI."
+  },
+  "arouna nikiéma": {
+    "keep": true,
+    "canonical_name": "Harouna Nikiéma",
+    "notes": "Homme d'affaires burkinabè à la tête de BSS Holding.",
+    "aliases": [
+      "Harouna Nikiéma"
+    ]
+  },
+  "alghabass ag intallah": {
+    "keep": true,
+    "canonical_name": "Alghabass Ag Intallah",
+    "notes": "Chef touareg, dirige le Front de libération de l'Azawad (FLA), dont la coalition avec le JNIM mène les attaques d'avril 2026 contre l'armée malienne et Africa Corps."
+  },
+  "alliance des etats du sahel": {
+    "keep": true,
+    "canonical_name": "Alliance des États du Sahel (AES)",
+    "name_en": "Alliance of Sahel States (AES)",
+    "type": "ORG",
+    "notes": "Confédération du Mali, du Burkina Faso et du Niger, alliée de Moscou.",
+    "aliases": [
+      "Alliance des États du Sahel (AES)",
+      "Alliance of Sahel States (AES)"
+    ]
+  },
+  "barkhane": {
+    "keep": true,
+    "canonical_name": "Opération Barkhane",
+    "name_en": "Operation Barkhane",
+    "type": "ORG",
+    "notes": "Opération militaire française au Sahel (2014-2022) dont le départ du Mali précède l'arrivée de Wagner.",
+    "aliases": [
+      "Operation Barkhane",
+      "operation barkhane",
+      "Opération Barkhane"
+    ]
+  },
+  "barrick gold": {
+    "keep": true,
+    "canonical_name": "Barrick Gold",
+    "notes": "Groupe minier canadien visé au Mali par une répression contre les compagnies étrangères (arrestation de cadres)."
+  },
+  "souleymane dembelé": {
+    "keep": true,
+    "canonical_name": "Souleymane Dembélé",
+    "notes": "Colonel, directeur de l'information et des relations publiques des armées maliennes (DIRPA).",
+    "aliases": [
+      "Souleymane Dembélé"
+    ]
+  },
+  "somair": {
+    "keep": true,
+    "canonical_name": "SOMAIR",
+    "type": "ORG",
+    "notes": "Société des mines de l'Aïr, exploitation d'uranium au Niger que la junte annonce nationaliser en juin 2025.",
+    "aliases": [
+      "société des mines de laïr",
+      "Société des Mines de l’Aïr"
+    ]
+  },
+  "saddam haftar": {
+    "keep": true,
+    "canonical_name": "Saddam Haftar",
+    "notes": "Fils du maréchal Khalifa Haftar, commandant d'une partie des forces de l'Armée nationale libyenne, partenaire de la présence russe."
+  },
+  "belqacem haftar": {
+    "keep": true,
+    "canonical_name": "Belqacem Haftar",
+    "notes": "Fils du maréchal Haftar, qui déclare en mai 2024 avoir discuté avec un diplomate russe de l'unification des factions libyennes."
+  },
+  "mohammed yunus al-menfi": {
+    "keep": true,
+    "canonical_name": "Mohammed Younès el-Menfi",
+    "name_en": "Mohammed Yunus al-Menfi",
+    "notes": "Président du Conseil présidentiel libyen (Tripoli), reçu par Vladimir Poutine lors du sommet Russie-Afrique de 2023.",
+    "aliases": [
+      "Mohammed Younès el-Menfi"
+    ]
+  },
+  "aidar aghanin": {
+    "keep": true,
+    "canonical_name": "Aïdar Agánine",
+    "name_en": "Aidar Aganin",
+    "notes": "Ambassadeur de Russie en Libye, arabisant et ancien directeur de RT en arabe, partageant son temps entre Tripoli et Benghazi.",
+    "aliases": [
+      "Aïdar Agánine",
+      "Aidar Aganin"
+    ]
+  },
+  "alexandre zolotov": {
+    "keep": true,
+    "canonical_name": "Alexandre Zolotov",
+    "name_en": "Alexander Zolotov",
+    "notes": "Ambassadeur de Russie en Tunisie depuis 2022, arabisant passé par l'Algérie, le Maroc et Oman.",
+    "aliases": [
+      "Alexander Zolotov"
+    ]
+  },
+  "vladimir baibakov": {
+    "keep": true,
+    "canonical_name": "Vladimir Baïbakov",
+    "name_en": "Vladimir Baibakov",
+    "notes": "Ambassadeur de Russie au Maroc, auparavant en Mauritanie.",
+    "aliases": [
+      "Vladimir Baïbakov"
+    ]
+  },
+  "valerian shuvaev": {
+    "keep": true,
+    "canonical_name": "Valerian Chouvaev",
+    "name_en": "Valerian Shuvaev",
+    "notes": "Ambassadeur de Russie en Algérie, ancien numéro 2 au Yémen, en Irak, en Libye et au Maroc.",
+    "aliases": [
+      "Valerian Chouvaev"
+    ]
+  },
+  "hemetti": {
+    "keep": true,
+    "canonical_name": "Hemetti (Mohamed Hamdan Dagalo)",
+    "name_en": "Hemedti (Mohamed Hamdan Dagalo)",
+    "type": "PERSON",
+    "notes": "Chef des Forces de soutien rapide soudanaises, ancien chef janjawid proche de la Russie, livré en armes depuis la Libye par Wagner en 2023.",
+    "aliases": [
+      "Hemetti (Mohamed Hamdan Dagalo)",
+      "Hemedti (Mohamed Hamdan Dagalo)"
+    ]
+  },
+  "ahmed mohamed yahya hamed": {
+    "keep": true,
+    "canonical_name": "Ahmed Mohamed Yahya Hamed (« Abu Mahfouz »)",
+    "name_en": "Ahmed Mohamed Yahya Hamed (“Abu Mahfouz”)",
+    "notes": "Directeur de cabinet de Mahdi al-Mashat et président du SCMCHA ; dirige le HOCC, organe de coordination des actions maritimes houthies. Présenté par INPACT comme l'homme fort du mouvement.",
+    "aliases": [
+      "ahmed hamed",
+      "Ahmed Hamed",
+      "abu mahfouz",
+      "Abu Mahfouz",
+      "Ahmed Mohamed Yahya Hamed (« Abu Mahfouz »)",
+      "Ahmed Mohamed Yahya Hamed (“Abu Mahfouz”)"
+    ]
+  },
+  "scmcha": {
+    "keep": true,
+    "canonical_name": "SCMCHA",
+    "type": "ORG",
+    "notes": "Conseil suprême houthi pour la coordination des affaires humanitaires et de la coopération internationale, présidé par Ahmed Hamed."
+  },
+  "al-ejri": {
+    "keep": true,
+    "canonical_name": "Abdelmalek al-Ejri",
+    "type": "PERSON",
+    "notes": "Porte-parole adjoint des Houthis, multiplie depuis 2022 les déplacements à Moscou.",
+    "aliases": [
+      "Abdelmalek al-Ejri"
+    ]
+  },
+  "hashim ismail ali": {
+    "keep": true,
+    "canonical_name": "Hashim Ismail Ali",
+    "notes": "Gouverneur de la Banque centrale de Sanaa (Houthis), photographié à Moscou en 2022."
+  },
+  "alexander kinshak": {
+    "keep": true,
+    "canonical_name": "Alexandre Kinchak",
+    "name_en": "Alexander Kinshak",
+    "notes": "Directeur des affaires du Moyen-Orient et de l'Afrique, membre de la délégation russe au Yémen en octobre 2024.",
+    "aliases": [
+      "Alexandre Kinchak"
+    ]
+  },
+  "pavel korolev": {
+    "keep": true,
+    "canonical_name": "Pavel Korolev",
+    "notes": "Troisième secrétaire de l'ambassade de Russie au Yémen, membre de la délégation d'octobre 2024."
+  },
+  "mohamed abdulsalam": {
+    "keep": true,
+    "canonical_name": "Mohamed Abdulsalam",
+    "notes": "Attention, deux personnes portent ce nom dans le corpus : le porte-parole et négociateur en chef des Houthis, qui conduit une délégation à Moscou en janvier 2024, et Mohamed Abdulsalam ash-Shukri, gouverneur de la Banque centrale de Libye, sujet d'un mémo d'Africa Politology."
+  },
+  "catrosa reactiv": {
+    "keep": true,
+    "canonical_name": "Catrosa Reactiv",
+    "type": "ORG",
+    "notes": "Société chimique russe de la famille Oleinikova, destinataire d'au moins 36 expéditions de produits chimiques sanctionnés depuis l'Espagne (2022-2024)."
+  },
+  "maria oleinikova": {
+    "keep": true,
+    "canonical_name": "Maria Oleinikova",
+    "notes": "Ancienne chimiste, mère de la famille russo-espagnole à la tête du réseau Catrosa."
+  },
+  "irina muraviev oleinikova": {
+    "keep": true,
+    "canonical_name": "Irina Muraviev Oleinikova",
+    "notes": "Membre de la famille Catrosa, majoritaire dans Catrosa Reactiv."
+  },
+  "vyacheslav muraviev oleinikova": {
+    "keep": true,
+    "canonical_name": "Vyacheslav Muraviev Oleinikova",
+    "notes": "Membre de la famille à la tête du réseau Catrosa."
+  },
+  "dimtri muraviev": {
+    "keep": true,
+    "canonical_name": "Dmitri Muraviev",
+    "notes": "Chimiste, ancien professeur à l'Université autonome de Barcelone, cofondateur de Catrosa avec son épouse.",
+    "aliases": [
+      "Dmitri Muraviev"
+    ]
+  },
+  "pavel grinin": {
+    "keep": true,
+    "canonical_name": "Pavel Grinin",
+    "notes": "Partenaire commercial russe de la famille Oleinikova dans le réseau Catrosa."
+  },
+  "dennis volkoff": {
+    "keep": true,
+    "canonical_name": "Dennis Volkoff",
+    "notes": "Responsable des achats russe recruté par Catrosa, basé en Thaïlande."
+  },
+  "complexe sancu sl": {
+    "keep": true,
+    "canonical_name": "Complexe Sancu SL",
+    "notes": "Société espagnole de la famille Oleinikova, utilisée pour expédier des produits chimiques vers la Russie."
+  },
+  "scharlab sl": {
+    "keep": true,
+    "canonical_name": "Scharlab SL",
+    "notes": "Société espagnole dont le réseau logistique a été utilisé pour expédier des produits chimiques vers la Russie selon l'enquête."
+  },
+  "lavarsan llc": {
+    "keep": true,
+    "canonical_name": "Lavarsan LLC",
+    "type": "ORG",
+    "notes": "Société russe créée par le couple fondateur de Catrosa."
+  },
+  "nk muras llc": {
+    "keep": true,
+    "canonical_name": "NK Muras",
+    "type": "ORG",
+    "notes": "Société kirghize par laquelle a transité en 2023 une cargaison de NMP sanctionné destinée à Catrosa Reactiv.",
+    "aliases": [
+      "NK Muras",
+      "nk muras"
+    ]
+  },
+  "sts logistics llc": {
+    "keep": true,
+    "canonical_name": "STS Logistics",
+    "type": "ORG",
+    "notes": "Société logistique apparaissant dans la chaîne d'approvisionnement du réseau Catrosa.",
+    "aliases": [
+      "STS Logistics"
+    ]
+  },
+  "vlate logistik": {
+    "keep": true,
+    "canonical_name": "Vlate Logistik",
+    "notes": "Société logistique biélorusse proche de Loukachenko, issue du groupe Bremino ; organise les expéditions pour NK Muras ; sanctionnée (UE, OFAC).",
+    "aliases": [
+      "Vlate Logistics",
+      "vlate logistics"
+    ]
+  },
+  "alexey oleksin": {
+    "keep": true,
+    "canonical_name": "Alexeï Oleksine",
+    "name_en": "Aliaksey Aleksin",
+    "notes": "Homme d'affaires biélorusse du cercle de Loukachenko, ancien copropriétaire du groupe Bremino ; sanctionné en 2021.",
+    "aliases": [
+      "Alexeï Oleksine",
+      "Aliaksey Aleksin"
+    ]
+  },
+  "nikolay vorobey": {
+    "keep": true,
+    "canonical_name": "Nikolaï Vorobeï",
+    "name_en": "Mikalai Varabei",
+    "notes": "Homme d'affaires biélorusse du cercle de Loukachenko, ancien copropriétaire du groupe Bremino ; sanctionné en 2021.",
+    "aliases": [
+      "Nikolaï Vorobeï",
+      "Mikalai Varabei"
+    ]
+  },
+  "alexander zaytsev": {
+    "keep": true,
+    "canonical_name": "Alexandre Zaïtsev",
+    "name_en": "Aliaksandr Zaitsau",
+    "notes": "Homme d'affaires biélorusse du cercle de Loukachenko, ancien copropriétaire du groupe Bremino ; sanctionné en 2021.",
+    "aliases": [
+      "Alexandre Zaïtsev",
+      "Aliaksandr Zaitsau"
+    ]
+  },
+  "oleg gerasim": {
+    "keep": true,
+    "canonical_name": "Oleg Gerasim",
+    "name_en": "Aleh Herasim",
+    "notes": "Copropriétaire de Vlate Logistik après le changement d'actionnariat de 2020 ; sanctionné par l'UE.",
+    "aliases": [
+      "Aleh Herasim"
+    ]
+  },
+  "oleg petrov": {
+    "keep": true,
+    "canonical_name": "Oleg Petrov",
+    "name_en": "Aleh Piatrou",
+    "notes": "Copropriétaire de Vlate Logistik ; sanctionné par l'UE.",
+    "aliases": [
+      "Aleh Piatrou"
+    ]
+  },
+  "oleg barabanov": {
+    "keep": true,
+    "canonical_name": "Oleg Barabanov",
+    "name_en": "Aleh Barabanau",
+    "notes": "Directeur et copropriétaire de Vlate Logistik, citoyen biélorusse ; sanctionné (UE, OFAC).",
+    "aliases": [
+      "Aleh Barabanau"
+    ]
+  },
+  "dmitry zamulevich": {
+    "keep": true,
+    "canonical_name": "Dmitry Zamulevich",
+    "notes": "Copropriétaire de Vlate Logistik ; sanctionné par l'UE."
+  },
+  "vladimir arkadyev": {
+    "keep": true,
+    "canonical_name": "Vladimir Arkadyev",
+    "name_en": "Uladzimir Arkadzyeu",
+    "notes": "Copropriétaire de Vlate Logistik ; sanctionné par l'UE.",
+    "aliases": [
+      "Uladzimir Arkadzyeu"
+    ]
+  },
+  "evegeniy krahotin": {
+    "keep": true,
+    "canonical_name": "Evgueni Krakhotine",
+    "name_en": "Evgeniy Krakhotin",
+    "notes": "Copropriétaire de Vlate Logistik après 2020.",
+    "aliases": [
+      "Evgueni Krakhotine",
+      "Evgeniy Krakhotin"
+    ]
+  },
+  "poly technologies inc": {
+    "keep": true,
+    "canonical_name": "Poly Technologies",
+    "notes": "Marchand d'armes chinois créé en 1984 par l'Armée populaire de libération, actif en Afrique et impliqué dans des transferts de technologie militaire avec la Russie (Rostec).",
+    "aliases": [
+      "poly technologies",
+      "Poly Technologies’",
+      "Poly Technologies"
+    ]
+  },
+  "china poly group": {
+    "keep": true,
+    "canonical_name": "China Poly Group",
+    "notes": "Conglomérat d'État chinois (plus de 2 600 filiales) dont dépend Poly Technologies."
+  },
+  "poly international holding co ltd": {
+    "keep": true,
+    "canonical_name": "Poly International Holding",
+    "notes": "Holding de China Poly Group dont dépend Poly Technologies.",
+    "aliases": [
+      "Poly International Holding"
+    ]
+  },
+  "wang xingye": {
+    "keep": true,
+    "canonical_name": "Wang Xingye",
+    "notes": "Président de Poly Technologies, présent dans des rencontres de haut niveau au Cameroun, au Botswana, au Bénin, à Bahreïn et au Monténégro."
+  },
+  "xiu niansha": {
+    "keep": true,
+    "canonical_name": "Xiu Niansha",
+    "notes": "Président du conseil d'administration de China Poly Group, reçu à Pékin par Boris Titov en 2015."
+  },
+  "xu peng xu peng": {
+    "keep": true,
+    "canonical_name": "Xu Peng",
+    "notes": "Responsable de Poly Technologies identifié sur des photos de rencontres sino-russes.",
+    "aliases": [
+      "Xu Peng"
+    ]
+  },
+  "igor dudukin": {
+    "keep": true,
+    "canonical_name": "Igor Dudukin",
+    "notes": "Représentant de Rostec et chargé d'affaires de Rosoboronexport, présenté comme l'homme clé des transferts militaires Russie-Chine."
+  },
+  "armée populaire de libération": {
+    "keep": true,
+    "canonical_name": "Armée populaire de libération",
+    "name_en": "People's Liberation Army",
+    "type": "ORG",
+    "notes": "Armée chinoise, fondatrice de Poly Technologies, qui achète du transfert de technologie militaire en Russie.",
+    "aliases": [
+      "People's Liberation Army"
+    ]
+  },
+  "cetc international": {
+    "keep": true,
+    "canonical_name": "CETC International",
+    "notes": "Société chinoise d'électronique de défense associée aux transferts de technologie coordonnés par Rosoboronexport."
+  },
+  "norinco": {
+    "keep": true,
+    "canonical_name": "NORINCO",
+    "notes": "Groupe chinois d'armement d'État, associé aux transferts de technologie militaire russo-chinois."
+  },
+  "michael randrianirina": {
+    "keep": true,
+    "canonical_name": "Michael Randrianirina",
+    "notes": "Colonel à la tête de l'unité CAPSAT, devenu président de Madagascar en octobre 2025 ; rencontre l'ambassadeur russe quatre jours après sa prestation de serment.",
+    "aliases": [
+      "Randrianirina",
+      "randrianirina"
+    ]
+  },
+  "siteny randrianasoloniaiko": {
+    "keep": true,
+    "canonical_name": "Siteny Randrianasoloniaiko",
+    "type": "PERSON",
+    "notes": "Président de l'Assemblée nationale malgache, cité dans l'enquête sur la relance de l'influence russe à Madagascar."
+  },
+  "andrey andreev": {
+    "keep": true,
+    "canonical_name": "Andreï Andreïev",
+    "name_en": "Andrey Andreev",
+    "notes": "Ambassadeur de Russie à Madagascar, qui organise en octobre 2025 une rencontre avec le nouveau président Randrianirina.",
+    "aliases": [
+      "Andreï Andreïev"
+    ]
+  },
+  "mikhail dorofeev": {
+    "keep": true,
+    "canonical_name": "Mikhaïl Dorofeïev",
+    "name_en": "Mikhail Dorofeev",
+    "notes": "Directeur adjoint de PSB, banque russe de la défense, présent selon African Intelligence lors d'une réunion secrète à Antananarivo.",
+    "aliases": [
+      "Dorofeev",
+      "dorofeev",
+      "Mikhaïl Dorofeïev"
+    ]
+  },
+  "incomad": {
+    "keep": true,
+    "canonical_name": "INCOMAD",
+    "type": "ORG",
+    "notes": "Investment Corporation Madagascar, société créée en 2019 dont l'actionnaire était l'ambassadeur russe."
+  },
+  "ferrum mining": {
+    "keep": true,
+    "canonical_name": "Ferrum Mining",
+    "type": "ORG",
+    "notes": "Société minière créée à Madagascar avec l'aide de la structure de Prigojine."
+  },
+  "taliban": {
+    "keep": true,
+    "canonical_name": "Talibans",
+    "name_en": "Taliban",
+    "notes": "Mouvement au pouvoir en Afghanistan ; des cadres d'Africa Politology (Shugaley, Afanasyeva) ont préparé le terrain à leur reconnaissance par la Russie.",
+    "aliases": [
+      "Talibans"
+    ]
+  },
+  "hamas": {
+    "keep": true,
+    "canonical_name": "Hamas",
+    "notes": "Mouvement islamiste palestinien ; ses attaques du 7 octobre 2023 déclenchent la mobilisation des Houthis en mer Rouge."
+  },
+  "hezbollah": {
+    "keep": true,
+    "canonical_name": "Hezbollah",
+    "notes": "Mouvement chiite libanais allié de l'Iran, dont l'affaiblissement accompagne la chute du régime Assad en décembre 2024."
+  },
+  "yana nikitina": {
+    "keep": true,
+    "canonical_name": "Yana Nikitina",
+    "notes": "Dirige une société de la galaxie Prigojine tout en étant employée de Mercury LLC, montage typique des structures de paiement de Wagner (Bois Rouge)."
+  },
+  "evgeny kopot": {
+    "keep": true,
+    "canonical_name": "Evgeny Kopot",
+    "notes": "Expert en communication politique, assistant et traducteur de Dimitri Sytyi en Centrafrique ; sanctionné par le Royaume-Uni (régime RCA).",
+    "aliases": [
+      "evgeny kopot18",
+      "Evgeny Kopot18"
+    ]
+  },
+  "valery zakharov": {
+    "keep": true,
+    "canonical_name": "Valery Zakharov",
+    "notes": "Ancien officier russe, conseiller du président Touadéra pour la sécurité intérieure, en contact direct avec les structures financières de Wagner en Centrafrique ; sanctionné par l'UE."
+  },
+  "m-invest": {
+    "keep": true,
+    "canonical_name": "M-Invest",
+    "notes": "Société historique de Prigojine pour ses affaires au Soudan (or), dont Mikhail Potepkin a été l'un des responsables ; sanctionnée (UE, États-Unis)."
+  },
+  "sewa sécurité services": {
+    "keep": true,
+    "canonical_name": "Sewa Sécurité Services",
+    "notes": "Société privée sous couvert de laquelle des instructeurs russes de Wagner se sont présentés en Centrafrique, selon les Nations unies ; sanctionnée par l'UE."
+  },
+  "dmitri utkin": {
+    "keep": true,
+    "canonical_name": "Dmitri Utkin",
+    "notes": "Ancien officier du GRU, cofondateur et commandant militaire de Wagner ; mort avec Prigojine dans le crash d'avion du 23 août 2023.",
+    "aliases": [
+      "Dmitri Uktin",
+      "dmitri uktin"
+    ]
+  },
+  "saber jendoubi": {
+    "keep": false,
+    "_motif": "auteur d'un rapport cité comme source"
+  },
+  "jules duhamel": {
+    "keep": false,
+    "_motif": "chercheur cité comme source"
+  },
+  "paul logerie": {
+    "keep": false,
+    "_motif": "journaliste cité"
+  },
+  "marceau bretonnier": {
+    "keep": false,
+    "_motif": "journaliste cité"
+  },
+  "ben ahmed": {
+    "keep": false,
+    "_motif": "journaliste cité"
+  },
+  "lamigeon": {
+    "keep": false,
+    "_motif": "journaliste cité"
+  },
+  "hari moussa maïga": {
+    "keep": false,
+    "_motif": "journaliste cité"
+  },
+  "mikhail maglov": {
+    "keep": false,
+    "_motif": "journaliste cité"
+  },
+  "mohammed al-basha": {
+    "keep": false,
+    "_motif": "analyste cité"
+  },
+  "miguel ángel sierra": {
+    "keep": false,
+    "_motif": "expert cité"
+  },
+  "royal united services institute": {
+    "keep": false,
+    "_motif": "think tank cité"
+  },
+  "sputnik france": {
+    "keep": false,
+    "_motif": "média cité comme source"
+  },
+  "lenta": {
+    "keep": false,
+    "_motif": "média cité comme source"
+  },
+  "moscow state university": {
+    "keep": false,
+    "_motif": "simple mention biographique"
+  },
+  "himba karembé": {
+    "keep": false,
+    "_motif": "témoin (chef de village interviewé)"
+  },
+  "moctar sall": {
+    "keep": false,
+    "_motif": "civil arrêté"
+  },
+  "salla samba sow": {
+    "keep": false,
+    "_motif": "source civile"
+  },
+  "kebe officiel": {
+    "keep": false,
+    "_motif": "source civile"
+  },
+  "nyirenda": {
+    "keep": false,
+    "_motif": "recrue décédée"
+  },
+  "tarimo nemes raymond": {
+    "keep": false,
+    "_motif": "recrue décédée"
+  },
+  "rhomari fathi": {
+    "keep": false,
+    "_motif": "recrue"
+  },
+  "rodolphe makpode": {
+    "keep": false,
+    "_motif": "recrue"
+  },
+  "marfo nicholas kwaku": {
+    "keep": false,
+    "_motif": "recrue"
+  },
+  "diallo mamoutou": {
+    "keep": false,
+    "_motif": "recrue"
+  },
+  "fotso senge": {
+    "keep": false,
+    "_motif": "recrue"
+  },
+  "ghana tamatei": {
+    "keep": false,
+    "_motif": "recrue"
+  },
+  "hassan hissein": {
+    "keep": false,
+    "_motif": "recrue"
+  },
+  "sylvain abdelalim": {
+    "keep": false,
+    "_motif": "recrue"
+  },
+  "nana nganku": {
+    "keep": false,
+    "_motif": "recrue"
+  },
+  "abdul azim": {
+    "keep": false,
+    "_motif": "recrue"
+  },
+  "touaregs bellahs": {
+    "keep": false,
+    "_motif": "groupe de victimes"
+  },
+  "aminata djerma": {
+    "keep": false,
+    "_motif": "faux profil créé par Africa Politology"
+  },
+  "mariam barka": {
+    "keep": false,
+    "_motif": "faux profil"
+  },
+  "oumar koudou": {
+    "keep": false,
+    "_motif": "faux profil"
+  },
+  "ali barka": {
+    "keep": false,
+    "_motif": "faux profil"
+  },
+  "alexander merinov": {
+    "keep": false,
+    "_motif": "proche sans rôle documenté"
+  },
+  "olesya grekhova": {
+    "keep": false,
+    "_motif": "proche sans rôle documenté"
+  },
+  "lyudmila titova": {
+    "keep": false,
+    "_motif": "simple présence"
+  },
+  "yulia butko": {
+    "keep": false,
+    "_motif": "simple présence"
+  },
+  "larissa pavlovna kurilenko": {
+    "keep": false,
+    "_motif": "enseignante"
+  },
+  "makagnon rené gnaléga": {
+    "keep": false,
+    "_motif": "simple présence"
+  },
+  "francis bangué doungoupo": {
+    "keep": false,
+    "_motif": "rôle non documenté"
+  },
+  "laurence nassif": {
+    "keep": false,
+    "_motif": "mention incidente"
+  },
+  "sergei kud-sverchkov": {
+    "keep": false,
+    "_motif": "mention incidente"
+  },
+  "gennady vidergold": {
+    "keep": false,
+    "_motif": "associé sans rôle documenté"
+  },
+  "leonid nazarov": {
+    "keep": false,
+    "_motif": "associé sans rôle documenté"
+  },
+  "oleg kolesnikov": {
+    "keep": false,
+    "_motif": "associé sans rôle documenté (pas le commandant d'Asipovichy)"
+  },
+  "oasis llc": {
+    "keep": false,
+    "_motif": "employeur antérieur sans lien"
+  },
+  "gazprom": {
+    "keep": false,
+    "_motif": "mention incidente"
+  },
+  "nostroy": {
+    "keep": false,
+    "_motif": "mention incidente"
+  },
+  "dhanraj sugars pvt ltd": {
+    "keep": false,
+    "_motif": "fournisseur cité incidemment"
+  },
+  "pallav chemicals solvents pvt ltd": {
+    "keep": false,
+    "_motif": "fournisseur cité incidemment"
+  },
+  "química slu": {
+    "keep": false,
+    "_motif": "mention incidente"
+  },
+  "byn chemicals": {
+    "keep": false,
+    "_motif": "fournisseur cité incidemment"
+  },
+  "bharat diamond bourse": {
+    "keep": false,
+    "_motif": "adresse"
+  },
+  "association de développement du sahel": {
+    "keep": false,
+    "_motif": "source locale"
+  },
+  "kidal ngo": {
+    "keep": false,
+    "_motif": "source locale"
+  },
+  "unesco": {
+    "keep": false,
+    "_motif": "institution générique"
+  },
+  "banque mondiale": {
+    "keep": false,
+    "_motif": "institution générique"
+  },
+  "assemblée générale des nations unies": {
+    "keep": false,
+    "_motif": "institution générique"
+  },
+  "nations general assembly": {
+    "keep": false,
+    "_motif": "institution générique"
+  },
+  "alliance française": {
+    "keep": false,
+    "_motif": "institution générique"
+  },
+  "amnesty international": {
+    "keep": false,
+    "_motif": "ONG citée"
+  },
+  "africom": {
+    "keep": false,
+    "_motif": "institution générique"
+  },
+  "audiencia nacional": {
+    "keep": false,
+    "_motif": "institution générique"
+  },
+  "the commonwealth of independent states": {
+    "keep": false,
+    "_motif": "générique"
+  },
+  "russian intelligence services": {
+    "keep": false,
+    "_motif": "générique"
+  },
+  "international affairs committee": {
+    "keep": false,
+    "_motif": "générique"
+  },
+  "fowler report": {
+    "keep": false,
+    "_motif": "document"
+  },
+  "aleksandr otrakovsky": {
+    "keep": false,
+    "_motif": "navire"
+  },
+  "tl-kpa": {
+    "keep": false,
+    "_motif": "immatriculation d'avion"
+  },
+  "adiora": {
+    "keep": false,
+    "_motif": "lieu"
+  },
+  "serna yarna": {
+    "keep": false,
+    "_motif": "lieu"
+  },
+  "irdere": {
+    "keep": false,
+    "_motif": "lieu (site minier)"
+  },
+  "monténégro poly technologies": {
+    "keep": false,
+    "_motif": "bruit d'extraction"
+  },
+  "al-muslimi": {
+    "keep": false,
+    "_motif": "bruit d'extraction"
+  },
+  "siehe nächste seite": {
+    "keep": false,
+    "_motif": "bruit d'extraction"
+  },
+  "bildzeigt": {
+    "keep": false,
+    "_motif": "bruit d'extraction"
+  },
+  "ahmed hussein": {
+    "keep": false,
+    "_motif": "homonymes et recrue"
+  },
+  "shnitko": {
+    "keep": false,
+    "_motif": "nom de jeune fille"
+  },
+  "k mouvement": {
+    "keep": false,
+    "_motif": "bruit d'extraction"
+  },
+  "cemode": {
+    "keep": false,
+    "_motif": "bruit d'extraction (« Ce mode »)"
+  },
+  "lamin yatta": {
+    "keep": false,
+    "_motif": "recrue"
+  },
+  "jean onana": {
+    "keep": false,
+    "_motif": "recrue"
+  },
+  "commission nationale des droits de lhomme du mali": {
+    "keep": true,
+    "canonical_name": "Commission nationale des droits de l'homme du Mali (CNDH)",
+    "name_en": "National Human Rights Commission of Mali (CNDH)",
+    "type": "ORG",
+    "notes": "Institution malienne dont les communiqués sur les tueries de civils de 2022 (dont Gouni-Habé) sont analysés par AEOW : elle y félicite l'armée d'avoir ouvert une enquête, dans une chronologie jugée confuse."
+  },
+  "wassim nasr": {
+    "keep": false,
+    "_motif": "journaliste cité comme source",
+    "aliases": [
+      "see Wassim Nasr",
+      "seeWassim Nasr"
+    ]
   }
 }

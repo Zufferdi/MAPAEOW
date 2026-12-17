@@ -53,6 +53,11 @@ on:
 permissions:
   contents: write
 
+# Un seul run à la fois (lundi + lancement manuel) : le second attend le premier.
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -209,5 +214,8 @@ jobs:
             echo "Pas de changement, rien à commiter."
           else
             git commit -m "🌍 Mise à jour data ($(date -u +%Y-%m-%d))"
+            # Si quelqu'un a modifié main pendant le run (curation éditée sur GitHub…),
+            # on rejoue notre commit par-dessus avant de pousser.
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
             git push
           fi

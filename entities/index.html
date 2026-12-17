@@ -410,9 +410,6 @@
     text-transform: uppercase;
     letter-spacing: 0.05em;
   }
-  .entity-meta .curated-flag {
-    color: var(--accent);
-  }
   .entity-meta .sanction-flag {
     color: var(--sanction);
   }
@@ -821,13 +818,9 @@
   <div class="filter-divider"></div>
   <span class="filter-label">Langue</span>
   <div class="chips" id="lang-chips"></div>
-  <div class="filter-divider"></div>
-  <span class="filter-label">Statut</span>
-  <div class="chips">
-    <button class="chip" data-curation="curated">
-      <span>Annotées</span>
-      <span class="chip-count" id="curation-count">0</span>
-    </button>
+  <div class="filter-divider" id="status-divider"></div>
+  <span class="filter-label" id="status-label">Statut</span>
+  <div class="chips" id="status-chips">
     <button class="chip" data-sanctioned="1" title="Entités figurant sur au moins une liste de sanctions (vérifié manuellement, source OpenSanctions)">
       <span>Sanctionnées</span>
       <span class="chip-count" id="sanction-count">0</span>
@@ -859,7 +852,6 @@ const state = {
   filters: {
     types: new Set(),         // 'PERSON', 'ORG'
     langs: new Set(),          // 'fr', 'en', 'ru'
-    onlyCurated: false,
     onlySanctioned: false,
     search: '',
   },
@@ -880,6 +872,30 @@ try {
   const stored = localStorage.getItem('inpact_lang');
   if (stored === 'fr' || stored === 'en') LANG = stored;
 } catch (e) {}
+
+// Libellés de l'interface (FR / EN)
+const UI = {
+  fr: { person: 'Personne', org: 'Organisation', persons: 'Personnes', orgs: 'Organisations',
+        mentions: 'Mentions', places: 'Lieux liés', ents: 'Entités liées', period: 'Période',
+        langs: 'Langues', coPlaces: 'Lieux co-mentionnés', coEnts: 'Entités co-mentionnées',
+        inv1: 'enquête', invN: 'enquêtes', back: '← Retour', print: 'Exporter / Imprimer', copy: 'Copier le lien',
+        copied: '✓ Copié', entities: 'entités', none: 'Aucune entité ne correspond aux filtres.',
+        pick: 'Sélectionne une entité pour voir sa fiche, ses articles et ses liens.',
+        search: 'Rechercher une personne, une organisation…' },
+  en: { person: 'Person', org: 'Organization', persons: 'People', orgs: 'Organizations',
+        mentions: 'Mentions', places: 'Related places', ents: 'Related entities', period: 'Period',
+        langs: 'Languages', coPlaces: 'Co-mentioned places', coEnts: 'Co-mentioned entities',
+        inv1: 'investigation', invN: 'investigations', back: '← Back', print: 'Export / Print', copy: 'Copy link',
+        copied: '✓ Copied', entities: 'entities', none: 'No entity matches the filters.',
+        pick: 'Select an entity to see its card, articles and links.',
+        search: 'Search for a person, an organization…' },
+};
+function u(k) { return (UI[LANG] || UI.fr)[k]; }
+
+// Nom affiché selon la langue (name = français, name_en = anglais si différent)
+function displayName(e) {
+  return (LANG === 'en' && e && e.name_en) || (e && e.name) || '';
+}
 
 // ============================================================
 // LOAD
@@ -947,7 +963,7 @@ function initFilters() {
 
   const typesEl = document.getElementById('type-chips');
   typesEl.innerHTML = '';
-  [['PERSON', 'Personnes'], ['ORG', 'Organisations']].forEach(([key, label]) => {
+  [['PERSON', u('persons')], ['ORG', u('orgs')]].forEach(([key, label]) => {
     const btn = document.createElement('button');
     btn.className = 'chip';
     btn.dataset.type = key;
@@ -976,19 +992,18 @@ function initFilters() {
     langsEl.appendChild(btn);
   });
 
-  // Curation chip
-  const curatedCount = state.entities.filter(e => e.curated).length;
-  document.getElementById('curation-count').textContent = curatedCount;
-  document.querySelector('[data-curation="curated"]').addEventListener('click', e => {
-    state.filters.onlyCurated = !state.filters.onlyCurated;
-    render();
-  });
 
   // Sanctions chip
   const sanctionChip = document.querySelector('[data-sanctioned="1"]');
   const sanctionCount = state.entities.filter(e => sanctionsByKey[e.key]).length;
   document.getElementById('sanction-count').textContent = sanctionCount;
-  if (!sanctionCount) sanctionChip.style.display = 'none';
+  if (!sanctionCount) {
+    // Aucune sanction validée : on masque tout le groupe « Statut »
+    ['status-divider', 'status-label', 'status-chips'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.style.display = 'none';
+    });
+  }
   sanctionChip.addEventListener('click', () => {
     state.filters.onlySanctioned = !state.filters.onlySanctioned;
     render();
@@ -1110,10 +1125,9 @@ function applyFilters(entities) {
       const has = Object.keys(e.langs || {}).some(l => f.langs.has(l));
       if (!has) return false;
     }
-    if (f.onlyCurated && !e.curated) return false;
     if (f.onlySanctioned && !sanctionsByKey[e.key]) return false;
     if (f.search) {
-      const haystack = (e.name + ' ' + (e.notes || '')).toLowerCase();
+      const haystack = (e.name + ' ' + (e.name_en || '') + ' ' + (e.notes || '')).toLowerCase();
       if (!haystack.includes(f.search)) return false;
     }
     return true;
@@ -1131,14 +1145,13 @@ function render() {
   document.querySelectorAll('[data-lang]').forEach(c => {
     c.classList.toggle('active', state.filters.langs.has(c.dataset.lang));
   });
-  document.querySelector('[data-curation="curated"]').classList.toggle('active', state.filters.onlyCurated);
   document.querySelector('[data-sanctioned="1"]').classList.toggle('active', state.filters.onlySanctioned);
 
   const filtered = applyFilters(state.entities);
   document.getElementById('filter-status').textContent =
     filtered.length === state.entities.length
-      ? `${filtered.length} entités`
-      : `${filtered.length} / ${state.entities.length} entités`;
+      ? `${filtered.length} ${u('entities')}`
+      : `${filtered.length} / ${state.entities.length} ${u('entities')}`;
 
   renderList(filtered);
   renderDetail();
@@ -1148,7 +1161,7 @@ function render() {
 function renderList(entities) {
   const pane = document.getElementById('list-pane');
   if (!entities.length) {
-    pane.innerHTML = `<div class="list-empty">Aucune entité ne correspond aux filtres.</div>`;
+    pane.innerHTML = `<div class="list-empty">${u('none')}</div>`;
     return;
   }
   // On limite l'affichage initial pour les perfs (mais le scroll va bien jusqu'à 5000)
@@ -1162,17 +1175,15 @@ function renderList(entities) {
     const isSelected = e.key === state.selectedKey;
     const typeClass = e.type === 'PERSON' ? 'person' : 'org';
     const typeLetter = e.type === 'PERSON' ? 'P' : 'O';
-    const curatedFlag = e.curated ? `<span class="curated-flag">● annotée</span>` : '';
     const sanctionFlag = sanctionsByKey[e.key]
       ? `<span class="sanction-flag">● ${LANG === 'en' ? 'sanctioned' : 'sanctionnée'}</span>` : '';
     return `<div class="entity-row${isSelected ? ' selected' : ''}" data-key="${escapeHtml(e.key)}">
       <div class="entity-type-badge ${typeClass}" title="${e.type}">${typeLetter}</div>
       <div class="entity-main">
-        <div class="entity-name">${escapeHtml(e.name)}</div>
+        <div class="entity-name">${escapeHtml(displayName(e))}</div>
         <div class="entity-meta">
-          <span>${e.type === 'PERSON' ? 'Personne' : 'Organisation'}</span>
+          <span>${e.type === 'PERSON' ? u('person') : u('org')}</span>
           ${e.first_seen ? `<span>${e.first_seen.slice(0,4)}${e.last_seen && e.last_seen.slice(0,4) !== e.first_seen.slice(0,4) ? '–' + e.last_seen.slice(0,4) : ''}</span>` : ''}
-          ${curatedFlag}
           ${sanctionFlag}
         </div>
       </div>
@@ -1198,7 +1209,7 @@ function renderDetail() {
   if (!ent) {
     pane.classList.add('empty');
     pane.classList.remove('open');
-    pane.innerHTML = `<div class="detail-empty-text">Sélectionne une entité pour voir sa fiche, ses articles et ses liens.</div>`;
+    pane.innerHTML = `<div class="detail-empty-text">${u('pick')}</div>`;
     return;
   }
   pane.classList.remove('empty');
@@ -1226,38 +1237,36 @@ function renderDetail() {
     : '—';
 
   pane.innerHTML = `
-    <button class="detail-back" id="detail-back">← Retour</button>
+    <button class="detail-back" id="detail-back">${u('back')}</button>
     <div class="detail-inner">
-      <div class="detail-eyebrow">${ent.type === 'PERSON' ? 'Personne' : 'Organisation'}</div>
-      <h1 class="detail-name">${escapeHtml(ent.name)}</h1>
+      <div class="detail-eyebrow">${ent.type === 'PERSON' ? u('person') : u('org')}</div>
+      <h1 class="detail-name">${escapeHtml(displayName(ent))}</h1>
 
       <div class="detail-stats">
         <div>
           <div class="detail-stat-num">${ent.count}</div>
-          <div class="detail-stat-label">Mentions</div>
+          <div class="detail-stat-label">${u('mentions')}</div>
         </div>
         <div>
           <div class="detail-stat-num">${(coPlaces).length}</div>
-          <div class="detail-stat-label">Lieux liés</div>
+          <div class="detail-stat-label">${u('places')}</div>
         </div>
         <div>
           <div class="detail-stat-num">${coEntities.length}</div>
-          <div class="detail-stat-label">Entités liées</div>
+          <div class="detail-stat-label">${u('ents')}</div>
         </div>
         <div style="flex:1"></div>
         <div style="text-align:right">
-          <div class="detail-stat-label" style="margin-bottom:4px">Période</div>
+          <div class="detail-stat-label" style="margin-bottom:4px">${u('period')}</div>
           <div style="font-family:var(--mono);font-size:12px;color:var(--text-dim)">${dateRange}</div>
         </div>
       </div>
 
+      ${ent.notes ? `
       <div class="detail-section">
-        <div class="detail-section-title">Notes</div>
-        ${ent.notes
-          ? `<div class="detail-notes">${escapeHtml(ent.notes)}</div>`
-          : `<div class="detail-notes-empty">Pas de note rédigée. Édite <code>entities_curation.json</code> pour en ajouter.</div>`
-        }
-      </div>
+        <div class="detail-section-title">${LANG === 'en' ? 'Editorial note (in French)' : 'Note éditoriale'}</div>
+        <div class="detail-notes">${escapeHtml(ent.notes)}</div>
+      </div>` : ''}
 
       ${(() => {
         const sum = entitySummaries[ent.key];
@@ -1265,7 +1274,7 @@ function renderDetail() {
         // Récupère le résumé dans la langue active, fallback sur l'autre
         const text = sum[LANG] || sum.fr || sum.en;
         if (!text) return '';
-        const label = LANG === 'en' ? 'Contextual summary' : 'Synthèse contextuelle';
+        const label = LANG === 'en' ? 'AI-generated summary (check the investigations)' : 'Synthèse générée par IA (à vérifier dans les enquêtes)';
         return `
         <div class="detail-section">
           <div class="detail-section-title">${label}</div>
@@ -1296,13 +1305,13 @@ function renderDetail() {
 
       ${langPills ? `
       <div class="detail-section">
-        <div class="detail-section-title">Langues</div>
+        <div class="detail-section-title">${u('langs')}</div>
         ${langPills}
       </div>` : ''}
 
       ${coPlaces.length ? `
       <div class="detail-section">
-        <div class="detail-section-title">Lieux co-mentionnés</div>
+        <div class="detail-section-title">${u('coPlaces')}</div>
         <div class="related-pills">
           ${coPlaces.slice(0, 20).map(cp => `
             <a class="related-pill" href="../#place=${encodeURIComponent(cp.place_id || '')}" target="_blank" rel="noopener">
@@ -1315,13 +1324,13 @@ function renderDetail() {
 
       ${coEntities.length ? `
       <div class="detail-section">
-        <div class="detail-section-title">Entités co-mentionnées</div>
+        <div class="detail-section-title">${u('coEnts')}</div>
         <div class="related-pills">
           ${coEntities.slice(0, 15).map(ce => {
             const otherEnt = state.entities.find(x => x.key === ce.key);
             const otherType = otherEnt ? otherEnt.type : 'PERSON';
             return `<button class="related-pill entity" data-type="${otherType}" data-jump-key="${escapeHtml(ce.key)}">
-              ${escapeHtml(ce.name)}
+              ${escapeHtml(displayName(otherEnt) || ce.name)}
               <span class="count">${ce.count}</span>
             </button>`;
           }).join('')}
@@ -1329,7 +1338,7 @@ function renderDetail() {
       </div>` : ''}
 
       <div class="detail-section">
-        <div class="detail-section-title">${articles.length} ${articles.length === 1 ? 'enquête' : 'enquêtes'}</div>
+        <div class="detail-section-title">${articles.length} ${articles.length === 1 ? u('inv1') : u('invN')}</div>
         <div class="detail-articles">
           ${articles.map(a => `
             <a class="article-card" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">
@@ -1344,8 +1353,8 @@ function renderDetail() {
       </div>
 
       <div class="detail-actions">
-        <button class="action-btn primary" id="action-print">Exporter / Imprimer</button>
-        <button class="action-btn" id="action-copy">Copier le lien</button>
+        <button class="action-btn primary" id="action-print">${u('print')}</button>
+        <button class="action-btn" id="action-copy">${u('copy')}</button>
       </div>
     </div>
   `;
@@ -1357,7 +1366,7 @@ function renderDetail() {
     navigator.clipboard.writeText(url).then(() => {
       const btn = document.getElementById('action-copy');
       const original = btn.textContent;
-      btn.textContent = '✓ Copié';
+      btn.textContent = u('copied');
       setTimeout(() => { btn.textContent = original; }, 1500);
     }).catch(() => {});
   });
@@ -1416,9 +1425,7 @@ function readUrlState() {
       if (l) state.filters.langs.add(l);
     });
   }
-  if (qparams.has('curated') && qparams.get('curated') === '1') {
-    state.filters.onlyCurated = true;
-  }
+
   if (qparams.get('sanctioned') === '1') {
     state.filters.onlySanctioned = true;
   }
@@ -1435,9 +1442,7 @@ function writeUrlState() {
   if (state.filters.langs.size) {
     qparams.set('lang', [...state.filters.langs].join(','));
   }
-  if (state.filters.onlyCurated) {
-    qparams.set('curated', '1');
-  }
+
   if (state.filters.onlySanctioned) {
     qparams.set('sanctioned', '1');
   }
@@ -1479,6 +1484,14 @@ function applyLanguageSwitch() {
       else if (txt === 'Status') el.textContent = 'Statut';
     }
   });
+
+  // Libellés des chips de type et du champ de recherche
+  document.querySelectorAll('[data-type] > span:first-child').forEach(el => {
+    const chip = el.parentElement;
+    if (chip.classList.contains('chip')) el.textContent = chip.dataset.type === 'PERSON' ? u('persons') : u('orgs');
+  });
+  const searchEl = document.getElementById('search-input');
+  if (searchEl) searchEl.placeholder = u('search');
 
   // Mémorise dans localStorage (sera lu par la carte)
   try { localStorage.setItem('inpact_lang', LANG); } catch (e) {}
