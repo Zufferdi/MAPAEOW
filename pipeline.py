@@ -538,11 +538,17 @@ def extract_places_and_entities(article: Article, ner: NERModels,
                 name = re.sub(r"(?<=[a-zà-ÿ])\d{1,3}$", "", name).strip()
                 if not (MIN_PLACE_LEN <= len(name) <= MAX_PLACE_LEN):
                     continue
-                # Mots collés par l'extraction PDF (« Bildzeigt », « HabéinAbidjan »)
-                if any(re.search(r"[a-zà-ÿ]{2}[A-ZÀ-Þ][a-zà-ÿ]", w) or len(w) > 22 for w in name.split()):
-                    continue
                 # Type unifié : PERSON pour personnes (PER ou PERSON selon modèle), ORG pour orgs
                 ent_type = "PERSON" if label in {"PERSON", "PER"} else "ORG"
+                # Mots collés par l'extraction PDF : pour une personne, on sépare
+                # (« HamadounKouffa » -> « Hamadoun Kouffa ») ; sinon on écarte (« HabéinAbidjan »)
+                glued = re.compile(r"(?<=[a-zà-ÿ]{2})(?=[A-ZÀ-Þ][a-zà-ÿ])")
+                if any(glued.search(w) for w in name.split()):
+                    if ent_type != "PERSON":
+                        continue
+                    name = glued.sub(" ", name)
+                if any(len(w) > 22 for w in name.split()):
+                    continue
                 entity_hits.append((name, ent_type))
     return places, entity_hits
 

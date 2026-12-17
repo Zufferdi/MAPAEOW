@@ -3462,5 +3462,13 @@
     "name_en": "National Human Rights Commission of Mali (CNDH)",
     "type": "ORG",
     "notes": "Institution malienne dont les communiqués sur les tueries de civils de 2022 (dont Gouni-Habé) sont analysés par AEOW : elle y félicite l'armée d'avoir ouvert une enquête, dans une chronologie jugée confuse."
+  },
+  "wassim nasr": {
+    "keep": false,
+    "_motif": "journaliste cité comme source",
+    "aliases": [
+      "see Wassim Nasr",
+      "seeWassim Nasr"
+    ]
   }
 }
