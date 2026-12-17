@@ -5,9 +5,9 @@
   "license": "OpenSanctions, CC BY-NC 4.0",
   "threshold": 90.0,
   "targets_count": 63927,
-  "entities_count": 303,
-  "confirmed": 91,
-  "candidate": 11,
+  "entities_count": 324,
+  "confirmed": 93,
+  "candidate": 13,
   "unknown_confirmed_ids": 0,
   "_doc": "status=confirmed : validé dans sanctions_curation.json (affiché). status=candidate : correspondance de nom NON vérifiée (jamais affichée)."
  },
@@ -428,41 +428,6 @@
     }
    ]
   },
-  "andrey averyanov": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "Q100742758",
-     "name": "Andrei Averyanov",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1967-09-29",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Consolidated Travel Bans",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
-      "UK FCDO Sanctions List",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2024/3188 du 16/12/2024 (UE Russie - Activités déstabilisatrices - R (UE) 2024/2642) - (UE) 2026/2257 du 08/10/2026 (UE Russie - Activités déstabilisatrices - R (UE) 2024/2642) - Andrey Averyanov est un directeur adjoint de la direction générale de l’état-major des forces armées de la Fédération de Russie (GRU). Après la mort de Yevgeny Prigozhin et la restructuration du groupe Wagner, le commandement des opérations militaires russes en Afrique a été réorganisé et placé sous l’Africa Corps sous la tutelle du ministère russe de la défense, et Averyanov a été chargé des opérations. Dans de nombreux pays africains, les forces russes assurent la sécurité de juntes militaires, qui ont renversé des gouvernements démocratiques légitimes, détériorant gravement la stabilité, la sécurité et la démocratie dans les pays concernés. En outre, les forces russes présentes en Afrique exploitent les ressources naturelles disponibles sur place pour financer leurs opérations. Ainsi, au début de 2024, les forces russes ont pris le contrôle de la mine d’or de Intahaka au Mali. Par conséquent, Andrey Averyanov met en œuvre des actions ou des politiques du gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité de pays tiers en portant atteinte au processus politique démocratique dans les pays africains où les forces russes opèrent et en tirant profit d’un conflit armé, d’une instabilité ou d’une insécurité, y compris en se livrant à l’exploitation ou au commerce illicites de ressources naturelles et d’espèces sauvages dans un pays tiers.",
-      "2024/3188 (OJ L16122024)",
-      "471/2025 - рішення та регламенти Ради Європейського Союзу щодо забезпечення національних інтересів та національної безпеки України - active - 2025-07-08 - 2035-07-08",
-      "\"Andrey Averyanov est un directeur adjoint de la direction générale de l’état-major des forces armées de la Fédération de Russie (GRU). Après la mort de Yevgeny Prigozhin et la restructuration du groupe Wagner, le commandement des opérations militaires russes en Afrique a été réorganisé et placé sous l’Africa Corps sous la tutelle du ministère russe de la défense, et Averyanov a été chargé des opérations. Dans de nombreux pays africains, les forces russes assurent la sécurité de juntes militaires, qui ont renversé des gouvernements démocratiques légitimes, détériorant gravement la stabilité, la sécurité et la démocratie dans les pays concernés. \r\nEn outre, les forces russes présentes en Afrique exploitent les ressources naturelles disponibles sur place pour financer leurs opérations. Ainsi, au début de 2024, les forces russes ont pris le contrôle de la mine d’or de Intahaka au Mali. \r\nPar conséquent, Andrey Averyanov met en œuvre des actions ou des politiques du gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité de pays tiers en portant atteinte au processus politique démocratique dans les pays africains où les forces russes opèrent et en tirant profit d’un conflit armé, d’une instabilité ou d’une insécurité, y compris en se livrant à l’exploitation ou au commerce illicites de ressources naturelles et d’espèces sauvages dans un pays tiers.\"",
-      "Andrey Averyanov is a deputy director of the Main Directorate of the General Staff of the Armed Forces of the Russian Federation (GRU). After the death of Yevgeny Prigozhin and the restructuring of the Wagner Group, the command of Russian military operations in Africa was restructured and placed under the Africa Corps under the umbrella of the Russian Ministry of Defence, and Averyanov was placed in charge of the operations. In many African countries, Russian forces provide security to military juntas that have overthrown legitimate democratic governments, gravely worsening the stability, security and democracy of the countries. In addition, Russian forces in Africa exploit the natural resources there to finance their operations. In the beginning of 2024, Russian forces took control of the Intahaka gold mine in Mali. Therefore, Andrey Averyanov is implementing actions or policies by the Government of the Russian Federation which undermine or threaten democracy, the rule of law, stability or security in third countries by undermining the democratic political process in the African countries where Russian forces operate and by exploiting an armed conflict, instability or insecurity, including through the illicit exploitation or trade of natural resources and wildlife in a third country. - 2024-12-16"
-     ],
-     "url": "https://www.opensanctions.org/entities/Q100742758/"
-    }
-   ]
-  },
   "lobaye invest": {
    "status": "confirmed",
    "matches": [
@@ -496,6 +461,41 @@
       "HR - 2024/2999 (OJ L03122024) - 2023-02-25"
      ],
      "url": "https://www.opensanctions.org/entities/NK-dorqgUMr4UGrdBxqQym9Uy/"
+    }
+   ]
+  },
+  "andrey averyanov": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "Q100742758",
+     "name": "Andrei Averyanov",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "1967-09-29",
+     "datasets": [
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Consolidated Travel Bans",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Monaco National Fund Freezing List",
+      "New Zealand Russia Sanctions",
+      "UK FCDO Sanctions List",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE) 2024/3188 du 16/12/2024 (UE Russie - Activités déstabilisatrices - R (UE) 2024/2642) - (UE) 2026/2257 du 08/10/2026 (UE Russie - Activités déstabilisatrices - R (UE) 2024/2642) - Andrey Averyanov est un directeur adjoint de la direction générale de l’état-major des forces armées de la Fédération de Russie (GRU). Après la mort de Yevgeny Prigozhin et la restructuration du groupe Wagner, le commandement des opérations militaires russes en Afrique a été réorganisé et placé sous l’Africa Corps sous la tutelle du ministère russe de la défense, et Averyanov a été chargé des opérations. Dans de nombreux pays africains, les forces russes assurent la sécurité de juntes militaires, qui ont renversé des gouvernements démocratiques légitimes, détériorant gravement la stabilité, la sécurité et la démocratie dans les pays concernés. En outre, les forces russes présentes en Afrique exploitent les ressources naturelles disponibles sur place pour financer leurs opérations. Ainsi, au début de 2024, les forces russes ont pris le contrôle de la mine d’or de Intahaka au Mali. Par conséquent, Andrey Averyanov met en œuvre des actions ou des politiques du gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité de pays tiers en portant atteinte au processus politique démocratique dans les pays africains où les forces russes opèrent et en tirant profit d’un conflit armé, d’une instabilité ou d’une insécurité, y compris en se livrant à l’exploitation ou au commerce illicites de ressources naturelles et d’espèces sauvages dans un pays tiers.",
+      "2024/3188 (OJ L16122024)",
+      "471/2025 - рішення та регламенти Ради Європейського Союзу щодо забезпечення національних інтересів та національної безпеки України - active - 2025-07-08 - 2035-07-08",
+      "\"Andrey Averyanov est un directeur adjoint de la direction générale de l’état-major des forces armées de la Fédération de Russie (GRU). Après la mort de Yevgeny Prigozhin et la restructuration du groupe Wagner, le commandement des opérations militaires russes en Afrique a été réorganisé et placé sous l’Africa Corps sous la tutelle du ministère russe de la défense, et Averyanov a été chargé des opérations. Dans de nombreux pays africains, les forces russes assurent la sécurité de juntes militaires, qui ont renversé des gouvernements démocratiques légitimes, détériorant gravement la stabilité, la sécurité et la démocratie dans les pays concernés. \r\nEn outre, les forces russes présentes en Afrique exploitent les ressources naturelles disponibles sur place pour financer leurs opérations. Ainsi, au début de 2024, les forces russes ont pris le contrôle de la mine d’or de Intahaka au Mali. \r\nPar conséquent, Andrey Averyanov met en œuvre des actions ou des politiques du gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité de pays tiers en portant atteinte au processus politique démocratique dans les pays africains où les forces russes opèrent et en tirant profit d’un conflit armé, d’une instabilité ou d’une insécurité, y compris en se livrant à l’exploitation ou au commerce illicites de ressources naturelles et d’espèces sauvages dans un pays tiers.\"",
+      "Andrey Averyanov is a deputy director of the Main Directorate of the General Staff of the Armed Forces of the Russian Federation (GRU). After the death of Yevgeny Prigozhin and the restructuring of the Wagner Group, the command of Russian military operations in Africa was restructured and placed under the Africa Corps under the umbrella of the Russian Ministry of Defence, and Averyanov was placed in charge of the operations. In many African countries, Russian forces provide security to military juntas that have overthrown legitimate democratic governments, gravely worsening the stability, security and democracy of the countries. In addition, Russian forces in Africa exploit the natural resources there to finance their operations. In the beginning of 2024, Russian forces took control of the Intahaka gold mine in Mali. Therefore, Andrey Averyanov is implementing actions or policies by the Government of the Russian Federation which undermine or threaten democracy, the rule of law, stability or security in third countries by undermining the democratic political process in the African countries where Russian forces operate and by exploiting an armed conflict, instability or insecurity, including through the illicit exploitation or trade of natural resources and wildlife in a third country. - 2024-12-16"
+     ],
+     "url": "https://www.opensanctions.org/entities/Q100742758/"
     }
    ]
   },
@@ -621,6 +621,37 @@
     }
    ]
   },
+  "nathalie yamb": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "Q79076564",
+     "name": "Nathalie YAMB",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "ch",
+      "cm"
+     ],
+     "birth_date": "1969-07-22",
+     "datasets": [
+      "Belgian Financial Sanctions",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Monaco National Fund Freezing List"
+     ],
+     "sanctions": [
+      "(UE) 2025/1278 du 26/06/2025 (UE Russie - Activités déstabilisatrices - R (UE) 2024/2642) - Nathalie Yamb est une influençeuse sur les médias sociaux. Depuis le sommet de Sotchi auquel elle a assisté en 2019, Nathalie Yamb soutient ouvertement la Russie, adoptant le langage de Moscou et prenant notamment pour cible la France et l’Occident, dans le but de les évincer du continent africain. Elle entretient des liens spécifiques avec l’AFRIC, une organisation liée à des sociétés militaires privées russes. Par conséquent, Nathalie Yamb soutient des actions et des politiques imputables au gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité de l’Union ou de ses États membres en recourant à la manipulation de l’information.",
+      "2025/1278 (OJ L26062025)",
+      "\"Nathalie Yamb est une influenceuse sur les médias sociaux. Depuis le sommet de Sotchi auquel elle a assisté en 2019, Nathalie Yamb soutient ouvertement la Russie, adoptant le langage de Moscou et prenant notamment pour cible la France et l’Occident, dans le but de les évincer du continent africain. Elle entretient des liens spécifiques avec l’AFRIC, une organisation liée à des sociétés militaires privées russes.\r\nPar conséquent, Nathalie Yamb soutient des actions et des politiques imputables au gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité de l’Union ou de ses États membres en recourant à la manipulation de l’information.\"",
+      "Nathalie Yamb is a social media influencer. Since the Sochi summit she attended in 2019, Nathalie Yamb has been an outspoken supporter of Russia, adopting Moscow’s language and targeting France and the West in particular, with a view to ousting them from the African continent. She has specific ties with AFRIC, an organisation linked to Russian private military companies. Therefore, Nathalie Yamb is supporting actions or policies attributable to the Government of the Russian Federation which undermine or threaten democracy, the rule of law, stability or security in the Union or in its Member States by engaging in the use of information manipulation. - 2025-06-26",
+      "RUSDA - 2025/1278 (OJ L26062025) - 2025-06-26"
+     ],
+     "url": "https://www.opensanctions.org/entities/Q79076564/"
+    }
+   ]
+  },
   "viktor lukovenko": {
    "status": "confirmed",
    "matches": [
@@ -651,6 +682,34 @@
       "\"The Russia (Sanctions) (EU Exit) Regulations 2019 - Victor Aleksandrovich Lukovenko is an \"\"involved person\"\" under the Russia (Sanctions) (EU Exit) Regulations 2019 on the basis of the following ground: Lukovenko has been involved in destabilising Ukraine by being responsible for, engaging in, providing support for, or promoting any policy or action which destabilases Ukraine or undermines or threaten the territorial integrity, sovereignty or independence of Ukraine through their role at African Initiative. - Victor Aleksandrovich Lukovenko is an 'involved person' under the Russia (Sanctions) (EU Exit) Regulations 2019 on the basis of the following ground: Lukovenko has been involved in destabilising Ukraine by being responsible for, engaging in, providing support for, or promoting any policy or action which destabilases Ukraine or undermines or threaten the territorial integrity, sovereignty or independence of Ukraine through their role at African Initiative. - 2025-07-18\""
      ],
      "url": "https://www.opensanctions.org/entities/NK-PoWfnRWKSHBsmczF2ZYcxy/"
+    }
+   ]
+  },
+  "m-finance": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-Di6Ds2Ne6Ve3Ua7XyccKEH",
+     "name": "M Finans",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Canadian Consolidated Autonomous Sanctions List",
+      "UK FCDO Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "116/2023 - active - 2023-02-26 - 2033-02-26",
+      "CYBER2 - Executive Order 13694 (Cyber) - Executive Order 13661 (Ukraine) - Executive Order 13848 (Election) - 2020-09-23",
+      "Russia / Russie - 1, Part 2 - 2023-07-19"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-Di6Ds2Ne6Ve3Ua7XyccKEH/"
     }
    ]
   },
@@ -690,65 +749,6 @@
     }
    ]
   },
-  "nathalie yamb": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "Q79076564",
-     "name": "Nathalie YAMB",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ch",
-      "cm"
-     ],
-     "birth_date": "1969-07-22",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List"
-     ],
-     "sanctions": [
-      "(UE) 2025/1278 du 26/06/2025 (UE Russie - Activités déstabilisatrices - R (UE) 2024/2642) - Nathalie Yamb est une influençeuse sur les médias sociaux. Depuis le sommet de Sotchi auquel elle a assisté en 2019, Nathalie Yamb soutient ouvertement la Russie, adoptant le langage de Moscou et prenant notamment pour cible la France et l’Occident, dans le but de les évincer du continent africain. Elle entretient des liens spécifiques avec l’AFRIC, une organisation liée à des sociétés militaires privées russes. Par conséquent, Nathalie Yamb soutient des actions et des politiques imputables au gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité de l’Union ou de ses États membres en recourant à la manipulation de l’information.",
-      "2025/1278 (OJ L26062025)",
-      "\"Nathalie Yamb est une influenceuse sur les médias sociaux. Depuis le sommet de Sotchi auquel elle a assisté en 2019, Nathalie Yamb soutient ouvertement la Russie, adoptant le langage de Moscou et prenant notamment pour cible la France et l’Occident, dans le but de les évincer du continent africain. Elle entretient des liens spécifiques avec l’AFRIC, une organisation liée à des sociétés militaires privées russes.\r\nPar conséquent, Nathalie Yamb soutient des actions et des politiques imputables au gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité de l’Union ou de ses États membres en recourant à la manipulation de l’information.\"",
-      "Nathalie Yamb is a social media influencer. Since the Sochi summit she attended in 2019, Nathalie Yamb has been an outspoken supporter of Russia, adopting Moscow’s language and targeting France and the West in particular, with a view to ousting them from the African continent. She has specific ties with AFRIC, an organisation linked to Russian private military companies. Therefore, Nathalie Yamb is supporting actions or policies attributable to the Government of the Russian Federation which undermine or threaten democracy, the rule of law, stability or security in the Union or in its Member States by engaging in the use of information manipulation. - 2025-06-26",
-      "RUSDA - 2025/1278 (OJ L26062025) - 2025-06-26"
-     ],
-     "url": "https://www.opensanctions.org/entities/Q79076564/"
-    }
-   ]
-  },
-  "midas resources": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-cfkU2bTQAFc4aXLNS63gR4",
-     "name": "Midas Ressources SARLU",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "cf",
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Canadian Consolidated Autonomous Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "772/2023 - active - 2023-11-23 - 2033-11-23",
-      "RUSSIA-EO14024 - Executive Order 14024 (Russia) - 2023-06-27",
-      "Russia / Russie - 1, Part 2 - 2025-03-01"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-cfkU2bTQAFc4aXLNS63gR4/"
-    }
-   ]
-  },
   "mercury": {
    "status": "candidate",
    "matches": [
@@ -782,128 +782,31 @@
     }
    ]
   },
-  "rybar": {
+  "midas resources": {
    "status": "confirmed",
    "matches": [
     {
-     "os_id": "NK-YBCD6mMkmQtU2XSzNSJdUE",
-     "name": "RYBAR LLC",
-     "schema": "Company",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "UK FCDO Sanctions List"
-     ],
-     "sanctions": [
-      "The Russia (Sanctions) (EU Exit) Regulations 2019 - RYBAR LLC is an “involved person” under the Russia (Sanctions) (EU Exit) Regulations 2019 on the basis of the following ground: RYBAR LLC is or has been involved in destabilising Ukraine by being responsible for, engaging in, providing support for, or promoting any policy or action which destabilises Ukraine or undermines or threatens the territorial integrity, sovereignty or independence of Ukraine. - RYBAR LLC is an 'involved person' under the Russia (Sanctions) (EU Exit) Regulations 2019 on the basis of the following ground: RYBAR LLC is or has been involved in destabilising Ukraine by being responsible for, engaging in, providing support for, or promoting any policy or action which destabilises Ukraine or undermines or threatens the territorial integrity, sovereignty or independence of Ukraine. - 2025-12-09"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-YBCD6mMkmQtU2XSzNSJdUE/"
-    }
-   ]
-  },
-  "fondation pour la protection des valeurs nationales": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-A4hVTUZUHPfNBJRnrNykFD",
-     "name": "Foundation for the Defence of National Values",
+     "os_id": "NK-cfkU2bTQAFc4aXLNS63gR4",
+     "name": "Midas Ressources SARLU",
      "schema": "Organization",
      "score": 100.0,
      "countries": [
+      "cf",
       "ru"
      ],
      "birth_date": "",
      "datasets": [
-      "Belgian Financial Sanctions",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Monaco National Fund Freezing List",
+      "Canadian Consolidated Autonomous Sanctions List",
       "US OFAC Specially Designated Nationals (SDN) List",
       "US Trade Consolidated Screening List (CSL)",
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - La Fondation pour la défense des valeurs nationales (FDVN) est associée au groupe Wagner. La FDVN est à l’œuvre en tant qu’organe chargé des relations publiques du groupe Wagner. Elle oriente des campagnes de propagande et de désinformation en faveur du groupe Wagner, notamment pour améliorer sa réputation et soutenir son déploiement, et interfère de manière dissimulée pour le compte du groupe dans les différents pays où il est actif. Le groupe Wagner est inscrit sur la liste en raison de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la Libye, le Mali et la République centrafricaine. La FDVN est associée au groupe Wagner et porte la responsabilité de soutenir et d’encourager les agissements de ce dernier par des moyens de propagande, d’ingérence politique et de désinformation en sa faveur.",
-      "2023/2722 (OJ L05122023) - 2023/430 (OJ L59I)",
       "772/2023 - active - 2023-11-23 - 2033-11-23",
-      "CYBER2 - Executive Order 13694 (Cyber) - Executive Order 13661 (Ukraine) - Executive Order 13848 (Election) - 2021-04-15",
-      "HR - 2024/2999 (OJ L03122024) - 2023-02-25"
+      "RUSSIA-EO14024 - Executive Order 14024 (Russia) - 2023-06-27",
+      "Russia / Russie - 1, Part 2 - 2025-03-01"
      ],
-     "url": "https://www.opensanctions.org/entities/NK-A4hVTUZUHPfNBJRnrNykFD/"
-    }
-   ]
-  },
-  "rostec": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-kNULoiM7XfTYeWLtTZ4UHg",
-     "name": "State Corporation Rostec",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Sanctions Map",
-      "French National Asset Freezing System",
-      "Japan METI End User List",
-      "Japan METI Russian List",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "US OFAC Consolidated (non-SDN) List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "126/2018 - updated - 2018-05-14 - 2021-05-14",
-      "133/2017 - excluded - 2017-05-15",
-      "133/2017 - expired - 2017-05-15 - 2018-05-15",
-      "176/2018 - expired - 2018-06-21 - 2021-06-21",
-      "2022-02-26"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-kNULoiM7XfTYeWLtTZ4UHg/"
-    }
-   ]
-  },
-  "m-finance": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-Di6Ds2Ne6Ve3Ua7XyccKEH",
-     "name": "M Finans",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Canadian Consolidated Autonomous Sanctions List",
-      "UK FCDO Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "116/2023 - active - 2023-02-26 - 2033-02-26",
-      "CYBER2 - Executive Order 13694 (Cyber) - Executive Order 13661 (Ukraine) - Executive Order 13848 (Election) - 2020-09-23",
-      "Russia / Russie - 1, Part 2 - 2023-07-19"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-Di6Ds2Ne6Ve3Ua7XyccKEH/"
+     "url": "https://www.opensanctions.org/entities/NK-cfkU2bTQAFc4aXLNS63gR4/"
     }
    ]
   },
@@ -981,6 +884,238 @@
       "2021/2194 (OJ L445I)"
      ],
      "url": "https://www.opensanctions.org/entities/NK-NsGS9qdjwtNXVGp86jcbya/"
+    }
+   ]
+  },
+  "rybar": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-YBCD6mMkmQtU2XSzNSJdUE",
+     "name": "RYBAR LLC",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "UK FCDO Sanctions List"
+     ],
+     "sanctions": [
+      "The Russia (Sanctions) (EU Exit) Regulations 2019 - RYBAR LLC is an “involved person” under the Russia (Sanctions) (EU Exit) Regulations 2019 on the basis of the following ground: RYBAR LLC is or has been involved in destabilising Ukraine by being responsible for, engaging in, providing support for, or promoting any policy or action which destabilises Ukraine or undermines or threatens the territorial integrity, sovereignty or independence of Ukraine. - RYBAR LLC is an 'involved person' under the Russia (Sanctions) (EU Exit) Regulations 2019 on the basis of the following ground: RYBAR LLC is or has been involved in destabilising Ukraine by being responsible for, engaging in, providing support for, or promoting any policy or action which destabilises Ukraine or undermines or threatens the territorial integrity, sovereignty or independence of Ukraine. - 2025-12-09"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-YBCD6mMkmQtU2XSzNSJdUE/"
+    }
+   ]
+  },
+  "lengo songo": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-RaGmn2VSDYCdMZ4YxtdSut",
+     "name": "Radio Centrafricaine Lengo Sengo",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "cf",
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Monaco National Fund Freezing List",
+      "UK FCDO Sanctions List",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Radio Lengo Sengo est une station de radio centrafricaine qui mène des opérations d'influence en ligne pour le compte du groupe Wagner. Son objectif ultime est de manipuler l'opinion publique. Cette entreprise mène des campagnes de désinformation et promeut la présence du groupe Wagner en République centrafricaine (RCA). Radio Lengo Sengo est financée par Lobaye Invest, une société privée précédemment liée à Yevgeny Prigozhin et liée au groupe Wagner qui sert de couverture à ses activités en RCA. Le groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l'homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. Radio Lengo Sengo porte la responsabilité de soutenir et d'encourager les agissements du groupe Wagner en RCA",
+      "2023/430 (OJ L59I)",
+      "613/2025 - вчинення іноземною державою, іноземною юридичною особою, юридичною особою, яка знаходиться під контролем іноземної юридичної особи чи фізичної особи-нерезидента, іноземцем, особою без громадянства, а також суб’єктами, які здійснюють терористичну діяльність, дій, зазначених у пункті 1 частини першої цієї статті, стосовно іншої іноземної держави, громадян чи юридичних осіб останньої - active - 2025-08-23 - 2035-08-23",
+      "HR - 2024/2999 (OJ L03122024) - 2023-02-25",
+      "\"Radio Lengo Sengo est une station de radio centrafricaine qui mène des opérations d’influence en ligne pour le compte du groupe Wagner. Son objectif ultime est de manipuler l’opinion publique. Cette entreprise mène des campagnes de désinformation et promeut la présence du groupe Wagner en République centrafricaine (RCA). Radio Lengo Sengo est financée par Lobaye Invest, une société privée précédemment liée à Yevgeny Prigozhin et liée au groupe Wagner qui sert de couverture à ses activités en RCA.\r\nLe groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA.\r\nRadio Lengo Sengo porte la responsabilité de soutenir et d’encourager les agissements du groupe Wagner en RCA.\""
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-RaGmn2VSDYCdMZ4YxtdSut/"
+    }
+   ]
+  },
+  "fondation pour la protection des valeurs nationales": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-A4hVTUZUHPfNBJRnrNykFD",
+     "name": "Foundation for the Defence of National Values",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Belgian Financial Sanctions",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - La Fondation pour la défense des valeurs nationales (FDVN) est associée au groupe Wagner. La FDVN est à l’œuvre en tant qu’organe chargé des relations publiques du groupe Wagner. Elle oriente des campagnes de propagande et de désinformation en faveur du groupe Wagner, notamment pour améliorer sa réputation et soutenir son déploiement, et interfère de manière dissimulée pour le compte du groupe dans les différents pays où il est actif. Le groupe Wagner est inscrit sur la liste en raison de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la Libye, le Mali et la République centrafricaine. La FDVN est associée au groupe Wagner et porte la responsabilité de soutenir et d’encourager les agissements de ce dernier par des moyens de propagande, d’ingérence politique et de désinformation en sa faveur.",
+      "2023/2722 (OJ L05122023) - 2023/430 (OJ L59I)",
+      "772/2023 - active - 2023-11-23 - 2033-11-23",
+      "CYBER2 - Executive Order 13694 (Cyber) - Executive Order 13661 (Ukraine) - Executive Order 13848 (Election) - 2021-04-15",
+      "HR - 2024/2999 (OJ L03122024) - 2023-02-25"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-A4hVTUZUHPfNBJRnrNykFD/"
+    }
+   ]
+  },
+  "sergey lavrov": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "Q58217",
+     "name": "Sergei Viktorovich Lavrov",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "1950-03-21",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE) 2022/332 du 25/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Ministre des affaires étrangères de la Fédération de Russie. En tant que membre du Conseil de sécurité de la Russie, il a soutenu la reconnaissance immédiate par la Russie des deux républiques autoproclamées. Sergueï Lavrov est responsable d'actions compromettant l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine, ou la stabilité ou la sécurité en Ukraine, et soutient activement ces actions.",
+      "2022/332 (OJ L53)",
+      "400/2022 - active - 2022-06-09",
+      "Autonomous (Russia) - 2022-03-01",
+      "\"Minister for Foreign Affairs"
+     ],
+     "url": "https://www.opensanctions.org/entities/Q58217/"
+    }
+   ]
+  },
+  "rostec": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-kNULoiM7XfTYeWLtTZ4UHg",
+     "name": "State Corporation Rostec",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Sanctions Map",
+      "French National Asset Freezing System",
+      "Japan METI End User List",
+      "Japan METI Russian List",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "US OFAC Consolidated (non-SDN) List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "126/2018 - updated - 2018-05-14 - 2021-05-14",
+      "133/2017 - excluded - 2017-05-15",
+      "133/2017 - expired - 2017-05-15 - 2018-05-15",
+      "176/2018 - expired - 2018-06-21 - 2021-06-21",
+      "2022-02-26"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-kNULoiM7XfTYeWLtTZ4UHg/"
+    }
+   ]
+  },
+  "meroe gold": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-aNhcoGCcsGn66cshpjkao3",
+     "name": "Al-Sawlaj Mining Company Ltd",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "ru",
+      "sd"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Monaco National Fund Freezing List",
+      "UK FCDO Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "\"(UE) 2026/2665 du 01/12/2026 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Renseignements divers: extraction d’autres minerais de métaux non ferreux.  Entités associées :  Al Sawlaj for Mining Ltd",
+      "Aswar Multi Activities Co., Ltd. Meroe Gold est une entité servant de couverture aux opérations du groupe Wagner au Soudan, auxquelles elle est étroitement liée. Par son affiliation avec l’armée soudanaise, le groupe Wagner s’est assuré d’exploiter l’or soudanais et de l’exporter vers la Russie. Meroe Gold est associée au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont le Soudan. De par ses activités, Meroe Gold soutient également de telles atteintes commises au Soudan.\"",
+      "116/2023 - active - 2023-02-26 - 2033-02-26",
+      "2023/2722 (OJ L05122023) - 2024/2999 (OJ L03122024) - 2023/430 (OJ L59I)",
+      "613/2025 - вчинення іноземною державою, іноземною юридичною особою, юридичною особою, яка знаходиться під контролем іноземної юридичної особи чи фізичної особи-нерезидента, іноземцем, особою без громадянства, а також суб’єктами, які здійснюють терористичну діяльність, дій, зазначених у пункті 1 частини першої цієї статті, стосовно іншої іноземної держави, громадян чи юридичних осіб останньої - active - 2025-08-23 - 2035-08-23"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-aNhcoGCcsGn66cshpjkao3/"
+    }
+   ]
+  },
+  "andrey ivanov": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "Q120854390",
+     "name": "Andrey Nikolayevich Ivanov",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "1983-04-13",
+     "datasets": [
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "772/2023 - active - 2023-11-23 - 2033-11-23",
+      "RUSSIA-EO14024 - Executive Order 14024 (Russia) - 2023-06-27"
+     ],
+     "url": "https://www.opensanctions.org/entities/Q120854390/"
     }
    ]
   },
@@ -1111,6 +1246,44 @@
     }
    ]
   },
+  "internet research agency": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-Vq4Xq9swNYFFJrbg23R7g2",
+     "name": "Internet Research Agency",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "UK FCDO Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)"
+     ],
+     "sanctions": [
+      "(UE) 2022/260 du 23/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Date de création: 2013. Personne associée: Yevgeny Prigozhin (Evguéni Prigojine).  Internet Research Agency est une société russe exerçant des activités d’influence en ligne pour le compte de la Russie. Son objectif ultime est de manipuler l’opinion publique. La société mène des campagnes de désinformation ciblant l’agenda ukrainien en influençant les élections ou les perceptions de l’annexion de la Crimée ou du conflit au Donbass. En cette qualité, l’Internet Research Agency est responsable de soutenir activement des actions qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine. La société a été créée et est gérée et financée par Evguéni Prigojine, et elle est donc associée à une personne inscrite sur la liste.",
+      "2022/260 (OJ L42I) - 2023/1765 (OJ L226)",
+      "Autonomous (Russia) - 2022-05-18",
+      "CYBER2 - Executive Order 13757 (Cyber) - Executive Order 13848 (Election) - 2018-03-15",
+      "\"Internet Research Agency est une société russe exerçant des activités d’influence en ligne pour le compte de la Russie. Son objectif ultime est de manipuler l’opinion publique.\r\nLa société mène des campagnes de désinformation ciblant l’agenda ukrainien en influençant les élections ou les perceptions de l’annexion de la Crimée ou du conflit au Donbass. En cette qualité, l’Internet Research Agency est responsable de soutenir activement des actions qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.\r\nLa société a été créée et est gérée et financée par Evguéni Prigojine, et elle est donc associée à une personne inscrite sur la liste.\""
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-Vq4Xq9swNYFFJrbg23R7g2/"
+    }
+   ]
+  },
   "redut": {
    "status": "confirmed",
    "matches": [
@@ -1152,22 +1325,23 @@
     }
    ]
   },
-  "meroe gold": {
+  "mikhail potepkin": {
    "status": "confirmed",
    "matches": [
     {
-     "os_id": "NK-aNhcoGCcsGn66cshpjkao3",
-     "name": "Al-Sawlaj Mining Company Ltd",
-     "schema": "Company",
+     "os_id": "Q120852793",
+     "name": "Mikhail Potepkin",
+     "schema": "Person",
      "score": 100.0,
      "countries": [
       "ru",
       "sd"
      ],
-     "birth_date": "",
+     "birth_date": "1981-09-19;1981-09-29",
      "datasets": [
       "Belgian Financial Sanctions",
       "Canadian Consolidated Autonomous Sanctions List",
+      "EU Consolidated Travel Bans",
       "EU Council Official Journal Sanctioned Entities",
       "EU Financial Sanctions Files (FSF)",
       "French National Asset Freezing System",
@@ -1178,13 +1352,13 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "\"(UE) 2026/2665 du 01/12/2026 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Renseignements divers: extraction d’autres minerais de métaux non ferreux.  Entités associées :  Al Sawlaj for Mining Ltd",
-      "Aswar Multi Activities Co., Ltd. Meroe Gold est une entité servant de couverture aux opérations du groupe Wagner au Soudan, auxquelles elle est étroitement liée. Par son affiliation avec l’armée soudanaise, le groupe Wagner s’est assuré d’exploiter l’or soudanais et de l’exporter vers la Russie. Meroe Gold est associée au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont le Soudan. De par ses activités, Meroe Gold soutient également de telles atteintes commises au Soudan.\"",
+      "\"(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Entreprises associées: Megaline",
+      "Concord",
+      "IT-Debugger - Mikhail Potepkin est le directeur de Meroe Gold, une entité servant de couverture aux opérations du groupe Wagner au Soudan, et participe aux activités de M-Invest, la société mère de Meroe. Il a un rôle dirigeant au sein du groupe Wagner au Soudan et il entretenait des liens étroits avec Yevgeny Prigozhin. Par son affiliation à l’armée soudanaise, le groupe Wagner s’est assuré d’exploiter l’or soudanais et de l’exporter vers la Russie. Potepkin est associé au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont le Soudan. Par ses activités, il soutient également de telles atteintes commises au Soudan.\"",
       "116/2023 - active - 2023-02-26 - 2033-02-26",
-      "2023/2722 (OJ L05122023) - 2024/2999 (OJ L03122024) - 2023/430 (OJ L59I)",
-      "613/2025 - вчинення іноземною державою, іноземною юридичною особою, юридичною особою, яка знаходиться під контролем іноземної юридичної особи чи фізичної особи-нерезидента, іноземцем, особою без громадянства, а також суб’єктами, які здійснюють терористичну діяльність, дій, зазначених у пункті 1 частини першої цієї статті, стосовно іншої іноземної держави, громадян чи юридичних осіб останньої - active - 2025-08-23 - 2035-08-23"
+      "2024/2999 (OJ L03122024) - 2023/430 (OJ L59I)"
      ],
-     "url": "https://www.opensanctions.org/entities/NK-aNhcoGCcsGn66cshpjkao3/"
+     "url": "https://www.opensanctions.org/entities/Q120852793/"
     }
    ]
   },
@@ -1217,46 +1391,6 @@
       "\"Harouna Douamba est un homme d’affaires ivoirien et le chef d’un réseau de désinformation pro-russe et anti-occidental en République centrafricaine (RCA) et au Burkina Faso.\r\nEn 2011, M. Douamba a fondé en RCA une organisation non gouvernementale appelée “Aimons Notre Afrique” (ANACOM). Cette organisation a bénéficié d’un financement de Lobaye Invest, qui a été associée au groupe Wagner. En 2022, Harouna Douamba a créé le Groupe Panafricain pour le Commerce et l’Investissement (GPCI) au Burkina Faso. Le GPCI a été impliqué dans des opérations d’influence clandestines.\r\nLes réseaux de désinformation de Harouna Douamba ont été démantelés par Meta en mai 2021 et, plus tard, en mai 2023. Néanmoins, les groupes de désinformation liés au GPCI sont toujours actifs et mènent des campagnes de désinformation structurées et coordonnées, en recourant à un vaste réseau de chaînes d’information. Ces campagnes visent en particulier la France, y compris au moyen d’accusations de conspiration, de terrorisme, d’opérations de déstabilisation ou de préparation de coups d’État à l’encontre de l’Union ou de ses États membres.\r\nPar conséquent, Harouna Douamba soutient et met en œuvre des actions ou des politiques du gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité d’un État membre ou d’un pays tiers en organisant et en dirigeant l’utilisation de la manipulation coordonnée de l’information et de l’ingérence, et en participant, directement ou indirectement, à une telle utilisation, en la soutenant et en la facilitant de quelque autre manière.\""
      ],
      "url": "https://www.opensanctions.org/entities/NK-R7FCHb48NX4uiMyiQuq9X2/"
-    }
-   ]
-  },
-  "sergey lavrov": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "Q58217",
-     "name": "Sergei Viktorovich Lavrov",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1950-03-21",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2022/332 du 25/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Ministre des affaires étrangères de la Fédération de Russie. En tant que membre du Conseil de sécurité de la Russie, il a soutenu la reconnaissance immédiate par la Russie des deux républiques autoproclamées. Sergueï Lavrov est responsable d'actions compromettant l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine, ou la stabilité ou la sécurité en Ukraine, et soutient activement ces actions.",
-      "2022/332 (OJ L53)",
-      "400/2022 - active - 2022-06-09",
-      "Autonomous (Russia) - 2022-03-01",
-      "\"Minister for Foreign Affairs"
-     ],
-     "url": "https://www.opensanctions.org/entities/Q58217/"
     }
    ]
   },
@@ -1306,92 +1440,33 @@
     }
    ]
   },
-  "andrey ivanov": {
-   "status": "candidate",
+  "lakhta park premium llc": {
+   "status": "confirmed",
    "matches": [
     {
-     "os_id": "ua-nsdc-36702-ivanov-andrij-oleksijovic",
-     "name": "Ivanov Andrei",
-     "schema": "Person",
+     "os_id": "NK-KntAMfvwSkRmyKTZeR5aZB",
+     "name": "LAKHTA PARK PREMIUM, OOO",
+     "schema": "Organization",
      "score": 100.0,
      "countries": [
       "ru"
      ],
-     "birth_date": "2000-10-20",
+     "birth_date": "",
      "datasets": [
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "427/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод - active - 2026-05-23 - 2036-05-23"
-     ],
-     "url": "https://www.opensanctions.org/entities/ua-nsdc-36702-ivanov-andrij-oleksijovic/"
-    },
-    {
-     "os_id": "NK-QhjnWfQavuSu9MySCaRvhv",
-     "name": "Ivanov Andrei",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1975-11-23",
-     "datasets": [
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "227/2023 - active - 2023-04-15 - 2033-04-15"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-QhjnWfQavuSu9MySCaRvhv/"
-    },
-    {
-     "os_id": "Q120854390",
-     "name": "Andrey Nikolayevich Ivanov",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1983-04-13",
-     "datasets": [
+      "Canadian Consolidated Autonomous Sanctions List",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Taiwan Strategic High-Tech Commodities Entity List",
       "US OFAC Specially Designated Nationals (SDN) List",
       "US Trade Consolidated Screening List (CSL)",
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "772/2023 - active - 2023-11-23 - 2033-11-23",
-      "RUSSIA-EO14024 - Executive Order 14024 (Russia) - 2023-06-27"
-     ],
-     "url": "https://www.opensanctions.org/entities/Q120854390/"
-    },
-    {
-     "os_id": "NK-9xeBhqoitBu38LUuYuxUeb",
-     "name": "Andrey Nikolaevich IVANOV",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1981-02-26",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Consolidated Travel Bans",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Monaco National Fund Freezing List",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2022/878 du 03/06/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Andrey Nikolaevich Ivanov est commandant de la 64e brigade de fusiliers motorisés de la 35e armée interarmes de la Fédération de Russie, qui a tué, violé et torturé des civils à Boutcha, Ukraine. Ces atrocités constituent des crimes contre l’humanité et des crimes de guerre. Il a dirigé les opérations de son unité militaire. Par conséquent, il est responsable de soutenir ou de mettre en œuvre des actions ou des politiques qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine, ou la stabilité ou la sécurité en Ukraine.",
-      "2022/878 (OJ L153)",
       "726/2022 - active - 2022-10-19 - 2032-10-19",
-      "Andrey Nikolaevich Ivanov est commandant de la 64e brigade de fusiliers motorisés de la 35e armée interarmes de la Fédération de Russie, qui a tué, violé et torturé des civils à Boutcha, Ukraine. Ces atrocités constituent des crimes contre l’humanité et des crimes de guerre. Il a dirigé les opérations de son unité militaire. Par conséquent, il est responsable de soutenir ou de mettre en œuvre des actions ou des politiques qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine, ou la stabilité ou la sécurité en Ukraine.",
-      "Andrey Nikolaevich Ivanov is a major of the 64th Separate Motorised Rifle Brigade of the 35th Combined Arms Army of the Russian Federation, which killed, raped and tortured civilians in Bucha, Ukraine. These atrocities constitute crimes against humanity and war crimes. He was leading the actions of his military unit. Therefore, he is responsible for, supporting or implementing actions or policies which undermine or threaten the territorial integrity, sovereignty and independence of Ukraine, or stability or security in Ukraine. - 2022-06-03"
+      "RUSSIA-EO14024 - Executive Order 14024 (Russia) - 2022-03-03",
+      "Russia / Russie - 1, Part 2 - 2023-07-19",
+      "資産凍結等の措置の対象となるロシア連邦の団体及び個人（団体（特定銀行を除く）） （注）資産凍結等の措置は、下記に掲げる団体（１及び160に掲げる団体を除く。）により株式の総数又は出資の総額に占める割合の50％以上を直接に所有されている団体（本邦内に主たる事務所を有する団体を除く。）に対しても適用されます。 - 2023-02-28"
      ],
-     "url": "https://www.opensanctions.org/entities/NK-9xeBhqoitBu38LUuYuxUeb/"
+     "url": "https://www.opensanctions.org/entities/NK-KntAMfvwSkRmyKTZeR5aZB/"
     }
    ]
   },
@@ -1541,6 +1616,46 @@
     }
    ]
   },
+  "alexander dugin": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "Q438839",
+     "name": "Aleksandr Geljevitj DUGIN",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "1962-01-07",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Consolidated Travel Bans",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "UK FCDO Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "\"(UE) 2022/1906 du 06/10/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Philosophe politique, politologue, analyste et stratège russe, idéologue de longue date des théories du \"\"monde russe\"\" (\"\"Russky Mir\"\") et de l'eurasisme. Il est membre du \"\"club d'Izborsk\"\", un groupe de réflexion conservateur russe spécialisé dans l'étude de la politique intérieure et étrangère de la Russie. Dugin a justifié d'un point de vue idéologique et théologique l'annexion de la Crimée et la guerre d'agression menée par la Russie contre l'Ukraine, la considérant comme un moyen de \"\"libérer\"\" l'Ukraine de l'influence occidentale. L'idéologie de Dugin est axée sur l'idée de construire un empire eurasien totalitaire et dominé par la Russie, qui inclut l'Ukraine pour des raisons historiques, religieuses et géographiques. Le postulat idéologique de Dugin est que l'Ukraine est un État artificiel qui menace la sécurité de la Russie et l'empire eurasien envisagé. L'invasion militaire de l'Ukraine était donc inévitable. Il a appelé le président Vladimir Poutine à envahir militairement l'est de l'Ukraine. Dugin a promu le concept de \"\"monde russe\"\", lié au nationalisme expansif et revanchard de l'ère Poutine, qui suppose l'idée d'une mère patrie historique protégeant les \"\"sujets\"\" du \"\"monde russe\"\". Il a contribué à relancer le concept de \"\"Novorossia\"\" ou \"\"Nouvelle Russie\"\" — une dénomination historique utilisée pendant l'ère de l'empire russe pour désigner une zone administrative qui fait actuellement partie de l'Ukraine. Dugin a appelé à la \"\"dénazification\"\" de l'Ukraine et a qualifié le gouvernement de ce pays de \"\"fasciste\"\". Il a activement soutenu le mouvement séparatiste pro-russe dans l'est de l'Ukraine et a instrumentalisé la théorie de sa vision du monde en mettant en place \"\"l'Union de la jeunesse eurasienne\"\", qui menait des activités visant à compromettre la souveraineté de l'Ukraine. Par conséquent, Aleksander Dugin est responsable d'actions et de politiques qui compromettent ou menacent l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine, ou la stabilité ou la sécurité en Ukraine, et soutient et met en œuvre de telles actions et politiques.\"",
+      "2022/1906 (OJ L259 I)",
+      "4/2023 - active - 2023-01-07 - 2033-01-07",
+      "4/2023 - excluded - 2023-01-07",
+      "726/2022 - excluded - 2022-10-19 - 2027-10-19"
+     ],
+     "url": "https://www.opensanctions.org/entities/Q438839/"
+    }
+   ]
+  },
   "sergey naryshkin": {
    "status": "confirmed",
    "matches": [
@@ -1578,69 +1693,6 @@
       "176/2018 - excluded - 2018-06-21"
      ],
      "url": "https://www.opensanctions.org/entities/Q983654/"
-    }
-   ]
-  },
-  "mohamed abdulsalam": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-jJEkaMJQQndx6WPhpDYcD8",
-     "name": "Mohammad Abdulsalam",
-     "schema": "Person",
-     "score": 90.0,
-     "countries": [
-      "om",
-      "ye"
-     ],
-     "birth_date": "1981-04-02",
-     "datasets": [
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "SDGT - Executive Order 13224 (Terrorism) - 2025-03-05"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-jJEkaMJQQndx6WPhpDYcD8/"
-    }
-   ]
-  },
-  "internet research agency": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-Vq4Xq9swNYFFJrbg23R7g2",
-     "name": "Internet Research Agency",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "UK FCDO Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "(UE) 2022/260 du 23/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Date de création: 2013. Personne associée: Yevgeny Prigozhin (Evguéni Prigojine).  Internet Research Agency est une société russe exerçant des activités d’influence en ligne pour le compte de la Russie. Son objectif ultime est de manipuler l’opinion publique. La société mène des campagnes de désinformation ciblant l’agenda ukrainien en influençant les élections ou les perceptions de l’annexion de la Crimée ou du conflit au Donbass. En cette qualité, l’Internet Research Agency est responsable de soutenir activement des actions qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine. La société a été créée et est gérée et financée par Evguéni Prigojine, et elle est donc associée à une personne inscrite sur la liste.",
-      "2022/260 (OJ L42I) - 2023/1765 (OJ L226)",
-      "Autonomous (Russia) - 2022-05-18",
-      "CYBER2 - Executive Order 13757 (Cyber) - Executive Order 13848 (Election) - 2018-03-15",
-      "\"Internet Research Agency est une société russe exerçant des activités d’influence en ligne pour le compte de la Russie. Son objectif ultime est de manipuler l’opinion publique.\r\nLa société mène des campagnes de désinformation ciblant l’agenda ukrainien en influençant les élections ou les perceptions de l’annexion de la Crimée ou du conflit au Donbass. En cette qualité, l’Internet Research Agency est responsable de soutenir activement des actions qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.\r\nLa société a été créée et est gérée et financée par Evguéni Prigojine, et elle est donc associée à une personne inscrite sur la liste.\""
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-Vq4Xq9swNYFFJrbg23R7g2/"
     }
    ]
   },
@@ -1727,40 +1779,34 @@
     }
    ]
   },
-  "mikhail potepkin": {
+  "groupe panafricain": {
    "status": "confirmed",
    "matches": [
     {
-     "os_id": "Q120852793",
-     "name": "Mikhail Potepkin",
-     "schema": "Person",
+     "os_id": "NK-KkBJxZBNPzeC9jp7FS2LCd",
+     "name": "Groupe Panafricain pour le Commerce et l’Investissement",
+     "schema": "Organization",
      "score": 100.0,
      "countries": [
-      "ru",
-      "sd"
+      "tg"
      ],
-     "birth_date": "1981-09-19;1981-09-29",
+     "birth_date": "",
      "datasets": [
       "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Consolidated Travel Bans",
       "EU Council Official Journal Sanctioned Entities",
       "EU Financial Sanctions Files (FSF)",
       "French National Asset Freezing System",
       "Monaco National Fund Freezing List",
-      "UK FCDO Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "\"(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Entreprises associées: Megaline",
-      "Concord",
-      "IT-Debugger - Mikhail Potepkin est le directeur de Meroe Gold, une entité servant de couverture aux opérations du groupe Wagner au Soudan, et participe aux activités de M-Invest, la société mère de Meroe. Il a un rôle dirigeant au sein du groupe Wagner au Soudan et il entretenait des liens étroits avec Yevgeny Prigozhin. Par son affiliation à l’armée soudanaise, le groupe Wagner s’est assuré d’exploiter l’or soudanais et de l’exporter vers la Russie. Potepkin est associé au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont le Soudan. Par ses activités, il soutient également de telles atteintes commises au Soudan.\"",
-      "116/2023 - active - 2023-02-26 - 2033-02-26",
-      "2024/2999 (OJ L03122024) - 2023/430 (OJ L59I)"
+      "(UE) 2024/3188 du 16/12/2024 (UE Russie - Activités déstabilisatrices - R (UE) 2024/2642) - Le Groupe Panafricain pour le Commerce et l’Investissement (GPCI) est un réseau de désinformation menant des opérations d’influence clandestines pro-russes, en particulier en République centrafricaine et au Burkina Faso. Le GPCI a été démantelé par Meta en mai 2023. Néanmoins, le GPCI est toujours actif et mène des campagnes de désinformation structurées et coordonnées, en recourant à un vaste réseau de chaînes d’information. Ces campagnes visent en particulier la France, y compris au moyen d’accusations de conspiration, de terrorisme, d’opérations de déstabilisation ou de préparation de coups d’État à l’encontre de l’Union ou de ses États membres. Le GPCI a été indirectement financé par le groupe Wagner. Par conséquent, le GPCI est responsable d’actions ou de politiques du gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, la stabilité ou la sécurité de l’Union ou d’un ou de plusieurs de ses États membres, et met en œuvre et soutient de telles actions ou politiques, en organisant ou en dirigeant l’utilisation de la manipulation coordonnée de l’information et de l’ingérence, ou en participant, directement ou indirectement, à une telle utilisation, en la soutenant ou en la facilitant de toute autre manière.",
+      "2024/3188 (OJ L16122024)",
+      "471/2025 - рішення та регламенти Ради Європейського Союзу щодо забезпечення національних інтересів та національної безпеки України - active - 2025-07-08 - 2035-07-08",
+      "Groupe Panafricain pour le Commerce et l’Investissement (GPCI) is a disinformation network carrying out pro-Russian covert influence operations, particularly in the Central African Republic and Burkina Faso. GPCI was dismantled by Meta in May 2023. Despite this, GPCI is still active and is running structured and coordinated disinformation campaigns with the use of a vast network of information chains. Those campaigns target France in particular, including through accusations of conspiracy, terrorism, destabilisation operations or preparing coups against the Union or its Member States. GPCI has been indirectly funded by the Wagner Group. Therefore, GPCI is responsible for, implementing and supporting actions or policies by the Government of the Russian Federation which undermine or threaten democracy, stability or security in the Union or in one or several of its Member States by planning, directing, engaging in, directly or indirectly, supporting or otherwise facilitating the use of coordinated information manipulation and interference. - 2024-12-16",
+      "\"Le Groupe Panafricain pour le Commerce et l’Investissement (GPCI) est un réseau de désinformation menant des opérations d’influence clandestines pro-russes, en particulier en République centrafricaine et au Burkina Faso. Le GPCI a été démantelé par Meta en mai 2023. Néanmoins, le GPCI est toujours actif et mène des campagnes de désinformation structurées et coordonnées, en recourant à un vaste réseau de chaînes d’information. Ces campagnes visent en particulier la France, y compris au moyen d’accusations de conspiration, de terrorisme, d’opérations de déstabilisation ou de préparation de coups d’État à l’encontre de l’Union ou de ses États membres. Le GPCI a été indirectement financé par le groupe Wagner.\r\nPar conséquent, le GPCI est responsable d’actions ou de politiques du gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, la stabilité ou la sécurité de l’Union ou d’un ou de plusieurs de ses États membres, et met en œuvre et soutient de telles actions ou politiques, en organisant ou en dirigeant l’utilisation de la manipulation coordonnée de l’information et de l’ingérence, ou en participant, directement ou indirectement, à une telle utilisation, en la soutenant ou en la facilitant de toute autre manière.\""
      ],
-     "url": "https://www.opensanctions.org/entities/Q120852793/"
+     "url": "https://www.opensanctions.org/entities/NK-KkBJxZBNPzeC9jp7FS2LCd/"
     }
    ]
   },
@@ -1876,43 +1922,147 @@
     }
    ]
   },
-  "alexander dugin": {
-   "status": "confirmed",
+  "al-qaeda": {
+   "status": "candidate",
    "matches": [
     {
-     "os_id": "Q438839",
-     "name": "Aleksandr Geljevitj DUGIN",
-     "schema": "Person",
+     "os_id": "NK-jcmkhF6K5ermMMotyGDboL",
+     "name": "Al-Qaida in the Arabian Peninsula",
+     "schema": "Organization",
      "score": 100.0,
      "countries": [
-      "ru"
+      "sa",
+      "ye"
      ],
-     "birth_date": "1962-01-07",
+     "birth_date": "",
      "datasets": [
+      "Australia Listed Terrorist Organisations",
       "Australian Sanctions Consolidated List",
       "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Consolidated Travel Bans",
+      "Canadian Listed Terrorist Entities",
       "EU Council Official Journal Sanctioned Entities",
       "EU Financial Sanctions Files (FSF)",
       "French National Asset Freezing System",
+      "Hong Kong Targeted Financial Sanctions (Cap. 537)",
+      "Indonesian List of Suspected Terrorists and Terrorist Organizations",
+      "Israel Terrorists Organizations and Unauthorized Associations lists",
       "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Malaysia MOHA Sanctions List",
+      "Moldovan Sanctions for Terrorism and Proliferation of WMD",
       "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
+      "Polish Sanctions Countering Money Laundering and Terror Financing",
+      "Qatar Unified Record of Persons and Entities on Sanction List",
+      "South Africa Targeted Financial Sanctions",
       "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "Türkiye Asset Freezing Sanctions List (MASAK)",
       "UK FCDO Sanctions List",
+      "UN Security Council Consolidated Sanctions",
+      "US Department of State Foreign Terrorist Organizations",
       "US OFAC Specially Designated Nationals (SDN) List",
       "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
+      "Ukraine SFMS Blacklist",
+      "United Arab Emirates Local Terrorist List"
      ],
      "sanctions": [
-      "\"(UE) 2022/1906 du 06/10/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Philosophe politique, politologue, analyste et stratège russe, idéologue de longue date des théories du \"\"monde russe\"\" (\"\"Russky Mir\"\") et de l'eurasisme. Il est membre du \"\"club d'Izborsk\"\", un groupe de réflexion conservateur russe spécialisé dans l'étude de la politique intérieure et étrangère de la Russie. Dugin a justifié d'un point de vue idéologique et théologique l'annexion de la Crimée et la guerre d'agression menée par la Russie contre l'Ukraine, la considérant comme un moyen de \"\"libérer\"\" l'Ukraine de l'influence occidentale. L'idéologie de Dugin est axée sur l'idée de construire un empire eurasien totalitaire et dominé par la Russie, qui inclut l'Ukraine pour des raisons historiques, religieuses et géographiques. Le postulat idéologique de Dugin est que l'Ukraine est un État artificiel qui menace la sécurité de la Russie et l'empire eurasien envisagé. L'invasion militaire de l'Ukraine était donc inévitable. Il a appelé le président Vladimir Poutine à envahir militairement l'est de l'Ukraine. Dugin a promu le concept de \"\"monde russe\"\", lié au nationalisme expansif et revanchard de l'ère Poutine, qui suppose l'idée d'une mère patrie historique protégeant les \"\"sujets\"\" du \"\"monde russe\"\". Il a contribué à relancer le concept de \"\"Novorossia\"\" ou \"\"Nouvelle Russie\"\" — une dénomination historique utilisée pendant l'ère de l'empire russe pour désigner une zone administrative qui fait actuellement partie de l'Ukraine. Dugin a appelé à la \"\"dénazification\"\" de l'Ukraine et a qualifié le gouvernement de ce pays de \"\"fasciste\"\". Il a activement soutenu le mouvement séparatiste pro-russe dans l'est de l'Ukraine et a instrumentalisé la théorie de sa vision du monde en mettant en place \"\"l'Union de la jeunesse eurasienne\"\", qui menait des activités visant à compromettre la souveraineté de l'Ukraine. Par conséquent, Aleksander Dugin est responsable d'actions et de politiques qui compromettent ou menacent l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine, ou la stabilité ou la sécurité en Ukraine, et soutient et met en œuvre de telles actions et politiques.\"",
-      "2022/1906 (OJ L259 I)",
-      "4/2023 - active - 2023-01-07 - 2033-01-07",
-      "4/2023 - excluded - 2023-01-07",
-      "726/2022 - excluded - 2022-10-19 - 2027-10-19"
+      "(UE) 2016/1063 du 30/06/2016 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - décision du comité des sanctions des Nations unies du 29/12/2021 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - (UE) 2026/1965 du 26/08/2026 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - (UE) 70/2010 du 25/01/2010 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - décision du comité des sanctions des Nations unies du 18/08/2026 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - (UE) 933/2012 du 11/10/2012 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - (UE) 2015/1390 du 13/08/2015 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - AQPA est une filiale régionale d'Al-Qaïda (QDe.004) et un groupe armé opérant principalement dans la péninsule arabique. Lieu : Yémen. Emplacement alternatif : Arabie Saoudite (2004 – 2006). Formé en janvier 2009 lorsque Al-Qaïda au Yémen s'est allié avec des agents saoudiens d'Al-Qaïda. Le chef d'AQPA est Sa'ad bin Atef al-Awlaki. Ansar al-Shari'a a été formé début 2011 par AQPA et a assumé la responsabilité de multiples attaques au Yémen contre des cibles gouvernementales et civiles. Listé sur : 19 janv. 2010 (amendé le 4 oct. 2012, 15 juin 2015, 24 juin 2016, 15 nov. 2021, 18 août 2026) Examen terminé le : 15 nov. 2021, 31 déc. 2025.",
+      "1267 (ISIL (Da'esh) and Al-Qaida)",
+      "2010-01-19",
+      "2010-01-26",
+      "2026/1965 (OJ L202601965) - 70/2010 (OJ L20) - 933/2012 (OJ L278) - 881/2002 (OJ L139)"
      ],
-     "url": "https://www.opensanctions.org/entities/Q438839/"
+     "url": "https://www.opensanctions.org/entities/NK-jcmkhF6K5ermMMotyGDboL/"
+    },
+    {
+     "os_id": "NK-igizhcetme47dU7yQ6a427",
+     "name": "Al-Qa'ida in the Indian Subcontinent",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "af",
+      "bd",
+      "in",
+      "mm",
+      "pk"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Australia Listed Terrorist Organisations",
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Listed Terrorist Entities",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Indian Ministry of Home Affairs Banned Organizations",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Moldovan Sanctions for Terrorism and Proliferation of WMD",
+      "Monaco National Fund Freezing List",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "US Department of State Foreign Terrorist Organizations",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)"
+     ],
+     "sanctions": [
+      "(UE) 2022/235 du 21/02/2022 (UE Etat islamique - Al Qaida - R (UE) 2016/1686)",
+      "1373 (2001)",
+      "2016-07-01",
+      "2022-02-21",
+      "2022/235 (OJ L40)"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-igizhcetme47dU7yQ6a427/"
+    },
+    {
+     "os_id": "NK-ncB6saL459UrpWpopB8bsR",
+     "name": "AL QA'IDA",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "af"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Argentina RePET Sanctions",
+      "Australia Listed Terrorist Organisations",
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Listed Terrorist Entities",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Hong Kong Targeted Financial Sanctions (Cap. 537)",
+      "Indonesian List of Suspected Terrorists and Terrorist Organizations",
+      "Israel Terrorists Organizations and Unauthorized Associations lists",
+      "Japan METI End User List",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Kyrgyz National List",
+      "Malaysia MOHA Sanctions List",
+      "Moldovan Sanctions for Terrorism and Proliferation of WMD",
+      "Monaco National Fund Freezing List",
+      "New Zealand Designated Terrorist Entities",
+      "Polish Sanctions Countering Money Laundering and Terror Financing",
+      "Qatar Unified Record of Persons and Entities on Sanction List",
+      "Saudi Arabia National Terrorism List (UNSCR 1373)",
+      "South Africa Targeted Financial Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "Türkiye Asset Freezing Sanctions List (MASAK)",
+      "UK FCDO Sanctions List",
+      "UN Security Council Consolidated Sanctions",
+      "US Department of State Foreign Terrorist Organizations",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine SFMS Blacklist",
+      "United Arab Emirates Local Terrorist List"
+     ],
+     "sanctions": [
+      "(CE) 881/2002 du 27/05/2002 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - (CE) 1102/2009 du 16/11/2009 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - (UE) 316/2012 du 12/04/2012 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - précédemment inscrite sous le nom Al Qa'ida/armée islamique",
+      "1102/2009 (OJ L303) - 316/2012 (OJ L103) - 881/2002 (OJ L139)",
+      "1267 (ISIL (Da'esh) and Al-Qaida)",
+      "1999-10-08",
+      "2001-10-06"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-ncB6saL459UrpWpopB8bsR/"
     }
    ]
   },
@@ -2302,6 +2452,66 @@
       "176/2018 - active - 2018-06-21"
      ],
      "url": "https://www.opensanctions.org/entities/Q4065431/"
+    }
+   ]
+  },
+  "konstantin malofeev": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "Q4278463",
+     "name": "Konstantin Valerevich Malofeev",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "1974-07-03",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Consolidated Travel Bans",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "UK FCDO Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "\"(UE) 826/2014 du 30/07/2014 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2016/1661 du 15/09/2016 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2017/1549 du 14/09/2017 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2020/398 du 13/03/2020 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2015/1514 du 14/09/2015 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Est étroitement lié aux séparatistes ukrainiens de l’est de l’Ukraine et de la Crimée. C’est un ancien employeur de M. BORODAI -  il a rencontré M. AKSYONOV, soi-disant \"\"Premier ministre\"\" de la soi-disant \"\"République de Crimée\"\", pendant le processus d’annexion de la Crimée - Le gouvernement ukrainien a ouvert une enquête pénale sur le soutien matériel et financier présumé apporté par ce dernier aux séparatistes. En outre, il a fait une série de déclarations publiques en faveur de l’annexion de la Crimée et de l’intégration de l’Ukraine dans la Russie et a notamment déclaré en juin 2014 - \"\"Vous ne pouvez pas intégrer toute l’Ukraine dans la Russie. L’est (de l’Ukraine) peut-être\"\". Par conséquent, M. MALOFEEV agit en faveur de la déstabilisation de l’est de l’Ukraine.\"",
+      "2017/1549 (OJ L237) - 826/2014 (OJ L226)",
+      "726/2022 - active - 2022-10-19 - 2027-10-19",
+      "82/2019 - expired - 2019-03-19 - 2022-03-19",
+      "Autonomous (Russia) - 2023-08-26"
+     ],
+     "url": "https://www.opensanctions.org/entities/Q4278463/"
+    },
+    {
+     "os_id": "Q39082679",
+     "name": "Kirill Konstantinovich Malofeyev",
+     "schema": "Person",
+     "score": 90.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "1995-10-04",
+     "datasets": [
+      "Canadian Consolidated Autonomous Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)"
+     ],
+     "sanctions": [
+      "RUSSIA-EO14024 - Executive Order 14024 (Russia) - 2022-04-20",
+      "Russia / Russie - 1, Part 1 - 2022-09-29"
+     ],
+     "url": "https://www.opensanctions.org/entities/Q39082679/"
     }
    ]
   },
@@ -2925,37 +3135,6 @@
     }
    ]
   },
-  "groupe panafricain": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-KkBJxZBNPzeC9jp7FS2LCd",
-     "name": "Groupe Panafricain pour le Commerce et l’Investissement",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "tg"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2024/3188 du 16/12/2024 (UE Russie - Activités déstabilisatrices - R (UE) 2024/2642) - Le Groupe Panafricain pour le Commerce et l’Investissement (GPCI) est un réseau de désinformation menant des opérations d’influence clandestines pro-russes, en particulier en République centrafricaine et au Burkina Faso. Le GPCI a été démantelé par Meta en mai 2023. Néanmoins, le GPCI est toujours actif et mène des campagnes de désinformation structurées et coordonnées, en recourant à un vaste réseau de chaînes d’information. Ces campagnes visent en particulier la France, y compris au moyen d’accusations de conspiration, de terrorisme, d’opérations de déstabilisation ou de préparation de coups d’État à l’encontre de l’Union ou de ses États membres. Le GPCI a été indirectement financé par le groupe Wagner. Par conséquent, le GPCI est responsable d’actions ou de politiques du gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, la stabilité ou la sécurité de l’Union ou d’un ou de plusieurs de ses États membres, et met en œuvre et soutient de telles actions ou politiques, en organisant ou en dirigeant l’utilisation de la manipulation coordonnée de l’information et de l’ingérence, ou en participant, directement ou indirectement, à une telle utilisation, en la soutenant ou en la facilitant de toute autre manière.",
-      "2024/3188 (OJ L16122024)",
-      "471/2025 - рішення та регламенти Ради Європейського Союзу щодо забезпечення національних інтересів та національної безпеки України - active - 2025-07-08 - 2035-07-08",
-      "Groupe Panafricain pour le Commerce et l’Investissement (GPCI) is a disinformation network carrying out pro-Russian covert influence operations, particularly in the Central African Republic and Burkina Faso. GPCI was dismantled by Meta in May 2023. Despite this, GPCI is still active and is running structured and coordinated disinformation campaigns with the use of a vast network of information chains. Those campaigns target France in particular, including through accusations of conspiracy, terrorism, destabilisation operations or preparing coups against the Union or its Member States. GPCI has been indirectly funded by the Wagner Group. Therefore, GPCI is responsible for, implementing and supporting actions or policies by the Government of the Russian Federation which undermine or threaten democracy, stability or security in the Union or in one or several of its Member States by planning, directing, engaging in, directly or indirectly, supporting or otherwise facilitating the use of coordinated information manipulation and interference. - 2024-12-16",
-      "\"Le Groupe Panafricain pour le Commerce et l’Investissement (GPCI) est un réseau de désinformation menant des opérations d’influence clandestines pro-russes, en particulier en République centrafricaine et au Burkina Faso. Le GPCI a été démantelé par Meta en mai 2023. Néanmoins, le GPCI est toujours actif et mène des campagnes de désinformation structurées et coordonnées, en recourant à un vaste réseau de chaînes d’information. Ces campagnes visent en particulier la France, y compris au moyen d’accusations de conspiration, de terrorisme, d’opérations de déstabilisation ou de préparation de coups d’État à l’encontre de l’Union ou de ses États membres. Le GPCI a été indirectement financé par le groupe Wagner.\r\nPar conséquent, le GPCI est responsable d’actions ou de politiques du gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, la stabilité ou la sécurité de l’Union ou d’un ou de plusieurs de ses États membres, et met en œuvre et soutient de telles actions ou politiques, en organisant ou en dirigeant l’utilisation de la manipulation coordonnée de l’information et de l’ingérence, ou en participant, directement ou indirectement, à une telle utilisation, en la soutenant ou en la facilitant de toute autre manière.\""
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-KkBJxZBNPzeC9jp7FS2LCd/"
-    }
-   ]
-  },
   "hezbollah": {
    "status": "confirmed",
    "matches": [
@@ -2998,6 +3177,31 @@
       "2014-03-07"
      ],
      "url": "https://www.opensanctions.org/entities/NK-npdZSrDYbpdVnmUndsGzzA/"
+    }
+   ]
+  },
+  "mohamed abdulsalam": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-jJEkaMJQQndx6WPhpDYcD8",
+     "name": "Mohammad Abdulsalam",
+     "schema": "Person",
+     "score": 90.0,
+     "countries": [
+      "om",
+      "ye"
+     ],
+     "birth_date": "1981-04-02",
+     "datasets": [
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)"
+     ],
+     "sanctions": [
+      "SDGT - Executive Order 13224 (Terrorism) - 2025-03-05"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-jJEkaMJQQndx6WPhpDYcD8/"
     }
    ]
   },
@@ -3355,36 +3559,6 @@
     }
    ]
   },
-  "lakhta park premium llc": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-KntAMfvwSkRmyKTZeR5aZB",
-     "name": "LAKHTA PARK PREMIUM, OOO",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Canadian Consolidated Autonomous Sanctions List",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "726/2022 - active - 2022-10-19 - 2032-10-19",
-      "RUSSIA-EO14024 - Executive Order 14024 (Russia) - 2022-03-03",
-      "Russia / Russie - 1, Part 2 - 2023-07-19",
-      "資産凍結等の措置の対象となるロシア連邦の団体及び個人（団体（特定銀行を除く）） （注）資産凍結等の措置は、下記に掲げる団体（１及び160に掲げる団体を除く。）により株式の総数又は出資の総額に占める割合の50％以上を直接に所有されている団体（本邦内に主たる事務所を有する団体を除く。）に対しても適用されます。 - 2023-02-28"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-KntAMfvwSkRmyKTZeR5aZB/"
-    }
-   ]
-  },
   "albert avdolyan": {
    "status": "confirmed",
    "matches": [
@@ -3705,6 +3879,55 @@
       "Autonomous (Ukraine) - 2022-02-25"
      ],
      "url": "https://www.opensanctions.org/entities/Q45666735/"
+    }
+   ]
+  },
+  "hamadoun kouffa": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "Q24951097",
+     "name": "Amadou Koufa",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "ml"
+     ],
+     "birth_date": "1905-05-11;1958",
+     "datasets": [
+      "Argentina RePET Sanctions",
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "EU Consolidated Travel Bans",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Hong Kong Targeted Financial Sanctions (Cap. 537)",
+      "Indonesian List of Suspected Terrorists and Terrorist Organizations",
+      "Israel Terrorists Organizations and Unauthorized Associations lists",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Moldovan Sanctions for Terrorism and Proliferation of WMD",
+      "Monaco National Fund Freezing List",
+      "Polish Sanctions Countering Money Laundering and Terror Financing",
+      "Qatar Unified Record of Persons and Entities on Sanction List",
+      "South Africa Targeted Financial Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "Türkiye Asset Freezing Sanctions List (MASAK)",
+      "UK FCDO Sanctions List",
+      "UN Security Council Consolidated Sanctions",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine SFMS Blacklist"
+     ],
+     "sanctions": [
+      "1267 (ISIL (Da'esh) and Al-Qaida)",
+      "2020-02-04",
+      "2020-02-11",
+      "2020/184 (OJ L38I)",
+      "Al-Qaida - 2020-02-04"
+     ],
+     "url": "https://www.opensanctions.org/entities/Q24951097/"
     }
    ]
   }
