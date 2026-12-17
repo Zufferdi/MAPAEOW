@@ -44,6 +44,10 @@ USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 NOMINATIM_DELAY = 1.1
 HTTP_TIMEOUT = 30
+# Rythme d'appel au site WordPress : l'hébergeur accepte moins de 2 requêtes/s.
+# On reste à 1 requête/s maximum, avec une marge de sécurité.
+WP_MIN_INTERVAL = 1.0      # secondes minimum entre deux requêtes vers le site
+WP_MAX_RETRIES = 4         # nouvelles tentatives sur 429 / 503 / erreur réseau
 MIN_PLACE_LEN = 3
 MAX_PLACE_LEN = 60
 
@@ -164,19 +168,53 @@ class Place:
 # ----------------------------------------------------------------------
 # WP REST API
 # ----------------------------------------------------------------------
+_wp_last_request = 0.0
+
+
+def wp_get(path: str, params: dict) -> requests.Response:
+    """GET vers l'API WordPress, limité à 1 requête/s.
+
+    Toutes les requêtes vers le site passent par ici. En cas de 429 (trop de
+    requêtes) ou 503 (service indisponible), on attend le délai Retry-After du
+    serveur (ou un délai croissant) puis on réessaie, sans jamais accélérer.
+    """
+    global _wp_last_request
+    delay = 5.0
+    for attempt in range(WP_MAX_RETRIES + 1):
+        wait = WP_MIN_INTERVAL - (time.monotonic() - _wp_last_request)
+        if wait > 0:
+            time.sleep(wait)
+        _wp_last_request = time.monotonic()
+        try:
+            r = requests.get(
+                f"{WP_API_BASE}/{path}",
+                params=params,
+                headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
+                timeout=HTTP_TIMEOUT,
+            )
+        except requests.RequestException as e:
+            if attempt == WP_MAX_RETRIES:
+                raise
+            print(f"  [wp] erreur réseau ({e}), nouvelle tentative dans {delay:.0f} s")
+            time.sleep(delay)
+            delay *= 2
+            continue
+        if r.status_code in (429, 503) and attempt < WP_MAX_RETRIES:
+            retry_after = r.headers.get("Retry-After", "")
+            pause = float(retry_after) if retry_after.isdigit() else delay
+            print(f"  [wp] {r.status_code} reçu, pause de {pause:.0f} s avant nouvelle tentative")
+            time.sleep(pause)
+            delay *= 2
+            continue
+        return r
+    return r
+
+
 def fetch_categories() -> dict[int, str]:
     cats = {}
     page = 1
     while True:
-        r = requests.get(
-            f"{WP_API_BASE}/categories",
-            params={"per_page": 20, "page": page, "_fields": "id,name"},
-            headers={
-                "User-Agent": USER_AGENT,
-                "Accept": "application/json",
-            },
-            timeout=HTTP_TIMEOUT,
-        )
+        r = wp_get("categories", {"per_page": 20, "page": page, "_fields": "id,name"})
         if r.status_code == 400:
             break
         r.raise_for_status()
@@ -205,18 +243,10 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
     page = 1
     print(f"[wp] récupération des articles depuis {WP_API_BASE}/posts")
     while True:
-        r = requests.get(
-            f"{WP_API_BASE}/posts",
-            params={
-                "per_page": 20, "page": page,
-                "_fields": "id,date,link,slug,title,categories,content,excerpt",
-            },
-            headers={
-                "User-Agent": USER_AGENT,
-                "Accept": "application/json",
-            },
-            timeout=HTTP_TIMEOUT,
-        )
+        r = wp_get("posts", {
+            "per_page": 20, "page": page,
+            "_fields": "id,date,link,slug,title,categories,content,excerpt",
+        })
         if r.status_code == 400:
             break
         r.raise_for_status()
@@ -234,7 +264,6 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
         if len(batch) < 20:
             break
         page += 1
-        time.sleep(0.3)
 
     CACHE_DIR.mkdir(exist_ok=True)
     ARTICLES_CACHE.write_text(json.dumps(posts, ensure_ascii=False), "utf-8")
