@@ -39,7 +39,8 @@ from passages import clean_report_text  # garde-fous : rapports en allemand, lis
 # ----------------------------------------------------------------------
 # Config
 # ----------------------------------------------------------------------
-WP_API_BASE = "https://alleyesonwagner.org/?rest_route=/wp/v2"
+# Adresse officielle de l'API, annoncée par le site (en-tête Link: <…/wp-json/>)
+WP_API_BASE = "https://alleyesonwagner.org/wp-json/wp/v2"
 USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 NOMINATIM_DELAY = 1.1
@@ -54,6 +55,7 @@ MAX_PLACE_LEN = 60
 CACHE_DIR = Path("cache")
 ARTICLES_CACHE = CACHE_DIR / "articles.json"
 GEOCODE_CACHE = CACHE_DIR / "geocode.json"
+CATEGORIES_CACHE = CACHE_DIR / "categories.json"
 REPORTS_CACHE = CACHE_DIR / "reports.json"  # texte extrait des PDFs Google Drive
 ALIASES_FILE = Path("place_aliases.json")
 OUTPUT_FILE = Path("data.json")
@@ -171,6 +173,19 @@ class Place:
 _wp_last_request = 0.0
 
 
+class WPUnavailable(Exception):
+    """Le site n'a pas renvoyé de JSON (filtre de sécurité, page d'accueil servie à la place…)."""
+
+
+def wp_json(r: requests.Response):
+    """Décode la réponse JSON de l'API, ou lève WPUnavailable si le site a renvoyé autre chose."""
+    ctype = r.headers.get("content-type", "")
+    if "json" not in ctype.lower():
+        raise WPUnavailable(f"réponse non-JSON (HTTP {r.status_code}, {ctype or 'type inconnu'}), "
+                            f"début : {r.text[:120]!r}")
+    return r.json()
+
+
 def wp_get(path: str, params: dict) -> requests.Response:
     """GET vers l'API WordPress, limité à 1 requête/s.
 
@@ -218,12 +233,7 @@ def fetch_categories() -> dict[int, str]:
         if r.status_code == 400:
             break
         r.raise_for_status()
-        try:
-            batch = r.json()
-        except Exception as e:
-            print(f"  [WARN] Reponse non-JSON (status={r.status_code}, content-type={r.headers.get('content-type','?')})")
-            print(f"  [WARN] Debut du contenu : {r.text[:500]!r}")
-            raise
+        batch = wp_json(r)
         if not batch:
             break
         for c in batch:
@@ -231,6 +241,22 @@ def fetch_categories() -> dict[int, str]:
         if len(batch) < 20:
             break
         page += 1
+    CACHE_DIR.mkdir(exist_ok=True)
+    CATEGORIES_CACHE.write_text(json.dumps(cats, ensure_ascii=False), "utf-8")
+    return cats
+
+
+def categories_fallback(raw_posts: list[dict]) -> dict[int, str]:
+    """Catégories sans appeler le site : cache, sinon reconstruites depuis data.json."""
+    if CATEGORIES_CACHE.exists():
+        return {int(k): v for k, v in json.loads(CATEGORIES_CACHE.read_text("utf-8")).items()}
+    cats: dict[int, str] = {}
+    if OUTPUT_FILE.exists():
+        by_slug = {a["id"]: a.get("category") for a in json.loads(OUTPUT_FILE.read_text("utf-8")).get("articles", [])}
+        for p in raw_posts:
+            ids = p.get("categories") or []
+            if ids and by_slug.get(p.get("slug")):
+                cats.setdefault(ids[0], by_slug[p["slug"]])
     return cats
 
 
@@ -250,13 +276,7 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
         if r.status_code == 400:
             break
         r.raise_for_status()
-        try:
-            batch = r.json()
-        except Exception as e:
-            print(f"  [WARN] Reponse non-JSON (status={r.status_code}, content-type={r.headers.get('content-type','?')})")
-            print(f"  [WARN] Headers reponse : {dict(r.headers)}")
-            print(f"  [WARN] Debut du contenu : {r.text[:500]!r}")
-            raise
+        batch = wp_json(r)
         if not batch:
             break
         posts.extend(batch)
@@ -870,8 +890,22 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
         use_prefix_filter: bool, use_type_filter: bool) -> None:
     CACHE_DIR.mkdir(exist_ok=True)
 
-    raw_posts = fetch_all_posts(cache_articles=not refresh_articles)
-    categories = fetch_categories()
+    # Le site peut refuser l'API depuis GitHub Actions (filtre de sécurité qui renvoie
+    # la page d'accueil) : on continue alors avec les articles et catégories en cache.
+    try:
+        raw_posts = fetch_all_posts(cache_articles=not refresh_articles)
+    except WPUnavailable as e:
+        if not ARTICLES_CACHE.exists():
+            raise
+        print(f"::warning title=WordPress inaccessible::Articles non rafraîchis ({e}). "
+              f"Le run continue avec les articles en cache.")
+        raw_posts = json.loads(ARTICLES_CACHE.read_text("utf-8"))
+    try:
+        categories = fetch_categories()
+    except WPUnavailable as e:
+        print(f"::warning title=WordPress inaccessible::Catégories non rafraîchies ({e}). "
+              f"Utilisation du cache.")
+        categories = categories_fallback(raw_posts)
     articles = [post_to_article(p, categories) for p in raw_posts]
 
     lang_counts: dict[str, int] = {}
