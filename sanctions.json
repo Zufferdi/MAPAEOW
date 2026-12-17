@@ -6,14 +6,14 @@
   "threshold": 90.0,
   "targets_count": 63927,
   "entities_count": 303,
-  "confirmed": 0,
-  "candidate": 111,
+  "confirmed": 91,
+  "candidate": 11,
   "unknown_confirmed_ids": 0,
   "_doc": "status=confirmed : validé dans sanctions_curation.json (affiché). status=candidate : correspondance de nom NON vérifiée (jamais affichée)."
  },
  "entities": {
   "wagner group": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q36597284",
@@ -54,7 +54,7 @@
    ]
   },
   "evgeny prigozhin": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q20850503",
@@ -95,7 +95,7 @@
    ]
   },
   "ministere de la defense russe": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-jCBHogZtpVVPHwmQRVADPp",
@@ -131,95 +131,11 @@
       "Armed Forces of the Russian Federation are the military forces of the Russian Federation. On 24 February 2022, they launched the war of aggression against Ukraine. Soldiers of the Armed Forces of the Russian Federation committed war crimes and violations of human rights against citizens of Ukraine, including the indiscriminate use of explosive weapons in populated areas and attacks on civilians attempting to flee. Summary executions, unlawful confinement, torture, ill-treatment, rape and other sexual violence took place in areas occupied by the Armed Forces of the Russian Federation. Therefore, the Armed Forces of the Russian Federation are responsible for supporting materially actions which undermined or threatened the territorial integrity, sovereignty and independence of Ukraine. - 2022-12-16"
      ],
      "url": "https://www.opensanctions.org/entities/NK-jCBHogZtpVVPHwmQRVADPp/"
-    },
-    {
-     "os_id": "NK-VkpdU6qsegzvbmymCe92aw",
-     "name": "Ministry of National Defence",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "kp"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Argentina RePET Sanctions",
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Hong Kong Targeted Financial Sanctions (Cap. 537)",
-      "Israel Prevention of Distribution and Financing of WMDs designations",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Moldovan Sanctions for Terrorism and Proliferation of WMD",
-      "Monaco National Fund Freezing List",
-      "Qatar Unified Record of Persons and Entities on Sanction List",
-      "South Africa Targeted Financial Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "Türkiye Asset Freezing Sanctions List (MASAK)",
-      "UK FCDO Sanctions List",
-      "UN Security Council Consolidated Sanctions",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine SFMS Blacklist"
-     ],
-     "sanctions": [
-      "(UE) 2024/2070 du 29/07/2024 (UE Corée du Nord - Règlement (UE) 2017/1509) - (UE) 2017/1859 du 16/10/2017 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - décision du comité des sanctions des Nations unies du 07/03/2024 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - décision du comité des sanctions des Nations unies du 22/12/2017 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - (UE) 2018/12 du 08/01/2018 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - Le Ministère de la défense nationale gère les besoins logistiques et administratifs généraux de l'Armée populaire coréenne.",
-      "1718 (DPRK)",
-      "2017-12-22",
-      "2018-01-09",
-      "2018-07-12"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-VkpdU6qsegzvbmymCe92aw/"
-    },
-    {
-     "os_id": "NK-WQf9qpsNMirvpbyVUCvs7D",
-     "name": "Syrian Ministry of Defence",
-     "schema": "Company",
-     "score": 100.0,
-     "countries": [
-      "sy"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Financial Sanctions Files (FSF)",
-      "UK FCDO Sanctions List"
-     ],
-     "sanctions": [
-      "544/2012 (OJ L165)",
-      "SYR - 2020/716 (OJ L168)",
-      "Syria / Syrie - Part 1 - 2011-05-24"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-WQf9qpsNMirvpbyVUCvs7D/"
-    },
-    {
-     "os_id": "NK-Ymjdg2mDzGMXkx6MVVsPys",
-     "name": "Ministry of Defense of Burma",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "mm"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Canadian Consolidated Autonomous Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "BURMA-EO14014 - Executive Order 14014 - 2023-06-21",
-      "Entity List (EL) - Bureau of Industry and Security - For All Items Subject to the EAR (See §744.11 of the EAR). - 2021-03-08",
-      "Myanmar (Burma) / Myanmar (Birmanie) - Part 1 - 2025-03-06"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-Ymjdg2mDzGMXkx6MVVsPys/"
     }
    ]
   },
   "vladimir putin": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q7747",
@@ -301,7 +217,7 @@
    ]
   },
   "gru": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-NwUUM8xBNfFGFV7wEPWXRA",
@@ -341,7 +257,7 @@
    ]
   },
   "africa politology": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-LP3otBFWmLeTBqoAtUYC2u",
@@ -366,7 +282,7 @@
    ]
   },
   "svr": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-djB6yYr6UQPtgLAZwguYYw",
@@ -397,28 +313,11 @@
       "RUSSIA-EO14024 - Executive Order 13662 (Ukraine) - Executive Order 14024 (Russia) - 2023-05-19"
      ],
      "url": "https://www.opensanctions.org/entities/NK-djB6yYr6UQPtgLAZwguYYw/"
-    },
-    {
-     "os_id": "NK-oPMJFMsiZJptuYTonD6JrP",
-     "name": "FSB (Federal Security Service of Russia)",
-     "schema": "LegalEntity",
-     "score": 90.1,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Japan METI Russian List"
-     ],
-     "sanctions": [
-      "国際平和のための国際的な努力に我が国として寄与するために講ずる輸出等に係る禁止措置 の対象となるロシア連邦の団体（令和四年外務省告示第八十二号）"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-oPMJFMsiZJptuYTonD6JrP/"
     }
    ]
   },
   "fsb": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-SV95ipkZgCiqjoerehGX8a",
@@ -451,7 +350,7 @@
    ]
   },
   "dimitri sytyi": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q120851950",
@@ -489,7 +388,7 @@
    ]
   },
   "yunus bek yevkurov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q319464",
@@ -530,7 +429,7 @@
    ]
   },
   "andrey averyanov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q100742758",
@@ -561,36 +460,11 @@
       "Andrey Averyanov is a deputy director of the Main Directorate of the General Staff of the Armed Forces of the Russian Federation (GRU). After the death of Yevgeny Prigozhin and the restructuring of the Wagner Group, the command of Russian military operations in Africa was restructured and placed under the Africa Corps under the umbrella of the Russian Ministry of Defence, and Averyanov was placed in charge of the operations. In many African countries, Russian forces provide security to military juntas that have overthrown legitimate democratic governments, gravely worsening the stability, security and democracy of the countries. In addition, Russian forces in Africa exploit the natural resources there to finance their operations. In the beginning of 2024, Russian forces took control of the Intahaka gold mine in Mali. Therefore, Andrey Averyanov is implementing actions or policies by the Government of the Russian Federation which undermine or threaten democracy, the rule of law, stability or security in third countries by undermining the democratic political process in the African countries where Russian forces operate and by exploiting an armed conflict, instability or insecurity, including through the illicit exploitation or trade of natural resources and wildlife in a third country. - 2024-12-16"
      ],
      "url": "https://www.opensanctions.org/entities/Q100742758/"
-    },
-    {
-     "os_id": "NK-TNYvDpTbVGcWriCrncQkUC",
-     "name": "Andrey Anatolevich AVERYANOV",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1951-09-24",
-     "datasets": [
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "Switzerland SECO Sanctions/Embargoes"
-     ],
-     "sanctions": [
-      "(UE) 2026/2281 du 12/10/2026 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Andrey Averyanov est le directeur général de Zakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Dinafors. Cette entité fait partie de l'industrie russe de l'armement, qui est un secteur d'importance stratégique pour la Fédération de Russie. Zakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Dinafors a été recensée par le gouvernement de la Fédération de Russie comme faisant partie du complexe militaro-industriel russe. De plus, en tant qu'employeur recensé comme étant actif dans le complexe militaro-industriel russe, Zakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Dinafors est en droit de percevoir des subventions fédérales pour les frais de logement de ses employés. Par conséquent, Andrey Averyanov apporte un soutien matériel au complexe militaire et industriel de la Russie.",
-      "\"Andrey Averyanov est le directeur général de Zakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Dinafors. Cette entité fait partie de l'industrie russe de l'armement, qui est un secteur d'importance stratégique pour la Fédération de Russie.\r\nZakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Dinafors a été recensée par le gouvernement de la Fédération de Russie comme faisant partie du complexe militaro-industriel russe. De plus, en tant qu'employeur recensé comme étant actif dans le complexe militaro-industriel russe, Zakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Dinafors est en droit de percevoir des subventions fédérales pour les frais de logement de ses employés.\r\nPar conséquent, Andrey Averyanov apporte un soutien matériel au complexe militaire et industriel de la Russie.\"",
-      "Andrey Averyanov is the General Director of Zakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Dinafors. That entity is part of the Russian arms industry, which is a sector of strategic importance to the Russian Federation. Zakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Dinafors has been identified by the Government of the Russian Federation as being part of the Russian military-industrial complex. Moreover, as an employer identified as being active in the Russian military-industrial complex, Zakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Dinafors is entitled to receive federal subsidies for the housing costs of its employees. Therefore, Andrey Averyanov is materially supporting Russia’s military and industrial complex. - 2026-10-12",
-      "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41 - Andrey Averyanov is the General Director of Zakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Dinafors. That entity is part of the Russian arms industry, which is a sector of strategic importance to the Russian Federation. Zakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Dinafors has been identified by the Government of the Russian Federation as being part of the Russian military-industrial complex. Moreover, as an employer identified as being active in the Russian military-industrial complex, Zakrytoe aktsionernoe obschestvo Nauchno-proizvodstvennoe obedinenie Dinafors is entitled to receive federal subsidies for the housing costs of its employees. Therefore, Andrey Averyanov is materially supporting Russia’s military and industrial complex. - 2026-12-08",
-      "UKR - 2026/2281 (OJ L202602281) - 2026-10-12"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-TNYvDpTbVGcWriCrncQkUC/"
     }
    ]
   },
   "lobaye invest": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-dorqgUMr4UGrdBxqQym9Uy",
@@ -626,7 +500,7 @@
    ]
   },
   "africa initiative": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-YS22PYvvRfnDqyrEGfQoJs",
@@ -658,7 +532,7 @@
    ]
   },
   "rossotrudnichestvo": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-aTjZ4DY4TEAXKefa3euuCR",
@@ -692,7 +566,7 @@
    ]
   },
   "afric": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-HJsoPsn5eEKJnEWKtwKyvA",
@@ -715,7 +589,7 @@
    ]
   },
   "maxim shugaley": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q106574308",
@@ -748,7 +622,7 @@
    ]
   },
   "viktor lukovenko": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-PoWfnRWKSHBsmczF2ZYcxy",
@@ -781,7 +655,7 @@
    ]
   },
   "diamville": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-i6EsHE2J4LQFLRH9As8h9R",
@@ -817,7 +691,7 @@
    ]
   },
   "nathalie yamb": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q79076564",
@@ -848,7 +722,7 @@
    ]
   },
   "midas resources": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-cfkU2bTQAFc4aXLNS63gR4",
@@ -909,7 +783,7 @@
    ]
   },
   "rybar": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-YBCD6mMkmQtU2XSzNSJdUE",
@@ -931,7 +805,7 @@
    ]
   },
   "fondation pour la protection des valeurs nationales": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-A4hVTUZUHPfNBJRnrNykFD",
@@ -965,7 +839,7 @@
    ]
   },
   "rostec": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-kNULoiM7XfTYeWLtTZ4UHg",
@@ -1006,7 +880,7 @@
    ]
   },
   "m-finance": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-Di6Ds2Ne6Ve3Ua7XyccKEH",
@@ -1034,7 +908,7 @@
    ]
   },
   "pavel prigozhin": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q117874883",
@@ -1075,7 +949,7 @@
    ]
   },
   "evro polis": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-NsGS9qdjwtNXVGp86jcbya",
@@ -1110,66 +984,8 @@
     }
    ]
   },
-  "kgb": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-maSGBtr7UCuvn37EYCtCA8",
-     "name": "State Security Committee of the Republic of Belarus",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "by"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "Japan METI Russian List",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "2022-06-04",
-      "BELARUS - Executive Order 13405 (Belarus) - 2021-06-21",
-      "Belarus / Bélarus - 1, Part 3 - 2025-01-24",
-      "Entity List (EL) - Bureau of Industry and Security - All items subject to the EAR.  (See §§ 734.9(g),3 746.8(a)(3), and 744.21(b) of the EAR) - 2022-04-07",
-      "Ordinance of 16 March 2022 on measures against Belarus (SR 946.231.116.9), annex 5, 13, 14 and 15 - 2022-06-10"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-maSGBtr7UCuvn37EYCtCA8/"
-    },
-    {
-     "os_id": "NK-eJK4qfhdPtXN5mx4Pemas8",
-     "name": "KGB Alpha",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "by"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "EU Council Official Journal Sanctioned Entities",
-      "Japan METI Russian List",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "2022-06-04",
-      "BELARUS - Executive Order 13405 (Belarus) - 2020-12-23",
-      "Entity List (EL) - Bureau of Industry and Security - For All Items Subject to the EAR (See §734.9(g), 3 §746.8(a)(3), and §744.21(b) of the EAR). - 2022-04-07",
-      "Ordinance of 16 March 2022 on measures against Belarus (SR 946.231.116.9), annex 5, 13, 14 and 15 - 2022-06-10",
-      "国際平和のための国際的な努力に我が国として寄与するために講ずる輸出等に係る禁止措置 の対象となるベラルーシ共和国の団体（令和四年外務省告示第百四号）"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-eJK4qfhdPtXN5mx4Pemas8/"
-    }
-   ]
-  },
   "abbas djuma": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-GHw6bfHe5qj6wyT9PvjWpP",
@@ -1194,7 +1010,7 @@
    ]
   },
   "taliban": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-oDK6CMPo9wpTDUHvWPw7VJ",
@@ -1224,7 +1040,7 @@
    ]
   },
   "vitali perfilev": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q120852959",
@@ -1261,7 +1077,7 @@
    ]
   },
   "evgeny primakov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q21154033",
@@ -1296,7 +1112,7 @@
    ]
   },
   "redut": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-9iEp7sqxGYKEzvhd2qyeWC",
@@ -1337,7 +1153,7 @@
    ]
   },
   "meroe gold": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-aNhcoGCcsGn66cshpjkao3",
@@ -1373,7 +1189,7 @@
    ]
   },
   "harouna douamba": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-R7FCHb48NX4uiMyiQuq9X2",
@@ -1405,7 +1221,7 @@
    ]
   },
   "sergey lavrov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q58217",
@@ -1445,7 +1261,7 @@
    ]
   },
   "houthis": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-esY7fRZz5VPXwaZ5p7j7XM",
@@ -1580,7 +1396,7 @@
    ]
   },
   "valery chekalov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q121832833",
@@ -1605,7 +1421,7 @@
    ]
   },
   "ivan maslov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q120853457",
@@ -1641,7 +1457,7 @@
    ]
   },
   "jnim": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-mBBzoFiCVSvVraN7iG6JnK",
@@ -1693,7 +1509,7 @@
    ]
   },
   "artem kureev": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-jZR8cJUT7wvFHNZtuY7uCG",
@@ -1726,7 +1542,7 @@
    ]
   },
   "sergey naryshkin": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q983654",
@@ -1791,7 +1607,7 @@
    ]
   },
   "internet research agency": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-Vq4Xq9swNYFFJrbg23R7g2",
@@ -1829,7 +1645,7 @@
    ]
   },
   "bashar al-assad": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q44329",
@@ -1869,7 +1685,7 @@
    ]
   },
   "alexander lukashenko": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q2866",
@@ -1912,7 +1728,7 @@
    ]
   },
   "mikhail potepkin": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q120852793",
@@ -1949,7 +1765,7 @@
    ]
   },
   "concord management consulting llc": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-TX6GGbek9aSsyvqZwnVAWe",
@@ -1978,34 +1794,8 @@
    ]
   },
   "alexander ivanov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
-    {
-     "os_id": "NK-MK2mLYtNahuW56YdHLfKZo",
-     "name": "Aleksandr Gennadevich IVANOV",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1968-09-05",
-     "datasets": [
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2026/2281 du 12/10/2026 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Aleksandr Ivanov est le directeur général d'Aktsionernoe obschestvo Atri. Cette entité fait partie de l'industrie russe de l'armement, qui est un secteur d'importance stratégique pour la Fédération de Russie. Aktsionernoe obschestvo Atri a été recensée par le gouvernement de la Fédération de Russie comme faisant partie du complexe militaro-industriel russe. De plus, en tant qu'employeur recensé comme étant actif dans le complexe militaro-industriel russe, Aktsionernoe obschestvo Atri est en droit de percevoir des subventions fédérales pour les frais de logement de ses employés. Par conséquent, Aleksandr Ivanov apporte un soutien matériel au complexe militaire et industriel de la Russie.",
-      "1058/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод - active - 2026-10-24 - 2036-10-24",
-      "\"Aleksandr Ivanov est le directeur général d'Aktsionernoe obschestvo Atri. Cette entité fait partie de l'industrie russe de l'armement, qui est un secteur d'importance stratégique pour la Fédération de Russie.\r\nAktsionernoe obschestvo Atri a été recensée par le gouvernement de la Fédération de Russie comme faisant partie du complexe militaro-industriel russe. De plus, en tant qu'employeur recensé comme étant actif dans le complexe militaro-industriel russe, Aktsionernoe obschestvo Atri est en droit de percevoir des subventions fédérales pour les frais de logement de ses employés.\r\nPar conséquent, Aleksandr Ivanov apporte un soutien matériel au complexe militaire et industriel de la Russie.\"",
-      "Aleksandr Ivanov is the General Director of Aktsionernoe obschestvo Atri. That entity is part of the Russian arms industry, which is a sector of strategic importance to the Russian Federation. Aktsionernoe obschestvo Atri has been identified by the Government of the Russian Federation as being part of the Russian military-industrial complex. Moreover, as an employer identified as being active in the Russian military-industrial complex, Aktsionernoe obschestvo Atri is entitled to receive federal subsidies for the housing costs of its employees. Therefore, Aleksandr Ivanov is materially supporting Russia’s military and industrial complex. - 2026-10-12",
-      "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41 - Aleksandr Ivanov is the General Director of Aktsionernoe obschestvo Atri. That entity is part of the Russian arms industry, which is a sector of strategic importance to the Russian Federation. Aktsionernoe obschestvo Atri has been identified by the Government of the Russian Federation as being part of the Russian military-industrial complex. Moreover, as an employer identified as being active in the Russian military-industrial complex, Aktsionernoe obschestvo Atri is entitled to receive federal subsidies for the housing costs of its employees. Therefore, Aleksandr Ivanov is materially supporting Russia’s military and industrial complex. - 2026-12-08"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-MK2mLYtNahuW56YdHLfKZo/"
-    },
     {
      "os_id": "NK-nrEJ4HSXcCdvuur2wkKEef",
      "name": "Aleksandr Alexandrovich IVANOV",
@@ -2037,69 +1827,6 @@
       "Alexander Ivanov is the spokesperson for the Wagner Group in the Central African Republic (CAR). He is also the head of the Russian “Officers Union for International Security”, also called the Officers Community for International Security (COSI), a Wagner front company which sends Russian military instructors to CAR. Those instructors are Wagner Group mercenaries. The Wagner Group is listed for serious human rights abuses, including torture and extrajudicial, summary or arbitrary executions and killings, in several countries, including CAR. In his position as official representative of Russian military instructors, Alexander Ivanov is involved in the serious human rights abuses committed by the Wagner Group in CAR. - 2023-02-25"
      ],
      "url": "https://www.opensanctions.org/entities/NK-nrEJ4HSXcCdvuur2wkKEef/"
-    },
-    {
-     "os_id": "NK-jvrExaPKMuauns6XPiRuLn",
-     "name": "Alexander Vladimirovich IVANOV",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1959-01-04",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "EU Consolidated Travel Bans",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2024/753 du 23/02/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Alexander Ivanov est directeur de JSC VMP Avitek (autrement connue sous le nom de Vyatka Machine-Building Enterprise Avitek). JSC VMP Avitek est une entreprise d’État militaro-industrielle russe qui met au point et produit des missiles guidés sol-air et antiaériens déployés par les forces armées russes. En outre, JSC VMP Avitek met au point et produit des sièges éjectables pour des avions de combat déployés par les forces armées russes. En particulier, JSC VMP Avitek fait partie du groupe Almaz-Antey, un fabricant public russe d’armes qui met au point des systèmes de défense aérienne et de missiles de croisière pour l’armée russe. Par conséquent, en sa capacité de directeur de JSC VMP Avitek, Alexander Ivanov apporte un soutien matériel au gouvernement de la Fédération de Russie, qui est responsable de l’annexion de la Crimée et de la déstabilisation de l’Ukraine, et tire avantage de ce gouvernement. Par ailleurs, Alexander Ivanov est associé au groupe Almaz-Antey, qui apporte un soutien matériel à des actions qui compromettent et menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
-      "163/2023 - active - 2023-03-18 - 2033-03-18",
-      "2024/753 (OJ L23022024)",
-      "Alexander Ivanov est directeur de JSC VMP Avitek (autrement connue sous le nom de Vyatka Machine-Building Enterprise Avitek). JSC VMP Avitek est une entreprise d’État militaro-industrielle russe qui met au point et produit des missiles guidés sol-air et antiaériens déployés par les forces armées russes. En outre, JSC VMP Avitek met au point et produit des sièges éjectables pour des avions de combat déployés par les forces armées russes. En particulier, JSC VMP Avitek fait partie du groupe Almaz-Antey, un fabricant public russe d’armes qui met au point des systèmes de défense aérienne et de missiles de croisière pour l’armée russe. Par conséquent, en sa capacité de directeur de JSC VMP Avitek, Alexander Ivanov apporte un soutien matériel au gouvernement de la Fédération de Russie, qui est responsable de l’annexion de la Crimée et de la déstabilisation de l’Ukraine, et tire avantage de ce gouvernement. Par ailleurs, Alexander Ivanov est associé au groupe Almaz-Antey, qui apporte un soutien matériel à des actions qui compromettent et menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
-      "Alexander Ivanov is the Director of JSC VMP Avitek (a.k.a. Vyatka Machine-Building Enterprise Avitek). JSC VMP Avitek is a Russian military-industrial state enterprise that develops and produces surface-to-air anti-aircraft guided missiles deployed by the Russian Armed Forces. Additionally, JSC VMP Avitek develops and produces ejection seats for fighter jets deployed by the Russian Armed Forces. Notably, JSC VMP Avitek is part of the Almaz-Antey concern, a Russian state-owned arms manufacturer that develops anti-aircraft defence and cruise missile systems for the Russian military. Therefore, in his capacity as the Director of JSC VMP Avitek, Alexander Ivanov is supporting materially and benefitting from the Government of the Russian Federation, which is responsible for the annexation of Crimea and the destabilisation of Ukraine. Furthermore, Alexander Ivanov is associated with the Almaz-Antey concern, which is supporting materially actions which undermine and threaten the territorial integrity, sovereignty and independence of Ukraine. - 2024-02-23"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-jvrExaPKMuauns6XPiRuLn/"
-    },
-    {
-     "os_id": "NK-ky5VeqTXTf3yangZgwrQ9z",
-     "name": "Ivanov Aleksandr",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1972-09-16",
-     "datasets": [
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "364/2023 - active - 2023-07-01 - 2033-07-01"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-ky5VeqTXTf3yangZgwrQ9z/"
-    },
-    {
-     "os_id": "Q4195941",
-     "name": "Ivanov Aleksandr",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1961-03-03",
-     "datasets": [
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "4/2023 - active - 2023-01-07 - 2033-01-07"
-     ],
-     "url": "https://www.opensanctions.org/entities/Q4195941/"
     }
    ]
   },
@@ -2126,7 +1853,7 @@
    ]
   },
   "evgeny kopot": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q120854012",
@@ -2150,7 +1877,7 @@
    ]
   },
   "alexander dugin": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q438839",
@@ -2190,7 +1917,7 @@
    ]
   },
   "timur shagivaleev": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q133303535",
@@ -2225,7 +1952,7 @@
    ]
   },
   "vtb": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-mvzx7uNDj9jZf8EAxaHH2h",
@@ -2275,7 +2002,7 @@
    ]
   },
   "mehrabi": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-PkWxMZmyJUtAbq42UU4qmt",
@@ -2314,7 +2041,7 @@
    ]
   },
   "ghassem damavandian": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-UnNsPQciKZvVa5p9iC4ogP",
@@ -2354,7 +2081,7 @@
    ]
   },
   "qods aviation industries": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-e2UgHpngivKEyZU4epKYCR",
@@ -2403,7 +2130,7 @@
    ]
   },
   "oje parvaz mado nafar company": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-mhQiuCZKVuCaGFSoNF5Lh4",
@@ -2442,46 +2169,8 @@
     }
    ]
   },
-  "alabuga polytech": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-jMRTqiJnfZAkef3gWzuWG8",
-     "name": "Poly Technologies Incorporated",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "cn",
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2025/933 du 20/05/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Poly Technologies INC est une entité chinoise qui fournit des composants pour hélicoptères militaires à des entreprises russes qui font partie du complexe militaire et industriel de la Russie. Par conséquent, Poly Technologies INC apporte un soutien au complexe militaire et industriel de la Russie, y compris par son implication dans le développement, la production ou la fourniture d'équipements et de technologies militaires.",
-      "2025/933 (OJ L202500933)",
-      "813/2023 - active - 2023-12-07 - 2028-12-07",
-      "Entity List (EL) - Bureau of Industry and Security - For All Items Subject to the EAR (See §744.11 of the EAR). - 2014-06-26",
-      "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41 - Poly Technologies INC is a Chinese entity, which has been providing components for military helicopters to Russian companies that are part of Russia’s military and industrial complex. Therefore, Poly Technologies INC is supporting Russia’s military and industrial complex, including by being involved in the development, production or supply of military technology and equipment. - 2025-06-03"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-jMRTqiJnfZAkef3gWzuWG8/"
-    }
-   ]
-  },
   "polina alexandrovna azarnykh": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-Jux2ngKFQWriCUcnCcsifM",
@@ -2502,46 +2191,8 @@
     }
    ]
   },
-  "mohamed abdou moussa": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "Q125976",
-     "name": "Musa Abu Marzouk",
-     "schema": "Person",
-     "score": 93.3,
-     "countries": [
-      "eg",
-      "ps",
-      "us"
-     ],
-     "birth_date": "1951-01-09;1951-02-09",
-     "datasets": [
-      "Argentina RePET Sanctions",
-      "Australian Sanctions Consolidated List",
-      "EU Council Official Journal Sanctioned Entities",
-      "French National Asset Freezing System",
-      "Moldovan Sanctions for Terrorism and Proliferation of WMD",
-      "Monaco National Fund Freezing List",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "(UE) 2026/1174 du 28/05/2026 (UE Hamas - Jihad islamique palestinien - R (UE) 2024/386) - Moussa Abu Marzouk est membre du bureau politique du Hamas. En tant que membre de cet organe décisionnel, il est responsable d’actions violentes du Hamas",
-      "1373 (2001)",
-      "Lista persoanelor fizice sau juridice, a grupurilor, a entităților și a organismelor menționate la articolele 1 și 2 din Decizia (PESC) 2024/385 (Hamas și Jihadul Islamic Palestinian)",
-      "Moussa Abu Marzouk est membre du bureau politique du Hamas. En tant que membre de cet organe décisionnel, il est responsable d’actions violentes du Hamas.",
-      "Moussa Abu Marzouk is a member of the Politburo. As a member of that decision-making body, he is responsible for violent actions by Hamas. - 2026-05-28"
-     ],
-     "url": "https://www.opensanctions.org/entities/Q125976/"
-    }
-   ]
-  },
   "mikhail lyapin": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-etfuqf2ZVsi7Dn6ogBibhb",
@@ -2564,7 +2215,7 @@
    ]
   },
   "enangue holding": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-gvMu8CawyUMuYmJYiQPJdE",
@@ -2730,7 +2381,7 @@
    ]
   },
   "poly technologies inc": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-jMRTqiJnfZAkef3gWzuWG8",
@@ -2768,7 +2419,7 @@
    ]
   },
   "norinco": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-kJY4MbQsFGg3UZFtrgeLvj",
@@ -2794,51 +2445,8 @@
     }
    ]
   },
-  "cetc international": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-2RKoyCtSc4TtadhDWFh93c",
-     "name": "ETCO INTERNATIONAL COMPANY, LIMITED",
-     "schema": "Organization",
-     "score": 94.4,
-     "countries": [
-      "jp"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "CUBA - Unknown - 1986-12-10"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-2RKoyCtSc4TtadhDWFh93c/"
-    },
-    {
-     "os_id": "NK-MfkwKvHZMMdQXrDmiwMUY3",
-     "name": "cetto international limited",
-     "schema": "Organization",
-     "score": 91.9,
-     "countries": [
-      "cn",
-      "hk"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "SDGT - Executive Order 13224 (Terrorism) - 2025-07-09"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-MfkwKvHZMMdQXrDmiwMUY3/"
-    }
-   ]
-  },
   "boris titov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q4458247",
@@ -2866,105 +2474,8 @@
     }
    ]
   },
-  "armée populaire de libération": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-nc3dCs7UE83rmzT3cVxkSd",
-     "name": "Shining Path",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [],
-     "birth_date": "",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "Canadian Listed Terrorist Entities",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Indian Ministry of Home Affairs Banned Organizations",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Moldovan Sanctions for Terrorism and Proliferation of WMD",
-      "Monaco National Fund Freezing List",
-      "New Zealand Designated Terrorist Entities",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "US Department of State Foreign Terrorist Organizations",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "(UE) 2026/456 du 26/02/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2023/1505 du 20/07/2023 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2025/206 du 30/01/2025 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - 2003/902/CE du 22/12/2003 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2026/1878 du 30/07/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2023/420 du 24/02/2023 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2021/1188 du 19/07/2021 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2022/1230 du 18/07/2022 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2025/1578 du 29/07/2025 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001)",
-      "1373 (2001)",
-      "1997-10-08",
-      "2002-05-03",
-      "2011-09-12 - 2026-06-15"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-nc3dCs7UE83rmzT3cVxkSd/"
-    },
-    {
-     "os_id": "in-mha-b49b90eb4659f6661cc0e5d5357c48bd525a7644",
-     "name": "Peoples’ Liberation Army",
-     "schema": "Organization",
-     "score": 97.8,
-     "countries": [],
-     "birth_date": "",
-     "datasets": [
-      "Indian Ministry of Home Affairs Banned Organizations"
-     ],
-     "sanctions": [
-      "UNLAWFUL ASSOCIATIONS UNDER SECTION 3 OF UNLAWFUL ACTIVITIES (PREVENTION) ACT, 1967"
-     ],
-     "url": "https://www.opensanctions.org/entities/in-mha-b49b90eb4659f6661cc0e5d5357c48bd525a7644/"
-    }
-   ]
-  },
-  "sts logistics llc": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-bLf5gdRPqvRrYsmG46UjBR",
-     "name": "OOO SANTEK 2",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "UK FCDO Sanctions List"
-     ],
-     "sanctions": [
-      "\"The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State considers that there are reasonable grounds to suspect is OOO SANTEK 2 is an “\ninvolved person\"\" under the Russia (Sanctions) (EU Exit) Regulations 2019 because it is or has been involved in obtaining a benefit from or supporting the Government of Russia by carrying on business in a sector of strategic significance to the Government of Russia, namely the Russian defence sector. - The Secretary of State considers that there are reasonable grounds to suspect is OOO SANTEK 2 is an ' involved person\"\" under the Russia (Sanctions) (EU Exit) Regulations 2019 because it is or has been involved in obtaining a benefit from or supporting the Government of Russia by carrying on business in a sector of strategic significance to the Government of Russia, namely the Russian defence sector. - 2026-10-08\""
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-bLf5gdRPqvRrYsmG46UjBR/"
-    },
-    {
-     "os_id": "NK-nMBEFryzyvT33KRTiABtog",
-     "name": "LIMITED LIABILITY COMPANY TBS LOGISTIKA",
-     "schema": "Organization",
-     "score": 92.3,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "819/2025 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод - active - 2025-11-06 - 2035-11-06",
-      "RUSSIA-EO14024 - Executive Order 14024 (Russia) - 2024-06-12"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-nMBEFryzyvT33KRTiABtog/"
-    }
-   ]
-  },
   "vlate logistik": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-X2yH96a5XJisS5tHzECypS",
@@ -2998,7 +2509,7 @@
    ]
   },
   "alexey oleksin": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q64438502",
@@ -3036,7 +2547,7 @@
    ]
   },
   "nikolay vorobey": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q76009895",
@@ -3075,7 +2586,7 @@
    ]
   },
   "alexander zaytsev": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q105406312",
@@ -3110,28 +2621,11 @@
       "\"Aliaksandr Zaïtsaù est l’ancien assistant de Viktar Loukachenka, fils et ancien conseiller en matière de sécurité nationale d’Aliaksandr Loukachenka. Grâce à son accès à la famille Loukachenka, Zaïtsaù obtient des contrats lucratifs pour ses entreprises. Il a des liens étroits avec Sohra Group, qui s’est vu octroyer une licence d’exportation pour les productions des entreprises d’État (tracteurs et camions) vers les pays du Golfe et d’Afrique. Il est également copropriétaire et président du conseil des participants de Bremino Group. Cette entreprise a reçu des aides de l’État pour développer la zone “Bremino-Orsha”, ainsi qu’un certain nombre d’avantages financiers, fiscaux et autres. Zaïtsaù et les autres copropriétaires de Bremino Group ont reçu le soutien de Viktar Loukachenka.\n\nIl tire donc profit du régime de Loukachenka et le soutient.\""
      ],
      "url": "https://www.opensanctions.org/entities/Q105406312/"
-    },
-    {
-     "os_id": "ua-nsdc-37929-zajcev-oleksandr-volodimirovic",
-     "name": "Zaitsev Aleksandr",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1971-05-24",
-     "datasets": [
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод - active - 2026-11-28 - 2036-11-28"
-     ],
-     "url": "https://www.opensanctions.org/entities/ua-nsdc-37929-zajcev-oleksandr-volodimirovic/"
     }
    ]
   },
   "oleg gerasim": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-aPzzmWQjDhtyYzWTq7FN3C",
@@ -3166,7 +2660,7 @@
    ]
   },
   "oleg petrov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-efXUNRqZozuctSfZ5XHTp8",
@@ -3202,7 +2696,7 @@
    ]
   },
   "oleg barabanov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-GQqdFU4Y9Er36ijN97b6q7",
@@ -3233,45 +2727,11 @@
       "Aleh Barabanau is the director and part-owner of Vlate Logistik LLC, a transport and storage company which holds the status of authorised economic operator. Through this status, issued by state authorities, it enjoys significant tax advantages. Through the privileges awarded to the company, Barabanau benefits from the Lukashenka regime - 2024-12-16"
      ],
      "url": "https://www.opensanctions.org/entities/NK-GQqdFU4Y9Er36ijN97b6q7/"
-    },
-    {
-     "os_id": "NK-DPzzhTnmZbgEhdDoP6BXi3",
-     "name": "Barabanov Oleg",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1971-12-17",
-     "datasets": [
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "75/2023 - active - 2023-02-12 - 2073-02-12"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-DPzzhTnmZbgEhdDoP6BXi3/"
-    },
-    {
-     "os_id": "NK-cwvRZ4G9SDddckYax83HpT",
-     "name": "Oleg Nikolaevich BARABANOV",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1971-03-18",
-     "datasets": [
-      "Canadian Consolidated Autonomous Sanctions List"
-     ],
-     "sanctions": [
-      "Russia / Russie - 1, Part 1 - 2023-11-09"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-cwvRZ4G9SDddckYax83HpT/"
     }
    ]
   },
   "dmitry zamulevich": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-jSgkQiaUnasWbqH3N8Dw3u",
@@ -3306,7 +2766,7 @@
    ]
   },
   "vladimir arkadyev": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-YNQ75M8TPsUsPTGMzPx2QN",
@@ -3342,7 +2802,7 @@
    ]
   },
   "viktor boyarkin": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-MbfWoP4nVQgLGXzQBbdToU",
@@ -3365,7 +2825,7 @@
    ]
   },
   "oleg deripaska": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q315514",
@@ -3407,7 +2867,7 @@
    ]
   },
   "denis shchukin": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-RqmawdqfWd3kRjMXfQjb2r",
@@ -3429,7 +2889,7 @@
    ]
   },
   "valery zakharov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q120851503",
@@ -3466,7 +2926,7 @@
    ]
   },
   "groupe panafricain": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-KkBJxZBNPzeC9jp7FS2LCd",
@@ -3497,7 +2957,7 @@
    ]
   },
   "hezbollah": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-npdZSrDYbpdVnmUndsGzzA",
@@ -3564,7 +3024,7 @@
    ]
   },
   "viktor bout": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q314650",
@@ -3585,7 +3045,7 @@
    ]
   },
   "al jabri general trading investment": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-cz2Rycc3RnYchJpgMAMtvX",
@@ -3635,7 +3095,7 @@
    ]
   },
   "hamas": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-mgmfKXHzsq6m7L7XsHFTWT",
@@ -3680,108 +3140,118 @@
    "status": "candidate",
    "matches": [
     {
-     "os_id": "Q4695928",
-     "name": "Ahmed Mohammed Hamed ALI",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "af",
-      "eg"
-     ],
-     "birth_date": "1965",
-     "datasets": [
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "SDGT - Unknown - 2001-10-12"
-     ],
-     "url": "https://www.opensanctions.org/entities/Q4695928/"
-    },
-    {
-     "os_id": "NK-Xc9yUNZ3HnUfVV2ivHZnD2",
-     "name": "Hisham Abu Mahfouz",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "jo",
-      "ps"
-     ],
-     "birth_date": "1961-03-12",
-     "datasets": [
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "SDGT - Executive Order 13224 (Terrorism) - 2026-05-19"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-Xc9yUNZ3HnUfVV2ivHZnD2/"
-    },
-    {
-     "os_id": "iq-aml-f8b1d4c9d61aeb77a0449fba519bea950f4b7fda",
-     "name": "Ahmed Mohammed Hamed Yahya Al-Hayali",
-     "schema": "Person",
-     "score": 98.3,
-     "countries": [],
-     "birth_date": "1998",
-     "datasets": [
-      "Iraq Terrorist Fund Freezing List"
-     ],
-     "sanctions": [
-      "\"\""
-     ],
-     "url": "https://www.opensanctions.org/entities/iq-aml-f8b1d4c9d61aeb77a0449fba519bea950f4b7fda/"
-    },
-    {
-     "os_id": "iq-aml-487f368d34e51e7c5bd4e4309c6a15203b9277ab",
-     "name": "Mohammed Salem Hamed Yahya Hammadi",
-     "schema": "Person",
-     "score": 93.3,
-     "countries": [],
-     "birth_date": "1992",
-     "datasets": [
-      "Iraq Terrorist Fund Freezing List"
-     ],
-     "sanctions": [
-      "\"\""
-     ],
-     "url": "https://www.opensanctions.org/entities/iq-aml-487f368d34e51e7c5bd4e4309c6a15203b9277ab/"
-    },
-    {
-     "os_id": "NK-G4DsvsNKuZqK7XXTTjHb86",
-     "name": "Firas Al-Hamed",
+     "os_id": "NK-DbY9gqAiqRKSZ4qWmbkaio",
+     "name": "Hamed Abdollahi",
      "schema": "Person",
      "score": 90.0,
      "countries": [
-      "sy"
+      "ir"
      ],
-     "birth_date": "",
+     "birth_date": "1960-08-11",
      "datasets": [
+      "Argentina RePET Sanctions",
+      "Australian Sanctions Consolidated List",
       "Belgian Financial Sanctions",
       "Canadian Consolidated Autonomous Sanctions List",
-      "EU Consolidated Travel Bans",
       "EU Council Official Journal Sanctioned Entities",
       "EU Financial Sanctions Files (FSF)",
       "French National Asset Freezing System",
+      "Moldovan Sanctions for Terrorism and Proliferation of WMD",
       "Monaco National Fund Freezing List",
-      "Switzerland SECO Sanctions/Embargoes",
-      "UK FCDO Sanctions List"
+      "Saudi Arabia National Terrorism List (UNSCR 1373)",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)"
      ],
      "sanctions": [
-      "(UE) 2020/716 du 28/05/2020 (UE Syrie - R (UE) 36/2012 ) - (UE) 673/2012 du 23/07/2012 (UE Syrie - R (UE) 36/2012 ) - (UE) 2025/1094 du 27/05/2025 (UE Syrie - R (UE) 36/2012 ) - Responsable de la torture d'opposants placés en détention",
-      "2020/716 (OJ L168)",
-      "Council Decision concerning restrictive measures in view of the situation in Syria",
-      "Directeur de la branche 318 (Homs) de la Direction des renseignements généraux sous l’ancien régime d’al-Assad. Responsable de la torture d’opposants placés en détention.",
-      "Head of Branch 318 (Homs) of the General Intelligence Directorate under the former al-Assad regime. Responsible for the torture of opponents in custody. - 2012-07-24"
+      "(UE) 2023/1505 du 20/07/2023 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2026/456 du 26/02/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2025/206 du 30/01/2025 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2026/1878 du 30/07/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2023/420 du 24/02/2023 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2021/1188 du 19/07/2021 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 1063/2011 du 21/10/2011 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2022/1230 du 18/07/2022 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2025/1578 du 29/07/2025 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001)",
+      "1373 (2001)",
+      "2011-10-22",
+      "2018-10-23",
+      "2025/206 (L 202500206) - 2024/329 (OJ L16012024)"
      ],
-     "url": "https://www.opensanctions.org/entities/NK-G4DsvsNKuZqK7XXTTjHb86/"
+     "url": "https://www.opensanctions.org/entities/NK-DbY9gqAiqRKSZ4qWmbkaio/"
+    },
+    {
+     "os_id": "NK-njaEFhuZrRqVhzyJZhGXvF",
+     "name": "Hamed Ghashghavi",
+     "schema": "Person",
+     "score": 90.0,
+     "countries": [
+      "ir"
+     ],
+     "birth_date": "1989-04-23",
+     "datasets": [
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)"
+     ],
+     "sanctions": [
+      "IFSR - Executive Order 13224 (Terrorism) - 2019-02-13"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-njaEFhuZrRqVhzyJZhGXvF/"
+    },
+    {
+     "os_id": "NK-Ht9xcFYnDgXzLBTJ72QB5T",
+     "name": "Sabri Mohammad Hamed",
+     "schema": "Person",
+     "score": 90.0,
+     "countries": [
+      "ir"
+     ],
+     "birth_date": "1985-04-06",
+     "datasets": [
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "243/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод - вчинення іноземною державою, іноземною юридичною особою, юридичною особою, яка знаходиться під контролем іноземної юридичної особи чи фізичної особи-нерезидента, іноземцем, особою без громадянства, а також суб’єктами, які здійснюють терористичну діяльність, дій, зазначених у пункті 1 частини першої цієї статті, стосовно іншої іноземної держави, громадян чи юридичних осіб останньої - active - 2026-03-14 - 2036-03-14"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-Ht9xcFYnDgXzLBTJ72QB5T/"
+    },
+    {
+     "os_id": "NK-WRNxaVRCKDF9zikpJoxCUM",
+     "name": "Ahmed Afraah",
+     "schema": "Person",
+     "score": 90.0,
+     "countries": [
+      "mv"
+     ],
+     "birth_date": "1985-08-17",
+     "datasets": [
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)"
+     ],
+     "sanctions": [
+      "SDGT - Executive Order 13224 (Terrorism) - 2023-07-31"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-WRNxaVRCKDF9zikpJoxCUM/"
+    },
+    {
+     "os_id": "NK-NKAfQGcKFzeRHncqXwDi57",
+     "name": "Hamed Zargar Bab Aldashti",
+     "schema": "Person",
+     "score": 90.0,
+     "countries": [
+      "ae",
+      "ir"
+     ],
+     "birth_date": "1977-04-27",
+     "datasets": [
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)"
+     ],
+     "sanctions": [
+      "IFSR - Executive Order 13382 (Non-proliferation) - 2025-04-29"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-NKAfQGcKFzeRHncqXwDi57/"
     }
    ]
   },
   "abdelmalek al-houthi": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q2558262",
@@ -3824,28 +3294,8 @@
     }
    ]
   },
-  "hussein badr al-din al-houthi": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-ebCepkRVMwn4zpwWiuPLye",
-     "name": "Ali Husayn Al-Huthi",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [],
-     "birth_date": "",
-     "datasets": [
-      "UK FCDO Sanctions List"
-     ],
-     "sanctions": [
-      "The Yemen (Sanctions) (EU Exit) Regulations 2020 - Ali Hussein Badr Al Din AL-HOUTHI, in his role as Houthi Undersecretary of the Interior and commander of the Houthi security / police forces, and as a senior member of the Al-Houthi family and the Ansar Allah (‘the Houthis’) group, is or has been involved in acts which threaten the peace, security or stability of Yemen, namely providing support for or promoting attacks against shipping in the Red Sea. - 2024-02-27"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-ebCepkRVMwn4zpwWiuPLye/"
-    }
-   ]
-  },
   "alexander kuznetov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q120853746",
@@ -3879,7 +3329,7 @@
    ]
   },
   "concord catering llc": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-k6M7uhXvAF6eRpRSvJpezR",
@@ -3905,31 +3355,8 @@
     }
    ]
   },
-  "aurum llc": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-SoyuUNT4SycLQu3TxumT2K",
-     "name": "Aurum Co Ltd",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "kh"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "CYBER4 - Executive Order 14306 (Cyber) - 2026-04-23"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-SoyuUNT4SycLQu3TxumT2K/"
-    }
-   ]
-  },
   "lakhta park premium llc": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-KntAMfvwSkRmyKTZeR5aZB",
@@ -3959,7 +3386,7 @@
    ]
   },
   "albert avdolyan": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q4055562",
@@ -3995,7 +3422,7 @@
    ]
   },
   "m-invest": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-e73udRQAFzxfRoqhqd3FRd",
@@ -4031,7 +3458,7 @@
    ]
   },
   "aeroflot": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-LVyjEWp4GKdvHCQBysu8tQ",
@@ -4061,7 +3488,7 @@
    ]
   },
   "timur ivanov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q4196341",
@@ -4102,7 +3529,7 @@
    ]
   },
   "vladimir alekseev": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q109491354",
@@ -4134,45 +3561,11 @@
       "CYBER2 - CAATSA - Section 224 - Executive Order 13757 (Cyber) - 2016-12-29"
      ],
      "url": "https://www.opensanctions.org/entities/Q109491354/"
-    },
-    {
-     "os_id": "NK-iApBBnJhBSjK7iYMoCw7MW",
-     "name": "Vladimir Alexandrovich Panyaev",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1980-11-25",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Consolidated Travel Bans",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "US Anti-Kleptocracy and Human Rights Visa Restrictions",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2022/2228 du 14/11/2022 (UE Lutte contre la prolifération des armes chimiques - R (UE) 2018/1542) - Vladimir Panyaev est un agent du Service fédéral de sécurité russe (FSB) travaillant en tant qu’agent de l’Institut de criminalistique. À ce titre, il a directement participé aux préparatifs et à l’exécution de l’empoisonnement d’Alexeï Navalny au moyen d’un agent neurotoxique de type Novitchok à Tomsk le 20 août 2020, empoisonnement qui constitue une utilisation d’armes chimiques au sens de la convention sur les armes chimiques. Par conséquent, Vladimir Panyaev était impliqué dans les préparatifs en vue d’utiliser des armes chimiques ainsi que dans l’emploi d’armes chimiques.",
-      "2022/2228 (OJ L293-I)",
-      "497/2021 - active - 2021-10-05",
-      "Actions Taken Pursuant to Section 7031(c)(1) for Involvement in a Gross Violation of Human Rights : - (1)(C) Public Designation.",
-      "Autonomous (Thematic - Human Rights) - 2022-12-10"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-iApBBnJhBSjK7iYMoCw7MW/"
     }
    ]
   },
   "communauté des officiers pour la sécurité internationale": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-dsSFcWjMRKkvB4MxEGfdwE",
@@ -4201,7 +3594,7 @@
    ]
   },
   "francois bozize": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q57452",
@@ -4243,66 +3636,11 @@
       "Bozize was listed on 9 May 2014 pursuant to paragraph 36 of resolution 2134 (2014) as ‘engaging in or providing support for acts that undermine the peace, stability or security of CAR’ - In liaison with his supporters, Bozize encouraged the attack of 5 December 2013 on Bangui. Since then, he has continued trying to run destabilization operations in order to maintain tensions in the capital of CAR. Bozize reportedly created the anti-Balaka militia group before he fled the CAR on March 24, 2013. In a communique, Bozize called on his militia to pursue the atrocities against the current regime and the Islamists. Bozize reportedly provided financial and material support to militiamen who are working to destabilize the ongoing transition and to bring Bozize back to power. The bulk of the anti-Balaka are from the Central African Armed Forces who dispersed into the countryside after the coup d'état and were subsequently reorganized by Bozize. Bozize and his supporters control more than half the anti-Balaka units. Forces loyal to Bozize were armed with assault rifles, mortars and rocket-launchers and they have become increasingly involved in reprisal attacks against CAR's Muslim population. The situation in CAR deteriorated rapidly after the December 5, 2013, attack in Bangui by anti-Balaka forces that left over 700 people dead - 2014-06-24"
      ],
      "url": "https://www.opensanctions.org/entities/Q57452/"
-    },
-    {
-     "os_id": "Q3165388",
-     "name": "Jean-Francis Bozize",
-     "schema": "Person",
-     "score": 96.7,
-     "countries": [
-      "cf",
-      "fr"
-     ],
-     "birth_date": "1970-02-19",
-     "datasets": [
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "CAR - Executive Order 13667 (CAR) - 2023-12-08"
-     ],
-     "url": "https://www.opensanctions.org/entities/Q3165388/"
-    }
-   ]
-  },
-  "agat llc": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-UJxUc8FhY9AUdCwfMam7hT",
-     "name": "JSC MNII Agat",
-     "schema": "Company",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2025/1894 du 12/09/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/2875 du 18/12/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - JSC AGAT développe et produit de nombreux missiles air-air fabriqués en Russie qui sont exploités dans les aéronefs MiG-23, MiG-25, MiG-29, MiG-31 et Su-27 et leurs versions modifiées, tant en Russie qu’à l’étranger. Les avions de combat Su-30 et MiG-31 utilisés en Ukraine par les forces russes sont équipés d’un système informatique “Regatta” produit par JSC AGAT, qui est conçu pour surveiller l’état technique des aéronefs pendant les essais de vol. JSC AGAT apporte un soutien matériel à des actions qui compromettent et menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
-      "2023/2875 (OJ L18122023)",
-      "726/2022 - active - 2022-10-19 - 2027-10-19",
-      "Entity List (EL) - Bureau of Industry and Security - For All Items Subject to the EAR (See §734.9(g), 3 §746.8(a)(3), and §744.21(b) of the EAR). - 2024-02-23",
-      "Entity of strategic or economic significance to Russia's illegal invasion of Ukraine - Sanctioned - 2024-05-17"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-UJxUc8FhY9AUdCwfMam7hT/"
     }
    ]
   },
   "sewa sécurité services": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-g4YnaxJbdXa7Cd2mpzrg84",
@@ -4338,7 +3676,7 @@
    ]
   },
   "dmitri utkin": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q45666735",
