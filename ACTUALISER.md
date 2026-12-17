@@ -9,24 +9,29 @@ lieux, entités, résumés, sanctions, publication de la carte.
 on attend : le script récupère à chaque fois **tous** les articles, y compris
 ceux publiés entre-temps et ceux modifiés depuis.
 
-## Méthode la plus simple : la page « Actualiser »
+## Méthode la plus simple : le bouton dans les favoris
 
-Ouvrir **https://zufferdi.github.io/MAPAEOW/actualiser.html**, puis :
+**Installation (une fois par navigateur)** : ouvrir
+**https://zufferdi.github.io/MAPAEOW/actualiser.html**, puis :
 
-1. **La première fois seulement** : créer une clé GitHub et la coller dans la page
-   (la page explique comment : 2 minutes). Elle reste enregistrée dans ce navigateur.
-2. Cliquer **Vérifier** : la page liste les articles nouveaux et modifiés.
-3. Cliquer **Envoyer** : la carte se met à jour toute seule (environ 10 minutes).
+1. coller une clé GitHub (la page explique comment la créer : 2 minutes) ;
+2. afficher la barre de favoris (`Ctrl + Maj + B`, ou `Cmd + Maj + B` sur Mac)
+   et y glisser le bouton orange **« Actualiser la carte AEOW »**.
 
-Rien à installer. C'est votre navigateur qui interroge le site, au rythme d'une
-requête par seconde, depuis votre connexion : le filtre de l'hébergeur l'accepte.
+**Utilisation** :
 
-La clé ne donne accès qu'au contenu de ce dépôt. Elle n'est envoyée qu'à GitHub
-et reste dans le navigateur où elle a été enregistrée (bouton « Oublier la clé »
-pour l'effacer, par exemple sur un ordinateur partagé).
+1. ouvrir **alleyesonwagner.org** ;
+2. cliquer sur le favori **« Actualiser la carte AEOW »** : une fenêtre liste les
+   articles nouveaux et modifiés (environ 10 secondes) ;
+3. cliquer sur **Envoyer** : la carte se met à jour toute seule (environ 10 minutes).
 
-Si la page affiche « impossible de joindre le site », le site n'autorise pas
-cette lecture depuis une autre page : utiliser alors le script ci-dessous.
+Pourquoi sur le site lui-même : le site refuse d'être lu depuis une autre adresse
+web. Lancé depuis alleyesonwagner.org, le bouton fait lire au site ses propres
+articles, au rythme d'une requête par seconde, depuis votre connexion.
+
+Le favori contient la clé GitHub : ne pas le partager. La clé ne donne accès qu'au
+contenu de ce dépôt ; elle n'est pas enregistrée sur le site. Pour changer de clé,
+revenir sur la page Actualiser et refaire l'installation.
 
 ## Ou avec le script Python
 
