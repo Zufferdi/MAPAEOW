@@ -977,7 +977,12 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
               f"Le run continue avec les articles en cache.")
         raw_posts = json.loads(ARTICLES_CACHE.read_text("utf-8"))
     try:
-        categories = fetch_categories()
+        # Hors --refresh, aucun appel au site : catégories en cache (écrites par
+        # actualiser_articles.py ou par un run précédent).
+        if not refresh_articles and CATEGORIES_CACHE.exists():
+            categories = categories_fallback(raw_posts)
+        else:
+            categories = fetch_categories()
     except WPUnavailable as e:
         print(f"::warning title=WordPress inaccessible::Catégories non rafraîchies ({e}). "
               f"Utilisation du cache.")
