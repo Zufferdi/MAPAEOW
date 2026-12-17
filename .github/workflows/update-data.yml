@@ -8,7 +8,7 @@ on:
         type: boolean
         default: false
       refresh:
-        description: "Re-télécharger les articles (vide le cache WP)"
+        description: "Re-télécharger les articles depuis GitHub (bloqué par le site : utiliser actualiser_articles.py)"
         type: boolean
         default: false
       allow_drop:
@@ -53,6 +53,10 @@ on:
         default: true
   schedule:
     - cron: "0 4 * * 1"
+  # Articles déposés par actualiser_articles.py (le site refuse l'API depuis GitHub)
+  push:
+    branches: [main]
+    paths: ["cache/articles.json"]
 
 permissions:
   contents: write
@@ -108,7 +112,7 @@ jobs:
         # Sur schedule (run auto hebdomadaire) : par défaut --only-missing.
         # Sur dispatch manuel : selon le choix de l'utilisateur.
         if: |
-          github.event_name == 'schedule' ||
+          github.event_name == 'schedule' || github.event_name == 'push' ||
           github.event.inputs.generate_summaries == 'manquants_seulement' ||
           github.event.inputs.generate_summaries == 'tous'
         env:
@@ -140,7 +144,7 @@ jobs:
       - name: Generate entity summaries (Claude API)
         # Sur schedule : par défaut --only-missing. Sur dispatch : selon input.
         if: |
-          github.event_name == 'schedule' ||
+          github.event_name == 'schedule' || github.event_name == 'push' ||
           github.event.inputs.generate_entity_summaries == 'manquants_seulement' ||
           github.event.inputs.generate_entity_summaries == 'tous'
         env:

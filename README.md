@@ -33,6 +33,7 @@ MAPAEOW/
 ├── entity_summaries.json   # Résumés contextuels d'entités (Claude API)
 ├── place_summaries.json    # Résumés thématiques des lieux (Claude API)
 ├── generate_summaries.py, generate_entity_summaries.py
+├── actualiser_articles.py  # Récupération des articles depuis un poste de l'équipe
 ├── passages.py             # Texte intégral du corpus : passages pour les résumés, garde-fous
 ├── match_sanctions.py      # Croisement entités ↔ listes de sanctions (OpenSanctions)
 ├── sanctions_curation.json # Validation manuelle des correspondances sanctions
@@ -116,6 +117,13 @@ Trois inputs disponibles :
 - `match_sanctions` : croiser les entités avec les listes de sanctions (défaut : oui)
 
 Le commit automatique met à jour `data.json` et les fichiers du cache.
+
+### Actualiser les articles
+
+Le site refuse son API aux serveurs de GitHub. Les nouveaux articles se récupèrent
+depuis un ordinateur de l'équipe avec `python actualiser_articles.py --envoyer`
+(voir [ACTUALISER.md](ACTUALISER.md)) ; l'envoi de `cache/articles.json` déclenche
+la mise à jour de la carte. Hors option `refresh`, le pipeline n'appelle plus le site.
 
 ### Curer les entités (`entities_curation.json`)
 
