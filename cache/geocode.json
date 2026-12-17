@@ -1560,5 +1560,134 @@
   },
   "объединенных арабских эмиратах": null,
   "центральноафриканской республике": null,
-  "ségou": null
+  "ségou": null,
+  "alep": {
+    "lat": 36.19924,
+    "lng": 37.1637253,
+    "country": "Syrie",
+    "display": "Alep, Sous-district du Mont Siméon, District du Mont Siméon, Gouvernorat d'Alep, Syrie",
+    "type": "city",
+    "class": "place"
+  },
+  "burkinabè": {
+    "lat": 12.3474913,
+    "lng": -1.4927393,
+    "country": "Burkina Faso",
+    "display": "Société Burkinabé des Filières Alimentaires, Silmissin, Ouagadougou, Kadiogo, Centre, Burkina Faso",
+    "type": "industrial",
+    "class": "landuse"
+  },
+  "etat russe": {
+    "lat": 40.5827641,
+    "lng": -74.1652829,
+    "country": "États-Unis d'Amérique",
+    "display": "Charlotte Russe, Agrig Court, Honey Bee Condominium, Staten Island, Richmond County, New York, 10314, États-Unis d'Amérique",
+    "type": "clothes",
+    "class": "shop"
+  },
+  "grey zone": {
+    "lat": 50.1532,
+    "lng": -122.900933,
+    "country": "Canada",
+    "display": "Grey Zone, Area C (Pemberton Valley/Mount Currie/D'Arcy), Squamish-Lillooet Regional District, Colombie-Britannique, V8E 1M2, Canada",
+    "type": "path",
+    "class": "highway"
+  },
+  "istanbul": {
+    "lat": 41.006381,
+    "lng": 28.9758715,
+    "country": "Turquie",
+    "display": "Istanbul, Fatih, Istanbul, Région de Marmara, 34122, Turquie",
+    "type": "city",
+    "class": "place"
+  },
+  "jeune afrique": {
+    "lat": 47.816972,
+    "lng": 7.3296449,
+    "country": "France",
+    "display": "Place des Combattants en Afrique du Nord, Cité Jeune Bois, Wittenheim, Mulhouse, Haut-Rhin, Grand Est, France métropolitaine, 68270, France",
+    "type": "service",
+    "class": "highway"
+  },
+  "k burkina": {
+    "lat": 12.3672442,
+    "lng": -1.5116979,
+    "country": "Burkina Faso",
+    "display": "Bar K, Avenue Guillaume Ouedraogo, Kalgodin, Ouagadougou, Kadiogo, Centre, Burkina Faso",
+    "type": "bar",
+    "class": "amenity"
+  },
+  "koaci": null,
+  "la chine": {
+    "lat": 48.0839536,
+    "lng": -1.3786545,
+    "country": "France",
+    "display": "La Chine, Domagné, Fougères-Vitré, Ille-et-Vilaine, Bretagne, France métropolitaine, 35113, France",
+    "type": "hamlet",
+    "class": "place"
+  },
+  "macina": {
+    "lat": 43.0867489,
+    "lng": 21.6287865,
+    "country": "Serbie",
+    "display": "Macina, City of Prokuplje, Toplica Administrative District, Serbie centrale, Serbie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "moldavie": {
+    "lat": 47.2879608,
+    "lng": 28.5670941,
+    "country": "Moldavie",
+    "display": "Moldavie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "ndanga": {
+    "lat": -12.9185815,
+    "lng": 15.2623691,
+    "country": "Angola",
+    "display": "Ndanga, Longonjo, Huambo, Angola",
+    "type": "suburb",
+    "class": "place"
+  },
+  "neva": {
+    "lat": 59.8354498,
+    "lng": 30.5614758,
+    "country": "Russie",
+    "display": "Neva River, Korotka District, Saint-Pétersbourg, District fédéral du Nord-Ouest, Russie",
+    "type": "river",
+    "class": "waterway"
+  },
+  "nia-ouro": {
+    "lat": 14.0080752,
+    "lng": -4.1236887,
+    "country": "Mali",
+    "display": "Nia-Ouro, Cercle de Djenné, Mopti, Mali",
+    "type": "village",
+    "class": "place"
+  },
+  "niono": {
+    "lat": 14.2515197,
+    "lng": -5.9783345,
+    "country": "Mali",
+    "display": "Niono-Socoura, Cercle de Niono, Ségou, Mali",
+    "type": "town",
+    "class": "place"
+  },
+  "la terre": {
+    "lat": 46.1679433,
+    "lng": -1.286087,
+    "country": "France",
+    "display": "La Terre, Rivedoux-Plage, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17940, France",
+    "type": "hamlet",
+    "class": "place"
+  },
+  "l’europe": {
+    "lat": 48.4548311,
+    "lng": -2.0590025,
+    "country": "France",
+    "display": "L'Europe, Dinan, Côtes-d'Armor, Bretagne, France métropolitaine, 22100, France",
+    "type": "neighbourhood",
+    "class": "place"
+  }
 }

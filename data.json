@@ -3,7 +3,7 @@
     "generated": "2026-12-17",
     "source": "https://alleyesonwagner.org/wp-json/wp/v2",
     "articles_count": 103,
-    "places_count": 193,
+    "places_count": 203,
     "languages": {
       "fr": 52,
       "en": 49,
@@ -16,7 +16,7 @@
     },
     "filter_stats": {
       "dropped_by_frequency": 1051,
-      "dropped_by_type": 17
+      "dropped_by_type": 23
     },
     "reports": {
       "articles_with_drive_pdfs": 17,
@@ -3343,6 +3343,17 @@
       ]
     },
     {
+      "id": "alep",
+      "name": "Alep",
+      "country": "Syrie",
+      "lat": 36.19924,
+      "lng": 37.1637253,
+      "articles": [
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner"
+      ]
+    },
+    {
       "id": "amman",
       "name": "Amman",
       "country": "Jordanie",
@@ -3574,6 +3585,17 @@
       ]
     },
     {
+      "id": "istanbul",
+      "name": "Istanbul",
+      "country": "Turquie",
+      "lat": 41.006381,
+      "lng": 28.9758715,
+      "articles": [
+        "love-me-alone-russias-no-rivals-doctrine",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
       "id": "izhevsk",
       "name": "Izhevsk",
       "country": "Russie",
@@ -3651,6 +3673,28 @@
       ]
     },
     {
+      "id": "la-chine",
+      "name": "La Chine",
+      "country": "France",
+      "lat": 48.0839536,
+      "lng": -1.3786545,
+      "articles": [
+        "alabuga-noeud-central-de-la-menace-hybride-russe",
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner"
+      ]
+    },
+    {
+      "id": "macina",
+      "name": "Macina",
+      "country": "Serbie",
+      "lat": 43.0867489,
+      "lng": 21.6287865,
+      "articles": [
+        "one-year-of-wagner-in-mali",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
       "id": "malabo",
       "name": "Malabo",
       "country": "Guinée équatoriale",
@@ -3670,6 +3714,17 @@
       "articles": [
         "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
         "architecture-du-silence-comment-la-russie-censure-son-internet"
+      ]
+    },
+    {
+      "id": "moldavie",
+      "name": "Moldavie",
+      "country": "Moldavie",
+      "lat": 47.2879608,
+      "lng": 28.5670941,
+      "articles": [
+        "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
       ]
     },
     {
@@ -3733,6 +3788,39 @@
       "country": "Irak",
       "lat": 31.0439957,
       "lng": 46.2399386,
+      "articles": [
+        "one-year-of-wagner-in-mali",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "ndanga",
+      "name": "Ndanga",
+      "country": "Angola",
+      "lat": -12.9185815,
+      "lng": 15.2623691,
+      "articles": [
+        "come-follow-the-redwood-trees-tracking-wagners-forestry-business-in-car",
+        "wood-for-mercenaries-on-the-road-to-international-markets"
+      ]
+    },
+    {
+      "id": "nia-ouro",
+      "name": "Nia-Ouro",
+      "country": "Mali",
+      "lat": 14.0080752,
+      "lng": -4.1236887,
+      "articles": [
+        "one-year-of-wagner-in-mali",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
+      "id": "niono",
+      "name": "Niono",
+      "country": "Mali",
+      "lat": 14.2515197,
+      "lng": -5.9783345,
       "articles": [
         "one-year-of-wagner-in-mali",
         "un-an-de-wagner-au-mali"
@@ -4011,6 +4099,28 @@
       "articles": [
         "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
         "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
+      ]
+    },
+    {
+      "id": "la-terre",
+      "name": "la Terre",
+      "country": "France",
+      "lat": 46.1679433,
+      "lng": -1.286087,
+      "articles": [
+        "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
+        "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran"
+      ]
+    },
+    {
+      "id": "leurope",
+      "name": "l’Europe",
+      "country": "France",
+      "lat": 48.4548311,
+      "lng": -2.0590025,
+      "articles": [
+        "la-libye-de-la-deuxieme-chance-pour-la-russie",
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
       ]
     }
   ]
