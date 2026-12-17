@@ -33,7 +33,9 @@
     --accent-soft: rgba(255, 138, 61, 0.12);
     --person: #9aff8a;       /* vert pour personnes */
     --person-soft: rgba(154, 255, 138, 0.08);
-    --org: #6cb6ff;          /* bleu pour organisations */
+    --org: #6cb6ff;
+    --sanction: #ff5c5c;     /* rouge pour entités sanctionnées */
+    --sanction-soft: rgba(255, 92, 92, 0.10);          /* bleu pour organisations */
     --org-soft: rgba(108, 182, 255, 0.08);
     --serif: 'Instrument Serif', 'Times New Roman', serif;
     --sans: 'Manrope', sans-serif;
@@ -411,6 +413,36 @@
   .entity-meta .curated-flag {
     color: var(--accent);
   }
+  .entity-meta .sanction-flag {
+    color: var(--sanction);
+  }
+  .sanction-list { display: flex; flex-direction: column; gap: 8px; }
+  .sanction-card {
+    display: block;
+    padding: 10px 12px;
+    border: 1px solid var(--sanction-soft);
+    border-left: 2px solid var(--sanction);
+    border-radius: 4px;
+    background: var(--sanction-soft);
+    color: var(--text);
+    text-decoration: none;
+  }
+  .sanction-card:hover { border-color: var(--sanction); }
+  .sanction-card-name { font-size: 14px; }
+  .sanction-card-lists {
+    margin-top: 4px;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--text-dim);
+    line-height: 1.5;
+  }
+  .sanction-source {
+    margin-top: 8px;
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--text-faint);
+  }
+  .sanction-source a { color: inherit; }
 
   .entity-langs {
     display: flex;
@@ -796,6 +828,10 @@
       <span>Annotées</span>
       <span class="chip-count" id="curation-count">0</span>
     </button>
+    <button class="chip" data-sanctioned="1" title="Entités figurant sur au moins une liste de sanctions (vérifié manuellement, source OpenSanctions)">
+      <span>Sanctionnées</span>
+      <span class="chip-count" id="sanction-count">0</span>
+    </button>
   </div>
   <span class="filter-status" id="filter-status"></span>
 </div>
@@ -824,11 +860,14 @@ const state = {
     types: new Set(),         // 'PERSON', 'ORG'
     langs: new Set(),          // 'fr', 'en', 'ru'
     onlyCurated: false,
+    onlySanctioned: false,
     search: '',
   },
   selectedKey: null,
 };
 
+let sanctionsByKey = {};       // ../sanctions.json, uniquement status=confirmed
+let sanctionsMeta = {};
 let articlesById = {};         // chargé depuis ../data.json pour avoir les titres/dates
 let placesById = {};
 let allPlaces = [];            // array de tous les lieux (pour recherche unifiée)
@@ -848,10 +887,11 @@ try {
 async function loadAll() {
   try {
     // Charge en parallèle : entities.json, data.json (titres articles + lieux), entity_summaries.json (résumés Claude API)
-    const [entitiesResp, dataResp, summariesResp] = await Promise.all([
+    const [entitiesResp, dataResp, summariesResp, sanctionsResp] = await Promise.all([
       fetch('../entities.json').catch(() => null),
       fetch('../data.json').catch(() => null),
       fetch('../entity_summaries.json').catch(() => null),
+      fetch('../sanctions.json').catch(() => null),
     ]);
     if (!entitiesResp || !entitiesResp.ok) {
       throw new Error("entities.json introuvable. Lance d'abord pipeline.py.");
@@ -871,6 +911,16 @@ async function loadAll() {
     if (summariesResp && summariesResp.ok) {
       const sumData = await summariesResp.json();
       entitySummaries = sumData.summaries || {};
+    }
+
+    // Sanctions : on n'affiche QUE les correspondances validées à la main.
+    // Les "candidate" (simple homonymie possible) restent dans sanctions_review.md.
+    if (sanctionsResp && sanctionsResp.ok) {
+      const sData = await sanctionsResp.json();
+      sanctionsMeta = sData._meta || {};
+      Object.entries(sData.entities || {}).forEach(([k, v]) => {
+        if (v && v.status === 'confirmed' && (v.matches || []).length) sanctionsByKey[k] = v;
+      });
     }
 
     initFilters();
@@ -931,6 +981,16 @@ function initFilters() {
   document.getElementById('curation-count').textContent = curatedCount;
   document.querySelector('[data-curation="curated"]').addEventListener('click', e => {
     state.filters.onlyCurated = !state.filters.onlyCurated;
+    render();
+  });
+
+  // Sanctions chip
+  const sanctionChip = document.querySelector('[data-sanctioned="1"]');
+  const sanctionCount = state.entities.filter(e => sanctionsByKey[e.key]).length;
+  document.getElementById('sanction-count').textContent = sanctionCount;
+  if (!sanctionCount) sanctionChip.style.display = 'none';
+  sanctionChip.addEventListener('click', () => {
+    state.filters.onlySanctioned = !state.filters.onlySanctioned;
     render();
   });
 
@@ -1051,6 +1111,7 @@ function applyFilters(entities) {
       if (!has) return false;
     }
     if (f.onlyCurated && !e.curated) return false;
+    if (f.onlySanctioned && !sanctionsByKey[e.key]) return false;
     if (f.search) {
       const haystack = (e.name + ' ' + (e.notes || '')).toLowerCase();
       if (!haystack.includes(f.search)) return false;
@@ -1071,6 +1132,7 @@ function render() {
     c.classList.toggle('active', state.filters.langs.has(c.dataset.lang));
   });
   document.querySelector('[data-curation="curated"]').classList.toggle('active', state.filters.onlyCurated);
+  document.querySelector('[data-sanctioned="1"]').classList.toggle('active', state.filters.onlySanctioned);
 
   const filtered = applyFilters(state.entities);
   document.getElementById('filter-status').textContent =
@@ -1101,6 +1163,8 @@ function renderList(entities) {
     const typeClass = e.type === 'PERSON' ? 'person' : 'org';
     const typeLetter = e.type === 'PERSON' ? 'P' : 'O';
     const curatedFlag = e.curated ? `<span class="curated-flag">● annotée</span>` : '';
+    const sanctionFlag = sanctionsByKey[e.key]
+      ? `<span class="sanction-flag">● ${LANG === 'en' ? 'sanctioned' : 'sanctionnée'}</span>` : '';
     return `<div class="entity-row${isSelected ? ' selected' : ''}" data-key="${escapeHtml(e.key)}">
       <div class="entity-type-badge ${typeClass}" title="${e.type}">${typeLetter}</div>
       <div class="entity-main">
@@ -1109,6 +1173,7 @@ function renderList(entities) {
           <span>${e.type === 'PERSON' ? 'Personne' : 'Organisation'}</span>
           ${e.first_seen ? `<span>${e.first_seen.slice(0,4)}${e.last_seen && e.last_seen.slice(0,4) !== e.first_seen.slice(0,4) ? '–' + e.last_seen.slice(0,4) : ''}</span>` : ''}
           ${curatedFlag}
+          ${sanctionFlag}
         </div>
       </div>
       <div class="entity-langs">${langPills}</div>
@@ -1205,6 +1270,27 @@ function renderDetail() {
         <div class="detail-section">
           <div class="detail-section-title">${label}</div>
           <div class="detail-summary">${escapeHtml(text)}</div>
+        </div>`;
+      })()}
+
+      ${(() => {
+        const sanc = sanctionsByKey[ent.key];
+        if (!sanc) return '';
+        const en = LANG === 'en';
+        return `
+        <div class="detail-section">
+          <div class="detail-section-title">${en ? 'Sanctions' : 'Sanctions'}</div>
+          <div class="sanction-list">
+            ${sanc.matches.map(m => `
+              <a class="sanction-card" href="${escapeHtml(m.url)}" target="_blank" rel="noopener">
+                <div class="sanction-card-name">${escapeHtml(m.name)}</div>
+                <div class="sanction-card-lists">${(m.datasets || []).map(escapeHtml).join('<br>')}</div>
+              </a>`).join('')}
+          </div>
+          <div class="sanction-source">
+            ${en ? 'Source' : 'Source'} : <a href="https://www.opensanctions.org/" target="_blank" rel="noopener">OpenSanctions</a>
+            (CC BY-NC 4.0)${sanctionsMeta.generated ? ` · ${en ? 'checked' : 'vérifié le'} ${escapeHtml(sanctionsMeta.generated)}` : ''}
+          </div>
         </div>`;
       })()}
 
@@ -1333,6 +1419,9 @@ function readUrlState() {
   if (qparams.has('curated') && qparams.get('curated') === '1') {
     state.filters.onlyCurated = true;
   }
+  if (qparams.get('sanctioned') === '1') {
+    state.filters.onlySanctioned = true;
+  }
   if (qparams.has('q')) {
     state.filters.search = qparams.get('q').toLowerCase();
   }
@@ -1348,6 +1437,9 @@ function writeUrlState() {
   }
   if (state.filters.onlyCurated) {
     qparams.set('curated', '1');
+  }
+  if (state.filters.onlySanctioned) {
+    qparams.set('sanctioned', '1');
   }
   if (state.filters.search) {
     qparams.set('q', state.filters.search);

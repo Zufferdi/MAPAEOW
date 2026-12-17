@@ -25,6 +25,16 @@ MAPAEOW/
 ├── data.json               # Données générées par le pipeline
 ├── pipeline.py             # Scraper WP + NER + géocodage + extraction PDF
 ├── place_aliases.json      # Curation manuelle (aliases, blacklist, overrides)
+├── entities/index.html     # Index des personnes et organisations
+├── entities.json           # Entités extraites (NER) + co-mentions
+├── entities_curation.json  # Curation manuelle des entités (alias, notes, blacklist)
+├── entity_summaries.json   # Résumés contextuels d'entités (Claude API)
+├── place_summaries.json    # Résumés thématiques des lieux (Claude API)
+├── generate_summaries.py, generate_entity_summaries.py
+├── match_sanctions.py      # Croisement entités ↔ listes de sanctions (OpenSanctions)
+├── sanctions_curation.json # Validation manuelle des correspondances sanctions
+├── sanctions.json          # Résultat (seules les correspondances validées sont affichées)
+├── sanctions_review.md     # Correspondances candidates à vérifier (régénéré chaque lundi)
 ├── requirements.txt
 ├── og-image.png            # Image OpenGraph (partage réseaux sociaux)
 ├── favicon.ico, *.png      # Favicons logo INPACT
@@ -98,7 +108,37 @@ Trois inputs disponibles :
 - `refresh` : ignorer le cache articles (utile si erreurs de scraping)
 - `min_mentions` : seuil minimum de mentions par lieu (défaut : 2)
 
+- `match_sanctions` : croiser les entités avec les listes de sanctions (défaut : oui)
+
 Le commit automatique met à jour `data.json` et les fichiers du cache.
+
+### Sanctions (OpenSanctions)
+
+`match_sanctions.py` télécharge chaque lundi la collection
+[« sanctions » d'OpenSanctions](https://www.opensanctions.org/datasets/sanctions/)
+(UE, OFAC, Royaume-Uni, SECO, ONU, Canada…) et cherche, pour chaque entité,
+les cibles dont le nom ou un alias correspond (translittération cyrillique et
+variantes comme Yevgeniy / Evgeny gérées, formes juridiques ignorées).
+
+**Une correspondance de nom n'est pas une preuve d'identité.** Rien n'est
+affiché publiquement sans validation humaine :
+
+1. Après le run, ouvrir `sanctions_review.md` : chaque entité y liste ses
+   correspondances candidates (pays, date de naissance, listes, lien vers la fiche).
+2. Vérifier, puis reporter l'id dans `sanctions_curation.json` :
+   ```json
+   "evgeny prigozhin": { "confirm": ["<id OpenSanctions>"], "reject": [] }
+   ```
+   `confirm` → badge « Sanctionnée » + section Sanctions dans la fiche ;
+   `reject` → homonyme écarté, ne revient plus dans la revue.
+3. Le run suivant (ou un lancement manuel) met à jour `sanctions.json`.
+
+Si un id confirmé disparaît d'OpenSanctions (radiation, fusion), le run l'indique
+dans les logs (`⚠ id confirmé … absent`). En local :
+`python match_sanctions.py` (ou `--no-download`, `--entity prigozhin`, `--threshold 88`).
+
+La liste téléchargée (`cache/opensanctions_targets.csv`) n'est pas commitée.
+Si OpenSanctions est indisponible, l'étape échoue sans bloquer la mise à jour de la carte.
 
 ### Curer les données
 
@@ -182,6 +222,8 @@ Détection côté front : `isCountry(place)` compare `place.name` et `place.coun
 - NER : [spaCy](https://spacy.io)
 - Géocodage : [Nominatim / OSM](https://nominatim.org)
 - Extraction PDF : [pypdf](https://pypdf.readthedocs.io/)
+- Sanctions : [OpenSanctions](https://www.opensanctions.org) (CC BY-NC 4.0,
+  usage non commercial), appariement avec [RapidFuzz](https://github.com/rapidfuzz/RapidFuzz)
 - Polices : Instrument Serif, Manrope, JetBrains Mono (Google Fonts)
 
 ### Licence et usage

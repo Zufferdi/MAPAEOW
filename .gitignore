@@ -17,3 +17,7 @@ Thumbs.db
 
 # IMPORTANT: on garde cache/ (geocoding cache, articles cache)
 # pour ne pas re-taper Nominatim à chaque run
+
+# Liste OpenSanctions téléchargée à chaque run (~ dizaines de Mo) : jamais commitée
+cache/opensanctions_targets.csv
+cache/*.part

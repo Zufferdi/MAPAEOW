@@ -1,0 +1,3 @@
+{
+  "_doc": "Validation manuelle des correspondances sanctions (voir sanctions_review.md, régénéré chaque lundi). Pour chaque clé d'entité : 'confirm' = ids OpenSanctions vérifiés → badge public « Sanctionnée » ; 'reject' = homonymes écartés → ne reviennent plus en revue. Avant de confirmer : vérifier date de naissance, nationalité, fonctions. Exemple : \"evgeny prigozhin\": { \"confirm\": [\"<id OpenSanctions>\"], \"reject\": [] }"
+}
