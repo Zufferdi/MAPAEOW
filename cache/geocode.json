@@ -1689,5 +1689,13 @@
     "display": "L'Europe, Dinan, Côtes-d'Armor, Bretagne, France métropolitaine, 22100, France",
     "type": "neighbourhood",
     "class": "place"
+  },
+  "bois rouge’s": {
+    "lat": -20.0994431,
+    "lng": 57.5893773,
+    "country": "Maurice",
+    "display": "Bois Rouge, Mapou VCA, South, Pamplemousses, 21013, Maurice",
+    "type": "locality",
+    "class": "place"
   }
 }

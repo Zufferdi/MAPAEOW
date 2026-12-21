@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "generated": "2026-12-17",
+    "generated": "2026-12-21",
     "model": "claude-haiku-4-5-20251001",
-    "total_places": 202
+    "total_places": 209
   },
   "summaries": {
     "russie": {
@@ -2226,6 +2226,83 @@
         "output_tokens": 80
       },
       "en": "Northern Mali emerged as a contested territory where Wagner and the Africa Corps faced significant military setbacks against separatist forces, including the loss of the strategic city of Kidal. Simultaneously, Wagner attempted to establish control over local gold mining operations replicating their Central African model, though without achieving comparable success, leading to US Treasury sanctions against key operatives involved in these activities."
+    },
+    "alep": {
+      "fr": "Alep a servi de zone stratégique dans les opérations militaires russes en Syrie, notamment comme point de transit logistique pour les activités d'Africa Corps en Afrique. La ville a également été le théâtre de déploiements de conseillers militaires nord-coréens intégrés aux forces régulières et aux opérations conjointes avec la Russie, illustrant la coordination militaire internationale en Syrie avant le réajustement des dispositifs russes.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 1006,
+        "output_tokens": 74
+      },
+      "en": "Aleppo appears in investigations on Russian operations due to its role as a contested military site during Syria's conflict. North Korean military advisers were reportedly deployed there alongside Syrian regular forces and Russian aviation support, while the city served as part of Russia's broader logistics network for operations extending into Africa before Russian forces withdrew from Syria in late 2024."
+    },
+    "istanbul": {
+      "fr": "Istanbul apparaît comme siège d'une infrastructure de communication pro-russe liée à l'écosystème Prigozhin : le site United World International, contrôlé par la Gorev Foundation et ayant accueilli Darya Dugina, a servi à amplifier des campagnes de désinformation notamment sur les enjeux libyens. La ville figure également dans les chaînes logistiques du groupe Wagner, avec des expéditions de bois en provenance de République centrafricaine dirigées vers des entreprises turques importatrices, témoignant de réseaux de contournement des marchés internationaux.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 972,
+        "output_tokens": 96
+      },
+      "en": "Istanbul appears as a hub for two distinct Russian influence operations in Africa. United World International, a website controlled by the Gorev Foundation and linked to Yevgeny Prigozhin's network, operated from the city to coordinate disinformation campaigns on Libya and African affairs. Additionally, Istanbul served as a destination for timber shipments from Central African Republic logging operations allegedly connected to Wagner Group, routed through Turkish intermediaries to access international markets."
+    },
+    "macina": {
+      "fr": "Macina est mentionnée en tant que région du Mali où le groupe Wagner s'est implanté durant sa première année d'opération dans le pays. L'émir de la région accuse les mercenaires de Wagner et les forces armées maliennes d'être responsables du massacre de Moura, affirmant que Wagner aurait tué des centaines de civils lors d'opérations militaires.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 784,
+        "output_tokens": 86
+      },
+      "en": "Macina appears in investigations documenting Wagner Group's operational presence in Mali and alleged involvement in mass casualty incidents. Local jihadist leaders in the region, including the JNIM emir of Macina, publicly accused Wagner mercenaries and Malian armed forces of responsibility for killings during the Moura massacre in 2023, marking early contestation of Wagner's military operations."
+    },
+    "moldavie": {
+      "fr": "La Moldavie est mentionnée comme site de déploiement opérationnel de tactiques hybrides russes, avec plus de 300 jeunes moldaves formés dans des camps paramilitaires en Bosnie et Serbie aux techniques de désordre urbain, drones incendiaires et fabrication d'explosifs, en préparation des interférences électorales de 2024. L'Église orthodoxe russe et le patriarcat de Moscou figurent également comme instruments d'influence politique auprès des diasporas moldaves lors des scrutins.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 1118,
+        "output_tokens": 92
+      },
+      "en": "Moldova became a target for hybrid warfare operations coordinated from the Balkans, with over 300 young Moldovans trained in urban disorder tactics, drone use, and explosives fabrication ahead of the 2024 elections, which faced unprecedented Russian interference. The Russian Orthodox Church, operating under Moscow's patriarchate, also engaged in coordinated religious and political influence during Moldova's electoral processes to counter pro-European positions."
+    },
+    "ndanga": {
+      "fr": "Ndanga apparaît comme un site de présence militaire conjointe entre les forces centrafricaines (FACA) et le groupe Wagner en janvier 2021. Le village est également mentionné en contexte de recherche géographique dans le secteur forestier de la République centrafricaine, lié aux activités d'exploitation du bois associées au réseau Wagner-Prigozhin.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 1009,
+        "output_tokens": 73
+      },
+      "en": "Ndanga is a village in the Central African Republic where Wagner Group and FACA forces were documented during military operations in January 2021. The location appears in investigations tracking Wagner's timber business operations in CAR, with references to forestry activities and military presence linked to the Prigozhin galaxy's commercial interests in the region."
+    },
+    "nia-ouro": {
+      "fr": "Nia-Ouro est mentionnée en tant que village du Mali où des violences ont été documentées lors d'opérations conjointes entre l'armée malienne (FAMa), des chasseurs Donso et des mercenaires russes de Wagner en septembre. Des rapports d'assaut contre des femmes du village ont été corroborés par des communications officielles de la FAMa confirmant la présence militaire dans la région de Mopti durant cette période.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 787,
+        "output_tokens": 82
+      },
+      "en": "Nia-Ouro appears in investigations documenting alleged abuses by Malian armed forces accompanied by Wagner operatives during counter-terrorism operations in the Mopti region. The village was reportedly the site of assaults against women by personnel identified as Russian mercenaries and Malian soldiers between September 1-15, corroborated by official military communications."
+    },
+    "niono": {
+      "fr": "Niono apparaît comme site d'opérations conjointes entre les forces armées maliennes et Wagner en février-mars, marquées par des arrestations massives, des pillages et des découvertes de fosses communes. Ces événements, documentés par des témoignages et des images circulant sur les réseaux sociaux, font partie du bilan des violations des droits humains accompagnant l'implantation de Wagner au Mali.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 764,
+        "output_tokens": 71
+      },
+      "en": "Niono features in investigations documenting Wagner's first year in Mali as a site of reported mass arrests and alleged extrajudicial killings. Between February and March, FAMa and Wagner forces conducted operations in the area resulting in arrests near local markets and discovery of mass graves, documented through witness testimonies and social media evidence."
     }
   }
 }

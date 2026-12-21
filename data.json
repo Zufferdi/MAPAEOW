@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "generated": "2026-12-17",
+    "generated": "2026-12-21",
     "source": "https://alleyesonwagner.org/wp-json/wp/v2",
     "articles_count": 103,
-    "places_count": 203,
+    "places_count": 200,
     "languages": {
       "fr": 52,
       "en": 49,
@@ -15,8 +15,8 @@
       "type_filter": true
     },
     "filter_stats": {
-      "dropped_by_frequency": 1051,
-      "dropped_by_type": 23
+      "dropped_by_frequency": 1050,
+      "dropped_by_type": 24
     },
     "reports": {
       "articles_with_drive_pdfs": 17,
@@ -3673,22 +3673,11 @@
       ]
     },
     {
-      "id": "la-chine",
-      "name": "La Chine",
-      "country": "France",
-      "lat": 48.0839536,
-      "lng": -1.3786545,
-      "articles": [
-        "alabuga-noeud-central-de-la-menace-hybride-russe",
-        "les-filieres-dacquisition-asiatiques-du-groupe-wagner"
-      ]
-    },
-    {
       "id": "macina",
       "name": "Macina",
-      "country": "Serbie",
-      "lat": 43.0867489,
-      "lng": 21.6287865,
+      "country": "Mali",
+      "lat": 13.9617,
+      "lng": -5.3583,
       "articles": [
         "one-year-of-wagner-in-mali",
         "un-an-de-wagner-au-mali"
@@ -3796,9 +3785,9 @@
     {
       "id": "ndanga",
       "name": "Ndanga",
-      "country": "Angola",
-      "lat": -12.9185815,
-      "lng": 15.2623691,
+      "country": "République centrafricaine",
+      "lat": 3.917753,
+      "lng": 17.154996,
       "articles": [
         "come-follow-the-redwood-trees-tracking-wagners-forestry-business-in-car",
         "wood-for-mercenaries-on-the-road-to-international-markets"
@@ -4099,28 +4088,6 @@
       "articles": [
         "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
         "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global"
-      ]
-    },
-    {
-      "id": "la-terre",
-      "name": "la Terre",
-      "country": "France",
-      "lat": 46.1679433,
-      "lng": -1.286087,
-      "articles": [
-        "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
-        "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran"
-      ]
-    },
-    {
-      "id": "leurope",
-      "name": "l’Europe",
-      "country": "France",
-      "lat": 48.4548311,
-      "lng": -2.0590025,
-      "articles": [
-        "la-libye-de-la-deuxieme-chance-pour-la-russie",
-        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
       ]
     }
   ]

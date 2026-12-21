@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "generated": "2026-12-17",
+    "generated": "2026-12-21",
     "model": "claude-haiku-4-5-20251001",
-    "total_entities": 303
+    "total_entities": 323
   },
   "summaries": {
     "wagner group": {
@@ -3337,6 +3337,226 @@
         "output_tokens": 70
       },
       "en": "The Mali National Human Rights Commission appears in investigations documenting alleged civilian killings during joint FAMA/Wagner operations in 2022, particularly the Goni-Habé massacre in September. The commission issued public statements addressing these violations, though investigations analyze its communications as containing unclear chronologies regarding military investigations into the incidents."
+    },
+    "fédération nationale des ivoiriens": {
+      "fr": "La Fédération Nationale des Ivoiriens d'Origine Étrangères est l'une des organisations fondées par Harouna Douamba en Côte d'Ivoire, intégrée au réseau d'influence GPCI soutenu par la Russie. Elle figure parmi les structures que Douamba a utilisées pour gérer le réseau GPCI historique aux côtés d'autres entités comme \"Aimons notre Afrique\" et la Coalition Afrique Engagée.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 4,
+        "input_tokens": 1195,
+        "output_tokens": 109
+      },
+      "en": "Fédération Nationale des Ivoiriens d'Origine Étrangères appears as one of several organizations founded by Harouna Douamba, the manager of the GPCI network of Russian media influence in Africa. The organization is documented as part of Douamba's operational structure alongside other entities like \"Aimons notre Afrique\" and Coalition Afrique Engagée, which together supported influence campaigns across the continent including in Ivory Coast and the Central African Republic."
+    },
+    "ibrahim traoré": {
+      "fr": "Ibrahim Traoré apparaît dans les enquêtes comme chef de la junte militaire du Burkina Faso, pour lequel des cadres de Wagner auraient négocié en décembre 2022 la fourniture de services de sécurité et de protection. Les opératives russes, logés à Ouaga 2000, auraient pour mission de protéger Traoré face aux tentatives de coups d'État et à la menace terroriste croissante, tandis que des discussions auraient impliqué des recherches de contreparties financières auprès d'installations locales.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 3,
+        "input_tokens": 1302,
+        "output_tokens": 92
+      },
+      "en": "Ibrahim Traoré appears in investigations documenting Wagner's deployment to Burkina Faso in late 2022, where Russian military personnel were reportedly stationed to protect him and the military junta against coup attempts and terrorist threats. He is also cited in the Mali investigation as a historical reference point in discussions of Russia-Mali military cooperation, though the specific details of his role in that context are not elaborated in the provided passages."
+    },
+    "al-qaeda": {
+      "fr": "Al-Qaïda apparaît dans les enquêtes uniquement par sa relation formelle avec la JNIM, coalition djihadiste sahélienne opérant au Mali. La documentation porte sur des affrontements entre Wagner et des combattants du JNIM en mars 2022 dans la région de Serma, sans détail sur les activités ou la stratégie d'Al-Qaïda elle-même.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 3,
+        "input_tokens": 1293,
+        "output_tokens": 90
+      },
+      "en": "Al-Qaeda appears in the investigations through its Sahelian affiliate JNIM (Jama'a Nusrat ul-Islam wa al-Muslimi). The investigations document a March 2022 confrontation in Mali's Serma area where JNIM fighters were reportedly killed by Wagner operatives, with visual evidence circulated through social media channels during Wagner's initial deployment phase in the country."
+    },
+    "konstantin malofeev": {
+      "fr": "Konstantin Malofeïev apparaît comme l'un des deux entrepreneurs d'influence majeurs ayant exporté l'Église orthodoxe russe en Afrique, aux côtés de Prigojine, jouant un rôle critique dans l'établissement de l'Exarchat patriarcal africain. Il est également identifié comme propriétaire de Tsargrad TV, média d'influence russe dont le contenu est massivement relayé par le Pravda Network, l'un des principaux vecteurs de désinformation russe opérant à l'échelle mondiale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 1252,
+        "output_tokens": 103
+      },
+      "en": "Konstantin Malofeev appears as a critical entrepreneur of influence in the Russian Orthodox Church's expansion into Africa, alongside Yevgeny Prigozhin, leveraging his status as a Kremlin-aligned oligarch and ultra-orthodox ideologue. His media outlet Tsargrad TV features prominently in the Pravda Network's content distribution infrastructure, ranking among top sources for Russian curated disinformation, suggesting involvement in Moscow's hybrid influence operations."
+    },
+    "sopa-ci": {
+      "fr": "Les passages fournis mentionnent SOPA-CI comme plateforme pro-russe créée en février 2024 à Abidjan, mais ne détaillent pas son rôle spécifique dans les enquêtes citées. Les deux enquêtes sur les maisons russes ne contiennent pas de contenu exploitable concernant ses activités, opérations ou implications concrètes dans le corpus documenté.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 828,
+        "output_tokens": 61
+      },
+      "en": "The passages provided do not contain specific details about SOPA-CI's activities, operations, or role within the investigations. While the entity is cited in both reports on Russian Houses and hybrid warfare in Ivory Coast, the extracts do not describe its documented involvement in these narratives."
+    },
+    "the information and communication office": {
+      "fr": "Le BIC est mentionné comme centre d'influence opéré par Wagner au sein de la présidence centrafricaine. Les enquêtes le citent en lien avec des réseaux de propagande russe en Afrique, notamment le GPCI, sans détailler ses activités spécifiques au-delà de son rôle dans l'infrastructure d'influence de Wagner en Afrique centrale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 786,
+        "output_tokens": 78
+      },
+      "en": "The Bureau d'Information et de Communication appears in investigations as a component of Russian influence operations in Central Africa, linked to the GPCI network identified as conducting propaganda activities across the Sahel region. Its role in coordinating informational campaigns and media manipulation in the Central African Republic positions it within a broader documented infrastructure of hybrid influence operations targeting African informational ecosystems."
+    },
+    "cpc": {
+      "fr": "Je dois vous signaler que les passages fournis ne contiennent pas de détails spécifiques sur comment la Coalition des patriotes pour le changement (CPC) apparaît dans ces enquêtes. Les deux enquêtes citées portent sur les activités forestières et commerciales de Wagner en Centrafrique, mais les extraits disponibles ne décrivent pas le rôle ou les interactions de la CPC dans ces contextes. Pour produire un résumé factuel conforme aux règles demandées, j'aurais besoin des passages textuels complets où la CPC est mentionnée.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 791,
+        "output_tokens": 69
+      },
+      "en": "Passages were not provided for this entity. Based on the investigation titles alone, the Coalition des patriotes pour le changement appears in investigations examining Wagner's timber operations in the Central African Republic, but the specific passages detailing its documented role, activities, or interactions within these investigations are needed to generate an accurate contextual summary."
+    },
+    "gspr": {
+      "fr": "Je n'ai pas accès aux passages textuels extraits des enquêtes mentionnées. Pour générer un résumé factuel et précis conformément aux règles strictes fixées, je dois disposer des citations exactes où le GSPR apparaît dans \"Wood for Mercenaries\" et \"Come follow the redwood trees\".\n\nPourriez-vous fournir les passages spécifiques où le GSPR est mentionné dans ces deux enquêtes ?",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 789,
+        "output_tokens": 127
+      },
+      "en": "I cannot generate the summary as requested because no PASSAGES from the investigations have been provided in your submission. You have listed two investigations that mention GSPR (\"Wood for Mercenaries\" and \"Come follow the redwood trees\"), but only their titles and descriptions are shown—not the actual text excerpts where GSPR is cited and its role described.\n\nTo write an accurate contextual summary following the stated rules, I need the specific passages extracted from these investigations that mention GSPR. Please provide those passages and I will synthesize them into 2 sentences (60–100 words)."
+    },
+    "spetsagregat llc": {
+      "fr": "Spetsagregat LLC, société russe basée à Saint-Pétersbourg, fournit des camions forestiers importés par Bois Rouge en République centrafricaine au cours de 2021-2022. L'enquête « Wood for Mercenaries » documente cette chaîne d'approvisionnement en équipements lourds reliant le fournisseur russe aux opérations forestières liées à l'écosystème Wagner-Prigozhin en Afrique centrale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 1006,
+        "output_tokens": 72
+      },
+      "en": "Spetsagregat LLC is a Russian supplier of forestry trucks imported by Bois Rouge, a timber company linked to Wagner operations in the Central African Republic, during 2021–2022. The company appears in investigations tracking equipment flows supporting Wagner's commercial and mercenary activities in CAR through the timber business supply chain."
+    },
+    "muzey chocolad llc": {
+      "fr": "Muzey Chocolad LLC apparaît comme entité du réseau logistique de Prigojine, identifiée via un numéro de téléphone partagé (+7 812 409-00-81) avec plusieurs autres structures incluant Broker Expert LLC et diverses sociétés liées à Lioubov Valentinovna Prigozhina. L'enquête sur les activités forestières de Wagner en Centrafrique et les opérations d'exportation de bois révèle ce maillage de sociétés civiles servant de façade administrative aux activités mercenaires.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 1031,
+        "output_tokens": 93
+      },
+      "en": "Muzey Chocolad LLC appears in investigations on Wagner's timber operations in Central African Republic as part of a network of entities linked through a shared phone number (+7 812 409-00-81) to Liubov Prigozhina and connected to the broader Prigozhin network. The company is documented in relation to Broker Expert LLC and other entities involved in Wagner's wood export business to international markets."
+    },
+    "magazin kupsov": {
+      "fr": "Magazin Kupsov Elisevykh LLC apparaît dans deux enquêtes sur les activités forestières de Wagner en Afrique centrale. La société, dirigée par Lioubov Prigojina, est identifiée via un numéro de téléphone (+7 (812) 409-00-81) partagé avec d'autres entités du réseau Prigozhin, établissant un lien dans l'infrastructure logistique documentée par les enquêtes sur le commerce du bois liée à Wagner et à la République centrafricaine.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 1254,
+        "output_tokens": 102
+      },
+      "en": "Magazin Kupsov Elisevykh LLC appears in investigations into Wagner's timber operations in the Central African Republic as part of a network of entities linked through a shared phone number (+7 (812) 409-00-81) with Liubov Prigozhina listed as owner and director. The company is documented in timber export investigations tracking how forestry business in CAR connects to the Wagner-Prigozhin network's commercial operations."
+    },
+    "soinvest llc": {
+      "fr": "Soinvest LLC apparaît dans les enquêtes sur l'activité forestière de Wagner en Afrique centrale comme entité du réseau logistique Prigojine, identifiée par son partage du numéro de téléphone +7 (812) 409-00-81 avec plusieurs autres sociétés liées à Evgeny Prigojine, Pavel Prigojine et Lioubov Valentinovna Prigozhina. L'enquête la situe dans le fonctionnement de ce réseau d'approvisionnement et d'exportation de bois depuis la République centrafricaine vers les marchés internationaux.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 1020,
+        "output_tokens": 82
+      },
+      "en": "Soinvest LLC appears in investigations tracking Wagner's timber operations in the Central African Republic. The company, owned by Liubov Prigozhina, is identified through shared contact telephone numbers linking it to a broader network of entities associated with the Prigozhin galaxy, including other commercial fronts involved in natural resource extraction and logistics supporting mercenary activities in Africa."
+    },
+    "concord llc": {
+      "fr": "Concord LLC apparaît dans deux enquêtes portant sur les activités forestières de Wagner en Afrique centrale. L'entité, dont Evgueni Prigojine est bénéficiaire ultime, est identifiée comme partie du réseau logistique connecté à la structure commerciale du groupe Wagner, notamment liée aux opérations d'exploitation du bois en République Centrafricaine et à leur commercialisation internationale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 1009,
+        "output_tokens": 85
+      },
+      "en": "Concord LLC appears in investigations of Wagner's timber operations in the Central African Republic, with Evgeny Prigozhin identified as its ultimate beneficiary. The company is documented as part of a network of entities linked through shared contacts, including the commercial director of Bois Rouge, a forestry venture connected to Wagner's economic activities in CAR tracked across 2022 investigations."
+    },
+    "synthesia": {
+      "fr": "Synthesia a fourni ses services de génération vidéo par intelligence artificielle pour produire une vidéo de propagande en faveur du gouvernement de Transition burkinabè, mettant en scène des personnages générés par IA récitant des messages de soutien. Cette vidéo, partagée sur Facebook en janvier 2023 par un influenceur politique, s'inscrit dans une campagne informationnelle orchestrée visant l'écosystème médiatique burkinabè, parallèlement à du contenu pro-Wagner.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 1177,
+        "output_tokens": 101
+      },
+      "en": "Synthesia's AI-generated video services were used to produce content featuring artificial people reciting messages supporting Burkina Faso's Transition government, uploaded to Facebook in January 2023 by a Burkinabè political influencer based in the United States before removal. The company's technology was deployed as part of an orchestrated inauthentic campaign targeting Burkinabè social media users during a documented period of manipulated information pressure in the country."
+    },
+    "alexander zalichev": {
+      "fr": "Alexander Zalichev, champion de tir et tireur d'élite russe, apparaît dans les enquêtes sur les diamants de Prigojine en Centrafrique comme mercenaire de Wagner listé dans le réseau opérationnel. Il est documenté sur une photographie aux côtés d'autres cadres du dispositif, notamment Evgeny Kopot et Dimitri Sytyi, dans le contexte des activités d'extraction et d'export de diamants en RCA entre 2021 et 2022.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 1281,
+        "output_tokens": 84
+      },
+      "en": "Alexander Zalichev appears in investigations of Prigozhin's diamond operations in the Central African Republic, documented in December 2022 reports examining Diamville's export activities and Russian network. He is identified as a Wagner mercenary and shooting champion associated with other operatives including Evgeny Kopot and Dimitri Sytyi in CAR-based operations."
+    },
+    "ibrahim boubacar keïta": {
+      "fr": "Ibrahim Boubacar Keïta apparaît dans les enquêtes sur Wagner au Mali comme le président destitué par le coup d'État militaire d'août 2020 qui a marqué le début de la période tumultueuse précédant l'arrivée des opératives Wagner. Son départ du pouvoir s'inscrit dans le contexte politique qui a conduit à la formation d'une administration de transition cherchant à réorienter les alliances du Mali, notamment en rompant avec les partenaires occidentaux.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 963,
+        "output_tokens": 91
+      },
+      "en": "Ibrahim Boubacar Keïta is documented in AEOW investigations as the former president of Mali deposed during the August 2020 military coup carried out by members of the Malian armed forces. This event is framed as the opening of a turbulent period that preceded Wagner's arrival in Mali and the subsequent formation of a junta under Colonel Assimi Goita in May 2021."
+    },
+    "viktor popov": {
+      "fr": "Viktor Popov est un géologue russe chargé par Wagner de prospecter des mines d'or au Mali depuis 2021 dans le cadre d'une stratégie de financement des opérations du groupe. Aux côtés de Serguei Laktionov, il négocie l'accès à trois permis miniers majeurs : Fekola (exploitée par B2Gold) et Loulo-Gounkoto (exploitée par Barrick Gold), par l'intermédiaire des sociétés Alpha Development et Marko Mining créées entre fin 2021 et avril 2022.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 973,
+        "output_tokens": 103
+      },
+      "en": "Viktor Popov, a Russian geologist, was tasked by Wagner to prospect gold mines in Mali beginning in 2021 through companies Alpha Development and Marko Mining. He and fellow geologist Serguei Laktionov sought negotiating rights to major concessions including Fekola (B2Gold) and Loulo-Gounkoto (Barrick Gold), as part of Wagner's strategy to finance operations through natural resource exploitation in the country."
+    },
+    "fekola": {
+      "fr": "La mine de Fekola est mentionnée dans les enquêtes sur l'arrivée et l'expansion de Wagner au Mali comme l'un des trois permis aurifères d'intérêt stratégique pour le groupe. Elle apparaît dans le contexte des enjeux économiques de la présence du groupe en Afrique de l'Ouest, aux côtés des mines de Loulo-Gounkoto et Syama, sans détails opérationnels spécifiques documentés dans les passages fournis.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 1032,
+        "output_tokens": 75
+      },
+      "en": "Fekola mine appears in investigations as one of three major gold mining permits in Mali identified as targets of Wagner's strategic interests following the group's arrival in the country around September 2021. The investigations reference the mine in the context of analyzing Wagner's potential economic objectives in Mali, though they do not detail specific operational activities or control attempts at the site."
+    },
+    "cma": {
+      "fr": "Les enquêtes citent la CMA comme acteur présent au Mali durant la période d'arrivée de Wagner, sans détailler ses interactions spécifiques avec le groupe privé russe. Les passages fournis ne décrivent pas le rôle concret de la CMA dans les opérations documentées, limitant l'analyse à sa présence dans le contexte d'expansion de Wagner et des rapports d'abus documentés entre 2021 et 2022.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 802,
+        "output_tokens": 67
+      },
+      "en": "The investigations document CMA's presence in Mali during Wagner's first year of deployment, with references to the armed coalition's circulation axes intersecting with Wagner positions following the French military withdrawal. However, the provided passages do not detail CMA's specific role, interactions, or activities in relation to Wagner operations during this period."
+    },
+    "hamadoun kouffa": {
+      "fr": "Hamadoun Kouffa, émir du JNIM dans la région du Macina, apparaît en juin 2022 dans les enquêtes Wagner au Mali suite au massacre de Moura. Il publie une vidéo accusant explicitement les mercenaires de Wagner et les Forces armées maliennes d'être responsables de la tuerie, affirmant que seule une trentaine de combattants djihadistes étaient présents lors des événements. Cette accusation intervient dans le contexte de rapports généralisés d'abus et de massacres accompagnant l'arrivée et l'expansion de Wagner au Mali.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-21",
+        "articles_count": 2,
+        "input_tokens": 1340,
+        "output_tokens": 111
+      },
+      "en": "Hamadoun Kouffa, JNIM emir of the Macina region, appears in investigations documenting Wagner's first year in Mali (2021–2022) in relation to the Moura massacre. In a video released in June 2022, Kouffa publicly accused Wagner mercenaries and the Malian armed forces (FAMa) of responsibility for the massacre, claiming only approximately 30 jihadists were present during the events and that hundreds of civilians were killed."
     }
   }
 }

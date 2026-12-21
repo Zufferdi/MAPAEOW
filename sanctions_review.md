@@ -1,6 +1,6 @@
 # Revue des correspondances sanctions
 
-_Généré le 2026-12-17 par `match_sanctions.py`._
+_Généré le 2026-12-21 par `match_sanctions.py`._
 
 Correspondances de **nom** trouvées automatiquement : à vérifier (date de naissance, pays, fonctions) avant de les ajouter à `sanctions_curation.json` → `confirm` (ou `reject` pour un homonyme).
 
@@ -30,20 +30,20 @@ Correspondances de **nom** trouvées automatiquement : à vérifier (date de nai
 
 | id | nom OpenSanctions | score | pays | naissance | listes |
 |---|---|---|---|---|---|
-| [`ua-nsdc-36702-ivanov-andrij-oleksijovic`](https://www.opensanctions.org/entities/ua-nsdc-36702-ivanov-andrij-oleksijovic/) | Ivanov Andrei | 100.0 | ru | 2000-10-20 | Ukraine NSDC State Register of Sanctions |
 | [`NK-QhjnWfQavuSu9MySCaRvhv`](https://www.opensanctions.org/entities/NK-QhjnWfQavuSu9MySCaRvhv/) | Ivanov Andrei | 100.0 | ru | 1975-11-23 | Ukraine NSDC State Register of Sanctions |
 | [`NK-9xeBhqoitBu38LUuYuxUeb`](https://www.opensanctions.org/entities/NK-9xeBhqoitBu38LUuYuxUeb/) | Andrey Nikolaevich IVANOV | 100.0 | ru | 1981-02-26 | Belgian Financial Sanctions, Canadian Consolidated Autonomous Sanctions List, EU Consolidated Travel Bans, EU Council Official Journal Sanctioned Entities… |
+| [`ua-nsdc-36702-ivanov-andrij-oleksijovic`](https://www.opensanctions.org/entities/ua-nsdc-36702-ivanov-andrij-oleksijovic/) | Ivanov Andrei | 100.0 | ru | 2000-10-20 | Ukraine NSDC State Register of Sanctions |
 
 ## Alexander Ivanov (`alexander ivanov`, PERSON, 3 mentions)
 > Directeur de la Communauté des officiers pour la sécurité internationale (COSI), vitrine des « instructeurs » russes formant les forces centrafricaines.
 
 | id | nom OpenSanctions | score | pays | naissance | listes |
 |---|---|---|---|---|---|
-| [`NK-fzGT4Q6Tc7aQGQfNH9u7UD`](https://www.opensanctions.org/entities/NK-fzGT4Q6Tc7aQGQfNH9u7UD/) | Aleksandr Grigorevich IVANOV | 100.0 | ru | 1945-11-03 | EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), French National Asset Freezing System, Monaco National Fund Freezing List… |
-| [`NK-SvA2wLzJzJ3JgAY2uptw5i`](https://www.opensanctions.org/entities/NK-SvA2wLzJzJ3JgAY2uptw5i/) | Ivanov Aleksandr | 100.0 | ru | 1983-05-24 | Ukraine NSDC State Register of Sanctions |
-| [`Q17198200`](https://www.opensanctions.org/entities/Q17198200/) | Ivanov Aleksandr | 100.0 | ru | 1994-10-29 | Ukraine NSDC State Register of Sanctions |
 | [`NK-VsSTRe8h75ucBtnvs4VWo2`](https://www.opensanctions.org/entities/NK-VsSTRe8h75ucBtnvs4VWo2/) | Ivanov Aleksandr | 100.0 | ru | 1980-06-20 | Ukraine NSDC State Register of Sanctions |
+| [`Q17198200`](https://www.opensanctions.org/entities/Q17198200/) | Ivanov Aleksandr | 100.0 | ru | 1994-10-29 | Ukraine NSDC State Register of Sanctions |
 | [`NK-Hnstfh9FvZQXhg9cfBC6zK`](https://www.opensanctions.org/entities/NK-Hnstfh9FvZQXhg9cfBC6zK/) | Aleksandr Sergeevich IVANOV | 100.0 | ru | 1941-10-23 | EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), French National Asset Freezing System, Monaco National Fund Freezing List… |
+| [`NK-SvA2wLzJzJ3JgAY2uptw5i`](https://www.opensanctions.org/entities/NK-SvA2wLzJzJ3JgAY2uptw5i/) | Ivanov Aleksandr | 100.0 | ru | 1983-05-24 | Ukraine NSDC State Register of Sanctions |
+| [`NK-fzGT4Q6Tc7aQGQfNH9u7UD`](https://www.opensanctions.org/entities/NK-fzGT4Q6Tc7aQGQfNH9u7UD/) | Aleksandr Grigorevich IVANOV | 100.0 | ru | 1945-11-03 | EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), French National Asset Freezing System, Monaco National Fund Freezing List… |
 
 ## Yana Nikitina (`yana nikitina`, PERSON, 3 mentions)
 > Dirige une société de la galaxie Prigojine tout en étant employée de Mercury LLC, montage typique des structures de paiement de Wagner (Bois Rouge).
@@ -57,9 +57,9 @@ Correspondances de **nom** trouvées automatiquement : à vérifier (date de nai
 
 | id | nom OpenSanctions | score | pays | naissance | listes |
 |---|---|---|---|---|---|
+| [`NK-ncB6saL459UrpWpopB8bsR`](https://www.opensanctions.org/entities/NK-ncB6saL459UrpWpopB8bsR/) | AL QA'IDA | 100.0 | af |  | Argentina RePET Sanctions, Australia Listed Terrorist Organisations, Australian Sanctions Consolidated List, Belgian Financial Sanctions… |
 | [`NK-jcmkhF6K5ermMMotyGDboL`](https://www.opensanctions.org/entities/NK-jcmkhF6K5ermMMotyGDboL/) | Al-Qaida in the Arabian Peninsula | 100.0 | sa, ye |  | Australia Listed Terrorist Organisations, Australian Sanctions Consolidated List, Belgian Financial Sanctions, Canadian Listed Terrorist Entities… |
 | [`NK-igizhcetme47dU7yQ6a427`](https://www.opensanctions.org/entities/NK-igizhcetme47dU7yQ6a427/) | Al-Qa'ida in the Indian Subcontinent | 100.0 | af, bd, in, mm, pk |  | Australia Listed Terrorist Organisations, Australian Sanctions Consolidated List, Belgian Financial Sanctions, Canadian Listed Terrorist Entities… |
-| [`NK-ncB6saL459UrpWpopB8bsR`](https://www.opensanctions.org/entities/NK-ncB6saL459UrpWpopB8bsR/) | AL QA'IDA | 100.0 | af |  | Argentina RePET Sanctions, Australia Listed Terrorist Organisations, Australian Sanctions Consolidated List, Belgian Financial Sanctions… |
 
 ## Mikhaïl Dorofeïev (`mikhail dorofeev`, PERSON, 2 mentions)
 > Directeur adjoint de PSB, banque russe de la défense, présent selon African Intelligence lors d'une réunion secrète à Antananarivo.
@@ -111,11 +111,11 @@ Correspondances de **nom** trouvées automatiquement : à vérifier (date de nai
 
 | id | nom OpenSanctions | score | pays | naissance | listes |
 |---|---|---|---|---|---|
+| [`NK-9h4jM3AFgPy3fyfNro9MRH`](https://www.opensanctions.org/entities/NK-9h4jM3AFgPy3fyfNro9MRH/) | Hamid Homayunfal | 90.0 | ir | 1987-02-14 | Taiwan Strategic High-Tech Commodities Entity List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL) |
+| [`NK-WdDoC5cMsYomamFJVxwupn`](https://www.opensanctions.org/entities/NK-WdDoC5cMsYomamFJVxwupn/) | Hamid 'Abdallah Ahmad Al-'Ali | 90.0 | kw | 1960-01-20 | Argentina RePET Sanctions, Australian Sanctions Consolidated List, Belgian Financial Sanctions, EU Consolidated Travel Bans… |
 | [`NK-DbY9gqAiqRKSZ4qWmbkaio`](https://www.opensanctions.org/entities/NK-DbY9gqAiqRKSZ4qWmbkaio/) | Hamed Abdollahi | 90.0 | ir | 1960-08-11 | Argentina RePET Sanctions, Australian Sanctions Consolidated List, Belgian Financial Sanctions, Canadian Consolidated Autonomous Sanctions List… |
-| [`NK-njaEFhuZrRqVhzyJZhGXvF`](https://www.opensanctions.org/entities/NK-njaEFhuZrRqVhzyJZhGXvF/) | Hamed Ghashghavi | 90.0 | ir | 1989-04-23 | Taiwan Strategic High-Tech Commodities Entity List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL) |
 | [`NK-Ht9xcFYnDgXzLBTJ72QB5T`](https://www.opensanctions.org/entities/NK-Ht9xcFYnDgXzLBTJ72QB5T/) | Sabri Mohammad Hamed | 90.0 | ir | 1985-04-06 | Ukraine NSDC State Register of Sanctions |
 | [`NK-WRNxaVRCKDF9zikpJoxCUM`](https://www.opensanctions.org/entities/NK-WRNxaVRCKDF9zikpJoxCUM/) | Ahmed Afraah | 90.0 | mv | 1985-08-17 | Taiwan Strategic High-Tech Commodities Entity List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL) |
-| [`NK-NKAfQGcKFzeRHncqXwDi57`](https://www.opensanctions.org/entities/NK-NKAfQGcKFzeRHncqXwDi57/) | Hamed Zargar Bab Aldashti | 90.0 | ae, ir | 1977-04-27 | Taiwan Strategic High-Tech Commodities Entity List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL) |
 
 ## Hamadoun Kouffa (`hamadoun kouffa`, PERSON, 2 mentions)
 > Prédicateur peul malien, fondateur du Front de Libération du Macina (intégré au JNIM), chef djihadiste majeur dans le centre du Mali.
