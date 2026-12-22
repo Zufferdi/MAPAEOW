@@ -607,6 +607,7 @@ def enrich_articles_with_drive_reports(articles: list, raw_posts: list[dict],
         slug = post.get("slug") or str(post["id"])
         raw_html_by_slug[slug] = post.get("content", {}).get("rendered", "")
 
+    tried_this_run: set[str] = set()
     for art in articles:
         raw_html = raw_html_by_slug.get(art.id, "")
         drive_ids = extract_drive_links(raw_html)
@@ -619,12 +620,15 @@ def enrich_articles_with_drive_reports(articles: list, raw_posts: list[dict],
             # Un PDF dont le texte est vide (téléchargement raté, scan) est retenté à chaque run
             cached_ok = (fid in reports_cache and reports_cache[fid].get("extractor") == PDF_EXTRACTOR
                          and bool((reports_cache[fid].get("text") or "").strip()))
+            if fid in tried_this_run and not cached_ok:
+                continue   # déjà tenté (en vain) pour une autre version de l'enquête
             if cached_ok and not refresh:
                 # Déjà extrait
                 cached = reports_cache[fid]
                 if cached.get("text") and clean_report_text(cached["text"]):
                     added.append(clean_report_text(cached["text"]))
             else:
+                tried_this_run.add(fid)
                 print(f"[drive] téléchargement PDF {fid} (article : {art.id})")
                 text = fetch_report_text(fid)
                 old = reports_cache.get(fid, {})

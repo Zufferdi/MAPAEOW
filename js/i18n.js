@@ -115,7 +115,7 @@ const I18N = {
     sidebar_copied: "Copié !",
     sidebar_read: "Lire l'enquête →",
     sidebar_no_articles_lang: "Aucune enquête disponible en français pour ce lieu.",
-    sidebar_show_other_lang: "Versions dans d'autres langues",
+    sidebar_show_other_lang: "Autres versions (traductions, republications)",
 
     // Stats panel
     stats_section_monthly: "Enquêtes par mois",
@@ -281,7 +281,7 @@ const I18N = {
     sidebar_copied: "Copied!",
     sidebar_read: "Read the investigation →",
     sidebar_no_articles_lang: "No investigation available in English for this location.",
-    sidebar_show_other_lang: "Versions in other languages",
+    sidebar_show_other_lang: "Other versions (translations, reposts)",
 
     stats_section_monthly: "Investigations per month",
     stats_section_categories: "Categories",
