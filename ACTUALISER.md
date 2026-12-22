@@ -3,7 +3,7 @@
 **C'est automatique** : chaque lundi à 04:00 UTC, GitHub relit les articles du
 site (une requête par seconde, environ 8 requêtes) puis met à jour lieux,
 entités, résumés, sanctions et carte. Pour ne pas attendre lundi : onglet
-**Actions → Update map data → Run workflow**, cocher **refresh**.
+**Actions → Update map data → Run workflow**, sans rien cocher : chaque run relit le site.
 
 Note technique : le site renvoyait sa page d'accueil au lieu des données dès
 qu'on lui demandait une liste de champs (`_fields=…`). On ne le fait plus ; les

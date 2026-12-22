@@ -94,11 +94,10 @@ const Timeline = (() => {
       const h = (b.count / maxCount) * innerH;
       const y = PAD_TOP + innerH - h;
       let cls = 'timeline-bar';
-      if (filtered) {
-        if (i >= leftIdx && i <= rightIdx) cls += ' in-range';
-        else if (range2 && i >= leftIdx2 && i <= rightIdx2) cls += ' in-range-2';
-        else cls += ' out-of-range';
-      }
+      // Toujours coloré : sans filtre de date, toute la période est sélectionnée
+      if (i >= leftIdx && i <= rightIdx) cls += ' in-range';
+      else if (range2 && i >= leftIdx2 && i <= rightIdx2) cls += ' in-range-2';
+      else cls += ' out-of-range';
       return `<rect class="${cls}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(barW - 1).toFixed(1)}" height="${h.toFixed(1)}" />`;
     }).join('');
 
