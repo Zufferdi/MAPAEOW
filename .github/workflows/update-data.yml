@@ -190,6 +190,14 @@ jobs:
             python -u generate_entity_summaries.py --lang "$LANG" $MODE_ARGS
           done
 
+      - name: Version anglaise (noms de lieux, pays, notes)
+        # Traduit seulement ce qui manque (cache/translations_en.json) ; sans clé API,
+        # applique le cache. Non bloquant.
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -u translate_en.py
+
       - name: Match sanctions (OpenSanctions)
         # Sur schedule : toujours. Sur dispatch : selon input (défaut oui).
         # Non bloquant : si OpenSanctions est indisponible, la carte est quand même mise à jour.
