@@ -157,7 +157,7 @@ const state = {
     dateRange: null,        // primary range
     dateRange2: null,       // for compare mode
   },
-  layers: { heat: true, markers: true, links: false, cats: true, gold: false },
+  layers: { heat: true, markers: true, links: false, cats: true, gold: false, forest: false },
   focusGroup: null,       // vue d'une seule enquête (groupe de traductions)
   showCountries: false,   // pays atténués par défaut, toggle dans la filterbar
   selectedPlaceId: null,
@@ -182,6 +182,8 @@ let heatLayer = null;
 let markerLayer;
 let linkLayer;
 let goldLayer;
+let forestLayer = null;   // perte de couvert forestier (Global Forest Watch), créée à la demande
+let forestYears = '';
 let GOLD = null;   // data/or.json (UN Comtrade), chargé par boot.js
 let placeMarkers = {};
 let cooccLinkRefs = [];   // pour highlight focus narrative
@@ -241,6 +243,7 @@ function readUrlState() {
     state.layers.links = ls.includes('links');
     state.layers.cats = ls.includes('cats');
     state.layers.gold = ls.includes('gold');
+    state.layers.forest = ls.includes('forest');
   }
   if (params.has('inv')) state.focusGroup = params.get('inv');
   if (params.has('countries')) state.showCountries = params.get('countries') === '1';
@@ -268,7 +271,8 @@ function writeUrlState() {
     if (state.layers.links) layers.push('links');
     if (state.layers.cats) layers.push('cats');
     if (state.layers.gold) layers.push('gold');
-    const defaultLayers = state.layers.heat && state.layers.markers && !state.layers.links && state.layers.cats && !state.layers.gold;
+    if (state.layers.forest) layers.push('forest');
+    const defaultLayers = state.layers.heat && state.layers.markers && !state.layers.links && state.layers.cats && !state.layers.gold && !state.layers.forest;
     if (!defaultLayers) params.set('layers', layers.join(','));
     if (state.showCountries) params.set('countries', '1');
     if (state.sidebarTab === 'stats') params.set('tab', 'stats');
@@ -346,11 +350,16 @@ let splashStarted = false;
 async function runSplash() {
   if (splashStarted) return;
   splashStarted = true;
-  await new Promise(r => setTimeout(r, 1200));
-  await animateCounter(DATA.articles.filter(a => !a.source).length, t('splash_articles'));
-  await new Promise(r => setTimeout(r, 250));
-  await animateCounter(DATA.places.length, t('splash_places'));
-  await new Promise(r => setTimeout(r, 600));
+  // Visiteur qui revient, ou lien vers un lieu : la carte tout de suite (plus de 4 s d'attente
+  // avant). Première visite : un seul compteur, le nombre d'enquêtes, comme dans l'en-tête.
+  const quick = !!state.selectedPlaceId || shouldSkipLanding();
+  if (!quick) {
+    await new Promise(r => setTimeout(r, 400));
+    await animateCounter(countInvestigations(DATA.articles), t('splash_articles'), 900);
+    await new Promise(r => setTimeout(r, 300));
+  } else {
+    await new Promise(r => setTimeout(r, 150));
+  }
   document.getElementById('splash').classList.add('hidden');
   setTimeout(() => { state.initialLoad = false; }, 2000);
 }
@@ -884,6 +893,76 @@ function renderGold() {
   }
 }
 
+// ─── Couche « Déforestation » : Global Forest Watch (UMD tree cover loss) ─────────
+// Tuiles publiques de GFW, où chaque pixel code l'année de la perte (bleu = année − 2000)
+// et son intensité (rouge). On ne dessine que les pertes des années choisies sur la frise
+// (sinon 2018 à aujourd'hui : l'arrivée de Wagner en Centrafrique).
+const FOREST_URL = 'https://tiles.globalforestwatch.org/umd_tree_cover_loss/latest/dynamic/{z}/{x}/{y}.png';
+function forestRange() {
+  const last = new Date().getFullYear() - 1;
+  if (state.filters.dateRange) {
+    return [Math.max(2001, parseInt(state.filters.dateRange[0].slice(0, 4), 10)),
+            Math.min(last, parseInt(state.filters.dateRange[1].slice(0, 4), 10))];
+  }
+  return [2018, last];
+}
+const ForestLayer = L.GridLayer.extend({
+  createTile(coords, done) {
+    const tile = document.createElement('canvas');
+    const size = this.getTileSize();
+    tile.width = size.x; tile.height = size.y;
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    img.onload = () => {
+      try {
+        const ctx = tile.getContext('2d');
+        ctx.drawImage(img, 0, 0, size.x, size.y);
+        const px = ctx.getImageData(0, 0, size.x, size.y);
+        const d = px.data;
+        const [y0, y1] = forestRange();
+        const b0 = y0 - 2000, b1 = y1 - 2000;
+        for (let i = 0; i < d.length; i += 4) {
+          const yr = d[i + 2], inten = d[i];
+          if (d[i + 3] && yr >= b0 && yr <= b1 && inten > 0) {
+            d[i] = 224; d[i + 1] = 69; d[i + 2] = 123;
+            d[i + 3] = Math.min(235, 70 + inten * 1.6);
+          } else {
+            d[i + 3] = 0;
+          }
+        }
+        ctx.putImageData(px, 0, 0);
+        done(null, tile);
+      } catch (e) { done(e, tile); }
+    };
+    img.onerror = () => done(null, tile);
+    const z = coords.z;
+    img.src = FOREST_URL.replace('{z}', z).replace('{x}', coords.x).replace('{y}', coords.y);
+    return tile;
+  },
+});
+function renderForest() {
+  const legend = document.getElementById('legend-forest');
+  if (!map) return;
+  if (!state.layers.forest) {
+    if (forestLayer && map.hasLayer(forestLayer)) map.removeLayer(forestLayer);
+    if (legend) legend.style.display = 'none';
+    return;
+  }
+  if (!forestLayer) {
+    forestLayer = new ForestLayer({ tileSize: 512, zoomOffset: -1, minZoom: 2, maxNativeZoom: 12, opacity: 0.9,
+      attribution: 'Hansen / UMD / Google / USGS / NASA · <a href="https://www.globalforestwatch.org/" target="_blank" rel="noopener">Global Forest Watch</a>' });
+  }
+  if (!map.hasLayer(forestLayer)) forestLayer.addTo(map);
+  const years = forestRange().join('-');
+  if (years !== forestYears) { forestYears = years; forestLayer.redraw(); }
+  if (legend) {
+    legend.style.display = '';
+    const [a, b] = forestRange();
+    document.getElementById('legend-forest-text').innerHTML =
+      `<span class="legend-forest-swatch"></span>${t('forest_period')} ${a}–${b}<div class="legend-gold-note">${escapeHtml(t('forest_note'))}</div>`;
+  }
+}
+
 function renderLinks(filteredPlaces) {
   linkLayer.clearLayers();
   cooccLinkRefs = [];
@@ -1106,6 +1185,7 @@ function render() {
   renderCompareLayers();
   renderLinks(places);
   renderGold();
+  renderForest();
   renderStats(places, validArticleIds);
   renderFilterBar();
   renderTopPlaces(places);

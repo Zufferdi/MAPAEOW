@@ -350,12 +350,21 @@
         <input type="search" id="search" placeholder="Rechercher un lieu..." data-i18n-placeholder="search_placeholder">
         <kbd>/</kbd>
       </div>
-      <div class="toggle-group" role="group" aria-label="Couches" data-i18n-aria="group_layers">
-        <button data-layer="heat" class="active" data-i18n="layer_heatmap">Heatmap</button>
-        <button data-layer="markers" class="active" data-i18n="layer_points">Points</button>
-        <button data-layer="links" data-i18n="layer_links">Liens</button>
-        <button data-layer="gold" data-i18n="layer_gold" id="gold-btn" hidden data-i18n-title="layer_gold_title" title="Flux d'or déclarés (UN Comtrade)">Or</button>
-        <button data-layer="cats" class="active" data-i18n="layer_cats">Catégories</button>
+      <!-- Couches : un seul bouton, un menu à cocher (l'en-tête était trop chargé) -->
+      <div class="layers-menu" id="layers-menu">
+        <button class="layers-btn" id="layers-btn" aria-haspopup="true" aria-expanded="false" aria-controls="layers-panel">
+          <span data-i18n="group_layers_btn">Couches</span> <span class="layers-count" id="layers-count"></span> <span class="caret">▾</span>
+        </button>
+        <div class="layers-panel" id="layers-panel" role="group" aria-label="Couches" data-i18n-aria="group_layers">
+          <div class="layers-panel-title" data-i18n="layers_investigations">Enquêtes</div>
+          <button data-layer="markers" class="active"><span class="tick"></span><span data-i18n="layer_points">Points</span><kbd>M</kbd></button>
+          <button data-layer="heat" class="active"><span class="tick"></span><span data-i18n="layer_heatmap">Heatmap</span><kbd>H</kbd></button>
+          <button data-layer="cats" class="active"><span class="tick"></span><span data-i18n="layer_cats">Catégories</span></button>
+          <button data-layer="links"><span class="tick"></span><span data-i18n="layer_links">Liens</span><kbd>L</kbd></button>
+          <div class="layers-panel-title" data-i18n="layers_context">Contexte</div>
+          <button data-layer="gold" id="gold-btn" hidden data-i18n-title="layer_gold_title" title="Flux d'or déclarés (UN Comtrade)"><span class="tick"></span><span data-i18n="layer_gold">Or</span><small data-i18n="layer_gold_src">UN Comtrade</small></button>
+          <button data-layer="forest" id="forest-btn" data-i18n-title="layer_forest_title" title="Perte de couvert forestier (Global Forest Watch)"><span class="tick"></span><span data-i18n="layer_forest">Déforestation</span><small>Global Forest Watch</small></button>
+        </div>
       </div>
       <div class="toggle-group" role="group" aria-label="Modes" data-i18n-aria="group_modes">
         <button id="compare-btn" class="compare-btn" data-i18n="layer_compare">Compare</button>
@@ -408,6 +417,10 @@
           <button class="legend-toggle" id="legend-toggle" aria-label="Replier" data-i18n-aria="aria_collapse">−</button>
         </div>
         <div class="legend-body">
+          <div class="legend-section" id="legend-forest" style="display:none">
+            <div class="legend-section-label" data-i18n="legend_forest">Perte de couvert forestier (Global Forest Watch)</div>
+            <div class="legend-gold-text" id="legend-forest-text"></div>
+          </div>
           <div class="legend-section" id="legend-gold" style="display:none">
             <div class="legend-section-label" data-i18n="legend_gold">Flux d'or déclarés (UN Comtrade)</div>
             <div class="legend-gold-text" id="legend-gold-text"></div>
