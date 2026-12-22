@@ -379,8 +379,12 @@ sont relues ; après une modification de la curation, la validation est seulemen
   Hansen / UMD), décodées dans le navigateur : seules les pertes des années choisies sur la frise
   sont dessinées (par défaut 2018 à aujourd'hui). Aucune donnée n'est stockée dans le dépôt.
 - **Réseau d'un acteur** (index) : graphe généré pour chaque fiche à partir des relations
-  validées (trait plein, flèche dans le sens de la relation), des relations entre ses voisins, et
-  des entités souvent citées avec lui (pointillés). Clic sur un nœud : sa fiche.
+  validées (trait plein, flèche dans le sens de la relation) et des entités souvent citées avec
+  lui (pointillés). Un clic sur un nœud déploie ses propres relations dans le même graphe (de
+  proche en proche, 90 nœuds au plus) ; le panneau dessous ouvre sa fiche ou le chemin.
+- **Chemin entre deux acteurs** (`entities/chemin.html?de=…&a=…`) : les plus courts
+  enchaînements de relations validées, chacune avec son passage et sa source. À défaut, le
+  chemin par les enquêtes communes, signalé comme n'établissant aucun lien.
 
 ### Curer les données
 

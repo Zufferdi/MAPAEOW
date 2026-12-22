@@ -843,3 +843,33 @@ main {
 .eg-l-o { background: #1c2740; border: 1.5px solid #7fa8ff; }
 .eg-l-s { border: 2px solid var(--sanction, #ff5a5a); }
 @media print { .ego-graph { background: none; border-color: #ccc; } .eg-node text, .eg-verb { stroke: #fff; fill: #111; } }
+
+/* Explorateur du réseau */
+.eg-hint { font-family: var(--sans, sans-serif); text-transform: none; letter-spacing: 0; font-size: 11px; color: var(--text-faint); margin-left: 8px; }
+.eg-wrap { position: relative; }
+.ego-graph { aspect-ratio: 4 / 3; max-height: 460px; }
+.eg-large .ego-graph { max-height: 78vh; aspect-ratio: 1 / 1; }
+.eg-tools { position: absolute; top: 8px; right: 8px; display: flex; gap: 6px; }
+.eg-tool { font: inherit; font-size: 11px; background: rgba(10,11,14,.85); color: var(--text-dim); border: 1px solid var(--border); border-radius: 4px; padding: 3px 8px; cursor: pointer; }
+.eg-tool:hover, .eg-tool[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+.eg-node { cursor: pointer; outline: none; }
+.eg-root circle { fill: var(--accent, #ff8a3d); stroke: #fff; stroke-width: 2; }
+.eg-root text { font-size: 13px; font-weight: 600; }
+.eg-expanded circle { stroke-dasharray: 2 2; stroke-width: 2.5; }
+.eg-selected circle { stroke: #fff; stroke-width: 3; }
+.eg-selected text { fill: var(--accent, #ff8a3d); font-weight: 600; }
+.eg-node:focus circle { stroke: #fff; }
+.eg-edge.eg-hot { opacity: 1; stroke-width: 2.2; }
+.eg-co.eg-hot { stroke: var(--text-dim); }
+.eg-l-x { width: 9px; height: 9px; border-radius: 50%; border: 2px dashed var(--text-dim); }
+.eg-panel { margin-top: 8px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 6px; font-size: 13px; }
+.eg-panel-head { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.eg-panel-muted { color: var(--text-faint); font-size: 12px; }
+.eg-panel-sanc { color: var(--sanction, #ff5a5a); }
+.eg-panel-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 4px; }
+.eg-panel-actions .action-btn { text-decoration: none; font-size: 12px; padding: 5px 10px; }
+.eg-panel-rels { margin: 6px 0 0; padding-left: 18px; color: var(--text-dim); line-height: 1.6; }
+.eg-panel-rels em { color: var(--accent); font-style: normal; }
+.eg-panel-rels a { color: var(--accent); }
+@media print { .eg-tools, .eg-panel, .eg-hint { display: none; } }
+@media (max-width: 700px) { .header-link-path { display: none; } }
