@@ -1,0 +1,5670 @@
+{
+ "_meta": {
+  "generated": "2026-12-22",
+  "sources": {
+   "wikidata": {
+    "label": "Wikidata",
+    "license": "CC0",
+    "checked": "2026-12-22",
+    "queried_this_run": 200
+   },
+   "war": {
+    "label": "War & Sanctions (GUR, Ukraine) via OpenSanctions",
+    "license": "CC BY-NC 4.0",
+    "checked": "2026-12-22",
+    "source": "https://data.opensanctions.org/datasets/latest/ua_war_sanctions/targets.simple.csv"
+   },
+   "offshore": {
+    "label": "ICIJ Offshore Leaks",
+    "license": "ODbL / CC BY-SA — citer l'ICIJ",
+    "checked": "2026-12-22",
+    "source": "https://offshoreleaks-data.icij.org/offshoreleaks/csv/full-oldb.LATEST.zip"
+   }
+  },
+  "stats": {
+   "wikidata": {
+    "confirmed": 21,
+    "candidate": 75
+   },
+   "war": {
+    "confirmed": 13,
+    "candidate": 3
+   },
+   "offshore": {
+    "confirmed": 0,
+    "candidate": 53
+   }
+  },
+  "_doc": "Par entité et par base : matches = fiches confirmées (affichées dans l'index) ; candidates = correspondances de nom NON vérifiées (jamais affichées). Validation : curation/external_curation.json."
+ },
+ "entities": {
+  "wagner group": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q36597284",
+      "label": "Groupe Wagner",
+      "description": "société paramilitaire privée russe",
+      "description_en": "Russian mercenary",
+      "birth": "",
+      "inception": "2014-05-01",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_Wagner",
+      "wiki_en": "https://en.wikipedia.org/wiki/Wagner_Group",
+      "url": "https://www.wikidata.org/wiki/Q36597284",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "Q105582728",
+      "label": "Wagner Group GmbH",
+      "description": "company based in Langenhagen, Germany",
+      "description_en": "company based in Langenhagen, Germany",
+      "birth": "",
+      "inception": "1976",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q105582728",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "evgeny prigozhin": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q20850503",
+      "label": "Evgueni Prigojine",
+      "description": "oligarque russe et dirigeant du groupe Wagner (1961 – 2023)",
+      "description_en": "Russian mercenary leader, oligarch, restaurateur, former owner of Wagner PVC (1961–2023)",
+      "birth": "1961-06-01",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Evgueni_Prigojine",
+      "wiki_en": "https://en.wikipedia.org/wiki/Yevgeny_Prigozhin",
+      "url": "https://www.wikidata.org/wiki/Q20850503",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "vladimir putin": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q7747",
+      "label": "Vladimir Poutine",
+      "description": "homme d'État russe",
+      "description_en": "President of the Russian Federation",
+      "birth": "1952-10-07",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Vladimir_Poutine",
+      "wiki_en": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+      "url": "https://www.wikidata.org/wiki/Q7747",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "Q19300851",
+      "label": "Vladimir Poutine",
+      "description": "père du président russe Vladimir Poutine",
+      "description_en": "father of Vladimir Putin (1911-1999)",
+      "birth": "1911-02-23",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q19300851",
+      "score": 100.0
+     },
+     {
+      "id": "Q130234762",
+      "label": "Vladimir Putin Jr.",
+      "description": "alleged son of Vladimir Putin and Alina Kabaeva",
+      "description_en": "alleged son of Vladimir Putin and Alina Kabaeva",
+      "birth": "2019",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q130234762",
+      "score": 100.0
+     }
+    ]
+   },
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q7747",
+      "name": "PUTIN vladimir vladimirovich",
+      "birth_date": "1952-10-07",
+      "countries": [],
+      "notes": [
+       "In 2014, under putin's leadership, russia annexed Crimea, which belongs to Ukraine, and temporarily occupied parts of Donetsk and Luhansk regions (Ukraine), and in 2015, russia conducted a military operation in Syria. - As the president and supreme commander-in-chief of the russian federation, on 22 February 2022, he signed a decree recognising the ‘independence and sovereignty’ of the so-called ‘DPR’ and ‘LPR’, and on 24 February 2022, he ordered the so-called ‘’special military operation‘’ on the territory of Ukraine, as a result of which the russian armed forces carried out a full-scale military invasion of Ukraine."
+      ],
+      "url": "https://www.opensanctions.org/entities/Q7747/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "africa corps": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q126097398",
+      "label": "Africa Corps",
+      "description": "organisation paramilitaire russe qui assure en Afrique la défense des intérêts extérieurs de la Russie",
+      "description_en": "Russian military corps",
+      "birth": "",
+      "inception": "2023",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Africa_Corps",
+      "wiki_en": "https://en.wikipedia.org/wiki/Africa_Corps_(Russia)",
+      "url": "https://www.wikidata.org/wiki/Q126097398",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "kremlin": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q133274",
+      "label": "Kremlin",
+      "description": "grande forteresse située au cœur de Moscou, Russie",
+      "description_en": "fortified complex in Moscow, Russia",
+      "birth": "",
+      "inception": "1420",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin_de_Moscou",
+      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin",
+      "url": "https://www.wikidata.org/wiki/Q133274",
+      "score": 100.0
+     },
+     {
+      "id": "Q263274",
+      "label": "kremlin",
+      "description": "citadelle de certaines villes anciennes russes",
+      "description_en": "major fortified central complex found in historic Slavic cities",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin",
+      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin_(fortification)",
+      "url": "https://www.wikidata.org/wiki/Q263274",
+      "score": 100.0
+     },
+     {
+      "id": "Q548490",
+      "label": "Kremlin",
+      "description": "ville du comté de Garfield, Oklahoma, États-Unis",
+      "description_en": "town in Garfield County, Oklahoma, United States",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin_(Oklahoma)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin,_Oklahoma",
+      "url": "https://www.wikidata.org/wiki/Q548490",
+      "score": 100.0
+     },
+     {
+      "id": "Q1739284",
+      "label": "Kremlin",
+      "description": "jeu de société",
+      "description_en": "boardgame",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin_(board_game)",
+      "url": "https://www.wikidata.org/wiki/Q1739284",
+      "score": 100.0
+     },
+     {
+      "id": "Q135104",
+      "label": "Le Kremlin-Bicêtre",
+      "description": "commune française du département du Val-de-Marne",
+      "description_en": "commune in Val-de-Marne, France",
+      "birth": "",
+      "inception": "1896-12-18",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Le_Kremlin-Bicêtre",
+      "wiki_en": "https://en.wikipedia.org/wiki/Le_Kremlin-Bicêtre",
+      "url": "https://www.wikidata.org/wiki/Q135104",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "dimitri sytyi": {
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q120851950",
+      "name": "SYTYI Dmitrii Sergeevich",
+      "birth_date": "1989-03-23",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "\"He is one of the key representatives of russian information campaigns in Africa, closely linked to the activities of the wagner group and kremlin structures. His activities include spreading disinformation, propaganda and control of pro-russian media in the Central African Republic (CAR). - In 2023, at a meeting with CAR President Faustin-Arcange Touadera, putin emphasized the importance of the russian house's activities in promoting russian interests in the region. - Under Sytyi's leadership, fake contests and initiatives are organized under the guise of cultural projects, but in fact promote pro-russian ideas. His activities are accompanied by accusations of war crimes, such as torture, extrajudicial executions, and forced displacement of the population, committed by wagner's group in the CAR. - He is the head of the \"\"russian house\"\" in Bangui, which is formally engaged in cultural and educational activities, but in fact is a cover for the activities of the wagner group. He organizes disinformation campaigns through social networks, radio and print media. - He cooperates with the CAR authorities to legitimize the wagner group's activities, coordinates local media resources and spreads pro-russian narratives. His campaigns are aimed at discrediting international organizations such as the UN, the EU, and the US and shaping a positive image of russia in Africa. - He is also the founder of Lobaye Invest, a company engaged in diamond and gold mining in the CAR. Both structures serve as the financial basis for the wagner group's operations and also promote russian propaganda in the region. - On March 02, 2025, he took part in a meeting of the Deputy Minister of Defense of russia in charge of operations in Africa, Yunus-Bek Yevkurov, with the President of the Central African Republic, Faustin-Arcange Touadera, and the Minister of National Defense and Army Reconstruction of the Central African Republic, Claude Ramo Biro, in Bangui, during which the parties agreed to expand cooperation in the defense and economic spheres.\""
+      ],
+      "url": "https://www.opensanctions.org/entities/Q120851950/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "yunus bek yevkurov": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q319464",
+      "label": "Iounous-bek Evkourov",
+      "description": "homme politique et militaire russe",
+      "description_en": "Russian politician",
+      "birth": "1963-07-30",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Iounous-bek_Evkourov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Yunus-bek_Yevkurov",
+      "url": "https://www.wikidata.org/wiki/Q319464",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "andrey averyanov": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q100742758",
+      "label": "Andreï Averianov",
+      "description": "militaire russe",
+      "description_en": "Russian intelligence officer",
+      "birth": "1970",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Andreï_Averianov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Andrey_Averyanov",
+      "url": "https://www.wikidata.org/wiki/Q100742758",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "sergey lavrov": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q58217",
+      "label": "Sergueï Lavrov",
+      "description": "personnalité politique russe",
+      "description_en": "Russian politician of Armenian origin, Minister of Foreign Affairs",
+      "birth": "1950-03-21",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Sergueï_Lavrov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Sergey_Lavrov",
+      "url": "https://www.wikidata.org/wiki/Q58217",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "Q136613105",
+      "label": "Serguei Lavrov",
+      "description": "Russian basketball player (born 1971)",
+      "description_en": "Russian basketball player (born 1971)",
+      "birth": "1971-04-01",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q136613105",
+      "score": 100.0
+     },
+     {
+      "id": "Q73336885",
+      "label": "Sergei Lavrov",
+      "description": "researcher",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q73336885",
+      "score": 100.0
+     },
+     {
+      "id": "Q4252224",
+      "label": "Sergey Lavrov",
+      "description": "économiste russe",
+      "description_en": "Soviet economist (1928-2000)",
+      "birth": "1928-05-26",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4252224",
+      "score": 100.0
+     },
+     {
+      "id": "Q4252226",
+      "label": "Sergey Lavrov",
+      "description": "politician (1844–1910)",
+      "description_en": "politician (1844–1910)",
+      "birth": "1844-06-04",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4252226",
+      "score": 100.0
+     },
+     {
+      "id": "Q61126962",
+      "label": "S Lavrov",
+      "description": "researcher ORCID ID = 0000-0002-9432-860X",
+      "description_en": "researcher ORCID ID = 0000-0002-9432-860X",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q61126962",
+      "score": 100.0
+     }
+    ]
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "12106176",
+      "name": "LAVROV SERGEI",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12106176",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "haftar": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q2298768",
+      "label": "Khalifa Belqasim Haftar",
+      "description": "militaire libyen",
+      "description_en": "Libyan war criminal",
+      "birth": "1943-11-07",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Khalifa_Haftar",
+      "wiki_en": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+      "url": "https://www.wikidata.org/wiki/Q2298768",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "touadera": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q57758",
+      "label": "Faustin-Archange Touadéra",
+      "description": "homme d’État centrafricain",
+      "description_en": "President of the Central African Republic since 2016",
+      "birth": "1957-04-21",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Faustin-Archange_Touadéra",
+      "wiki_en": "https://en.wikipedia.org/wiki/Faustin-Archange_Touadéra",
+      "url": "https://www.wikidata.org/wiki/Q57758",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "africa initiative": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q141178820",
+      "label": "African Initiative",
+      "description": "Russian disinformation operation",
+      "description_en": "Russian disinformation operation",
+      "birth": "",
+      "inception": "2023",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/African_Initiative",
+      "url": "https://www.wikidata.org/wiki/Q141178820",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "minusma": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q12525579",
+      "label": "mission multidimensionnelle intégrée des Nations unies pour la stabilisation au Mali",
+      "description": "opération de maintien de la paix",
+      "description_en": "United Nations Multidimensional  Integrated Stabilization Mission in Mali",
+      "birth": "",
+      "inception": "2013-04-25",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Mission_multidimensionnelle_intégrée_des_Nations_unies_pour_la_stabilisation_au_Mali",
+      "wiki_en": "https://en.wikipedia.org/wiki/United_Nations_Multidimensional_Integrated_Stabilization_Mission_in_Mali",
+      "url": "https://www.wikidata.org/wiki/Q12525579",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "kemi seba": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q3201104",
+      "label": "Kémi Séba",
+      "description": "activiste politique béninois, diplomate",
+      "description_en": "Beninese political activist, diplomat",
+      "birth": "1981-12-09",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Kémi_Séba",
+      "wiki_en": "https://en.wikipedia.org/wiki/Kémi_Séba",
+      "url": "https://www.wikidata.org/wiki/Q3201104",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "maxim shugaley": {
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q106574308",
+      "name": "SHUGALEI Maksim Anatolievich",
+      "birth_date": "1966-02-24",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "\"He has close ties to the founder of the FPNV, Alexander Malkevich. It was Malkevich who supervised Shugaley's activities in Libya, organized the campaign for his release, and initiated the creation of films about Shugaley. After Shugaley's return from captivity, Malkevich facilitated his political integration, including his nomination to the State Council of the Komi Republic and his participation in the elections in St. Petersburg. Both defendants are public faces of russia's soft power and coordinate their activities within the state system of information influence. Cooperation with Malkevich indicates the existence of a centralized system of information expansion that serves the strategic interests of the aggressor state. - In 2024, Shugaley was detained in Chad, where he was part of the so-called \"\"russian House\"\", which is actually a cover for influence operations. He was again charged with election interference and espionage. After a short period of detention, he was released and returned to Moscow. - He is one of the key figures in the russian propaganda system with a special focus on the African continent and the Middle East and one of the important instruments of the russian federation's external influence, combining participation in international missions, media operations and domestic political processes. Within the framework of its activities, it is closely connected with the Foundation for the Protection of National Values (FPNV), which it has been heading since 2021, as well as with structures that were under the control of Yevgeny Prigozhin, in particular the so-called Wagner Group. Acting as a public mouthpiece for the foreign policy information operations of the aggressor state, Shuhaley positions himself as a \"\"sociologist\"\" and \"\"expert on international relations,\"\" which allows him to disguise propaganda activities as pseudo-analytical work. - He is actively involved in the information support of russia's armed aggression against Ukraine. In his Telegram channel with an audience of over 18 thousand subscribers, he systematically disseminates propaganda materials in support of the so-called \"\"special military operation,\"\" promotes anti-Western narratives and emphasizes his presence in combat zones. Such actions are aimed at legitimizing the foreign policy of the aggressor state and creating the image of a \"\"field expert\"\". - In 2019, Shugaley was detained in Libya on suspicion of election interference and espionage. After 18 months of detention, Shugaley was released and reportedly received a monetary compensation from Prigozhin in the amount of 18 million rubles. His return to russia was accompanied by a large-scale information campaign, including the creation of the films \"\"Shugaley\"\", \"\"Shugaley-2\"\" and \"\"Shugaley-3\"\", which shaped the image of a \"\"hero\"\" and at the same time strengthened the public image of the Wagner Group.\""
+      ],
+      "url": "https://www.opensanctions.org/entities/Q106574308/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "rossotrudnichestvo": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q2167813",
+      "label": "Rossotroudnitchestvo",
+      "description": "federal government agency of Russia",
+      "description_en": "federal government agency of Russia",
+      "birth": "",
+      "inception": "1925",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Rossotrudnichestvo",
+      "url": "https://www.wikidata.org/wiki/Q2167813",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "russian house": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q2177146",
+      "label": "Maison russe",
+      "description": "bâtiment de l'arrondissement de Mitte, Berlin, Allemagne",
+      "description_en": "Russian (formerly Soviet) culture centre and cinema in Mitte, Berlin, Germany",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Russian_House_(Berlin)",
+      "url": "https://www.wikidata.org/wiki/Q2177146",
+      "score": 100.0
+     },
+     {
+      "id": "Q133756385",
+      "label": "Russian House",
+      "description": "Russian cultural centre in Fitzroy, Victoria, Australia",
+      "description_en": "Russian cultural centre in Fitzroy, Victoria, Australia",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Russian_House_(Melbourne)",
+      "url": "https://www.wikidata.org/wiki/Q133756385",
+      "score": 100.0
+     },
+     {
+      "id": "Q29890450",
+      "label": "Russian House",
+      "description": "residential building in Wassen in the canton of Uri, Switzerland",
+      "description_en": "residential building in Wassen in the canton of Uri, Switzerland",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q29890450",
+      "score": 100.0
+     }
+    ]
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "55049165",
+      "name": "RUSSIAN HOUSE LIMITED",
+      "role": "entities",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Malta"
+      ],
+      "jurisdiction": "Malta",
+      "incorporation": "27-OCT-2011",
+      "url": "https://offshoreleaks.icij.org/nodes/55049165",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "nathalie yamb": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q79076564",
+      "label": "Nathalie Yamb",
+      "description": "militante politique helvético-camerounaise",
+      "description_en": "Cameroonian-Swiss panafrican activist",
+      "birth": "1969-07-22",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Nathalie_Yamb",
+      "wiki_en": "https://en.wikipedia.org/wiki/Nathalie_Yamb",
+      "url": "https://www.wikidata.org/wiki/Q79076564",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "240552481",
+      "name": "Nathalie Yamb",
+      "role": "officers",
+      "leak": "Pandora Papers - SFM Corporate Services",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240552481",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "task force rusich": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q113391513",
+      "label": "Groupe Roussitch",
+      "description": "unité militaire russe d'extrême droite",
+      "description_en": "Russian paramilitary group",
+      "birth": "",
+      "inception": "2014",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_Roussitch",
+      "wiki_en": "https://en.wikipedia.org/wiki/Rusich_Group",
+      "url": "https://www.wikidata.org/wiki/Q113391513",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "sergei shoigu": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q32024",
+      "label": "Sergueï Choïgou",
+      "description": "homme politique russe",
+      "description_en": "Secretary of the Security Council of the Russian Federation since 2024 and former Russian defense minister",
+      "birth": "1955-05-21",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Sergueï_Choïgou",
+      "wiki_en": "https://en.wikipedia.org/wiki/Sergei_Shoigu",
+      "url": "https://www.wikidata.org/wiki/Q32024",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q32024",
+      "name": "SHOIGU Sergei Kuzhugetovich",
+      "birth_date": "1955-05-21",
+      "countries": [],
+      "notes": [
+       "\"\""
+      ],
+      "url": "https://www.opensanctions.org/entities/Q32024/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "dmitri utkin": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q45666735",
+      "label": "Dmitri Outkine",
+      "description": "militaire russe et fondateur du groupe Wagner",
+      "description_en": "Russian military officer, founder of Wagner Group (1970–2023)",
+      "birth": "1970-06-11",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Dmitri_Outkine",
+      "wiki_en": "https://en.wikipedia.org/wiki/Dmitry_Utkin",
+      "url": "https://www.wikidata.org/wiki/Q45666735",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "Q5285624",
+      "label": "Dmitri Utkin",
+      "description": "joueur de hockey sur glace russe",
+      "description_en": "Russian ice hockey player",
+      "birth": "1984-07-10",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Dmitri_Utkin",
+      "url": "https://www.wikidata.org/wiki/Q5285624",
+      "score": 100.0
+     },
+     {
+      "id": "Q91988710",
+      "label": "Dmitry Utkin",
+      "description": "researcher (ORCID 0000-0002-6620-2073)",
+      "description_en": "researcher (ORCID 0000-0002-6620-2073)",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q91988710",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "assimi goita": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q98497406",
+      "label": "Assimi Goïta",
+      "description": "militaire et homme d'État malien",
+      "description_en": "Mali's president and military officer",
+      "birth": "1983-11-09",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Assimi_Goïta",
+      "wiki_en": "https://en.wikipedia.org/wiki/Assimi_Goita",
+      "url": "https://www.wikidata.org/wiki/Q98497406",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "internet research agency": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q19842818",
+      "label": "Internet Research Agency",
+      "description": "organisation russe de diffusion de propagande et de manipulation sur Internet",
+      "description_en": "Russian \"troll farm\" organization",
+      "birth": "",
+      "inception": "2013-07-26",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Internet_Research_Agency",
+      "wiki_en": "https://en.wikipedia.org/wiki/Internet_Research_Agency",
+      "url": "https://www.wikidata.org/wiki/Q19842818",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "ndassima": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q96395135",
+      "label": "Ndassima",
+      "description": "mine d'or en république centrafricaine",
+      "description_en": "gold mine in Ouaka preferecture, Central African Republic",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Ndassima",
+      "wiki_en": "https://en.wikipedia.org/wiki/Ndassima",
+      "url": "https://www.wikidata.org/wiki/Q96395135",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "faca": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q2862862",
+      "label": "Armée centrafricaine",
+      "description": "forces militaires de la République centrafricaine",
+      "description_en": "combined military forces of the Central African Republic",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Forces_armées_centrafricaines",
+      "wiki_en": "https://en.wikipedia.org/wiki/Central_African_Armed_Forces",
+      "url": "https://www.wikidata.org/wiki/Q2862862",
+      "score": 100.0
+     },
+     {
+      "id": "Q17927056",
+      "label": "FANCA",
+      "description": "gène de l'espèce Homo sapiens",
+      "description_en": "protein-coding gene in the species Homo sapiens",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Fanconi_anemia_group_A_protein",
+      "url": "https://www.wikidata.org/wiki/Q17927056",
+      "score": 100.0
+     },
+     {
+      "id": "Q5448115",
+      "label": "Fiji Cycling Association",
+      "description": "national governing body of cycle racing in Fiji",
+      "description_en": "national governing body of cycle racing in Fiji",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Fiji_Cycling_Association",
+      "url": "https://www.wikidata.org/wiki/Q5448115",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "jnim": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q28877411",
+      "label": "Groupe de soutien à l'islam et aux musulmans",
+      "description": "organisation militaire et terroriste africaine, d'idéologie salafiste djihadiste",
+      "description_en": "militant jihadist organisation",
+      "birth": "",
+      "inception": "2017-03-01",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_de_soutien_à_l'islam_et_aux_musulmans",
+      "wiki_en": "https://en.wikipedia.org/wiki/Jama'at_Nusrat_al-Islam_wal-Muslimin",
+      "url": "https://www.wikidata.org/wiki/Q28877411",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "afrique media": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q125725987",
+      "label": "Afrique média",
+      "description": "média privé camerounais pro-Kremlin",
+      "description_en": "",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q125725987",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "yulia afanasyeva berg": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q111080021",
+      "label": "Yulia Afanasieva",
+      "description": "Russian lobbyist",
+      "description_en": "Russian lobbyist",
+      "birth": "1988-02-24",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q111080021",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "redut": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q90754",
+      "label": "redoute",
+      "description": "fort ou un système de fortification consistant généralement en un emplacement fortifié défensif à l’extérieur d’un fort plus grand",
+      "description_en": "type of fort or fort system",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Redoute_(fortification)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Redoubt",
+      "url": "https://www.wikidata.org/wiki/Q90754",
+      "score": 100.0
+     },
+     {
+      "id": "Q114038008",
+      "label": "Redut (SMP)",
+      "description": "Russian Private Military and Security Company",
+      "description_en": "Russian Private Military and Security Company",
+      "birth": "",
+      "inception": "2008",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Redut_(SMP)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Redut",
+      "url": "https://www.wikidata.org/wiki/Q114038008",
+      "score": 100.0
+     },
+     {
+      "id": "Q65172567",
+      "label": "Redut",
+      "description": "stream in Moscow Oblast, Russia",
+      "description_en": "stream in Moscow Oblast, Russia",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q65172567",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "diamville": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q115917601",
+      "label": "Diamville",
+      "description": "Central African Republic diamond company",
+      "description_en": "Central African Republic diamond company",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Diamville",
+      "url": "https://www.wikidata.org/wiki/Q115917601",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "pavel prigozhin": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q117874883",
+      "label": "Pavel Prigojine",
+      "description": "son of Yevgeny Prigozhin",
+      "description_en": "son of Yevgeny Prigozhin",
+      "birth": "1998-06-18",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Pavel_Prigozhin",
+      "url": "https://www.wikidata.org/wiki/Q117874883",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "valery chekalov": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q121832833",
+      "label": "Valery Chekalov",
+      "description": "Wagner Group head of security and foreign logistics",
+      "description_en": "Wagner Group head of security and foreign logistics",
+      "birth": "1976-01-10",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Valery_Chekalov",
+      "url": "https://www.wikidata.org/wiki/Q121832833",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "bois rouge": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "200500875",
+      "name": "WOOD INTERNATIONAL LLC",
+      "role": "entities",
+      "leak": "Paradise Papers - Nevis corporate registry",
+      "countries": [],
+      "jurisdiction": "Saint Kitts and Nevis",
+      "incorporation": "25-JUN-1998",
+      "url": "https://offshoreleaks.icij.org/nodes/200500875",
+      "score": 100.0
+     },
+     {
+      "id": "30013296",
+      "name": "INTERNATIONAL WOODS LIMITED",
+      "role": "entities",
+      "leak": "Paradise Papers - Bahamas corporate registry",
+      "countries": [
+       "Bahamas"
+      ],
+      "jurisdiction": "Bahamas",
+      "incorporation": "27-JUN-1968",
+      "url": "https://offshoreleaks.icij.org/nodes/30013296",
+      "score": 97.3
+     },
+     {
+      "id": "20069983",
+      "name": "INWOOD INTERNATIONAL INC.",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "02-JAN-1998",
+      "url": "https://offshoreleaks.icij.org/nodes/20069983",
+      "score": 94.7
+     },
+     {
+      "id": "12078023",
+      "name": "LYWOOD INTERNATIONAL LIMITED",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12078023",
+      "score": 94.7
+     },
+     {
+      "id": "10186131",
+      "name": "ROOD INTERNATIONAL LTD",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "Bahamas",
+      "incorporation": "06-JAN-1997",
+      "url": "https://offshoreleaks.icij.org/nodes/10186131",
+      "score": 94.4
+     }
+    ]
+   }
+  },
+  "donald trump": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q27947481",
+      "label": "Donald Trump",
+      "description": "oncologue américain",
+      "description_en": "American physician",
+      "birth": "1945-07-31",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Donald_L._Trump",
+      "url": "https://www.wikidata.org/wiki/Q27947481",
+      "score": 100.0
+     },
+     {
+      "id": "Q22686",
+      "label": "Donald Trump",
+      "description": "homme d'affaires et homme d'État américain",
+      "description_en": "President of the United States (2017–2021; since 2025)",
+      "birth": "1946-06-14",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Donald_Trump",
+      "wiki_en": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "url": "https://www.wikidata.org/wiki/Q22686",
+      "score": 100.0
+     },
+     {
+      "id": "Q3713655",
+      "label": "Donald Trump, Jr.",
+      "description": "fils de Donald Trump",
+      "description_en": "American businessman and reality television personality (born 1977)",
+      "birth": "1977-12-31",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Donald_Trump,_Jr.",
+      "wiki_en": "https://en.wikipedia.org/wiki/Donald_Trump_Jr.",
+      "url": "https://www.wikidata.org/wiki/Q3713655",
+      "score": 100.0
+     },
+     {
+      "id": "Q23000825",
+      "label": "Donald Trump III",
+      "description": "fils de Donald Trump Jr.",
+      "description_en": "son of Donald Trump Jr. (born 2009)",
+      "birth": "2009-02-18",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q23000825",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "kgb": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q80919",
+      "label": "KGB",
+      "description": "principal service de renseignements de l'URSS post-stalinienne",
+      "description_en": "main Soviet security agency from 1954 to 1991",
+      "birth": "",
+      "inception": "1954-03-13",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB",
+      "wiki_en": "https://en.wikipedia.org/wiki/KGB",
+      "url": "https://www.wikidata.org/wiki/Q80919",
+      "score": 100.0
+     },
+     {
+      "id": "Q15633500",
+      "label": "KGB",
+      "description": "album by KGB",
+      "description_en": "album by KGB",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q15633500",
+      "score": 100.0
+     },
+     {
+      "id": "Q1329608",
+      "label": "KGB",
+      "description": "service de renseignement extérieur biélorusse",
+      "description_en": "National intelligence agency of Belarus",
+      "birth": "",
+      "inception": "1991-10-23",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB_(Biélorussie)",
+      "wiki_en": "https://en.wikipedia.org/wiki/State_Security_Committee_of_the_Republic_of_Belarus",
+      "url": "https://www.wikidata.org/wiki/Q1329608",
+      "score": 100.0
+     },
+     {
+      "id": "Q3191393",
+      "label": "KGB",
+      "description": "jeu vidéo de 1992",
+      "description_en": "1992 video game",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB_(jeu_vidéo)",
+      "wiki_en": "https://en.wikipedia.org/wiki/KGB_(video_game)",
+      "url": "https://www.wikidata.org/wiki/Q3191393",
+      "score": 100.0
+     },
+     {
+      "id": "Q1718628",
+      "label": "KGB",
+      "description": "groupe de musique américain",
+      "description_en": "US musical group",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q1718628",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "barkhane": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q17354007",
+      "label": "opération Barkhane",
+      "description": "opération militaire française au Sahel",
+      "description_en": "2014 French military operation",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Opération_Barkhane",
+      "wiki_en": "https://en.wikipedia.org/wiki/Operation_Barkhane",
+      "url": "https://www.wikidata.org/wiki/Q17354007",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "m-finance": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "10129953",
+      "name": "MF FINANCE LIMITED",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "United Kingdom"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "20-APR-2007",
+      "url": "https://offshoreleaks.icij.org/nodes/10129953",
+      "score": 94.7
+     },
+     {
+      "id": "10189811",
+      "name": "KM FINANCE LTD.",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Samoa"
+      ],
+      "jurisdiction": "Seychelles",
+      "incorporation": "02-MAR-2006",
+      "url": "https://offshoreleaks.icij.org/nodes/10189811",
+      "score": 94.7
+     },
+     {
+      "id": "232329",
+      "name": "OM FINANCE LTD.",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "British Virgin Islands",
+       "United Kingdom"
+      ],
+      "jurisdiction": "Undetermined",
+      "incorporation": "30-MAY-2007",
+      "url": "https://offshoreleaks.icij.org/nodes/232329",
+      "score": 94.7
+     },
+     {
+      "id": "200140104",
+      "name": "Md Finance SA",
+      "role": "entities",
+      "leak": "Paradise Papers - Nevis corporate registry",
+      "countries": [],
+      "jurisdiction": "Saint Kitts and Nevis",
+      "incorporation": "30-MAR-2012",
+      "url": "https://offshoreleaks.icij.org/nodes/200140104",
+      "score": 94.7
+     },
+     {
+      "id": "240371052",
+      "name": "MB FINANCE LIMITED",
+      "role": "entities",
+      "leak": "Pandora Papers - Fidelity Corporate Services",
+      "countries": [
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "09-SEP-2014",
+      "url": "https://offshoreleaks.icij.org/nodes/240371052",
+      "score": 94.7
+     }
+    ]
+   }
+  },
+  "valery zakharov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q29865097",
+      "label": "Valery Zakharov",
+      "description": "Russian scientist",
+      "description_en": "Russian scientist",
+      "birth": "1955-03-21",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q29865097",
+      "score": 100.0
+     },
+     {
+      "id": "Q86662276",
+      "label": "Valery P Zakharov",
+      "description": "researcher",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q86662276",
+      "score": 100.0
+     }
+    ]
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "56025562",
+      "name": "VALERY ZAKHAROV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "United States",
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56025562",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "midas resources": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "10214442",
+      "name": "MIDAS RESOURCES LIMITED",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "United Arab Emirates"
+      ],
+      "jurisdiction": "Bahamas",
+      "incorporation": "24-AUG-2007",
+      "url": "https://offshoreleaks.icij.org/nodes/10214442",
+      "score": 100.0
+     },
+     {
+      "id": "20150083",
+      "name": "MIDAS RESOURCES LIMITED",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "24-AUG-2007",
+      "url": "https://offshoreleaks.icij.org/nodes/20150083",
+      "score": 100.0
+     },
+     {
+      "id": "20162392",
+      "name": "MINAS RESOURCES LTD.",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "24-JUN-2011",
+      "url": "https://offshoreleaks.icij.org/nodes/20162392",
+      "score": 93.3
+     },
+     {
+      "id": "223767",
+      "name": "Midway Resources Ltd.",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Latvia",
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "Undetermined",
+      "incorporation": "24-NOV-2004",
+      "url": "https://offshoreleaks.icij.org/nodes/223767",
+      "score": 90.3
+     }
+    ]
+   }
+  },
+  "service k llc": {
+   "war": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "NK-gfdL2PPoAwnv9ySBvSiz77",
+      "name": "BRANCH OF JSC UEC-SERVICE – 570 AVIATION REPAIR PLANT",
+      "birth_date": "",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "russian aircraft repair plant. Specializes in repairing AL-21F engines for Su-24 front-line bombers, as well as its components: front and main landing gear supports, hydraulic system pumps. As a branch of UEC-Service JSC, it is a part of the United Engine Corporation holding of the russian state corporation Rostec.",
+       "russian aircraft repair plant. Specializes in the overhaul of aircraft jet engines of the AL-31F and RD-33 types for Su-27 and MiG-29 aircraft, as well as AI25TL for L-39 training aircraft. As a branch of UEC-Service JSC, it is a part of the United Engine Corporation holding of the russian state corporation Rostec.",
+       "russian aircraft repair plant. The main competencies are the overhaul of AI-24 engines for An-24/26 aircraft, D-36 engines for An-72 aircraft, and D-136 engines for Mi-26 heavy helicopters. As a branch of UEC-Service JSC, it is a part of the United Engine Corporation holding of the russian state corporation Rostec."
+      ],
+      "url": "https://www.opensanctions.org/entities/NK-gfdL2PPoAwnv9ySBvSiz77/",
+      "score": 90.0
+     }
+    ]
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "200139821",
+      "name": "\"Service.OK\" Ltd",
+      "role": "entities",
+      "leak": "Paradise Papers - Nevis corporate registry",
+      "countries": [],
+      "jurisdiction": "Saint Kitts and Nevis",
+      "incorporation": "26-JAN-2012",
+      "url": "https://offshoreleaks.icij.org/nodes/200139821",
+      "score": 94.7
+     },
+     {
+      "id": "240083760",
+      "name": "K & CO. SERVICES LIMITED",
+      "role": "entities",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240083760",
+      "score": 94.7
+     },
+     {
+      "id": "55075077",
+      "name": "KA SERVICE LIMITED",
+      "role": "entities",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Malta"
+      ],
+      "jurisdiction": "Malta",
+      "incorporation": "30-SEP-2016",
+      "url": "https://offshoreleaks.icij.org/nodes/55075077",
+      "score": 94.7
+     },
+     {
+      "id": "10120429",
+      "name": "KK SERVICES LIMITED",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Gibraltar"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "03-JAN-2006",
+      "url": "https://offshoreleaks.icij.org/nodes/10120429",
+      "score": 90.0
+     },
+     {
+      "id": "10157635",
+      "name": "CSK SERVICE INC.",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Samoa"
+      ],
+      "jurisdiction": "Panama",
+      "incorporation": "29-SEP-2011",
+      "url": "https://offshoreleaks.icij.org/nodes/10157635",
+      "score": 90.0
+     }
+    ]
+   }
+  },
+  "ivan maslov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q4177517",
+      "label": "Pyotr Yefremov",
+      "description": "Russian literary historian (1830–1907)",
+      "description_en": "Russian literary historian (1830–1907)",
+      "birth": "1830-11-02",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Pyotr_Yefremov",
+      "url": "https://www.wikidata.org/wiki/Q4177517",
+      "score": 100.0
+     },
+     {
+      "id": "Q4284006",
+      "label": "Ivan Maslov",
+      "description": "",
+      "description_en": "",
+      "birth": "1978-11-15",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4284006",
+      "score": 100.0
+     },
+     {
+      "id": "Q87721920",
+      "label": "Ivan Maslov",
+      "description": "researcher",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q87721920",
+      "score": 100.0
+     },
+     {
+      "id": "Q15072104",
+      "label": "Ivan Maslov",
+      "description": "",
+      "description_en": "",
+      "birth": "1920-08-01",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Ivan_Maslov",
+      "url": "https://www.wikidata.org/wiki/Q15072104",
+      "score": 100.0
+     },
+     {
+      "id": "Q140578105",
+      "label": "Vanja Maslov",
+      "description": "Serbian enterpreneur",
+      "description_en": "Serbian enterpreneur",
+      "birth": "1971-09-25",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q140578105",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "rajoelina": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q57363",
+      "label": "Andry Rajoelina",
+      "description": "homme d'État malgache",
+      "description_en": "President of Madagascar (2009–2014; 2019–2023; 2023–2025)",
+      "birth": "1974-05-30",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Andry_Rajoelina",
+      "wiki_en": "https://en.wikipedia.org/wiki/Andry_Rajoelina",
+      "url": "https://www.wikidata.org/wiki/Q57363",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "alabuga start": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q135413159",
+      "label": "Alabuga Start",
+      "description": "",
+      "description_en": "",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alabuga_Start",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q135413159",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "minusca": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q16664777",
+      "label": "mission multidimensionnelle intégrée des Nations unies pour la stabilisation en Centrafrique",
+      "description": "opération onusienne de maintien de la paix",
+      "description_en": "UN peacekeeping mission",
+      "birth": "",
+      "inception": "2014-04-10",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Mission_multidimensionnelle_intégrée_des_Nations_unies_pour_la_stabilisation_en_Centrafrique",
+      "wiki_en": "https://en.wikipedia.org/wiki/MINUSCA",
+      "url": "https://www.wikidata.org/wiki/Q16664777",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "taliban": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q42418",
+      "label": "taliban",
+      "description": "faction armée afghane fondamentaliste islamique majoritaire pashtoune",
+      "description_en": "Afghan islamist organization",
+      "birth": "",
+      "inception": "1994",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Talibans",
+      "wiki_en": "https://en.wikipedia.org/wiki/Taliban",
+      "url": "https://www.wikidata.org/wiki/Q42418",
+      "score": 100.0
+     },
+     {
+      "id": "Q123190696",
+      "label": "Talibans",
+      "description": "song by Byron Messia",
+      "description_en": "song by Byron Messia",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Talibans_(song)",
+      "url": "https://www.wikidata.org/wiki/Q123190696",
+      "score": 100.0
+     },
+     {
+      "id": "Q20741368",
+      "label": "Modèle:Palette Talibans",
+      "description": "modèle de Wikimedia",
+      "description_en": "Wikimedia template",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Modèle:Palette_Talibans",
+      "wiki_en": "https://en.wikipedia.org/wiki/Template:Taliban",
+      "url": "https://www.wikidata.org/wiki/Q20741368",
+      "score": 100.0
+     },
+     {
+      "id": "Q122850546",
+      "label": "Taliban",
+      "description": "criminal group in Kenya",
+      "description_en": "criminal group in Kenya",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q122850546",
+      "score": 100.0
+     },
+     {
+      "id": "Q142115748",
+      "label": "Taliban",
+      "description": "song by Dj Neptune",
+      "description_en": "song by Dj Neptune",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q142115748",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "bashar al-assad": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q44329",
+      "label": "Bachar el-Assad",
+      "description": "homme d'État syrien",
+      "description_en": "Syrian convicted fugitive and former President of Syria from 2000 to 2024",
+      "birth": "1965-09-11",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Bachar_el-Assad",
+      "wiki_en": "https://en.wikipedia.org/wiki/Bashar_al-Assad",
+      "url": "https://www.wikidata.org/wiki/Q44329",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "m-invest": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q134661735",
+      "label": "M Invest",
+      "description": "",
+      "description_en": "",
+      "birth": "",
+      "inception": "1986-07-01",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q134661735",
+      "score": 100.0
+     }
+    ]
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "10041805",
+      "name": "M INVEST INC.",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Luxembourg"
+      ],
+      "jurisdiction": "Panama",
+      "incorporation": "27-MAY-2005",
+      "url": "https://offshoreleaks.icij.org/nodes/10041805",
+      "score": 100.0
+     },
+     {
+      "id": "55025339",
+      "name": "m-Invest Ltd",
+      "role": "entities",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Malta"
+      ],
+      "jurisdiction": "Malta",
+      "incorporation": "19-DEC-2003",
+      "url": "https://offshoreleaks.icij.org/nodes/55025339",
+      "score": 100.0
+     },
+     {
+      "id": "56080582",
+      "name": "m-Invest Ltd",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Malta"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56080582",
+      "score": 100.0
+     },
+     {
+      "id": "200136470",
+      "name": "MP INVEST LIMITED",
+      "role": "entities",
+      "leak": "Paradise Papers - Nevis corporate registry",
+      "countries": [],
+      "jurisdiction": "Saint Kitts and Nevis",
+      "incorporation": "24-NOV-2009",
+      "url": "https://offshoreleaks.icij.org/nodes/200136470",
+      "score": 94.1
+     },
+     {
+      "id": "240023872",
+      "name": "MK Invest Limited",
+      "role": "entities",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "27-OCT-2014",
+      "url": "https://offshoreleaks.icij.org/nodes/240023872",
+      "score": 94.1
+     }
+    ]
+   }
+  },
+  "ibrahim traoré": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q114341246",
+      "label": "Ibrahim Traoré",
+      "description": "militaire et homme d'État burkinabè",
+      "description_en": "military leader of Burkina Faso since 2022",
+      "birth": "1988-03-14",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Ibrahim_Traoré",
+      "wiki_en": "https://en.wikipedia.org/wiki/Ibrahim_Traoré",
+      "url": "https://www.wikidata.org/wiki/Q114341246",
+      "score": 100.0
+     },
+     {
+      "id": "Q140701331",
+      "label": "Ibrahim Traoré",
+      "description": "Footballeur français",
+      "description_en": "French footballer",
+      "birth": "2006-03-12",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Ibrahim_Traoré_(football,_2006)",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q140701331",
+      "score": 100.0
+     },
+     {
+      "id": "Q27918525",
+      "label": "Ibrahim Traoré",
+      "description": "joueur de football ivoirien",
+      "description_en": "Ivorian footballer",
+      "birth": "1988-09-16",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Ibrahim_Traoré_(football)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Ibrahim_Traoré_(footballer)",
+      "url": "https://www.wikidata.org/wiki/Q27918525",
+      "score": 100.0
+     },
+     {
+      "id": "Q130369802",
+      "label": "Ibrahim Traoré",
+      "description": "footballeur ivoirien",
+      "description_en": "football player from Ivory Coat",
+      "birth": "1983-07-02",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q130369802",
+      "score": 100.0
+     },
+     {
+      "id": "Q134717793",
+      "label": "Ibrahim Traore",
+      "description": "homme politique burkinabé",
+      "description_en": "Burkinabe politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q134717793",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "evgeny primakov": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q21154033",
+      "label": "Yevgeny Primakov Jr.",
+      "description": "homme politique russe",
+      "description_en": "Russian politician",
+      "birth": "1976-04-29",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Yevgeny_Primakov_Jr.",
+      "url": "https://www.wikidata.org/wiki/Q21154033",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "Q270529",
+      "label": "Ievgueni Primakov",
+      "description": "personnalité politique russe",
+      "description_en": "4th Russian Prime Minister (1929–2015)",
+      "birth": "1929-10-29",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Evgueni_Primakov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Yevgeny_Primakov",
+      "url": "https://www.wikidata.org/wiki/Q270529",
+      "score": 100.0
+     }
+    ]
+   },
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q21154033",
+      "name": "PRIMAKOV Yevgeny Alexandrovich",
+      "birth_date": "1976-04-29",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "\"As part of his work as an advisor to the \"\"Eurasia\"\" ANO, he serves as a leading expert on international relations, regularly conducts workshops for students, moderates discussion forums, and participates in specialized media projects and podcasts, where he analyzes the geopolitical agenda. - On September 3, 2026, he published an op-ed for RT titled \"\"Property as a Weapon,\"\" in which he proposed using the property of foreign states to finance russian armaments. Commenting on the closure of the \"\"russian house\"\" in Berlin and the corresponding restrictions on German cultural institutions in russia, he called for treating the state assets of countries he termed \"\"hostile\"\" as a potential source of funding for the production of russian drones, shells, ammunition, missiles, tanks, and aircraft. - Additionally, while heading \"\"rossotrudnichestvo,\"\" Primakov supported information campaigns aimed at portraying russian military personnel as defenders of the Ukrainian population. In particular, on November 3, 2023, he promoted a trip by Serbian blogger Milan Janković to russian military positions in the Donetsk region and announced the screening of a documentary film about this trip at the \"\"russian house\"\" in Belgrade. - After resigning on April 27, 2026, he assumed the position of senior advisor at the \"\"Eurasia\"\" ANO and continued his media work, particularly on Sputnik Radio. - In April 2025, Primakov spoke of the need to engage with Ukrainian citizens who had emigrated to European countries. In particular, in an interview with the publication \"\"Soyuznoe veche,\"\" he emphasized the importance of maintaining contact, through russian cultural centers abroad, with Ukrainians who are critical of the current Ukrainian government. According to Primakov, some Ukrainian citizens attend events at \"\"russian houses,\"\" use their libraries, and bring their children to classes. - On February 28, 2025, Primakov accused the Ukrainian leadership of allegedly seeking to organize \"\"bloody provocations\"\" resulting in mass civilian casualties, for which russia would supposedly be held responsible. - On September 29, 2023, Primakov spoke out in support of the criminal prosecution of a Kazakhstani citizen against whom a case had been opened for participating in hostilities on the side of Ukraine. He called it an allied duty to assist in \"\"dealing with various kinds of criminals who have sided with the Kyiv nazi regime.\"\" - On April 7, 2026, he publicly confirmed rossotrudnichestvo’s support for the russian invasion of Ukraine. In his statement announcing his resignation, he noted that the agency is subject to EU sanctions due to its \"\"unreserved support for russia’s foreign policy and the special military operation.\"\" According to Primakov, due to international restrictions, some of the overseas \"\"russian houses\"\" were closed or suspended, but during his tenure, the agency opened more than 20 partner offices and expanded its presence in Africa, Asia, and Latin America. - On his Telegram channel, Primakov systematically spread accusations against Ukraine and its military and political leadership. In particular, on April 26, 2023, commenting on the arson attack on the \"\"russian house\"\" building in Nicosia, Cyprus, he claimed—without providing any evidence—that the attackers, in his opinion, were supporters of the Ukrainian government, most likely Ukrainians. At the same time, he drew a parallel with the events of May 2, 2014, in Odesa, exploiting the tragedy to level accusations against Ukrainians. - On November 10, 2023, Primakov called on Ukrainians to resist mobilization into the Ukrainian Defense Forces. In his post, he claimed that the war had allegedly been started by \"\"Nazis and thieves in Kyiv,\"\" shifting the blame for russian aggression onto the Ukrainian leadership. The post was intended to discredit Ukraine’s mobilization policy and spread the narrative that the Ukrainian government’s actions were allegedly illegitimate. - A russian journalist, government official, and politician who headed the federal agency \"\"rossotrudnichestvo\"\" from 2020 to 2026. He previously served as a state duma deputy for the \"\"United russia\"\" party and as putin's authorized representative in the 2018 presidential election. - In November 2024, Primakov received the \"\"10 Years of Crimea’s reunification with russia\"\" medal from the russian occupation administration of temporarily occupied Crimea. The award ceremony took place during the Yalta International Forum in Moscow, organized with the participation of russian government officials. - In addition, he works closely with the federal agency \"\"rossotrudnichestvo,\"\" particularly on issues related to russian elections in the context of foreign policy. - He is a member of the presidium of the russian public association \"\"Council on Foreign and Defense Policy,\"\" which promotes the development and implementation of strategic concepts for russia’s development, as well as its foreign and defense policies",
+       "one of its many projects is the Valdai international discussion club. - In January 2026, Primakov announced that rossotrudnichestvo was collaborating with entities linked to a russian private military company that had previously established \"\"russian houses\"\" in Mali and the Central African Republic. In an interview with the Vedomosti, he stated that several employees of that organization had moved to work for \"\"rossotrudnichestvo\"\". - In July 2025, in an interview with RBC, Primakov admitted to using the agency he heads to deliberately spread provocative claims about Ukrainian history and culture. According to him, on the eve of the closure of the \"\"rossotrudnichestvo\"\" office in Kyiv, the agency organized an event marking the anniversary of Taras Shevchenko’s death, during which he was presented as a russian writer. Primakov claimed that Shevchenko allegedly wrote all his works in russian, but admitted that such a statement was intended to provoke the Ukrainian audience.\"",
+       "\"On September 3, 2026, he published an op-ed for RT titled \"\"Property as a Weapon,\"\" in which he proposed using the property of foreign states to finance russian armaments. Commenting on the closure of the \"\"russian house\"\" in Berlin and the corresponding restrictions on German cultural institutions in russia, he called for treating the state assets of countries he termed \"\"hostile\"\" as a potential source of funding for the production of russian drones, shells, ammunition, missiles, tanks, and aircraft. - Additionally, while heading \"\"rossotrudnichestvo,\"\" Primakov supported information campaigns aimed at portraying russian military personnel as defenders of the Ukrainian population. In particular, on November 3, 2023, he promoted a trip by Serbian blogger Milan Janković to russian military positions in the Donetsk region and announced the screening of a documentary film about this trip at the \"\"russian house\"\" in Belgrade. - In January 2026, Primakov announced that rossotrudnichestvo was collaborating with entities linked to a russian private military company that had previously established \"\"russian houses\"\" in Mali and the Central African Republic. In an interview with the Vedomosti, he stated that several employees of that organization had moved to work for \"\"rossotrudnichestvo\"\". - After resigning on April 27, 2026, he assumed the position of senior advisor at the \"\"Eurasia\"\" ANO and continued his media work, particularly on Sputnik Radio. - In April 2025, Primakov spoke of the need to engage with Ukrainian citizens who had emigrated to European countries. In particular, in an interview with the publication \"\"Soyuznoe veche,\"\" he emphasized the importance of maintaining contact, through russian cultural centers abroad, with Ukrainians who are critical of the current Ukrainian government. According to Primakov, some Ukrainian citizens attend events at \"\"russian houses,\"\" use their libraries, and bring their children to classes. - On September 29, 2023, Primakov spoke out in support of the criminal prosecution of a Kazakhstani citizen against whom a case had been opened for participating in hostilities on the side of Ukraine. He called it an allied duty to assist in \"\"dealing with various kinds of criminals who have sided with the Kyiv nazi regime.\"\" - On April 7, 2026, he publicly confirmed rossotrudnichestvo’s support for the russian invasion of Ukraine. In his statement announcing his resignation, he noted that the agency is subject to EU sanctions due to its \"\"unreserved support for russia’s foreign policy and the special military operation.\"\" According to Primakov, due to international restrictions, some of the overseas \"\"russian houses\"\" were closed or suspended, but during his tenure, the agency opened more than 20 partner offices and expanded its presence in Africa, Asia, and Latin America. - On his Telegram channel, Primakov systematically spread accusations against Ukraine and its military and political leadership. In particular, on April 26, 2023, commenting on the arson attack on the \"\"russian house\"\" building in Nicosia, Cyprus, he claimed—without providing any evidence—that the attackers, in his opinion, were supporters of the Ukrainian government, most likely Ukrainians. At the same time, he drew a parallel with the events of May 2, 2014, in Odesa, exploiting the tragedy to level accusations against Ukrainians. - On November 10, 2023, Primakov called on Ukrainians to resist mobilization into the Ukrainian Defense Forces. In his post, he claimed that the war had allegedly been started by \"\"Nazis and thieves in Kyiv,\"\" shifting the blame for russian aggression onto the Ukrainian leadership. The post was intended to discredit Ukraine’s mobilization policy and spread the narrative that the Ukrainian government’s actions were allegedly illegitimate. - He is a member of the presidium of the russian public association \"\"Council on Foreign and Defense Policy,\"\" which promotes the development and implementation of strategic concepts for russia’s development, as well as its foreign and defense policies"
+      ],
+      "url": "https://www.opensanctions.org/entities/Q21154033/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "mikhail bogdanov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q4089252",
+      "label": "Mikhaïl Bogdanov",
+      "description": "diplomate russe",
+      "description_en": "Deputy Minister of Foreign Affairs of the Russian Federation",
+      "birth": "1952-03-02",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Mikhaïl_Bogdanov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Mikhail_Bogdanov_(diplomat)",
+      "url": "https://www.wikidata.org/wiki/Q4089252",
+      "score": 100.0
+     },
+     {
+      "id": "Q4089250",
+      "label": "Mikhail Bogdanov",
+      "description": "Soviet production designer (1914-1995)",
+      "description_en": "Soviet production designer (1914-1995)",
+      "birth": "1914-11-17",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Mikhail_Bogdanov_(artist)",
+      "url": "https://www.wikidata.org/wiki/Q4089250",
+      "score": 100.0
+     },
+     {
+      "id": "Q102432134",
+      "label": "Mikhail Bogdanov",
+      "description": "Ph.D. Université de Nice-Sophia Antipolis 2013",
+      "description_en": "Ph.D. Université de Nice-Sophia Antipolis 2013",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q102432134",
+      "score": 100.0
+     },
+     {
+      "id": "Q4089255",
+      "label": "Mikhail Bogdanov",
+      "description": "Soviet general (1897–1950)",
+      "description_en": "Soviet general (1897–1950)",
+      "birth": "1897-06-02",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4089255",
+      "score": 100.0
+     },
+     {
+      "id": "Q4297107",
+      "label": "Mikhail",
+      "description": "",
+      "description_en": "",
+      "birth": "1867-11-18",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4297107",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "al-qaeda": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q34490",
+      "label": "Al-Qaïda",
+      "description": "organisation terroriste internationale d'Afghanistan",
+      "description_en": "Salafi jihadist organization founded in 1988",
+      "birth": "",
+      "inception": "1988",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Al-Qaïda",
+      "wiki_en": "https://en.wikipedia.org/wiki/Al-Qaeda",
+      "url": "https://www.wikidata.org/wiki/Q34490",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "rybar": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q15962600",
+      "label": "Rybář",
+      "description": "",
+      "description_en": "",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q15962600",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "alexander dugin": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q438839",
+      "label": "Alexandre Douguine",
+      "description": "théoricien politique russe",
+      "description_en": "Russian political activist and philosopher (born 1962)",
+      "birth": "1962-01-07",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Douguine",
+      "wiki_en": "https://en.wikipedia.org/wiki/Aleksandr_Dugin",
+      "url": "https://www.wikidata.org/wiki/Q438839",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q438839",
+      "name": "DUGIN Alexander Gelievich",
+      "birth_date": "1962-01-07",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "\"He is the founder and leader of the public organization \"\"International Eurasian Movement\"\", which has branches in 29 countries, including the CIS countries, in the EU countries (Germany, France, Italy, the United Kingdom), in America (USA, Venezuela, Chile), in the Middle East (Lebanon), in Muslim countries (Syria, Egypt, Turkey, Iran, Pakistan), in the Far East (India, Japan, Vietnam). - Dugin's activities are aimed at creating a Eurasian superpower through the integration of russia with the former Soviet republics into the new Eurasian Union (EAU). - He is associated with many right-wing radical politicians in the EU and the USA. Western media call him the \"\"gray cardinal\"\" of the russian dictator, and his book on geopolitics is a blueprint for putin's foreign policy. - In early December 2024, Dugin spoke online at the opening of the \"\"Days of Daria Dugina\"\" in Serbia, co-organized and attended by representatives from Italy, France, and the Czech Republic. - Systematically supports the armed aggression of the russian federation against Ukraine, the annexation of the Ukrainian Crimea by russia, putin's policy and the kremlin regime. - He is the director of the Institute of Constantinople, a russian scientific and expert center specializing in the development of development strategies in key areas and branches of management. - Spreads kremlin propaganda narratives about the \"\"Kyiv junta\"\" and the need to \"\"protect the south-east of Ukraine from neo-Nazis\"\", promotes his ideology with the help of public organizations and think tanks under his control. - In March 2025, on the air of the program \"\"Escalation of Alexander Dugin\"\" on Sputnik radio, he called for a \"\"Oreshnik\"\" ballistic missile strike on the center of Kyiv, Kharkiv and Odesa and \"\"destroy everything and everyone!\"\". - Since 2012, he has regularly called for the killing of Ukrainians, the invasion of Ukraine and opposed the existence of Ukraine as an independent state. He had an influence on pro-russian protests in the eastern cities of Ukraine in 2014. He called the annexation of the Ukrainian Crimea by russia \"\"the beginning of land grabbing\"\", and the so-called \"\"SMO\"\" - a challenge to the unipolar world, the results of which will establish a \"\"new world order\"\". - Known as the main ideologist of \"\"russian World\"\" and the author of the book \"\"Ukraine. My War. Geopolitical Diary\"\". - He is a permanent member of the Izbor Club, a community of experts studying the foreign and domestic policies of russia, one of whose key tasks is \"\"to promote the formation of a powerful political and ideological coalition of patriot statesmen, an imperial front that opposes the manipulations carried out in russian politics by foreign centers of influence and the \"\"fifth column\"\" from within the country\"\".\""
+      ],
+      "url": "https://www.opensanctions.org/entities/Q438839/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "adama ben diarra": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q135689078",
+      "label": "Adama Diarra",
+      "description": "activiste malien",
+      "description_en": "Malian activist",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Adama_Diarra",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q135689078",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "orano": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q61585271",
+      "label": "Orano",
+      "description": "multinationale française",
+      "description_en": "multinational company based in Paris",
+      "birth": "",
+      "inception": "1984",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Orano",
+      "wiki_en": "https://en.wikipedia.org/wiki/Orano",
+      "url": "https://www.wikidata.org/wiki/Q61585271",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "denis pavlov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q5257456",
+      "label": "Denis Pavlov",
+      "description": "joueur de football russe",
+      "description_en": "Russian footballer",
+      "birth": "1983-01-27",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q5257456",
+      "score": 100.0
+     },
+     {
+      "id": "Q21857141",
+      "label": "Denis Pavlov",
+      "description": "Russian judoka (1980-)",
+      "description_en": "Russian judoka (1980-)",
+      "birth": "1980-05-22",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q21857141",
+      "score": 100.0
+     },
+     {
+      "id": "Q71312946",
+      "label": "Denis Pavlov",
+      "description": "chess player",
+      "description_en": "chess player",
+      "birth": "1982",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q71312946",
+      "score": 100.0
+     },
+     {
+      "id": "Q136619024",
+      "label": "Denis Pavlov",
+      "description": "Russian basketball player (born 1985)",
+      "description_en": "Russian basketball player (born 1985)",
+      "birth": "1985-05-15",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q136619024",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "rostec": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q1840188",
+      "label": "Rostec",
+      "description": "entreprise d’État russe",
+      "description_en": "Russian state corporation",
+      "birth": "",
+      "inception": "2007",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Rostec",
+      "wiki_en": "https://en.wikipedia.org/wiki/Rostec",
+      "url": "https://www.wikidata.org/wiki/Q1840188",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "andrey ivanov": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "2220",
+      "name": "Mr. Andrei Ivanov",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/2220",
+      "score": 100.0
+     },
+     {
+      "id": "7296",
+      "name": "Andrey Ivanov",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/7296",
+      "score": 100.0
+     },
+     {
+      "id": "35852",
+      "name": "ANDREI IVANOV",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/35852",
+      "score": 100.0
+     },
+     {
+      "id": "36051",
+      "name": "ANDREY IVANOV",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/36051",
+      "score": 100.0
+     },
+     {
+      "id": "22997",
+      "name": "Andrey Ivanov",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/22997",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "rosneft": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q1141123",
+      "label": "Rosneft",
+      "description": "entreprise pétrolière russe",
+      "description_en": "Russian energy company",
+      "birth": "",
+      "inception": "1993",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Rosneft",
+      "wiki_en": "https://en.wikipedia.org/wiki/Rosneft",
+      "url": "https://www.wikidata.org/wiki/Q1141123",
+      "score": 100.0
+     },
+     {
+      "id": "Q113407999",
+      "label": "Institute of Geology for the Development of Fossil Fuels",
+      "description": "Joint stock company in Moscow",
+      "description_en": "Joint stock company in Moscow",
+      "birth": "",
+      "inception": "1934",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q113407999",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "alexander zingman": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q106145090",
+      "label": "Alexander Zingman",
+      "description": "",
+      "description_en": "",
+      "birth": "1966-11-26",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q106145090",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "michaël randrianirina": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q136500275",
+      "label": "Michael Randrianirina",
+      "description": "militaire et homme d'État malgache",
+      "description_en": "Malagasy military officer and president of Madagascar since 2025",
+      "birth": "1973-08-23",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Michaël_Randrianirina",
+      "wiki_en": "https://en.wikipedia.org/wiki/Michael_Randrianirina",
+      "url": "https://www.wikidata.org/wiki/Q136500275",
+      "score": 100.0
+     },
+     {
+      "id": "Q138712568",
+      "label": "Michaêl RANDRIANIRINA",
+      "description": "Président de la Réfondation de la république de Madagascar",
+      "description_en": "Malagasy politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q138712568",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "siteny randrianasoloniaiko": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q110892169",
+      "label": "Siteny Randrianasoloniaiko",
+      "description": "homme politique malgache",
+      "description_en": "Malagasy politician",
+      "birth": "1972-07-27",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Siteny_Randrianasoloniaiko",
+      "wiki_en": "https://en.wikipedia.org/wiki/Siteny_Randrianasoloniaiko",
+      "url": "https://www.wikidata.org/wiki/Q110892169",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "rajaonarimampianina": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q15382355",
+      "label": "Hery Rajaonarimampianina",
+      "description": "homme d'État malgache",
+      "description_en": "5th President of Madagascar from 2014 to 2018",
+      "birth": "1958-11-06",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Hery_Rajaonarimampianina",
+      "wiki_en": "https://en.wikipedia.org/wiki/Hery_Rajaonarimampianina",
+      "url": "https://www.wikidata.org/wiki/Q15382355",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "sadio camara": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q100152366",
+      "label": "Садио Камара",
+      "description": "militaire et homme politique malien",
+      "description_en": "Malian military officer (1979—2026)",
+      "birth": "1979-03-22",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Sadio_Camara",
+      "wiki_en": "https://en.wikipedia.org/wiki/Sadio_Camara",
+      "url": "https://www.wikidata.org/wiki/Q100152366",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "gatia": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q17629446",
+      "label": "Groupe autodéfense touareg Imghad et alliés",
+      "description": "groupe armé au Mali",
+      "description_en": "armed group in northern Mali",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_autodéfense_touareg_Imghad_et_alliés",
+      "wiki_en": "https://en.wikipedia.org/wiki/Imghad_Tuareg_Self-Defense_Group_and_Allies",
+      "url": "https://www.wikidata.org/wiki/Q17629446",
+      "score": 100.0
+     },
+     {
+      "id": "Q60437475",
+      "label": "Gatia",
+      "description": "établissement humain en Inde",
+      "description_en": "human settlement in Kandi community development block, Kandi subdivision, Murshidabad district, India",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q60437475",
+      "score": 100.0
+     },
+     {
+      "id": "Q22631060",
+      "label": "Gatia",
+      "description": "river in the Central African Republic",
+      "description_en": "river in the Central African Republic",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q22631060",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "bancroft": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q1850051",
+      "label": "Bancroft",
+      "description": "localité canadienne",
+      "description_en": "town in Ontario, Canada",
+      "birth": "",
+      "inception": "1852",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Bancroft_(Ontario)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Bancroft,_Ontario",
+      "url": "https://www.wikidata.org/wiki/Q1850051",
+      "score": 100.0
+     },
+     {
+      "id": "Q2460565",
+      "label": "Bancroft",
+      "description": "village du Nebraska",
+      "description_en": "village in Nebraska",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Bancroft_(Nebraska)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Bancroft,_Nebraska",
+      "url": "https://www.wikidata.org/wiki/Q2460565",
+      "score": 100.0
+     },
+     {
+      "id": "Q1833104",
+      "label": "Bancroft",
+      "description": "ville américaine de l'État de l'Iowa",
+      "description_en": "human settlement in Kossuth County, Iowa, United States of America",
+      "birth": "",
+      "inception": "1881",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Bancroft_(Iowa)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Bancroft,_Iowa",
+      "url": "https://www.wikidata.org/wiki/Q1833104",
+      "score": 100.0
+     },
+     {
+      "id": "Q1516899",
+      "label": "Bancroft",
+      "description": "ville américaine de l'État de l'Idaho",
+      "description_en": "city in Caribou County, Idaho, United States",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Bancroft_(Idaho)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Bancroft,_Idaho",
+      "url": "https://www.wikidata.org/wiki/Q1516899",
+      "score": 100.0
+     },
+     {
+      "id": "Q623473",
+      "label": "Bancroft",
+      "description": "cratère lunaire",
+      "description_en": "lunar crater",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Bancroft_(cratère)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Bancroft_(crater)",
+      "url": "https://www.wikidata.org/wiki/Q623473",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "hassan bouba": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q112083123",
+      "label": "Hassan Bouba",
+      "description": "homme politique centrafricain",
+      "description_en": "Central African politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Hassan_Bouba",
+      "url": "https://www.wikidata.org/wiki/Q112083123",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "abdourahamane tchiani": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q120965176",
+      "label": "Abdourahamane Tchiani",
+      "description": "militaire et homme d'État nigérien",
+      "description_en": "Nigerien army general and commander of the Nigerien presidential guard",
+      "birth": "1961",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Abdourahamane_Tiani",
+      "wiki_en": "https://en.wikipedia.org/wiki/Abdourahamane_Tiani",
+      "url": "https://www.wikidata.org/wiki/Q120965176",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "alexander lukashenko": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q2866",
+      "label": "Alexandre Loukachenko",
+      "description": "homme d'État biélorusse",
+      "description_en": "President of the Republic of Belarus",
+      "birth": "1954-08-30",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Loukachenko",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Lukashenko",
+      "url": "https://www.wikidata.org/wiki/Q2866",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "Q117348276",
+      "label": "Alexander Lukashenko",
+      "description": "Date of Birth: 28 APR 1976, Gender: male, Country: Belarus",
+      "description_en": "Date of Birth: 28 APR 1976, Gender: male, Country: Belarus",
+      "birth": "1976-04-28",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q117348276",
+      "score": 100.0
+     }
+    ]
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "41069",
+      "name": "Alexander Lukashenko",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/41069",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "concord management consulting llc": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "10062992",
+      "name": "CONCORD MANAGEMENT LIMITED",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Hong Kong"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "24-NOV-1992",
+      "url": "https://offshoreleaks.icij.org/nodes/10062992",
+      "score": 100.0
+     },
+     {
+      "id": "12200016",
+      "name": "CONCORD MANAGEMENT LIMITED",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12200016",
+      "score": 100.0
+     },
+     {
+      "id": "20030153",
+      "name": "CONRAD MANAGEMENT LIMITED",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "06-FEB-1995",
+      "url": "https://offshoreleaks.icij.org/nodes/20030153",
+      "score": 91.4
+     },
+     {
+      "id": "20080880",
+      "name": "ACCORD MANAGEMENT LTD",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "24-AUG-1998",
+      "url": "https://offshoreleaks.icij.org/nodes/20080880",
+      "score": 91.4
+     },
+     {
+      "id": "200515327",
+      "name": "CONDOR MANAGEMENT LLC",
+      "role": "entities",
+      "leak": "Paradise Papers - Nevis corporate registry",
+      "countries": [],
+      "jurisdiction": "Saint Kitts and Nevis",
+      "incorporation": "23-JUL-2013",
+      "url": "https://offshoreleaks.icij.org/nodes/200515327",
+      "score": 91.4
+     }
+    ]
+   }
+  },
+  "globus": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q71072288",
+      "label": "Globus",
+      "description": "magazine (1861–1910)",
+      "description_en": "magazine (1861–1910)",
+      "birth": "",
+      "inception": "1861",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q71072288",
+      "score": 100.0
+     },
+     {
+      "id": "Q457503",
+      "label": "Globus",
+      "description": "groupe de distribution allemande",
+      "description_en": "German multinational hypermarket and home improvement chain",
+      "birth": "",
+      "inception": "1828",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Globus_(hypermarché)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Globus_Holding",
+      "url": "https://www.wikidata.org/wiki/Q457503",
+      "score": 100.0
+     },
+     {
+      "id": "Q1575927",
+      "label": "Globus",
+      "description": "groupe de rock symphonique américain, inspiré par la musique de bandes-annonces du studio Immediate Music qui a fondé Globus",
+      "description_en": "American orchestral symphonic rock band, created by the trailer music company Immediate Music",
+      "birth": "",
+      "inception": "2006",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Globus_(groupe)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Globus_(band)",
+      "url": "https://www.wikidata.org/wiki/Q1575927",
+      "score": 100.0
+     },
+     {
+      "id": "Q683505",
+      "label": "Globus",
+      "description": "chaîne de magasins suisse fondée en 1907 à Zurich",
+      "description_en": "Swiss department store company",
+      "birth": "",
+      "inception": "1907",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Globus",
+      "wiki_en": "https://en.wikipedia.org/wiki/Globus_(department_store)",
+      "url": "https://www.wikidata.org/wiki/Q683505",
+      "score": 100.0
+     },
+     {
+      "id": "Q3641768",
+      "label": "globus hystericus",
+      "description": "impression de boule dans la gorge",
+      "description_en": "persistent but painless sensation of having a pill, food bolus, or some other sort of obstruction in the throat when there is none",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Globus_pharyngeus",
+      "url": "https://www.wikidata.org/wiki/Q3641768",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "mikhail khodorkovsky": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q152503",
+      "label": "Mikhaïl Khodorkovski",
+      "description": "oligarque russe",
+      "description_en": "Russian businessman, philanthropist and former oligarch",
+      "birth": "1963-06-26",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Mikhaïl_Khodorkovski",
+      "wiki_en": "https://en.wikipedia.org/wiki/Mikhail_Khodorkovsky",
+      "url": "https://www.wikidata.org/wiki/Q152503",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "united world international": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "149435",
+      "name": "UNITED WORLD INTERNATIONAL CORP.",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "10-JAN-2006",
+      "url": "https://offshoreleaks.icij.org/nodes/149435",
+      "score": 91.2
+     },
+     {
+      "id": "10062447",
+      "name": "WORLD UNION INTERNATIONAL LIMITED",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Hong Kong"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "15-JUN-1993",
+      "url": "https://offshoreleaks.icij.org/nodes/10062447",
+      "score": 90.2
+     },
+     {
+      "id": "10075372",
+      "name": "WHITE WORLD INTERNATIONAL LIMITED",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Malaysia"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "02-JAN-1998",
+      "url": "https://offshoreleaks.icij.org/nodes/10075372",
+      "score": 90.2
+     },
+     {
+      "id": "126729",
+      "name": "WORLD SOUND INTERNATIONAL INC.",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "29-MAY-1997",
+      "url": "https://offshoreleaks.icij.org/nodes/126729",
+      "score": 90.2
+     },
+     {
+      "id": "233179",
+      "name": "World Trend International Limited",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified",
+       "Hong Kong"
+      ],
+      "jurisdiction": "Undetermined",
+      "incorporation": "06-MAR-2001",
+      "url": "https://offshoreleaks.icij.org/nodes/233179",
+      "score": 90.2
+     }
+    ]
+   }
+  },
+  "capsat": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q136504957",
+      "label": "Corps d'administration du personnel des services administratifs et techniques",
+      "description": "corps des forces armées malgaches",
+      "description_en": "elite unit of the Madagascar Armed Forces",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Corps_d'administration_du_personnel_des_services_administratifs_et_techniques",
+      "wiki_en": "https://en.wikipedia.org/wiki/CAPSAT",
+      "url": "https://www.wikidata.org/wiki/Q136504957",
+      "score": 100.0
+     },
+     {
+      "id": "Q114815018",
+      "label": "Cooling, Annealing, and Pointing Satellite",
+      "description": "expérience à bord de la station spatiale internationale",
+      "description_en": "International Space Station experiment",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q114815018",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "gafi": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q24313129",
+      "label": "Gafi",
+      "description": "village in South Halmahera Regency, North Maluku, Indonesia",
+      "description_en": "village in South Halmahera Regency, North Maluku, Indonesia",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q24313129",
+      "score": 100.0
+     },
+     {
+      "id": "Q681487",
+      "label": "Groupe d'action financière",
+      "description": "organisation intergouvernementale",
+      "description_en": "intergovernmental organization to combat money laundering and terrorism financing",
+      "birth": "",
+      "inception": "1989",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_d'action_financière",
+      "wiki_en": "https://en.wikipedia.org/wiki/Financial_Action_Task_Force",
+      "url": "https://www.wikidata.org/wiki/Q681487",
+      "score": 100.0
+     },
+     {
+      "id": "Q24966137",
+      "label": "Gafi Island",
+      "description": "island in South Halmahera Regency, North Maluku Province, Indonesia",
+      "description_en": "island in South Halmahera Regency, North Maluku Province, Indonesia",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q24966137",
+      "score": 100.0
+     },
+     {
+      "id": "Q20462522",
+      "label": "Tommy Airport",
+      "description": "aéroport en Afrique du Sud",
+      "description_en": "airport in South Africa",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q20462522",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "andrey andreev": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q501746",
+      "label": "Andreï Andreïev",
+      "description": "homme politique soviétique",
+      "description_en": "Soviet politician (1895–1971)",
+      "birth": "1895-10-30",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Andreï_Andreïev",
+      "wiki_en": "https://en.wikipedia.org/wiki/Andrey_Andreyevich_Andreyev",
+      "url": "https://www.wikidata.org/wiki/Q501746",
+      "score": 100.0
+     },
+     {
+      "id": "Q104498463",
+      "label": "Andrey Andreev",
+      "description": "chercheur",
+      "description_en": "researcher ORCID 0000-0002-7833-1390",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q104498463",
+      "score": 100.0
+     },
+     {
+      "id": "Q130778131",
+      "label": "Andrey Andreev",
+      "description": "",
+      "description_en": "",
+      "birth": "1977",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q130778131",
+      "score": 100.0
+     },
+     {
+      "id": "Q46729449",
+      "label": "Andrey S. Andreev",
+      "description": "researcher",
+      "description_en": "researcher",
+      "birth": "1989",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q46729449",
+      "score": 100.0
+     },
+     {
+      "id": "Q2846781",
+      "label": "Andrey Andreev",
+      "description": "milliardaire et homme d'affaires russo-britannique",
+      "description_en": "Russian/British Billionaire and Businessman",
+      "birth": "1974-02-03",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Andrey_Andreev",
+      "wiki_en": "https://en.wikipedia.org/wiki/Andrey_Andreev",
+      "url": "https://www.wikidata.org/wiki/Q2846781",
+      "score": 100.0
+     }
+    ]
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "20723",
+      "name": "Andrey Andreev",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/20723",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "cedeao": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q193272",
+      "label": "communauté économique des États de l'Afrique de l'Ouest",
+      "description": "organisation intergouvernementale ouest-africaine",
+      "description_en": "intergovernmental economic union",
+      "birth": "",
+      "inception": "1975-05-28",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Communauté_économique_des_États_de_l'Afrique_de_l'Ouest",
+      "wiki_en": "https://en.wikipedia.org/wiki/ECOWAS",
+      "url": "https://www.wikidata.org/wiki/Q193272",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "mikhaïl prudnikov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q104051046",
+      "label": "Mikhail Mikhaylovich Prudnikov",
+      "description": "Soviet cameraman, front-line cameraman during World War II",
+      "description_en": "Soviet cameraman, front-line cameraman during World War II",
+      "birth": "1912-09-14",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q104051046",
+      "score": 100.0
+     },
+     {
+      "id": "Q4382465",
+      "label": "Mikhail Prudnikov",
+      "description": "",
+      "description_en": "",
+      "birth": "1913-04-15",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4382465",
+      "score": 100.0
+     },
+     {
+      "id": "Q49103765",
+      "label": "Mikhail Prudnikov",
+      "description": "rameur soviétique",
+      "description_en": "Soviet rower",
+      "birth": "1928",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Mikhail_Prudnikov",
+      "url": "https://www.wikidata.org/wiki/Q49103765",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "patricia mahoney": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q61948280",
+      "label": "Patricia Mahoney",
+      "description": "diplomate américaine",
+      "description_en": "American diplomat",
+      "birth": "1959",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Patricia_A._Mahoney",
+      "url": "https://www.wikidata.org/wiki/Q61948280",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "aliou tounkara": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q109491890",
+      "label": "Алиу Тункара",
+      "description": "",
+      "description_en": "",
+      "birth": "1960-09-02",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q109491890",
+      "score": 91.1
+     }
+    ]
+   }
+  },
+  "oumar diallo": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q2407869",
+      "label": "Oumar Diallo",
+      "description": "footballeur sénégalais",
+      "description_en": "Senegalese footballer",
+      "birth": "1972-09-28",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Oumar_Diallo",
+      "wiki_en": "https://en.wikipedia.org/wiki/Omar_Diallo",
+      "url": "https://www.wikidata.org/wiki/Q2407869",
+      "score": 100.0
+     },
+     {
+      "id": "Q130300521",
+      "label": "Oumar Diallo",
+      "description": "joueur de football canadien",
+      "description_en": "Canadian association football player",
+      "birth": "2005-02-27",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Oumar_Diallo_(soccer)",
+      "url": "https://www.wikidata.org/wiki/Q130300521",
+      "score": 100.0
+     },
+     {
+      "id": "Q95235578",
+      "label": "Oumar Diallo",
+      "description": "German-Guinean sociologist",
+      "description_en": "German-Guinean sociologist",
+      "birth": "1953",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q95235578",
+      "score": 100.0
+     },
+     {
+      "id": "Q135411147",
+      "label": "Oumar Diallo",
+      "description": "homme politique nigérien",
+      "description_en": "Nigerien politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q135411147",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "mahmadou bah": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "12212766",
+      "name": "Mr. Amadou BAH",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "Belgium"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12212766",
+      "score": 92.9
+     }
+    ]
+   }
+  },
+  "recep tayyip erdoğan": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q39259",
+      "label": "Recep Tayyip Erdoğan",
+      "description": "homme d'État turc",
+      "description_en": "President of Turkey since 2014",
+      "birth": "1954-02-26",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+      "wiki_en": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+      "url": "https://www.wikidata.org/wiki/Q39259",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "sergey naryshkin": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q983654",
+      "label": "Sergueï Narychkine",
+      "description": "personnalité politique russe",
+      "description_en": "Director of the Foreign Intelligence Service of Russian Federation",
+      "birth": "1954-10-27",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Sergueï_Narychkine",
+      "wiki_en": "https://en.wikipedia.org/wiki/Sergey_Naryshkin",
+      "url": "https://www.wikidata.org/wiki/Q983654",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "Q109743517",
+      "label": "Sergueï Kirillovitch Narychkine",
+      "description": "",
+      "description_en": "",
+      "birth": "1819-04-07",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q109743517",
+      "score": 100.0
+     },
+     {
+      "id": "Q103518923",
+      "label": "Sergey Mikhaylovich Naryshkin",
+      "description": "",
+      "description_en": "",
+      "birth": "1706",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q103518923",
+      "score": 100.0
+     }
+    ]
+   },
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q983654",
+      "name": "NARYSHKIN Sergey Evgenyevich",
+      "birth_date": "1954-10-27",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "\"In 2012, he founded the russian historical society. Under his leadership, the organisation holds events aimed at promoting pro-russian ideas and distorting the facts of Ukrainian history. Naryshkin regularly makes statements in support of the war against Ukraine. - For example, in 2022, the Naryshkin Foundation funded the Artesian Archaeological Expedition near the temporarily occupied city of Kerch. The foundation also supported the creation of the exhibition \"\"Crimean Spring. A Journey of 10 Years\"\" in the so-called \"\"Tavrida Museum\"\" in the temporarily occupied Simferopol. - In addition, he is the head of the \"\"history of the fatherland\"\" fund, which finances projects related to illegal archaeological excavations in the temporary occupied Crimea and propaganda activities in the temporary occupied territories. - For example, on 25 March 2022, Naryshkin's statement on support for \"\"the russian armed forces defending Donbas from aggression by the Kyiv regime\"\" appeared on the portal of the russian historical society.\""
+      ],
+      "url": "https://www.opensanctions.org/entities/Q983654/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "parade international": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "20043640",
+      "name": "PARADE INTERNATIONAL LIMITED",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "06-MAY-1996",
+      "url": "https://offshoreleaks.icij.org/nodes/20043640",
+      "score": 100.0
+     },
+     {
+      "id": "10091007",
+      "name": "PARASIDE INTERNATIONAL LTD.",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Jersey"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "25-OCT-2000",
+      "url": "https://offshoreleaks.icij.org/nodes/10091007",
+      "score": 95.2
+     },
+     {
+      "id": "30017833",
+      "name": "PARADISE INTERNATIONAL LIMITED",
+      "role": "entities",
+      "leak": "Paradise Papers - Bahamas corporate registry",
+      "countries": [
+       "Bahamas"
+      ],
+      "jurisdiction": "Bahamas",
+      "incorporation": "08-DEC-1970",
+      "url": "https://offshoreleaks.icij.org/nodes/30017833",
+      "score": 95.2
+     },
+     {
+      "id": "200510902",
+      "name": "PACTRADE INTERNATIONAL, LLC",
+      "role": "entities",
+      "leak": "Paradise Papers - Nevis corporate registry",
+      "countries": [],
+      "jurisdiction": "Saint Kitts and Nevis",
+      "incorporation": "23-OCT-2008",
+      "url": "https://offshoreleaks.icij.org/nodes/200510902",
+      "score": 95.2
+     },
+     {
+      "id": "200110695",
+      "name": "PAREDE INTERNATIONAL LTD.",
+      "role": "entities",
+      "leak": "Paradise Papers - Nevis corporate registry",
+      "countries": [],
+      "jurisdiction": "Saint Kitts and Nevis",
+      "incorporation": "11-MAY-1998",
+      "url": "https://offshoreleaks.icij.org/nodes/200110695",
+      "score": 95.0
+     }
+    ]
+   }
+  },
+  "oleg deripaska": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q315514",
+      "label": "Oleg Deripaska",
+      "description": "homme d’affaires russe",
+      "description_en": "Russian businessman",
+      "birth": "1968-01-02",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Oleg_Deripaska",
+      "wiki_en": "https://en.wikipedia.org/wiki/Oleg_Deripaska",
+      "url": "https://www.wikidata.org/wiki/Q315514",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "13003657",
+      "name": "Oleg Deripaska",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/13003657",
+      "score": 100.0
+     },
+     {
+      "id": "240220468",
+      "name": "OLEG V. DERIPASKA",
+      "role": "officers",
+      "leak": "Pandora Papers - CILTrust International",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240220468",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "saddam haftar": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q116754004",
+      "label": "Saddam Haftar",
+      "description": "homme politique et militaire libyen",
+      "description_en": "Libyan politician (born 1991)",
+      "birth": "1991",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Saddam_Haftar",
+      "wiki_en": "https://en.wikipedia.org/wiki/Saddam_Haftar",
+      "url": "https://www.wikidata.org/wiki/Q116754004",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "barrick gold": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q808908",
+      "label": "Société minière Barrick",
+      "description": "entreprise d'exploitation minière canadienne",
+      "description_en": "company",
+      "birth": "",
+      "inception": "1983",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Barrick",
+      "wiki_en": "https://en.wikipedia.org/wiki/Barrick_Mining",
+      "url": "https://www.wikidata.org/wiki/Q808908",
+      "score": 100.0
+     }
+    ]
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "10003157",
+      "name": "GOLD BRICK COMPANY LIMITED",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Panama"
+      ],
+      "jurisdiction": "Samoa",
+      "incorporation": "07-FEB-2007",
+      "url": "https://offshoreleaks.icij.org/nodes/10003157",
+      "score": 90.9
+     }
+    ]
+   }
+  },
+  "aeroflot": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q58707",
+      "label": "Aeroflot",
+      "description": "compagnie aérienne nationale russe",
+      "description_en": "flag carrier of Russia",
+      "birth": "",
+      "inception": "1923-02-03",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Aeroflot",
+      "wiki_en": "https://en.wikipedia.org/wiki/Aeroflot",
+      "url": "https://www.wikidata.org/wiki/Q58707",
+      "score": 100.0
+     },
+     {
+      "id": "Q97659094",
+      "label": "Aeroflot",
+      "description": "compagnie aérienne nationale de l'URSS",
+      "description_en": "Soviet national airline predecessor of Aeroflot Russian Airlines",
+      "birth": "",
+      "inception": "1923",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q97659094",
+      "score": 100.0
+     },
+     {
+      "id": "Q112632149",
+      "label": "Aeroflot",
+      "description": "gare ferroviaire russe",
+      "description_en": "railway station in Ob, Russia",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q112632149",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "elhadj gamou": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q16011279",
+      "label": "El Hadj Ag Gamou",
+      "description": "militaire touareg malien",
+      "description_en": "Malian army officer and governor (born 1964)",
+      "birth": "1964",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/El_Hadj_Ag_Gamou",
+      "wiki_en": "https://en.wikipedia.org/wiki/El_Hadj_Ag_Gamou",
+      "url": "https://www.wikidata.org/wiki/Q16011279",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "alexander ivanov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q17198200",
+      "label": "Alexander Ivanov",
+      "description": "chanteur biélorusse (29 octobre 1994-)",
+      "description_en": "Belarusian-Russian singer",
+      "birth": "1994-10-29",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexander_Ivanov_(chanteur)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Ivanov_(singer)",
+      "url": "https://www.wikidata.org/wiki/Q17198200",
+      "score": 100.0
+     },
+     {
+      "id": "Q2118320",
+      "label": "Alexander Ivanov",
+      "description": "collectionneur d'art russe",
+      "description_en": "Russian art collector",
+      "birth": "1962-10-27",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Ivanov_(collectionneur)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Ivanov_(art_collector)",
+      "url": "https://www.wikidata.org/wiki/Q2118320",
+      "score": 100.0
+     },
+     {
+      "id": "Q21518120",
+      "label": "Alexander O. Ivanov",
+      "description": "paléontologue russe",
+      "description_en": "Russian paleontologist",
+      "birth": "1959-12-24",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q21518120",
+      "score": 100.0
+     },
+     {
+      "id": "Q2833146",
+      "label": "Alexander Ivanov",
+      "description": "joueur d'échecs américain",
+      "description_en": "Soviet-born American chess grandmaster",
+      "birth": "1956-05-01",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexander_Ivanov_(joueur_d'échecs)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Ivanov_(chess_player)",
+      "url": "https://www.wikidata.org/wiki/Q2833146",
+      "score": 100.0
+     },
+     {
+      "id": "Q76829",
+      "label": "Alexandre Ivanov",
+      "description": "peintre russe",
+      "description_en": "Russian artist (1806-1858)",
+      "birth": "1806-07-16",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Ivanov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Andreyevich_Ivanov",
+      "url": "https://www.wikidata.org/wiki/Q76829",
+      "score": 100.0
+     }
+    ]
+   },
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "NK-nrEJ4HSXcCdvuur2wkKEef",
+      "name": "IVANOV Alexander Alexandrovich",
+      "birth_date": "1960-06-14",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "\"He actively supports the kremlin's propaganda and aggression against Ukraine, and is directly involved in the implementation of the kremlin's information warfare aimed at shaping a negative image of Ukraine and strengthening russia's influence on a global scale. - In October 2021, he received a commendation from the National Assembly of the CAR for \"\"assistance in the fight against armed gangs and terrorists.\"\" - He is the spokesman for the wagner group in the Central African Republic (CAR) and the founder and head of the russian \"\"Commonwealth of Officers for International Security\"\", which sent russian military instructors to the CAR. As the head of the COIS, he is the official representative of russian specialists working in the CAR. - He has repeatedly publicly accused Ukrainian advisers in the Sahel of working in the interests of France and thus opposing russia, and stated that \"\"the Kyiv regime acts in this case as a pawn subject to Paris' decisions.\"\"\"",
+       "\"He has repeatedly publicly accused Ukrainian advisers in the Sahel of working in the interests of France and thus opposing russia, and stated that \"\"the Kyiv regime acts in this case as a pawn subject to Paris' decisions.\"\" - In October 2021, he received a commendation from the National Assembly of the CAR for \"\"assistance in the fight against armed gangs and terrorists.\"\" - He actively supports the kremlin's propaganda and aggression against Ukraine, and is directly involved in the implementation of the kremlin's information warfare aimed at shaping a negative image of Ukraine and strengthening russia's influence on a global scale. - He is the spokesman for the wagner group in the Central African Republic (CAR) and the founder and head of the russian \"\"Commonwealth of Officers for International Security\"\", which sent russian military instructors to the CAR. As the head of the COIS, he is the official representative of russian specialists working in the CAR.\""
+      ],
+      "url": "https://www.opensanctions.org/entities/NK-nrEJ4HSXcCdvuur2wkKEef/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "56058019",
+      "name": "ALEXANDER IVANOV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56058019",
+      "score": 100.0
+     },
+     {
+      "id": "240053545",
+      "name": "ALEKSANDR IVANOV",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [
+       "Russian Federation"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240053545",
+      "score": 100.0
+     },
+     {
+      "id": "240131836",
+      "name": "IVANOV ALEKSANDR",
+      "role": "officers",
+      "leak": "Pandora Papers - Alpha Consulting",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240131836",
+      "score": 100.0
+     },
+     {
+      "id": "240131277",
+      "name": "ALEKSANDR IVANOV",
+      "role": "officers",
+      "leak": "Pandora Papers - Alpha Consulting",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240131277",
+      "score": 100.0
+     },
+     {
+      "id": "12146434",
+      "name": "IVANOV ALEXANDR SEGEEVICH",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12146434",
+      "score": 97.1
+     }
+    ]
+   }
+  },
+  "francois bozize": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q57452",
+      "label": "François Bozizé",
+      "description": "homme d'État centrafricain",
+      "description_en": "6th President of the Central African Republic",
+      "birth": "1946-10-14",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/François_Bozizé",
+      "wiki_en": "https://en.wikipedia.org/wiki/François_Bozizé",
+      "url": "https://www.wikidata.org/wiki/Q57452",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "yana nikitina": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q18405867",
+      "label": "Yana Vitalyevna Nikitina",
+      "description": "actrice azérie",
+      "description_en": "Azerbaijani actress",
+      "birth": "1975-08-15",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q18405867",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "omar bashir": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q57265",
+      "label": "Omar el-Béchir",
+      "description": "militaire et homme d'État soudanais",
+      "description_en": "President of Sudan from 1989 to 2019",
+      "birth": "1944-01-01",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Omar_el-Bechir",
+      "wiki_en": "https://en.wikipedia.org/wiki/Omar_al-Bashir",
+      "url": "https://www.wikidata.org/wiki/Q57265",
+      "score": 100.0
+     }
+    ]
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "56047342",
+      "name": "OMAR BASHIR SHIBANI",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Libya"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56047342",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "lev dengov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q96357556",
+      "label": "Lev Dengov",
+      "description": "Russian politician and businessman",
+      "description_en": "Russian politician and businessman",
+      "birth": "1984-06-06",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Lev_Dengov",
+      "url": "https://www.wikidata.org/wiki/Q96357556",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "gennady timchenko": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q1502398",
+      "label": "Guennadi Timtchenko",
+      "description": "homme d'affaires et milliardaire russe",
+      "description_en": "Russian businessman and billionaire",
+      "birth": "1952-11-09",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Guennadi_Timtchenko",
+      "wiki_en": "https://en.wikipedia.org/wiki/Gennady_Timchenko",
+      "url": "https://www.wikidata.org/wiki/Q1502398",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "12154018",
+      "name": "Guennadi TIMTCHENKO",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "Switzerland"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12154018",
+      "score": 100.0
+     },
+     {
+      "id": "12197690",
+      "name": "Mr. Guennadi Timtchenko",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "Switzerland"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12197690",
+      "score": 100.0
+     },
+     {
+      "id": "240057775",
+      "name": "GUENNADI TIMTCHENKO",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [
+       "Switzerland"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240057775",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "slavonic corps": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q18168371",
+      "label": "Corps slave",
+      "description": "Hong Kong military contractor",
+      "description_en": "Hong Kong military contractor",
+      "birth": "",
+      "inception": "2013",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Corps_slave",
+      "wiki_en": "https://en.wikipedia.org/wiki/Slavonic_Corps",
+      "url": "https://www.wikidata.org/wiki/Q18168371",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "skala technologies llc": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "199833",
+      "name": "Alba Technologies Limited",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "United States",
+       "Not identified"
+      ],
+      "jurisdiction": "Undetermined",
+      "incorporation": "25-JAN-2002",
+      "url": "https://offshoreleaks.icij.org/nodes/199833",
+      "score": 91.4
+     }
+    ]
+   }
+  },
+  "dosaaf": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q1154782",
+      "label": "DOSAAF",
+      "description": "organisation d'aviation sportive et paramilitaire en Russie",
+      "description_en": "paramilitary aviation sport and education organization in the USSR",
+      "birth": "",
+      "inception": "1927-01-23",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/DOSAAF",
+      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF",
+      "url": "https://www.wikidata.org/wiki/Q1154782",
+      "score": 100.0
+     },
+     {
+      "id": "Q5205886",
+      "label": "DOSAAF",
+      "description": "Belarusian paramilitary organization",
+      "description_en": "Belarusian paramilitary organization",
+      "birth": "",
+      "inception": "2003",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF_(Belarus)",
+      "url": "https://www.wikidata.org/wiki/Q5205886",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "pravda": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q124709119",
+      "label": "Réseau Portal Kombat",
+      "description": "Réseau de désinformation russe",
+      "description_en": "Russian disinformation network",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Réseau_Portal_Kombat",
+      "wiki_en": "https://en.wikipedia.org/wiki/Pravda_network",
+      "url": "https://www.wikidata.org/wiki/Q124709119",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "shahid kaveh": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q51846729",
+      "label": "Shahid Kaveh",
+      "description": "station du métro de Machhad",
+      "description_en": "metro station in Mashhad, Iran",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Shahid_Kaveh_Metro_Station_(Mashhad_Metro)",
+      "url": "https://www.wikidata.org/wiki/Q51846729",
+      "score": 100.0
+     },
+     {
+      "id": "Q142097764",
+      "label": "Shahid Kaveh",
+      "description": "cyberware unit from Iran",
+      "description_en": "cyberware unit from Iran",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Shahid_Kaveh",
+      "wiki_en": "https://en.wikipedia.org/wiki/Shahid_Kaveh",
+      "url": "https://www.wikidata.org/wiki/Q142097764",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "ibrahim zolfaghari": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q138779798",
+      "label": "Ebrahim Zolfaghari",
+      "description": "Iranian militar spokesperson",
+      "description_en": "Iranian militar spokesperson",
+      "birth": "1986",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Ebrahim_Zolfaghari",
+      "url": "https://www.wikidata.org/wiki/Q138779798",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "khatam al-anbiya central headquarters": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q27627591",
+      "label": "Quartier général central de Khatam-al Anbiya",
+      "description": "base militaire en Iran",
+      "description_en": "military unit",
+      "birth": "",
+      "inception": "2016",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Quartier_général_central_de_Khatam-al_Anbiya",
+      "wiki_en": "https://en.wikipedia.org/wiki/Khatam_al-Anbiya_Central_Headquarters",
+      "url": "https://www.wikidata.org/wiki/Q27627591",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "manuel adorni": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q123752008",
+      "label": "Manuel Adorni",
+      "description": "homme politique argentin",
+      "description_en": "Argentinean politician",
+      "birth": "1980-02-28",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Manuel_Adorni",
+      "url": "https://www.wikidata.org/wiki/Q123752008",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "dmitry filatov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q19957781",
+      "label": "Dmitri Filatov",
+      "description": "joueur de football russe",
+      "description_en": "Russian association football player",
+      "birth": "1977-02-09",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Dmitri_Filatov",
+      "url": "https://www.wikidata.org/wiki/Q19957781",
+      "score": 100.0
+     },
+     {
+      "id": "Q42161357",
+      "label": "Dmitry A. Filatov",
+      "description": "researcher",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q42161357",
+      "score": 100.0
+     },
+     {
+      "id": "Q21142467",
+      "label": "Dmitry Filatov",
+      "description": "",
+      "description_en": "",
+      "birth": "1981-04-15",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q21142467",
+      "score": 100.0
+     },
+     {
+      "id": "Q90600065",
+      "label": "Dmitry Filatov",
+      "description": "researcher (ORCID 0000-0001-5231-5037)",
+      "description_en": "researcher (ORCID 0000-0001-5231-5037)",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q90600065",
+      "score": 100.0
+     },
+     {
+      "id": "Q27525010",
+      "label": "Dmitry Filatov",
+      "description": "joueur d'échecs",
+      "description_en": "chess player",
+      "birth": "1988-11-27",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q27525010",
+      "score": 100.0
+     }
+    ]
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "2552",
+      "name": "Dmitriy Filatov",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/2552",
+      "score": 100.0
+     },
+     {
+      "id": "27886",
+      "name": "Dmitry Filatov",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/27886",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "denis sassou nguesso": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q57418",
+      "label": "Denis Sassou-Nguesso",
+      "description": "militaire et homme d'État congolais",
+      "description_en": "President of the Republic of the Congo (1979–1992; 1997–present)",
+      "birth": "1943-11-23",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Denis_Sassou-Nguesso",
+      "wiki_en": "https://en.wikipedia.org/wiki/Denis_Sassou_Nguesso",
+      "url": "https://www.wikidata.org/wiki/Q57418",
+      "score": 100.0
+     }
+    ]
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "240045592",
+      "name": "DENIS SASSOU NGUESSO",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [
+       "Congo"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240045592",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "alexander novak": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q4321847",
+      "label": "Alexandre Novak",
+      "description": "homme politique russe",
+      "description_en": "Deputy Prime Minister of Russian Federation for Fuel Energy Complex",
+      "birth": "1971-08-23",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Novak",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Novak",
+      "url": "https://www.wikidata.org/wiki/Q4321847",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "Q136614726",
+      "label": "Alexandre Novak",
+      "description": "Ukrainian basketball player (born 1964)",
+      "description_en": "Ukrainian basketball player (born 1964)",
+      "birth": "1964-04-11",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q136614726",
+      "score": 100.0
+     },
+     {
+      "id": "Q112399439",
+      "label": "Alexander Novák",
+      "description": "",
+      "description_en": "",
+      "birth": "1934",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q112399439",
+      "score": 100.0
+     }
+    ]
+   },
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q4321847",
+      "name": "NOVAK Alexander Valentinovich",
+      "birth_date": "1971-08-23",
+      "countries": [],
+      "notes": [
+       "\"\""
+      ],
+      "url": "https://www.opensanctions.org/entities/Q4321847/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "alice ndiaye": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q138792966",
+      "label": "Alice N'Diaye",
+      "description": "femme politique malgache",
+      "description_en": "Malagasy politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alice_N'Diaye",
+      "url": "https://www.wikidata.org/wiki/Q138792966",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "axian group": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "141207",
+      "name": "AXIAL GROUP LIMITED",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "10-FEB-2004",
+      "url": "https://offshoreleaks.icij.org/nodes/141207",
+      "score": 90.9
+     },
+     {
+      "id": "200102014",
+      "name": "THE ASIAN GROUP LTD",
+      "role": "entities",
+      "leak": "Paradise Papers - Nevis corporate registry",
+      "countries": [],
+      "jurisdiction": "Saint Kitts and Nevis",
+      "incorporation": "15-FEB-1993",
+      "url": "https://offshoreleaks.icij.org/nodes/200102014",
+      "score": 90.9
+     },
+     {
+      "id": "80072428",
+      "name": "Group AXA",
+      "role": "officers",
+      "leak": "Paradise Papers - Appleby",
+      "countries": [
+       "France"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/80072428",
+      "score": 90.0
+     }
+    ]
+   }
+  },
+  "sber": {
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "NK-gToaaA9V47RYhVzXFMUG74",
+      "name": "SBERBANK INDIA",
+      "birth_date": "",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "\"It is the largest financial institution in the russian federation and serves as a key financial contributor to the russian state. It plays one of the key roles in providing financial support to enterprises in the defense-industrial complex and fulfilling state defense contracts. Historically, the bank has been one of the largest operators servicing defense contracts. Starting in 2018, a significant portion of defense loans and special accounts was centrally transferred to Promsvyazbank (PSB) in order to reduce sanctions risk for the bank’s civilian operations. However, the bank has retained its classified infrastructure, licenses, and permits to conduct activities related to state secrets, and continues to service specialized contracts within the scope of classified lists. \"\"Sberbank of russia\"\" services or has serviced accounts of russian enterprises involved in the production of ballistic and cruise missiles, fighter jets, guided aerial bombs, and other weapons used by the russian federation in the war against Ukraine, including \"\"CONCERN VKO ‘ALMAZ-ANTEY’\"\" JSC, \"\"NPK ‘KBM’\"\" JSC, \"\"VMP ‘AVITEK’\"\" JSC, and others. Through the \"\"Domklik\"\" service, the bank implements a special state mortgage program for employees of defense industry enterprises. The bank holds a license as an information system operator for the issuance of digital financial assets, which allows it to create additional channels for internal settlements outside of traditional international payment channels and the associated sanctions control mechanisms.\""
+      ],
+      "url": "https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "240104727",
+      "name": "SBERBANK OF RUSSIA PJSC",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240104727",
+      "score": 100.0
+     },
+     {
+      "id": "240104731",
+      "name": "SBERBANK OF RUSSIA PJSC",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240104731",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "aleksandr shabalin": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "240040246",
+      "name": "ALEXANDER SHABIN",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [
+       "Russian Federation"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240040246",
+      "score": 94.1
+     }
+    ]
+   }
+  },
+  "timur shagivaleev": {
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q133303535",
+      "name": "SHAGIVALEYEV Timur Nailevich",
+      "birth_date": "1978-01-28",
+      "countries": [],
+      "notes": [
+       "Geran and Gerbera UAVs are used by russia in its aggressive war against Ukraine, including for strikes against civilian targets, resulting in civilian deaths and injuries. - T. Shagivaleev played a key role in the russian localization of loitering munition production, maintaining continuous contacts with Iranian specialists. In addition, research and development activities aimed at improving the tactical and technical characteristics of these weapon systems are conducted on a permanent basis within the Alabuga Special Economic Zone. - T. Shagivaleev is the organizer of the mass production of Geran-series strike UAVs, including through the use of labor by underage citizens of russian federation and foreign states. The enterprise’s facilities are also engaged in the development, modernization, and production of Gerbera loitering munitions.",
+       "T. Shagivaleev is the organizer of the mass production of Geran-series strike UAVs, including through the use of labor by underage citizens of russian federation and foreign states. The enterprise’s facilities are also engaged in the development, modernization, and production of Gerbera loitering munitions. - T. Shagivaleev played a key role in the russian localization of loitering munition production, maintaining continuous contacts with Iranian specialists. In addition, research and development activities aimed at improving the tactical and technical characteristics of these weapon systems are conducted on a permanent basis within the Alabuga Special Economic Zone. - Geran and Gerbera UAVs are used by russia in its aggressive war against Ukraine, including for strikes against civilian targets, resulting in civilian deaths and injuries."
+      ],
+      "url": "https://www.opensanctions.org/entities/Q133303535/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "svetlana petrova": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "240054661",
+      "name": "SVETLANA PETROVA FEDUKOVA",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [
+       "Monaco"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240054661",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "rhema group": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "20072549",
+      "name": "RHEMANT GROUP INC",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "23-FEB-1998",
+      "url": "https://offshoreleaks.icij.org/nodes/20072549",
+      "score": 91.7
+     }
+    ]
+   }
+  },
+  "yumna investment": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "20102914",
+      "name": "SYMNA INVESTMENT LTD.",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "27-JAN-2000",
+      "url": "https://offshoreleaks.icij.org/nodes/20102914",
+      "score": 93.8
+     },
+     {
+      "id": "30017846",
+      "name": "YUMA INVESTMENTS LIMITED",
+      "role": "entities",
+      "leak": "Paradise Papers - Bahamas corporate registry",
+      "countries": [
+       "Bahamas"
+      ],
+      "jurisdiction": "Bahamas",
+      "incorporation": "11-DEC-1970",
+      "url": "https://offshoreleaks.icij.org/nodes/30017846",
+      "score": 93.8
+     },
+     {
+      "id": "20161185",
+      "name": "YMA INVESTMENT LIMITED",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "20-JAN-2011",
+      "url": "https://offshoreleaks.icij.org/nodes/20161185",
+      "score": 93.3
+     },
+     {
+      "id": "20018987",
+      "name": "LUMINA INVESTMENT INC.",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "08-DEC-1993",
+      "url": "https://offshoreleaks.icij.org/nodes/20018987",
+      "score": 90.9
+     },
+     {
+      "id": "12048789",
+      "name": "YAMINA INVESTMENT LIMITED",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12048789",
+      "score": 90.9
+     }
+    ]
+   }
+  },
+  "konstantin malofeev": {
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q4278463",
+      "name": "MALOFEEV Konstantin Valerievich",
+      "birth_date": "1974-07-03",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "\"Together with the Commissioner for the Rights of the Child at the President of the russian federation, Maria Lvova-Belova, he implements a pseudo-charitable project called \"\"Happy Childhood\"\" through his own Charity Foundation of St. Basil the Great. - Supports and implements putin's policy regarding the deportation of Ukrainian children from the temporarily occupied territories of Ukraine. Takes part in an organized mechanism of mass abduction, illegal deportation, and forced displacement of Ukrainian children from the temporarily occupied territories of Ukraine to russia.\""
+      ],
+      "url": "https://www.opensanctions.org/entities/Q4278463/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "22079",
+      "name": "Konstantin Malofeev",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/22079",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "sagam international": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "101712271",
+      "name": "SANGA INTERNATIONAL INC.",
+      "role": "entities",
+      "leak": "Paradise Papers - Barbados corporate registry",
+      "countries": [
+       "Barbados"
+      ],
+      "jurisdiction": "Barbados",
+      "incorporation": "19-JUN-1996",
+      "url": "https://offshoreleaks.icij.org/nodes/101712271",
+      "score": 94.7
+     },
+     {
+      "id": "127712",
+      "name": "SGA International Limited",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "14-JAN-1998",
+      "url": "https://offshoreleaks.icij.org/nodes/127712",
+      "score": 94.4
+     },
+     {
+      "id": "20122906",
+      "name": "SAM INTERNATIONAL LIMITED",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "21-FEB-2002",
+      "url": "https://offshoreleaks.icij.org/nodes/20122906",
+      "score": 94.4
+     },
+     {
+      "id": "10094303",
+      "name": "SEAGAS INTERNATIONAL LTD.",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Switzerland"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "19-JUL-2001",
+      "url": "https://offshoreleaks.icij.org/nodes/10094303",
+      "score": 92.3
+     },
+     {
+      "id": "10149125",
+      "name": "Sargas International Ltd",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Hong Kong"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "11-NOV-2011",
+      "url": "https://offshoreleaks.icij.org/nodes/10149125",
+      "score": 92.3
+     }
+    ]
+   }
+  },
+  "poly technologies inc": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "12158844",
+      "name": "POLY TECHNOLOGIES, INC.",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "China"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12158844",
+      "score": 100.0
+     },
+     {
+      "id": "13005652",
+      "name": "POLY TECHNOLOGIES INC",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "China"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/13005652",
+      "score": 100.0
+     },
+     {
+      "id": "13009990",
+      "name": "POLY TECHNOLOGIES INC",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "China"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/13009990",
+      "score": 100.0
+     },
+     {
+      "id": "10095963",
+      "name": "PONY TECHNOLOGIES LTD.",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Hong Kong"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "07-MAY-2001",
+      "url": "https://offshoreleaks.icij.org/nodes/10095963",
+      "score": 94.1
+     },
+     {
+      "id": "200515052",
+      "name": "POLYMER TECHNOLOGIES LLC",
+      "role": "entities",
+      "leak": "Paradise Papers - Nevis corporate registry",
+      "countries": [],
+      "jurisdiction": "Saint Kitts and Nevis",
+      "incorporation": "24-APR-2013",
+      "url": "https://offshoreleaks.icij.org/nodes/200515052",
+      "score": 91.9
+     }
+    ]
+   }
+  },
+  "china poly group": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "148765",
+      "name": "CHINA JOY GROUP LIMITED",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "18-AUG-2005",
+      "url": "https://offshoreleaks.icij.org/nodes/148765",
+      "score": 90.3
+     }
+    ]
+   }
+  },
+  "poly international holding co ltd": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "186561",
+      "name": "Roly International Holding Ltd.",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "Undetermined",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/186561",
+      "score": 96.2
+     },
+     {
+      "id": "295315",
+      "name": "Roly International Holding Ltd.",
+      "role": "intermediaries",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Hong Kong"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/295315",
+      "score": 96.2
+     },
+     {
+      "id": "146346",
+      "name": "POLYTEC International Holding Ltd",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "19-MAY-2005",
+      "url": "https://offshoreleaks.icij.org/nodes/146346",
+      "score": 94.5
+     },
+     {
+      "id": "10171078",
+      "name": "ORLY INTERNATIONAL HOLDINGS LTD.",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Switzerland"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "31-AUG-2012",
+      "url": "https://offshoreleaks.icij.org/nodes/10171078",
+      "score": 94.3
+     },
+     {
+      "id": "42574",
+      "name": "Roly International Holdings Limited",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Bermuda"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/42574",
+      "score": 94.3
+     }
+    ]
+   }
+  },
+  "cetc international": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "82009352",
+      "name": "CTC INTERNATIONAL LIMITED",
+      "role": "entities",
+      "leak": "Paradise Papers - Appleby",
+      "countries": [
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "23-JAN-1996",
+      "url": "https://offshoreleaks.icij.org/nodes/82009352",
+      "score": 97.1
+     },
+     {
+      "id": "200122289",
+      "name": "ETC. INTERNATIONAL LIMITED",
+      "role": "entities",
+      "leak": "Paradise Papers - Nevis corporate registry",
+      "countries": [],
+      "jurisdiction": "Saint Kitts and Nevis",
+      "incorporation": "18-JUN-2002",
+      "url": "https://offshoreleaks.icij.org/nodes/200122289",
+      "score": 97.1
+     },
+     {
+      "id": "200123112",
+      "name": "CTC INTERNATIONAL CO., LTD.",
+      "role": "entities",
+      "leak": "Paradise Papers - Nevis corporate registry",
+      "countries": [],
+      "jurisdiction": "Saint Kitts and Nevis",
+      "incorporation": "07-JAN-2003",
+      "url": "https://offshoreleaks.icij.org/nodes/200123112",
+      "score": 97.1
+     },
+     {
+      "id": "55048151",
+      "name": "CTC INTERNATIONAL LIMITED",
+      "role": "entities",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Malta"
+      ],
+      "jurisdiction": "Malta",
+      "incorporation": "08-JUL-2011",
+      "url": "https://offshoreleaks.icij.org/nodes/55048151",
+      "score": 97.1
+     },
+     {
+      "id": "12120220",
+      "name": "CTC INTERNATIONAL LTD",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12120220",
+      "score": 97.1
+     }
+    ]
+   }
+  },
+  "xu peng xu peng": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "12091577",
+      "name": "XU JUN PENG",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12091577",
+      "score": 100.0
+     },
+     {
+      "id": "12186961",
+      "name": "PENG XU",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "China"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12186961",
+      "score": 100.0
+     },
+     {
+      "id": "12194436",
+      "name": "XU PENG",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "China"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12194436",
+      "score": 100.0
+     },
+     {
+      "id": "12219584",
+      "name": "XU PENG",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "China"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12219584",
+      "score": 100.0
+     },
+     {
+      "id": "88720",
+      "name": "XU PENG",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Indonesia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/88720",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "sts logistics llc": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "55062032",
+      "name": "SGTS LOGISTICS LIMITED",
+      "role": "entities",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Malta"
+      ],
+      "jurisdiction": "Malta",
+      "incorporation": "01-JUL-2014",
+      "url": "https://offshoreleaks.icij.org/nodes/55062032",
+      "score": 96.3
+     },
+     {
+      "id": "10203975",
+      "name": "SIS LOGISTICS LIMITED",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Guernsey"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "05-JUL-2007",
+      "url": "https://offshoreleaks.icij.org/nodes/10203975",
+      "score": 92.3
+     },
+     {
+      "id": "55064464",
+      "name": "TSS LOGISTICS LIMITED",
+      "role": "entities",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Malta"
+      ],
+      "jurisdiction": "Malta",
+      "incorporation": "11-DEC-2014",
+      "url": "https://offshoreleaks.icij.org/nodes/55064464",
+      "score": 92.3
+     }
+    ]
+   }
+  },
+  "nikolay vorobey": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "56077947",
+      "name": "MIKALAI VARABEI",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Belarus",
+       "Malta"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56077947",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "alexander zaytsev": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "10762",
+      "name": "ALEXANDER ZAYTSEV",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/10762",
+      "score": 100.0
+     },
+     {
+      "id": "56098766",
+      "name": "ALEXANDER ZAYTSEV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Belarus"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56098766",
+      "score": 100.0
+     },
+     {
+      "id": "240474992",
+      "name": "Alexander ZAYTSEV",
+      "role": "officers",
+      "leak": "Pandora Papers - SFM Corporate Services",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240474992",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "oleg petrov": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "240104998",
+      "name": "OLEG PETROV",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [
+       "Russian Federation"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240104998",
+      "score": 100.0
+     },
+     {
+      "id": "56001057",
+      "name": "OLEG PETROV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Ukraine",
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56001057",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "oleg barabanov": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "31272",
+      "name": "Oleg Barabanov",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/31272",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "gr group": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "10042217",
+      "name": "GR GROUP LTD.",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Switzerland"
+      ],
+      "jurisdiction": "Niue",
+      "incorporation": "08-OCT-2003",
+      "url": "https://offshoreleaks.icij.org/nodes/10042217",
+      "score": 100.0
+     },
+     {
+      "id": "200146717",
+      "name": "GRF Group Ltd.",
+      "role": "entities",
+      "leak": "Paradise Papers - Nevis corporate registry",
+      "countries": [],
+      "jurisdiction": "Saint Kitts and Nevis",
+      "incorporation": "20-JUL-2016",
+      "url": "https://offshoreleaks.icij.org/nodes/200146717",
+      "score": 94.1
+     },
+     {
+      "id": "144653",
+      "name": "G-Group Ltd",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified",
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "28-MAR-2002",
+      "url": "https://offshoreleaks.icij.org/nodes/144653",
+      "score": 93.3
+     },
+     {
+      "id": "20169724",
+      "name": "G Group Limited",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "23-DEC-2013",
+      "url": "https://offshoreleaks.icij.org/nodes/20169724",
+      "score": 93.3
+     },
+     {
+      "id": "55024973",
+      "name": "G GROUP LTD.",
+      "role": "entities",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Malta"
+      ],
+      "jurisdiction": "Malta",
+      "incorporation": "18-NOV-2003",
+      "url": "https://offshoreleaks.icij.org/nodes/55024973",
+      "score": 93.3
+     }
+    ]
+   }
+  },
+  "andrey gromov": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "18604",
+      "name": "Mr. Andrey Gromov",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/18604",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "bss holding": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "20155769",
+      "name": "BSS HOLDING LTD.",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "16-DEC-2008",
+      "url": "https://offshoreleaks.icij.org/nodes/20155769",
+      "score": 100.0
+     },
+     {
+      "id": "20057130",
+      "name": "BESS HOLDING INC.",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "22-APR-1997",
+      "url": "https://offshoreleaks.icij.org/nodes/20057130",
+      "score": 95.7
+     },
+     {
+      "id": "10176893",
+      "name": "BRASS HOLDING LIMITED",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Switzerland"
+      ],
+      "jurisdiction": "Bahamas",
+      "incorporation": "21-APR-1994",
+      "url": "https://offshoreleaks.icij.org/nodes/10176893",
+      "score": 91.7
+     },
+     {
+      "id": "20022503",
+      "name": "BRASS HOLDING LIMITED",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "21-APR-1994",
+      "url": "https://offshoreleaks.icij.org/nodes/20022503",
+      "score": 91.7
+     },
+     {
+      "id": "20018884",
+      "name": "BASS HOLDINGS INC.",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "03-DEC-1993",
+      "url": "https://offshoreleaks.icij.org/nodes/20018884",
+      "score": 91.7
+     }
+    ]
+   }
+  },
+  "mohamed abdulsalam": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "56065781",
+      "name": "Abdulsalam Mohamed  Elshaikh",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Libya"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56065781",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "ahmed mohamed yahya hamed": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "12040074",
+      "name": "HAMED AHMED ALHAMED",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12040074",
+      "score": 100.0
+     },
+     {
+      "id": "12128860",
+      "name": "Hamed Bin Ahmed Al Hamed",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "United Kingdom"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12128860",
+      "score": 100.0
+     },
+     {
+      "id": "12132983",
+      "name": "HAMED BIN AHMED AL HAMED",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "United Arab Emirates"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12132983",
+      "score": 100.0
+     },
+     {
+      "id": "12182230",
+      "name": "HAMED BIN AHMED AL HAMED",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "United Arab Emirates"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12182230",
+      "score": 100.0
+     },
+     {
+      "id": "12196948",
+      "name": "SHEIKH AHMED AL-HAMED",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "United Arab Emirates"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12196948",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "alexander kuznetov": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "12093613",
+      "name": "KUZNETSOV ALEXANDER",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12093613",
+      "score": 97.1
+     },
+     {
+      "id": "12145222",
+      "name": "KUZNETSOV ALEXANDER",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "Ukraine"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12145222",
+      "score": 97.1
+     },
+     {
+      "id": "33617",
+      "name": "Mr. Kuznetsov Alexander",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/33617",
+      "score": 97.1
+     },
+     {
+      "id": "24539",
+      "name": "Alexander Kuznetsov",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/24539",
+      "score": 97.1
+     },
+     {
+      "id": "240132344",
+      "name": "ALEXANDER KUZNETSOV",
+      "role": "officers",
+      "leak": "Pandora Papers - Alpha Consulting",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240132344",
+      "score": 97.1
+     }
+    ]
+   }
+  },
+  "ritm llc": {
+   "war": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "NK-jRkwXc54TgLALuhHovxEtp",
+      "name": "JOINT-STOCK COMPANY SCIENTIFIC AND PRODUCTION COMPANY RITM",
+      "birth_date": "",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "The company is a russian manufacturer of radio-measuring and radio-electronic equipment. It is engaged in the design, development, production, and maintenance of precision calibrators, voltmeters, multimeters, and reference measuring equipment. It supplies products to the russian ministry of defense. In April 2022, the enterprise received license No. L052-00102-77/00142021 from the russian ministry of industry and trade for the maintenance of weapons and military equipment. It is part of Concern Radio-Electronic Technologies JSC (KRET JSC), a subsidiary of the russian state corporation Rostec."
+      ],
+      "url": "https://www.opensanctions.org/entities/NK-jRkwXc54TgLALuhHovxEtp/",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "anna sergeyeva": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "57499",
+      "name": "ANNA SERGEEVA",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/57499",
+      "score": 97.1
+     }
+    ]
+   }
+  },
+  "serguey nechaev": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "240054428",
+      "name": "SERGEY SHEVCHENKO",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [
+       "Russian Federation"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240054428",
+      "score": 96.2
+     }
+    ]
+   }
+  },
+  "evgenya pavlova": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "56058075",
+      "name": "EVGENI GEORGIEV PAVLOV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Bulgaria"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56058075",
+      "score": 92.3
+     }
+    ]
+   }
+  },
+  "viktor popov": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "56003678",
+      "name": "VIKTOR POPOV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56003678",
+      "score": 100.0
+     },
+     {
+      "id": "240220723",
+      "name": "VIKTOR POPOV",
+      "role": "officers",
+      "leak": "Pandora Papers - CILTrust International",
+      "countries": [
+       "Ukraine"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240220723",
+      "score": 100.0
+     },
+     {
+      "id": "240220490",
+      "name": "VIKTOR POPOV",
+      "role": "officers",
+      "leak": "Pandora Papers - CILTrust International",
+      "countries": [
+       "Ukraine"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240220490",
+      "score": 100.0
+     },
+     {
+      "id": "56001442",
+      "name": "VICTOR POPOV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Liberia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56001442",
+      "score": 91.7
+     },
+     {
+      "id": "56055608",
+      "name": "VICTOR POPOV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56055608",
+      "score": 91.7
+     }
+    ]
+   }
+  },
+  "alexander malkevich": {
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q4279423",
+      "name": "MALKEVICH Alexander Alexandrovich",
+      "birth_date": "1975-06-14",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "\"With the beginning of russia's full-scale invasion of Ukraine in 2022, Malkevich became a key figure in the creation and management of a network of pro-russian media in the temporarily occupied Ukrainian territories. He is the owner of the \"\"Za!Media\"\" media holding in the occupied part of Zaporizhzhia region, which includes the \"\"ZaTV\"\" TV channel, \"\"ZaRadio\"\" radio station, and the \"\"Zaporozhskiy vestnik\"\" newspaper. He was also involved in the launch of \"\"Tavria TV\"\" channel in Kherson region and \"\"Mariupol 24\"\" TV channel. - He led the USA Really project, which was accused of interfering in the US elections. - He founded and headed the Foundation for the Protection of National Values (FPNV), which acted in the interests of Yevgeny Prigozhin, supporting the operations of the Wagner PMC in Africa and interfering in elections in other countries, including Libya. - His work was also recognized by the occupation administrations, including the Order of \"\"Merit for Zaporizhzhia region\"\" and the Badge of \"\"Merit for the Donetsk People's Republic\"\". - Malkevich actively supports the kremlin's policy, publicly justifying the invasion of Ukraine. His media outlets in the temporarily occupied territories spread the narrative that russia has \"\"always been here\"\" and Ukraine \"\"never existed\"\", and call Zaporizhzhia a \"\"temporarily occupied city by the Armed Forces of Ukraine\"\". He also promotes the fight against \"\"fakes\"\" through his positions in the Public Chamber of the russian federation and the Presidential Council for Civil Society and Human Rights (HRC). - Malkevich also initiated the creation of a media school in the Kherson region and headed the branch of the russian Union of Journalists there, involving even minors in propaganda work. In addition to media activities, he is involved in the delivery of so-called humanitarian aid to the russian military in the temporarily occupied territories. - In June 2023, the Security Service of Ukraine served Malkevich with a notice of suspicion of collaboration in connection with his organization of the \"\"Tavria TV and Radio Company\"\" on the basis of the seized premises of the Public Television in Kherson under the coordination of Yevgeny Prigozhin and with the assistance of local collaborators Vladimir Saldo and Yevgeny Brykov. - He is one of the key functionaries in the russian propaganda and information operations system, who purposefully works to spread disinformation, justify aggression against Ukraine, integrate the occupied territories into the russian information space and support the kremlin's foreign policy actions. In the past, he was closely associated with the head of the Wagner PMC Yevgeny Prigozhin and continues to be an active participant in russia's state information policy against Ukraine. - His active anti-Ukrainian activities have been recognized by russian state awards. He was awarded the Order of Courage for \"\"courage and bravery shown in the performance of his professional duty\"\" in connection with the organization of broadcasting in the temporarily occupied territories of Ukraine. He was also awarded the medal of the Order of Merit for the Fatherland, second class, and received the russian government's media award for organizing the work of TV channels in the \"\"liberated territories.\"\"\"",
+       "\"With the beginning of russia's full-scale invasion of Ukraine in 2022, Malkevich became a key figure in the creation and management of a network of pro-russian media in the temporarily occupied Ukrainian territories. He is the owner of the \"\"Za!Media\"\" media holding in the occupied part of Zaporizhzhia region, which includes the \"\"ZaTV\"\" TV channel, \"\"ZaRadio\"\" radio station, and the \"\"Zaporozhskiy vestnik\"\" newspaper. He was also involved in the launch of \"\"Tavria TV\"\" channel in Kherson region and \"\"Mariupol 24\"\" TV channel. - He led the USA Really project, which was accused of interfering in the US elections. - His work was also recognized by the occupation administrations, including the Order of \"\"Merit for Zaporizhzhia region\"\" and the Badge of \"\"Merit for the Donetsk People's Republic\"\". - He founded and headed the Foundation for the Protection of National Values (FPNV), which acted in the interests of Yevgeny Prigozhin, supporting the operations of the Wagner PMC in Africa and interfering in elections in other countries, including Libya. - Malkevich also initiated the creation of a media school in the Kherson region and headed the branch of the russian Union of Journalists there, involving even minors in propaganda work. In addition to media activities, he is involved in the delivery of so-called humanitarian aid to the russian military in the temporarily occupied territories. - Malkevich actively supports the kremlin's policy, publicly justifying the invasion of Ukraine. His media outlets in the temporarily occupied territories spread the narrative that russia has \"\"always been here\"\" and Ukraine \"\"never existed\"\", and call Zaporizhzhia a \"\"temporarily occupied city by the Armed Forces of Ukraine\"\". He also promotes the fight against \"\"fakes\"\" through his positions in the Public Chamber of the russian federation and the Presidential Council for Civil Society and Human Rights (HRC). - In June 2023, the Security Service of Ukraine served Malkevich with a notice of suspicion of collaboration in connection with his organization of the \"\"Tavria TV and Radio Company\"\" on the basis of the seized premises of the Public Television in Kherson under the coordination of Yevgeny Prigozhin and with the assistance of local collaborators Vladimir Saldo and Yevgeny Brykov. - He is one of the key functionaries in the russian propaganda and information operations system, who purposefully works to spread disinformation, justify aggression against Ukraine, integrate the occupied territories into the russian information space and support the kremlin's foreign policy actions. In the past, he was closely associated with the head of the Wagner PMC Yevgeny Prigozhin and continues to be an active participant in russia's state information policy against Ukraine. - His active anti-Ukrainian activities have been recognized by russian state awards. He was awarded the Order of Courage for \"\"courage and bravery shown in the performance of his professional duty\"\" in connection with the organization of broadcasting in the temporarily occupied territories of Ukraine. He was also awarded the medal of the Order of Merit for the Fatherland, second class, and received the russian government's media award for organizing the work of TV channels in the \"\"liberated territories.\"\"\""
+      ],
+      "url": "https://www.opensanctions.org/entities/Q4279423/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "elb international": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "169933",
+      "name": "EB INTERNATIONAL LIMITED",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Cayman Islands"
+      ],
+      "jurisdiction": "Cayman",
+      "incorporation": "02-DEC-1999",
+      "url": "https://offshoreleaks.icij.org/nodes/169933",
+      "score": 97.0
+     },
+     {
+      "id": "101721264",
+      "name": "EB INTERNATIONAL INC.",
+      "role": "entities",
+      "leak": "Paradise Papers - Barbados corporate registry",
+      "countries": [
+       "Barbados"
+      ],
+      "jurisdiction": "Barbados",
+      "incorporation": "03-JUN-2002",
+      "url": "https://offshoreleaks.icij.org/nodes/101721264",
+      "score": 97.0
+     },
+     {
+      "id": "118130",
+      "name": "EB International Co., Ltd.",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Cayman Islands"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/118130",
+      "score": 97.0
+     },
+     {
+      "id": "205456",
+      "name": "Elbor International Ltd.",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "British Virgin Islands",
+       "Latvia"
+      ],
+      "jurisdiction": "Undetermined",
+      "incorporation": "14-NOV-2006",
+      "url": "https://offshoreleaks.icij.org/nodes/205456",
+      "score": 94.4
+     },
+     {
+      "id": "30016840",
+      "name": "ELSAB INTERNATIONAL CO LIMITED",
+      "role": "entities",
+      "leak": "Paradise Papers - Bahamas corporate registry",
+      "countries": [
+       "Bahamas"
+      ],
+      "jurisdiction": "Bahamas",
+      "incorporation": "27-JAN-1970",
+      "url": "https://offshoreleaks.icij.org/nodes/30016840",
+      "score": 94.4
+     }
+    ]
+   }
+  },
+  "evgeny sidorov": {
+   "war": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "NK-XWi7irxyvt7XnhMMax9s3t",
+      "name": "SIDOROV Evgeniy Dmitrievich",
+      "birth_date": "1997-09-09",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "\"He is a member of the russian national biathlon team. - He represents the Central Sports Club of the russian Army (CSKA), which is subordinated to the Ministry of Defense. - CSKA provides active assistance to the military and veterans of the so-called \"\"SMO\"\" by purchasing and delivering special equipment, FPV drones, generators and humanitarian supplies to the frontline, conducts military-patriotic education of children and youth, organizes and conducts sports and patriotic events and promotes international cooperation, in particular within the framework of the World War Games project. - Thus, CSKA athletes at international competitions actually represent the armed forces of the aggressor state.\""
+      ],
+      "url": "https://www.opensanctions.org/entities/NK-XWi7irxyvt7XnhMMax9s3t/",
+      "score": 100.0
+     }
+    ]
+   }
+  }
+ }
+}

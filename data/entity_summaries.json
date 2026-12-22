@@ -1954,12 +1954,14 @@
     "china poly group": {
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
+        "generated": "2026-12-22",
         "articles_count": 2,
-        "input_tokens": 1228,
-        "output_tokens": 99
+        "input_tokens": 1496,
+        "output_tokens": 162,
+        "articles_count_fr": 2
       },
-      "en": "China Poly Group, the state-owned parent of Poly Technologies, appears in investigations as a diversified conglomerate (over 2,600 subsidiaries) under joint control of China's State-owned Assets Commission and Military Commission, with roots in exporting PLA surplus weapons. Its activities span real estate, arms sales, and art trade, maintaining a weapons-focused culture and serving as a conduit for Chinese military-commercial integration in international arms markets."
+      "en": "China Poly Group, the state-owned parent of Poly Technologies, appears in investigations as a diversified conglomerate (over 2,600 subsidiaries) under joint control of China's State-owned Assets Commission and Military Commission, with roots in exporting PLA surplus weapons. Its activities span real estate, arms sales, and art trade, maintaining a weapons-focused culture and serving as a conduit for Chinese military-commercial integration in international arms markets.",
+      "fr": "China Poly Group apparaît dans deux enquêtes (version anglaise et française identique) sur les relations sino-russes post-2022. L'enquête documente que le groupe, contrôlé par la Commission d'administration des actifs d'État et la Commission militaire chinoise, opère plus de 2 600 filiales couvrant l'immobilier, le commerce d'armes et les ventes d'art. Elle souligne le rôle historique de Poly Technologies dans l'export d'équipements militaires chinois et son implication dans les échanges commerciaux et militaires entre la Chine et la Russie depuis la guerre en Ukraine."
     },
     "poly international holding co ltd": {
       "fr": "Poly International Holding Co Ltd est la structure mère de Poly Technologies INC, le bras commercial de l'Armée de libération du peuple chinoise. Selon les enquêtes, Poly Technologies opère comme marchand d'armes en Afrique centrale, au Moyen-Orient et en Asie centrale, fournissant équipements militaires et de maintien de l'ordre à plusieurs régimes autoritaires, notamment au Zimbabwe, dans un contexte d'alignement sino-russe post-2022.",

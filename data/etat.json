@@ -46,6 +46,20 @@
   "archived": 159,
   "known": 159
  },
+ "external": {
+  "wikidata": {
+   "confirmed": 21,
+   "candidate": 75
+  },
+  "war": {
+   "confirmed": 13,
+   "candidate": 3
+  },
+  "offshore": {
+   "confirmed": 0,
+   "candidate": 53
+  }
+ },
  "lists": {
   "relations_to_review": [],
   "sanctions_to_verify": [
