@@ -199,6 +199,13 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -u translate_en.py
 
+      - name: Archivage des sources (Wayback Machine)
+        # Copie des enquêtes et des rapports PDF sur l'Internet Archive ; quelques
+        # demandes par run, le reste au run suivant. Non bloquant.
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python -u archive_sources.py --max-new 12
+
       - name: Match sanctions (OpenSanctions)
         # Sur schedule : toujours. Sur dispatch : selon input (défaut oui).
         # Non bloquant : si OpenSanctions est indisponible, la carte est quand même mise à jour.

@@ -35,7 +35,8 @@ from pathlib import Path
 SITE = "https://alleyesonwagner.org/wp-json/wp/v2"
 # Champs gardés. On ne les demande PAS au site via _fields : son proxy renvoie
 # alors sa page d'accueil (HTML) au lieu des données. On filtre ici.
-FIELDS = ("id", "date", "modified", "link", "slug", "title", "categories", "content", "excerpt")
+FIELDS = ("id", "date", "modified", "link", "slug", "title", "categories", "content", "excerpt",
+          "jetpack_featured_media_url")
 PER_PAGE = 20
 MIN_INTERVAL = 1.1          # secondes entre deux requêtes (limite hébergeur : < 2 req/s)
 MAX_RETRIES = 4

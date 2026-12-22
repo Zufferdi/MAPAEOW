@@ -17,12 +17,19 @@ function setupSearch() {
     wrap.appendChild(dropdown);
   }
 
-  // Recherche insensible à la casse et aux accents (« geneve » trouve Genève)
-  const fold = normalizeForMatch;
-  const has = (text, q) => fold(text).includes(q);
+  // Recherche insensible à la casse, aux accents et aux translittérations du russe :
+  // « prigozhin » trouve Prigojine, « sergey » trouve Sergueï, « evgeny » trouve Evgueni.
+  const fold = s => normalizeForMatch(s)
+    .replace(/dzh|zh|dj/g, 'j').replace(/kh/g, 'h').replace(/ch/g, 'tch').replace(/ttch/g, 'tch')
+    .replace(/gu(?=[ei])/g, 'g').replace(/ou/g, 'u').replace(/ye|ie/g, 'e').replace(/[yï]/g, 'i')
+    .replace(/w/g, 'v').replace(/([a-z])\1+/g, '$1').replace(/e\b/g, '');
+  // Accepte aussi la correspondance littérale, pour ne pas perdre de résultats en cours de frappe
+  let qPlain = '';
+  const has = (text, q) => fold(text).includes(q) || (qPlain && normalizeForMatch(text).includes(qPlain));
 
   function buildResults(query) {
     const q = fold(query);
+    qPlain = normalizeForMatch(query);
     if (q.length < 2) return { places: [], entities: [], articles: [] };
     const { places } = getFilteredData();
 
@@ -39,10 +46,14 @@ function setupSearch() {
           .slice(0, 5)
       : [];
 
-    // Articles : titre / excerpt match
+    // Enquêtes : titre / chapeau, toutes langues ; une seule version par enquête
+    const seenGroups = new Set();
     const articlesMatched = (DATA.articles || [])
       .filter(a => has(a.title, q) || has(a.excerpt, q))
-      .slice(0, 4);
+      .map(a => preferredOf(groupMembers[groupOf(a)] || [a]))
+      .filter(a => !seenGroups.has(groupOf(a)) && seenGroups.add(groupOf(a)))
+      .sort((a, b) => b.date.localeCompare(a.date))
+      .slice(0, 5);
 
     return { places: placesMatched, entities: entitiesMatched, articles: articlesMatched };
   }
@@ -69,18 +80,18 @@ function setupSearch() {
         const dotClass = e.type === 'PERSON' ? 'person' : 'org';
         return `<button class="search-item" data-action="entity" data-key="${escapeHtml(e.key)}">
           <span class="search-icon-dot ${dotClass}"></span>
-          <span class="search-name">${escapeHtml(e.name)}</span>
+          <span class="search-name">${escapeHtml((CURRENT_LANG === 'en' && e.name_en) || e.name)}</span>
           <span class="search-meta">${e.type === 'PERSON' ? t('entity_person') : t('entity_org')} · ${e.count}</span>
         </button>`;
       }).join('');
     }
     if (articles.length) {
       html += `<div class="search-section-label">${t('search_articles')}</div>`;
-      html += articles.map(a => `<a class="search-item" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">
+      html += articles.map(a => `<button class="search-item" data-action="investigation" data-group="${escapeHtml(groupOf(a))}" title="${escapeHtml(t('inv_show_on_map'))}">
         <span class="search-icon">▢</span>
         <span class="search-name">${escapeHtml(a.title || '')}</span>
-        <span class="search-meta">${escapeHtml(a.lang.toUpperCase())} · ${escapeHtml(a.date.slice(0, 7))}</span>
-      </a>`).join('');
+        <span class="search-meta">${escapeHtml(a.date.slice(0, 7))}</span>
+      </button>`).join('');
     }
     dropdown.innerHTML = html;
     dropdown.classList.add('open');
@@ -91,6 +102,10 @@ function setupSearch() {
         const action = btn.dataset.action;
         if (action === 'place') {
           selectPlace(btn.dataset.id);
+          input.value = '';
+          dropdown.classList.remove('open');
+        } else if (action === 'investigation') {
+          openInvestigation(btn.dataset.group);
           input.value = '';
           dropdown.classList.remove('open');
         } else if (action === 'entity') {
@@ -106,7 +121,20 @@ function setupSearch() {
   input.addEventListener('focus', e => {
     if (e.target.value.length >= 2) renderDropdown(e.target.value);
   });
+  // Clavier : flèches pour parcourir les résultats, Entrée pour ouvrir
+  dropdown.addEventListener('keydown', e => {
+    const items = [...dropdown.querySelectorAll('.search-item')];
+    const i = items.indexOf(document.activeElement);
+    if (e.key === 'ArrowDown') { e.preventDefault(); (items[i + 1] || items[0])?.focus(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); i <= 0 ? input.focus() : items[i - 1].focus(); }
+    else if (e.key === 'Escape') { dropdown.classList.remove('open'); input.focus(); }
+  });
   input.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown') {
+      const first = dropdown.querySelector('.search-item');
+      if (first && dropdown.classList.contains('open')) { e.preventDefault(); first.focus(); }
+      return;
+    }
     if (e.key === 'Enter') {
       const q = fold(e.target.value);
       if (q.length < 2) return;  // champ vide : ne sélectionne rien
@@ -154,6 +182,7 @@ function setupReset() {
     state.filters.languages.clear();
     state.filters.dateRange = null;
     state.filters.dateRange2 = null;
+    state.focusGroup = null;
     state.showCountries = false;
     document.getElementById('toggle-countries').classList.remove('active');
     if (state.compareMode) toggleCompareMode();

@@ -211,9 +211,9 @@
         <div class="about-section">
           <div class="about-section-title">Ce que contient cette carte</div>
           <ul class="about-list">
-            <li>Plus de 100 articles publiés par AEOW en français, anglais et russe (une même enquête est souvent publiée en deux langues), ainsi que les rapports PDF qui les accompagnent</li>
-            <li>Près de 200 lieux géolocalisés mentionnés dans ces enquêtes</li>
-            <li>Près de 300 personnes et organisations indexées, chacune avec une note éditoriale (<a href="./entities/">voir l'index</a>)</li>
+            <li><span data-about="articles">129</span> articles publiés par AEOW en français, anglais et russe, soit <span data-about="investigations">89</span> enquêtes distinctes (une même enquête est souvent publiée en deux langues), ainsi que les rapports PDF qui les accompagnent</li>
+            <li><span data-about="places">228</span> lieux géolocalisés mentionnés dans ces enquêtes</li>
+            <li><span data-about="entities">402</span> personnes et organisations indexées, chacune avec une note éditoriale (<a href="./entities/">voir l'index</a>)</li>
             <li>Des résumés générés par IA pour chaque lieu et chaque entité</li>
             <li>Le croisement des entités avec les listes de sanctions internationales</li>
             <li>Mise à jour automatique chaque lundi</li>
@@ -224,6 +224,8 @@
           <div class="about-section-title">Méthodologie technique</div>
           <p><strong>Pipeline d'extraction</strong> : récupération des articles via l'API WordPress, téléchargement des PDFs liés à Google Drive, extraction du texte, reconnaissance d'entités nommées (NER) multilingue via <em>spaCy</em>, géocodage des lieux via <em>Nominatim / OpenStreetMap</em>.</p>
           <p><strong>Filtres et curation</strong> : un lieu ou une entité doit être cité dans au moins deux articles pour apparaître. Un fichier de curation tenu à la main écarte les faux positifs (artefacts d'extraction, lieux pris pour des personnes, journalistes et chercheurs cités comme sources) et fusionne les variantes orthographiques (FR/EN/RU/translittérations). Les personnes privées (recrues, victimes, témoins, faux profils) sont exclues de l'index, et les listes nominatives des rapports (nom et date de naissance) sont retirées automatiquement avant l'extraction.</p>
+          <p><strong>Enquêtes « au cœur »</strong> : dans la fiche d'un lieu, les enquêtes qui portent vraiment sur lui (lieu cité dans le titre ou le chapeau, ou au moins 5 fois dans le texte) passent en premier ; les autres le mentionnent en passant.</p>
+          <p><strong>Archivage</strong> : les enquêtes et leurs rapports PDF sont copiés sur la Wayback Machine (Internet Archive) ; le lien « Copie archivée » reste valable si une page disparaît.</p>
           <p><strong>Notes éditoriales</strong> : chaque entité indexée porte une courte note qui résume son rôle tel qu'il est documenté dans les enquêtes, rédigée à partir du texte des articles et rapports (et, pour les entités sanctionnées, des motifs officiels de sanction).</p>
           <p><strong>Résumés IA</strong> : générés par <em>Claude Haiku</em> (Anthropic) à partir des passages des articles et rapports qui citent le lieu ou l'entité, avec des consignes strictes excluant l'invention, la spéculation et la nomination de témoins ou de sources protégées. Ils sont signalés comme tels sur chaque fiche et peuvent contenir des erreurs.</p>
           <p><strong>Sanctions</strong> : les entités sont comparées chaque semaine aux listes de sanctions réunies par <a href="https://www.opensanctions.org" target="_blank" rel="noopener">OpenSanctions</a> (UE, États-Unis, Royaume-Uni, Suisse, ONU…). Une correspondance de nom n'est affichée qu'après vérification manuelle de l'identité (date de naissance, nationalité, fonctions).</p>
@@ -267,9 +269,9 @@
         <div class="about-section">
           <div class="about-section-title">What this map contains</div>
           <ul class="about-list">
-            <li>More than 100 articles published by AEOW in French, English and Russian (the same investigation is often published in two languages), along with their PDF reports</li>
-            <li>Nearly 200 geolocated places mentioned in these investigations</li>
-            <li>Nearly 300 indexed people and organizations, each with an editorial note (<a href="./entities/">see the index</a>)</li>
+            <li><span data-about="articles">129</span> articles published by AEOW in French, English and Russian, i.e. <span data-about="investigations">89</span> distinct investigations (the same investigation is often published in two languages), along with their PDF reports</li>
+            <li><span data-about="places">228</span> geolocated places mentioned in these investigations</li>
+            <li><span data-about="entities">402</span> indexed people and organizations, each with an editorial note (<a href="./entities/">see the index</a>)</li>
             <li>AI-generated summaries for every place and entity</li>
             <li>Entities cross-checked against international sanctions lists</li>
             <li>Automatic update every Monday</li>
@@ -280,6 +282,8 @@
           <div class="about-section-title">Technical methodology</div>
           <p><strong>Extraction pipeline</strong>: articles fetched via the WordPress API, linked PDFs downloaded from Google Drive, text extracted, multilingual named-entity recognition (NER) via <em>spaCy</em>, places geocoded via <em>Nominatim / OpenStreetMap</em>.</p>
           <p><strong>Filters and curation</strong>: a place or entity must be cited in at least two articles to appear. A hand-maintained curation file removes false positives (extraction artifacts, places mistaken for people, journalists and researchers cited as sources) and merges spelling variants (FR/EN/RU/transliterations). Private individuals (recruits, victims, witnesses, fake profiles) are excluded from the index, and nominative lists in reports (name and date of birth) are removed automatically before extraction.</p>
+          <p><strong>"Central" investigations</strong>: in a place's panel, investigations that are really about it (named in the title or standfirst, or at least 5 times in the text) come first; the others mention it in passing.</p>
+          <p><strong>Archiving</strong>: investigations and their PDF reports are copied to the Wayback Machine (Internet Archive); the "Archived copy" link still works if a page disappears.</p>
           <p><strong>Editorial notes</strong>: each indexed entity has a short note summarising its role as documented in the investigations, written from the text of the articles and reports (and, for sanctioned entities, from the official grounds for sanctions). Notes are written in French; the English version is a machine translation (Claude).</p>
           <p><strong>AI summaries</strong>: generated by <em>Claude Haiku</em> (Anthropic) from the passages of articles and reports that cite the place or entity, with strict instructions excluding fabrication, speculation and the naming of protected witnesses or sources. They are labelled as such on each card and may contain errors.</p>
           <p><strong>Sanctions</strong>: entities are compared every week with the sanctions lists compiled by <a href="https://www.opensanctions.org" target="_blank" rel="noopener">OpenSanctions</a> (EU, US, UK, Switzerland, UN…). A name match is only shown after the identity has been checked by hand (date of birth, nationality, positions).</p>
@@ -333,6 +337,7 @@
         <button data-layer="heat" class="active" data-i18n="layer_heatmap">Heatmap</button>
         <button data-layer="markers" class="active" data-i18n="layer_points">Points</button>
         <button data-layer="links" data-i18n="layer_links">Liens</button>
+        <button data-layer="cats" class="active" data-i18n="layer_cats">Catégories</button>
       </div>
       <div class="toggle-group" role="group" aria-label="Modes" data-i18n-aria="group_modes">
         <button id="compare-btn" class="compare-btn" data-i18n="layer_compare">Compare</button>
@@ -385,6 +390,10 @@
           <button class="legend-toggle" id="legend-toggle" aria-label="Replier" data-i18n-aria="aria_collapse">−</button>
         </div>
         <div class="legend-body">
+          <div class="legend-section" id="legend-categories">
+            <div class="legend-section-label" data-i18n="legend_categories">Couleur = catégorie principale</div>
+            <div class="legend-cats" id="legend-cats"></div>
+          </div>
           <div class="legend-section">
             <div class="legend-section-label" data-i18n="legend_density">Zones les plus citées</div>
             <div class="legend-gradient"></div>
@@ -427,6 +436,7 @@
     <div class="timeline-readout" id="timeline-readout"></div>
     <div class="timeline-hint" id="timeline-hint" data-i18n="timeline_hint">Glisse pour sélectionner · double-clic pour réinitialiser</div>
     <svg id="timeline-svg"></svg>
+    <button class="timeline-mode-btn timeline-play-btn" id="timeline-play-btn" data-i18n="timeline_play" data-i18n-title="timeline_play_hint">▶ Lecture</button>
     <button class="timeline-mode-btn" id="timeline-scrub-btn" title="Curseur temporel (S)" data-i18n="timeline_scrub">Scrub</button>
   </div>
 </div>

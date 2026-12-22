@@ -82,6 +82,13 @@ function fillLandingStats(data) {
   // Compte des pays uniques
   const countries = new Set(data.places.map(p => p.country).filter(c => c && c !== '—'));
   el('landing-stat-countries').textContent = countries.size;
+  // Chiffres de la page « À propos », toujours à jour
+  const about = { articles: data.articles.length, investigations: countInvestigations(data.articles),
+                  places: data.places.length, entities: ENTITIES?.entities?.length };
+  document.querySelectorAll('[data-about]').forEach(s => {
+    const v = about[s.dataset.about];
+    if (v) s.textContent = v;
+  });
 }
 
 // Setup du switch dans le header
@@ -150,7 +157,8 @@ const state = {
     dateRange: null,        // primary range
     dateRange2: null,       // for compare mode
   },
-  layers: { heat: true, markers: true, links: false },
+  layers: { heat: true, markers: true, links: false, cats: true },
+  focusGroup: null,       // vue d'une seule enquête (groupe de traductions)
   showCountries: false,   // pays atténués par défaut, toggle dans la filterbar
   selectedPlaceId: null,
   hotPlaceIds: new Set(),
@@ -229,7 +237,9 @@ function readUrlState() {
     state.layers.heat = ls.includes('heat');
     state.layers.markers = ls.includes('markers');
     state.layers.links = ls.includes('links');
+    state.layers.cats = ls.includes('cats');
   }
+  if (params.has('inv')) state.focusGroup = params.get('inv');
   if (params.has('countries')) state.showCountries = params.get('countries') === '1';
   if (params.has('tab')) state.sidebarTab = params.get('tab') === 'stats' ? 'stats' : 'place';
 }
@@ -253,10 +263,12 @@ function writeUrlState() {
     if (state.layers.heat) layers.push('heat');
     if (state.layers.markers) layers.push('markers');
     if (state.layers.links) layers.push('links');
-    const defaultLayers = state.layers.heat && state.layers.markers && !state.layers.links;
+    if (state.layers.cats) layers.push('cats');
+    const defaultLayers = state.layers.heat && state.layers.markers && !state.layers.links && state.layers.cats;
     if (!defaultLayers) params.set('layers', layers.join(','));
     if (state.showCountries) params.set('countries', '1');
     if (state.sidebarTab === 'stats') params.set('tab', 'stats');
+    if (state.focusGroup) params.set('inv', state.focusGroup);
     const hash = params.toString();
     const newUrl = hash ? `#${hash}` : window.location.pathname + window.location.search;
     history.replaceState(null, '', newUrl);
@@ -344,9 +356,16 @@ function initMap() {
     attribution: '© Esri · © OpenStreetMap · INPACT',
     maxZoom: 16,
   }).addTo(map);
-  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}', {
+  // Noms de villes et de pays : seulement à partir du zoom 4, pour une vue d'ensemble épurée
+  const labels = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}', {
     maxZoom: 16, pane: 'shadowPane',
-  }).addTo(map);
+  });
+  const syncLabels = () => {
+    if (map.getZoom() >= 4) { if (!map.hasLayer(labels)) labels.addTo(map); }
+    else if (map.hasLayer(labels)) map.removeLayer(labels);
+  };
+  map.on('zoomend', syncLabels);
+  syncLabels();
   markerLayer = L.layerGroup().addTo(map);
   linkLayer = L.layerGroup();
   map.on('click', (e) => {
@@ -395,6 +414,37 @@ function indexPlaceNames() {
 function pName(p) { return (CURRENT_LANG === 'en' && p.name_en) || p.name; }
 function countryLabel(c) { return (CURRENT_LANG === 'en' && COUNTRY_EN[c]) || c || ''; }
 
+// Couleurs des catégories (aucune ne reprend le cyan des lieux émergents)
+const CAT_COLORS = {
+  'AEOW': '#ff8a3d',
+  'Hybrid Warfare': '#b48cff',
+  'Russia & Partners': '#6f9dff',
+  'Strategic arms and Disruptive Tech': '#f2d35b',
+};
+const CAT_FALLBACK = '#c9ccd3';
+function catColor(cat) { return CAT_COLORS[cat] || CAT_FALLBACK; }
+// Catégorie principale d'un lieu : celle du plus grand nombre de ses enquêtes
+function mainCategory(place) {
+  const counts = {};
+  place.articles.forEach(id => { const a = articlesById[id]; if (a) counts[a.category] = (counts[a.category] || 0) + 1; });
+  return Object.entries(counts).sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0]))[0]?.[0] || '';
+}
+function renderCategoryLegend() {
+  const box = document.getElementById('legend-categories');
+  if (!box) return;
+  box.style.display = state.layers.cats && state.layers.markers ? '' : 'none';
+  const cats = [...new Set(DATA.articles.map(a => a.category))].sort();
+  document.getElementById('legend-cats').innerHTML = cats.map(c =>
+    `<div class="legend-cat-row"><span class="legend-cat-dot" style="background:${catColor(c)}"></span><span>${escapeHtml(c)}</span></div>`).join('');
+}
+
+// Image d'article : version réduite via le CDN de WordPress.com quand c'est possible
+function thumbUrl(url, w) {
+  if (!url) return '';
+  if (/^https:\/\/i\d\.wp\.com\//.test(url)) return url.split('?')[0] + `?w=${w}`;
+  return url;
+}
+
 function countInvestigations(articles) {
   return new Set(articles.map(groupOf)).size;
 }
@@ -412,6 +462,7 @@ function articleMatchesFilters(a, range) {
 
 // Filtres catégorie + date (sans la langue)
 function articleMatchesBase(a, range) {
+  if (state.focusGroup && groupOf(a) !== state.focusGroup) return false;
   if (state.filters.categories.size && !state.filters.categories.has(a.category)) return false;
   const r = range !== undefined ? range : state.filters.dateRange;
   if (r) {
@@ -428,6 +479,50 @@ function filteredFromBase(baseOk) {
     .map(p => ({ ...p, articles: dedupeIds(p.articles.filter(id => base.has(id))) }))
     .filter(p => p.articles.length > 0);
   return { validArticleIds, places };
+}
+
+// Vue d'une enquête : la carte ne montre que ses lieux
+function openInvestigation(groupId) {
+  if (!groupMembers[groupId]) return;
+  state.focusGroup = groupId;
+  state.selectedPlaceId = null;
+  state.filters.dateRange = null;
+  state.filters.categories.clear();
+  render();
+  const { places } = getFilteredData();
+  if (places.length) {
+    const b = L.latLngBounds(places.map(p => [p.lat, p.lng]));
+    map.flyToBounds(b.pad(0.3), { maxZoom: 6, duration: 0.8 });
+  }
+  writeUrlState();
+}
+function closeInvestigation() {
+  state.focusGroup = null;
+  render();
+  writeUrlState();
+}
+function renderFocusBanner() {
+  let el = document.getElementById('focus-banner');
+  if (!state.focusGroup || !groupMembers[state.focusGroup]) {
+    if (el) el.remove();
+    return;
+  }
+  const a = preferredOf(groupMembers[state.focusGroup]);
+  const { places } = getFilteredData();
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'focus-banner';
+    el.className = 'focus-banner';
+    document.getElementById('map').appendChild(el);
+    L.DomEvent.disableClickPropagation(el);
+    L.DomEvent.disableScrollPropagation(el);
+  }
+  el.innerHTML = `
+    <span class="focus-label">${t('inv_focus')}</span>
+    <a class="focus-title" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">${escapeHtml(a.title)}</a>
+    <span class="focus-meta">${fmtDate(a.date)} · ${places.length} ${t('inv_places')}</span>
+    <button class="focus-close" aria-label="×">×</button>`;
+  el.querySelector('.focus-close').addEventListener('click', closeInvestigation);
 }
 
 function getFilteredData(range) {
@@ -632,6 +727,8 @@ function renderMarkers(filteredPlaces) {
     if (isEmerging && !isSelected) classes.push('emerging');
     if (isSelected) classes.push('selected');
     if (state.initialLoad) classes.push('drop-in');
+    const color = state.layers.cats ? catColor(mainCategory(place)) : '';
+    if (color) classes.push('cat-colored');
     if (connected) {
       if (connected.has(place.id) && !isSelected) classes.push('connected');
       else if (!connected.has(place.id)) classes.push('dimmed');
@@ -639,11 +736,12 @@ function renderMarkers(filteredPlaces) {
     const delay = state.initialLoad ? Math.min(idx * 25, 1500) : 0;
     const icon = L.divIcon({
       className: '',
-      html: `<div class="${classes.join(' ')}" style="width:${size}px;height:${size}px;${state.initialLoad ? `animation-delay:${delay}ms;` : ''}"></div>`,
+      html: `<div class="${classes.join(' ')}" style="width:${size}px;height:${size}px;${color ? `--mc:${color};` : ''}${state.initialLoad ? `animation-delay:${delay}ms;` : ''}"></div>`,
       iconSize: [size, size],
       iconAnchor: [size/2, size/2],
     });
-    const marker = L.marker([place.lat, place.lng], { icon, riseOnHover: true });
+    const label = `${pName(place)} — ${count} ${count > 1 ? t('tooltip_many') : t('tooltip_one')}`;
+    const marker = L.marker([place.lat, place.lng], { icon, riseOnHover: true, title: label, alt: label, keyboard: true });
     marker.bindTooltip(buildTooltipHtml(place), { direction: 'top', offset: [0, -size/2] });
     marker.on('click', () => {
       if (state.tour.active) stopTour();
@@ -771,7 +869,7 @@ function renderFilterBar() {
     const isZero = dyn === 0 && !isActive;
     const countHtml = `<span class="count">${isActive ? total : dyn}</span>`;
     return `<button class="chip${isActive ? ' active' : ''}${isZero ? ' zero-results' : ''}" data-cat="${escapeHtml(cat)}" title="${dyn} / ${total}">
-              ${escapeHtml(cat)}${countHtml}
+              <span class="chip-dot" style="background:${catColor(cat)}"></span>${escapeHtml(cat)}${countHtml}
             </button>`;
   }).join('');
   categoryEl.querySelectorAll('.chip').forEach(btn => {
@@ -882,6 +980,8 @@ function render() {
   renderFilterBar();
   renderTopPlaces(places);
   renderTimelineSelection();
+  renderCategoryLegend();
+  renderFocusBanner();
 
   // Sidebar : selon onglet et sélection
   if (state.sidebarTab === 'stats') {
@@ -952,15 +1052,24 @@ function attachTabHandlers() {
 
 function renderSidebar(place) {
   // Articles dans la langue active
-  const allArticles = place.articles.map(aid => articlesById[aid]).filter(Boolean);
-  const articlesInLang = allArticles
-    .filter(a => a.lang === CURRENT_LANG)
-    .sort((a, b) => b.date.localeCompare(a.date));
-  const articlesOtherLang = allArticles
-    .filter(a => a.lang !== CURRENT_LANG)
+  // Une carte par enquête, dans la langue de l'interface quand elle existe
+  // (place.articles est déjà dédoublonné : une version par enquête)
+  const allArticles = dedupeIds(place.articles).map(aid => articlesById[aid]).filter(Boolean);
+  // Enquêtes centrées sur ce lieu (titre, chapeau ou mentions répétées) en premier
+  const coreGroups = new Set(((DATA.places.find(p => p.id === place.id) || {}).core || [])
+    .map(id => articlesById[id]).filter(Boolean).map(groupOf));
+  const isCore = a => coreGroups.has(groupOf(a));
+  const articlesInLang = allArticles.slice()
+    .sort((a, b) => (isCore(b) - isCore(a)) || b.date.localeCompare(a.date));
+  const nCore = articlesInLang.filter(isCore).length;
+  // Les autres versions (traductions) des mêmes enquêtes, repliées en bas
+  const shown = new Set(articlesInLang.map(a => a.id));
+  const articlesOtherLang = articlesInLang
+    .flatMap(a => (groupMembers[groupOf(a)] || []).filter(m => !shown.has(m.id)))
     .sort((a, b) => b.date.localeCompare(a.date));
 
-  const totalForPlace = (DATA.places.find(p => p.id === place.id) || {}).articles?.length || allArticles.length;
+  const fullPlace = DATA.places.find(p => p.id === place.id);
+  const totalForPlace = fullPlace ? dedupeIds(fullPlace.articles).length : allArticles.length;
   const filtersActive = state.filters.categories.size > 0 || state.filters.languages.size > 0 || state.filters.dateRange !== null;
   const totalLine = filtersActive ? `<span class="total">/ ${totalForPlace} ${t('sidebar_count_total')}</span>` : '';
   const isEmerging = state.emergingPlaceIds.has(place.id);
@@ -978,16 +1087,22 @@ function renderSidebar(place) {
 
   // Helper pour rendre une carte article
   const articleCard = a => `
-    <li>
-      <a class="article-card" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">
+    <li class="article-item">
+      <a class="article-card${a.image ? ' has-image' : ''}" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">
+        ${a.image ? `<img class="article-thumb" src="${escapeHtml(thumbUrl(a.image, 640))}" alt="" loading="lazy">` : ''}
         <div class="meta-row">
           <span class="category">${escapeHtml(a.category)}</span>
+          ${isCore(a) ? `<span class="core-tag" title="${escapeHtml(t('core_hint'))}">${t('core_tag')}</span>` : ''}
           <span class="date">${fmtDate(a.date)}</span>
         </div>
         <h3>${escapeHtml(a.title)}</h3>
         <p class="excerpt">${escapeHtml(a.excerpt || '')}</p>
         <span class="arrow">${t('sidebar_read')}</span>
       </a>
+      <div class="article-actions">
+        <button class="show-on-map" data-group="${escapeHtml(groupOf(a))}">◎ ${t('inv_show_on_map')}</button>
+        ${a.archive ? `<a class="archive-link" href="${escapeHtml(a.archive)}" target="_blank" rel="noopener" title="${escapeHtml(t('archive_hint'))}">⧉ ${t('archive_link')}</a>` : ''}
+      </div>
     </li>`;
 
   // Section "autre langue" si fallback
@@ -1063,6 +1178,7 @@ function renderSidebar(place) {
         <span>${countWord}</span>
         ${totalLine}
       </div>
+      ${nCore ? `<div class="core-line" title="${escapeHtml(t('core_hint'))}"><span class="core-dot"></span>${nCore} ${t(nCore > 1 ? 'core_many' : 'core_one')}</div>` : ''}
       <div class="share-row">
         <button class="share-btn" id="copy-link-btn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
@@ -1083,6 +1199,7 @@ function renderSidebar(place) {
   attachTabHandlers();
   document.getElementById('sidebar-close').addEventListener('click', clearSelection);
   document.getElementById('copy-link-btn').addEventListener('click', e => copyShareUrl(e.currentTarget));
+  sidebar.querySelectorAll('.show-on-map').forEach(b => b.addEventListener('click', () => openInvestigation(b.dataset.group)));
   const showOther = document.getElementById('show-other-lang-btn');
   if (showOther) {
     showOther.addEventListener('click', () => {
@@ -1111,8 +1228,7 @@ function clearSelection() {
 
 function renderEmptySidebar() {
   // "À la une" : on prend de préférence des articles dans la langue active
-  const inLang = DATA.articles.filter(a => a.lang === CURRENT_LANG).sort((a, b) => b.date.localeCompare(a.date));
-  const recent = (inLang.length >= 3 ? inLang : DATA.articles.slice().sort((a, b) => b.date.localeCompare(a.date))).slice(0, 3);
+  const recent = DATA.articles.filter(a => langOk(a)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
   const sidebar = document.getElementById('sidebar');
   sidebar.innerHTML = `
     ${buildSidebarTabs()}
@@ -1125,9 +1241,10 @@ function renderEmptySidebar() {
       <div class="sidebar-features">
         <div class="sidebar-features-label">${t('sidebar_featured')}</div>
         ${recent.map(a => `
-          <a class="featured-card" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">
+          <a class="featured-card${a.image ? ' has-image' : ''}" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">
+            ${a.image ? `<img class="featured-thumb" src="${escapeHtml(thumbUrl(a.image, 640))}" alt="" loading="lazy">` : ''}
             <div class="featured-meta">
-              <span class="cat">${escapeHtml(a.category)}</span>
+              <span class="cat" style="color:${catColor(a.category)}">${escapeHtml(a.category)}</span>
               <span>${fmtDate(a.date)}</span>
             </div>
             <h4>${escapeHtml(a.title)}</h4>
@@ -1273,8 +1390,17 @@ function renderStatsPanel(filteredPlaces, validArticleIds) {
           </div>
         </div>
       ` : ''}
+      <div class="stats-section">
+        <div class="stats-section-label">${t('stats_section_export')}</div>
+        <div class="export-row">
+          <button class="export-btn" data-export="places">↓ ${t('export_places')}</button>
+          <button class="export-btn" data-export="investigations">↓ ${t('export_investigations')}</button>
+        </div>
+        <div class="export-hint">${t('export_hint')}</div>
+      </div>
     </div>`;
   attachTabHandlers();
+  sidebar.querySelectorAll('[data-export]').forEach(b => b.addEventListener('click', () => exportCsv(b.dataset.export)));
   // click sur catégorie → toggle filtre
   sidebar.querySelectorAll('[data-filter-cat]').forEach(row => {
     row.addEventListener('click', () => {
@@ -1288,4 +1414,35 @@ function renderStatsPanel(filteredPlaces, validArticleIds) {
   sidebar.querySelectorAll('[data-place-id]').forEach(row => {
     row.addEventListener('click', () => selectPlace(row.dataset.placeId));
   });
+}
+
+// ============================================================
+// EXPORT CSV (selon les filtres actifs)
+// ============================================================
+function exportCsv(kind) {
+  const { validArticleIds, places } = getFilteredData();
+  const esc = v => { const s = String(v ?? ''); return /[",\n;]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+  let rows;
+  if (kind === 'places') {
+    rows = [['id', 'name', 'name_en', 'country', 'country_en', 'lat', 'lng', 'investigations', 'main_category', 'investigation_urls']];
+    places.forEach(p => {
+      const full = DATA.places.find(x => x.id === p.id) || p;
+      rows.push([p.id, p.name, full.name_en || '', p.country || '', full.country_en || '', p.lat, p.lng,
+        p.articles.length, mainCategory(p), p.articles.map(id => articlesById[id]?.url).filter(Boolean).join(' ')]);
+    });
+  } else {
+    rows = [['date', 'title', 'lang', 'category', 'url', 'places']];
+    const placesByArticle = {};
+    places.forEach(p => p.articles.forEach(id => { (placesByArticle[id] = placesByArticle[id] || []).push(p.name); }));
+    DATA.articles.filter(a => validArticleIds.has(a.id)).sort((a, b) => b.date.localeCompare(a.date))
+      .forEach(a => rows.push([a.date, a.title, a.lang, a.category, a.url, (placesByArticle[a.id] || []).join(' | ')]));
+  }
+  const csv = '\ufeff' + rows.map(r => r.map(esc).join(',')).join('\n') +
+    `\n# Source : INPACT / All Eyes On Wagner — ${location.origin}${location.pathname} — ${new Date().toISOString().slice(0, 10)}\n`;
+  const blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(blob);
+  link.download = `mapaeow-${kind === 'places' ? (CURRENT_LANG === 'en' ? 'places' : 'lieux') : (CURRENT_LANG === 'en' ? 'investigations' : 'enquetes')}-${new Date().toISOString().slice(0, 10)}.csv`;
+  document.body.appendChild(link); link.click(); link.remove();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
 }
