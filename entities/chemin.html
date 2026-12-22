@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chemin entre deux acteurs · INPACT · All Eyes On Wagner</title>
+<meta name="description" content="Comment deux personnes ou organisations sont-elles reliées ? Les relations établies par les enquêtes All Eyes On Wagner / INPACT, avec leurs sources.">
+<link rel="icon" type="image/x-icon" href="../assets/favicon.ico">
+<meta name="theme-color" content="#0a0b0e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./entities.css">
+<link rel="stylesheet" href="./chemin.css">
+</head>
+<body class="chemin-page">
+<header>
+  <div class="brand">
+    <div class="brand-eyebrow">All Eyes On Wagner · INPACT</div>
+    <div class="brand-title" id="ch-title">Chemin <em>entre deux acteurs</em></div>
+  </div>
+  <div class="header-actions">
+    <div class="header-lang-switch" role="group" aria-label="Langue / Language">
+      <button data-set-lang="fr">FR</button>
+      <button data-set-lang="en">EN</button>
+    </div>
+    <a href="./" class="header-link"><span id="ch-back-index">Index</span> <span class="arrow">↗</span></a>
+    <a href="../" class="header-link"><span id="ch-back-map">Carte</span> <span class="arrow">↗</span></a>
+  </div>
+</header>
+<div class="ch-main">
+  <p class="ch-intro" id="ch-intro"></p>
+  <form class="ch-form" id="ch-form" autocomplete="off">
+    <label><span id="ch-from-label">De</span><input id="ch-from" list="ch-names" required></label>
+    <button type="button" class="ch-swap" id="ch-swap" title="Inverser">⇄</button>
+    <label><span id="ch-to-label">À</span><input id="ch-to" list="ch-names" required></label>
+    <button type="submit" class="action-btn primary" id="ch-go">Chercher</button>
+    <datalist id="ch-names"></datalist>
+  </form>
+  <div id="ch-result" aria-live="polite"></div>
+</div>
+<script src="../js/analytics.js"></script>
+<script src="./chemin.js"></script>
+</body>
+</html>

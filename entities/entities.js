@@ -649,6 +649,8 @@ function renderDetail() {
       pane.scrollTo({ top: 0, behavior: 'smooth' });
     });
   });
+  // Réseau : construit après l'affichage de la fiche
+  if (document.getElementById('eg-svg')) egInit(ent.key);
 }
 
 // ============================================================
@@ -803,6 +805,8 @@ function applyLanguageSwitch() {
   if (mapLabel) mapLabel.textContent = LANG === 'en' ? 'Map' : 'Carte';
   const dataLabel = document.getElementById('header-link-data-label');
   if (dataLabel) dataLabel.textContent = LANG === 'en' ? 'Data' : 'Données';
+  const pathLabel = document.getElementById('header-link-path-label');
+  if (pathLabel) pathLabel.textContent = LANG === 'en' ? 'Path' : 'Chemin';
   const statusLabel = document.getElementById('header-link-status-label');
   if (statusLabel) statusLabel.textContent = LANG === 'en' ? 'Status' : 'État';
   const dataLink = document.getElementById('header-link-data');
@@ -968,11 +972,11 @@ function renderExternal(ent) {
 }
 
 
-// ─── Réseau de l'acteur (graphe en étoile, généré pour chaque fiche) ────────────────────
-// Au centre l'acteur ; premier cercle : les relations validées (trait plein, flèche dans le
-// sens de la relation) ; second cercle, en retrait : les entités souvent citées avec lui
-// sans relation établie (pointillés). Les relations validées entre voisins sont aussi
-// tracées, pour voir les liens du réseau. Clic sur un nœud : sa fiche.
+// ─── Réseau de l'acteur : explorateur ───────────────────────────────────────────────────
+// Au départ : l'acteur, ses relations validées (trait plein, flèche dans le sens de la
+// relation) et les entités souvent citées avec lui (pointillés). Un clic sur un nœud déploie
+// SES relations dans le même graphe (de proche en proche) et le sélectionne ; le panneau sous
+// le graphe permet d'ouvrir sa fiche ou de chercher le chemin qui le relie à l'acteur de départ.
 let entByKeyCache = null;
 function entByKey(k) {
   if (!entByKeyCache || entByKeyCache._n !== state.entities.length) {
@@ -985,94 +989,261 @@ function relVerb(r) {
   const T = (state.meta.relation_types || {})[r.type] || {};
   return r.dir === 'out' ? (T[LANG] || T.fr || r.type) : (T[LANG + '_inv'] || T.fr_inv || r.type);
 }
+function entName(k) {
+  const e = entByKey(k);
+  return (LANG === 'en' && e && e.name_en) || (e && e.name) || k;
+}
+
+const EG_MAX_NODES = 90;
+let egState = null;     // graphe en cours (une fiche à la fois)
+
 function renderEgoGraph(ent) {
-  const rels = ent.relations || [];
-  const co = (ent.co_entities || []);
+  const rels = ent.relations || [], co = ent.co_entities || [];
   if (rels.length + co.length < 2) return '';
   const en = LANG === 'en';
-  const nm = e => (en && e && e.name_en) || (e && e.name) || '';
-  // Voisins : relations (par entité), puis co-mentions sans relation
-  const ring1 = new Map();
-  rels.forEach(r => {
-    const n = ring1.get(r.other) || { key: r.other, name: (en && r.other_name_en) || r.other_name, rels: [] };
-    n.rels.push(r);
-    ring1.set(r.other, n);
-  });
-  const MAX1 = 16, MAX2 = 10;
-  const r1 = [...ring1.values()].sort((a, b) => b.rels.length - a.rels.length).slice(0, MAX1);
-  const r2 = co.filter(c => !ring1.has(c.key) && c.key !== ent.key).slice(0, MAX2)
-    .map(c => ({ key: c.key, name: nm(entByKey(c.key)) || c.name, count: c.count }));
-  const W = 640, H = r2.length ? 500 : 420, cx = W / 2, cy = H / 2;
-  const R1 = r2.length ? 150 : 165, R2 = 228;
-  const pos = {};
-  pos[ent.key] = [cx, cy];
-  r1.forEach((n, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / r1.length; pos[n.key] = [cx + R1 * 1.25 * Math.cos(a), cy + R1 * 0.95 * Math.sin(a)]; });
-  r2.forEach((n, i) => { const a = -Math.PI / 2 + (i + 0.5) * 2 * Math.PI / r2.length; pos[n.key] = [cx + R2 * 1.22 * Math.cos(a), cy + R2 * 0.95 * Math.sin(a)]; });
-  const typeOf = k => (entByKey(k) || {}).type || 'ORG';
-  const esc = escapeHtml;
-  const short = s => (s || '').length > 24 ? s.slice(0, 22) + '…' : (s || '');
-  // Arêtes entre voisins du premier cercle (relations validées entre eux)
-  const inRing = new Set(r1.map(n => n.key));
-  const lateral = [];
-  r1.forEach(n => {
-    ((entByKey(n.key) || {}).relations || []).forEach(r => {
-      if (r.dir === 'out' && inRing.has(r.other) && r.other !== n.key) lateral.push([n.key, r.other, relVerb(r)]);
-    });
-  });
-  const edge = (a, b, cls, title, arrow) => {
-    const [x1, y1] = pos[a], [x2, y2] = pos[b];
-    // raccourcit pour ne pas recouvrir les nœuds
-    const dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy) || 1;
-    const s = 14 / L, e = 1 - 14 / L;
-    return `<line class="eg-edge ${cls}" x1="${(x1 + dx * s).toFixed(1)}" y1="${(y1 + dy * s).toFixed(1)}" x2="${(x1 + dx * e).toFixed(1)}" y2="${(y1 + dy * e).toFixed(1)}"${arrow ? ' marker-end="url(#eg-arrow)"' : ''}><title>${esc(title)}</title></line>`;
-  };
-  const edges = [];
-  r2.forEach(n => edges.push(edge(ent.key, n.key, 'eg-co', `${nm(ent)} — ${n.name} : ${en ? 'cited together in' : 'cités ensemble dans'} ${n.count} ${en ? 'investigations' : 'enquêtes'}`, false)));
-  lateral.forEach(([a, b, v]) => edges.push(edge(a, b, 'eg-lat', `${nm(entByKey(a))} ${v} ${nm(entByKey(b))}`, true)));
-  r1.forEach(n => {
-    const verbs = [...new Set(n.rels.map(relVerb))];
-    const out = n.rels.some(r => r.dir === 'out');
-    const title = n.rels.map(r => r.dir === 'out' ? `${nm(ent)} ${relVerb(r)} ${n.name}` : `${n.name} ${relVerb({ ...r, dir: 'out' })} ${nm(ent)}`).join('\n');
-    edges.push(out ? edge(ent.key, n.key, 'eg-rel', title, true) : edge(n.key, ent.key, 'eg-rel', title, true));
-    const [x1, y1] = pos[ent.key], [x2, y2] = pos[n.key];
-    // Verbe près du voisin (aux deux tiers du trait), pour que les libellés ne s'empilent pas au centre
-    edges.push(`<text class="eg-verb" x="${(x1 + (x2 - x1) * 0.64).toFixed(1)}" y="${(y1 + (y2 - y1) * 0.64 - 4).toFixed(1)}">${esc(short(verbs.join(' · ')))}</text>`);
-  });
-  const node = (k, name, ring, extra = '') => {
-    const [x, y] = pos[k];
-    const t = typeOf(k);
-    const sanc = sanctionsByKey[k] ? ' eg-sanctioned' : '';
-    const anchor = x < cx - 8 ? 'end' : x > cx + 8 ? 'start' : 'middle';
-    const lx = anchor === 'end' ? x - 12 : anchor === 'start' ? x + 12 : x;
-    const ly = anchor === 'middle' ? (y < cy ? y - 14 : y + 22) : y + 4;
-    const rad = ring === 0 ? 13 : ring === 1 ? 8 : 5.5;
-    return `<g class="eg-node eg-ring${ring} eg-${t === 'PERSON' ? 'person' : 'org'}${sanc}"${ring ? ` data-jump-key="${esc(k)}" tabindex="0" role="button"` : ''}>
-      <title>${esc(name)}${sanctionsByKey[k] ? (en ? ' · sanctioned' : ' · sanctionné(e)') : ''}${extra}</title>
-      <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad}"/>
-      <text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${ring === 0 ? 'middle' : anchor}"${ring === 0 ? ` dy="${-rad - 8}"` : ''}>${esc(short(name))}</text>
-    </g>`;
-  };
-  const nodes = [
-    ...r2.map(n => node(n.key, n.name, 2, ` · ${n.count} ${en ? 'shared investigations' : 'enquêtes communes'}`)),
-    ...r1.map(n => node(n.key, n.name, 1)),
-    node(ent.key, nm(ent), 0),
-  ];
-  const more = ring1.size - r1.length;
   return `
-    <div class="detail-section">
-      <div class="detail-section-title">${en ? 'Network' : 'Réseau'}</div>
-      <svg class="ego-graph" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc((en ? 'Network of ' : 'Réseau de ') + nm(ent))}">
-        <defs><marker id="eg-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
-        <g class="eg-edges">${edges.join('')}</g>
-        <g class="eg-nodes">${nodes.join('')}</g>
-      </svg>
+    <div class="detail-section eg-section" id="eg-section" data-root="${escapeHtml(ent.key)}">
+      <div class="detail-section-title">${en ? 'Network' : 'Réseau'}
+        <span class="eg-hint">${en ? 'click a node to unfold its own relations' : 'cliquer sur un nœud déploie ses propres relations'}</span></div>
+      <div class="eg-wrap">
+        <svg class="ego-graph" id="eg-svg" role="img" aria-label="${escapeHtml((en ? 'Network of ' : 'Réseau de ') + entName(ent.key))}"></svg>
+        <div class="eg-tools">
+          <button class="eg-tool" id="eg-co-toggle" aria-pressed="true" title="${en ? 'Show entities cited together' : 'Afficher les entités citées ensemble'}">${en ? 'Cited together' : 'Cités ensemble'}</button>
+          <button class="eg-tool" id="eg-reset" title="${en ? 'Back to the start' : 'Revenir au départ'}">↺</button>
+          <button class="eg-tool" id="eg-full" title="${en ? 'Larger' : 'Agrandir'}">⤢</button>
+        </div>
+      </div>
+      <div class="eg-panel" id="eg-panel"></div>
       <div class="eg-legend">
         <span><i class="eg-l-rel"></i>${en ? 'relation established by an investigation' : 'relation établie par une enquête'}</span>
         <span><i class="eg-l-co"></i>${en ? 'cited together' : 'cités ensemble'}</span>
         <span><i class="eg-l-p"></i>${en ? 'person' : 'personne'}</span>
         <span><i class="eg-l-o"></i>${en ? 'organisation' : 'organisation'}</span>
         <span><i class="eg-l-s"></i>${en ? 'sanctioned' : 'sanctionné'}</span>
-        ${more > 0 ? `<span>+${more} ${en ? 'more relations below' : 'autres relations ci-dessous'}</span>` : ''}
+        <span><i class="eg-l-x"></i>${en ? 'unfolded' : 'déployé'}</span>
       </div>
     </div>`;
+}
+
+function egInit(rootKey) {
+  const svg = document.getElementById('eg-svg');
+  if (!svg) { egState = null; return; }
+  egState = { root: rootKey, nodes: new Map(), edges: new Map(), showCo: true, selected: rootKey, raf: 0, full: false };
+  egAddNode(rootKey, 0, 0, 0);
+  egState.nodes.get(rootKey).fixed = true;
+  egExpand(rootKey, true);
+  egSimulate(260, true);
+  egBind();
+  egPanel();
+}
+
+function egAddNode(key, x, y, depth) {
+  if (egState.nodes.has(key)) return egState.nodes.get(key);
+  if (egState.nodes.size >= EG_MAX_NODES) return null;
+  const n = { key, x, y, vx: 0, vy: 0, depth, expanded: false, co: false };
+  egState.nodes.set(key, n);
+  return n;
+}
+function egEdgeKey(a, b, kind) { return kind === 'co' ? `co|${[a, b].sort().join('|')}` : `rel|${a}|${b}`; }
+
+// Ajoute les relations validées d'un nœud (et, pour l'acteur de départ, ses co-mentions)
+function egExpand(key, withCo) {
+  const src = entByKey(key), base = egState.nodes.get(key);
+  if (!src || !base) return 0;
+  base.expanded = true;
+  let added = 0;
+  const rels = src.relations || [];
+  rels.forEach((r, i) => {
+    const a = (Math.PI * 2 * i) / Math.max(rels.length, 1);
+    const had = egState.nodes.has(r.other);
+    const n = egAddNode(r.other, base.x + 60 * Math.cos(a), base.y + 60 * Math.sin(a), base.depth + 1);
+    if (!n) return;
+    if (!had) added++;
+    n.co = false;
+    const [from, to] = r.dir === 'out' ? [key, r.other] : [r.other, key];
+    const ek = egEdgeKey(from, to, 'rel');
+    const e = egState.edges.get(ek) || { from, to, kind: 'rel', rels: [] };
+    if (!e.rels.some(x => x.id === r.id)) e.rels.push(r);
+    egState.edges.set(ek, e);
+  });
+  if (withCo) {
+    (src.co_entities || []).filter(c => c.key !== key && !egState.nodes.has(c.key)).slice(0, 10).forEach((c, i) => {
+      const a = (Math.PI * 2 * (i + 0.5)) / 10;
+      const n = egAddNode(c.key, base.x + 120 * Math.cos(a), base.y + 120 * Math.sin(a), base.depth + 1);
+      if (!n) return;
+      n.co = true;
+      egState.edges.set(egEdgeKey(key, c.key, 'co'), { from: key, to: c.key, kind: 'co', count: c.count });
+    });
+  }
+  // Relations validées entre nœuds déjà présents (le réseau se referme)
+  egState.nodes.forEach((n, k) => {
+    ((entByKey(k) || {}).relations || []).forEach(r => {
+      if (r.dir === 'out' && egState.nodes.has(r.other)) {
+        const ek = egEdgeKey(k, r.other, 'rel');
+        const e = egState.edges.get(ek) || { from: k, to: r.other, kind: 'rel', rels: [] };
+        if (!e.rels.some(x => x.id === r.id)) e.rels.push(r);
+        egState.edges.set(ek, e);
+        egState.nodes.get(r.other).co = false;
+      }
+    });
+  });
+  return added;
+}
+
+function egVisible() {
+  const nodes = [...egState.nodes.values()].filter(n => egState.showCo || !n.co);
+  const ok = new Set(nodes.map(n => n.key));
+  const edges = [...egState.edges.values()].filter(e => ok.has(e.from) && ok.has(e.to) && (egState.showCo || e.kind !== 'co'));
+  return { nodes, edges };
+}
+
+// Disposition par forces (répulsion entre nœuds, ressorts sur les liens), sans bibliothèque
+function egStep(alpha) {
+  const { nodes, edges } = egVisible();
+  for (let i = 0; i < nodes.length; i++) {
+    const a = nodes[i];
+    for (let j = i + 1; j < nodes.length; j++) {
+      const b = nodes[j];
+      let dx = b.x - a.x, dy = b.y - a.y, d2 = dx * dx + dy * dy;
+      if (d2 < 1) { dx = Math.random() - 0.5; dy = Math.random() - 0.5; d2 = 1; }
+      const f = (6500 / d2) * alpha, d = Math.sqrt(d2);
+      const fx = (dx / d) * f, fy = (dy / d) * f;
+      a.vx -= fx; a.vy -= fy; b.vx += fx; b.vy += fy;
+    }
+  }
+  const byKey = new Map(nodes.map(n => [n.key, n]));
+  edges.forEach(e => {
+    const a = byKey.get(e.from), b = byKey.get(e.to);
+    if (!a || !b) return;
+    const dx = b.x - a.x, dy = b.y - a.y, d = Math.sqrt(dx * dx + dy * dy) || 1;
+    const target = e.kind === "co" ? 170 : 125;
+    const k = (e.kind === 'co' ? 0.02 : 0.05) * alpha;
+    const f = (d - target) * k;
+    const fx = (dx / d) * f, fy = (dy / d) * f;
+    a.vx += fx; a.vy += fy; b.vx -= fx; b.vy -= fy;
+  });
+  nodes.forEach(n => {
+    n.vx -= n.x * 0.004 * alpha; n.vy -= n.y * 0.004 * alpha;     // légère gravité vers le centre
+    if (n.fixed) { n.vx = n.vy = 0; n.x = 0; n.y = 0; return; }
+    n.vx *= 0.6; n.vy *= 0.6;
+    n.x += Math.max(-30, Math.min(30, n.vx));
+    n.y += Math.max(-30, Math.min(30, n.vy));
+  });
+}
+
+function egSimulate(ticks, instant) {
+  cancelAnimationFrame(egState.raf);
+  if (instant) {
+    for (let i = 0; i < ticks; i++) egStep(1 - i / ticks * 0.7);
+    egDraw();
+    return;
+  }
+  let i = 0;
+  const frame = () => {
+    for (let s = 0; s < 3 && i < ticks; s++, i++) egStep(1 - i / ticks * 0.7);
+    egDraw();
+    if (i < ticks) egState.raf = requestAnimationFrame(frame);
+  };
+  egState.raf = requestAnimationFrame(frame);
+}
+
+function egDraw() {
+  const svg = document.getElementById('eg-svg');
+  if (!svg || !egState) return;
+  const { nodes, edges } = egVisible();
+  const byKey = new Map(nodes.map(n => [n.key, n]));
+  const xs = nodes.map(n => n.x), ys = nodes.map(n => n.y);
+  const pad = 90;
+  const minX = Math.min(...xs) - pad, maxX = Math.max(...xs) + pad, minY = Math.min(...ys) - 40, maxY = Math.max(...ys) + 40;
+  const w = Math.max(maxX - minX, 420), h = Math.max(maxY - minY, 300);
+  svg.setAttribute('viewBox', `${(minX + maxX - w) / 2} ${(minY + maxY - h) / 2} ${w} ${h}`);
+  const sel = egState.selected, esc = escapeHtml;
+  const short = s => (s || '').length > 24 ? s.slice(0, 22) + '…' : (s || '');
+  const touches = e => e.from === sel || e.to === sel;
+  const lines = edges.map(e => {
+    const a = byKey.get(e.from), b = byKey.get(e.to);
+    const dx = b.x - a.x, dy = b.y - a.y, L = Math.hypot(dx, dy) || 1, r = 12;
+    const x1 = a.x + dx * r / L, y1 = a.y + dy * r / L, x2 = b.x - dx * r / L, y2 = b.y - dy * r / L;
+    const hot = touches(e) ? ' eg-hot' : '';
+    if (e.kind === 'co') {
+      return `<line class="eg-edge eg-co${hot}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"><title>${esc(entName(e.from))} — ${esc(entName(e.to))} : ${e.count} ${LANG === 'en' ? 'shared investigations' : 'enquêtes communes'}</title></line>`;
+    }
+    const verbs = [...new Set(e.rels.map(r => relVerb({ ...r, dir: 'out' })))];
+    const title = verbs.map(v => `${entName(e.from)} ${v} ${entName(e.to)}`).join('\n');
+    const label = touches(e) ? `<text class="eg-verb" x="${(x1 + x2) / 2}" y="${(y1 + y2) / 2 - 4}">${esc(short(verbs.join(' · ')))}</text>` : '';
+    return `<line class="eg-edge eg-rel${hot}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" marker-end="url(#eg-arrow)"><title>${esc(title)}</title></line>${label}`;
+  });
+  const ordered = nodes.slice().sort((a, b) => (a.key === egState.root) - (b.key === egState.root) || (a.key === sel) - (b.key === sel));
+  const circles = ordered.map(n => {
+    const e = entByKey(n.key) || {};
+    const cls = ['eg-node', e.type === 'PERSON' ? 'eg-person' : 'eg-org', n.key === egState.root ? 'eg-root' : '',
+      n.co ? 'eg-ring2' : '', sanctionsByKey[n.key] ? 'eg-sanctioned' : '', n.expanded && n.key !== egState.root ? 'eg-expanded' : '',
+      n.key === sel ? 'eg-selected' : ''].filter(Boolean).join(' ');
+    const r = n.key === egState.root ? 12 : n.co ? 5.5 : 8;
+    const label = n.key === egState.root || n.key === sel || !n.co || nodes.length < 30 ? `<text x="${n.x}" y="${n.y + r + 12}" text-anchor="middle">${esc(short(entName(n.key)))}</text>` : '';
+    return `<g class="${cls}" data-eg-key="${esc(n.key)}" tabindex="0" role="button"><title>${esc(entName(n.key))}${sanctionsByKey[n.key] ? (LANG === 'en' ? ' · sanctioned' : ' · sanctionné(e)') : ''}</title><circle cx="${n.x}" cy="${n.y}" r="${r}"/>${label}</g>`;
+  });
+  svg.innerHTML = `<defs><marker id="eg-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+    <g>${lines.join('')}</g><g>${circles.join('')}</g>`;
+}
+
+function egBind() {
+  const svg = document.getElementById('eg-svg');
+  svg.addEventListener('click', ev => {
+    const g = ev.target.closest('[data-eg-key]');
+    if (!g) return;
+    egSelect(g.dataset.egKey);
+  });
+  svg.addEventListener('keydown', ev => {
+    const g = ev.target.closest && ev.target.closest('[data-eg-key]');
+    if (g && (ev.key === 'Enter' || ev.key === ' ')) { ev.preventDefault(); egSelect(g.dataset.egKey); }
+  });
+  document.getElementById('eg-reset').addEventListener('click', () => egInit(egState.root));
+  const coBtn = document.getElementById('eg-co-toggle');
+  coBtn.addEventListener('click', () => {
+    egState.showCo = !egState.showCo;
+    coBtn.setAttribute('aria-pressed', egState.showCo);
+    egSimulate(120, false);
+  });
+  document.getElementById('eg-full').addEventListener('click', () => {
+    egState.full = !egState.full;
+    document.getElementById('eg-section').classList.toggle('eg-large', egState.full);
+    egDraw();
+  });
+}
+
+function egSelect(key) {
+  egState.selected = key;
+  const n = egState.nodes.get(key);
+  if (n && !n.expanded && key !== egState.root) {
+    const added = egExpand(key, false);
+    if (added) egSimulate(160, false); else egDraw();
+  } else egDraw();
+  egPanel();
+}
+
+function egPanel() {
+  const box = document.getElementById('eg-panel');
+  if (!box) return;
+  const en = LANG === 'en', k = egState.selected, e = entByKey(k);
+  if (!e || k === egState.root) {
+    const n = egState.nodes.size;
+    box.innerHTML = `<span class="eg-panel-muted">${n} ${en ? 'actors shown' : 'acteurs affichés'}${n >= EG_MAX_NODES ? (en ? ' (limit reached)' : ' (limite atteinte)') : ''}.</span>`;
+    return;
+  }
+  const linkRels = [...egState.edges.values()].filter(x => x.kind === 'rel' && (x.from === k || x.to === k)).flatMap(x => x.rels.map(r => ({ ...r, from: x.from, to: x.to })));
+  const typ = e.type === 'PERSON' ? (en ? 'Person' : 'Personne') : (en ? 'Organisation' : 'Organisation');
+  box.innerHTML = `
+    <div class="eg-panel-head"><strong>${escapeHtml(entName(k))}</strong>
+      <span class="eg-panel-muted">${typ} · ${e.count} ${e.count > 1 ? u('invN') : u('inv1')}${sanctionsByKey[k] ? ` · <span class="eg-panel-sanc">${en ? 'sanctioned' : 'sanctionné(e)'}</span>` : ''}</span></div>
+    <div class="eg-panel-actions">
+      <button class="action-btn" data-jump-key="${escapeHtml(k)}">${en ? 'Open profile' : 'Ouvrir la fiche'} →</button>
+      <a class="action-btn" href="chemin.html?de=${encodeURIComponent(egState.root)}&a=${encodeURIComponent(k)}">${en ? 'How is it linked to' : 'Chemin depuis'} ${escapeHtml(entName(egState.root))}</a>
+    </div>
+    ${linkRels.length ? `<ul class="eg-panel-rels">${linkRels.slice(0, 6).map(r => `<li>${escapeHtml(entName(r.from))} <em>${escapeHtml(relVerb({ ...r, dir: 'out' }))}</em> ${escapeHtml(entName(r.to))}${r.article_url ? ` · <a href="${escapeHtml(r.article_url)}" target="_blank" rel="noopener">${en ? 'source' : 'source'}</a>` : r.book ? ` · ${en ? 'book' : 'livre'}${r.page ? `, p. ${escapeHtml(String(r.page))}` : ''}` : ''}</li>`).join('')}</ul>` : ''}`;
+  box.querySelectorAll('[data-jump-key]').forEach(btn => btn.addEventListener('click', () => {
+    state.selectedKey = btn.dataset.jumpKey;
+    render();
+    document.getElementById('detail-pane').scrollTo({ top: 0, behavior: 'smooth' });
+  }));
 }
