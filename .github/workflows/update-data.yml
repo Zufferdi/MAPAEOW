@@ -63,14 +63,8 @@ on:
     branches: [main]
     paths:
       - "cache/articles.json"
-      - "pipeline.py"
-      - "translations.py"
-      - "translations.json"
-      - "place_aliases.json"
-      - "entities_curation.json"
-      - "relations.json"
-      - "article_categories.json"
-      - "sanctions_curation.json"
+      - "scripts/**"
+      - "curation/**"
       - "rapports/**"
       - "sources/**"
       - ".github/workflows/update-data.yml"
@@ -114,7 +108,7 @@ jobs:
           python -m spacy download xx_ent_wiki_sm
 
       - name: Garde une copie de la carte actuelle (pour repérer les nouveaux lieux)
-        run: cp data.json /tmp/previous-data.json 2>/dev/null || true
+        run: cp data/data.json /tmp/previous-data.json 2>/dev/null || true
 
       - name: Run pipeline
         env:
@@ -138,7 +132,7 @@ jobs:
           if [ "${{ github.event_name }}" != "push" ]; then
             ARGS="$ARGS --refresh"
           fi
-          python -u pipeline.py $ARGS
+          python -u scripts/pipeline.py $ARGS
 
       - name: Generate place summaries (Claude API)
         # Sur schedule (run auto hebdomadaire) : par défaut --only-missing.
@@ -171,7 +165,7 @@ jobs:
           fi
           for LANG in $(echo "$LANGS" | tr '+' ' '); do
             echo "=== Génération des résumés de lieux en $LANG (mode: ${MODE_ARGS:-tous}) ==="
-            python -u generate_summaries.py --lang "$LANG" $MODE_ARGS
+            python -u scripts/generate_summaries.py --lang "$LANG" $MODE_ARGS
           done
 
       - name: Generate entity summaries (Claude API)
@@ -206,7 +200,7 @@ jobs:
           fi
           for LANG in $(echo "$LANGS" | tr '+' ' '); do
             echo "=== Génération des résumés d'entités en $LANG (mode: ${MODE_ARGS}) ==="
-            python -u generate_entity_summaries.py --lang "$LANG" $MODE_ARGS
+            python -u scripts/generate_entity_summaries.py --lang "$LANG" $MODE_ARGS
           done
 
       - name: Version anglaise (noms de lieux, pays, notes)
@@ -215,7 +209,7 @@ jobs:
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python -u translate_en.py
+        run: python -u scripts/translate_en.py
 
       - name: Proposer des relations (Claude API, sur demande)
         if: github.event.inputs.relations_series != ''
@@ -224,23 +218,23 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SERIES: ${{ github.event.inputs.relations_series }}
           PREFIX: ${{ github.event.inputs.relations_prefix }}
-        run: python -u extract_relations.py --series "$SERIES" --prefix "${PREFIX:-rel}"
+        run: python -u scripts/extract_relations.py --series "$SERIES" --prefix "${PREFIX:-rel}"
 
       - name: Relations validées → index ; revue des propositions
         continue-on-error: true
-        run: python -u build_relations.py
+        run: python -u scripts/build_relations.py
 
       - name: Export FollowTheMoney (Aleph, OpenSanctions)
         # export/mapaeow.ftm.json : entités, enquêtes, mentions, relations validées. Non bloquant.
         continue-on-error: true
-        run: python -u export_ftm.py
+        run: python -u scripts/export_ftm.py
 
       - name: Archivage des sources (Wayback Machine)
         # Copie des enquêtes et des rapports PDF sur l'Internet Archive ; quelques
         # demandes par run, le reste au run suivant. Non bloquant.
         continue-on-error: true
         timeout-minutes: 15
-        run: python -u archive_sources.py --max-new 25 --max-minutes 10
+        run: python -u scripts/archive_sources.py --max-new 25 --max-minutes 10
 
       - name: Match sanctions (OpenSanctions)
         # Sur schedule : toujours. Sur dispatch : selon input (défaut oui).
@@ -249,23 +243,23 @@ jobs:
           github.event_name == 'schedule' ||
           github.event.inputs.match_sanctions != 'false'
         continue-on-error: true
-        run: python -u match_sanctions.py
+        run: python -u scripts/match_sanctions.py
 
       - name: Inspect outputs
         if: always()
         run: |
           echo "=== Working dir ==="
           ls -la
-          echo "=== data.json _meta ==="
-          [ -f data.json ] && python -c "import json; print(json.dumps(json.load(open('data.json'))['_meta'], indent=2))" || echo "data.json absent"
-          echo "=== entities.json _meta ==="
-          [ -f entities.json ] && python -c "import json; print(json.dumps(json.load(open('entities.json'))['_meta'], indent=2))" || echo "entities.json absent"
-          echo "=== place_summaries.json _meta ==="
-          [ -f place_summaries.json ] && python -c "import json; print(json.dumps(json.load(open('place_summaries.json'))['_meta'], indent=2))" || echo "place_summaries.json absent"
-          echo "=== entity_summaries.json _meta ==="
-          [ -f entity_summaries.json ] && python -c "import json; print(json.dumps(json.load(open('entity_summaries.json'))['_meta'], indent=2))" || echo "entity_summaries.json absent"
-          echo "=== sanctions.json _meta ==="
-          [ -f sanctions.json ] && python -c "import json; print(json.dumps(json.load(open('sanctions.json'))['_meta'], indent=2))" || echo "sanctions.json absent"
+          echo "=== data/data.json _meta ==="
+          [ -f data/data.json ] && python -c "import json; print(json.dumps(json.load(open('data/data.json'))['_meta'], indent=2))" || echo "data/data.json absent"
+          echo "=== data/entities.json _meta ==="
+          [ -f data/entities.json ] && python -c "import json; print(json.dumps(json.load(open('data/entities.json'))['_meta'], indent=2))" || echo "data/entities.json absent"
+          echo "=== data/place_summaries.json _meta ==="
+          [ -f data/place_summaries.json ] && python -c "import json; print(json.dumps(json.load(open('data/place_summaries.json'))['_meta'], indent=2))" || echo "data/place_summaries.json absent"
+          echo "=== data/entity_summaries.json _meta ==="
+          [ -f data/entity_summaries.json ] && python -c "import json; print(json.dumps(json.load(open('data/entity_summaries.json'))['_meta'], indent=2))" || echo "data/entity_summaries.json absent"
+          echo "=== data/sanctions.json _meta ==="
+          [ -f data/sanctions.json ] && python -c "import json; print(json.dumps(json.load(open('data/sanctions.json'))['_meta'], indent=2))" || echo "data/sanctions.json absent"
           echo "=== cache/ ==="
           [ -d cache ] && ls -la cache/ || echo "cache/ absent"
 
@@ -275,20 +269,20 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          [ -f data.json ] && git add data.json
-          [ -f entities.json ] && git add entities.json
-          [ -f entities_curation.json ] && git add entities_curation.json
-          [ -f place_summaries.json ] && git add place_summaries.json
-          [ -f entity_summaries.json ] && git add entity_summaries.json
-          [ -f sanctions.json ] && git add sanctions.json
-          [ -f sanctions_review.md ] && git add sanctions_review.md
-          [ -f sanctions_history.json ] && git add sanctions_history.json
-          [ -f relations.json ] && git add relations.json
-          [ -f relations_review.md ] && git add relations_review.md
+          [ -f data/data.json ] && git add data/data.json
+          [ -f data/entities.json ] && git add data/entities.json
+          [ -f curation/entities_curation.json ] && git add curation/entities_curation.json
+          [ -f data/place_summaries.json ] && git add data/place_summaries.json
+          [ -f data/entity_summaries.json ] && git add data/entity_summaries.json
+          [ -f data/sanctions.json ] && git add data/sanctions.json
+          [ -f revue/sanctions_review.md ] && git add revue/sanctions_review.md
+          [ -f data/sanctions_history.json ] && git add data/sanctions_history.json
+          [ -f curation/relations.json ] && git add curation/relations.json
+          [ -f revue/relations_review.md ] && git add revue/relations_review.md
           [ -d export ] && git add export/
           [ -d cache ] && git ls-files --others --exclude-standard cache/ | xargs -r git add
           [ -d cache ] && git add -u cache/
-          [ -f place_aliases.json ] && git add place_aliases.json
+          [ -f curation/place_aliases.json ] && git add curation/place_aliases.json
 
           if git diff --staged --quiet; then
             echo "Pas de changement, rien à commiter."
@@ -310,7 +304,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -e
-          python curation_report.py --previous-data /tmp/previous-data.json \
+          python scripts/curation_report.py --previous-data /tmp/previous-data.json \
             --out /tmp/curation_report.md --places-out /tmp/curation_places.md | tee /tmp/curation_summary.txt
           TOTAL=$(grep -oE '^[0-9]+' /tmp/curation_summary.txt | head -1)
           gh label create curation --color FBCA04 --description "Curation de la carte" --force >/dev/null

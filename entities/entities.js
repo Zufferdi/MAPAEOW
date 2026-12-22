@@ -15,14 +15,14 @@ const state = {
   selectedKey: null,
 };
 
-let sanctionsByKey = {};       // ../sanctions.json, uniquement status=confirmed
+let sanctionsByKey = {};       // ../data/sanctions.json, uniquement status=confirmed
 let delistedByKey = {};        // status=delisted : plus sur aucune liste (sanction levée)
 let sanctionsMeta = {};
-let articlesById = {};         // chargé depuis ../data.json pour avoir les titres/dates
+let articlesById = {};         // chargé depuis ../data/data.json pour avoir les titres/dates
 let placesById = {};
 let allPlaces = [];            // array de tous les lieux (pour recherche unifiée)
 let allArticles = [];          // array de tous les articles (pour recherche unifiée)
-let entitySummaries = {};      // chargé depuis ../entity_summaries.json (résumés Claude API)
+let entitySummaries = {};      // chargé depuis ../data/entity_summaries.json (résumés Claude API)
 
 // Langue active (synchronisée avec la carte via localStorage)
 let LANG = 'fr';
@@ -64,15 +64,15 @@ function displayName(e) {
 // ============================================================
 async function loadAll() {
   try {
-    // Charge en parallèle : entities.json, data.json (titres articles + lieux), entity_summaries.json (résumés Claude API)
+    // Charge en parallèle : data/entities.json, data/data.json (titres articles + lieux), data/entity_summaries.json (résumés Claude API)
     const [entitiesResp, dataResp, summariesResp, sanctionsResp] = await Promise.all([
-      fetch('../entities.json').catch(() => null),
-      fetch('../data.json').catch(() => null),
-      fetch('../entity_summaries.json').catch(() => null),
-      fetch('../sanctions.json').catch(() => null),
+      fetch('../data/entities.json').catch(() => null),
+      fetch('../data/data.json').catch(() => null),
+      fetch('../data/entity_summaries.json').catch(() => null),
+      fetch('../data/sanctions.json').catch(() => null),
     ]);
     if (!entitiesResp || !entitiesResp.ok) {
-      throw new Error("entities.json introuvable. Lance d'abord pipeline.py.");
+      throw new Error("data/entities.json introuvable. Lance d'abord scripts/pipeline.py.");
     }
     const entitiesData = await entitiesResp.json();
     state.entities = entitiesData.entities || [];
@@ -92,7 +92,7 @@ async function loadAll() {
     }
 
     // Sanctions : on n'affiche QUE les correspondances validées à la main.
-    // Les "candidate" (simple homonymie possible) restent dans sanctions_review.md.
+    // Les "candidate" (simple homonymie possible) restent dans revue/sanctions_review.md.
     if (sanctionsResp && sanctionsResp.ok) {
       const sData = await sanctionsResp.json();
       sanctionsMeta = sData._meta || {};
@@ -667,7 +667,7 @@ function writeUrlState() {
 // ============================================================
 // LANGUAGE SWITCH (synchronisé avec la carte via localStorage)
 // ============================================================
-// ─── Période des relations (dates de début / fin calculées par build_relations.py) ───
+// ─── Période des relations (dates de début / fin calculées par scripts/build_relations.py) ───
 const MONTHS_SHORT = {
   fr: ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'],
   en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],

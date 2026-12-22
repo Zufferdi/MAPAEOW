@@ -105,7 +105,7 @@
 <script>
 (() => {
   'use strict';
-  const REPO = 'Zufferdi/MAPAEOW', BRANCH = 'main', PATH = 'relations.json', GH = 'https://api.github.com';
+  const REPO = 'Zufferdi/MAPAEOW', BRANCH = 'main', PATH = 'curation/relations.json', GH = 'https://api.github.com';
   const TOKEN_KEY = 'mapaeow_gh_token';
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -131,17 +131,17 @@
   async function load() {
     status('Chargement…');
     const [e, d] = await Promise.all([
-      fetch('./entities.json', { cache: 'no-store' }).then(r => r.json()).catch(() => ({ entities: [] })),
-      fetch('./data.json', { cache: 'no-store' }).then(r => r.json()).catch(() => ({ articles: [] })),
+      fetch('./data/entities.json', { cache: 'no-store' }).then(r => r.json()).catch(() => ({ entities: [] })),
+      fetch('./data/data.json', { cache: 'no-store' }).then(r => r.json()).catch(() => ({ articles: [] })),
     ]);
     (e.entities || []).forEach(x => { ents[x.key] = x; });
     (d.articles || []).forEach(a => { arts[a.id] = a; });
     // Version à jour depuis GitHub si une clé est présente, sinon la version publiée
     try {
-      doc = getToken() ? (await ghRead()).json : await fetch('./relations.json', { cache: 'no-store' }).then(r => r.json());
+      doc = getToken() ? (await ghRead()).json : await fetch('./curation/relations.json', { cache: 'no-store' }).then(r => r.json());
     } catch (err) {
       status('Lecture via GitHub impossible (' + err.message + ') : version publiée affichée.', 'err');
-      doc = await fetch('./relations.json', { cache: 'no-store' }).then(r => r.json());
+      doc = await fetch('./curation/relations.json', { cache: 'no-store' }).then(r => r.json());
     }
     const prefixes = [...new Set(doc.relations.map(r => r.id.split('-')[0]))].sort();
     $('f-series').innerHTML = '<option value="">Toutes les séries</option>' + prefixes.map(p => `<option value="${esc(p)}">${esc(p)}</option>`).join('');

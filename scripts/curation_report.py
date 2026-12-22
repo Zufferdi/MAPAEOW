@@ -3,12 +3,12 @@
 Écrit curation_report.md (corps du ticket GitHub « Curation à faire ») et affiche
 le nombre de points ouverts. Utilisé par le workflow après la mise à jour.
 
-    python curation_report.py [--previous-data ANCIEN_data.json] [--out curation_report.md]
+    python scripts/curation_report.py [--previous-data ANCIEN_data.json] [--out curation_report.md]
 
 Rubriques :
 - entités affichées sans note éditoriale (à annoter, fusionner ou écarter) ;
-- correspondances de sanctions non vérifiées (sanctions.json, status=candidate) ;
-- articles sans catégorie (à classer dans article_categories.json) ;
+- correspondances de sanctions non vérifiées (data/sanctions.json, status=candidate) ;
+- articles sans catégorie (à classer dans curation/article_categories.json) ;
 - lieux apparus depuis le run précédent (fichier séparé, posté en commentaire du ticket).
 """
 from __future__ import annotations
@@ -30,15 +30,15 @@ def load(path: str | Path):
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--previous-data", help="data.json du run précédent (pour les nouveaux lieux)")
+    ap.add_argument("--previous-data", help="data/data.json du run précédent (pour les nouveaux lieux)")
     ap.add_argument("--out", default="curation_report.md", help="corps du ticket")
     ap.add_argument("--places-out", default="curation_places.md",
                     help="nouveaux lieux de ce run (posté en commentaire, vide s'il n'y en a pas)")
     args = ap.parse_args()
 
-    data = load("data.json") or {}
-    entities = (load("entities.json") or {}).get("entities", [])
-    sanctions = load("sanctions.json") or {}
+    data = load("data/data.json") or {}
+    entities = (load("data/entities.json") or {}).get("entities", [])
+    sanctions = load("data/sanctions.json") or {}
     previous = load(args.previous_data) if args.previous_data else None
 
     no_note = sorted((e for e in entities if not e.get("notes")), key=lambda e: -e.get("count", 0))
@@ -53,7 +53,7 @@ def main() -> int:
     reports = load("cache/reports.json") or {}
     empty_pdfs = sorted((v.get("article_slug", "?"), k) for k, v in reports.items()
                         if isinstance(v, dict) and not (v.get("text") or "").strip())
-    rel_doc = load("relations.json") or {}
+    rel_doc = load("curation/relations.json") or {}
     n_rel = sum(1 for r in rel_doc.get("relations", []) if r.get("status") == "proposed")
 
     new_places = []
@@ -70,7 +70,7 @@ def main() -> int:
 
     lines.append(f"## Entités sans note ({len(no_note)})")
     if no_note:
-        lines.append("Pour chacune, dans `entities_curation.json` : ajouter une note (`notes`, `canonical_name`, "
+        lines.append("Pour chacune, dans `curation/entities_curation.json` : ajouter une note (`notes`, `canonical_name`, "
                      "`name_en`), la fusionner avec une entité existante (`aliases`), ou l'écarter "
                      "(`keep: false` + `_motif`, ou `_blacklist` pour le bruit d'extraction).")
         lines.append("")
@@ -87,9 +87,9 @@ def main() -> int:
 
     lines.append(f"## Correspondances de sanctions à vérifier ({n})")
     if n:
-        lines.append(f"Détail dans [`sanctions_review.md`]({REPO_URL}/blob/main/sanctions_review.md). "
+        lines.append(f"Détail dans [`revue/sanctions_review.md`]({REPO_URL}/blob/main/revue/sanctions_review.md). "
                      "Après vérification (date de naissance, fonctions, pays), noter l'id dans "
-                     "`sanctions_curation.json` → `confirm` ou `reject`. Une correspondance non confirmée "
+                     "`curation/sanctions_curation.json` → `confirm` ou `reject`. Une correspondance non confirmée "
                      "n'est jamais affichée.")
     else:
         lines.append("Rien à faire.")
@@ -98,7 +98,7 @@ def main() -> int:
     lines.append(f"## Relations à valider ({n_rel})")
     if n_rel:
         lines.append(f"À faire sur la [page de validation]({SITE_URL}/valider.html) (boutons Valider / Écarter). "
-                     f"Liste complète, avec le passage de chaque enquête : [`relations_review.md`]({REPO_URL}/blob/main/relations_review.md).")
+                     f"Liste complète, avec le passage de chaque enquête : [`revue/relations_review.md`]({REPO_URL}/blob/main/revue/relations_review.md).")
     else:
         lines.append("Rien à faire.")
     lines.append("")
@@ -121,7 +121,7 @@ def main() -> int:
 
     lines.append(f"## Articles sans catégorie ({len(unclassed)})")
     if unclassed:
-        lines.append("Ajouter `\"slug\": \"Catégorie\"` dans `article_categories.json`.")
+        lines.append("Ajouter `\"slug\": \"Catégorie\"` dans `curation/article_categories.json`.")
         lines.append("")
         for a in unclassed:
             lines.append(f"- `{a['id']}` — [{a['title']}]({a['url']}) ({a['date']})")
@@ -133,7 +133,7 @@ def main() -> int:
     if new_places:
         places_lines.append(f"### Nouveaux lieux sur la carte ({len(new_places)})")
         places_lines.append("Vérifier qu'il s'agit de vrais lieux bien placés. Une erreur se corrige dans "
-                            "`place_aliases.json` (`blacklist`, `aliases` ou `overrides`).")
+                            "`curation/place_aliases.json` (`blacklist`, `aliases` ou `overrides`).")
         places_lines.append("")
         for p in sorted(new_places, key=lambda p: -len(p.get("articles", []))):
             places_lines.append(f"- {p['name']} ({p.get('country') or '?'}) — {len(p.get('articles', []))} enquête(s) "

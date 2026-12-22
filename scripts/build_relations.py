@@ -1,11 +1,11 @@
 """Publie les relations validées et prépare la revue des relations proposées.
 
-- Ajoute à chaque entité de entities.json la liste « relations » (seulement les
-  relations au statut « validated » de relations.json), dans les deux sens.
-- Écrit relations_review.md : les relations proposées, groupées par enquête, avec
+- Ajoute à chaque entité de data/entities.json la liste « relations » (seulement les
+  relations au statut « validated » de curation/relations.json), dans les deux sens.
+- Écrit revue/relations_review.md : les relations proposées, groupées par enquête, avec
   le passage qui les établit, pour validation.
 
-    python build_relations.py
+    python scripts/build_relations.py
 """
 from __future__ import annotations
 
@@ -19,13 +19,13 @@ SITE = "https://zufferdi.github.io/MAPAEOW"
 
 
 def main() -> int:
-    rel_doc = json.loads(Path("relations.json").read_text("utf-8"))
+    rel_doc = json.loads(Path("curation/relations.json").read_text("utf-8"))
     types = rel_doc.get("types", {})
     rels = rel_doc.get("relations", [])
-    ents_doc = json.loads(Path("entities.json").read_text("utf-8"))
+    ents_doc = json.loads(Path("data/entities.json").read_text("utf-8"))
     entities = ents_doc.get("entities", [])
     by_key = {e["key"]: e for e in entities}
-    articles = {a["id"]: a for a in json.loads(Path("data.json").read_text("utf-8")).get("articles", [])}
+    articles = {a["id"]: a for a in json.loads(Path("data/data.json").read_text("utf-8")).get("articles", [])}
 
     for e in entities:
         e.pop("relations", None)
@@ -50,7 +50,7 @@ def main() -> int:
                                               "other_name": a["name"], "other_name_en": a.get("name_en", "")})
         published += 1
     ents_doc.setdefault("_meta", {})["relation_types"] = types
-    Path("entities.json").write_text(json.dumps(ents_doc, ensure_ascii=False, indent=2), "utf-8")
+    Path("data/entities.json").write_text(json.dumps(ents_doc, ensure_ascii=False, indent=2), "utf-8")
 
     # Revue des relations proposées
     proposed = [r for r in rels if r.get("status") == "proposed"]
@@ -61,7 +61,7 @@ def main() -> int:
         "",
         f"**Le plus simple : la [page de validation]({SITE}/valider.html)** (boutons Valider / Écarter, "
         "type modifiable, enregistrement direct dans le dépôt avec la clé GitHub de la page Actualiser). "
-        "Sinon, dans `relations.json`, mettre `\"status\": \"validated\"` ou `\"rejected\"`. "
+        "Sinon, dans `curation/relations.json`, mettre `\"status\": \"validated\"` ou `\"rejected\"`. "
         "Seules les relations validées apparaissent dans l'index.",
         "",
     ]
@@ -95,7 +95,7 @@ def main() -> int:
                    " _(rapport PDF)_" if r.get("from") else "")
             lines.append(f"  > {r.get('evidence', '')}{src}")
         lines.append("")
-    Path("relations_review.md").write_text("\n".join(lines), "utf-8")
+    Path("revue/relations_review.md").write_text("\n".join(lines), "utf-8")
     print(f"[relations] {published} publiée(s), {len(proposed)} à valider"
           + (f", {skipped} ignorée(s) (entité ou type inconnu)" if skipped else ""))
     return 0

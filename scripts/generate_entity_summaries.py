@@ -3,20 +3,20 @@
 Génération de résumés contextuels par entité (personne / organisation) via Claude API.
 ====================================================================
 
-Pour chaque entité de entities.json, génère 2-3 phrases qui décrivent comment
+Pour chaque entité de data/entities.json, génère 2-3 phrases qui décrivent comment
 l'entité apparaît dans les enquêtes AEOW (pas qui elle est en général — ça
 c'est le rôle des notes éditoriales du curation.json).
 
-Stocké dans entity_summaries.json (consommé par /entities/index.html).
+Stocké dans data/entity_summaries.json (consommé par /entities/index.html).
 
 Usage :
     export ANTHROPIC_API_KEY=sk-ant-...
-    python generate_entity_summaries.py
-    python generate_entity_summaries.py --only-missing  # ne régénère que ceux sans résumé
-    python generate_entity_summaries.py --entity prigozhin  # une seule (debug)
-    python generate_entity_summaries.py --min-mentions 3  # seulement les entités ≥ 3×
-    python generate_entity_summaries.py --model haiku
-    python generate_entity_summaries.py --dry-run
+    python scripts/generate_entity_summaries.py
+    python scripts/generate_entity_summaries.py --only-missing  # ne régénère que ceux sans résumé
+    python scripts/generate_entity_summaries.py --entity prigozhin  # une seule (debug)
+    python scripts/generate_entity_summaries.py --min-mentions 3  # seulement les entités ≥ 3×
+    python scripts/generate_entity_summaries.py --model haiku
+    python scripts/generate_entity_summaries.py --dry-run
 
 Coût indicatif : 0.50 - 1.50 USD pour 750 entités avec Haiku.
 """
@@ -34,9 +34,9 @@ import requests
 
 from passages import find_passages, load_corpus
 
-DATA_FILE = Path("data.json")
-ENTITIES_FILE = Path("entities.json")
-SUMMARIES_FILE = Path("entity_summaries.json")
+DATA_FILE = Path("data/data.json")
+ENTITIES_FILE = Path("data/entities.json")
+SUMMARIES_FILE = Path("data/entity_summaries.json")
 
 API_URL = "https://api.anthropic.com/v1/messages"
 API_VERSION = "2023-06-01"
@@ -215,9 +215,9 @@ def main() -> None:
         sys.exit("⚠  Variable d'environnement ANTHROPIC_API_KEY manquante.")
 
     if not DATA_FILE.exists():
-        sys.exit(f"⚠  {DATA_FILE} introuvable. Lance d'abord pipeline.py.")
+        sys.exit(f"⚠  {DATA_FILE} introuvable. Lance d'abord scripts/pipeline.py.")
     if not ENTITIES_FILE.exists():
-        sys.exit(f"⚠  {ENTITIES_FILE} introuvable. Lance d'abord pipeline.py.")
+        sys.exit(f"⚠  {ENTITIES_FILE} introuvable. Lance d'abord scripts/pipeline.py.")
 
     data = json.loads(DATA_FILE.read_text("utf-8"))
     entities_data = json.loads(ENTITIES_FILE.read_text("utf-8"))
@@ -275,8 +275,8 @@ def main() -> None:
 
     corpus = load_corpus()
     curation = {}
-    if Path("entities_curation.json").exists():
-        curation = json.loads(Path("entities_curation.json").read_text("utf-8"))
+    if Path("curation/entities_curation.json").exists():
+        curation = json.loads(Path("curation/entities_curation.json").read_text("utf-8"))
 
     for i, entity in enumerate(entities, 1):
         article_ids = entity.get("articles", [])

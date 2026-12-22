@@ -3,12 +3,12 @@
 Si une page ou un PDF disparaît, la copie archivée reste consultable. Pour chaque
 adresse (article, rapport Google Drive), le script cherche une copie existante, sinon
 demande un archivage. Le résultat est gardé dans cache/archives.json, et le lien vers
-la copie de chaque article est ajouté à data.json (champ « archive »).
+la copie de chaque article est ajouté à data/data.json (champ « archive »).
 
 Les demandes d'archivage anonymes sont limitées : quelques-unes par run, espacées.
 Les adresses restantes sont reprises au run suivant.
 
-    python archive_sources.py [--max-new 12] [--dry-run]
+    python scripts/archive_sources.py [--max-new 12] [--dry-run]
 """
 from __future__ import annotations
 
@@ -69,7 +69,7 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="applique le cache sans rien demander")
     args = ap.parse_args()
 
-    data = json.loads(Path("data.json").read_text("utf-8"))
+    data = json.loads(Path("data/data.json").read_text("utf-8"))
     posts = json.loads(Path("cache/articles.json").read_text("utf-8")) if Path("cache/articles.json").exists() else []
     cache = json.loads(CACHE.read_text("utf-8")) if CACHE.exists() else {}
 
@@ -122,7 +122,7 @@ def main() -> int:
             n += 1
         else:
             a.pop("archive", None)
-    Path("data.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), "utf-8")
+    Path("data/data.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), "utf-8")
     done = sum(1 for u in urls if cache.get(u, {}).get("snapshot"))
     print(f"[archive] {n} articles avec copie archivée ; {done}/{len(urls)} adresses archivées au total")
     return 0

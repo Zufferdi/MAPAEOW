@@ -3,18 +3,18 @@
 Génération de résumés thématiques par lieu via Claude API.
 ====================================================================
 
-Pour chaque lieu de data.json, génère une phrase synthétique de 2-3 phrases
+Pour chaque lieu de data/data.json, génère une phrase synthétique de 2-3 phrases
 qui décrit factuellement les sujets des enquêtes qui le mentionnent.
-Les résumés sont stockés dans place_summaries.json (consommé par index.html).
+Les résumés sont stockés dans data/place_summaries.json (consommé par index.html).
 
 Usage :
     export ANTHROPIC_API_KEY=sk-ant-...
-    python generate_summaries.py
-    python generate_summaries.py --only-missing      # ne régénère que les lieux sans résumé
-    python generate_summaries.py --place molkino     # un seul lieu (debug)
-    python generate_summaries.py --min-articles 2    # ignore les lieux à 1 article
-    python generate_summaries.py --model haiku       # haiku (par défaut) | sonnet
-    python generate_summaries.py --dry-run           # affiche prompts sans appeler
+    python scripts/generate_summaries.py
+    python scripts/generate_summaries.py --only-missing      # ne régénère que les lieux sans résumé
+    python scripts/generate_summaries.py --place molkino     # un seul lieu (debug)
+    python scripts/generate_summaries.py --min-articles 2    # ignore les lieux à 1 article
+    python scripts/generate_summaries.py --model haiku       # haiku (par défaut) | sonnet
+    python scripts/generate_summaries.py --dry-run           # affiche prompts sans appeler
 
 Coût indicatif (189 lieux × ~750 input tokens × ~80 output tokens) :
   - Claude Haiku 4.5 : ~0.20 USD
@@ -34,8 +34,8 @@ import requests
 
 from passages import find_passages, load_corpus
 
-DATA_FILE = Path("data.json")
-SUMMARIES_FILE = Path("place_summaries.json")
+DATA_FILE = Path("data/data.json")
+SUMMARIES_FILE = Path("data/place_summaries.json")
 
 API_URL = "https://api.anthropic.com/v1/messages"
 API_VERSION = "2023-06-01"
@@ -197,7 +197,7 @@ def main() -> None:
                  "    export ANTHROPIC_API_KEY=sk-ant-...")
 
     if not DATA_FILE.exists():
-        sys.exit(f"⚠  {DATA_FILE} introuvable. Lance d'abord pipeline.py.")
+        sys.exit(f"⚠  {DATA_FILE} introuvable. Lance d'abord scripts/pipeline.py.")
     data = json.loads(DATA_FILE.read_text("utf-8"))
     articles_by_id = {a["id"]: a for a in data["articles"]}
 

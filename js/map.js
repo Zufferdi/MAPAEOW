@@ -104,7 +104,7 @@ function setupLangSwitch() {
 // ============================================================
 async function loadData() {
   try {
-    const res = await fetch('./data.json', { cache: 'no-store' });
+    const res = await fetch('./data/data.json', { cache: 'no-store' });
     if (res.ok) {
       const data = await res.json();
       if (data && Array.isArray(data.articles) && Array.isArray(data.places)) return data;
@@ -133,18 +133,18 @@ function showLoadError() {
 
 async function loadEntities() {
   try {
-    const res = await fetch('./entities.json', { cache: 'no-store' });
+    const res = await fetch('./data/entities.json', { cache: 'no-store' });
     if (res.ok) return await res.json();
   } catch (e) {}
-  return null;  // entities.json optionnel : la carte marche sans
+  return null;  // data/entities.json optionnel : la carte marche sans
 }
 
 async function loadSummaries() {
   try {
-    const res = await fetch('./place_summaries.json', { cache: 'no-store' });
+    const res = await fetch('./data/place_summaries.json', { cache: 'no-store' });
     if (res.ok) return await res.json();
   } catch (e) {}
-  return null;  // place_summaries.json optionnel
+  return null;  // data/place_summaries.json optionnel
 }
 
 // ============================================================
@@ -379,7 +379,7 @@ function initMap() {
 // FILTRAGE
 // ============================================================
 // ------------------------------------------------------------
-// Traductions : une enquête peut exister en FR, EN et RU (data.json → a.group).
+// Traductions : une enquête peut exister en FR, EN et RU (data/data.json → a.group).
 // Chaque enquête compte une fois. On montre la version dans la langue choisie
 // (puces de langue, sinon langue de l'interface), et à défaut une autre version.
 // Un lieu cité dans une seule des versions reste visible.
@@ -405,7 +405,7 @@ function dedupeIds(ids, langs) {
   ids.forEach(id => { const a = articlesById[id]; if (a) (byGroup[groupOf(a)] = byGroup[groupOf(a)] || []).push(a); });
   return Object.values(byGroup).map(list => preferredOf(list, langs).id);
 }
-// Noms de lieux et de pays en anglais (data.json → name_en / country_en, voir translate_en.py)
+// Noms de lieux et de pays en anglais (data/data.json → name_en / country_en, voir scripts/translate_en.py)
 let COUNTRY_EN = {};
 function indexPlaceNames() {
   COUNTRY_EN = {};
@@ -1165,7 +1165,7 @@ function renderSidebar(place) {
       </div>`;
   }
 
-  // Résumé thématique (généré par Claude API via generate_summaries.py)
+  // Résumé thématique (généré par Claude API via scripts/generate_summaries.py)
   let summarySection = '';
   if (SUMMARIES && SUMMARIES.summaries && SUMMARIES.summaries[place.id]) {
     const entry = SUMMARIES.summaries[place.id];

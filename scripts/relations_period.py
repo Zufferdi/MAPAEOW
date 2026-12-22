@@ -1,6 +1,6 @@
 """Lecture de la période d'une relation : texte libre → dates de début et de fin.
 
-Le champ « period » de relations.json reste du texte libre, tel qu'on l'écrit
+Le champ « period » de curation/relations.json reste du texte libre, tel qu'on l'écrit
 (« depuis déc. 2023 », « 2021–2025 », « jusqu'en 2023 », « mars 2026 »…).
 parse_period() en tire deux dates partielles, AAAA ou AAAA-MM :
 
@@ -10,9 +10,9 @@ parse_period() en tire deux dates partielles, AAAA ou AAAA-MM :
 
 Une date seule (« 2024 », « mars 2026 ») signifie « constaté à cette date » :
 start = end = cette date. Les champs « start » et « end » écrits à la main dans
-relations.json priment sur ce qui est lu dans le texte.
+curation/relations.json priment sur ce qui est lu dans le texte.
 
-    python relations_period.py   # teste le parseur sur les périodes de relations.json
+    python scripts/relations_period.py   # teste le parseur sur les périodes de curation/relations.json
 """
 from __future__ import annotations
 
@@ -103,7 +103,7 @@ def is_partial_date(v) -> bool:
 if __name__ == "__main__":
     import json
     from collections import Counter
-    rels = json.load(open("relations.json", encoding="utf-8"))["relations"]
+    rels = json.load(open("curation/relations.json", encoding="utf-8"))["relations"]
     seen = Counter(r.get("period", "") for r in rels if r.get("period"))
     unread = []
     for p, n in seen.most_common():
