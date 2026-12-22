@@ -2006,5 +2006,30 @@
     "type": "research",
     "class": "office"
   },
-  "état malien": null
+  "état malien": null,
+  "russian": {
+    "lat": 10.4960299,
+    "lng": -63.1718964,
+    "country": "Venezuela",
+    "display": "Russian, Parroquia El Pilar, Municipio Benítez, Sucre State, Venezuela",
+    "type": "village",
+    "class": "place"
+  },
+  "доверенность": null,
+  "наименование": {
+    "lat": 68.8837148,
+    "lng": 32.9980916,
+    "country": "Russie",
+    "display": "улица Зелёная Набережная, Kola, Кольский муниципальный округ, Oblast de Mourmansk, District fédéral du Nord-Ouest, 184365, Russie",
+    "type": "primary",
+    "class": "highway"
+  },
+  "серия": {
+    "lat": 51.525108,
+    "lng": 28.72702,
+    "country": "Bélarus",
+    "display": "Серыя, Засінцаўскі сельскі Савет, Yelsk District, Voblast de Homiel, Bélarus",
+    "type": "administrative",
+    "class": "boundary"
+  }
 }

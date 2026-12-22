@@ -2,7 +2,7 @@
   "_meta": {
     "generated": "2026-12-22",
     "model": "claude-haiku-4-5-20251001",
-    "total_places": 248
+    "total_places": 250
   },
   "summaries": {
     "russie": {
@@ -2732,6 +2732,28 @@
         "output_tokens": 50
       },
       "en": "Mauritius appears in investigations on Russian recruitment networks and GRU operations targeting the Western Indian Ocean region. The location figures in reports documenting Russian military recruitment tactics in Africa and strategic Russian influence activities in the Indian Ocean gateway zone."
+    },
+    "russian": {
+      "fr": "Wagner s'est implanté au Mali depuis environ un an, accompagné de campagnes d'influence visant à discréditer la présence française tout en promouvant l'engagement russe et des mercenaires dans le pays. Cette expansion s'est déroulée dans un contexte de restrictions d'accès à internet et de rapports généralisés de violations des droits humains, compliquant la vérification des allégations d'abus.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 964,
+        "output_tokens": 60
+      },
+      "en": "Russia organized an international security forum in Moscow in May featuring Russian state agencies and foreign delegations. Wagner's operations in Mali were accompanied by a coordinated influence campaign discrediting France while promoting Russian and Wagner involvement, coupled with restricted internet access that hampered verification of reported abuses."
+    },
+    "x98889": {
+      "fr": "Серия est mentionnée dans le contexte d'une documentation administrative russe concernant les licences et enregistrements d'entreprises liées au groupe Concord. Les passages cités proviennent d'extraits de registres officiels russes (ЕГРЮЛ) détaillant des numéros de licences et des autorisations pour l'exploitation d'installations chimiquement dangereuses, illustrant la structure administrative et les activités commerciales des entités du groupe Wagner-Concord.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 931,
+        "output_tokens": 76
+      },
+      "en": "Seriya appears in investigations mapping Prigozhin's Concord holding company structure and its hundreds of subsidiary entities. The location is referenced through Russian corporate registry documents (ЕГРЮЛ) listing license details and business classifications associated with companies within the Wagner-linked Concord network, illustrating the complex administrative infrastructure used to operate these organizations."
     }
   }
 }

@@ -2,7 +2,7 @@
   "_meta": {
     "generated": "2026-12-22",
     "model": "claude-haiku-4-5-20251001",
-    "total_entities": 415
+    "total_entities": 454
   },
   "summaries": {
     "wagner group": {
@@ -4569,6 +4569,435 @@
         "output_tokens": 92
       },
       "en": "Liberty Madagascar, a company held jointly by Siteny Randrianasoloniaiko and his son since 2012, appears in investigations documenting GRU influence operations in Madagascar. The entity is mentioned as part of the financial and business structure linked to Randrianasoloniaiko, the National Parliament head who announced Africa Corps's arrival in Madagascar and negotiated communications related to the organization's deployment in the region."
+    },
+    "ministry of defence": {
+      "fr": "Le Ministère britannique de la défense est mentionné dans le contexte d'une campagne d'influence russe en Irlande au Kenya : Politology revendique avoir provoqué un discours anti-britannique ayant incité le ministère à publier une déclaration écrite en octobre 2025 reconnaissant des crimes commis par des soldats britanniques du BATUK. Le ministère russe de la défense apparaît dans le programme du Forum international sur la sécurité de Moscou (mai 2025) comme hôte d'une table ronde sur le soutien logistique aux troupes lors de l'opération militaire spéciale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1236,
+        "output_tokens": 91
+      },
+      "en": "The UK Ministry of Defence appears in the Kenya investigation as the subject of a Russian influence operation: Politology's disinformation campaign in September–October 2025 generated anti-British sentiment that prompted the MoD to issue a public statement on 22 October acknowledging crimes by BATUK soldiers. Russia's Ministry of Defence hosted a round table on logistics for troops during the International Security Forum in Moscow in May."
+    },
+    "jsc": {
+      "fr": "JSC apparaît comme le Centre russe des exportations ayant signé en octobre 2019 un accord-cadre de financement commercial avec Sberbank et d'autres entités pour soutenir les ventes russes en Afrique, notamment à Madagascar. L'organisation est également mentionnée comme participant à une table ronde sur la coopération internationale en sécurité de l'information lors du Forum International sur la Sécurité de la Russie en mai 2026.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1303,
+        "output_tokens": 98
+      },
+      "en": "JSC Russian Export Centre signed a framework agreement in October 2019 during the Russia-Africa Forum with Sberbank, VEB.RF, and Gemcorp Capital to establish a five-billion-dollar trade financing mechanism supporting the sale of goods to African countries across energy, health, and chemical sectors. It also participated as an organizer in a May 2026 International Security Forum roundtable on international cooperation in information security in Moscow."
+    },
+    "elhadj gamou": {
+      "fr": "El Hadj Ag Gamou apparaît comme commandant du GATIA et gouverneur de Kidal dans trois enquêtes documentant les enjeux de contrôle territorial au Mali. Dans Gold Thirst, il n'oppose pas la prise en charge de la mine d'Intahaka par le GATIA après novembre 2021. La Bataille d'Anéfis et Africa Flop le situent en juillet 2026 lors d'opérations conjointes FAMa-Africa Corps contre des offensives du FLA-JNIM, avant son évacuation de Kidal lors de la perte de la ville.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1891,
+        "output_tokens": 115
+      },
+      "en": "El Hadj Ag Gamou appears as governor of Kidal and founding commander of GATIA, the loyalist Tuareg armed group that managed the Intahaka gold mine after its capture in November (year unspecified). Investigations document his acceptance of GATIA's mining supervision role and his retreat to MINUSMA during the July 2026 FLA-JNIM offensive against Anéfis, which coordinated with other armed groups including the Africa Corps and FAMa forces."
+    },
+    "khatam al-anbiya central headquarters": {
+      "fr": "Le Quartier général central Khatam al-Anbiya apparaît dans les enquêtes sur la guerre hybride en Europe comme commandement opérationnel des forces armées iraniennes dont le porte-parole, Ibrahim Zolfaghari, a menacé l'Europe de représailles violentes en vidéo en 2026, au moment des cyberattaques sur les contrôleurs de réfrigération de supermarchés français attribuées au groupe Shahid Kaveh. Israël a lancé une campagne contestant l'existence de Zolfaghari en le présentant comme un avatar généré par intelligence artificielle.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1428,
+        "output_tokens": 91
+      },
+      "en": "The Khatam al-Anbiya Central Headquarters appeared in investigations documenting hybrid warfare operations in Europe, specifically in connection with Iranian cyberattacks on French supermarket refrigeration systems attributed to the Iranian group Shahid Kaveh in 2026. Its spokesperson publicly threatened Europe with violent reprisals in a video released during these operations, positioning Iran as an aggressive actor alongside Russia in European shadow warfare."
+    },
+    "federal financial monitoring service": {
+      "fr": "Le Service fédéral de surveillance financière figure au programme du Forum international sur la sécurité de Russie organisé à Moscou du 26 au 28 mai, où il anime une table ronde intitulée « Le rôle des technologies numériques dans les activités de financement interdites par la loi et leur impact sur la sécurité nationale ». Cette participation l'inscrit parmi les acteurs institutionnels russes impliqués dans les discussions officielles relatives à la sécurité financière et aux technologies numériques.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 997,
+        "output_tokens": 78
+      },
+      "en": "The Federal Financial Monitoring Service participated as an organizer in Russia's first International Security Forum held in Moscow from May 26-28, hosting a round table discussion on \"The Role of Digital Technologies in Financing Activities Prohibited by Law and their Impact on National Security.\" Its appearance reflects Russia's institutional involvement in coordinating security-related discourse alongside defense and cultural agencies."
+    },
+    "ministry of foreign affairs": {
+      "fr": "Le ministère russe des Affaires étrangères a accueilli le Forum international sur la sécurité de Russie organisé du 26 au 28 mai à Moscou, abritant notamment un panel de discussion sur les méthodes terroristes du régime de Kyiv. Ce forum rassemblait délégations étrangères et acteurs russes clés incluant services de renseignement et agences culturelles, dans le cadre d'une opération de communication stratégique russe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 998,
+        "output_tokens": 81
+      },
+      "en": "The Ministry of Foreign Affairs hosted discussion panels at Russia's first International Security Forum in Moscow from May 26–28, including a session on \"Terrorist Methods of the Kyiv regime on the Background of the Spread of neo-Nazism in Ukraine.\" The forum brought together Russian state agencies and foreign delegations to coordinate messaging on security issues and Ukraine-related narratives."
+    },
+    "ministry of health": {
+      "fr": "Le ministère de la Santé russe est mentionné comme participant au Forum International sur la Sécurité de Russie organisé à Moscou du 26 au 28 mai, où il accueille une table ronde intitulée « The Power of Cooperation for the Health of Nations ». Son implication se limite à cette participation à un événement de soft power et de dialogue international promu par la Russie auprès de délégations étrangères.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 994,
+        "output_tokens": 76
+      },
+      "en": "The Ministry of Health appears in investigations documenting the schedule of Russia's International Security Forum held in Moscow from May 26–28. It hosted a roundtable session titled \"The Power of Cooperation for the Health of Nations,\" positioned among other Russian state agencies in a broader diplomatic and security-focused event bringing together foreign delegations and key Russian stakeholders."
+    },
+    "sberbank of russia": {
+      "fr": "Sberbank of Russia est listée comme participant organisateur à une table ronde sur la coopération internationale en matière de sécurité informatique lors du Forum international sur la sécurité russe prévu en mai 2026 à Moscou. L'enquête la cite uniquement dans ce contexte institutionnel sans détailler son rôle opérationnel ou ses activités spécifiques au-delà de cette participation.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 989,
+        "output_tokens": 80
+      },
+      "en": "Sberbank of Russia appears as a participant listed in the program of Russia's International Security Forum scheduled for May 2026 in Moscow, specifically mentioned as an organizer or contributor to a round table on \"International Cooperation on Information Security\" alongside Russian state agencies and technology corporations. The passages do not detail the bank's specific role or activities within the forum's agenda."
+    },
+    "ministry of justice": {
+      "fr": "Le Ministry of Justice russe accueille une table ronde au Forum International sur la Sécurité de Moscou (mai 2024) intitulée « ONG comme outil de déstabilisation de la sécurité nationale ». Cette participation s'inscrit dans le programme officiel du forum organisé par la Russie pour rassembler délégations étrangères et acteurs de sécurité russes autour de thèmes de confrontation géopolitique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1012,
+        "output_tokens": 79
+      },
+      "en": "The Ministry of Justice hosted a round-table discussion titled \"NGOs as a Tool for Undermining National Security\" at Russia's first International Security Forum in Moscow (May 26–28). This panel was part of a broader gathering of Russian state agencies and foreign delegations addressing security themes, reflecting Moscow's framing of civil society organizations as potential threats to state security."
+    },
+    "ministry of internal affairs": {
+      "fr": "Le Ministère des Affaires intérieures accueille une table ronde au Forum international sur la sécurité de Russie organisé à Moscou du 26 au 28 mai 2026. Cette table ronde traite des enjeux actuels de la lutte contre la migration illégale, inscrite au programme officiel du forum aux côtés d'autres thématiques de sécurité nationale et de renseignement.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1005,
+        "output_tokens": 72
+      },
+      "en": "The Ministry of Internal Affairs hosted a roundtable discussion on combating illegal migration during Russia's International Security Forum in Moscow (May 26-28, 2026). The entity appears solely as a venue organizer for this specific panel within the broader forum agenda, with no documented operational role in the investigations' coverage of Russian influence activities."
+    },
+    "chemical": {
+      "fr": "Chemical apparaît comme thème de débat lors du Forum international sur la sécurité de Russie organisé à Moscou en mai 2026. L'entité est mentionnée dans le cadre d'une table ronde intitulée « Contrer les menaces terroristes hybrides associées aux incidents et accidents radiologiques, chimiques et biologiques », co-organisée par l'Agence fédérale de médecine et biologie, aux côtés de menaces de nature radiologique et biologique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 988,
+        "output_tokens": 97
+      },
+      "en": "Chemical appears in the program agenda of Russia's International Security Forum (May 2026) as part of a scheduled round table on \"Countering Hybrid Terrorist Threats Associated with Radiation, Chemical, and Biological Incidents and Accidents,\" hosted by the Federal Medical and Biological Agency. The forum assembled foreign delegations and Russian state actors to discuss security matters, though the passages do not detail Chemical's specific role or participation beyond this agenda listing."
+    },
+    "federal security service": {
+      "fr": "Le FSB participe au Forum international sur la sécurité de Russie organisé à Moscou fin mai, en animant une table ronde sur la coopération internationale contre la propagation de l'idéologie radicale. Cette présence l'inscrit parmi les acteurs clés russes mobilisés dans une plateforme de dialogue sécuritaire internationale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1000,
+        "output_tokens": 51
+      },
+      "en": "The Federal Security Service hosted a roundtable session on countering radical ideology at Russia's inaugural International Security Forum in Moscow (May 26-28), participating alongside other state agencies in discussions framed around international security cooperation and threat prevention."
+    },
+    "ministry of health of the russian federation": {
+      "fr": "Le Ministère de la Santé de la Fédération de Russie participe au Forum International sur la Sécurité organisé à Moscou en mai comme plateforme de démonstration des capacités russes. Il y présente les capacités du Service de médecine d'urgence, notamment des complexes mobiles du Centre national de médecine et de chirurgie N.I. Pirogov, dans un contexte d'engagement multiagencies visant à projeter la compétence technique et opérationnelle russe auprès de délégations étrangères.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 944,
+        "output_tokens": 89
+      },
+      "en": "The Ministry of Health of the Russian Federation participated in Russia's first International Security Forum held in Moscow from May 26–28, showcasing the capabilities of its Emergency Medicine Service through demonstrations featuring mobile medical complexes operated by the N.I. Pirogov National Medical and Surgical Center. This participation occurred within a broader state event assembling Russian intelligence services and cultural agencies in a framework labeled as addressing security confrontation."
+    },
+    "ministry of culture of the russian federation": {
+      "fr": "Le Ministère de la Culture de la Fédération de Russie participe au Forum International sur la Sécurité de Moscou (26-28 mai) en tant qu'acteur clé aux côtés des services de renseignement russes. Il y présente deux thèmes : « Une brève histoire de la russophobie dans les pays occidentaux » et « Commémoration de la mémoire des héros de la Grande Guerre patriotique et de l'opération militaire spéciale », ce dernier en collaboration avec la Société russe d'histoire militaire.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 946,
+        "output_tokens": 98
+      },
+      "en": "The Ministry of Culture of the Russian Federation appears in investigations of Russia's International Security Forum (May 2024) as a participant alongside intelligence services and state agencies. It was involved in organizing or presenting content on historical narratives, specifically through exhibitions titled \"A Brief History of Russophobia in Western Countries\" and \"Commemorating the Memory of the Heroes of the Great Patriotic War and the Special Military Operation,\" in collaboration with the Russian Military Historical Society."
+    },
+    "state research institute of aviation systems": {
+      "fr": "Le State Research Institute of Aviation Systems (GosNIIAS) participe au Forum International sur la Sécurité de la Russie de mai 2024 en tant qu'exposant, présentant des technologies de détection et reconnaissance automatique de cibles, de modélisation intelligente et de défense des infrastructures critiques civiles et militaires contre les drones. Son implication illustre la participation des instituts de recherche militaires russes aux initiatives de diplomatie technologique et de démonstration d'expertises défensives.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 946,
+        "output_tokens": 79
+      },
+      "en": "The State Research Institute of Aviation Systems (GosNIIAS) appears in investigations of Russia's International Security Forum held in May in Moscow. The institute presented demonstrators of automatic target detection and recognition technologies, smart modeling and simulation, and technologies for protecting civilian and military critical infrastructure from unmanned aerial vehicles as part of Russia's display of security capabilities at this international gathering."
+    },
+    "kalashnikov group of companies": {
+      "fr": "Kalashnikov Group of Companies figure parmi les entreprises de défense russes exposantes au Forum international sur la sécurité organisé à Moscou en mai, dans le cadre d'une exposition regroupant des solutions russes en cybersécurité et sécurité de l'information. Son apparition dans le corpus se limite à cette mention unique d'exposition industrielle, sans détail sur ses activités opérationnelles liées aux opérations d'influence ou aux déploiements documentés ailleurs.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 925,
+        "output_tokens": 74
+      },
+      "en": "Kalashnikov Group of Companies appeared as a Russian defence industry enterprise exhibiting at the International Security Forum held in Moscow from May 26–28. The company participated in a cluster exhibition dedicated to Russian solutions in information security and cyber security, alongside other major defence contractors like Almaz-Antey and Tekhnodinamika."
+    },
+    "llc military industrial company": {
+      "fr": "LLC 'Military Industrial Company' est présentée comme l'une des entreprises de défense russes majeures participant à l'exposition du Forum international sur la sécurité de Russie organisé à Moscou en mai. Elle figure aux côtés d'autres géants du secteur de la défense (Kalashnikov, Almaz-Antey, Tekhnodinamika) dans un cluster unifié d'exposants d'entreprises spécialisées consacrées à la sécurité informatique et cybernétique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 906,
+        "output_tokens": 79
+      },
+      "en": "LLC 'Military Industrial Company' was exhibited as part of a defence industry cluster at Russia's first International Security Forum held in Moscow in May, alongside other major Russian defence contractors like Kalashnikov Group and Almaz-Antey. The company's participation in this state-organized event showcased domestic defence capabilities within Russia's broader hybrid security and information operations framework."
+    },
+    "security": {
+      "fr": "Security est mentionnée dans deux enquêtes distinctes sans désigner une entité unique. Dans la première, elle apparaît comme composante du forum international russe de mai 2022 réunissant délégations étrangères et acteurs russes (services de renseignement, agences culturelles). Dans la seconde enquête sur Wagner au Mali, elle intervient dans le contexte des protocoles de sécurité limitant l'accès à l'information et compliquant la vérification des violations de droits humains.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 978,
+        "output_tokens": 76
+      },
+      "en": "Russia's International Security Forum convened in Moscow in May to gather foreign delegations and key Russian stakeholders including intelligence services and state cultural agencies. In Mali, Wagner's operational presence was accompanied by a public influence campaign discrediting French influence while promoting Russian and PMC involvement, alongside security protocols and internet restrictions that complicated documentation of alleged abuses in rural areas."
+    },
+    "красного текстильщика": {
+      "fr": "Красного Текстильщика apparaît comme une adresse administrative à Saint-Pétersbourg (rue Красного Текстильщика, bâtiment 10-12) enregistrée auprès de l'inspection fiscale fédérale locale. Cette adresse figure dans un document d'enregistrement d'entité juridique datant de 2003-2005, associé à Evgeny Prigozhin, fondateur de l'empire commercial Concord dont dépendait le groupe Wagner.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1089,
+        "output_tokens": 83
+      },
+      "en": "Красного Текстильщика (Red Textile Worker Street) appears in investigations as a Saint Petersburg address linked to Yevgeny Prigozhin's business registration records. The street address in the Admiralteysky District served as a registered location for entities within the Concord holding company structure during Prigozhin's control of his commercial empire."
+    },
+    "пол": {
+      "fr": "Пол est un champ de données administratives figurant dans les documents de registre commercial russes (ЕГРЮЛ) cités dans les enquêtes. Il ne s'agit pas d'une entité organisationnelle ou personnelle, mais d'un attribut enregistrant le sexe d'une personne (en l'occurrence « мужской » – masculin) associé à des informations de direction d'entreprise. Les enquêtes le citent en tant que donnée factuelle extraite de bases de registre.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1086,
+        "output_tokens": 65
+      },
+      "en": "The investigations do not detail the role or activities of this entity. The passages provided consist solely of a Russian business registry extract listing administrative data (gender, citizenship, director position) related to Yevgeny Prigozhin's company registration, without describing operational involvement in Wagner activities or influence operations."
+    },
+    "нежилым недвижимым": {
+      "fr": "Les enquêtes citent la location et gestion de biens immobiliers non résidentiels (code d'activité 68.20.2) comme activités enregistrées au sein de structures du groupe Concord, documentées dans les extraits du registre d'État des personnes morales russes (ÉGRYUL). Cette mention apparaît dans le contexte de l'analyse de l'empire commercial de Prigojine, sans détail sur l'usage spécifique de ces propriétés.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1084,
+        "output_tokens": 98
+      },
+      "en": "The investigations cite \"nежилым недвижимым\" (non-residential real estate) as a registered business activity within the Concord Group's corporate structure. This activity appears in Russian business registry records (ЕГРЮЛ) dated 2017 and 2023, listed alongside rental and management services for owned or leased non-residential property, as part of the extensive network of companies used by Prigozhin's empire."
+    },
+    "егрюл": {
+      "fr": "ЕГРЮЛ (Registre d'État Unifié des Personnes Morales) est mentionné dans deux enquêtes comme source documentant les entités juridiques du groupe Concord. Les passages cités reproduisent des extraits du registre datant de décembre 2023, montrant l'enregistrement de sociétés comme \"CONCORDIA Management et Consulting\" avec leurs numéros d'enregistrement (ГРН) et dates d'inscription, illustrant la structure administrative des structures commerciales liées à l'empire Prigozhin.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1072,
+        "output_tokens": 95
+      },
+      "en": "ЕГРЮЛ (the Unified State Register of Legal Entities) appears in investigations as the official Russian registry documenting Concord Group companies. Two investigations examining Wagner's post-2023 structure reference ЕГРЮЛ entries to trace Prigozhin's business holdings, including LLC \"Concord Management and Consulting\" registered on 08.01.2003, as evidence of the corporate infrastructure underlying Wagner operations."
+    },
+    "изменений в": {
+      "fr": "Je ne peux pas générer un résumé fiable pour cette entité. Les passages fournis ne contiennent que des extraits administratifs russes (numéros d'enregistrement, dates techniques, références à l'ÉGRUL) sans contexte substantiel sur le rôle ou les activités de l'entité dans les enquêtes. Les deux enquêtes citées traitent de Wagner et de la holding Concord, mais le passage fourni ne documente pas d'apparition concrète de l'entité dans ces contenus.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1054,
+        "output_tokens": 74
+      },
+      "en": "The passages provided consist solely of Russian administrative registry documentation (ЕГРЮЛ entries) detailing technical corrections and registration date modifications for a legal entity, with no substantive information about the entity's role or activities. The investigations do not detail this entity's concrete involvement in operations or theaters related to Wagner, Russian influence, or the investigations' scope."
+    },
+    "петербургу сведения": {
+      "fr": "Les enquêtes citent cette entité dans des extraits de documents administratifs russes relatifs à l'enregistrement juridique et fiscal de sociétés. Les passages font référence à des modifications de données enregistrées au registre des personnes morales russes (ÉGRUL) par l'inspection des impôts inter-districts de Saint-Pétersbourg, sans détailler le rôle spécifique de cette entité dans les opérations documentées.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1074,
+        "output_tokens": 76
+      },
+      "en": "The investigations cite this entity without detailing its role. The passage contains only Russian administrative registration data from the Saint Petersburg tax authority (Межрайонная инспекция по Санкт-Петербургу) recording corporate changes in the unified state registry of legal entities, with no contextual information about its operational significance in the investigations."
+    },
+    "допущенными регистрирующим": {
+      "fr": "Les enquêtes citent cette entité dans le contexte d'extraits de registres administratifs russes relatifs à des modifications de dossiers d'entreprises du groupe Concord. Les passages montrent des corrections apportées aux enregistrements au Registre d'État unifié des personnes morales (ÉGRUL) par des organes d'enregistrement fiscaux, notamment la Direction interdistrict du Service fédéral des impôts à Saint-Pétersbourg, sans détailler le rôle spécifique de cette entité au-delà de sa fonction administrative dans la gestion des dossiers.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1064,
+        "output_tokens": 109
+      },
+      "en": "The investigations cite this entity without detailing its role. The passages reference it only as a registration authority (Межрайонная инспекция Федеральной налоговой службы №15 по Санкт-Петербургу, Interregional Inspection of the Federal Tax Service No. 15 for Saint Petersburg) in Russian corporate registry documents related to Concord Group entities, noting corrections made to legal records due to technical errors by the registering organ."
+    },
+    "sergey chubko": {
+      "fr": "Vétéran du groupe Wagner immatriculé M-2870, Sergueï Tchoubko (« Pioneer ») apparaît dans les enquêtes à l'occasion de la mutinerie de juin 2023, où Evgueni Prigojine lui remet le commandement de la base d'Asipovichy en Biélorussie. Les documents analysés constituent la base de la série « Les Visages de la Terreur » documentant les combattants Wagner.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1669,
+        "output_tokens": 104
+      },
+      "en": "Sergueï Tchoubko (Pioneer) appears in investigations as a veteran Wagner commander appointed to lead the Asipovichy base in Belarus following the June 2023 mutiny, when Yevgeny Prigozhin formally handed him the flag of the former Molkino base during a speech to mercenaries. The investigations document his role in Wagner's post-mutiny restructuring and his command position at the Belarus facility near Tsel."
+    },
+    "cossack society of novorossiysk": {
+      "fr": "La Société des Cosaques de Novorossiisk, spécialisée en sécurité et dirigée à partir de 2014 par Sergueï Tchoubko (« Pioneer »), apparaît dans les enquêtes comme point de passage dans la trajectoire professionnelle d'un cadre de Wagner. Tchoubko y a exercé jusqu'en 2021, avant de rejoindre Wagner en janvier 2017 et d'être déployé en Syrie pour des opérations terrestres en 2018.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1326,
+        "output_tokens": 102
+      },
+      "en": "The Société des Cosaques de Novorossiisk, a security-focused organization, operated from 2014 with leadership that included figures who later joined Wagner. Its chairman from 2014 to 2021 subsequently enlisted with Wagner in January 2017 and deployed to Syria, including in operations near Deir-ez-Zor in 2018, suggesting a pipeline from the Cossack society into Wagner's operational structure."
+    },
+    "socrate gutenberg taramboye": {
+      "fr": "Socrate Gutenberg Taramboye, leader de la Jeunesse catholique centrafricaine, est présenté dans l'enquête comme relayant des campagnes d'influence contrôlées par Politology (entité liée au SVR). En décembre 2023, il a publié sur Facebook une lettre de la Conférence épiscopale centrafricaine rejetant la Fiducia Supplicans du Vatican, s'inscrivant dans une stratégie visant à fragmenter la confiance entre croyants et affaiblir les groupes chrétiens non-orthodoxes en Afrique centrale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 1126,
+        "output_tokens": 102
+      },
+      "en": "Socrate Gutenberg Taramboye, leader of the Central African Republic Catholic Youth, disseminated content aligned with SVR-controlled Politology's narratives, including a December 2023 Facebook post rejecting the Vatican's Fiducia Supplicans declaration on same-sex blessings. His activities targeted non-Orthodox Christian groups and formed part of broader influence operations designed to undermine Western credibility and expand Russian influence in Central Africa."
+    },
+    "mpal": {
+      "fr": "Le MPAL, structure centrafricaine dirigée par Socrate Gutenberg Taramboye, apparaît dans l'enquête sur les opérations d'influence du SVR comme successeur du CICAUSAC et bénéficiaire d'allocations financières en provenance de Politology, entité contrôlée par les services de renseignement russes. Entre 2024 et les documents analysés, au moins 210 000 dollars ont été versés par Politology à des organisations centrafricaines incluant le MPAL, dans le cadre d'une stratégie visant à discréditer les groupes chrétiens non orthodoxes en Afrique comme agents occidentaux.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 1130,
+        "output_tokens": 115
+      },
+      "en": "MPAL (Mouvement Panafricain pour une Afrique Libre) is a Central African organization that succeeded CICAUSAC and remains led by Socrate Gutenberg Taramboye. According to internal Politology documents, the SVR-controlled organization disbursed at least $210,000 over a three-month period to CICAUSAC, with funding continuing to MPAL, as part of operations to amplify messaging portraying non-Orthodox Christian groups as Western agents in Africa."
+    },
+    "galaxy panafricaine": {
+      "fr": "Galaxy Panafricaine apparaît dans une enquête sur les opérations hybrides du SVR en Afrique comme promoteur d'une campagne de 2026 contre l'Église catholique en Centrafrique, accusant des prêtres de corruption et de viols des vœux. Cette campagne est relayée par Radio Lengo Songo, créée et gérée par Politology sous contrôle de facto du Service des renseignements extérieurs russe, dans un dispositif plus large visant à discréditer les institutions chrétiennes non-orthodoxes en Afrique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 905,
+        "output_tokens": 85
+      },
+      "en": "Galaxy Panafricaine launched a 2026 campaign in the Central African Republic targeting the Catholic Church through allegations of priest corruption and embezzlement, amplified by Radio Lengo Songo, a platform controlled by Russia's Foreign Intelligence Service through the organization Politology. The campaign formed part of broader hybrid operations designed to exploit religious divisions and undermine Western-aligned institutions in Africa."
+    },
+    "leonid gorbachev": {
+      "fr": "Léonide Gorbatchev, métropolite orthodoxe russe, a occupé le poste d'exarque pour l'Afrique de 2021 à 2023 avant sa suspension pour des raisons non clarifiées. Les enquêtes le documentent comme une figure clé des opérations d'influence de l'Église orthodoxe russe en Afrique, soutenue par les services de renseignement russes et entretenant des connexions avec le groupe Wagner, en alignement avec les intérêts géopolitiques du Kremlin.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 1114,
+        "output_tokens": 80
+      },
+      "en": "Leonid Gorbachev served as Russian Orthodox Exarch for Africa from 2021 to 2023 before being suspended from his post. The investigations document his reported connections with the Wagner group and his role within Russian Orthodox Church structures reportedly aligned with Kremlin interests in Africa, operating alongside Russian Intelligence Services in religious and political influence activities on the continent."
+    },
+    "alexander malkevich": {
+      "fr": "Alexandre Malkevitch, ancien membre d'Africa Politology sous l'ère Prigojine et soumis à des sanctions internationales, a produit en juin 2025 un documentaire s'inscrivant dans une campagne de désinformation coordonnée visant à discréditer les groupes chrétiens non-orthodoxes en Afrique. Ce documentaire reprend le thème de portraiturer ces organisations comme leviers d'influence vaticane, participant ainsi aux opérations hybrides documentées par l'enquête sur le contrôle du SVR des campagnes de propagande en Afrique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 1096,
+        "output_tokens": 92
+      },
+      "en": "Alexander Malkevich, a former member of Africa Politology during Prigozhin's tenure and subject to international sanctions, produced a documentary in June 2025 targeting Western Christian denominations and alleging that war criminals from unspecified conflicts sought refuge in North America and Latin America. The investigation identifies this output as part of SVR-controlled propagandistic narratives aimed at undermining Western influence in Africa."
+    },
+    "sistema": {
+      "fr": "Sistema apparaît dans l'enquête sur le soutien russe à l'Iran comme maison mère du groupe Sitronics et de la société d'imagerie satellite Sputnik. Sous sanctions internationales, le conglomérat est présenté dans le contexte de la fourniture de capacités de surveillance satellitale : Sputnik a fourni des images du satellite Zorkiy-2M montrant des installations pétrolières à Fujairah, mobilisées pour l'analyse opérationnelle des situations d'urgence.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 970,
+        "output_tokens": 74
+      },
+      "en": "Sistema appears in investigations documenting Russian-Iranian military cooperation through its subsidiary Sitronics and their joint satellite imagery company. The conglomerate, subject to international sanctions, provided satellite data from Zorkiy-2M showing infrastructure in the UAE's Fujairah oil storage zone, illustrating Russian technical support capabilities in Middle Eastern operations."
+    },
+    "sitronics": {
+      "fr": "Sitronics figure dans l'enquête sur le soutien russo-iranien comme actionnaire de la société d'imagerie satellite Sputnik, aux côtés de sa maison mère Sistema. Le groupe, spécialisé en micro-composants et soumis aux sanctions internationales, est lié à la fourniture de données satellitaires issues du satellite Zorkiy-2M pour des analyses de surveillance terrestre.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 952,
+        "output_tokens": 106
+      },
+      "en": "Sitronics appears as a shareholder of Sputnik, an Earth observation satellite operator, through a corporate structure also involving its parent company Sistema. Both Sitronics and Sistema operate under international sanctions. The investigation documents Sitronics's involvement in Russia's satellite imagery capabilities, specifically noting Sputnik's satellite Zorkiy-2M's role in monitoring surface conditions and emergency situations, though the entity's direct operational role in the documented activities remains limited to this ownership stake."
+    },
+    "mohamed abdulsalam ash-shukri": {
+      "fr": "Africa Politology a produit un mémorandum d'analyse sur Mohamed Abdulsalam ash-Shukri, gouverneur de la Banque centrale de Libye, en octobre 2024, dans le cadre de ses activités de recherche sur des sujets politiques et économiques. Cette recherche s'inscrit dans les opérations d'influence menées par Africa Politology, incluant des entretiens avec des experts locaux et des sondages d'opinion destinés à évaluer l'impact d'événements sur les opinions publiques.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 914,
+        "output_tokens": 80
+      },
+      "en": "Mohamed Abdulsalam ash-Shukri, governor of Libya's Central Bank, was the subject of a research memo prepared by Africa Politology in October 2024 as part of Wagner-affiliated influence operations documented in the investigation. The memo was part of broader research activities conducted to map political and economic topics and assess their impact on local public opinion across Africa."
+    },
+    "alexander volkhonsky": {
+      "fr": "Alexandre Volkhonsky figure parmi les cadres de la sphère Prigojine impliqués dans les camps d'entraînement paramilitaires découverts en Bosnie et Serbie, destinés à former des citoyens moldaves aux tactiques de guerre hybride. Son implication illustre le redéploiement de vétérans des opérations d'influence africaines vers les théâtres européens, en particulier la Moldavie.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 1199,
+        "output_tokens": 79
+      },
+      "en": "Alexandre Volkhonsky appears as a prominent figure in the Prigozhin sphere involved in paramilitary training camps discovered in Bosnia and Serbia, which were designed to train Moldovan citizens in hybrid warfare tactics. The investigations identify him as a veteran of African influence operations who was transferred to coordinate hybrid warfare training in Europe, alongside other Wagner-affiliated operatives."
+    },
+    "suzhou etron technologies": {
+      "fr": "Suzhou Etron Technologies apparaît dans une enquête sur les contournements de contrôles à l'export de puces électroniques. Entre juillet et octobre 2024, la société a reçu des GPU Nvidia A100 et H100 via sa filiale hongkongaise Elb International, elle-même approvisionnée par une intermédiaire vietnamienne (Etron Vietnam Technologies), contournant ainsi les restrictions américaines sur les exportations de semiconducteurs vers la Chine.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 1065,
+        "output_tokens": 87
+      },
+      "en": "Suzhou Etron Technologies appears in investigations documenting circumvention of US export controls on advanced semiconductors. Between July and October 2024, restricted NVIDIA A100 and H100 GPUs valued at $642,060 were shipped to the company via Vietnam through its Hong Kong subsidiary Elb International, exploiting intermediary Asian jurisdictions to acquire AI chips subject to US restrictions."
+    },
+    "elb international": {
+      "fr": "Elb International, filiale hongkongaise de Suzhou Etron Technologies créée en 2019 pour l'approvisionnement électronique, apparaît dans une enquête sur les contournements de contrôles d'export américains. L'enquête documente le passage de GPU Nvidia A100 par le Vietnam et la Malaisie vers cette entité, illustrant les circuits d'acquisition de composants avancés contournant les restrictions technologiques imposées à la Chine.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 1071,
+        "output_tokens": 94
+      },
+      "en": "Elb International, a Hong Kong subsidiary of Chinese electronics manufacturer Suzhou Etron Technologies established in 2019, received shipments of NVIDIA A100 GPUs (8x and 16x units) routed through Vietnam in 2024, circumventing U.S. export controls on advanced semiconductors. The company was specifically set up for procurement of electronics and overseas market expansion within the Etron corporate group."
+    },
+    "satellite innovative space systems": {
+      "fr": "Satellite Innovative Space Systems (Sputnik) apparaît dans l'enquête sur le soutien russe à l'Iran comme prestataire de services d'imagerie satellite sans restriction. La société, lancée en 2023, est mentionnée via une publication Telegram mettant en avant ses capacités de fourniture d'images haute définition et ses contrats incluant le suivi par satellite, la télémétrie des communications et l'exploitation de stations radar.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 981,
+        "output_tokens": 85
+      },
+      "en": "Satellite Innovative Space Systems (Sputnik), a Russian satellite imagery company launched in 2023, appears in investigations of Russian-Iranian military cooperation as offering unrestricted high-resolution satellite imagery. The company's Telegram channel publicizes its capabilities for satellite surveillance and communications monitoring, including contracts with Russian state budget institutions, in the context of Russian weapons transfers and support systems provided to Iran."
     }
   }
 }

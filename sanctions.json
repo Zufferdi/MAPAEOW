@@ -5,12 +5,12 @@
   "license": "OpenSanctions, CC BY-NC 4.0",
   "threshold": 90.0,
   "targets_count": 65857,
-  "entities_count": 422,
+  "entities_count": 454,
   "confirmed": 107,
-  "candidate": 17,
+  "candidate": 26,
   "unknown_confirmed_ids": 0,
   "delisted": 0,
-  "to_review": 19,
+  "to_review": 28,
   "changes": [],
   "_doc": "status=confirmed : validé dans sanctions_curation.json (affiché). status=candidate : correspondance de nom NON vérifiée (jamais affichée)."
  },
@@ -900,6 +900,47 @@
     }
    ]
   },
+  "rostec": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-kNULoiM7XfTYeWLtTZ4UHg",
+     "name": "State Corporation Rostec",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Sanctions Map",
+      "French National Asset Freezing System",
+      "Japan METI End User List",
+      "Japan METI Russian List",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "US OFAC Consolidated (non-SDN) List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "126/2018 - updated - 2018-05-14 - 2021-05-14",
+      "133/2017 - excluded - 2017-05-15",
+      "133/2017 - expired - 2017-05-15 - 2018-05-15",
+      "176/2018 - expired - 2018-06-21 - 2021-06-21",
+      "2022-02-26"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-kNULoiM7XfTYeWLtTZ4UHg/"
+    }
+   ]
+  },
   "midas resources": {
    "status": "confirmed",
    "matches": [
@@ -1119,47 +1160,6 @@
     }
    ]
   },
-  "rostec": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-kNULoiM7XfTYeWLtTZ4UHg",
-     "name": "State Corporation Rostec",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Sanctions Map",
-      "French National Asset Freezing System",
-      "Japan METI End User List",
-      "Japan METI Russian List",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "US OFAC Consolidated (non-SDN) List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "126/2018 - updated - 2018-05-14 - 2021-05-14",
-      "133/2017 - excluded - 2017-05-15",
-      "133/2017 - expired - 2017-05-15 - 2018-05-15",
-      "176/2018 - expired - 2018-06-21 - 2021-06-21",
-      "2022-02-26"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-kNULoiM7XfTYeWLtTZ4UHg/"
-    }
-   ]
-  },
   "meroe gold": {
    "status": "confirmed",
    "matches": [
@@ -1218,6 +1218,80 @@
       "RUSSIA-EO14024 - Executive Order 14024 (Russia) - 2023-06-27"
      ],
      "url": "https://www.opensanctions.org/entities/Q120854390/"
+    }
+   ]
+  },
+  "sber": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-aaC24ZNjyjpsbJCy3UySv6",
+     "name": "JOINT STOCK COMPANY SBERBANK",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "ru",
+      "ua"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Sanctions Map",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "US OFAC Consolidated (non-SDN) List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "107/2021 - updated - 2021-03-19 - 2024-03-19",
+      "2022/1270 (OJ L193)",
+      "364/2022 - expired - 2022-05-24 - 2024-03-19",
+      "57/2018 - expired - 2018-03-06 - 2019-03-06",
+      "63/2017 - expired - 2017-03-15 - 2018-03-15"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-aaC24ZNjyjpsbJCy3UySv6/"
+    },
+    {
+     "os_id": "NK-gToaaA9V47RYhVzXFMUG74",
+     "name": "PUBLIC JOINT STOCK COMPANY SBERBANK OF RUSSIA",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "cn",
+      "in",
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "EU Council Official Journal Sanctioned Entities",
+      "EU ESMA Suspensions and Removals",
+      "EU Financial Sanctions Files (FSF)",
+      "EU Sanctions Map",
+      "French National Asset Freezing System",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "UK HMT/OFSI Investment Bans",
+      "US OFAC Consolidated (non-SDN) List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE)2022/1270 du 21/07/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Sberbank est un établissement financier majeur en Russie. La banque centrale russe est l'actionnaire majoritaire de Sberbank. Le PDG de la banque était le ministre russe de l'économie et du commerce sous la présidence de Poutine de 2000 à 2007, et le président du conseil de surveillance de la banque est le ministre russe des finances. Sberbank étant la plus grande banque de Russie (représentant environ un quart de l'ensemble des actifs bancaires russes et un tiers du capital bancaire) et étant détenue en grande partie par le gouvernement russe, elle génère en outre des revenus élevés pour le gouvernement russe. Sberbank est donc une entité ou un organisme apportant un soutien financier au gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine, et tirant avantage de ce gouvernement, ainsi qu'une personne morale, une entité ou un organisme ayant une activité dans des secteurs économiques qui constituent une source substantielle de revenus pour le gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine.",
+      "126/2018 - updated - 2018-05-14 - 2021-05-14",
+      "133/2017 - excluded - 2017-05-15",
+      "133/2017 - expired - 2017-05-15 - 2018-05-15",
+      "176/2018 - expired - 2018-06-21 - 2021-06-21"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/"
     }
    ]
   },
@@ -1726,6 +1800,108 @@
       "Ivan Maslov was the head of the Wagner Group in Mali, whose presence in the country has expanded since late 2021. Wagner’s presence in Mali has posed a threat to the peace, security and stability of the country. In particular, Wagner mercenaries have been involved in acts of violence and multiple human rights abuses in Mali, including extrajudicial killings, such as the “Moura massacre” at the end of March 2022. The Wagner Group withdrew from Mali in June 2025 to be replaced by Africa Corps, the latter reportedly reintegrating most of Wagner’s personnel. Africa Corps is referred to by Russia’s defence ministry as “the successor to the former Wagner mercenary group”. Between 2025 and 2026, Africa Corps continued to deploy armoured convoys and rotating troops in Mali. In 2026, Ivan Maslov is identified as being in charge of Africa Corps military operations in the north of Mali, where most former Wagner fighters are based. Recent reports confirm increasing incidents of Africa Corps-perpetrated rape, torture, beheadings, mutilation, and summary executions, especially across northern Mali. As the local head of the Africa Corps, Ivan Maslov is therefore responsible for actions that threaten the peace, security and stability of Mali. Ivan Maslov is also involved in planning and directing acts in Mali that constitute human rights abuses. - 2023-02-25"
      ],
      "url": "https://www.opensanctions.org/entities/Q120853457/"
+    }
+   ]
+  },
+  "ministry of defence": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-Ymjdg2mDzGMXkx6MVVsPys",
+     "name": "Ministry of Defense of Burma",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "mm"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Canadian Consolidated Autonomous Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)"
+     ],
+     "sanctions": [
+      "BURMA-EO14014 - Executive Order 14014 - 2023-06-21",
+      "Entity List (EL) - Bureau of Industry and Security - For All Items Subject to the EAR (See §744.11 of the EAR). - 2021-03-08",
+      "Myanmar (Burma) / Myanmar (Birmanie) - Part 1 - 2025-03-06"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-Ymjdg2mDzGMXkx6MVVsPys/"
+    },
+    {
+     "os_id": "NK-VkpdU6qsegzvbmymCe92aw",
+     "name": "Ministry of National Defence",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "kp"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Argentina RePET Sanctions",
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Hong Kong Targeted Financial Sanctions (Cap. 537)",
+      "Israel Prevention of Distribution and Financing of WMDs designations",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Moldovan Sanctions for Terrorism and Proliferation of WMD",
+      "Monaco National Fund Freezing List",
+      "Qatar Unified Record of Persons and Entities on Sanction List",
+      "South Africa Targeted Financial Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "Türkiye Asset Freezing Sanctions List (MASAK)",
+      "UK FCDO Sanctions List",
+      "UN Security Council Consolidated Sanctions",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine SFMS Blacklist"
+     ],
+     "sanctions": [
+      "(UE) 2018/12 du 08/01/2018 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - (UE) 2024/2070 du 29/07/2024 (UE Corée du Nord - Règlement (UE) 2017/1509) - (UE) 2017/1859 du 16/10/2017 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - décision du comité des sanctions des Nations unies du 07/03/2024 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - décision du comité des sanctions des Nations unies du 22/12/2017 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - Le Ministère de la défense nationale gère les besoins logistiques et administratifs généraux de l'Armée populaire coréenne.",
+      "1718 (DPRK)",
+      "2017-12-22",
+      "2018-01-09",
+      "2018-07-12"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-VkpdU6qsegzvbmymCe92aw/"
+    },
+    {
+     "os_id": "NK-jCBHogZtpVVPHwmQRVADPp",
+     "name": "Ministry of Defence of the Russian Federation",
+     "schema": "Organization",
+     "score": 91.4,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "EU Sanctions Map",
+      "French National Asset Freezing System",
+      "Japan METI End User List",
+      "Japan METI Russian List",
+      "Monaco National Fund Freezing List",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE) 2022/2476 du 16/12/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Les forces armées de la Fédération de Russie sont l’appareil militaire de la Fédération de Russie. Le 24 février 2022, elles ont lancé la guerre d’agression contre l’Ukraine. Les soldats des forces armées de la Fédération de Russie ont commis des crimes de guerre et des violations des droits de l’homme à l’encontre de citoyens ukrainiens, y compris l’utilisation aveugle d’armes explosives dans des zones habitées et des attaques contre des civils tentant de fuir. Des exécutions sommaires, des internements illégaux, des actes de torture, des mauvais traitements, des viols et d’autres violences sexuelles ont eu lieu dans des zones occupées par les forces armées de la Fédération de Russie. Par conséquent, les forces armées de la Fédération de Russie sont responsables du soutien matériel apporté aux actions qui ont compromis ou menacé l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine",
+      "2022-02-26",
+      "2022/2476 (OJ L322-I)",
+      "726/2022 - active - 2022-10-19 - 2032-10-19",
+      "Armed Forces of the Russian Federation are the military forces of the Russian Federation. On 24 February 2022, they launched the war of aggression against Ukraine. Soldiers of the Armed Forces of the Russian Federation committed war crimes and violations of human rights against citizens of Ukraine, including the indiscriminate use of explosive weapons in populated areas and attacks on civilians attempting to flee. Summary executions, unlawful confinement, torture, ill-treatment, rape and other sexual violence took place in areas occupied by the Armed Forces of the Russian Federation. Therefore, the Armed Forces of the Russian Federation are responsible for supporting materially actions which undermined or threatened the territorial integrity, sovereignty and independence of Ukraine. - 2022-12-16"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-jCBHogZtpVVPHwmQRVADPp/"
     }
    ]
   },
@@ -2298,6 +2474,69 @@
     }
    ]
   },
+  "khatam al-anbiya central headquarters": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-jj3vAETxpV67TYbc8GCkrw",
+     "name": "Khatam al-Anbiya Construction Headquarters (KAA)",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "ir"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Argentina RePET Sanctions",
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Israel Prevention of Distribution and Financing of WMDs designations",
+      "Japan METI End User List",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "Qatar Unified Record of Persons and Entities on Sanction List",
+      "South Africa Targeted Financial Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "Türkiye Asset Freezing Sanctions List (MASAK)",
+      "UK FCDO Sanctions List",
+      "UN Security Council Consolidated Sanctions",
+      "US FinCEN 311 and 9714 Special Measures",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions",
+      "Ukraine SFMS Blacklist"
+     ],
+     "sanctions": [
+      "(UE) 2024/1604 du 31/05/2024 (UE Iran - Soutien militaire dans le conflit Russie/Ukraine  - R(UE) 2023/1529) - Entités associées: Corps des gardiens de la révolution islamique (IRGC) - Personnes associées: Gholam Ali RASHID (commandant du KCHG) - Le Khatam al-Anbiya Central Headquarters (KCHG) est l’entité centrale de la chaîne de commandement des forces armées iraniennes, prenant les décisions militaires opérationnelles et assurant la coordination entre l’armée conventionnelle iranienne (Artesh) et le Corps des gardiens de la révolution islamique (IRGC), qui acquiert et déploie des véhicules aériens sans pilote (UAV). La mission du KCHG est de superviser les opérations offensives et défensives, notamment par l’intermédiaire de ses quartiers généraux régionaux et thématiques tels que ceux du golfe Persique ou du golfe d’Oman, qui dépendent du quartier général principal. Il est également chargé de la planification et de la coordination des opérations militaires conjointes, y compris les exercices. Le KCHG est dirigé par le commandant de l’IRGC, Gholam Ali Rashid, inscrit sur la liste de l’UE, qui a supervisé les déploiements d’UAV et la préparation au combat des UAV dans le cadre d’exercices. Placé au-dessus de l’IRGC et de l’Artesh dans la chaîne de commandement, et supervisant donc l’ensemble des forces armées et du renseignement iraniens ainsi que Khatam al-Anbiya Construction Headquarters, inscrite sur la liste de l’UE, Khatam al-Anbiya Central Headquarters est au cœur des forces militaires iraniennes et, par conséquent, est impliqué dans le transfert d’UAV vers la Russie à l’appui de la guerre d’agression que celle-ci mène contre l’Ukraine et vers des groupes et entités armés qui compromettent la paix et la sécurité au Moyen-Orient et dans la région de la mer Rouge. Par conséquent, le KCHG participe au programme iranien d’UAV.",
+      "(UE) 2024/2074 du 26/07/2024 (UE Iran prolifération - R (UE) 267/2012) - (UE) 2023/2196 du 16/10/2023 (UE Iran prolifération - R (UE) 267/2012) - décision du comité des sanctions des Nations unies du 09/06/2010 (ONU Iran prolifération - RCSNU 1737 (2006) et R (UE) 267/2012) - Khatam al-Anbiya Construction Headquarters est une société de construction contrôlée par le Corps des gardiens de la révolution islamique (IRGC)",
+      "\"(UE) 2025/1982 du 29/09/2025 (ONU Iran prolifération - RCSNU 1737 (2006) et R (UE) 267/2012) - RCSNU 1737 (2006) et suiv (ONU Iran prolifération - RCSNU 1737 (2006) et suivantes) - Entités qui sont la propriété, sont sous le contrôle ou agissent pour le compte du Corps des gardiens de la révolution islamique",
+      "Khatam al-Anbiya Construction Headquarters (KAA) est une société appartenant à l’IRGC, qui participe à d’importants projets de construction civils et militaires et à d’autres activités d’ingénierie. Elle travaille beaucoup sur des projets de l’Organisation de défense passive. En particulier, les filiales de KAA ont été fortement impliquées dans la construction du site d’enrichissement de l’uranium à Qom (Fordow).\"",
+      "1737 (Iran)"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-jj3vAETxpV67TYbc8GCkrw/"
+    },
+    {
+     "os_id": "eu-oj-0b836dc51e1a8a0a51a8924e741a3386fe42e02d",
+     "name": "Khatam al-Anbiya Central Headquarters",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [],
+     "birth_date": "",
+     "datasets": [
+      "EU Council Official Journal Sanctioned Entities"
+     ],
+     "sanctions": [
+      "The Khatam al-Anbiya Central Headquarters (KCHG) is the central entity in the command chain of Iran’s armed forces making operational military decisions, as well as coordinating between Iran’s conventional army (Artesh) and the Islamic Revolutionary Guard Corps (IRGC), which both procure and deploy unmanned aerial vehicles (UAVs). The KCHG’s mission is to oversee offensive and defensive operations, including through its regional and thematic headquarters such as the ones in the Persian Gulf or Gulf of Oman, which report to the main headquarters. It is also responsible for planning and coordinating joint military operations, including drills. The KCHG is headed by the EU-listed IRGC commander Gholam Ali Rashid, who has overseen UAV deployments and supervised UAV battlefield readiness in drills and exercises. Preceding IRGC and Artesh in the command chain, thereby overseeing all of Iran’s armed forces, intelligence and EU-listed Khatam al-Anbiya Construction Headquarters, Khatam al-Anbiya Central Headquarters is at the core of Iran’s military forces and therefore involved in transferring UAVs to Russia in support of its war of aggression against Ukraine and to armed groups and entities undermining peace and security in the Middle East and the Red Sea region. Furthermore, the KCHG is involved in Iran’s UAV programme. - 2024-05-31"
+     ],
+     "url": "https://www.opensanctions.org/entities/eu-oj-0b836dc51e1a8a0a51a8924e741a3386fe42e02d/"
+    }
+   ]
+  },
   "irina yakovenko": {
    "status": "candidate",
    "matches": [
@@ -2373,80 +2612,6 @@
       "Russia / Russie - 1, Part 1 - 2022-10-28"
      ],
      "url": "https://www.opensanctions.org/entities/Q4321847/"
-    }
-   ]
-  },
-  "sber": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-aaC24ZNjyjpsbJCy3UySv6",
-     "name": "JOINT STOCK COMPANY SBERBANK",
-     "schema": "Company",
-     "score": 100.0,
-     "countries": [
-      "ru",
-      "ua"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Sanctions Map",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Consolidated (non-SDN) List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "107/2021 - updated - 2021-03-19 - 2024-03-19",
-      "2022/1270 (OJ L193)",
-      "364/2022 - expired - 2022-05-24 - 2024-03-19",
-      "57/2018 - expired - 2018-03-06 - 2019-03-06",
-      "63/2017 - expired - 2017-03-15 - 2018-03-15"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-aaC24ZNjyjpsbJCy3UySv6/"
-    },
-    {
-     "os_id": "NK-gToaaA9V47RYhVzXFMUG74",
-     "name": "PUBLIC JOINT STOCK COMPANY SBERBANK OF RUSSIA",
-     "schema": "Company",
-     "score": 100.0,
-     "countries": [
-      "cn",
-      "in",
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "EU Council Official Journal Sanctioned Entities",
-      "EU ESMA Suspensions and Removals",
-      "EU Financial Sanctions Files (FSF)",
-      "EU Sanctions Map",
-      "French National Asset Freezing System",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "UK HMT/OFSI Investment Bans",
-      "US OFAC Consolidated (non-SDN) List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE)2022/1270 du 21/07/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Sberbank est un établissement financier majeur en Russie. La banque centrale russe est l'actionnaire majoritaire de Sberbank. Le PDG de la banque était le ministre russe de l'économie et du commerce sous la présidence de Poutine de 2000 à 2007, et le président du conseil de surveillance de la banque est le ministre russe des finances. Sberbank étant la plus grande banque de Russie (représentant environ un quart de l'ensemble des actifs bancaires russes et un tiers du capital bancaire) et étant détenue en grande partie par le gouvernement russe, elle génère en outre des revenus élevés pour le gouvernement russe. Sberbank est donc une entité ou un organisme apportant un soutien financier au gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine, et tirant avantage de ce gouvernement, ainsi qu'une personne morale, une entité ou un organisme ayant une activité dans des secteurs économiques qui constituent une source substantielle de revenus pour le gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine.",
-      "126/2018 - updated - 2018-05-14 - 2021-05-14",
-      "133/2017 - excluded - 2017-05-15",
-      "133/2017 - expired - 2017-05-15 - 2018-05-15",
-      "176/2018 - expired - 2018-06-21 - 2021-06-21"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/"
     }
    ]
   },
@@ -2662,6 +2827,250 @@
       "CAF - 2017/906 (OJ L139) - 2016-03-07"
      ],
      "url": "https://www.opensanctions.org/entities/NK-PvDQVbwc4rjUy9awbAdyAH/"
+    }
+   ]
+  },
+  "federal financial monitoring service": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-JQh4AbEuaTtrHaJtXKFpJK",
+     "name": "Rosfinmonitoring",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Monaco National Fund Freezing List",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE) 2023/2875 du 18/12/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2025/1894 du 12/09/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Rosfinmonitoring est un organisme exécutif fédéral russe créé par un décret du président de la Fédération de Russie en 2001, chargé de lutter contre le blanchiment de capitaux et le financement du terrorisme. Toutes les activités entreprises par Rosfinmonitoring relèvent de la supervision directe du président de la Fédération de Russie, Vladimir Poutine. Depuis le lancement de la guerre d'agression menée par la Russie contre l'Ukraine en février 2022, Rosfinmonitoring coopère avec le ministère russe de la défense sur un projet de soutien aux banques et au trésor afin d'honorer la “nouvelle “commande de défense de l'État” de la Russie, imposée après que la guerre a commencé, dans le but de militariser l'économie russe. Rosfinmonitoring a constamment inscrit des personnes et des entités considérées comme critiques pour le Kremlin dans son registre “terrorisme et extrémisme”, y compris des journalistes et des plateformes occidentales de médias sociaux. Par conséquent, Rosfinmonitoring apporte un soutien matériel au gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine, et tire avantage de ce gouvernement.",
+      "191/2023 - active - 2023-04-01 - 2033-04-01",
+      "2023/2875 (OJ L18122023)",
+      "Autonomous (Russia) - 2023-05-18",
+      "Linked to Russian leadership, governance, or military bodies responsible for the undermining of Ukraine's sovereignty and territorial integrity - Sanctioned - 2023-03-31"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-JQh4AbEuaTtrHaJtXKFpJK/"
+    }
+   ]
+  },
+  "sberbank of russia": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-aaC24ZNjyjpsbJCy3UySv6",
+     "name": "JOINT STOCK COMPANY SBERBANK",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "ru",
+      "ua"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Sanctions Map",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "US OFAC Consolidated (non-SDN) List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "107/2021 - updated - 2021-03-19 - 2024-03-19",
+      "2022/1270 (OJ L193)",
+      "364/2022 - expired - 2022-05-24 - 2024-03-19",
+      "57/2018 - expired - 2018-03-06 - 2019-03-06",
+      "63/2017 - expired - 2017-03-15 - 2018-03-15"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-aaC24ZNjyjpsbJCy3UySv6/"
+    },
+    {
+     "os_id": "NK-gToaaA9V47RYhVzXFMUG74",
+     "name": "PUBLIC JOINT STOCK COMPANY SBERBANK OF RUSSIA",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "cn",
+      "in",
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "EU Council Official Journal Sanctioned Entities",
+      "EU ESMA Suspensions and Removals",
+      "EU Financial Sanctions Files (FSF)",
+      "EU Sanctions Map",
+      "French National Asset Freezing System",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "UK HMT/OFSI Investment Bans",
+      "US OFAC Consolidated (non-SDN) List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE)2022/1270 du 21/07/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Sberbank est un établissement financier majeur en Russie. La banque centrale russe est l'actionnaire majoritaire de Sberbank. Le PDG de la banque était le ministre russe de l'économie et du commerce sous la présidence de Poutine de 2000 à 2007, et le président du conseil de surveillance de la banque est le ministre russe des finances. Sberbank étant la plus grande banque de Russie (représentant environ un quart de l'ensemble des actifs bancaires russes et un tiers du capital bancaire) et étant détenue en grande partie par le gouvernement russe, elle génère en outre des revenus élevés pour le gouvernement russe. Sberbank est donc une entité ou un organisme apportant un soutien financier au gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine, et tirant avantage de ce gouvernement, ainsi qu'une personne morale, une entité ou un organisme ayant une activité dans des secteurs économiques qui constituent une source substantielle de revenus pour le gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine.",
+      "126/2018 - updated - 2018-05-14 - 2021-05-14",
+      "133/2017 - excluded - 2017-05-15",
+      "133/2017 - expired - 2017-05-15 - 2018-05-15",
+      "176/2018 - expired - 2018-06-21 - 2021-06-21"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/"
+    }
+   ]
+  },
+  "federal security service": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-SV95ipkZgCiqjoerehGX8a",
+     "name": "Federal Security Service(FSB)",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Canadian Consolidated Autonomous Sanctions List",
+      "Japan METI End User List",
+      "Japan METI Russian List",
+      "New Zealand Russia Sanctions",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "191/2023 - active - 2023-04-01 - 2033-04-01",
+      "CYBER2 - Executive Order 14078 (Hostages) - Executive Order 13382 (Non-proliferation) - CAATSA - Section 224 - Executive Order 14024 (Russia) - Executive Order 13757 (Cyber) - 2016-12-29",
+      "Entity List (EL) - Bureau of Industry and Security - All items subject to the EAR, apart from items that are related to transactions that are authorized by the Department of the Treasury’s Office of Foreign Assets Control pursuant to General License No. 1B of March 2, 2021.  (See §§ 734.9(g),3 746.8(a)(3), and 744.21(b) of the EAR) - 2017-01-04",
+      "Involved in the undermining of Ukraine’s sovereignty and territorial integrity - Sanctioned - 2023-05-05",
+      "Russia / Russie - 1, Part 2 - 2023-02-23"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-SV95ipkZgCiqjoerehGX8a/"
+    }
+   ]
+  },
+  "ministry of culture of the russian federation": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-YEAT7g4EUKs2EpyezmzsEk",
+     "name": "Ministry of Culture of the Russian Federation",
+     "schema": "LegalEntity",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Canadian Consolidated Autonomous Sanctions List"
+     ],
+     "sanctions": [
+      "Russia / Russie - 1, Part 2 - 2023-07-19"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-YEAT7g4EUKs2EpyezmzsEk/"
+    }
+   ]
+  },
+  "state research institute of aviation systems": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-WMieijfzcJkgiNBtCJ8sqm",
+     "name": "State Research Institute of Aviation Systems State Research Center of the Russian Federation",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "EU Sanctions Map",
+      "French National Asset Freezing System",
+      "Japan METI Russian List",
+      "Monaco National Fund Freezing List",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE) 2026/2281 du 12/10/2026 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Federalnoe avtonomnoe uchrezhdenie Gosudarstvennyj nauchno-issledovatelskij institut aviatsionnyh sistem a été recensée par le gouvernement de la Fédération de Russie comme faisant partie du complexe militaro-industriel russe. De plus, en tant qu'employeur recensé comme étant actif dans le complexe militaro-industriel russe, Federalnoe avtonomnoe uchrezhdenie Gosudarstvennyj nauchno-issledovatelskij institut aviatsionnyh sistem est en droit de percevoir des subventions fédérales pour les frais de logement de ses employés. Par conséquent, Federalnoe avtonomnoe uchrezhdenie Gosudarstvennyj nauchno-issledovatelskij institut aviatsionnyh sistem fait partie du complexe militaire et industriel de la Russie.",
+      "2022-12-17",
+      "442/2025 - рішення та регламенти Ради Європейського Союзу щодо забезпечення національних інтересів та національної безпеки України - active - 2025-06-29 - 2035-06-29",
+      "726/2022 - active - 2022-10-19 - 2032-10-19",
+      "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See §§ 734.9(g),3 746.8(a)(3), and 744.21(b) of the EAR.) - 2022-09-30"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-WMieijfzcJkgiNBtCJ8sqm/"
+    }
+   ]
+  },
+  "llc military industrial company": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-er3avzC3uaER3Avtpwvjxv",
+     "name": "LLC Military Industrial Company",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "EU Sanctions Map",
+      "French National Asset Freezing System",
+      "Japan METI Russian List",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/581 du 08/04/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - La Military Industrial Company est un important fournisseur d’armes et d’équipements militaires pour les forces armées russes. Elle fait partie de Russian Machines et est détenue par Oleg Deripaska. L’Arzamas Machine-Building Plant, qui fait partie de la Military Industrial Company, fabrique les véhicules blindés amphibies de transport de troupes BTR-80, qui ont été utilisés par la Russie lors de l’agression militaire non provoquée contre l’Ukraine en 2022. Par conséquent, la Military Industrial Company est responsable du soutien, matériel ou financier, apporté aux actions qui ont compromis ou menacé l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
+      "2023-06-24",
+      "2023/571 (OJ L75 I) - 2022/581 (OJ L110)",
+      "726/2022 - active - 2022-10-19 - 2027-10-19",
+      "Autonomous (Russia) - 2026-09-23"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-er3avzC3uaER3Avtpwvjxv/"
     }
    ]
   },
@@ -4445,6 +4854,42 @@
       "\"Alexandre Malkevitch est un propagandiste russe, directeur général de la chaîne de télévision \"\"Sankt-Peterburg\"\", et premier vice-président de la commission du développement de la société de l’information, des médias et des communications de masse à la Chambre civique de la Fédération de Russie. Le 25 février 2022, Malkevitch a déclaré que l’agression militaire en cours contre l’Ukraine était une \"\"opération spéciale\"\" visant à dénazifier l’Ukraine et qu’il n’y avait pas d’objectif de prendre le contrôle du pays. Le 16 mars 2022, Malkevich a participé à la réunion de la Chambre civique de la Fédération de Russie sur le thème \"\"Escalade de la guerre de l’information: défendre les intérêts de la Russie\"\" où il a été discuté de l’importance qu’il y a à transmettre des informations fidèles afin que les gens puissent comprendre pourquoi la décision a été prise de mener une \"\"opération spéciale\"\" en Ukraine et quel est son objectif. Il soutient donc activement des actions ou des politiques qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine, ainsi que la stabilité et la sécurité en Ukraine.\""
      ],
      "url": "https://www.opensanctions.org/entities/Q4279423/"
+    }
+   ]
+  },
+  "sistema": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-iug77aFLjrD5aszCuhtyhb",
+     "name": "AFK Sistema",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU ESMA Suspensions and Removals",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Monaco National Fund Freezing List",
+      "Switzerland SECO Sanctions/Embargoes",
+      "UK FCDO Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)"
+     ],
+     "sanctions": [
+      "(UE) 2026/1843 du 23/07/2026 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Type d'entité: société publique par actions. Lieu d'enregistrement: Moscou. Date d'enregistrement: 16.7.1993. Principal établissement: Fédération de Russie. - Sistema est un vaste conglomérat d'entreprises qui contrôle des sociétés dans divers secteurs de l'économie russe, notamment BESK (énergie), Agroholding Steppe (agriculture), Binnofarm (secteur pharmaceutique), Cosmos Hotel Group (tourisme), Element (électronique), Intourist (tourisme), Medsi (soins de santé), Ozon (commerce électronique), Region AO (industrie militaire) et Segezha (industrie forestière, du bois et des pâtes et papiers). Sistema exerce également des activités dans les secteurs de l'information, des communications et des technologies numériques, notamment par l'intermédiaire de sa participation dans la société publique par actions Mobile TeleSystems (MTS). Sistema est contrôlée conjointement par Vladimir Petrovich Yevtushenkov, un homme d'affaires inscrit sur la liste de l'Union, et son fils Felix Vladimirovich Yevtushenkov. Par l'intermédiaire de BESK et de ses filiales Bashkirenergo, BSK et BESK Engineering, Sistema est active dans le secteur de l'énergie. Par conséquent, Sistema est une personne morale qui intervient dans un secteur économique constituant une source substantielle de revenus pour le gouvernement de la Fédération de Russie. Elle est également associée à Vladimir Petrovich Yevtushenkov.",
+      "2026/1845 (OJ L202601845)",
+      "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41 - Sistema is a vast business conglomerate which controls companies in various sectors of the Russian economy including BESK (energy), Agroholding Steppe (agriculture), Binnofarm (pharmaceutics), Cosmos Hotel Group (tourism), Element (electronics), Intourist (tourism), Medsi (healthcare), Ozon (e-commerce), Region AO (military industry) and Segezha (forest, woodworking, pulp and paper industry). Sistema is also involved in the information, communications and digital technologies sectors, including through its share in the Mobile TeleSystems (MTS) Public Joint Stock Company. Sistema is jointly controlled by Vladimir Petrovich Yevtushenkov, a businessman listed by the Union and his son Felix Vladimirovich Yevtushenkov. Through BESK and its subsidiaries Bashkirenergo, BSK and Besk Engineering, Sistema is involved in the energy sector. Therefore, Sistema is a legal person involved in an economic sector providing a substantial source of revenue to the Government of the Russian Federation. It is also associated with Vladimir Petrovich Yevtushenkov. - 2026-11-04",
+      "RUSSIA-EO14024 - Executive Order 13662 (Ukraine) - Executive Order 14024 (Russia) - 2023-11-02",
+      "Russia / Russie - 1, Part 2 - 2026-02-19"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-iug77aFLjrD5aszCuhtyhb/"
     }
    ]
   }

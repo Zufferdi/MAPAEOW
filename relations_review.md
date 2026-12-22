@@ -1,6 +1,6 @@
 # Relations à valider
 
-_324 relation(s) proposée(s), 0 publiée(s)._
+_340 relation(s) proposée(s), 0 publiée(s)._
 
 **Le plus simple : la [page de validation](https://zufferdi.github.io/MAPAEOW/valider.html)** (boutons Valider / Écarter, type modifiable, enregistrement direct dans le dépôt avec la clé GitHub de la page Actualiser). Sinon, dans `relations.json`, mettre `"status": "validated"` ou `"rejected"`. Seules les relations validées apparaissent dans l'index.
 
@@ -40,6 +40,11 @@ _324 relation(s) proposée(s), 0 publiée(s)._
   > To do so, Politology uses the website UWIDATA, backed by United World International, an organisation now under international sanctions and belonging to the Prigozhin galaxy and incorporated in Turkey .
 - `pol-054` **Africa Politology** cible **Donald Trump** (2026)
   > In this new episode, documents show that Russia’s first enemy remains the US with ferocious campaigns aimed at discrediting Donald Trump and his administration in the wake of Operation Epic Fury in Iran despite a more favourable American administration making countless free concessions to the Kremlin.
+
+## [CRINK Alliance in the European Shadow War](https://alleyesonwagner.org/2026/11/10/crink-alliance-in-the-european-shadow-war/) (2026-11-10)
+
+- `lec-001` **Ibrahim Zolfaghari** travaille pour **Quartier général central Khatam al-Anbiya** (2026)
+  > At the end, the man unmasked himself, revealing the face of Ibrahim Zolfaghari. He is an officer in the Iranian army and spokesperson for the Khatam al-Anbiya Central Headquarters, the joint operational command of the armed forces of the Islamic Republic of Iran.
 
 ## [Breached](https://alleyesonwagner.org/2026/10/27/breached/) (2026-10-27)
 
@@ -207,6 +212,15 @@ _324 relation(s) proposée(s), 0 publiée(s)._
 - `auto-005` **Abdollah Mehrabi** actionnaire de **Oje Parvaz Mado Nafar Company**
   > Mehrabi is also a minority shareholder in Oje Parvaz Mado Nafar Company, a private Iranian company that supplies engines for the Shahed series of one-way attack drones. _(rapport PDF)_
 
+## [Satellites, missiles, drones : les dessous du soutien russe à l’Iran](https://alleyesonwagner.org/fr/2026/03/30/satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran/) (2026-03-30)
+
+- `lec-009` **Sistema** actionnaire de **Sitronics**
+  > La société est détenue, au travers d’un montage financier plutôt simple, par le groupe sitronics spécialisé dans les micro-composants et par la maison mère des deux sociétés Sistema, qui a eu jusqu’en 2021, une filière aérospatiale.
+- `lec-010` **Sitronics** actionnaire de **Satellite Innovative Space Systems (Sputnik)**
+  > Une parution sur le canal Telegram de la société Satellite Innovative Space Systems LLC, aussi nommée Sputnik, met en avant ses capacités dans la fourniture sans restriction des images satellite en haute définition. […] La société est détenue, au travers d’un montage financier plutôt simple, par le groupe sitronics spécialisé dans les micro-composants et par la maison mère des deux sociétés Sistema.
+- `lec-011` **Sistema** actionnaire de **Satellite Innovative Space Systems (Sputnik)**
+  > Une parution sur le canal Telegram de la société Satellite Innovative Space Systems LLC, aussi nommée Sputnik, met en avant ses capacités dans la fourniture sans restriction des images satellite en haute définition. […] La société est détenue, au travers d’un montage financier plutôt simple, par le groupe sitronics spécialisé dans les micro-composants et par la maison mère des deux sociétés Sistema.
+
 ## [Beyond the Sahelian Illusion](https://alleyesonwagner.org/2026/03/27/beyond-the-sahelian-illusion/) (2026-03-27)
 
 - `pol-058` **Adama Ben Diarra** dirige **Yerewolo Debout sur les remparts**
@@ -290,6 +304,11 @@ _324 relation(s) proposée(s), 0 publiée(s)._
 - `mdg-024` **Les Amis de la Russie à Madagascar (ARM)** recrute pour **Alabuga Start** (2025)
   > The program offers training, accommodation, a salary, and support, with the stated objective of promoting women’s empowerment and supporting Russian industry” , adding “ However, recent investigations have raised concerns about the true nature of this program, linking it to the recruitment of labor for the Alabuga drone manufacturing plant.” Despite this warning, ARM say they “ facilitated the participation of…
 
+## [In Niamey, the nighttime attack that reveals Russian involvement](https://alleyesonwagner.org/2026/01/30/in-niamey-the-nighttime-attack-that-reveals-russian-involvement/) (2026-01-30)
+
+- `lec-016` **African Initiative** relaie **Africa Corps** (janv. 2026)
+  > Indeed, Nigerien officials acknowledged Russian assistance during this attack, which likely involved the use of drones by the assailants in a coordinated attack targeting several points south of the airport. This active participation of the Africa Corps detachment was also reported by African Initiative, even before the official Nigerien statement.
+
 ## [Une influence pas si orthodoxe: la religion comme arme du Kremlin](https://alleyesonwagner.org/fr/2026/01/07/une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin/) (2026-01-07)
 
 - `auto-008` **Evgueni Prigojine** dirige **Groupe Wagner**
@@ -304,6 +323,11 @@ _324 relation(s) proposée(s), 0 publiée(s)._
   > Pour Wagner, Evgueni Prigojine avait construit une chapelle dans la région de Krasnodar en Russie, à proximité du terrain d’entraînement militaire de Mol’kino, site choisi car il se trouve juste à côté du camp d'entraînement militaire où le groupe Wagner a été fondé et s'entraînait. _(rapport PDF)_
 - `auto-013` **Ministère de la Défense (Russie)** recrute pour **Groupe Wagner**
   > Après avoir terminé la formation tactique proposée, les combattants signent des contrats avec le ministère russe de la défense ou le groupe Wagner. _(rapport PDF)_
+
+## [Russia-Africa : A Forum with Mixed Results, Overshadowed by the War in Ukraine](https://alleyesonwagner.org/2025/12/30/russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine/) (2025-12-30)
+
+- `lec-015` **Evgueni Prigojine** soutient **Forces de soutien rapide (FSR)**
+  > The latter have called for the classification of the RSF as a terrorist group, overlooking the role played by Russia in training and arming the group a few years earlier under the direction of Evgeny Prigozhin.
 
 ## [From Dostoevsky to Drone Strikes: The Double Life of Russian Houses](https://alleyesonwagner.org/2025/12/12/from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses/) (2025-12-12)
 
@@ -454,6 +478,20 @@ _324 relation(s) proposée(s), 0 publiée(s)._
   > Il aura permis de voir aussi qu’il se déroule sous l’œil bienveillant du partenaire russe qui aura dépêché pour l’occasion son vice-ministre de la Défense Yunus-Bek Yevkurov.
 - `auto-044` **Khalifa Haftar** dirige **Armée nationale libyenne (ANL)**
   > Capture d’écran de groupe lors de la visite officielle des délégations russe et biélorusse en Libye avec le maréchal Haftar – Source image: communication Armée Nationale Libyenne; Analyse : INPACT Une précédente rencontre avait lieu en mars 2025 en Biélorussie entre Haftar et Tertel.
+
+## [China gets Nvidia GPU for the AI race through Vietnam and Malaysia](https://alleyesonwagner.org/2025/05/27/china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia/) (2025-05-27)
+
+- `lec-012` **Suzhou Etron Technologies** actionnaire de **Elb International**
+  > According to a press article, Elb International Ltd is actually a subsidiary of Suzhou Etron Technologies Co Ltd, listed on the Shanghai Stock Exchange (code: 603380 SH) and was set up to do procurement of electronics and expand overseas markets.
+
+## [Dig Dig Baby : Russian gold tales in Central Africa](https://alleyesonwagner.org/2025/04/25/dig-dig-baby-russian-gold-tales-in-central-africa/) (2025-04-25)
+
+- `lec-006` **Groupe Wagner** contrôle **Lobaye Invest**
+  > Since arriving in CAR, the Wagner group has acted like a predatory state within a state – seizing power and plundering resources. INPACT/AEOW has repeatedly exposed their network of front companies running gold and diamond operations, with companies like Lobaye Invest, Midas Resources (N’dassima mine) or Diamville.
+- `lec-007` **Groupe Wagner** contrôle **Midas Resources**
+  > Since arriving in CAR, the Wagner group has acted like a predatory state within a state – seizing power and plundering resources. INPACT/AEOW has repeatedly exposed their network of front companies running gold and diamond operations, with companies like Lobaye Invest, Midas Resources (N’dassima mine) or Diamville.
+- `lec-008` **Groupe Wagner** contrôle **Diamville**
+  > Since arriving in CAR, the Wagner group has acted like a predatory state within a state – seizing power and plundering resources. INPACT/AEOW has repeatedly exposed their network of front companies running gold and diamond operations, with companies like Lobaye Invest, Midas Resources (N’dassima mine) or Diamville.
 
 ## [Global Kombat](https://alleyesonwagner.org/2025/03/25/global-kombat/) (2025-03-25)
 
@@ -632,6 +670,13 @@ _324 relation(s) proposée(s), 0 publiée(s)._
 - `auto-096` **Kremlin** a créé **African Initiative**
   > The Kremlin has understood the power of story-telling and marketing and does not hesitate to create new brands like African Corps or African Initiative for a powerful speech.
 
+## [Gold Thirst](https://alleyesonwagner.org/2024/02/12/gold-thirst/) (2024-02-12)
+
+- `lec-004` **El Hadj Ag Gamou** a créé **GATIA**
+  > After the capture of Kidal in November, management of the mine fell to GATIA, Imghad Tuareg Self-Defense Group and Allies, the loyalist Tuareg armed group. General Elhadj Gamou, founding figure of GATIA and governor of Kidal, did not oppose this change of supervision.
+- `lec-005` **Groupe Wagner** soutient **Forces armées maliennes (FAMa)** (févr. 2024)
+  > The Northern Mali offensive supported by the Wagner group has shifted the situation. Since Saturday 10th of February, Wagner group and the Malian Armed Forces (FAMa) have taken control of Intahaka mine, the biggest gold panning location outside of the government’s control in Northern Mali.
+
 ## [Denis Pavlov, the man in Bangui](https://alleyesonwagner.org/2023/12/07/denis-pavlov-the-man-in-bangui/) (2023-12-07)
 
 - `auto-097` **Vitali Perfilev** travaille pour **Groupe Wagner**
@@ -697,6 +742,13 @@ _324 relation(s) proposée(s), 0 publiée(s)._
   > On retrouve ainsi ces derniers jours Yulia Afanasyeva Berg , cadre du bureau Afrique de Prigojine et de l’organisation AFRIC qui a donné sa première tribune à Nathalie Yamb, sur Afrique Media TV mais aussi au sein d’une nouvelle structure Globus.
 - `auto-123` **Evgueni Prigojine** relaie **Afrique Media**
   > Les recrutements sous le radar s’organisent discrètement en Russie tandis que la comm africaine est sous stéréoide: Prigojine s’exprime sur Afrique Média, Dmitri Sytyi donne des interviews sur les actions humanitaires du groupe et la loyauté de Prigojine envers ses partenaires.
+
+## [Pioneer, Asipovichy Base Commander for Wagner in Belarus](https://alleyesonwagner.org/2023/07/19/pioneer-asipovichy-base-commander-for-wagner-in-belarus/) (2023-07-19)
+
+- `lec-002` **Sergueï Tchoubko (« Pioneer »)** membre de **Groupe Wagner** (depuis janv. 2017)
+  > Behind the nickname Pioneer hides Sergey Vladimirovich Chubko, registration number M-2870, a 47-year-old veteran of the Wagner group. […] In the meantime Pioneer joins Wagner on January 26, 2017 and is sent to Syria.
+- `lec-003` **Sergueï Tchoubko (« Pioneer »)** dirige **Société des Cosaques de Novorossiisk** (2014–2021)
+  > From 2014, we find him at the head of the Cossack Society of the city of Novorossiysk specializing in security with Gennady Vidergold, Oleg Kolesnikov and Leonid Nazarov. He will leave the company in 2021.
 
 ## [Wood for Mercenaries: on the road to international markets](https://alleyesonwagner.org/2023/05/16/wood-for-mercenaries-on-the-road-to-international-markets/) (2023-05-16)
 
@@ -817,6 +869,13 @@ _324 relation(s) proposée(s), 0 publiée(s)._
   > Camara, Hari Moussa Maïga, “Retrait des forces françaises du Mali: Le collectif » Yèrèwolo Débout sur les remparts » appelle à un rassemblement demain à la Place de L’Indépendance”, in Abamako.com, January 19 2021, [URL, archive]. 8 [Wikipedia], “Mouvement du 5 Juin - Rassemblement des forces patriotiques”, in Wikipedia.org, [URL, archive]. 9 M.A.D., “Conférence de presse: Yerewolo debout sur les remparts avec… _(rapport PDF)_
 - `mli-014` **Hamadoun Kouffa** membre de **JNIM**
   > In a video released on June 24th, the JNIM emir of the Macina region, Hamadoun Kouffa, accused Wagner mercenaries and the FAMa to be responsible for the Moura massacre. _(rapport PDF)_
+
+## [Goni-Habé: civilian massacre and influence operation](https://alleyesonwagner.org/2022/10/15/goni-habe-civilian-massacre-and-influence-operation/) (2022-10-15)
+
+- `lec-013` **DIRPA** membre de **Forces armées maliennes (FAMa)**
+  > In the press release n°57 published on September 22nd by DIRPA, the Malian Armed Forces Communication Department, the FAMA launched an anti-terror offensive operation in the village of Gouni Habé on September 15th and 16th.
+- `lec-014` **Groupe Wagner** associé à **Forces armées maliennes (FAMa)** (sept. 2022)
+  > A new large civilian massacre on the occasion of a joint FAMA/Wagner counter-terrorist operation in Mali in September 2022.
 
 ## [Following the Syrian Money and circling back to torture](https://alleyesonwagner.org/2022/09/26/following-the-syrian-money-and-circling-back-to-torture/) (2022-09-26)
 

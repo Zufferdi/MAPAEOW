@@ -3,7 +3,7 @@
     "generated": "2026-12-22",
     "source": "https://alleyesonwagner.org/wp-json/wp/v2",
     "articles_count": 129,
-    "places_count": 228,
+    "places_count": 230,
     "languages": {
       "fr": 63,
       "en": 63,
@@ -15,12 +15,12 @@
       "type_filter": true
     },
     "filter_stats": {
-      "dropped_by_frequency": 1206,
-      "dropped_by_type": 43
+      "dropped_by_frequency": 1318,
+      "dropped_by_type": 44
     },
     "reports": {
-      "articles_with_drive_pdfs": 21,
-      "pdfs_indexed": 22
+      "articles_with_drive_pdfs": 25,
+      "pdfs_indexed": 25
     }
   },
   "articles": [
@@ -800,7 +800,7 @@
       "category": "AEOW",
       "lang": "en",
       "excerpt": "Identifying Russian activities on al Khadim airbase All Eyes on Wagner were able to identify and follow the path of an employee of a Russian entity specialised in the extraction of natural resources from the Libyan airbase of al Khadim to the Wagner-controlled Ndassima mine in th",
-      "group": "al-khadim-airbase-an-essential-russian-outpost-in-libya-2",
+      "group": "al-khadim-airbase-an-essential-russian-outpost-in-libya",
       "image": "https://alleyesonwagner.org/wp-content/uploads/2024/03/231020_alkadim.png",
       "archive": "https://web.archive.org/web/20261222113149/https://alleyesonwagner.org/2025/07/19/al-khadim-airbase-an-essential-russian-outpost-in-libya-2/"
     },
@@ -1052,7 +1052,7 @@
       "category": "AEOW",
       "lang": "en",
       "excerpt": "Wagner is dead, long live Wagner. Yes, but what is left of the Wagner Group and the Concord holding company, Yevgeny Prigozhin’s business empire? Although the question is not obvious – there are, after all, hundreds of companies belonging to the Concord Group that were used for t",
-      "group": "wagner-like-nobodys-business",
+      "group": "wagner-peau-de-chagrin",
       "image": "https://alleyesonwagner.org/wp-content/uploads/2024/04/design-sans-titre1.jpg",
       "archive": "https://web.archive.org/web/20261026221203/https://alleyesonwagner.org/2024/09/02/wagner-like-nobodys-business/"
     },
@@ -1400,7 +1400,7 @@
       "category": "AEOW",
       "lang": "fr",
       "excerpt": "Ce rapport explore la société Diamville, un bureau centrafricain d’export de diamant affilié avec la galaxie Prigojine/Wagner: ses liens avec la Russie, l’origine probable des diamants que la société vend et ses clients potentiels. Ce rapport se base sur une enquête conjointe men",
-      "group": "rca-les-diamants-de-sang-de-prigojine",
+      "group": "car-prigozhins-blood-diamonds",
       "image": "https://alleyesonwagner.org/wp-content/uploads/2022/12/please-credit_photo-illustration-sebastien-calvet-mediapart.jpg",
       "archive": "https://web.archive.org/web/20261222115024/https://alleyesonwagner.org/fr/2022/12/06/rca-les-diamants-de-sang-de-prigojine/"
     },
@@ -1782,6 +1782,7 @@
         "un-an-de-wagner-au-mali",
         "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
         "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
+        "wagner-like-nobodys-business",
         "wagner-peau-de-chagrin",
         "wood-for-mercenaries-on-the-road-to-international-markets"
       ],
@@ -6423,6 +6424,23 @@
       "country_en": "Qatar"
     },
     {
+      "id": "russian",
+      "name": "Russian",
+      "country": "Venezuela",
+      "lat": 10.4960299,
+      "lng": -63.1718964,
+      "articles": [
+        "le-forum-international-sur-la-securite-de-la-russie-le-temps-de-la-confrontation",
+        "un-an-de-wagner-au-mali"
+      ],
+      "core": [
+        "le-forum-international-sur-la-securite-de-la-russie-le-temps-de-la-confrontation",
+        "un-an-de-wagner-au-mali"
+      ],
+      "name_en": "Russian",
+      "country_en": "Venezuela"
+    },
+    {
       "id": "sanaa",
       "name": "Sanaa",
       "country": "Yémen",
@@ -6617,6 +6635,23 @@
       ],
       "name_en": "Zemio",
       "country_en": "Central African Republic"
+    },
+    {
+      "id": "x98889",
+      "name": "Серия",
+      "country": "Bélarus",
+      "lat": 51.525108,
+      "lng": 28.72702,
+      "articles": [
+        "wagner-like-nobodys-business",
+        "wagner-peau-de-chagrin"
+      ],
+      "core": [
+        "wagner-like-nobodys-business",
+        "wagner-peau-de-chagrin"
+      ],
+      "name_en": "Серия",
+      "country_en": "Belarus"
     }
   ]
 }

@@ -180,6 +180,7 @@
   "Rome": "Rome",
   "Rostov": "Rostov",
   "Royaume-Uni": "United Kingdom",
+  "Russian": "Russian",
   "Russie": "Russia",
   "République centrafricaine": "Central African Republic",
   "République démocratique du Congo": "Democratic Republic of the Congo",
@@ -238,7 +239,8 @@
   "Émirats arabes unis": "United Arab Emirates",
   "États-Unis": "United States",
   "États-Unis d'Amérique": "United States of America",
-  "Éthiopie": "Ethiopia"
+  "Éthiopie": "Ethiopia",
+  "Серия": "Серия"
  },
  "notes": {
   "a7 llc": {
@@ -661,6 +663,10 @@
    "en": "Flagship company of Prigozhin's Concord holding; Pavel Prigozhin transfers a stake there via a trust in November 2023.",
    "fr": "Société phare de la holding Concord de Prigojine ; Pavel Prigojine y transfère une participation via un trust en novembre 2023."
   },
+  "cossack society of novorossiysk": {
+   "en": "Cossack society of Novorossiysk specializing in security, led from 2014 to 2021 by Sergey Chubko ('Pioneer'), future Wagner executive.",
+   "fr": "Société cosaque de Novorossiisk spécialisée dans la sécurité, dirigée de 2014 à 2021 par Sergueï Tchoubko (« Pioneer »), futur cadre de Wagner."
+  },
   "cour pénale internationale": {
    "en": "International court of justice in The Hague, recurring target of Politology campaigns, notably around the Figueira case in Central African Republic.",
    "fr": "Juridiction internationale de La Haye, cible récurrente des campagnes de Politology, notamment autour de l'affaire Figueira en Centrafrique."
@@ -789,6 +795,10 @@
    "en": "Sahel branch of the Islamic State group (former Islamic State in the Greater Sahara), active in Niger, Mali and Burkina Faso since 2015, rival of JNIM.",
    "fr": "Branche sahélienne du groupe État islamique (ancien État islamique au Grand Sahara), active au Niger, au Mali et au Burkina Faso depuis 2015, rivale du JNIM."
   },
+  "elb international": {
+   "en": "Hong Kong subsidiary (created in 2019) of Suzhou Etron Technologies in charge of purchasing; received in 2024 Nvidia A100 GPUs shipped from Vietnam despite U.S. export controls.",
+   "fr": "Filiale hongkongaise (créée en 2019) de Suzhou Etron Technologies chargée des achats ; a reçu en 2024 des GPU Nvidia A100 expédiés depuis le Vietnam malgré les contrôles américains à l'export."
+  },
   "elena boychuk": {
    "en": "Professor at Yaroslavl State University, main resource person for Russian university cooperation in Côte d'Ivoire.",
    "fr": "Professeure de l'Université d'État de Iaroslavl, principale personne-ressource de la coopération universitaire russe en Côte d'Ivoire."
@@ -796,6 +806,10 @@
   "elena branson": {
    "en": "Russian-American, founder of the compatriots network whose American branch closed in 2021; accused by the FBI in 2022 of working for the GRU.",
    "fr": "Russo-Américaine, fondatrice du réseau de compatriotes dont la branche américaine a fermé en 2021 ; accusée par le FBI en 2022 de travailler pour le GRU."
+  },
+  "elhadj gamou": {
+   "en": "Malian general, founding figure of GATIA (Tuareg loyalist armed group) and governor of Kidal; GATIA managed the Intahaka gold mine before its seizure by Wagner and the FAMa in February 2024.",
+   "fr": "Général malien, figure fondatrice du GATIA (groupe armé touareg loyaliste) et gouverneur de Kidal ; le GATIA a géré la mine d'or d'Intahaka avant sa prise par Wagner et les FAMa en février 2024."
   },
   "emile parfait simb": {
    "en": "Cameroonian businessman (media, cryptocurrency) whose structures relay Russian communications.",
@@ -1100,6 +1114,10 @@
   "kgb": {
    "en": "Committee for the Security of the State of the Soviet Union (1954-1991), predecessor of the FSB and SVR.",
    "fr": "Comité pour la sécurité de l'État de l'Union soviétique (1954-1991), ancêtre du FSB et du SVR."
+  },
+  "khatam al-anbiya central headquarters": {
+   "en": "Joint operational command of Iranian armed forces; its spokesman Ibrahim Zolfaghari appeared in a 2026 video threatening Europe with retaliation, at the time of cyberattacks attributed to Iran in France.",
+   "fr": "Commandement opérationnel conjoint des forces armées iraniennes ; son porte-parole Ibrahim Zolfaghari est apparu en 2026 dans une vidéo menaçant l'Europe de représailles, au moment des cyberattaques attribuées à l'Iran en France."
   },
   "konstantin malofeev": {
    "en": "Russian oligarch close to the Kremlin, avowed supporter of conservative Orthodoxy; presented with Prigozhin as one of two influence entrepreneurs who exported the Russian Orthodox Church to Africa.",
@@ -1629,6 +1647,10 @@
    "en": "Official Syrian news agency (Syrian Arab News Agency), state-owned, primary communication channel of the Assad regime.",
    "fr": "Agence de presse officielle syrienne (Syrian Arab News Agency), propriété de l'État, principal canal de communication du régime Assad."
   },
+  "satellite innovative space systems": {
+   "en": "Russian satellite imagery company (Sputnik brand), launched in 2023, owned by Sitronics and Sistema; offers without restriction high-resolution images, including those from the Zorkiy-2M satellite over Fujairah in March 2026.",
+   "fr": "Société russe d'imagerie satellite (marque Sputnik), lancée en 2023, détenue par Sitronics et Sistema ; propose sans restriction des images haute résolution, dont celles du satellite Zorkiy-2M sur Fujairah en mars 2026."
+  },
   "sber": {
    "en": "Russian public bank sanctioned; signed in spring 2026 a partnership with Madagascar, negotiated notably by Roman Medvedev.",
    "fr": "Banque publique russe sanctionnée ; a signé au printemps 2026 un partenariat avec Madagascar, négocié notamment par Roman Medvedev."
@@ -1644,6 +1666,10 @@
   "sergei sergeyevich klyukin": {
    "en": "One of three leaders of the Africa Politology network, former Wagner operative in Sudan.",
    "fr": "L'un des trois dirigeants du réseau Africa Politology, ancien de Wagner au Soudan."
+  },
+  "sergey chubko": {
+   "en": "Wagner Group veteran (callsign 'Pioneer'), joined in 2017; head of operations in Central African Republic from July 2021, then commander of the Asipovichy base in Belarus after the June 2023 mutiny.",
+   "fr": "Vétéran du groupe Wagner (indicatif « Pioneer »), entré en 2017 ; chef des opérations en Centrafrique à partir de juillet 2021, puis commandant de la base d'Asipovichy en Biélorussie après la mutinerie de juin 2023."
   },
   "sergey habibi travel": {
    "en": "Agency (Telegram channel) organizing trips for Africans to Belarus and Russia, with military contract offers.",
@@ -1673,9 +1699,17 @@
    "en": "Iranian cyber group to which France attributes attacks against refrigeration systems in 700 supermarkets.",
    "fr": "Groupe cyber iranien auquel la France attribue des attaques contre des systèmes de réfrigération de 700 supermarchés."
   },
+  "sistema": {
+   "en": "Russian conglomerate under international sanctions, parent company of Sitronics; holds, with Sitronics, the satellite imagery operator Sputnik (Satellite Innovative Space Systems).",
+   "fr": "Conglomérat russe sous sanctions internationales, maison mère de Sitronics ; détient, avec Sitronics, l'opérateur d'imagerie satellite Sputnik (Satellite Innovative Space Systems)."
+  },
   "siteny randrianasoloniaiko": {
    "en": "President of the Malagasy National Assembly, cited in the investigation on the renewal of Russian influence in Madagascar.",
    "fr": "Président de l'Assemblée nationale malgache, cité dans l'enquête sur la relance de l'influence russe à Madagascar."
+  },
+  "sitronics": {
+   "en": "Russian microcomponents group under international sanctions, subsidiary of Sistema; shareholder of the satellite imagery operator Sputnik (Satellite Innovative Space Systems).",
+   "fr": "Groupe russe de micro-composants sous sanctions internationales, filiale de Sistema ; actionnaire de l'opérateur d'imagerie satellite Sputnik (Satellite Innovative Space Systems)."
   },
   "skala technologies llc": {
    "en": "Moscow-based company behind the OneClickVisa brand. According to the investigation, installs spyware on the phones of African candidates for the Russian army.",
@@ -1716,6 +1750,10 @@
   "suprunov llc": {
    "en": "Agricultural company formerly headed by Denis Suprunov.",
    "fr": "Société agricole autrefois dirigée par Denis Suprunov."
+  },
+  "suzhou etron technologies": {
+   "en": "Chinese electronics manufacturer listed on Shanghai stock exchange, parent company of Elb International (Hong Kong), recipient of Nvidia A100 GPUs subject to export controls routed via Vietnam in 2024.",
+   "fr": "Fabricant chinois d'électronique coté à Shanghai, maison mère d'Elb International (Hong Kong), destinataire de GPU Nvidia A100 soumis à contrôle à l'export via le Vietnam en 2024."
   },
   "svetlana petrova": {
    "en": "Leader of a shell company used in Africa Politology's contractual arrangement.",
