@@ -21,6 +21,7 @@
   SUMMARIES = summariesResult;
   articlesById = Object.fromEntries(DATA.articles.map(a => [a.id, a]));
   indexGroups();
+  indexPlaceNames();
   if (ENTITIES && ENTITIES.entities) {
     // Index pour lookup rapide par lieu
     entitiesByPlace = {};
@@ -35,6 +36,7 @@
           count_at_place: cp.count,
           total_count: e.count,
           notes: e.notes,
+          notes_en: e.notes_en || '',
           curated: e.curated,
         });
       });

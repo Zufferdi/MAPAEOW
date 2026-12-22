@@ -290,7 +290,30 @@
     "вагнера",
     "организации объединенных наций",
     "павел",
-    "служба"
+    "служба",
+    "human networks",
+    "sim",
+    "navy",
+    "media",
+    "direction",
+    "church",
+    "embassy",
+    "the armed forces",
+    "cfa",
+    "ais",
+    "sigint",
+    "max",
+    "systema",
+    "crea",
+    "cir",
+    "gpm",
+    "sund",
+    "mrap",
+    "feran",
+    "in afarak",
+    "camp roux",
+    "niampourma",
+    "the central african republic"
   ],
   "wagner group": {
     "keep": true,
@@ -482,10 +505,12 @@
     "type": "PERSON",
     "canonical_name": "Iounous-Bek Ievkourov",
     "aliases": [
-      "Yunus Bek Yevkurov",
+      "Iounous-Bek Ievkourov",
       "Yevkurov",
+      "Yunus Bek Yevkurov",
       "Yunus-Bek Yevkurov",
-      "Iounous-Bek Ievkourov"
+      "Yunusbek Yevkurov",
+      "yunusbek yevkurov"
     ],
     "notes": "Vice-ministre russe de la Défense, principal négociateur des opérations africaines post-Prigojine.",
     "name_en": "Yunus-Bek Yevkurov"
@@ -495,9 +520,11 @@
     "type": "PERSON",
     "canonical_name": "Khalifa Haftar",
     "aliases": [
-      "maréchal Haftar –",
+      "Khalifa Haftar",
+      "marechal haftar",
       "maréchal Haftar",
-      "Khalifa Haftar"
+      "Maréchal Haftar",
+      "maréchal Haftar –"
     ],
     "notes": "Maréchal libyen, commandant de l'Armée nationale libyenne (LNA) basée en Cyrénaïque, allié des forces russes en Libye."
   },
@@ -638,10 +665,12 @@
     "aliases": [
       "Foreign Intelligence Service",
       "foreign intelligence service",
-      "Service de renseignement extérieur russe",
+      "Russian Foreign Intelligence Service",
       "service de renseignement extérieur russe",
+      "Service de renseignement extérieur russe",
+      "SVR (Foreign Intelligence Service)",
       "SVR (Service des renseignements extérieurs)",
-      "SVR (Foreign Intelligence Service)"
+      "the russian foreign intelligence service"
     ]
   },
   "excerpt": {
@@ -1535,8 +1564,9 @@
     "type": "PERSON",
     "canonical_name": "Sergueï Lavrov",
     "aliases": [
-      "Sergey Lavrov",
       "Lavrov",
+      "sergei lavrov",
+      "Sergey Lavrov",
       "Sergueï Lavrov"
     ],
     "notes": "Ministre russe des Affaires étrangères depuis 2004. Architecte officiel de la diplomatie russe en Afrique post-Wagner.",
@@ -2678,7 +2708,9 @@
     "notes": "Confédération du Mali, du Burkina Faso et du Niger, alliée de Moscou.",
     "aliases": [
       "Alliance des États du Sahel (AES)",
-      "Alliance of Sahel States (AES)"
+      "Alliance of Sahel States",
+      "Alliance of Sahel States (AES)",
+      "the alliance of sahel states"
     ]
   },
   "barkhane": {
@@ -3918,5 +3950,734 @@
       "Mohamed Abdulsalam al-Shukri"
     ],
     "notes": "Gouverneur de la Banque centrale de Libye, sujet d'un mémo d'analyse rédigé par Africa Politology en octobre 2024 : cité comme cible d'étude, pas comme membre du réseau."
+  },
+  "alexander zingman": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Alexandre Zingman",
+    "name_en": "Alexander Zingman",
+    "notes": "Homme d'affaires biélorusse actif en Afrique (Aftrade). Présenté comme décisif dans le rapprochement Togo-Russie et dans les montages financiers russes à Madagascar."
+  },
+  "sadio camara": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Sadio Camara",
+    "name_en": "Sadio Camara",
+    "notes": "Ministre malien de la Défense, interlocuteur clé de Moscou. Tué lors de l'offensive FLA/JNIM du 25 avril 2026."
+  },
+  "artur tevosyan": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Artur « Mirzoian » Tevosyan",
+    "name_en": "Artur \"Mirzoian\" Tevosyan",
+    "notes": "Coordinateur de Politology en Centrafrique, chargé des médias. Né en 1998, a vécu en France ; utilise plusieurs identités (Arthur Mirzoian, Arthur Miroy, « Arthur Nerimbaud »).",
+    "aliases": [
+      "artur mirzoian tevosyan",
+      "artur mirzoian",
+      "arthur tevosyan",
+      "arthur mirzoian",
+      "arthur miroy",
+      "arthur nerimbaud"
+    ]
+  },
+  "rosneft": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Rosneft",
+    "name_en": "Rosneft",
+    "notes": "Compagnie pétrolière publique russe. Citée pour un accord au Kurdistan irakien et pour l'ouverture annoncée de Madagascar à Gazprom et Rosneft."
+  },
+  "cour pénale internationale": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Cour pénale internationale (CPI)",
+    "name_en": "International Criminal Court (ICC)",
+    "notes": "Juridiction internationale de La Haye, cible récurrente des campagnes de Politology, notamment autour de l'affaire Figueira en Centrafrique.",
+    "aliases": [
+      "the international criminal court",
+      "International Criminal Court"
+    ]
+  },
+  "capsat": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "CAPSAT",
+    "name_en": "CAPSAT",
+    "notes": "Unité militaire d'élite malgache, dirigée par Michaël Randrianirina, qui a pris le pouvoir en octobre 2025 après le départ de Rajoelina."
+  },
+  "bancroft": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Bancroft",
+    "name_en": "Bancroft",
+    "notes": "Société militaire privée américaine présente en Centrafrique depuis un accord de sécurité ; cible prioritaire des campagnes de Politology."
+  },
+  "skala technologies llc": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Skala Technologies LLC",
+    "name_en": "Skala Technologies LLC",
+    "notes": "Société moscovite derrière la marque OneClickVisa. Selon l'enquête, installe un logiciel espion sur les téléphones des candidats africains à l'armée russe.",
+    "aliases": [
+      "skala technologies"
+    ]
+  },
+  "afri beat": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Afri Beat",
+    "name_en": "Afri Beat",
+    "notes": "Site d'information synthétique créé en mai 2026 avec ZW Today et Zim Daily, rattaché à l'infrastructure de recrutement OneClickVisa."
+  },
+  "zim daily": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Zim Daily",
+    "name_en": "Zim Daily",
+    "notes": "Site d'information synthétique créé en mai 2026, rattaché à l'infrastructure de recrutement OneClickVisa."
+  },
+  "valentina ivanovna rybnikova": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Valentina Ivanovna Rybnikova",
+    "name_en": "Valentina Ivanovna Rybnikova",
+    "notes": "Actionnaire et directrice de Skala Technologies LLC selon l'enquête. La société n'a pas répondu aux questions d'INPACT/AEOW."
+  },
+  "da i tochka": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Da i Tochka, Financial Services LLC",
+    "name_en": "Da i Tochka, Financial Services LLC",
+    "notes": "Société moscovite désignée comme opérateur des données d'un formulaire de recrutement lié à OneClickVisa (personaindex.ru)."
+  },
+  "mikhail vyacheslavovich gasanov": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Mikhaïl Viatcheslavovitch Gasanov",
+    "name_en": "Mikhail Vyacheslavovich Gasanov",
+    "notes": "Directeur et actionnaire de Da i Tochka, Financial Services LLC depuis 2023."
+  },
+  "arina evgenyevna blishchenko": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Arina Evguenievna Blichtchenko",
+    "name_en": "Arina Evgenyevna Blishchenko",
+    "notes": "Liée à OneClickVisa sur des sites d'emploi ; directrice et actionnaire de Konsul Group LLC."
+  },
+  "konsul group llc": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Konsul Group LLC",
+    "name_en": "Konsul Group LLC",
+    "notes": "Société moscovite créée en juin 2025 (conseil, négoce, recrutement), dirigée par Arina Blishchenko."
+  },
+  "ramsar llc": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Ramsar LLC",
+    "name_en": "Ramsar LLC",
+    "notes": "Cabinet de recrutement de Kazan (Tatarstan) qui recrute pour l'armée russe et l'Africa Corps ; financé en grande partie par la branche tatare du DOSAAF."
+  },
+  "united world international": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "United World International",
+    "name_en": "United World International",
+    "notes": "Structure basée à Istanbul, issue de la galaxie Prigojine et sous sanctions, réutilisée par Politology pour diffuser ses contenus."
+  },
+  "the rapid support forces": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Forces de soutien rapide (FSR)",
+    "name_en": "Rapid Support Forces (RSF)",
+    "notes": "Force paramilitaire soudanaise de Mohamed Hamdan Dagalo (« Hemetti »), approvisionnée en armes via la Libye selon des informations relayées en 2023.",
+    "aliases": [
+      "Rapid Support Forces",
+      "RSF"
+    ]
+  },
+  "pravda": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Réseau Pravda",
+    "name_en": "Pravda network",
+    "notes": "Réseau russe de sites de propagande identifié par Viginum, en forte expansion ; relaie des contenus de Politology.",
+    "aliases": [
+      "pravda news"
+    ]
+  },
+  "irgc": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Corps des gardiens de la révolution islamique (CGRI)",
+    "name_en": "Islamic Revolutionary Guard Corps (IRGC)",
+    "notes": "Armée idéologique iranienne, citée pour ses activités en Syrie et ses liens avec le programme de drones d'Alabuga."
+  },
+  "shahid kaveh": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Shahid Kaveh",
+    "name_en": "Shahid Kaveh",
+    "notes": "Groupe cyber iranien auquel la France attribue des attaques contre des systèmes de réfrigération de 700 supermarchés."
+  },
+  "ibrahim zolfaghari": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Ibrahim Zolfaghari",
+    "name_en": "Ebrahim Zolfaghari",
+    "notes": "Officier iranien, porte-parole du quartier général central Khatam al-Anbiya."
+  },
+  "manuel adorni": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Manuel Adorni",
+    "name_en": "Manuel Adorni",
+    "notes": "Porte-parole de la présidence argentine ; a annoncé en juin 2025 le démantèlement d'un réseau lié à Politology."
+  },
+  "lev konstantinovich andriashvili": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Lev Konstantinovitch Andriachvili",
+    "name_en": "Lev Konstantinovich Andriashvili",
+    "notes": "Représentant de Politology désigné par les autorités argentines comme chef d'un réseau d'influence russe, avec son épouse Irina Yakovenko."
+  },
+  "irina yakovenko": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Irina Iakovenko",
+    "name_en": "Irina Yakovenko",
+    "notes": "Représentante de Politology désignée par les autorités argentines, avec son époux Lev Andriashvili."
+  },
+  "dmitry filatov": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Dmitri Filatov",
+    "name_en": "Dmitry Filatov",
+    "notes": "Cadre de Politology (analyste de projets spéciaux en 2025), soupçonné en interne d'être à l'origine de la fuite de documents."
+  },
+  "alexander molodiakov": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Alexandre Molodiakov",
+    "name_en": "Alexander Molodiakov",
+    "notes": "Directeur de projet chez Politology, soupçonné en interne d'être à l'origine de la fuite de documents."
+  },
+  "zmei prigozhin": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Zmei Prigozhin",
+    "name_en": "Zmei Prigozhin",
+    "notes": "Groupe de hackers jusque-là inconnu (« Serpent Prigojine ») qui a transmis à INPACT/AEOW des centaines de documents internes de Politology en octobre 2026."
+  },
+  "alexei orekhov": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Alexeï Orekhov",
+    "name_en": "Alexei Orekhov",
+    "notes": "Général russe, proche d'Andreï Averianov, directeur de la Direction principale de la coopération militaire internationale (GUMVS)."
+  },
+  "yuri mikheev": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Iouri Mikheïev",
+    "name_en": "Yuri Mikheev",
+    "notes": "Colonel russe présenté comme l'un des responsables de l'Africa Corps à Madagascar."
+  },
+  "anton papshev": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Anton Papchev",
+    "name_en": "Anton Papshev",
+    "notes": "Capitaine de vaisseau russe présenté comme l'un des responsables de l'Africa Corps à Madagascar."
+  },
+  "denis sassou nguesso": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Denis Sassou Nguesso",
+    "name_en": "Denis Sassou Nguesso",
+    "notes": "Président de la République du Congo ; l'Africa Corps assure sa sécurité depuis au moins janvier 2025."
+  },
+  "michaël randrianirina": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Michaël Randrianirina",
+    "name_en": "Michaël Randrianirina",
+    "notes": "Colonel, chef du CAPSAT, président de Madagascar depuis octobre 2025 ; reçu à Moscou en février 2026.",
+    "aliases": [
+      "michael randrianirina"
+    ]
+  },
+  "alexander novak": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Alexandre Novak",
+    "name_en": "Alexander Novak",
+    "notes": "Vice-Premier ministre russe, présent aux rencontres avec les dirigeants malgaches et congolais en 2026."
+  },
+  "artur zhitsov": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Artur Jitsov (« Artemi Polochenkov »)",
+    "name_en": "Artur Zhitsov (\"Artemi Polochenkov\")",
+    "notes": "Membre de l'équipe de formation de l'Africa Corps à Madagascar en 2026, identifié par INPACT sous ses pseudonymes Artemi Polochenkov et Artemi Georgiev.",
+    "aliases": [
+      "artemi polochenkov",
+      "artemi georgiev"
+    ]
+  },
+  "alice ndiaye": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Alice N'Diaye",
+    "name_en": "Alice N'Diaye",
+    "notes": "Ministre malgache des Affaires étrangères ; a conduit en avril 2026 une visite du chantier naval SECREN avec des responsables de l'ambassade de Russie."
+  },
+  "guilot ramilison": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Guilot Ramilison",
+    "name_en": "Guilot Ramilison",
+    "notes": "Directeur de la State Procurement of Madagascar (SPM), nouvelle entité publique chargée des importations de carburant."
+  },
+  "axian group": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Axian Group",
+    "name_en": "Axian Group",
+    "notes": "Groupe privé membre du consortium pétrolier historique de Madagascar, écarté par la création de la SPM."
+  },
+  "arus": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Arus",
+    "name_en": "Arus",
+    "notes": "Entreprise russe d'ingénierie active à Madagascar depuis novembre 2025."
+  },
+  "les amis de la russie": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Les Amis de la Russie à Madagascar (ARM)",
+    "name_en": "Friends of Russia in Madagascar (ARM)",
+    "notes": "Principale association d'amitié russo-malgache, fondée par Richard Rakotonirina ; partenaire d'Alabuga pour le recrutement de jeunes femmes.",
+    "aliases": [
+      "arm"
+    ]
+  },
+  "tatiana mandrykina": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Tatiana Mandrykina",
+    "name_en": "Tatiana Mandrykina",
+    "notes": "Responsable du Festival mondial de la jeunesse et du centre SHUM ; signataire des certificats de l'« académie de communication stratégique » d'African Initiative à Madagascar."
+  },
+  "richard rakotonirina": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Richard Rakotonirina",
+    "name_en": "Richard Rakotonirina",
+    "notes": "Fondateur des Amis de la Russie à Madagascar, puis du parti pro-russe RPMU."
+  },
+  "georgy maximov": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Gueorgui Maximov",
+    "name_en": "Georgy Maximov",
+    "notes": "Prêtre orthodoxe russe, chef du département missionnaire de l'Exarchat patriarcal d'Afrique ; en mission à Madagascar en mai 2026."
+  },
+  "mamitiana rajaonarison": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Mamitiana Rajaonarison",
+    "name_en": "Mamitiana Rajaonarison",
+    "notes": "Premier ministre de Madagascar depuis fin 2025, ancien directeur de la SAMIFIN ; a négocié avec Sber et conduit la délégation au Forum de sécurité de Moscou."
+  },
+  "eulalie yvette bodosoa": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Eulalie Yvette Bodosoa",
+    "name_en": "Eulalie Yvette Bodosoa",
+    "notes": "Personnalité politique malgache, cofondatrice du parti pro-russe RPMU."
+  },
+  "mahazaka solofonantenaina": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Mahazaka Solofonantenaina",
+    "name_en": "Mahazaka Solofonantenaina",
+    "notes": "Dirigeant de la Fraternité Madagascar-Russie et fondateur du parti pro-russe Madagascar Uni."
+  },
+  "marius vizer": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Marius Vizer",
+    "name_en": "Marius Vizer",
+    "notes": "Dirigeant du judo international, proche de Vladimir Poutine ; proche de Siteny Randrianasoloniaiko."
+  },
+  "samifin": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "SAMIFIN",
+    "name_en": "SAMIFIN",
+    "notes": "Cellule de renseignement financier de Madagascar, dirigée de 2021 à 2025 par Mamitiana Rajaonarison."
+  },
+  "gafi": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "GAFI",
+    "name_en": "FATF",
+    "notes": "Groupe d'action financière, organisme international de lutte contre le blanchiment ; cité pour sa liste grise.",
+    "aliases": [
+      "fatf"
+    ]
+  },
+  "hasina andriamanjato": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Ny Hasina Andriamanjato",
+    "name_en": "Ny Hasina Andriamanjato",
+    "notes": "Ancien ministre malgache des Affaires étrangères, proche de l'ex-président Rajoelina, favorable au rapprochement avec la Russie."
+  },
+  "liva velondrazana": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Liva Velondrazana",
+    "name_en": "Liva Velondrazana",
+    "notes": "Personnalité politique malgache, cofondatrice du parti pro-russe RPMU."
+  },
+  "gemcorp capital llp": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Gemcorp Capital LLP",
+    "name_en": "Gemcorp Capital LLP",
+    "notes": "Société d'investissement signataire en 2019, avec Sber, VEB.RF et le Centre russe des exportations, d'un mécanisme de financement du commerce avec l'Afrique."
+  },
+  "roman medvedev": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Roman Medvedev",
+    "name_en": "Roman Medvedev",
+    "notes": "Responsable fintech de Sber, chargé du développement en Afrique ; présent à Madagascar avant l'accord avec le gouvernement."
+  },
+  "bison agro machinery": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Bison Agro Machinery",
+    "name_en": "Bison Agro Machinery",
+    "notes": "Filiale zimbabwéenne d'Aftrade (Alexandre Zingman), visitée par Andry Rajoelina en 2024."
+  },
+  "ilan shor": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Ilan Shor",
+    "name_en": "Ilan Shor",
+    "notes": "Homme d'affaires et homme politique moldave sanctionné, associé à A7 et à l'architecture financière alternative de la Russie."
+  },
+  "a7 llc": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "A7 LLC",
+    "name_en": "A7 LLC",
+    "notes": "Société russe à l'origine d'une architecture financière alternative pour contourner les sanctions ; liée à Ilan Shor.",
+    "aliases": [
+      "a7"
+    ]
+  },
+  "zafer air": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Zafer Air",
+    "name_en": "Zafer Air",
+    "notes": "Compagnie aérienne dont un appareil (TC-ALG) a transporté Alexandre Zingman des Seychelles à Madagascar en juillet 2026.",
+    "aliases": [
+      "tc-alg"
+    ]
+  },
+  "mikhail britnev": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Mikhail Britnev (navire)",
+    "name_en": "Mikhail Britnev (ship)",
+    "notes": "Cargo russe sanctionné par les États-Unis, arrivé à Lomé en juillet 2026 avec des véhicules militaires destinés au Mali."
+  },
+  "aleksandr shabalin": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Aleksandr Shabalin (navire)",
+    "name_en": "Aleksandr Shabalin (ship)",
+    "notes": "Navire de guerre russe qui a escorté le cargo Mikhail Britnev jusqu'à Lomé en 2026."
+  },
+  "faure gnassingbé": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Faure Gnassingbé",
+    "name_en": "Faure Gnassingbé",
+    "notes": "Président du Togo depuis 2005 ; visite d'État à Moscou en novembre 2025, tournant du rapprochement avec la Russie."
+  },
+  "robert dussey": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Robert Dussey",
+    "name_en": "Robert Dussey",
+    "notes": "Ministre togolais des Affaires étrangères ; a jugé « pas impossible » une adhésion du Togo à l'AES."
+  },
+  "cedeao": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "CEDEAO",
+    "name_en": "ECOWAS",
+    "notes": "Communauté économique des États de l'Afrique de l'Ouest, dont se sont retirés les pays de l'AES.",
+    "aliases": [
+      "ecowas"
+    ]
+  },
+  "mouvement pour le salut de lazawad": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Mouvement pour le salut de l'Azawad (MSA)",
+    "name_en": "Movement for the Salvation of Azawad (MSA)",
+    "notes": "Groupe armé du nord du Mali dirigé par Moussa Ag Acharatoumane, allié de la junte et de l'Africa Corps.",
+    "aliases": [
+      "msa"
+    ]
+  },
+  "iyad ag ghali": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Iyad Ag Ghaly",
+    "name_en": "Iyad Ag Ghaly",
+    "notes": "Chef du JNIM (GSIM), coalisé avec le FLA lors de l'offensive d'avril 2026 au Mali.",
+    "aliases": [
+      "iyad ag ghaly"
+    ]
+  },
+  "mikhaïl prudnikov": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Mikhaïl Proudnikov",
+    "name_en": "Mikhail Prudnikov",
+    "notes": "Responsable des opérations de communication russes en Centrafrique, sanctionné par l'UE ; aurait quitté le pays après les révélations de Forbidden Stories.",
+    "aliases": [
+      "mikhail prudnikov"
+    ]
+  },
+  "citizens alliance for north korean human rights": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Citizens' Alliance for North Korean Human Rights (NKHR)",
+    "name_en": "Citizens' Alliance for North Korean Human Rights (NKHR)",
+    "notes": "ONG sud-coréenne, autrice du rapport « Sailing Sanctions » sur le commerce des minerais nord-coréens.",
+    "aliases": [
+      "nkhr"
+    ]
+  },
+  "upc": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "UPC (Unité pour la paix en Centrafrique)",
+    "name_en": "UPC (Union for Peace in the Central African Republic)",
+    "notes": "Groupe armé centrafricain dont Hassan Bouba a été le numéro deux."
+  },
+  "lra": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Armée de résistance du Seigneur (LRA)",
+    "name_en": "Lord's Resistance Army (LRA)",
+    "notes": "Groupe armé ougandais de Joseph Kony, actif entre la Centrafrique, le Soudan du Sud et l'Ouganda."
+  },
+  "joseph kony": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Joseph Kony",
+    "name_en": "Joseph Kony",
+    "notes": "Chef de l'Armée de résistance du Seigneur (LRA), recherché par la Cour pénale internationale."
+  },
+  "hassan bouba": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Hassan Bouba",
+    "name_en": "Hassan Bouba",
+    "notes": "Ancien numéro deux de l'UPC devenu ministre centrafricain, présenté comme agent du groupe Wagner dans l'affaire Figueira."
+  },
+  "denis gennadevitch suprunov": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Denis Guennadievitch Souprounov (« Drednyi »)",
+    "name_en": "Denis Gennadyevich Suprunov (\"Drednyi\")",
+    "notes": "Ancien légionnaire, chef des opérations du groupe Wagner en Centrafrique selon l'enquête."
+  },
+  "suprunov llc": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Suprunov LLC",
+    "name_en": "Suprunov LLC",
+    "notes": "Société agricole autrefois dirigée par Denis Suprunov."
+  },
+  "brace kakpayen": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Brace Kakpayen",
+    "name_en": "Brace Kakpayen",
+    "notes": "Député centrafricain, président de la commission de législation ; a écrit au Congrès américain dans le sillage de la campagne contre Joseph Figueira."
+  },
+  "jeremie walanda": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Jérémie Walanda",
+    "name_en": "Jeremie Walanda",
+    "notes": "Responsable du média Eclipse d'Afrique, très actif dans la campagne contre Joseph Figueira ; travaille avec le coordinateur de Politology en Centrafrique.",
+    "aliases": [
+      "jeremy walanda"
+    ]
+  },
+  "cicausac": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "CICAUSAC",
+    "name_en": "CICAUSAC",
+    "notes": "Comité centrafricain de surveillance des activités américaines, mobilisé par Politology contre Bancroft et dans l'affaire Figueira."
+  },
+  "patricia mahoney": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Patricia Mahoney",
+    "name_en": "Patricia Mahoney",
+    "notes": "Ancienne ambassadrice des États-Unis en Centrafrique, ciblée par une campagne de Politology."
+  },
+  "melanie zimmerman": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Melanie Zimmerman",
+    "name_en": "Melanie Zimmerman",
+    "notes": "Cheffe de mission à l'ambassade des États-Unis en Centrafrique."
+  },
+  "académie militaire du ministère de la défense": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Académie militaire du ministère de la Défense (« Conservatoire » du GRU)",
+    "name_en": "Military Academy of the Ministry of Defence (GRU \"Conservatory\")",
+    "notes": "École formant les officiers du renseignement militaire russe (unité 22177), surnommée le « Conservatoire »."
+  },
+  "ephrem yalike": {
+    "keep": false,
+    "_motif": "Journaliste repenti et demandeur d'asile, à protéger : pas de fiche."
+  },
+  "laurent obertone": {
+    "keep": false,
+    "_motif": "Mention incidente (auteur traduit par un tiers)."
+  },
+  "vadim viktorovich dujakov": {
+    "keep": false,
+    "_motif": "Employé identifié par une offre d'emploi : personne privée."
+  },
+  "ayueka lehner": {
+    "keep": false,
+    "_motif": "Gérante d'une micro-entreprise qui dit tout ignorer : personne privée."
+  },
+  "janis kluge": {
+    "keep": false,
+    "_motif": "Chercheur cité comme source."
+  },
+  "george voloshin": {
+    "keep": false,
+    "_motif": "Expert cité comme source."
+  },
+  "harouna drabo": {
+    "keep": false,
+    "_motif": "Journaliste et expert cité comme source."
+  },
+  "maxime audinet": {
+    "keep": false,
+    "_motif": "Universitaire cité comme source."
+  },
+  "stéphanie bachra": {
+    "keep": false,
+    "_motif": "Chanteuse, mention incidente."
+  },
+  "manuel godsin": {
+    "keep": false,
+    "_motif": "Faux profil créé par le réseau."
+  },
+  "sylvain nguema": {
+    "keep": false,
+    "_motif": "Faux profil créé par le réseau."
+  },
+  "david denis": {
+    "keep": false,
+    "_motif": "Diplomate visé par une campagne : victime, pas de fiche."
+  },
+  "joseph figueira": {
+    "keep": false,
+    "_motif": "Victime de la campagne de Politology : pas de fiche."
+  },
+  "kaspersky": {
+    "keep": false,
+    "_motif": "Mention incidente."
+  },
+  "cia": {
+    "keep": false,
+    "_motif": "Cité seulement comme accusation de propagande."
+  },
+  "meta": {
+    "keep": false,
+    "_motif": "Mention incidente."
+  },
+  "the us department of justice": {
+    "keep": false,
+    "_motif": "Mention incidente."
+  },
+  "the trump administration": {
+    "keep": false,
+    "_motif": "Générique."
+  },
+  "the orthodox church": {
+    "keep": false,
+    "_motif": "Générique (doublon de l'Église orthodoxe russe déjà écartée)."
+  },
+  "assemblée nationale": {
+    "keep": false,
+    "_motif": "Ambigu (plusieurs pays)."
+  },
+  "ortm": {
+    "keep": false,
+    "_motif": "Ambigu (Mali / Madagascar)."
+  },
+  "lonu": {
+    "keep": false,
+    "_motif": "Générique."
+  },
+  "the un panel of experts": {
+    "keep": false,
+    "_motif": "Ambigu (plusieurs panels)."
+  },
+  "douma": {
+    "keep": false,
+    "_motif": "Mention incidente."
+  },
+  "douma détat": {
+    "keep": false,
+    "_motif": "Mention incidente."
+  },
+  "russmada": {
+    "keep": false,
+    "_motif": "Mention incidente."
+  },
+  "the russian army": {
+    "keep": false,
+    "_motif": "Générique."
+  },
+  "the russian mod": {
+    "keep": false,
+    "_motif": "Générique (ministère déjà écarté)."
+  },
+  "médecins sans frontières": {
+    "keep": false,
+    "_motif": "ONG citée comme cible : déjà écartée (MSF)."
+  },
+  "the 102nd motorised rifle infantry division": {
+    "keep": false,
+    "_motif": "Mention incidente."
+  },
+  "the 102nd motorised infantry regiment": {
+    "keep": false,
+    "_motif": "Mention incidente."
   }
 }

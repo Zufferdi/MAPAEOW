@@ -386,6 +386,15 @@ function dedupeIds(ids, langs) {
   ids.forEach(id => { const a = articlesById[id]; if (a) (byGroup[groupOf(a)] = byGroup[groupOf(a)] || []).push(a); });
   return Object.values(byGroup).map(list => preferredOf(list, langs).id);
 }
+// Noms de lieux et de pays en anglais (data.json → name_en / country_en, voir translate_en.py)
+let COUNTRY_EN = {};
+function indexPlaceNames() {
+  COUNTRY_EN = {};
+  DATA.places.forEach(p => { if (p.country && p.country_en) COUNTRY_EN[p.country] = p.country_en; });
+}
+function pName(p) { return (CURRENT_LANG === 'en' && p.name_en) || p.name; }
+function countryLabel(c) { return (CURRENT_LANG === 'en' && COUNTRY_EN[c]) || c || ''; }
+
 function countInvestigations(articles) {
   return new Set(articles.map(groupOf)).size;
 }
@@ -545,7 +554,7 @@ function buildTooltipHtml(place) {
   // Le tooltip reflète la langue (ou les langues) sélectionnée(s) dans les filtres.
   // Si aucune langue cochée → on prend tous les articles
   const articles = dedupeIds(place.articles).map(aid => articlesById[aid]).filter(Boolean);
-  if (!articles.length) return `<strong>${escapeHtml(place.name)}</strong>`;
+  if (!articles.length) return `<strong>${escapeHtml(pName(place))}</strong>`;
 
   // Sparkline par année
   const years = {};
@@ -567,9 +576,9 @@ function buildTooltipHtml(place) {
   const isHot = state.hotPlaceIds.has(place.id);
   const isEmerging = state.emergingPlaceIds.has(place.id);
   const word = articles.length > 1 ? t('tooltip_many') : t('tooltip_one');
-  const tags = [`${articles.length} ${word}`, escapeHtml(place.country)];
+  const tags = [`${articles.length} ${word}`, escapeHtml(countryLabel(place.country))];
   if (isHot) tags.push(t('tooltip_hotspot'));
-  let html = `<strong>${escapeHtml(place.name)}</strong>`;
+  let html = `<strong>${escapeHtml(pName(place))}</strong>`;
   if (isEmerging) html += `<span class="tooltip-emerging" style="display:block;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin-top:2px">${t('tooltip_emerging')}</span>`;
   html += `<div class="meta">${tags.join(' · ')}</div>`;
   if (yearRange.length > 1) {
@@ -675,7 +684,7 @@ function renderLinks(filteredPlaces) {
         className, interactive: true }
     );
     polyline.bindTooltip(
-      `<strong>${escapeHtml(link.a.name)} ↔ ${escapeHtml(link.b.name)}</strong><div class="meta">${link.weight} ${link.weight > 1 ? t('tooltip_many') : t('tooltip_one')}</div>`,
+      `<strong>${escapeHtml(pName(link.a))} ↔ ${escapeHtml(pName(link.b))}</strong><div class="meta">${link.weight} ${link.weight > 1 ? t('tooltip_many') : t('tooltip_one')}</div>`,
       { sticky: true }
     );
     polyline.addTo(linkLayer);
@@ -706,7 +715,7 @@ function renderCompareLayers() {
       iconSize: [11, 11], iconAnchor: [5.5, 5.5],
     });
     const marker = L.marker([place.lat, place.lng], { icon });
-    marker.bindTooltip(`<strong>${escapeHtml(place.name)}</strong><div class="meta tooltip-emerging">${t('tooltip_appears')}</div>`, { direction: 'top' });
+    marker.bindTooltip(`<strong>${escapeHtml(pName(place))}</strong><div class="meta tooltip-emerging">${t('tooltip_appears')}</div>`, { direction: 'top' });
     marker.addTo(markerLayer);
   }
 }
@@ -839,8 +848,8 @@ function renderTopPlaces(filteredPlaces) {
     return `<button class="top-place-row${isSelected ? ' selected' : ''}" data-place-id="${escapeHtml(p.id)}">
       <span class="top-place-rank">${String(idx + 1).padStart(2, '0')}</span>
       <span class="top-place-name-wrap">
-        <span class="top-place-name">${escapeHtml(p.name)}${isEmerging ? `<span class="top-place-emerging-badge">${t('top_places_emerging')}</span>` : ''}</span>
-        <span class="top-place-country">${escapeHtml(p.country)}</span>
+        <span class="top-place-name">${escapeHtml(pName(p))}${isEmerging ? `<span class="top-place-emerging-badge">${t('top_places_emerging')}</span>` : ''}</span>
+        <span class="top-place-country">${escapeHtml(countryLabel(p.country))}</span>
       </span>
       <span class="top-place-count">${p.articles.length}</span>
     </button>`;
@@ -1046,8 +1055,8 @@ function renderSidebar(place) {
     <div class="sidebar-header">
       <button class="close-btn" id="sidebar-close" aria-label="${t('aria_close')}">✕</button>
       <div class="crumb">${t('sidebar_crumb')}</div>
-      <h2>${escapeHtml(place.name)}${isEmerging ? `<span class="emerging-tag">${t('sidebar_emerging')}</span>` : ''}</h2>
-      <div class="country">${escapeHtml(place.country)}</div>
+      <h2>${escapeHtml(pName(place))}${isEmerging ? `<span class="emerging-tag">${t('sidebar_emerging')}</span>` : ''}</h2>
+      <div class="country">${escapeHtml(countryLabel(place.country))}</div>
       ${periodLine}
       <div class="count">
         <strong>${articlesInLang.length}</strong>
@@ -1239,7 +1248,7 @@ function renderStatsPanel(filteredPlaces, validArticleIds) {
           ${countrySorted.map(([c, n]) => `
             <div class="stats-bar-row">
               <div>
-                <div class="stats-bar-name">${escapeHtml(c)}</div>
+                <div class="stats-bar-name">${escapeHtml(countryLabel(c))}</div>
                 <div class="stats-bar-track"><div class="stats-bar-fill" style="width:${(n/maxCountry)*100}%"></div></div>
               </div>
               <div class="stats-bar-count">${n}</div>
@@ -1255,8 +1264,8 @@ function renderStatsPanel(filteredPlaces, validArticleIds) {
             ${emergingList.map(p => `
               <div class="stats-bar-row" data-place-id="${escapeHtml(p.id)}">
                 <div>
-                  <div class="stats-bar-name" style="color:var(--emerging)">↑ ${escapeHtml(p.name)}</div>
-                  <div class="top-place-country">${escapeHtml(p.country)}</div>
+                  <div class="stats-bar-name" style="color:var(--emerging)">↑ ${escapeHtml(pName(p))}</div>
+                  <div class="top-place-country">${escapeHtml(countryLabel(p.country))}</div>
                 </div>
                 <div class="stats-bar-count" style="color:var(--emerging)">${p.articles.length}</div>
               </div>
