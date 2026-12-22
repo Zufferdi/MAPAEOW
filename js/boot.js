@@ -53,11 +53,8 @@
   // ET on applique le filtre langue correspondant (mode B : "version FR" ou "version EN")
   if (shouldSkipLanding()) {
     hideLanding();
-    // Applique le filtre langue auto, sauf si l'URL contient déjà un filtre lang explicite
-    // (cas du partage de lien personnalisé qui doit primer)
-    if (state.filters.languages.size === 0) {
-      state.filters.languages = new Set([CURRENT_LANG]);
-    }
+    // Pas de filtre de langue par défaut : toutes les enquêtes et tous les lieux sont
+    // visibles ; chaque enquête est montrée dans la langue de l'interface si possible.
   }
 
   // 4. Init UI

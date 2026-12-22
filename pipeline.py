@@ -310,13 +310,44 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
     return posts
     
 
+UNCATEGORIZED = {"Non classé", "Uncategorized", "Без рубрики", "—"}
+ARTICLE_CATEGORIES_FILE = Path(__file__).with_name("article_categories.json")
+
+
+def fill_missing_categories(articles: list) -> int:
+    """Article « Non classé » : catégorie d'une de ses traductions, sinon celle de
+    article_categories.json (slug → catégorie). Retourne le nombre encore non classés."""
+    by_group: dict[str, list] = {}
+    for a in articles:
+        by_group.setdefault(a.group or a.id, []).append(a)
+    manual = {}
+    if ARTICLE_CATEGORIES_FILE.exists():
+        manual = {k: v for k, v in json.loads(ARTICLE_CATEGORIES_FILE.read_text("utf-8")).items()
+                  if not k.startswith("_")}
+    left = 0
+    for a in articles:
+        if a.id in manual:
+            a.category = manual[a.id]
+            continue
+        if a.category not in UNCATEGORIZED:
+            continue
+        other = next((m.category for m in by_group[a.group or a.id] if m.category not in UNCATEGORIZED), None)
+        if other:
+            a.category = other
+        else:
+            left += 1
+    return left
+
+
 def post_to_article(post: dict, categories: dict[int, str]) -> Article:
     title = clean_html(post["title"]["rendered"])
     content_html = post["content"]["rendered"]
     text = clean_html(content_html)
     excerpt = clean_html(post.get("excerpt", {}).get("rendered", ""))[:280]
-    cat_id = (post.get("categories") or [None])[0]
-    category = categories.get(cat_id, "—") if cat_id else "—"
+    # Première catégorie qui n'est pas « Non classé » (le site en ajoute une par langue)
+    names = [categories.get(c) for c in (post.get("categories") or [])]
+    names = [n for n in names if n]
+    category = next((n for n in names if n not in UNCATEGORIZED), names[0] if names else "—")
     lang = detect_language(text)
     return Article(
         id=post.get("slug") or str(post["id"]),
@@ -1011,6 +1042,10 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
     for a in articles:
         a.group = groups.get(a.id, a.id)
     print(f"[traductions] {len(articles)} articles = {len(set(groups.values()))} enquêtes distinctes")
+    left = fill_missing_categories(articles)
+    if left:
+        print(f"::warning title=Articles non classés::{left} article(s) sans catégorie : "
+              f"ajouter leur slug dans article_categories.json")
 
     lang_counts: dict[str, int] = {}
     for a in articles:

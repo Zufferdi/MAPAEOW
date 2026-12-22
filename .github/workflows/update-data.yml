@@ -60,6 +60,7 @@ on:
       - "translations.json"
       - "place_aliases.json"
       - "entities_curation.json"
+      - "article_categories.json"
       - ".github/workflows/update-data.yml"
 
 permissions:

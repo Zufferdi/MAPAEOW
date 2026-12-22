@@ -351,11 +351,8 @@ function setLanguage(lang) {
     b.classList.toggle('active', b.dataset.setLang === lang);
   });
   applyI18n();
-  // Mode B : appliquer le filtre langue automatiquement
-  // (on remplace le filtre langue, l'utilisateur peut toujours décocher la chip pour voir les deux)
-  if (typeof state !== 'undefined' && state.filters) {
-    state.filters.languages = new Set([lang]);
-  }
+  // La langue de l'interface choisit la version affichée de chaque enquête ;
+  // elle ne filtre plus les enquêtes (voir langOk / preferredOf dans map.js).
   // Re-render TOUTE l'interface dynamique pour appliquer la nouvelle langue + le filtre
   if (typeof DATA !== 'undefined' && DATA) {
     render();
