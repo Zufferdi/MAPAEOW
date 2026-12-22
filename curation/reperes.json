@@ -1,0 +1,13 @@
+{
+  "_doc": "Repères affichés sur la frise de la carte (date AAAA-MM-JJ, libellés FR / EN). À compléter librement.",
+  "reperes": [
+    {"date": "2022-02-24", "fr": "Invasion russe de l'Ukraine", "en": "Russian invasion of Ukraine"},
+    {"date": "2022-09-30", "fr": "Coup d'État au Burkina Faso (Ibrahim Traoré)", "en": "Coup in Burkina Faso (Ibrahim Traoré)"},
+    {"date": "2023-06-24", "fr": "Mutinerie de Wagner, « marche sur Moscou »", "en": "Wagner mutiny, \"march on Moscow\""},
+    {"date": "2023-07-26", "fr": "Coup d'État au Niger", "en": "Coup in Niger"},
+    {"date": "2023-08-23", "fr": "Mort d'Evgueni Prigojine", "en": "Death of Yevgeny Prigozhin"},
+    {"date": "2023-12-01", "fr": "Africa Corps prend le relais de Wagner (fin 2023)", "en": "Africa Corps takes over from Wagner (late 2023)"},
+    {"date": "2024-12-08", "fr": "Chute de Bachar el-Assad", "en": "Fall of Bashar al-Assad"},
+    {"date": "2025-06-06", "fr": "Wagner annonce son départ du Mali, Africa Corps reste", "en": "Wagner announces its exit from Mali, Africa Corps stays"}
+  ]
+}

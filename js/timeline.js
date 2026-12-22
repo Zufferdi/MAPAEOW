@@ -147,8 +147,24 @@ const Timeline = (() => {
       `;
     }
 
+    // Repères (événements clés) : trait pointillé + losange, libellé au survol
+    const first = bins[0].startISO, last = bins[bins.length - 1].endISO;
+    const markers = (typeof REPERES !== 'undefined' ? REPERES : []).filter(r => r.date >= first && r.date <= last).map(r => {
+      const i = bins.findIndex(b => b.startISO <= r.date && b.endISO >= r.date);
+      if (i < 0) return '';
+      const day = parseInt(r.date.slice(8, 10), 10) || 1;
+      const x = PAD_LEFT + (i + (day - 1) / 31) * barW;
+      const label = escapeHtml((CURRENT_LANG === 'en' && r.en) || r.fr);
+      const dateLbl = escapeHtml(fmtDate(r.date));
+      return `<g class="timeline-marker"><title>${dateLbl} — ${label}</title>
+        <line x1="${x.toFixed(1)}" y1="${PAD_TOP + 8}" x2="${x.toFixed(1)}" y2="${(PAD_TOP + innerH).toFixed(1)}" />
+        <path d="M${x.toFixed(1)} ${PAD_TOP} l4 4 l-4 4 l-4 -4 z" />
+        <rect class="timeline-marker-hit" x="${(x - 6).toFixed(1)}" y="${PAD_TOP - 2}" width="12" height="${(innerH + 2).toFixed(1)}" /></g>`;
+    }).join('');
+
     svgEl.innerHTML = `
       <g class="bars">${bars}</g>
+      <g class="markers">${markers}</g>
       <g class="ticks">${ticks}</g>
       <g class="selection">${selRect}${sel2Rect}${scrubMarkup}</g>`;
     attachHandlers();
@@ -182,6 +198,10 @@ const Timeline = (() => {
     }
     if (state.scrubMode && state.scrubDate) {
       html = `${t('timeline_scrub_label')} : <strong>${fmt(state.scrubDate.slice(0,7))}</strong> · ${t('timeline_scrub_state')}`;
+      // Pendant la lecture, le repère du mois s'affiche
+      const month = state.scrubDate.slice(0, 7);
+      const rep = (typeof REPERES !== 'undefined' ? REPERES : []).filter(r => r.date.slice(0, 7) === month);
+      if (rep.length) html += ` · <span class="timeline-marker-now">◆ ${rep.map(r => escapeHtml((CURRENT_LANG === 'en' && r.en) || r.fr)).join(' · ')}</span>`;
     }
     document.getElementById('timeline-readout').innerHTML = html;
   }

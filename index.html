@@ -108,6 +108,22 @@
         </div>
       </div>
 
+      <!-- Sources de la carte -->
+      <div class="landing-sources">
+        <div class="landing-tutorial-label" data-i18n="landing_sources_label">Sources</div>
+        <div class="landing-sources-grid">
+          <div class="landing-source">
+            <div class="landing-source-kind" data-i18n="landing_source_web">Enquêtes en ligne</div>
+            <div class="landing-source-text" data-i18n="landing_source_web_text">Les enquêtes publiées sur alleyesonwagner.org depuis 2022, en français, en anglais et en russe, avec leurs rapports PDF.</div>
+          </div>
+          <div class="landing-source landing-source-book">
+            <div class="landing-source-kind" data-i18n="landing_source_book">Livre</div>
+            <div class="landing-source-title"><em>La Méthode Wagner</em></div>
+            <div class="landing-source-text" data-i18n="landing_source_book_text">Lou Osborn et Dimitri Zufferey, Éditions du Faubourg, 2025. Ses 22 chapitres sont référencés par lieu et par acteur, avec les pages ; le texte n'est pas publié en ligne.</div>
+          </div>
+        </div>
+      </div>
+
       <!-- Mini tutoriel -->
       <div class="landing-tutorial">
         <div class="landing-tutorial-label" data-i18n="tutorial_label">Comment l'utiliser</div>
@@ -148,6 +164,7 @@
     </div>
     <div class="landing-footer">
       <span>© <span id="landing-year"></span> INPACT · All Eyes On Wagner</span>
+      <a href="etat.html" data-i18n="landing_status_link">État de la base</a>
       <a href="https://alleyesonwagner.org" target="_blank" rel="noopener">alleyesonwagner.org →</a>
     </div>
   </div>
@@ -426,8 +443,11 @@
         <div class="tour-indicator-text" id="tour-indicator-text">
           <strong data-i18n="tour_label">Tour guidé</strong> · <span data-i18n="tour_step_label">étape</span> <span id="tour-step">1</span>/<span id="tour-total">6</span>
         </div>
+        <button class="tour-skip-btn" id="tour-next" data-i18n="tour_next">Suivant</button>
         <button class="tour-skip-btn" id="tour-stop" data-i18n="tour_stop">Arrêter</button>
+        <div class="tour-caption" id="tour-caption" aria-live="polite"></div>
       </div>
+      <div class="tour-menu" id="tour-menu" role="menu"></div>
     </div>
     <aside id="sidebar"></aside>
   </main>
@@ -442,6 +462,7 @@
 </div>
 
 
+<script src="./js/analytics.js"></script>
 <script src="./js/i18n.js"></script>
 <script src="./js/map.js"></script>
 <script src="./js/controls.js"></script>

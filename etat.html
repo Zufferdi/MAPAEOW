@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>État de la base · MAPAEOW</title>
+<link rel="icon" href="assets/favicon.ico">
+<style>
+  :root {
+    --bg: #0a0b0e; --bg-elev: #13151a; --bg-elev-2: #1a1d24;
+    --border: #262932; --text: #e6e7ea; --text-dim: #a3a7b1; --text-faint: #80848f;
+    --accent: #ff8a3d; --ok: #9aff8a; --warn: #e0a040; --err: #ff6b6b; --book: #5fd3a0;
+    --sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+  main { max-width: 980px; margin: 0 auto; padding: 40px 24px 80px; }
+  h1 { font-size: 28px; font-weight: 500; margin: 0 0 6px; }
+  .sub { color: var(--text-dim); margin: 0 0 28px; }
+  a { color: var(--accent); }
+  nav { display: flex; gap: 16px; font-size: 14px; margin-bottom: 24px; flex-wrap: wrap; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-bottom: 28px; }
+  .tile { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; }
+  .tile .n { font-size: 30px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .tile .l { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--text-faint); margin-top: 4px; }
+  .tile .d { font-size: 13px; color: var(--text-dim); margin-top: 6px; }
+  .tile.warn { border-color: rgba(224,160,64,.5); } .tile.warn .n { color: var(--warn); }
+  .tile.ok .n { color: var(--ok); }
+  .tile.book .n { color: var(--book); }
+  h2 { font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 32px 0 10px; }
+  .bar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; background: var(--bg-elev-2); margin: 8px 0 4px; }
+  .bar span { display: block; height: 100%; }
+  .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--text-dim); }
+  .legend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; vertical-align: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--text-faint); }
+  td.id { font-family: var(--mono); font-size: 12px; color: var(--text-faint); white-space: nowrap; }
+  td.verb { color: var(--text-dim); font-style: italic; white-space: nowrap; }
+  .empty { color: var(--text-faint); font-style: italic; }
+  .note { color: var(--text-faint); font-size: 13px; margin-top: 8px; }
+  .loading { color: var(--text-dim); }
+  @media (max-width: 600px) { main { padding: 24px 14px 60px; } td.verb { white-space: normal; } }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="./">← Carte</a><a href="entities/">Index des entités</a><a href="valider.html">Valider les relations</a></nav>
+  <h1>État de la base</h1>
+  <p class="sub" id="sub">Chargement…</p>
+
+  <div class="grid" id="tiles"></div>
+
+  <h2>Relations</h2>
+  <div id="rel-bar"></div>
+
+  <h2>Relations à revoir</h2>
+  <div id="rel-review"></div>
+
+  <h2>Sanctions à vérifier</h2>
+  <div id="sanctions"></div>
+
+  <h2>Rapports PDF sans texte</h2>
+  <div id="reports"></div>
+
+  <p class="note">Mis à jour à chaque passage du robot (scripts/build_status.py → data/etat.json).
+    Les relations « à revoir » sont des propositions que la relecture a laissées en suspens, avec la raison du doute ;
+    les sanctions « à vérifier » sont des correspondances de nom avec OpenSanctions, jamais affichées tant qu'elles ne sont pas confirmées.</p>
+</main>
+<script>
+'use strict';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmt = n => Number(n || 0).toLocaleString('fr-FR');
+const fmtDate = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : '—';
+const VERBS = { controle: 'contrôle', dirige: 'dirige', membre_de: 'membre de', travaille_pour: 'travaille pour', finance: 'finance',
+  a_cree: 'a créé', relaie: 'relaie', cible: 'cible', a_succede_a: 'a succédé à', associe_a: 'associé à', actionnaire_de: 'actionnaire de' };
+
+function tile(n, label, detail, cls = '') {
+  return `<div class="tile ${cls}"><div class="n">${typeof n === 'number' ? fmt(n) : esc(n)}</div><div class="l">${esc(label)}</div>${detail ? `<div class="d">${detail}</div>` : ''}</div>`;
+}
+
+fetch('data/etat.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(s => {
+  document.getElementById('sub').innerHTML =
+    `Dernière mise à jour : <strong>${esc(fmtDate(s.generated))}</strong> · dernière enquête publiée : ${esc(fmtDate(s.last_article))}`;
+  const A = s.articles, R = s.relations, E = s.entities, S = s.sanctions, P = s.reports;
+  const langs = Object.entries(A.by_lang || {}).sort((a, b) => b[1] - a[1]).map(([l, n]) => `${n} ${esc(l)}`).join(' · ');
+  document.getElementById('tiles').innerHTML = [
+    tile(A.investigations, 'Enquêtes en ligne', `${fmt(A.versions)} articles (${langs})`),
+    tile(A.book_chapters, 'Chapitres du livre', '<em>La Méthode Wagner</em>, référencé sans texte', 'book'),
+    tile(s.places.total, 'Lieux sur la carte', `${fmt(s.places.with_summary)} avec résumé`),
+    tile(E.total, 'Entités', `${fmt(E.persons)} personnes · ${fmt(E.orgs)} organisations`),
+    tile(R.validated, 'Relations validées', `${fmt(R.published)} affichées dans l'index`, 'ok'),
+    tile(R.to_review, 'Relations à revoir', `${fmt(R.proposed)} propositions en attente`, R.to_review ? 'warn' : ''),
+    tile(S.confirmed, 'Entités sanctionnées', `vérifié le ${esc(fmtDate(S.checked))}`),
+    tile(S.to_verify, 'Sanctions à vérifier', 'correspondances de nom non confirmées', S.to_verify ? 'warn' : ''),
+    tile(P.indexed, 'Rapports PDF lus', `${fmt(P.without_text)} sans texte · ${fmt(P.skipped)} écartés (pas AEOW / INPACT)`, P.without_text ? 'warn' : ''),
+    tile(s.archives.archived, 'Copies d\'archive', 'Wayback Machine'),
+  ].join('');
+
+  const tot = R.validated + R.proposed + R.rejected || 1;
+  const seg = [[R.validated, 'var(--ok)', 'validées'], [R.proposed - R.to_review, 'var(--text-faint)', 'à valider'],
+    [R.to_review, 'var(--warn)', 'à revoir'], [R.rejected, 'var(--err)', 'rejetées']].filter(x => x[0] > 0);
+  document.getElementById('rel-bar').innerHTML =
+    `<div class="bar">${seg.map(([n, c]) => `<span style="width:${(100 * n / tot).toFixed(2)}%;background:${c}"></span>`).join('')}</div>` +
+    `<div class="legend">${seg.map(([n, c, l]) => `<span><i style="background:${c}"></i>${fmt(n)} ${l}</span>`).join('')}</div>`;
+
+  const L = s.lists;
+  document.getElementById('rel-review').innerHTML = L.relations_to_review.length
+    ? `<table><thead><tr><th>Relation</th><th>Raison du doute</th><th></th></tr></thead><tbody>${L.relations_to_review.map(r =>
+        `<tr><td><strong>${esc(r.source)}</strong> <span class="verb">${esc(VERBS[r.type] || r.type)}</span> <strong>${esc(r.target)}</strong></td><td>${esc(r.doute)}</td><td class="id">${esc(r.id)}</td></tr>`).join('')}</tbody></table>
+       <p class="note">À trancher sur <a href="valider.html">la page de validation</a>.</p>`
+    : '<p class="empty">Aucune.</p>';
+
+  document.getElementById('sanctions').innerHTML = L.sanctions_to_verify.length
+    ? `<table><tbody>${L.sanctions_to_verify.map(x => `<tr><td><a href="entities/#entity=${encodeURIComponent(x.key)}">${esc(x.name)}</a></td></tr>`).join('')}</tbody></table>
+       <p class="note">À confirmer ou écarter dans curation/sanctions_curation.json (détail dans revue/sanctions_review.md).</p>`
+    : '<p class="empty">Aucune.</p>';
+
+  document.getElementById('reports').innerHTML = L.reports_without_text.length
+    ? `<table><thead><tr><th>Enquête</th><th>Fichier</th></tr></thead><tbody>${L.reports_without_text.map(x =>
+        `<tr><td>${esc(x.article)}</td><td class="id">${/^https?:/.test(x.id) ? `<a href="${esc(x.id)}" rel="noopener">${esc(x.id.split('/').pop())}</a>` : esc(x.id)}</td></tr>`).join('')}</tbody></table>
+       <p class="note">PDF scannés ou protégés : leur texte n'a pas pu être lu, ils ne nourrissent ni les lieux ni les entités.</p>`
+    : '<p class="empty">Aucun.</p>';
+}).catch(err => {
+  document.getElementById('sub').textContent = `data/etat.json est introuvable (${err.message}). Il est créé au prochain passage du robot.`;
+});
+</script>
+</body>
+</html>

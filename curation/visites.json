@@ -1,0 +1,60 @@
+{
+  "_doc": "Visites guidées par thème (bouton « Tour »). Chaque étape : identifiant du lieu (celui de l'adresse #place=…) et un texte court FR / EN. Les lieux absents de la carte sont sautés.",
+  "visites": [
+    {
+      "id": "or",
+      "titre": {"fr": "L'or de Wagner", "en": "Wagner's gold"},
+      "etapes": [
+        {"place": "bangui", "fr": "Centrafrique, premier laboratoire : des sociétés-écrans (Lobaye Invest, Midas Resources, Diamville) gèrent or, diamants et bois.", "en": "Central African Republic, the first laboratory: front companies (Lobaye Invest, Midas Resources, Diamville) handle gold, diamonds and timber."},
+        {"place": "lobaye", "fr": "La Lobaye : concessions minières et forestières de la galaxie Prigojine.", "en": "Lobaye: mining and forestry concessions of the Prigozhin galaxy."},
+        {"place": "khartoum", "fr": "Soudan : Meroe Gold, détenue à 99 % par Mikhaïl Potepkine (M-Invest), vitrine de l'or russe.", "en": "Sudan: Meroe Gold, 99% owned by Mikhail Potepkin (M-Invest), the showcase of Russian gold."},
+        {"place": "gao", "fr": "Nord du Mali : en février 2024, Wagner et les FAMa prennent la mine d'or d'Intahaka, à 80 km de Gao.", "en": "Northern Mali: in February 2024, Wagner and the FAMa seize the Intahaka gold mine, 80 km from Gao."},
+        {"place": "dubai", "fr": "Dubaï : débouché d'une grande partie de l'or extrait au Sahel.", "en": "Dubai: where much of the gold mined in the Sahel ends up."}
+      ]
+    },
+    {
+      "id": "africa-corps",
+      "titre": {"fr": "De Wagner à Africa Corps", "en": "From Wagner to Africa Corps"},
+      "etapes": [
+        {"place": "moscou", "fr": "Juin 2023, mutinerie ; août 2023, mort de Prigojine. Le ministère de la Défense et le GRU reprennent le dispositif.", "en": "June 2023, mutiny; August 2023, Prigozhin's death. The Defence Ministry and the GRU take over."},
+        {"place": "molkino", "fr": "Molkino : camp d'entraînement de Wagner, voisin d'une brigade de forces spéciales du GRU.", "en": "Molkino: Wagner's training camp, next to a GRU special forces brigade."},
+        {"place": "benghazi", "fr": "Libye : dès août 2023, Iounous-bek Evkourov négocie l'après-Wagner avec le maréchal Haftar.", "en": "Libya: from August 2023, Yunus-Bek Yevkurov negotiates the post-Wagner era with Marshal Haftar."},
+        {"place": "bamako", "fr": "Mali : Africa Corps, environ 2 500 hommes, prend le relais auprès de la junte.", "en": "Mali: Africa Corps, about 2,500 men, takes over alongside the junta."},
+        {"place": "niamey", "fr": "Niger : en janvier 2026, l'attaque de l'aéroport révèle la présence d'Africa Corps.", "en": "Niger: in January 2026, the airport attack reveals Africa Corps' presence."}
+      ]
+    },
+    {
+      "id": "libye",
+      "titre": {"fr": "La Libye, plateforme logistique", "en": "Libya, the logistics hub"},
+      "etapes": [
+        {"place": "tripoli", "fr": "Avril 2019 : Wagner participe à l'offensive de l'ANL du maréchal Haftar sur Tripoli.", "en": "April 2019: Wagner takes part in Marshal Haftar's LNA offensive on Tripoli."},
+        {"place": "jufra", "fr": "Al-Joufra : base aérienne au centre du dispositif russe en Libye.", "en": "Al-Jufra: an air base at the heart of Russia's set-up in Libya."},
+        {"place": "benghazi", "fr": "Benghazi et la base d'Al Khadim : étape de transit vers la Centrafrique et le Soudan.", "en": "Benghazi and the Al Khadim air base: a transit stop towards the Central African Republic and Sudan."},
+        {"place": "tobrouk", "fr": "Tobrouk : la façade maritime de « l'objectif Méditerranée » de Moscou.", "en": "Tobruk: the seafront of Moscow's \"Mediterranean objective\"."},
+        {"place": "sebha", "fr": "Sebha et le Fezzan : la route du Sud vers le Sahel.", "en": "Sebha and the Fezzan: the southern route to the Sahel."}
+      ]
+    },
+    {
+      "id": "influence",
+      "titre": {"fr": "Les usines à influence", "en": "The influence factories"},
+      "etapes": [
+        {"place": "saint-petersbourg", "fr": "Saint-Pétersbourg : berceau de l'Internet Research Agency et de Patriot Media, la holding médiatique de Prigojine.", "en": "Saint Petersburg: birthplace of the Internet Research Agency and Patriot Media, Prigozhin's media holding."},
+        {"place": "antananarivo", "fr": "Madagascar : ingérence électorale de la galaxie Prigojine en 2018, puis offensive du GRU.", "en": "Madagascar: electoral interference by the Prigozhin galaxy in 2018, then a GRU offensive."},
+        {"place": "bangui", "fr": "Bangui : Lengo Songo, Maison russe, Africa Politology, l'influence au service de Wagner.", "en": "Bangui: Lengo Songo, the Russian House, Africa Politology, influence serving Wagner."},
+        {"place": "ouagadougou", "fr": "Burkina Faso : réseaux panafricanistes (GPCI) et campagnes pro-russes.", "en": "Burkina Faso: pan-Africanist networks (GPCI) and pro-Russian campaigns."},
+        {"place": "lome", "fr": "Lomé : « le verrou », de l'influence à la logistique.", "en": "Lomé: \"the lock\", from influence to logistics."}
+      ]
+    },
+    {
+      "id": "origines",
+      "titre": {"fr": "Les origines : Syrie et Ukraine", "en": "The origins: Syria and Ukraine"},
+      "etapes": [
+        {"place": "lattaquie", "fr": "2013 : le Slavonic Corps, préfiguration de Wagner, est déployé à Lattaquié.", "en": "2013: the Slavonic Corps, Wagner's forerunner, is deployed in Latakia."},
+        {"place": "donbass", "fr": "2014 : le Donbass, répétition générale de Wagner et de la Task Force Rusich.", "en": "2014: the Donbas, a dress rehearsal for Wagner and Task Force Rusich."},
+        {"place": "debaltseve", "fr": "Debaltseve (2015) : Wagner devient une véritable force de choc.", "en": "Debaltseve (2015): Wagner becomes a genuine assault force."},
+        {"place": "deir-ez-zor", "fr": "Février 2018 : à Deir ez-Zor, des mercenaires de Wagner sont frappés par l'aviation américaine.", "en": "February 2018: near Deir ez-Zor, Wagner mercenaries are hit by US air strikes."},
+        {"place": "bakhmout", "fr": "2022-2023 : Bakhmout, où Wagner sert de fer de lance avec des prisonniers recrutés.", "en": "2022-2023: Bakhmut, where Wagner spearheads the assault with recruited prisoners."}
+      ]
+    }
+  ]
+}

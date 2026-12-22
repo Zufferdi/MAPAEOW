@@ -222,6 +222,14 @@ function setupCollapsibles() {
     const collapsed = tp.classList.toggle('collapsed');
     if (tpToggle) tpToggle.textContent = collapsed ? '+' : '−';
   });
+
+  // Sur téléphone, la légende et le classement couvriraient la carte : repliés au départ
+  if (window.matchMedia('(max-width: 600px)').matches) {
+    legend.classList.add('collapsed');
+    legendToggle.textContent = '+';
+    tp.classList.add('collapsed');
+    if (tpToggle) tpToggle.textContent = '+';
+  }
 }
 
 // ============================================================
@@ -229,29 +237,44 @@ function setupCollapsibles() {
 // ============================================================
 const TOUR_STEP_DURATION = 6500;
 
-function startTour() {
-  // On garde le filtre de langue (version FR / EN) mais on retire les autres filtres,
-  // puis on visite les lieux les plus cités parmi ceux affichés sur la carte.
+function startTour(visite) {
+  // On garde le filtre de langue (version FR / EN) mais on retire les autres filtres
   state.filters.categories.clear();
   state.filters.dateRange = null;
   if (state.compareMode) toggleCompareMode();
-  const top = getFilteredData().places
-    .filter(p => state.showCountries || !isCountry(p))
-    .sort((a, b) => b.articles.length - a.articles.length)
-    .slice(0, 6);
-  if (top.length < 2) { render(); return; }
+  closeTourMenu();
+  let steps;
+  if (visite) {
+    // Visite par thème : étapes écrites à la main (curation/visites.json)
+    const byId = Object.fromEntries(DATA.places.map(p => [p.id, p]));
+    steps = visite.etapes.filter(s => byId[s.place]).map(s => ({ place: byId[s.place], text: (CURRENT_LANG === 'en' && s.en) || s.fr }));
+  } else {
+    // Visite par défaut : les lieux les plus cités parmi ceux affichés
+    steps = getFilteredData().places
+      .filter(p => state.showCountries || !isCountry(p))
+      .sort((a, b) => nInv(b) - nInv(a))
+      .slice(0, 6)
+      .map(p => ({ place: p, text: '' }));
+  }
+  if (steps.length < 2) { render(); return; }
   state.tour.active = true;
-  state.tour.places = top;
+  state.tour.places = steps.map(s => s.place);
+  state.tour.texts = steps.map(s => s.text);
+  state.tour.duration = visite ? 11000 : TOUR_STEP_DURATION;
   state.tour.index = -1;
+  const label = document.querySelector('#tour-indicator-text strong');
+  if (label) label.textContent = visite ? ((CURRENT_LANG === 'en' && visite.titre.en) || visite.titre.fr) : t('tour_label');
   document.getElementById('tour-btn').classList.add('active');
   document.getElementById('tour-indicator').classList.add('active');
-  document.getElementById('tour-total').textContent = top.length;
+  document.getElementById('tour-indicator').classList.toggle('has-caption', !!visite);
+  document.getElementById('tour-total').textContent = steps.length;
   render();
   tourNext();
 }
 
 function tourNext() {
   if (!state.tour.active) return;
+  if (state.tour.timer) { clearTimeout(state.tour.timer); state.tour.timer = null; }
   state.tour.index++;
   if (state.tour.index >= state.tour.places.length) {
     stopTour();
@@ -259,23 +282,64 @@ function tourNext() {
   }
   const place = state.tour.places[state.tour.index];
   document.getElementById('tour-step').textContent = state.tour.index + 1;
+  document.getElementById('tour-caption').textContent = (state.tour.texts || [])[state.tour.index] || '';
   selectPlace(place.id);
-  state.tour.timer = setTimeout(tourNext, TOUR_STEP_DURATION);
+  state.tour.timer = setTimeout(tourNext, state.tour.duration || TOUR_STEP_DURATION);
 }
 
 function stopTour() {
   state.tour.active = false;
   if (state.tour.timer) { clearTimeout(state.tour.timer); state.tour.timer = null; }
   document.getElementById('tour-btn').classList.remove('active');
-  document.getElementById('tour-indicator').classList.remove('active');
+  document.getElementById('tour-indicator').classList.remove('active', 'has-caption');
+  document.getElementById('tour-caption').textContent = '';
+}
+
+// Menu des visites : « Lieux les plus cités » + visites par thème
+function openTourMenu() {
+  const menu = document.getElementById('tour-menu');
+  const btn = document.getElementById('tour-btn');
+  const items = [`<div class="tour-menu-title">${escapeHtml(t('tour_menu_title'))}</div>`,
+    `<button role="menuitem" data-visite="">${escapeHtml(t('tour_menu_top'))}<small>${escapeHtml(t('tour_menu_top_hint'))}</small></button>`]
+    .concat(VISITES.map(v => `<button role="menuitem" data-visite="${escapeHtml(v.id)}">${escapeHtml((CURRENT_LANG === 'en' && v.titre.en) || v.titre.fr)}<small>${v.etapes.length} ${escapeHtml(t('tour_menu_steps'))}</small></button>`));
+  menu.innerHTML = items.join('');
+  const r = btn.getBoundingClientRect();
+  menu.style.top = `${r.bottom + 6}px`;
+  menu.style.left = `${Math.max(8, Math.min(window.innerWidth - 280, r.left))}px`;
+  menu.style.position = 'fixed';
+  menu.classList.add('open');
+  menu.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    const v = VISITES.find(x => x.id === b.dataset.visite);
+    startTour(v || null);
+  }));
+  const firstBtn = menu.querySelector('button');
+  if (firstBtn) firstBtn.focus();
+}
+function closeTourMenu() {
+  document.getElementById('tour-menu').classList.remove('open');
 }
 
 function setupTour() {
-  document.getElementById('tour-btn').addEventListener('click', () => {
-    if (state.tour.active) stopTour();
+  document.getElementById('tour-btn').addEventListener('click', ev => {
+    ev.stopPropagation();
+    if (state.tour.active) { stopTour(); return; }
+    const menu = document.getElementById('tour-menu');
+    if (menu.classList.contains('open')) closeTourMenu();
+    else if (VISITES.length) openTourMenu();
     else startTour();
   });
+  // Le menu et le bandeau sont posés sur la carte : un clic dessus ne doit pas atteindre
+  // la carte (qui désélectionnerait le lieu de l'étape)
+  if (window.L && L.DomEvent) {
+    L.DomEvent.disableClickPropagation(document.getElementById('tour-menu'));
+    L.DomEvent.disableClickPropagation(document.getElementById('tour-indicator'));
+  }
   document.getElementById('tour-stop').addEventListener('click', stopTour);
+  document.getElementById('tour-next').addEventListener('click', tourNext);
+  document.addEventListener('click', ev => {
+    if (!ev.target.closest('#tour-menu')) closeTourMenu();
+  });
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape') closeTourMenu(); });
 }
 
 // ============================================================
@@ -373,7 +437,7 @@ function setupKeyboardShortcuts() {
     if (k === 'h') { state.layers.heat = !state.layers.heat; document.querySelector('[data-layer="heat"]').classList.toggle('active', state.layers.heat); render(); writeUrlState(); }
     else if (k === 'm') { state.layers.markers = !state.layers.markers; document.querySelector('[data-layer="markers"]').classList.toggle('active', state.layers.markers); render(); writeUrlState(); }
     else if (k === 'l') { state.layers.links = !state.layers.links; document.querySelector('[data-layer="links"]').classList.toggle('active', state.layers.links); render(); writeUrlState(); }
-    else if (k === 't') { if (state.tour.active) stopTour(); else startTour(); }
+    else if (k === 't') { if (state.tour.active) stopTour(); else if (VISITES.length) openTourMenu(); else startTour(); }
     else if (k === 'c') { toggleCompareMode(); }
     else if (k === 's') { state.sidebarTab = state.sidebarTab === 'stats' ? 'place' : 'stats'; render(); writeUrlState(); }
     else if (k === 'r') { document.getElementById('reset-btn').click(); }

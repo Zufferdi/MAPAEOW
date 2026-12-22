@@ -229,6 +229,11 @@ jobs:
         continue-on-error: true
         run: python -u scripts/export_ftm.py
 
+      - name: Pages d'aperçu de partage (une par lieu)
+        # partage/<lieu>.html : titre « Lieu — N enquêtes » pour les aperçus de lien. Non bloquant.
+        continue-on-error: true
+        run: python -u scripts/build_share_pages.py
+
       - name: Archivage des sources (Wayback Machine)
         # Copie des enquêtes et des rapports PDF sur l'Internet Archive ; quelques
         # demandes par run, le reste au run suivant. Non bloquant.
@@ -244,6 +249,10 @@ jobs:
           github.event.inputs.match_sanctions != 'false'
         continue-on-error: true
         run: python -u scripts/match_sanctions.py
+
+      - name: État de la base (data/etat.json, page etat.html)
+        continue-on-error: true
+        run: python -u scripts/build_status.py
 
       - name: Inspect outputs
         if: always()
@@ -280,6 +289,8 @@ jobs:
           [ -f curation/relations.json ] && git add curation/relations.json
           [ -f revue/relations_review.md ] && git add revue/relations_review.md
           [ -d export ] && git add export/
+          [ -d partage ] && git add -A partage/
+          [ -f data/etat.json ] && git add data/etat.json
           [ -d cache ] && git ls-files --others --exclude-standard cache/ | xargs -r git add
           [ -d cache ] && git add -u cache/
           [ -f curation/place_aliases.json ] && git add curation/place_aliases.json

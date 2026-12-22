@@ -10,11 +10,16 @@
   applyI18n();
 
   // 2. Charge les données (data/data.json + data/entities.json + summaries.json en parallèle)
-  const [dataResult, entitiesResult, summariesResult] = await Promise.all([
+  const [dataResult, entitiesResult, summariesResult, reperes, visites] = await Promise.all([
     loadData(),
     loadEntities(),
     loadSummaries(),
+    fetch('./curation/reperes.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null),
+    fetch('./curation/visites.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null),
   ]);
+  // Repères de la frise et visites guidées par thème (fichiers de curation, optionnels)
+  REPERES = (reperes && reperes.reperes) || [];
+  VISITES = (visites && visites.visites) || [];
   if (!dataResult) { showLoadError(); return; }
   DATA = dataResult;
   ENTITIES = entitiesResult;
