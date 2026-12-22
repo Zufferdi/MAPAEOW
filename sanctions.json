@@ -5,10 +5,13 @@
   "license": "OpenSanctions, CC BY-NC 4.0",
   "threshold": 90.0,
   "targets_count": 65857,
-  "entities_count": 402,
+  "entities_count": 422,
   "confirmed": 107,
-  "candidate": 12,
+  "candidate": 17,
   "unknown_confirmed_ids": 0,
+  "delisted": 0,
+  "to_review": 19,
+  "changes": [],
   "_doc": "status=confirmed : validé dans sanctions_curation.json (affiché). status=candidate : correspondance de nom NON vérifiée (jamais affichée)."
  },
  "entities": {
@@ -867,6 +870,36 @@
     }
    ]
   },
+  "bois rouge": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-Y2rNkbkf7gkscGgia6k3yi",
+     "name": "Bois Rouge Sarlu",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "cf",
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Canadian Consolidated Autonomous Sanctions List",
+      "UK FCDO Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "613/2025 - вчинення іноземною державою, іноземною юридичною особою, юридичною особою, яка знаходиться під контролем іноземної юридичної особи чи фізичної особи-нерезидента, іноземцем, особою без громадянства, а також суб’єктами, які здійснюють терористичну діяльність, дій, зазначених у пункті 1 частини першої цієї статті, стосовно іншої іноземної держави, громадян чи юридичних осіб останньої - active - 2025-08-23 - 2035-08-23",
+      "RUSSIA-EO14024 - Executive Order 14024 (Russia) - 2023-09-14",
+      "Russia / Russie - 1, Part 2 - 2025-03-01",
+      "\"The Central African Republic (Sanctions) (EU Exit) Regulations 2020 - WIG is an involved person under the Central African Republic (Sanctions) (EU Exit) Regulations 2020 as 1) it is associated with, a person who has been involved in a relevant activity, namely the Wagner Group. The Wagner Group is \ninvolved with policy or activity which undermines or threatens the peace, stability and security of the Central African Republic. 2) WIG is or has been involved with policy or activity which undermines or threatens the peace, stability and security of the Central African Republic. - WIG is an involved person under the Central African Republic (Sanctions) (EU Exit) Regulations 2020 as 1) it is associated with, a person who has been involved in a relevant activity, namely the Wagner Group. The Wagner Group is  involved with policy or activity which undermines or threatens the peace, stability and security of the Central African Republic. 2) WIG is or has been involved with policy or activity which undermines or threatens the peace, stability and security of the Central African Republic. - 2024-06-13\""
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-Y2rNkbkf7gkscGgia6k3yi/"
+    }
+   ]
+  },
   "midas resources": {
    "status": "confirmed",
    "matches": [
@@ -1214,6 +1247,51 @@
       "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41 - Mikhail Dorofeev is the Deputy Chairman of PSB Bank, a systemically important financial institution. PSB is a Russian state-owned bank which supports the Russian military-industrial complex and is the co-owner of the A7 network, a service enabling cross-border payments. Mikhail Dorofeev has implemented major projects of PSB Bank, including expanding the operations of the A7 network within Russia and abroad, specifically to Nigeria and Zimbabwe. The banking sector is a sector providing substantial revenue to the Government of the Russian Federation. Therefore, Mikhail Dorofeev is involved in an economic sector providing a substantial source of revenue to the Government of the Russian Federation, which is responsible for the annexation of Crimea and the destabilisation of Ukraine. Moreover, Mikhail Dorofeev is associated with PSB Bank, which is supporting materially and financially Russian decision-makers responsible for the annexation of Crimea and the destabilisation of Ukraine, and which is conducting transactions with the separatist groups in the Donbas region of Ukraine. - 2026-11-04"
      ],
      "url": "https://www.opensanctions.org/entities/NK-CT8uEGewKZctnvjxatgbZ8/"
+    }
+   ]
+  },
+  "psb": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-Q2UkkGgQpeU7femaMrXgEX",
+     "name": "Promsvyazbank PJSC",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "cn",
+      "in",
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "EU Sanctions Map",
+      "French National Asset Freezing System",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "New Zealand Russia Sanctions",
+      "Singapore Targeted Financial Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "US FinCEN 311 and 9714 Special Measures",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2024/2455 du 12/09/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/260 du 23/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2025/1894 du 12/09/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - PSB Bank (anciennement PROMSVYAZBANK) est une banque d’État russe apportant un soutien financier au secteur russe de la défense et à l’armée russe, qui est responsable du déploiement massif de troupes russes le long de la frontière avec l’Ukraine et de la présence de troupes russes dans la péninsule de Crimée. PSB Bank reçoit directement des instructions du président de la Fédération de Russie, Vladimir Poutine, et apporte donc un soutien financier et matériel aux décideurs russes responsables de la déstabilisation de l’est de l’Ukraine et de l’annexion illégale de la Crimée. PSB Bank exerce ses activités dans la péninsule de Crimée et dans d’autres territoires ukrainiens occupés par la Russie. En 2023, PSB Bank a procédé à l’achat de deux banques, détenues par la RPD et la RPL. Elle réalise donc des transactions avec les groupes séparatistes de la région du Donbas en Ukraine.",
+      "2022-02-26",
+      "2022-03-02",
+      "2023/571 (OJ L75 I) - 2023/1765 (OJ L226)",
+      "2025-07-01"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-Q2UkkGgQpeU7femaMrXgEX/"
     }
    ]
   },
@@ -2295,6 +2373,80 @@
       "Russia / Russie - 1, Part 1 - 2022-10-28"
      ],
      "url": "https://www.opensanctions.org/entities/Q4321847/"
+    }
+   ]
+  },
+  "sber": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-aaC24ZNjyjpsbJCy3UySv6",
+     "name": "JOINT STOCK COMPANY SBERBANK",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "ru",
+      "ua"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Sanctions Map",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "US OFAC Consolidated (non-SDN) List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "107/2021 - updated - 2021-03-19 - 2024-03-19",
+      "2022/1270 (OJ L193)",
+      "364/2022 - expired - 2022-05-24 - 2024-03-19",
+      "57/2018 - expired - 2018-03-06 - 2019-03-06",
+      "63/2017 - expired - 2017-03-15 - 2018-03-15"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-aaC24ZNjyjpsbJCy3UySv6/"
+    },
+    {
+     "os_id": "NK-gToaaA9V47RYhVzXFMUG74",
+     "name": "PUBLIC JOINT STOCK COMPANY SBERBANK OF RUSSIA",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "cn",
+      "in",
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "EU Council Official Journal Sanctioned Entities",
+      "EU ESMA Suspensions and Removals",
+      "EU Financial Sanctions Files (FSF)",
+      "EU Sanctions Map",
+      "French National Asset Freezing System",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "UK HMT/OFSI Investment Bans",
+      "US OFAC Consolidated (non-SDN) List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE)2022/1270 du 21/07/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Sberbank est un établissement financier majeur en Russie. La banque centrale russe est l'actionnaire majoritaire de Sberbank. Le PDG de la banque était le ministre russe de l'économie et du commerce sous la présidence de Poutine de 2000 à 2007, et le président du conseil de surveillance de la banque est le ministre russe des finances. Sberbank étant la plus grande banque de Russie (représentant environ un quart de l'ensemble des actifs bancaires russes et un tiers du capital bancaire) et étant détenue en grande partie par le gouvernement russe, elle génère en outre des revenus élevés pour le gouvernement russe. Sberbank est donc une entité ou un organisme apportant un soutien financier au gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine, et tirant avantage de ce gouvernement, ainsi qu'une personne morale, une entité ou un organisme ayant une activité dans des secteurs économiques qui constituent une source substantielle de revenus pour le gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine.",
+      "126/2018 - updated - 2018-05-14 - 2021-05-14",
+      "133/2017 - excluded - 2017-05-15",
+      "133/2017 - expired - 2017-05-15 - 2018-05-15",
+      "176/2018 - expired - 2018-06-21 - 2021-06-21"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/"
     }
    ]
   },
@@ -4232,6 +4384,67 @@
       "2020/184 (OJ L38I)"
      ],
      "url": "https://www.opensanctions.org/entities/Q24951097/"
+    }
+   ]
+  },
+  "leonid gorbachev": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "Q13478424",
+     "name": "Gorbachev Leonid",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "1968-10-26",
+     "datasets": [
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "26/2023 - active - 2023-01-23 - 2028-01-23"
+     ],
+     "url": "https://www.opensanctions.org/entities/Q13478424/"
+    }
+   ]
+  },
+  "alexander malkevich": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "Q4279423",
+     "name": "Alexander Aleksandrovich Malkevich",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "1975-06-14;1975-07-14",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Consolidated Travel Bans",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "Switzerland SECO Sanctions/Embargoes",
+      "UK FCDO Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "\"(UE) 2022/581 du 08/04/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Alexandre Malkevitch est un propagandiste russe, directeur général de la chaîne de télévision \"\"Sankt-Peterburg\"\", et premier vice-président de la commission du développement de la société de l’information, des médias et des communications de masse à la Chambre civique de la Fédération de Russie. Le 25 février 2022, Malkevitch a déclaré que l’agression militaire en cours contre l’Ukraine était une \"\"opération spéciale\"\" visant à dénazifier l’Ukraine et qu’il n’y avait pas d’objectif de prendre le contrôle du pays. Le 16 mars 2022, Malkevich a participé à la réunion de la Chambre civique de la Fédération de Russie sur le thème \"\"Escalade de la guerre de l’information: défendre les intérêts de la Russie\"\" où il a été discuté de l’importance qu’il y a à transmettre des informations fidèles afin que les gens puissent comprendre pourquoi la décision a été prise de mener une \"\"opération spéciale\"\" en Ukraine et quel est son objectif. Il soutient donc activement des actions ou des politiques qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine, ainsi que la stabilité et la sécurité en Ukraine.\"",
+      "2022/581 (OJ L110)",
+      "726/2022 - active - 2022-10-19 - 2032-10-19",
+      "Alexander Malkevich is a Russian propagandist, General Director of the St. Petersburg TV channel, and the First Deputy Chairman of the Public Chamber of the Russian Federation for the Development of the Information Community, Media and Mass Communications. On 25 February 2022, Malkevich stated that the ongoing military aggression against Ukraine is a ‘special operation’ to denazify Ukraine and that there is no goal of seizing the country. On 16 March 2022, Malkevich attended the meeting of the Public Chamber of the Russian Federation on the 'Information warfare escalation: defending Russia's interest', where it was discussed how important it is to convey truthful information so that people could understand why the decision was made to conduct a “special operation” in Ukraine and what its purpose is. He is therefore supporting actions or policies which undermine or threaten the territorial integrity, sovereignty and independence of Ukraine, as well as stability and security in Ukraine. - 2022-04-08",
+      "\"Alexandre Malkevitch est un propagandiste russe, directeur général de la chaîne de télévision \"\"Sankt-Peterburg\"\", et premier vice-président de la commission du développement de la société de l’information, des médias et des communications de masse à la Chambre civique de la Fédération de Russie. Le 25 février 2022, Malkevitch a déclaré que l’agression militaire en cours contre l’Ukraine était une \"\"opération spéciale\"\" visant à dénazifier l’Ukraine et qu’il n’y avait pas d’objectif de prendre le contrôle du pays. Le 16 mars 2022, Malkevich a participé à la réunion de la Chambre civique de la Fédération de Russie sur le thème \"\"Escalade de la guerre de l’information: défendre les intérêts de la Russie\"\" où il a été discuté de l’importance qu’il y a à transmettre des informations fidèles afin que les gens puissent comprendre pourquoi la décision a été prise de mener une \"\"opération spéciale\"\" en Ukraine et quel est son objectif. Il soutient donc activement des actions ou des politiques qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine, ainsi que la stabilité et la sécurité en Ukraine.\""
+     ],
+     "url": "https://www.opensanctions.org/entities/Q4279423/"
     }
    ]
   }

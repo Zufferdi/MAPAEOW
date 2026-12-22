@@ -4,6 +4,13 @@ _Généré le 2026-12-22 par `match_sanctions.py`._
 
 Correspondances de **nom** trouvées automatiquement : à vérifier (date de naissance, pays, fonctions) avant de les ajouter à `sanctions_curation.json` → `confirm` (ou `reject` pour un homonyme).
 
+## Bois Rouge (Wood International) (`bois rouge`, ORG, 7 mentions)
+> Société forestière du groupe Wagner en Centrafrique, au cœur de l'enquête « Come follow the redwood trees » ; remplacée en 2024 par Ripperwood selon des sources d'AEOW.
+
+| id | nom OpenSanctions | score | pays | naissance | listes |
+|---|---|---|---|---|---|
+| [`NK-Y2rNkbkf7gkscGgia6k3yi`](https://www.opensanctions.org/entities/NK-Y2rNkbkf7gkscGgia6k3yi/) | Bois Rouge Sarlu | 100.0 | cf, ru |  | Canadian Consolidated Autonomous Sanctions List, UK FCDO Sanctions List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL)… |
+
 ## Cour pénale internationale (CPI) (`cour pénale internationale`, ORG, 5 mentions)
 > Juridiction internationale de La Haye, cible récurrente des campagnes de Politology, notamment autour de l'affaire Figueira en Centrafrique.
 
@@ -17,6 +24,13 @@ Correspondances de **nom** trouvées automatiquement : à vérifier (date de nai
 | id | nom OpenSanctions | score | pays | naissance | listes |
 |---|---|---|---|---|---|
 | [`NK-CT8uEGewKZctnvjxatgbZ8`](https://www.opensanctions.org/entities/NK-CT8uEGewKZctnvjxatgbZ8/) | Mikhail DOROFEEV | 100.0 |  |  | Belgian Financial Sanctions, EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), French National Asset Freezing System… |
+
+## Promsvyazbank (PSB) (`psb`, ORG, 4 mentions)
+> Banque russe sanctionnée au service du complexe militaro-industriel ; son numéro deux, Mikhaïl Dorofeev, est venu à Madagascar en janvier 2026.
+
+| id | nom OpenSanctions | score | pays | naissance | listes |
+|---|---|---|---|---|---|
+| [`NK-Q2UkkGgQpeU7femaMrXgEX`](https://www.opensanctions.org/entities/NK-Q2UkkGgQpeU7femaMrXgEX/) | Promsvyazbank PJSC | 100.0 | cn, in, ru |  | Australian Sanctions Consolidated List, Belgian Financial Sanctions, Canadian Consolidated Autonomous Sanctions List, EU Council Official Journal Sanctioned Entities… |
 
 ## Andreï Andreïev (`andrey andreev`, PERSON, 3 mentions)
 > Ambassadeur de Russie à Madagascar, qui organise en octobre 2025 une rencontre avec le nouveau président Randrianirina.
@@ -79,6 +93,14 @@ Correspondances de **nom** trouvées automatiquement : à vérifier (date de nai
 |---|---|---|---|---|---|
 | [`ua-nsdc-37575-filatov-dmitro-mikolajovic`](https://www.opensanctions.org/entities/ua-nsdc-37575-filatov-dmitro-mikolajovic/) | Filatov Dmitrii | 100.0 | ru | 1985-12-10 | Ukraine NSDC State Register of Sanctions |
 
+## Sber (Sberbank) (`sber`, ORG, 2 mentions)
+> Banque publique russe sanctionnée ; a signé au printemps 2026 un partenariat avec Madagascar, négocié notamment par Roman Medvedev.
+
+| id | nom OpenSanctions | score | pays | naissance | listes |
+|---|---|---|---|---|---|
+| [`NK-aaC24ZNjyjpsbJCy3UySv6`](https://www.opensanctions.org/entities/NK-aaC24ZNjyjpsbJCy3UySv6/) | JOINT STOCK COMPANY SBERBANK | 100.0 | ru, ua |  | Australian Sanctions Consolidated List, Belgian Financial Sanctions, Canadian Consolidated Autonomous Sanctions List, EU Sanctions Map… |
+| [`NK-gToaaA9V47RYhVzXFMUG74`](https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/) | PUBLIC JOINT STOCK COMPANY SBERBANK OF RUSSIA | 100.0 | cn, in, ru |  | EU Council Official Journal Sanctioned Entities, EU ESMA Suspensions and Removals, EU Financial Sanctions Files (FSF), EU Sanctions Map… |
+
 ## Mouvement pour le salut de l'Azawad (MSA) (`mouvement pour le salut de lazawad`, ORG, 2 mentions)
 > Groupe armé du nord du Mali dirigé par Moussa Ag Acharatoumane, allié de la junte et de l'Africa Corps.
 
@@ -110,4 +132,18 @@ Correspondances de **nom** trouvées automatiquement : à vérifier (date de nai
 | [`NK-NKAfQGcKFzeRHncqXwDi57`](https://www.opensanctions.org/entities/NK-NKAfQGcKFzeRHncqXwDi57/) | Hamed Zargar Bab Aldashti | 90.0 | ae, ir | 1977-04-27 | Taiwan Strategic High-Tech Commodities Entity List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL) |
 | [`NK-njaEFhuZrRqVhzyJZhGXvF`](https://www.opensanctions.org/entities/NK-njaEFhuZrRqVhzyJZhGXvF/) | Hamed Ghashghavi | 90.0 | ir | 1989-04-23 | Taiwan Strategic High-Tech Commodities Entity List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL) |
 | [`NK-9M3nUpJWE92nEEEraJehTZ`](https://www.opensanctions.org/entities/NK-9M3nUpJWE92nEEEraJehTZ/) | Hamed Dehghan | 90.0 | ir | 1985-02-06 | Taiwan Strategic High-Tech Commodities Entity List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL) |
+
+## Léonide Gorbatchev (« Léonide de Kline ») (`leonid gorbachev`, PERSON, 1 mentions)
+> Métropolite orthodoxe russe, ancien exarque pour l'Afrique (2021-2023), surnommé « le Prigojine en soutane » pour ses liens avec le groupe Wagner.
+
+| id | nom OpenSanctions | score | pays | naissance | listes |
+|---|---|---|---|---|---|
+| [`Q13478424`](https://www.opensanctions.org/entities/Q13478424/) | Gorbachev Leonid | 100.0 | ru | 1968-10-26 | Ukraine NSDC State Register of Sanctions |
+
+## Alexandre Malkevitch (`alexander malkevich`, PERSON, 1 mentions)
+> Ancien membre d'Africa Politology à l'époque de Prigojine, sous sanctions internationales ; auteur en 2025 d'un documentaire de propagande visant les Églises occidentales.
+
+| id | nom OpenSanctions | score | pays | naissance | listes |
+|---|---|---|---|---|---|
+| [`Q4279423`](https://www.opensanctions.org/entities/Q4279423/) | Alexander Aleksandrovich Malkevich | 100.0 | ru | 1975-06-14;1975-07-14 | Australian Sanctions Consolidated List, Belgian Financial Sanctions, Canadian Consolidated Autonomous Sanctions List, EU Consolidated Travel Bans… |
 
