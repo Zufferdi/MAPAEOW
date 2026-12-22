@@ -7,7 +7,8 @@ relations.json avec le statut « proposed » : rien n'est publié avant validati
 
     python extract_relations.py --series "Madagascar" [--prefix mdg] [--dry-run]
 
---series : mot ou expression qui sélectionne les enquêtes (titre ou texte).
+--series : mot ou expression qui sélectionne les enquêtes (titre ou texte),
+ou « toutes » : toutes les enquêtes qui n'ont encore aucune relation.
 Une version par enquête est lue (anglais de préférence). Les relations déjà
 présentes (même source, type, cible), y compris écartées, ne sont pas reproposées.
 """
@@ -62,8 +63,15 @@ def entity_matcher(entities: list[dict], curation: dict):
     return names, rx
 
 
-def series_sentences(series: str) -> list[dict]:
+DRIVE_RE = re.compile(r"drive\.google\.com/(?:file/d/|open\?id=)([\w-]{20,})")
+ALL = {"*", "toutes", "all", "tout"}
+
+
+def series_sentences(series: str, covered_groups: set | None = None) -> list[dict]:
+    """Phrases reliant ≥ 2 entités. series : mot-clé (titre ou texte), ou « toutes » pour
+    toutes les enquêtes qui n'ont encore aucune relation. Rapports PDF liés compris."""
     posts = json.loads(Path("cache/articles.json").read_text("utf-8"))
+    reports = json.loads(Path("cache/reports.json").read_text("utf-8")) if Path("cache/reports.json").exists() else {}
     arts = {a["id"]: a for a in json.loads(Path("data.json").read_text("utf-8"))["articles"]}
     entities = json.loads(Path("entities.json").read_text("utf-8"))["entities"]
     curation = json.loads(Path("entities_curation.json").read_text("utf-8"))
@@ -75,21 +83,33 @@ def series_sentences(series: str) -> list[dict]:
         if not a:
             continue
         text = clean(p["content"]["rendered"])
-        if q not in text.lower() and q not in a["title"].lower():
+        if q in ALL:
+            if (a.get("group") or a["id"]) in (covered_groups or set()):
+                continue
+        elif q not in text.lower() and q not in a["title"].lower():
             continue
         groups.setdefault(a.get("group") or a["id"], []).append((a, text))
     out = []
     for versions in groups.values():
         versions.sort(key=lambda v: {"en": 0, "fr": 1}.get(v[0]["lang"], 2))
         a, text = versions[0]
-        for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Þ“\"«])", text):
-            keys = []
-            for m in rx.finditer(s):
-                k = names[m.group(1).lower()]
-                if k not in keys:
-                    keys.append(k)
-            if len(keys) >= 2 and len(s) < 700:
-                out.append({"article": a["id"], "entities": keys, "s": s})
+        post = next(p for p in posts if p.get("slug") == a["id"])
+        docs = [("article", text)]
+        for fid in dict.fromkeys(DRIVE_RE.findall(post["content"]["rendered"])):
+            t = (reports.get(fid) or {}).get("text") or ""
+            if t.strip():
+                docs.append(("pdf", re.sub(r"\s+", " ", t)))
+        seen = set()
+        for kind, body in docs:
+            for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Þ“\"«])", body):
+                keys = []
+                for m in rx.finditer(s):
+                    k = names[m.group(1).lower()]
+                    if k not in keys:
+                        keys.append(k)
+                if len(keys) >= 2 and len(s) < 800 and s[:100] not in seen:
+                    seen.add(s[:100])
+                    out.append({"article": a["id"], "entities": keys, "s": s, "kind": kind})
     return out
 
 
@@ -125,7 +145,11 @@ def main() -> int:
 
     doc = json.loads(Path("relations.json").read_text("utf-8"))
     types, rels = doc["types"], doc["relations"]
-    sentences = series_sentences(args.series)
+    covered = None
+    if args.series.lower() in ALL:
+        arts = {a["id"]: a for a in json.loads(Path("data.json").read_text("utf-8"))["articles"]}
+        covered = {(arts[r["article"]].get("group") or r["article"]) for r in rels if r.get("article") in arts}
+    sentences = series_sentences(args.series.lower() if args.series.lower() in ALL else args.series, covered)
     print(f"[relations] {len(sentences)} phrases relient au moins deux entités")
     api_key = os.environ.get("ANTHROPIC_API_KEY", "")
     if args.dry_run or not api_key:
@@ -151,9 +175,12 @@ def main() -> int:
             n += 1
             added += 1
             ev = s["s"] if len(s["s"]) <= 420 else s["s"][:417].rsplit(" ", 1)[0] + "…"
-            rels.append({"id": f"{args.prefix}-{n:03d}", "source": src, "type": typ, "target": tgt,
-                         "period": p.get("period") or "", "article": s["article"], "evidence": ev,
-                         "status": "proposed", "by": "claude"})
+            rel = {"id": f"{args.prefix}-{n:03d}", "source": src, "type": typ, "target": tgt,
+                   "period": p.get("period") or "", "article": s["article"], "evidence": ev,
+                   "status": "proposed", "by": "claude"}
+            if s.get("kind") == "pdf":
+                rel["from"] = "rapport PDF"
+            rels.append(rel)
     Path("relations.json").write_text(json.dumps(doc, ensure_ascii=False, indent=2), "utf-8")
     print(f"[relations] {added} relation(s) proposée(s) ajoutée(s) à relations.json")
     return 0

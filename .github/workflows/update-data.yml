@@ -44,7 +44,7 @@ on:
         type: string
         default: "2"
       relations_series:
-        description: "Proposer des relations pour une série d'enquêtes (mot-clé, ex. Madagascar ; vide = non). Claude API, à valider ensuite"
+        description: "Proposer des relations : mot-clé d'une série (ex. Madagascar) ou « toutes » (enquêtes sans relations) ; vide = non. Claude API, à valider ensuite"
         type: string
         default: ""
       relations_prefix:
@@ -226,7 +226,7 @@ jobs:
         # demandes par run, le reste au run suivant. Non bloquant.
         continue-on-error: true
         timeout-minutes: 15
-        run: python -u archive_sources.py --max-new 12
+        run: python -u archive_sources.py --max-new 25
 
       - name: Match sanctions (OpenSanctions)
         # Sur schedule : toujours. Sur dispatch : selon input (défaut oui).

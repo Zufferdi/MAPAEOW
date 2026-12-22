@@ -44,7 +44,8 @@ def _norm(s: str) -> str:
 
 
 def _title_tokens(title: str) -> set[str]:
-    words = re.findall(r"[\w’']+", re.sub(r"&#?\w+;", " ", title))
+    # Les apostrophes séparent les mots : « l’Ukraine » donne « ukraine »
+    words = re.findall(r"\w+", re.sub(r"&#?\w+;", " ", title))
     out = set()
     for w in words:
         n = _norm(w).strip("’'")

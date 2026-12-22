@@ -140,7 +140,7 @@ l'équipe les **valide** ; seules les relations validées apparaissent dans l'in
   enquête, avec le passage. Dans `relations.json`, passer `status` à `validated` ou `rejected`
   (garder les écartées : elles ne seront pas reproposées).
 - Nouvelle série : Actions → Update map data → Run workflow, champ « Proposer des relations »
-  (mot-clé, ex. `Madagascar`) et un préfixe (ex. `mdg`). Ou en local :
+  (mot-clé, ex. `Madagascar`, ou `toutes` pour toutes les enquêtes qui n'ont encore aucune relation) et un préfixe (ex. `mdg`). Ou en local :
   `python extract_relations.py --series Madagascar --prefix mdg`.
 - Règles : jamais de relation déduite ni de connaissance extérieure ; pas de lien vers des
   victimes, témoins, recrues ou sources ; une co-mention n'est pas une relation.
