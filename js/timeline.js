@@ -69,6 +69,7 @@ const Timeline = (() => {
       if (state.filters.categories.size && !state.filters.categories.has(a.category)) continue;
       if (state.focusGroup && groupOf(a) !== state.focusGroup) continue;
       if (!langOk(a)) continue;
+      if (a.source && a.source.type === 'onu') continue;   // rapports de l'ONU : pas des enquêtes
       const k = a.date.substring(0, 7);
       (seen[k] = seen[k] || new Set()).add((a.source && a.source.book) || groupOf(a));
     }

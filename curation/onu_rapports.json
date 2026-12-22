@@ -1,0 +1,25 @@
+{
+  "_doc": "Rapports finaux des groupes d'experts du Conseil de sécurité de l'ONU utilisés comme sources (scripts/build_un_sources.py). Version française. Ajouter un rapport : son symbole, le pays, la date. Il est lu au passage suivant du robot ; le texte n'est pas déposé dans le dépôt, seuls les lieux, les acteurs et les pages le sont.",
+  "rapports": [
+    {"symbol": "S/2019/608", "pays": "Centrafrique", "date": "2019-07-30"},
+    {"symbol": "S/2020/662", "pays": "Centrafrique", "date": "2020-07-08"},
+    {"symbol": "S/2021/569", "pays": "Centrafrique", "date": "2021-06-25"},
+    {"symbol": "S/2022/527", "pays": "Centrafrique", "date": "2022-06-29"},
+    {"symbol": "S/2023/360", "pays": "Centrafrique", "date": "2023-05-18"},
+    {"symbol": "S/2024/444", "pays": "Centrafrique", "date": "2024-06-10"},
+    {"symbol": "S/2025/385", "pays": "Centrafrique", "date": "2025-06-15"},
+    {"symbol": "S/2026/481", "pays": "Centrafrique", "date": "2026-06-01"},
+    {"symbol": "S/2019/914", "pays": "Libye", "date": "2019-12-09"},
+    {"symbol": "S/2021/229", "pays": "Libye", "date": "2021-03-08"},
+    {"symbol": "S/2022/427", "pays": "Libye", "date": "2022-05-27"},
+    {"symbol": "S/2023/673", "pays": "Libye", "date": "2023-09-15"},
+    {"symbol": "S/2024/914", "pays": "Libye", "date": "2024-12-13"},
+    {"symbol": "S/2026/224", "pays": "Libye", "date": "2026-03-24"},
+    {"symbol": "S/2021/714", "pays": "Mali", "date": "2021-08-06"},
+    {"symbol": "S/2022/595", "pays": "Mali", "date": "2022-08-03"},
+    {"symbol": "S/2023/578", "pays": "Mali", "date": "2023-08-03"},
+    {"symbol": "S/2023/93", "pays": "Soudan", "date": "2023-02-07"},
+    {"symbol": "S/2024/65", "pays": "Soudan", "date": "2024-01-15"},
+    {"symbol": "S/2025/239", "pays": "Soudan", "date": "2025-04-17"}
+  ]
+}

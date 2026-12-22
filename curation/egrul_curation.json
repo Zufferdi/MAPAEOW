@@ -1,0 +1,1 @@
+{"_doc": "Validation des fiches du registre russe des sociétés (EGRUL, via OpenSanctions) : scripts/match_egrul.py, revue dans revue/egrul_review.md. Clé de l entité → confirm / reject avec l identifiant OpenSanctions de la fiche."}

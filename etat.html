@@ -97,6 +97,8 @@ fetch('data/etat.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new 
     tile(S.to_verify, 'Sanctions à vérifier', 'correspondances de nom non confirmées', S.to_verify ? 'warn' : ''),
     tile(P.indexed, 'Rapports PDF lus', `${fmt(P.without_text)} sans texte · ${fmt(P.skipped)} écartés (pas AEOW / INPACT)`, P.without_text ? 'warn' : ''),
     tile(s.archives.archived, 'Copies d\'archive', 'Wayback Machine'),
+    ...(s.un_reports && s.un_reports.listed ? [tile(s.un_reports.read, 'Rapports de l\'ONU lus', `sur ${fmt(s.un_reports.listed)} listés (groupes d'experts)`, s.un_reports.read < s.un_reports.listed ? 'warn' : '')] : []),
+    ...(s.gold && s.gold.flows ? [tile(s.gold.flows, 'Flux d\'or (Comtrade)', `mis à jour le ${esc(fmtDate(s.gold.updated))}`)] : []),
     ...Object.entries(s.external || {}).map(([src, st]) => tile(st.confirmed, { wikidata: 'Fiches Wikidata', war: 'War & Sanctions', offshore: 'Offshore Leaks' }[src] || src,
       `confirmées · ${fmt(st.candidate)} à vérifier (revue/external_review.md)`, st.candidate ? 'warn' : '')),
   ].join('');

@@ -354,6 +354,7 @@
         <button data-layer="heat" class="active" data-i18n="layer_heatmap">Heatmap</button>
         <button data-layer="markers" class="active" data-i18n="layer_points">Points</button>
         <button data-layer="links" data-i18n="layer_links">Liens</button>
+        <button data-layer="gold" data-i18n="layer_gold" id="gold-btn" hidden data-i18n-title="layer_gold_title" title="Flux d'or déclarés (UN Comtrade)">Or</button>
         <button data-layer="cats" class="active" data-i18n="layer_cats">Catégories</button>
       </div>
       <div class="toggle-group" role="group" aria-label="Modes" data-i18n-aria="group_modes">
@@ -407,6 +408,10 @@
           <button class="legend-toggle" id="legend-toggle" aria-label="Replier" data-i18n-aria="aria_collapse">−</button>
         </div>
         <div class="legend-body">
+          <div class="legend-section" id="legend-gold" style="display:none">
+            <div class="legend-section-label" data-i18n="legend_gold">Flux d'or déclarés (UN Comtrade)</div>
+            <div class="legend-gold-text" id="legend-gold-text"></div>
+          </div>
           <div class="legend-section" id="legend-categories">
             <div class="legend-section-label" data-i18n="legend_categories">Couleur = catégorie principale</div>
             <div class="legend-cats" id="legend-cats"></div>
