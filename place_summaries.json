@@ -2,7 +2,7 @@
   "_meta": {
     "generated": "2026-12-22",
     "model": "claude-haiku-4-5-20251001",
-    "total_places": 250
+    "total_places": 251
   },
   "summaries": {
     "russie": {
@@ -2754,6 +2754,17 @@
         "output_tokens": 76
       },
       "en": "Seriya appears in investigations mapping Prigozhin's Concord holding company structure and its hundreds of subsidiary entities. The location is referenced through Russian corporate registry documents (ЕГРЮЛ) listing license details and business classifications associated with companies within the Wagner-linked Concord network, illustrating the complex administrative infrastructure used to operate these organizations."
+    },
+    "x79247": {
+      "fr": "Серия est mentionnée dans les deux enquêtes comme numéro de série figurant sur une licence d'exploitation d'objets de production chimiquement dangereux et explosifs, datant de novembre 2012. Ce document administratif russe est utilisé pour tracer les activités commerciales du groupe Concord et ses structures utilisées par le groupe Wagner.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 931,
+        "output_tokens": 67
+      },
+      "en": "Seria appears in investigations mapping Yevgeny Prigozhin's Concord holding company structure. The passages cite Russian administrative documents (EGRUL registry extracts) listing business licenses and registrations linked to entities within the Concord Group, illustrating the corporate infrastructure underlying Wagner's operations."
     }
   }
 }
