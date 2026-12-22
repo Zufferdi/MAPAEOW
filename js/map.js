@@ -448,11 +448,24 @@ function renderCategoryLegend() {
 }
 
 // Image d'article : version réduite via le CDN de WordPress.com quand c'est possible
+// Vignettes : servies par le CDN de WordPress (i0.wp.com, Jetpack), redimensionnées et en
+// cache. Chargées directement depuis alleyesonwagner.org, une partie était refusée par le
+// pare-feu du site (429 Too Many Requests) dès que la carte en affichait plusieurs à la fois.
 function thumbUrl(url, w) {
   if (!url) return '';
   if (/^https:\/\/i\d\.wp\.com\//.test(url)) return url.split('?')[0] + `?w=${w}`;
+  const m = url.match(/^https?:\/\/((?:www\.)?alleyesonwagner\.org\/wp-content\/uploads\/[^?#]+)/);
+  if (m) return `https://i0.wp.com/${m[1]}?w=${w}`;
   return url;
 }
+// Image introuvable : on retire la vignette au lieu d'afficher une image cassée
+document.addEventListener('error', ev => {
+  const img = ev.target;
+  if (!(img instanceof HTMLImageElement) || !img.matches('.article-thumb, .featured-thumb')) return;
+  const card = img.closest('.has-image');
+  if (card) card.classList.remove('has-image');
+  img.remove();
+}, true);
 
 // Les chapitres d'un livre comptent pour une seule source
 // Repères de la frise et visites guidées (curation/reperes.json, curation/visites.json)
