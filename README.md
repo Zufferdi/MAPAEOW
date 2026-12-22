@@ -371,6 +371,17 @@ sont relues ; après une modification de la curation, la validation est seulemen
   actionnaires **déjà dans l'index** sont repris (relations proposées dans
   `revue/egrul_review.md`), jamais les particuliers qui n'y figurent pas.
 
+### Couches de contexte et réseau des acteurs
+
+- **Menu « Couches »** (en-tête) : Points, Heatmap, Catégories, Liens, puis les couches de
+  contexte « Or » (UN Comtrade) et « Déforestation ».
+- **Déforestation** : tuiles publiques de Global Forest Watch (perte de couvert forestier,
+  Hansen / UMD), décodées dans le navigateur : seules les pertes des années choisies sur la frise
+  sont dessinées (par défaut 2018 à aujourd'hui). Aucune donnée n'est stockée dans le dépôt.
+- **Réseau d'un acteur** (index) : graphe généré pour chaque fiche à partir des relations
+  validées (trait plein, flèche dans le sens de la relation), des relations entre ses voisins, et
+  des entités souvent citées avec lui (pointillés). Clic sur un nœud : sa fiche.
+
 ### Curer les données
 
 `curation/place_aliases.json` est édité à la main. C'est le levier principal pour la
