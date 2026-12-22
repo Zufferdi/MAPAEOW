@@ -46,14 +46,6 @@ Correspondances de **nom** trouvées automatiquement : à vérifier (date de nai
 |---|---|---|---|---|---|
 | [`NK-9Jzh8ePUVqcjLfLQNUHqbd`](https://www.opensanctions.org/entities/NK-9Jzh8ePUVqcjLfLQNUHqbd/) | International Criminal Court | 100.0 | nl |  | US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL) |
 
-## Sber (Sberbank) (`sber`, ORG, 4 mentions)
-> Banque publique russe sanctionnée ; a signé au printemps 2026 un partenariat avec Madagascar, négocié notamment par Roman Medvedev.
-
-| id | nom OpenSanctions | score | pays | naissance | listes |
-|---|---|---|---|---|---|
-| [`NK-aaC24ZNjyjpsbJCy3UySv6`](https://www.opensanctions.org/entities/NK-aaC24ZNjyjpsbJCy3UySv6/) | JOINT STOCK COMPANY SBERBANK | 100.0 | ru, ua |  | Australian Sanctions Consolidated List, Belgian Financial Sanctions, Canadian Consolidated Autonomous Sanctions List, EU Sanctions Map… |
-| [`NK-gToaaA9V47RYhVzXFMUG74`](https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/) | PUBLIC JOINT STOCK COMPANY SBERBANK OF RUSSIA | 100.0 | cn, in, ru |  | EU Council Official Journal Sanctioned Entities, EU ESMA Suspensions and Removals, EU Financial Sanctions Files (FSF), EU Sanctions Map… |
-
 ## Mikhaïl Dorofeïev (`mikhail dorofeev`, PERSON, 4 mentions)
 > Directeur adjoint de PSB, banque russe de la défense, présent selon African Intelligence lors d'une réunion secrète à Antananarivo.
 
@@ -67,14 +59,6 @@ Correspondances de **nom** trouvées automatiquement : à vérifier (date de nai
 | id | nom OpenSanctions | score | pays | naissance | listes |
 |---|---|---|---|---|---|
 | [`NK-Q2UkkGgQpeU7femaMrXgEX`](https://www.opensanctions.org/entities/NK-Q2UkkGgQpeU7femaMrXgEX/) | Promsvyazbank PJSC | 100.0 | cn, in, ru |  | Australian Sanctions Consolidated List, Belgian Financial Sanctions, Canadian Consolidated Autonomous Sanctions List, EU Council Official Journal Sanctioned Entities… |
-
-## Ministry of Defence (`ministry of defence`, ORG, 3 mentions)
-
-| id | nom OpenSanctions | score | pays | naissance | listes |
-|---|---|---|---|---|---|
-| [`NK-Ymjdg2mDzGMXkx6MVVsPys`](https://www.opensanctions.org/entities/NK-Ymjdg2mDzGMXkx6MVVsPys/) | Ministry of Defense of Burma | 100.0 | mm |  | Canadian Consolidated Autonomous Sanctions List, US OFAC Specially Designated Nationals (SDN) List, US Trade Consolidated Screening List (CSL) |
-| [`NK-VkpdU6qsegzvbmymCe92aw`](https://www.opensanctions.org/entities/NK-VkpdU6qsegzvbmymCe92aw/) | Ministry of National Defence | 100.0 | kp |  | Argentina RePET Sanctions, Australian Sanctions Consolidated List, Belgian Financial Sanctions, EU Council Official Journal Sanctioned Entities… |
-| [`NK-jCBHogZtpVVPHwmQRVADPp`](https://www.opensanctions.org/entities/NK-jCBHogZtpVVPHwmQRVADPp/) | Ministry of Defence of the Russian Federation | 91.4 | ru |  | Australian Sanctions Consolidated List, Belgian Financial Sanctions, Canadian Consolidated Autonomous Sanctions List, EU Council Official Journal Sanctioned Entities… |
 
 ## Andreï Andreïev (`andrey andreev`, PERSON, 3 mentions)
 > Ambassadeur de Russie à Madagascar, qui organise en octobre 2025 une rencontre avec le nouveau président Randrianirina.
@@ -152,49 +136,20 @@ Correspondances de **nom** trouvées automatiquement : à vérifier (date de nai
 |---|---|---|---|---|---|
 | [`ua-nsdc-37575-filatov-dmitro-mikolajovic`](https://www.opensanctions.org/entities/ua-nsdc-37575-filatov-dmitro-mikolajovic/) | Filatov Dmitrii | 100.0 | ru | 1985-12-10 | Ukraine NSDC State Register of Sanctions |
 
-## Mouvement pour le salut de l'Azawad (MSA) (`mouvement pour le salut de lazawad`, ORG, 2 mentions)
-> Groupe armé du nord du Mali dirigé par Moussa Ag Acharatoumane, allié de la junte et de l'Africa Corps.
-
-| id | nom OpenSanctions | score | pays | naissance | listes |
-|---|---|---|---|---|---|
-| [`NK-SHgWpt8jnkJtoqb9Aq4Mtc`](https://www.opensanctions.org/entities/NK-SHgWpt8jnkJtoqb9Aq4Mtc/) | Machine Sazi Arak | 100.0 | ir |  | Belgian Financial Sanctions, EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), French National Asset Freezing System… |
-
-## Federal Financial Monitoring Service (`federal financial monitoring service`, ORG, 2 mentions)
-
-| id | nom OpenSanctions | score | pays | naissance | listes |
-|---|---|---|---|---|---|
-| [`NK-JQh4AbEuaTtrHaJtXKFpJK`](https://www.opensanctions.org/entities/NK-JQh4AbEuaTtrHaJtXKFpJK/) | Rosfinmonitoring | 100.0 | ru |  | Australian Sanctions Consolidated List, Belgian Financial Sanctions, Canadian Consolidated Autonomous Sanctions List, EU Council Official Journal Sanctioned Entities… |
-
-## Sberbank of Russia (`sberbank of russia`, ORG, 2 mentions)
+## Sber (Sberbank) (`sber`, ORG, 2 mentions)
+> Banque publique russe sanctionnée ; a signé au printemps 2026 un partenariat avec Madagascar, négocié notamment par Roman Medvedev.
 
 | id | nom OpenSanctions | score | pays | naissance | listes |
 |---|---|---|---|---|---|
 | [`NK-aaC24ZNjyjpsbJCy3UySv6`](https://www.opensanctions.org/entities/NK-aaC24ZNjyjpsbJCy3UySv6/) | JOINT STOCK COMPANY SBERBANK | 100.0 | ru, ua |  | Australian Sanctions Consolidated List, Belgian Financial Sanctions, Canadian Consolidated Autonomous Sanctions List, EU Sanctions Map… |
 | [`NK-gToaaA9V47RYhVzXFMUG74`](https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/) | PUBLIC JOINT STOCK COMPANY SBERBANK OF RUSSIA | 100.0 | cn, in, ru |  | EU Council Official Journal Sanctioned Entities, EU ESMA Suspensions and Removals, EU Financial Sanctions Files (FSF), EU Sanctions Map… |
 
-## Federal Security Service (`federal security service`, ORG, 2 mentions)
+## Mouvement pour le salut de l'Azawad (MSA) (`mouvement pour le salut de lazawad`, ORG, 2 mentions)
+> Groupe armé du nord du Mali dirigé par Moussa Ag Acharatoumane, allié de la junte et de l'Africa Corps.
 
 | id | nom OpenSanctions | score | pays | naissance | listes |
 |---|---|---|---|---|---|
-| [`NK-SV95ipkZgCiqjoerehGX8a`](https://www.opensanctions.org/entities/NK-SV95ipkZgCiqjoerehGX8a/) | Federal Security Service(FSB) | 100.0 | ru |  | Canadian Consolidated Autonomous Sanctions List, Japan METI End User List, Japan METI Russian List, New Zealand Russia Sanctions… |
-
-## Ministry of Culture of the Russian Federation (`ministry of culture of the russian federation`, ORG, 2 mentions)
-
-| id | nom OpenSanctions | score | pays | naissance | listes |
-|---|---|---|---|---|---|
-| [`NK-YEAT7g4EUKs2EpyezmzsEk`](https://www.opensanctions.org/entities/NK-YEAT7g4EUKs2EpyezmzsEk/) | Ministry of Culture of the Russian Federation | 100.0 | ru |  | Canadian Consolidated Autonomous Sanctions List |
-
-## State Research Institute of Aviation Systems (`state research institute of aviation systems`, ORG, 2 mentions)
-
-| id | nom OpenSanctions | score | pays | naissance | listes |
-|---|---|---|---|---|---|
-| [`NK-WMieijfzcJkgiNBtCJ8sqm`](https://www.opensanctions.org/entities/NK-WMieijfzcJkgiNBtCJ8sqm/) | State Research Institute of Aviation Systems State Research Center of the Russian Federation | 100.0 | ru |  | Canadian Consolidated Autonomous Sanctions List, EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), EU Sanctions Map… |
-
-## LLC ‘Military Industrial Company’ (`llc military industrial company`, ORG, 2 mentions)
-
-| id | nom OpenSanctions | score | pays | naissance | listes |
-|---|---|---|---|---|---|
-| [`NK-er3avzC3uaER3Avtpwvjxv`](https://www.opensanctions.org/entities/NK-er3avzC3uaER3Avtpwvjxv/) | LLC Military Industrial Company | 100.0 | ru |  | Australian Sanctions Consolidated List, Belgian Financial Sanctions, Canadian Consolidated Autonomous Sanctions List, EU Council Official Journal Sanctioned Entities… |
+| [`NK-SHgWpt8jnkJtoqb9Aq4Mtc`](https://www.opensanctions.org/entities/NK-SHgWpt8jnkJtoqb9Aq4Mtc/) | Machine Sazi Arak | 100.0 | ir |  | Belgian Financial Sanctions, EU Council Official Journal Sanctioned Entities, EU Financial Sanctions Files (FSF), French National Asset Freezing System… |
 
 ## Dmitry Savelyev (`dmitry savelyev`, PERSON, 2 mentions)
 > Député à la Douma, présent à la signature de l'accord avec Rossotrudnichestvo pour ouvrir des Maisons russes partenaires (avril 2024).

@@ -3,7 +3,7 @@
     "generated": "2026-12-22",
     "source": "https://alleyesonwagner.org/wp-json/wp/v2",
     "articles_count": 151,
-    "places_count": 286,
+    "places_count": 282,
     "languages": {
       "fr": 85,
       "en": 63,
@@ -15,11 +15,11 @@
       "type_filter": true
     },
     "filter_stats": {
-      "dropped_by_frequency": 1303,
+      "dropped_by_frequency": 1290,
       "dropped_by_type": 53
     },
     "reports": {
-      "articles_with_drive_pdfs": 25,
+      "articles_with_drive_pdfs": 23,
       "pdfs_indexed": 25
     }
   },
@@ -5287,6 +5287,26 @@
       "country_en": "Burkina Faso"
     },
     {
+      "id": "anefis",
+      "name": "Anéfis",
+      "country": "Mali",
+      "lat": 18.04589,
+      "lng": 0.602897,
+      "articles": [
+        "africa-flop",
+        "disarray-in-azawad",
+        "la-bataille-danefis-au-mali",
+        "lazawad-caillou-dans-la-botte-russe",
+        "ordre-de-debandade-en-azawad",
+        "wagner-peau-de-chagrin"
+      ],
+      "core": [
+        "la-bataille-danefis-au-mali"
+      ],
+      "name_en": "Anefis",
+      "country_en": "Mali"
+    },
+    {
       "id": "argentine",
       "name": "Argentine",
       "country": "Argentine",
@@ -5821,22 +5841,6 @@
         "la-bataille-danefis-au-mali"
       ],
       "name_en": "Aguelhok",
-      "country_en": "Mali"
-    },
-    {
-      "id": "anefis",
-      "name": "Anefis",
-      "country": "Mali",
-      "lat": 18.04589,
-      "lng": 0.602897,
-      "articles": [
-        "africa-flop",
-        "disarray-in-azawad",
-        "lazawad-caillou-dans-la-botte-russe",
-        "ordre-de-debandade-en-azawad"
-      ],
-      "core": [],
-      "name_en": "Anefis",
       "country_en": "Mali"
     },
     {
@@ -6946,22 +6950,6 @@
       "country_en": "Jordan"
     },
     {
-      "id": "anefis",
-      "name": "Anéfis",
-      "country": "Mali",
-      "lat": 18.04589,
-      "lng": 0.602897,
-      "articles": [
-        "la-bataille-danefis-au-mali",
-        "wagner-peau-de-chagrin"
-      ],
-      "core": [
-        "la-bataille-danefis-au-mali"
-      ],
-      "name_en": "Anefis",
-      "country_en": "Mali"
-    },
-    {
       "id": "ariana",
       "name": "Ariana",
       "country": "Tunisie",
@@ -7395,20 +7383,6 @@
       "country_en": "Ghana"
     },
     {
-      "id": "le-monde",
-      "name": "Le Monde",
-      "country": "Émirats arabes unis",
-      "lat": 25.2372679,
-      "lng": 55.1954942,
-      "articles": [
-        "car-prigozhins-blood-diamonds",
-        "one-year-of-wagner-in-mali"
-      ],
-      "core": [],
-      "name_en": "Le Monde",
-      "country_en": "United Arab Emirates"
-    },
-    {
       "id": "macina",
       "name": "Macina",
       "country": "Mali",
@@ -7694,23 +7668,6 @@
       "country_en": "Qatar"
     },
     {
-      "id": "russian",
-      "name": "Russian",
-      "country": "Venezuela",
-      "lat": 10.4960299,
-      "lng": -63.1718964,
-      "articles": [
-        "le-forum-international-sur-la-securite-de-la-russie-le-temps-de-la-confrontation",
-        "un-an-de-wagner-au-mali"
-      ],
-      "core": [
-        "le-forum-international-sur-la-securite-de-la-russie-le-temps-de-la-confrontation",
-        "un-an-de-wagner-au-mali"
-      ],
-      "name_en": "Russian",
-      "country_en": "Venezuela"
-    },
-    {
       "id": "rwanda",
       "name": "Rwanda",
       "country": "Rwanda",
@@ -7930,23 +7887,6 @@
       ],
       "name_en": "Zemio",
       "country_en": "Central African Republic"
-    },
-    {
-      "id": "x73096",
-      "name": "Серия",
-      "country": "Bélarus",
-      "lat": 51.525108,
-      "lng": 28.72702,
-      "articles": [
-        "wagner-like-nobodys-business",
-        "wagner-peau-de-chagrin"
-      ],
-      "core": [
-        "wagner-like-nobodys-business",
-        "wagner-peau-de-chagrin"
-      ],
-      "name_en": "Серия",
-      "country_en": "Belarus"
     },
     {
       "id": "bamingui-bangoran",

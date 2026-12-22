@@ -5,14 +5,14 @@
   "license": "OpenSanctions, CC BY-NC 4.0",
   "threshold": 90.0,
   "targets_count": 65827,
-  "entities_count": 475,
+  "entities_count": 452,
   "confirmed": 107,
-  "candidate": 38,
+  "candidate": 31,
   "unknown_confirmed_ids": 0,
   "delisted": 0,
-  "to_review": 40,
+  "to_review": 33,
   "changes": [],
-  "_doc": "status=confirmed : validé dans sanctions_curation.json (affiché). status=candidate : correspondance de nom NON vérifiée (jamais affichée)."
+  "_doc": "status=confirmed : validé dans curation/sanctions_curation.json (affiché). status=candidate : correspondance de nom NON vérifiée (jamais affichée)."
  },
  "entities": {
   "wagner group": {
@@ -46,11 +46,11 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "\"(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2026/2665 du 01/12/2026 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2022/2374 du 05/12/2022 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2021/2195 du 13/12/2021 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Le groupe Wagner est une entité militaire privée établie en Russie, dépourvue de la personnalité juridique",
-      "il a été créé en 2014 pour succéder au Corps slave. Il a été dirigé par Dimitriy Utkin et financé par Yevgeny Prigozhin. Le groupe Wagner finance et mène ses opérations via la mise sur pied d’entités locales et avec le soutien des gouvernements locaux. Le groupe Wagner est responsable de graves atteintes aux droits de l’homme en Ukraine, en Syrie, en Libye, en République centrafricaine (RCA), au Soudan, au Mali et au Mozambique, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires. Entité associée: Afrika Corps\"",
       "\"(UE) 2024/849 du 12/03/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/755 du 13/04/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Personnes associées: Pavel Prigozhin",
       "Mikhaïl Vatanin  - Le groupe Wagner est une entité militaire privée basée en Russie dépourvue de la personnalité juridique",
-      "il a été créé en 2014 pour succéder au Corps slave. Il est dirigé par Pavel Prigozhin et Mikhail Vatanin. Le groupe Wagner finance et mène ses opérations via la mise sur pied d’entités locales et avec le soutien des gouvernements locaux. Le groupe Wagner a été le fer de lance des attaques contre les villes ukrainiennes de Soledar et de Bakhmout en janvier 2023 et il participe activement à la guerre d’agression menée par la Russie contre l’Ukraine. Le groupe Wagner est donc responsable du soutien matériel apporté aux actions qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.\""
+      "il a été créé en 2014 pour succéder au Corps slave. Il est dirigé par Pavel Prigozhin et Mikhail Vatanin. Le groupe Wagner finance et mène ses opérations via la mise sur pied d’entités locales et avec le soutien des gouvernements locaux. Le groupe Wagner a été le fer de lance des attaques contre les villes ukrainiennes de Soledar et de Bakhmout en janvier 2023 et il participe activement à la guerre d’agression menée par la Russie contre l’Ukraine. Le groupe Wagner est donc responsable du soutien matériel apporté aux actions qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.\"",
+      "\"(UE) 2026/2665 du 01/12/2026 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2022/2374 du 05/12/2022 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2021/2195 du 13/12/2021 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Le groupe Wagner est une entité militaire privée établie en Russie, dépourvue de la personnalité juridique",
+      "il a été créé en 2014 pour succéder au Corps slave. Il a été dirigé par Dimitriy Utkin et financé par Yevgeny Prigozhin. Le groupe Wagner finance et mène ses opérations via la mise sur pied d’entités locales et avec le soutien des gouvernements locaux. Le groupe Wagner est responsable de graves atteintes aux droits de l’homme en Ukraine, en Syrie, en Libye, en République centrafricaine (RCA), au Soudan, au Mali et au Mozambique, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires. Entité associée: Afrika Corps\""
      ],
      "url": "https://www.opensanctions.org/entities/Q36597284/"
     }
@@ -87,8 +87,8 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2024/849 du 12/03/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/658 du 21/04/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2025/527 du 14/03/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Entités associées: groupe Wagner, Internet Research Agency, Concord company group, Concord Management and Consulting LLC, Megaline LLC Nationalité: russe Sexe: masculin Yevgeniy Prigozhin était un homme d’affaires russe influent entretenant des liens étroits avec le président de la Fédération de Russie, Vladimir Poutine, et le ministère russe de la défense. Il serait décédé dans un accident d’avion le 23 août 2023. Il a publiquement confirmé avoir fondé le groupe Wagner, une entité militaire non constituée en société basée en Russie, responsable du déploiement de mercenaires du groupe Wagner en Ukraine. En 2022, une société par actions dénommée “PMC Wagner Center” a été créée et enregistrée à Saint-Pétersbourg, dans le but de “créer un environnement propice à la naissance de nouvelles idées permettant d’améliorer les capacités de défense de la Russie”. Le groupe Wagner, dirigé par Yevgeniy Prigozhin, a joué un rôle important dans les combats et l’occupation des territoires dans l’est de l’Ukraine. Concord, également connue sous la dénomination de KOMBINAT PITANIYA KONKORD OOO, une société que Prigozhin a fondée et détenue jusqu’en novembre 2019, et un groupe d’autres sociétés qui lui sont liées, y compris Concord Management and Consulting LLC et Megaline LLC, ont bénéficié d’importants contrats publics avec le ministère russe de la défense à la suite de l’annexion illégale de la Crimée par la Fédération de Russie et de l’occupation de l’est de l’Ukraine par des séparatistes soutenus par la Russie. Yevgeniy Prigozhin était un homme d’affaires influent exerçant des activités en Russie. Il était également responsable d’actions qui ont compromis et menacé l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine et a activement mis en œuvre ces actions. En outre, il a tiré avantage de décideurs russes responsables de l’annexion de la Crimée ou de la déstabilisation de l’est de l’Ukraine. Le fils de Yevgeniy Prigozhin, Pavel Prigozhin, est le principal héritier et bénéficiaire de ses avoirs, de ses biens et de ses propriétés. Pavel Prigozhin est inscrit sur la liste de l’Union pour son implication dans des opérations militaires contre l’Ukraine. Par conséquent, il convient de maintenir Yevgeniy Prigozhin sur la liste des personnes physiques ou morales, des entités ou des organismes faisant l’objet d’un gel des avoirs ou d’une interdiction de mise à disposition de fonds et de ressources économiques, étant donné qu’il est probable que les avoirs concernés serviraient autrement au financement de la guerre d’agression menée par la Russie contre l’Ukraine ou d’autres actions compromettant ou menaçant l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
-      "2023/1765 (OJ L226) - 2024/849 (OJ L13032024) - 2022/658 (OJ L120)",
+      "(UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2025/527 du 14/03/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2024/849 du 12/03/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/658 du 21/04/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Entités associées: groupe Wagner, Internet Research Agency, Concord company group, Concord Management and Consulting LLC, Megaline LLC Nationalité: russe Sexe: masculin Yevgeniy Prigozhin était un homme d’affaires russe influent entretenant des liens étroits avec le président de la Fédération de Russie, Vladimir Poutine, et le ministère russe de la défense. Il serait décédé dans un accident d’avion le 23 août 2023. Il a publiquement confirmé avoir fondé le groupe Wagner, une entité militaire non constituée en société basée en Russie, responsable du déploiement de mercenaires du groupe Wagner en Ukraine. En 2022, une société par actions dénommée “PMC Wagner Center” a été créée et enregistrée à Saint-Pétersbourg, dans le but de “créer un environnement propice à la naissance de nouvelles idées permettant d’améliorer les capacités de défense de la Russie”. Le groupe Wagner, dirigé par Yevgeniy Prigozhin, a joué un rôle important dans les combats et l’occupation des territoires dans l’est de l’Ukraine. Concord, également connue sous la dénomination de KOMBINAT PITANIYA KONKORD OOO, une société que Prigozhin a fondée et détenue jusqu’en novembre 2019, et un groupe d’autres sociétés qui lui sont liées, y compris Concord Management and Consulting LLC et Megaline LLC, ont bénéficié d’importants contrats publics avec le ministère russe de la défense à la suite de l’annexion illégale de la Crimée par la Fédération de Russie et de l’occupation de l’est de l’Ukraine par des séparatistes soutenus par la Russie. Yevgeniy Prigozhin était un homme d’affaires influent exerçant des activités en Russie. Il était également responsable d’actions qui ont compromis et menacé l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine et a activement mis en œuvre ces actions. En outre, il a tiré avantage de décideurs russes responsables de l’annexion de la Crimée ou de la déstabilisation de l’est de l’Ukraine. Le fils de Yevgeniy Prigozhin, Pavel Prigozhin, est le principal héritier et bénéficiaire de ses avoirs, de ses biens et de ses propriétés. Pavel Prigozhin est inscrit sur la liste de l’Union pour son implication dans des opérations militaires contre l’Ukraine. Par conséquent, il convient de maintenir Yevgeniy Prigozhin sur la liste des personnes physiques ou morales, des entités ou des organismes faisant l’objet d’un gel des avoirs ou d’une interdiction de mise à disposition de fonds et de ressources économiques, étant donné qu’il est probable que les avoirs concernés serviraient autrement au financement de la guerre d’agression menée par la Russie contre l’Ukraine ou d’autres actions compromettant ou menaçant l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
+      "2023/1765 (OJ L226) - 2022/658 (OJ L120) - 2024/849 (OJ L13032024)",
       "726/2022 - active - 2022-10-19 - 2027-10-19",
       "726/2022 - active - 2022-10-19 - 2032-10-19",
       "82/2019 - expired - 2019-03-19 - 2022-03-19"
@@ -212,7 +212,7 @@
       "2021-03-16",
       "2022/2476 (OJ L322-I)",
       "445/2025 - рішення та регламенти Ради Європейського Союзу щодо забезпечення національних інтересів та національної безпеки України - active - 2025-06-29 - 2035-06-29",
-      "CYBER2 - CAATSA - Section 224 - Executive Order 13382 (Non-proliferation) - Executive Order 13757 (Cyber) - Executive Order 14024 (Russia) - 2016-12-29"
+      "CYBER2 - Executive Order 13382 (Non-proliferation) - CAATSA - Section 224 - Executive Order 14024 (Russia) - Executive Order 13757 (Cyber) - 2016-12-29"
      ],
      "url": "https://www.opensanctions.org/entities/NK-NwUUM8xBNfFGFV7wEPWXRA/"
     }
@@ -272,7 +272,7 @@
       "726/2022 - active - 2022-10-19 - 2032-10-19",
       "Entity List (EL) - Bureau of Industry and Security - All items subject to the EAR.  (See §§ 734.9(g),3 746.8(a)(3), and 744.21(b) of the EAR) - 2022-03-03",
       "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41 - 2022-03-04",
-      "RUSSIA-EO14024 - Executive Order 13662 (Ukraine) - Executive Order 14024 (Russia) - 2023-05-19"
+      "RUSSIA-EO14024 - Executive Order 14024 (Russia) - Executive Order 13662 (Ukraine) - 2023-05-19"
      ],
      "url": "https://www.opensanctions.org/entities/NK-djB6yYr6UQPtgLAZwguYYw/"
     }
@@ -302,7 +302,7 @@
      ],
      "sanctions": [
       "191/2023 - active - 2023-04-01 - 2033-04-01",
-      "CYBER2 - Executive Order 13382 (Non-proliferation) - CAATSA - Section 224 - Executive Order 13757 (Cyber) - Executive Order 14024 (Russia) - Executive Order 14078 (Hostages) - 2016-12-29",
+      "CYBER2 - Executive Order 13382 (Non-proliferation) - CAATSA - Section 224 - Executive Order 14078 (Hostages) - Executive Order 13757 (Cyber) - Executive Order 14024 (Russia) - 2016-12-29",
       "Entity List (EL) - Bureau of Industry and Security - All items subject to the EAR, apart from items that are related to transactions that are authorized by the Department of the Treasury’s Office of Foreign Assets Control pursuant to General License No. 1B of March 2, 2021.  (See §§ 734.9(g),3 746.8(a)(3), and 744.21(b) of the EAR) - 2017-01-04",
       "Involved in the undermining of Ukraine’s sovereignty and territorial integrity - Sanctioned - 2023-05-05",
       "Russia / Russie - 1, Part 2 - 2023-02-23"
@@ -339,9 +339,9 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Dimitri Sytii joue un rôle de premier plan au sein du groupe Wagner en République centrafricaine (RCA) et entretenait des liens étroits avec Yevgeny Prigozhin. Il est chargé de mener la politique d’influence du groupe Wagner en RCA. Il est à la tête de la branche locale de la Maison russe, le bras culturel du ministère russe des affaires étrangères. Le groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. Compte tenu de sa position influente en RCA et de son rôle dirigeant au sein du groupe Wagner, il est responsable de graves atteintes aux droits de l’homme commises par le groupe Wagner en RCA.",
+      "(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Dimitri Sytii joue un rôle de premier plan au sein du groupe Wagner en République centrafricaine (RCA) et entretenait des liens étroits avec Yevgeny Prigozhin. Il est chargé de mener la politique d’influence du groupe Wagner en RCA. Il est à la tête de la branche locale de la Maison russe, le bras culturel du ministère russe des affaires étrangères. Le groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. Compte tenu de sa position influente en RCA et de son rôle dirigeant au sein du groupe Wagner, il est responsable de graves atteintes aux droits de l’homme commises par le groupe Wagner en RCA.",
       "116/2023 - active - 2023-02-26 - 2033-02-26",
-      "2024/2999 (OJ L03122024) - 2023/430 (OJ L59I)",
+      "2023/430 (OJ L59I) - 2024/2999 (OJ L03122024)",
       "CYBER2 - Executive Order 13848 (Election) - Executive Order 13661 (Ukraine) - Executive Order 13694 (Cyber) - 2020-09-23",
       "Council Decision concerning restrictive measures against serious human rights violations and abuses"
      ],
@@ -451,7 +451,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Lobaye Invest SARLU est une entreprise privée enregistrée en République centrafricaine (RCA), filiale de l’entreprise russe M-Finans, qui était contrôlée par Yevgeny Prigozhin. Elle est gérée par Dimitri Sytii, un cadre supérieur du groupe Wagner, et par Yevgeny Khodotov, qui était associé à Yevgeny Prigozhin. Lobaye Invest exploite des mines d’or et de diamants en RCA. Elle a été liée aux opérations du groupe Wagner en RCA. Elle finance également plusieurs médias, tels que la station de radio Lengo Songo, une station de radio centrafricaine qui mène des campagnes de désinformation et qui promeut la présence du groupe Wagner en RCA. Lobaye Invest est associée au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. De par ses activités, Lobaye Invest soutient également de telles atteintes commises en RCA.",
+      "(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Lobaye Invest SARLU est une entreprise privée enregistrée en République centrafricaine (RCA), filiale de l’entreprise russe M-Finans, qui était contrôlée par Yevgeny Prigozhin. Elle est gérée par Dimitri Sytii, un cadre supérieur du groupe Wagner, et par Yevgeny Khodotov, qui était associé à Yevgeny Prigozhin. Lobaye Invest exploite des mines d’or et de diamants en RCA. Elle a été liée aux opérations du groupe Wagner en RCA. Elle finance également plusieurs médias, tels que la station de radio Lengo Songo, une station de radio centrafricaine qui mène des campagnes de désinformation et qui promeut la présence du groupe Wagner en RCA. Lobaye Invest est associée au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. De par ses activités, Lobaye Invest soutient également de telles atteintes commises en RCA.",
       "116/2023 - active - 2023-02-26 - 2033-02-26",
       "2024/2999 (OJ L03122024)",
       "CYBER2 - Executive Order 13848 (Election) - Executive Order 13661 (Ukraine) - Executive Order 13694 (Cyber) - 2020-09-23",
@@ -556,9 +556,9 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Maxim Shugaley dirige la Fondation pour la défense des valeurs nationales (FDVN) et travaille directement sous la supervision de Yevgeny Prigozhin, le chef du groupe Wagner. La FDVN est à l'œuvre en tant qu'organe chargé des relations publiques du groupe Wagner et le rôle de Shugaley au sein de cette fondation comprend celui d'orienter des campagnes de propagande et de désinformation en faveur du groupe Wagner, notamment pour améliorer la réputation de Wagner et soutenir son déploiement, ainsi qu'interférer de manière dissimulée pour le compte du groupe Wagner dans les différents pays où le groupe est actif. Le groupe Wagner est inscrit sur la liste en raison de graves atteintes aux droits de l'homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans différents pays, notamment la Libye, le Mali et la République centrafricaine. Shugaley est associé au groupe Wagner et il a pour responsabilité de soutenir et d'encourager les agissements du groupe Wagner par des moyens de propagande et de désinformation en faveur du groupe Wagner.",
+      "(UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Maxim Shugaley dirige la Fondation pour la défense des valeurs nationales (FDVN) et travaille directement sous la supervision de Yevgeny Prigozhin, le chef du groupe Wagner. La FDVN est à l'œuvre en tant qu'organe chargé des relations publiques du groupe Wagner et le rôle de Shugaley au sein de cette fondation comprend celui d'orienter des campagnes de propagande et de désinformation en faveur du groupe Wagner, notamment pour améliorer la réputation de Wagner et soutenir son déploiement, ainsi qu'interférer de manière dissimulée pour le compte du groupe Wagner dans les différents pays où le groupe est actif. Le groupe Wagner est inscrit sur la liste en raison de graves atteintes aux droits de l'homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans différents pays, notamment la Libye, le Mali et la République centrafricaine. Shugaley est associé au groupe Wagner et il a pour responsabilité de soutenir et d'encourager les agissements du groupe Wagner par des moyens de propagande et de désinformation en faveur du groupe Wagner.",
       "116/2023 - active - 2023-02-26 - 2033-02-26",
-      "2023/2722 (OJ L05122023) - 2023/430 (OJ L59I)",
+      "2023/430 (OJ L59I) - 2023/2722 (OJ L05122023)",
       "Council Decision concerning restrictive measures against serious human rights violations and abuses",
       "HR - 2023/2722 (OJ L05122023) - 2023-02-25"
      ],
@@ -590,7 +590,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/1270 du 21/07/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - L’agence fédérale pour les affaires de la Communauté des États indépendants, les compatriotes vivant à l’étranger et la coopération humanitaire internationale (Rossotrudnichestvo) est un organisme exécutif fédéral chargé de fournir des services publics et de gérer des biens publics pour soutenir et développer les relations internationales entre la Fédération de Russie et les États membres de la Communauté des États indépendants et d’autres pays étrangers. Il s’agit de la principale agence d’État projetant le pouvoir d’influence et l’influence hybride du Kremlin, y compris la promotion du concept dit de “Russkiy Mir”. Depuis de nombreuses années, elle joue le rôle d’organisation regroupant un réseau de compatriotes et d’agents d’influence russes et finance divers projets de diplomatie publique et de propagande, consolidant les activités d’acteurs pro-russes et diffusant les récits du Kremlin, y compris le révisionnisme historique. La Rossotrudnichestvo organise activement des événements internationaux visant à faire en sorte que le grand public perçoive les territoires ukrainiens occupés comme étant russes. Le directeur et la directrice adjointe de la Rossotrudnichestvo ont clairement manifesté leur soutien à la guerre d’agression menée par la Russie contre l’Ukraine. La Rossotrudnichestvo a amplifié la propagande de la Russie en transformant ses “maisons russes” situées en Europe en points de chauffage où les Européens, théoriquement privés de chauffage faute de gaz, peuvent venir se réchauffer. La Rossotrudnichestvo est donc responsable des actions ou politiques qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine, ou la stabilité ou la sécurité en Ukraine, ou soutient ou met en œuvre de telles actions ou politiques. De plus, l’agence est responsable du soutien matériel et financier apporté au gouvernement de la Fédération de Russie et tire avantage de ce gouvernement, qui est responsable de l’annexion de la Crimée et de la déstabilisation de l’Ukraine",
+      "(UE) 2022/1270 du 21/07/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - L’agence fédérale pour les affaires de la Communauté des États indépendants, les compatriotes vivant à l’étranger et la coopération humanitaire internationale (Rossotrudnichestvo) est un organisme exécutif fédéral chargé de fournir des services publics et de gérer des biens publics pour soutenir et développer les relations internationales entre la Fédération de Russie et les États membres de la Communauté des États indépendants et d’autres pays étrangers. Il s’agit de la principale agence d’État projetant le pouvoir d’influence et l’influence hybride du Kremlin, y compris la promotion du concept dit de “Russkiy Mir”. Depuis de nombreuses années, elle joue le rôle d’organisation regroupant un réseau de compatriotes et d’agents d’influence russes et finance divers projets de diplomatie publique et de propagande, consolidant les activités d’acteurs pro-russes et diffusant les récits du Kremlin, y compris le révisionnisme historique. La Rossotrudnichestvo organise activement des événements internationaux visant à faire en sorte que le grand public perçoive les territoires ukrainiens occupés comme étant russes. Le directeur et la directrice adjointe de la Rossotrudnichestvo ont clairement manifesté leur soutien à la guerre d’agression menée par la Russie contre l’Ukraine. La Rossotrudnichestvo a amplifié la propagande de la Russie en transformant ses “maisons russes” situées en Europe en points de chauffage où les Européens, théoriquement privés de chauffage faute de gaz, peuvent venir se réchauffer. La Rossotrudnichestvo est donc responsable des actions ou politiques qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine, ou la stabilité ou la sécurité en Ukraine, ou soutient ou met en œuvre de telles actions ou politiques. De plus, l’agence est responsable du soutien matériel et financier apporté au gouvernement de la Fédération de Russie et tire avantage de ce gouvernement, qui est responsable de l’annexion de la Crimée et de la déstabilisation de l’Ukraine",
       "140/2021 - excluded - 2021-04-03 - 2024-04-03",
       "2022/1270 (OJ L193) - 2023/571 (OJ L75 I)",
       "726/2022 - active - 2022-10-19 - 2032-10-19",
@@ -624,7 +624,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Radio Lengo Sengo est une station de radio centrafricaine qui mène des opérations d'influence en ligne pour le compte du groupe Wagner. Son objectif ultime est de manipuler l'opinion publique. Cette entreprise mène des campagnes de désinformation et promeut la présence du groupe Wagner en République centrafricaine (RCA). Radio Lengo Sengo est financée par Lobaye Invest, une société privée précédemment liée à Yevgeny Prigozhin et liée au groupe Wagner qui sert de couverture à ses activités en RCA. Le groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l'homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. Radio Lengo Sengo porte la responsabilité de soutenir et d'encourager les agissements du groupe Wagner en RCA",
+      "(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Radio Lengo Sengo est une station de radio centrafricaine qui mène des opérations d'influence en ligne pour le compte du groupe Wagner. Son objectif ultime est de manipuler l'opinion publique. Cette entreprise mène des campagnes de désinformation et promeut la présence du groupe Wagner en République centrafricaine (RCA). Radio Lengo Sengo est financée par Lobaye Invest, une société privée précédemment liée à Yevgeny Prigozhin et liée au groupe Wagner qui sert de couverture à ses activités en RCA. Le groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l'homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. Radio Lengo Sengo porte la responsabilité de soutenir et d'encourager les agissements du groupe Wagner en RCA",
       "2023/430 (OJ L59I)",
       "613/2025 - вчинення іноземною державою, іноземною юридичною особою, юридичною особою, яка знаходиться під контролем іноземної юридичної особи чи фізичної особи-нерезидента, іноземцем, особою без громадянства, а також суб’єктами, які здійснюють терористичну діяльність, дій, зазначених у пункті 1 частини першої цієї статті, стосовно іншої іноземної держави, громадян чи юридичних осіб останньої - active - 2025-08-23 - 2035-08-23",
       "HR - 2024/2999 (OJ L03122024) - 2023-02-25",
@@ -771,7 +771,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2022/260 du 23/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/1529 du 14/09/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2024/2455 du 12/09/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Sergei Shoigu (Serguei Choïgou) est l’ancien ministre de la défense de la Fédération de Russie. Il a fait des commentaires publics sur le fait que la Crimée était et restait russe. Sous son commandement et ses ordres, des troupes russes ont mené des exercices militaires en Crimée, annexée illégalement, et ont lancé une invasion militaire à grande échelle contre l’Ukraine. En sa qualité d’ancien ministre de la défense, il a été responsable en dernier ressort de l’action militaire contre l’Ukraine, lancée le 24 février 2022. Sergei Shoigu est à présent secrétaire du Conseil de sécurité de la Fédération de Russie. Il est donc responsable de soutenir activement et de mettre en œuvre des actions et des politiques qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine, ainsi que la stabilité et la sécurité en Ukraine.",
+      "(UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/260 du 23/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2024/2455 du 12/09/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/1529 du 14/09/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Sergei Shoigu (Serguei Choïgou) est l’ancien ministre de la défense de la Fédération de Russie. Il a fait des commentaires publics sur le fait que la Crimée était et restait russe. Sous son commandement et ses ordres, des troupes russes ont mené des exercices militaires en Crimée, annexée illégalement, et ont lancé une invasion militaire à grande échelle contre l’Ukraine. En sa qualité d’ancien ministre de la défense, il a été responsable en dernier ressort de l’action militaire contre l’Ukraine, lancée le 24 février 2022. Sergei Shoigu est à présent secrétaire du Conseil de sécurité de la Fédération de Russie. Il est donc responsable de soutenir activement et de mettre en œuvre des actions et des politiques qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine, ainsi que la stabilité et la sécurité en Ukraine.",
       "126/2018 - updated - 2018-05-14",
       "133/2017 - excluded - 2017-05-15",
       "133/2017 - expired - 2017-05-15 - 2018-05-15",
@@ -868,7 +868,7 @@
       "(UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/260 du 23/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Date de création: 2013. Personne associée: Yevgeny Prigozhin (Evguéni Prigojine).  Internet Research Agency est une société russe exerçant des activités d’influence en ligne pour le compte de la Russie. Son objectif ultime est de manipuler l’opinion publique. La société mène des campagnes de désinformation ciblant l’agenda ukrainien en influençant les élections ou les perceptions de l’annexion de la Crimée ou du conflit au Donbass. En cette qualité, l’Internet Research Agency est responsable de soutenir activement des actions qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine. La société a été créée et est gérée et financée par Evguéni Prigojine, et elle est donc associée à une personne inscrite sur la liste.",
       "2023/1765 (OJ L226) - 2022/260 (OJ L42I)",
       "Autonomous (Russia) - 2022-05-18",
-      "CYBER2 - Executive Order 13757 (Cyber) - Executive Order 13848 (Election) - 2018-03-15",
+      "CYBER2 - Executive Order 13848 (Election) - Executive Order 13757 (Cyber) - 2018-03-15",
       "\"Internet Research Agency est une société russe exerçant des activités d’influence en ligne pour le compte de la Russie. Son objectif ultime est de manipuler l’opinion publique.\r\nLa société mène des campagnes de désinformation ciblant l’agenda ukrainien en influençant les élections ou les perceptions de l’annexion de la Crimée ou du conflit au Donbass. En cette qualité, l’Internet Research Agency est responsable de soutenir activement des actions qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.\r\nLa société a été créée et est gérée et financée par Evguéni Prigojine, et elle est donc associée à une personne inscrite sur la liste.\""
      ],
      "url": "https://www.opensanctions.org/entities/NK-Vq4Xq9swNYFFJrbg23R7g2/"
@@ -950,11 +950,11 @@
       "Ukraine SFMS Blacklist"
      ],
      "sanctions": [
-      "(UE) 2018/1494 du 08/10/2018 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - décision du comité des sanctions des Nations unies du 04/10/2018 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - Associé à Al-Qaida pour avoir concouru à financer, organiser, faciliter, préparer ou exécuter des actes ou activités d'Al-Qaida, en association avec ce groupe, sous son nom ou pour son compte ou pour le soutenir, ou soutenu de toute autre manière, des actes commis par Al-Qaida ou des activités auxquelles elle se livre, ou pour être possédé ou contrôlé directement ou indirectement par quelque personne, groupe, entreprise ou entité associé à Al‑Qaida, à Al-Qaida au Maghreb islamique (AQMI), à Ansar Eddine ou à Al‑Mourabitoun, ou pour soutenir de toute autre manière ces personnes, groupes, entreprises ou entités",
       "1267 (ISIL (Da'esh) and Al-Qaida)",
       "2018-09-06",
       "2018-10-04",
-      "2018-10-08"
+      "2018-10-08",
+      "2018/1494 (OJ L252 I)"
      ],
      "url": "https://www.opensanctions.org/entities/NK-mBBzoFiCVSvVraN7iG6JnK/"
     }
@@ -1052,7 +1052,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Diamville est une société-écran utilisée par le groupe Wagner en République centrafricaine (RCA) pour le commerce illégal de diamants. Elle est étroitement liée à tous les acteurs de premier plan du groupe Wagner en RCA, tels que Dimitri Sytii et auparavant Yevgeny Prigozhin. Diamville est associée au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. De par ses activités, Diamville soutient également de telles atteintes commises en RCA.",
+      "(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Diamville est une société-écran utilisée par le groupe Wagner en République centrafricaine (RCA) pour le commerce illégal de diamants. Elle est étroitement liée à tous les acteurs de premier plan du groupe Wagner en RCA, tels que Dimitri Sytii et auparavant Yevgeny Prigozhin. Diamville est associée au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. De par ses activités, Diamville soutient également de telles atteintes commises en RCA.",
       "2024/2999 (OJ L03122024)",
       "772/2023 - active - 2023-11-23 - 2033-11-23",
       "Diamville est une société-écran utilisée par le groupe Wagner en République centrafricaine (RCA) pour le commerce illégal de diamants. Elle est étroitement liée à tous les acteurs de premier plan du groupe Wagner en RCA, tels que Dimitri Sytii et auparavant Yevgeny Prigozhin. Diamville est associée au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. De par ses activités, Diamville soutient également de telles atteintes commises en RCA.",
@@ -1093,8 +1093,8 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2025/527 du 14/03/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2024/849 du 12/03/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/878 du 03/06/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Personnes associées: Yevgeniy Viktorovich Prigozhin (Evgueni Viktorovitch Prigojine) (père), Lyubov Valentinovna Prigozhina (Lyubov Valentinovna Prigojina) (mère) -  Pavel Prigozhin (Pavel Prigojine) est le fils et principal héritier de feu Yevgeniy Prigozhin (Evgueni Prigojine), homme d'affaires russe influent exerçant des activités en Russie et entretenant des liens étroits avec le président de la Fédération de Russie Vladimir Poutine, ainsi qu'avec le ministère russe de la défense. Evgueni Prigojine était le fondateur du groupe Wagner, entité militaire non constituée en société basée en Russie, responsable du déploiement de mercenaires en Ukraine, et en était le chef non officiel. Concord, autrement connue sous le nom de KOMBINAT PITANIYA KONKORD OOO, une société que Evgueni Prigojine a fondée et détenue jusqu'en novembre 2019, et un groupe d'autres sociétés qui lui sont liées, y compris Concord Management and Consulting LLC et Megaline LLC, ont bénéficié d'importants contrats publics avec le ministère russe de la défense à la suite de l'annexion illégale de la Crimée par la Fédération de Russie et de l'occupation de l'est de l'Ukraine par des séparatistes soutenus par la Russie. Pavel Prigojine est associé à plusieurs sociétés précédemment détenues par sa mère, Lyubov Valentinovna Prigojina: Beta LLC, Turstatus, Lakhta Park Premium LLC, Lakhta Park LLC et Lakhta Plaza LLC. En outre, Pavel Prigojine est associé à la société JSC Businessprof, qui possède le Sinop Business Center à Saint-Pétersbourg. Pavel Prigojine est le principal héritier et bénéficiaire des biens, possessions et propriétés de Evgueni Prigojine. Il est donc un homme d'affaires influent exerçant des activités en Russie et il tire avantage de responsables russes de l'annexion de la Crimée ou de la déstabilisation de l'est de l'Ukraine. Pavel Prigojine a confirmé publiquement qu'il était le commandant du groupe Wagner et qu'il a négocié avec la Garde nationale russe (Rosgvardia) afin de permettre au groupe Wagner de poursuivre ses opérations de combat en Ukraine. En outre, Pavel Prigojine a servi dans le groupe Wagner en Syrie. Il a publiquement confirmé qu'il prenait part à des opérations militaires contre l'Ukraine en servant dans une unité du groupe Wagner dans la région du Donbass. Par conséquent, il soutient activement des actions ou des politiques qui compromettent ou menacent l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine.",
-      "2023/1765 (OJ L226) - 2023/571 (OJ L75 I) - 2025/527 (OJ L202500527)",
+      "(UE) 2025/527 du 14/03/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/878 du 03/06/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2024/849 du 12/03/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Personnes associées: Yevgeniy Viktorovich Prigozhin (Evgueni Viktorovitch Prigojine) (père), Lyubov Valentinovna Prigozhina (Lyubov Valentinovna Prigojina) (mère) -  Pavel Prigozhin (Pavel Prigojine) est le fils et principal héritier de feu Yevgeniy Prigozhin (Evgueni Prigojine), homme d'affaires russe influent exerçant des activités en Russie et entretenant des liens étroits avec le président de la Fédération de Russie Vladimir Poutine, ainsi qu'avec le ministère russe de la défense. Evgueni Prigojine était le fondateur du groupe Wagner, entité militaire non constituée en société basée en Russie, responsable du déploiement de mercenaires en Ukraine, et en était le chef non officiel. Concord, autrement connue sous le nom de KOMBINAT PITANIYA KONKORD OOO, une société que Evgueni Prigojine a fondée et détenue jusqu'en novembre 2019, et un groupe d'autres sociétés qui lui sont liées, y compris Concord Management and Consulting LLC et Megaline LLC, ont bénéficié d'importants contrats publics avec le ministère russe de la défense à la suite de l'annexion illégale de la Crimée par la Fédération de Russie et de l'occupation de l'est de l'Ukraine par des séparatistes soutenus par la Russie. Pavel Prigojine est associé à plusieurs sociétés précédemment détenues par sa mère, Lyubov Valentinovna Prigojina: Beta LLC, Turstatus, Lakhta Park Premium LLC, Lakhta Park LLC et Lakhta Plaza LLC. En outre, Pavel Prigojine est associé à la société JSC Businessprof, qui possède le Sinop Business Center à Saint-Pétersbourg. Pavel Prigojine est le principal héritier et bénéficiaire des biens, possessions et propriétés de Evgueni Prigojine. Il est donc un homme d'affaires influent exerçant des activités en Russie et il tire avantage de responsables russes de l'annexion de la Crimée ou de la déstabilisation de l'est de l'Ukraine. Pavel Prigojine a confirmé publiquement qu'il était le commandant du groupe Wagner et qu'il a négocié avec la Garde nationale russe (Rosgvardia) afin de permettre au groupe Wagner de poursuivre ses opérations de combat en Ukraine. En outre, Pavel Prigojine a servi dans le groupe Wagner en Syrie. Il a publiquement confirmé qu'il prenait part à des opérations militaires contre l'Ukraine en servant dans une unité du groupe Wagner dans la région du Donbass. Par conséquent, il soutient activement des actions ou des politiques qui compromettent ou menacent l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine.",
+      "2023/1765 (OJ L226) - 2025/527 (OJ L202500527) - 2023/571 (OJ L75 I)",
       "726/2022 - active - 2022-10-19 - 2032-10-19",
       "Autonomous (Russia) - 2022-03-14",
       "Council Decision concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine"
@@ -1152,7 +1152,7 @@
       "613/2025 - вчинення іноземною державою, іноземною юридичною особою, юридичною особою, яка знаходиться під контролем іноземної юридичної особи чи фізичної особи-нерезидента, іноземцем, особою без громадянства, а також суб’єктами, які здійснюють терористичну діяльність, дій, зазначених у пункті 1 частини першої цієї статті, стосовно іншої іноземної держави, громадян чи юридичних осіб останньої - active - 2025-08-23 - 2035-08-23",
       "RUSSIA-EO14024 - Executive Order 14024 (Russia) - 2023-09-14",
       "Russia / Russie - 1, Part 2 - 2025-03-01",
-      "\"The Central African Republic (Sanctions) (EU Exit) Regulations 2020 - WIG is an involved person under the Central African Republic (Sanctions) (EU Exit) Regulations 2020 as 1) it is associated with, a person who has been involved in a relevant activity, namely the Wagner Group. The Wagner Group is  involved with policy or activity which undermines or threatens the peace, stability and security of the Central African Republic. 2) WIG is or has been involved with policy or activity which undermines or threatens the peace, stability and security of the Central African Republic. - WIG is an involved person under the Central African Republic (Sanctions) (EU Exit) Regulations 2020 as 1) it is associated with, a person who has been involved in a relevant activity, namely the Wagner Group. The Wagner Group is \ninvolved with policy or activity which undermines or threatens the peace, stability and security of the Central African Republic. 2) WIG is or has been involved with policy or activity which undermines or threatens the peace, stability and security of the Central African Republic. - 2024-06-13\""
+      "\"The Central African Republic (Sanctions) (EU Exit) Regulations 2020 - WIG is an involved person under the Central African Republic (Sanctions) (EU Exit) Regulations 2020 as 1) it is associated with, a person who has been involved in a relevant activity, namely the Wagner Group. The Wagner Group is \ninvolved with policy or activity which undermines or threatens the peace, stability and security of the Central African Republic. 2) WIG is or has been involved with policy or activity which undermines or threatens the peace, stability and security of the Central African Republic. - WIG is an involved person under the Central African Republic (Sanctions) (EU Exit) Regulations 2020 as 1) it is associated with, a person who has been involved in a relevant activity, namely the Wagner Group. The Wagner Group is  involved with policy or activity which undermines or threatens the peace, stability and security of the Central African Republic. 2) WIG is or has been involved with policy or activity which undermines or threatens the peace, stability and security of the Central African Republic. - 2024-06-13\""
      ],
      "url": "https://www.opensanctions.org/entities/NK-Y2rNkbkf7gkscGgia6k3yi/"
     }
@@ -1182,10 +1182,10 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - La Fondation pour la défense des valeurs nationales (FDVN) est associée au groupe Wagner. La FDVN est à l’œuvre en tant qu’organe chargé des relations publiques du groupe Wagner. Elle oriente des campagnes de propagande et de désinformation en faveur du groupe Wagner, notamment pour améliorer sa réputation et soutenir son déploiement, et interfère de manière dissimulée pour le compte du groupe dans les différents pays où il est actif. Le groupe Wagner est inscrit sur la liste en raison de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la Libye, le Mali et la République centrafricaine. La FDVN est associée au groupe Wagner et porte la responsabilité de soutenir et d’encourager les agissements de ce dernier par des moyens de propagande, d’ingérence politique et de désinformation en sa faveur.",
-      "2023/2722 (OJ L05122023) - 2023/430 (OJ L59I)",
+      "(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - La Fondation pour la défense des valeurs nationales (FDVN) est associée au groupe Wagner. La FDVN est à l’œuvre en tant qu’organe chargé des relations publiques du groupe Wagner. Elle oriente des campagnes de propagande et de désinformation en faveur du groupe Wagner, notamment pour améliorer sa réputation et soutenir son déploiement, et interfère de manière dissimulée pour le compte du groupe dans les différents pays où il est actif. Le groupe Wagner est inscrit sur la liste en raison de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la Libye, le Mali et la République centrafricaine. La FDVN est associée au groupe Wagner et porte la responsabilité de soutenir et d’encourager les agissements de ce dernier par des moyens de propagande, d’ingérence politique et de désinformation en sa faveur.",
+      "2023/430 (OJ L59I) - 2023/2722 (OJ L05122023)",
       "772/2023 - active - 2023-11-23 - 2033-11-23",
-      "CYBER2 - Executive Order 13694 (Cyber) - Executive Order 13661 (Ukraine) - Executive Order 13848 (Election) - 2021-04-15",
+      "CYBER2 - Executive Order 13848 (Election) - Executive Order 13661 (Ukraine) - Executive Order 13694 (Cyber) - 2021-04-15",
       "HR - 2024/2999 (OJ L03122024) - 2023-02-25"
      ],
      "url": "https://www.opensanctions.org/entities/NK-A4hVTUZUHPfNBJRnrNykFD/"
@@ -1219,7 +1219,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Vitalii Perfilev était le conseiller pour la sécurité auprès du président de la République centrafricaine (RCA) jusqu’en novembre 2023 et est un personnage clé du groupe Wagner en RCA. Le groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. Compte tenu de son ancienne position influente pendant la période où les violations des droits de l’homme étaient commises en RCA et de son rôle dirigeant au sein du groupe Wagner, Vitalii Perfilev est responsable de graves atteintes aux droits de l’homme commises par le groupe Wagner en RCA.",
+      "(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Vitalii Perfilev était le conseiller pour la sécurité auprès du président de la République centrafricaine (RCA) jusqu’en novembre 2023 et est un personnage clé du groupe Wagner en RCA. Le groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. Compte tenu de son ancienne position influente pendant la période où les violations des droits de l’homme étaient commises en RCA et de son rôle dirigeant au sein du groupe Wagner, Vitalii Perfilev est responsable de graves atteintes aux droits de l’homme commises par le groupe Wagner en RCA.",
       "2024/2999 (OJ L03122024) - 2023/430 (OJ L59I)",
       "613/2025 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод - active - 2025-08-23 - 2035-08-23",
       "Council Decision concerning restrictive measures against serious human rights violations and abuses",
@@ -1256,7 +1256,7 @@
       "116/2023 - active - 2023-02-26 - 2033-02-26",
       "2025/965 (OJ L202500965)",
       "RUSDA - 2025/965 (OJ L202500965) - 2025-05-20",
-      "\"The Russia (Sanctions) (EU Exit) Regulations 2019 - Victor Aleksandrovich Lukovenko is an 'involved person' under the Russia (Sanctions) (EU Exit) Regulations 2019 on the basis of the following ground: Lukovenko has been involved in destabilising Ukraine by being responsible for, engaging in, providing support for, or promoting any policy or action which destabilases Ukraine or undermines or threaten the territorial integrity, sovereignty or independence of Ukraine through their role at African Initiative. - Victor Aleksandrovich Lukovenko is an \"\"involved person\"\" under the Russia (Sanctions) (EU Exit) Regulations 2019 on the basis of the following ground: Lukovenko has been involved in destabilising Ukraine by being responsible for, engaging in, providing support for, or promoting any policy or action which destabilases Ukraine or undermines or threaten the territorial integrity, sovereignty or independence of Ukraine through their role at African Initiative. - 2025-07-18\""
+      "\"The Russia (Sanctions) (EU Exit) Regulations 2019 - Victor Aleksandrovich Lukovenko is an \"\"involved person\"\" under the Russia (Sanctions) (EU Exit) Regulations 2019 on the basis of the following ground: Lukovenko has been involved in destabilising Ukraine by being responsible for, engaging in, providing support for, or promoting any policy or action which destabilases Ukraine or undermines or threaten the territorial integrity, sovereignty or independence of Ukraine through their role at African Initiative. - Victor Aleksandrovich Lukovenko is an 'involved person' under the Russia (Sanctions) (EU Exit) Regulations 2019 on the basis of the following ground: Lukovenko has been involved in destabilising Ukraine by being responsible for, engaging in, providing support for, or promoting any policy or action which destabilases Ukraine or undermines or threaten the territorial integrity, sovereignty or independence of Ukraine through their role at African Initiative. - 2025-07-18\""
      ],
      "url": "https://www.opensanctions.org/entities/NK-PoWfnRWKSHBsmczF2ZYcxy/"
     }
@@ -1289,7 +1289,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "\"(UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Entreprises associées: Megaline",
+      "\"(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Entreprises associées: Megaline",
       "Concord",
       "IT-Debugger - Mikhail Potepkin est le directeur de Meroe Gold, une entité servant de couverture aux opérations du groupe Wagner au Soudan, et participe aux activités de M-Invest, la société mère de Meroe. Il a un rôle dirigeant au sein du groupe Wagner au Soudan et il entretenait des liens étroits avec Yevgeny Prigozhin. Par son affiliation à l’armée soudanaise, le groupe Wagner s’est assuré d’exploiter l’or soudanais et de l’exporter vers la Russie. Potepkin est associé au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont le Soudan. Par ses activités, il soutient également de telles atteintes commises au Soudan.\"",
       "116/2023 - active - 2023-02-26 - 2033-02-26",
@@ -1320,7 +1320,7 @@
      ],
      "sanctions": [
       "116/2023 - active - 2023-02-26 - 2033-02-26",
-      "CYBER2 - Executive Order 13694 (Cyber) - Executive Order 13661 (Ukraine) - Executive Order 13848 (Election) - 2020-09-23",
+      "CYBER2 - Executive Order 13848 (Election) - Executive Order 13661 (Ukraine) - Executive Order 13694 (Cyber) - 2020-09-23",
       "Russia / Russie - 1, Part 2 - 2023-07-19"
      ],
      "url": "https://www.opensanctions.org/entities/NK-Di6Ds2Ne6Ve3Ua7XyccKEH/"
@@ -1354,7 +1354,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2021/2195 du 13/12/2021 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Valery Zakharov, ancien membre du Service fédéral de sécurité de la Fédération de Russie (FSB), est l'ancien conseiller pour la sécurité auprès du président de la République centrafricaine (RCA). Il est un personnage clé de la structure de commandement du groupe Wagner et maintient des liens étroits avec les autorités russes. Compte tenu de la position influente qu'il a exercée en RCA et de son rôle de premier plan au sein du groupe Wagner, Valery Zakharov est responsable de graves atteintes aux droits de l'homme commises par le groupe Wagner en RCA, dont des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires. Cela inclut l'assassinat de trois journalistes russes en 2018, dont la sécurité relevait de la responsabilité de Valery Zakharov.",
+      "(UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2021/2195 du 13/12/2021 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Valery Zakharov, ancien membre du Service fédéral de sécurité de la Fédération de Russie (FSB), est l'ancien conseiller pour la sécurité auprès du président de la République centrafricaine (RCA). Il est un personnage clé de la structure de commandement du groupe Wagner et maintient des liens étroits avec les autorités russes. Compte tenu de la position influente qu'il a exercée en RCA et de son rôle de premier plan au sein du groupe Wagner, Valery Zakharov est responsable de graves atteintes aux droits de l'homme commises par le groupe Wagner en RCA, dont des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires. Cela inclut l'assassinat de trois journalistes russes en 2018, dont la sécurité relevait de la responsabilité de Valery Zakharov.",
       "116/2023 - active - 2023-02-26 - 2033-02-26",
       "2020/1998 - Persona iekļauta sankciju sarakstā - 2024-04-17",
       "2023/2722 (OJ L05122023)",
@@ -1453,54 +1453,13 @@
       "US Trade Consolidated Screening List (CSL)"
      ],
      "sanctions": [
-      "(UE) 2023/428 du 25/02/2023 (UE Mali - R (UE) 2017/1770) - (UE) 2025/2435 du 02/12/2025 (UE Mali - R (UE) 2017/1770) - Ivan Aleksandrovitch Maslov a dirigé le groupe Wagner au Mali, dont la présence dans le pays s'est accrue depuis la fin de l'année 2021. Le groupe Wagner s'est retiré du Mali en juin 2025 pour être remplacé par l'Africa Corps, qui aurait réintégré la plupart du personnel russe du groupe Wagner. La présence du groupe Wagner au Mali a constitué une menace pour la paix, la sécurité et la stabilité du pays. En particulier, les mercenaires du groupe Wagner ont été impliqués dans des actes de violence et de multiples violations des droits de l'homme au Mali, y compris des exécutions extrajudiciaires, comme le “massacre de Moura” à la fin du mois de mars 2022. En tant qu'ancien chef local du groupe Wagner, Ivan Maslov est donc responsable des actions du groupe Wagner qui font peser une menace sur la paix, la sécurité et la stabilité au Mali, et notamment de son implication dans des actes de violence et des violations des droits de l'homme.",
+      "(UE) 2025/2435 du 02/12/2025 (UE Mali - R (UE) 2017/1770) - (UE) 2023/428 du 25/02/2023 (UE Mali - R (UE) 2017/1770) - Ivan Aleksandrovitch Maslov a dirigé le groupe Wagner au Mali, dont la présence dans le pays s'est accrue depuis la fin de l'année 2021. Le groupe Wagner s'est retiré du Mali en juin 2025 pour être remplacé par l'Africa Corps, qui aurait réintégré la plupart du personnel russe du groupe Wagner. La présence du groupe Wagner au Mali a constitué une menace pour la paix, la sécurité et la stabilité du pays. En particulier, les mercenaires du groupe Wagner ont été impliqués dans des actes de violence et de multiples violations des droits de l'homme au Mali, y compris des exécutions extrajudiciaires, comme le “massacre de Moura” à la fin du mois de mars 2022. En tant qu'ancien chef local du groupe Wagner, Ivan Maslov est donc responsable des actions du groupe Wagner qui font peser une menace sur la paix, la sécurité et la stabilité au Mali, et notamment de son implication dans des actes de violence et des violations des droits de l'homme.",
       "2023/428 (OJ L59I)",
       "Council Decision concerning restrictive measures in view of the situation in Mali",
       "\"Ivan Maslov a dirigé le groupe Wagner au Mali, dont la présence dans le pays s’est accrue depuis la fin de l’année 2021.\r\nLa présence du groupe Wagner au Mali a constitué une menace pour la paix, la sécurité et la stabilité du pays. En particulier, les mercenaires du groupe Wagner ont été impliqués dans des actes de violence et de multiples violations des droits de l’homme au Mali, y compris des exécutions extrajudiciaires, comme le “massacre de Moura” à la fin du mois de mars 2022.\r\nLe groupe Wagner s’est retiré du Mali en juin 2025 pour être remplacé par l’Africa Corps, qui aurait réintégré la plupart du personnel du groupe Wagner. Le ministère russe de la défense qualifie l’Africa Corps de “successeur de l’ancien groupe de mercenaires Wagner”. Entre 2025 et 2026, l’Africa Corps a continué de déployer des convois blindés et de procéder à la rotation de troupes au Mali.\r\nEn 2026, Ivan Maslov est identifié comme étant responsable des opérations militaires de l’Africa Corps dans le nord du Mali, où sont basés la plupart des combattants de l’ex-Wagner.\r\nDes rapports récents confirment l’augmentation des cas de viols, de tortures, de décapitations, de mutilations et d’exécutions sommaires perpétrés par l’Africa Corps, en particulier dans le nord du Mali.\r\nEn tant que chef local de l’Africa Corps, Ivan Maslov est donc responsable des actions qui font peser une menace sur la paix, la sécurité et la stabilité au Mali. Ivan Maslov est également impliqué dans la planification et la direction au Mali d’actes constituant des violations des droits de l’homme.\"",
       "Ivan Maslov was the head of the Wagner Group in Mali, whose presence in the country has expanded since late 2021. Wagner’s presence in Mali has posed a threat to the peace, security and stability of the country. In particular, Wagner mercenaries have been involved in acts of violence and multiple human rights abuses in Mali, including extrajudicial killings, such as the “Moura massacre” at the end of March 2022. The Wagner Group withdrew from Mali in June 2025 to be replaced by Africa Corps, the latter reportedly reintegrating most of Wagner’s personnel. Africa Corps is referred to by Russia’s defence ministry as “the successor to the former Wagner mercenary group”. Between 2025 and 2026, Africa Corps continued to deploy armoured convoys and rotating troops in Mali. In 2026, Ivan Maslov is identified as being in charge of Africa Corps military operations in the north of Mali, where most former Wagner fighters are based. Recent reports confirm increasing incidents of Africa Corps-perpetrated rape, torture, beheadings, mutilation, and summary executions, especially across northern Mali. As the local head of the Africa Corps, Ivan Maslov is therefore responsible for actions that threaten the peace, security and stability of Mali. Ivan Maslov is also involved in planning and directing acts in Mali that constitute human rights abuses. - 2023-02-25"
      ],
      "url": "https://www.opensanctions.org/entities/Q120853457/"
-    }
-   ]
-  },
-  "rostec": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-kNULoiM7XfTYeWLtTZ4UHg",
-     "name": "State Corporation Rostec",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Sanctions Map",
-      "French National Asset Freezing System",
-      "Japan METI End User List",
-      "Japan METI Russian List",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "US OFAC Consolidated (non-SDN) List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "126/2018 - updated - 2018-05-14 - 2021-05-14",
-      "133/2017 - excluded - 2017-05-15",
-      "133/2017 - expired - 2017-05-15 - 2018-05-15",
-      "176/2018 - expired - 2018-06-21 - 2021-06-21",
-      "2022-02-26"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-kNULoiM7XfTYeWLtTZ4UHg/"
     }
    ]
   },
@@ -1528,7 +1487,7 @@
      "sanctions": [
       "1988 (Taliban)",
       "SDGT - Unknown - 1999-07-06",
-      "United Nations - הכרזה על ארגו ן טרור על פי סעיף 2 לחוק איסור מימון טרור - התשס''ה- 2005 - 2011-12-11"
+      "הכרזה על ארגו ן טרור על פי סעיף 2 לחוק איסור מימון טרור - התשס''ה- 2005 - United Nations - 2011-12-11"
      ],
      "url": "https://www.opensanctions.org/entities/NK-oDK6CMPo9wpTDUHvWPw7VJ/"
     }
@@ -1600,10 +1559,10 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "\"(UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2026/2665 du 01/12/2026 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Renseignements divers: extraction d’autres minerais de métaux non ferreux.  Entités associées :  Al Sawlaj for Mining Ltd",
+      "\"(UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2026/2665 du 01/12/2026 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Renseignements divers: extraction d’autres minerais de métaux non ferreux.  Entités associées :  Al Sawlaj for Mining Ltd",
       "Aswar Multi Activities Co., Ltd. Meroe Gold est une entité servant de couverture aux opérations du groupe Wagner au Soudan, auxquelles elle est étroitement liée. Par son affiliation avec l’armée soudanaise, le groupe Wagner s’est assuré d’exploiter l’or soudanais et de l’exporter vers la Russie. Meroe Gold est associée au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont le Soudan. De par ses activités, Meroe Gold soutient également de telles atteintes commises au Soudan.\"",
       "116/2023 - active - 2023-02-26 - 2033-02-26",
-      "2024/2999 (OJ L03122024) - 2023/2722 (OJ L05122023) - 2023/430 (OJ L59I)",
+      "2024/2999 (OJ L03122024) - 2023/430 (OJ L59I) - 2023/2722 (OJ L05122023)",
       "613/2025 - вчинення іноземною державою, іноземною юридичною особою, юридичною особою, яка знаходиться під контролем іноземної юридичної особи чи фізичної особи-нерезидента, іноземцем, особою без громадянства, а також суб’єктами, які здійснюють терористичну діяльність, дій, зазначених у пункті 1 частини першої цієї статті, стосовно іншої іноземної держави, громадян чи юридичних осіб останньої - active - 2025-08-23 - 2035-08-23"
      ],
      "url": "https://www.opensanctions.org/entities/NK-aNhcoGCcsGn66cshpjkao3/"
@@ -1636,10 +1595,10 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - M-Invest est une entité servant de couverture aux opérations du groupe Wagner au Soudan. Elle était étroitement liée à Yevgeny Prigozhin. Par son affiliation avec l’armée soudanaise, le groupe Wagner s’est assuré d’exploiter l’or soudanais et de l’exporter vers la Russie. M-Invest est associée au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont le Soudan. De par ses activités, M-Invest soutient également de telles atteintes commises au Soudan.",
+      "(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - M-Invest est une entité servant de couverture aux opérations du groupe Wagner au Soudan. Elle était étroitement liée à Yevgeny Prigozhin. Par son affiliation avec l’armée soudanaise, le groupe Wagner s’est assuré d’exploiter l’or soudanais et de l’exporter vers la Russie. M-Invest est associée au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont le Soudan. De par ses activités, M-Invest soutient également de telles atteintes commises au Soudan.",
       "116/2023 - active - 2023-02-26 - 2033-02-26",
       "2023/430 (OJ L59I)",
-      "CYBER2 - Executive Order 13694 (Cyber) - Executive Order 13661 (Ukraine) - Executive Order 13848 (Election) - 2020-07-15",
+      "CYBER2 - Executive Order 13848 (Election) - Executive Order 13661 (Ukraine) - Executive Order 13694 (Cyber) - 2020-07-15",
       "HR - 2024/2999 (OJ L03122024) - 2023-02-25"
      ],
      "url": "https://www.opensanctions.org/entities/NK-e73udRQAFzxfRoqhqd3FRd/"
@@ -1751,11 +1710,11 @@
       "United Arab Emirates Local Terrorist List"
      ],
      "sanctions": [
-      "(UE) 316/2012 du 12/04/2012 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - (CE) 881/2002 du 27/05/2002 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - (CE) 1102/2009 du 16/11/2009 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - précédemment inscrite sous le nom Al Qa'ida/armée islamique",
-      "1102/2009 (OJ L303) - 881/2002 (OJ L139) - 316/2012 (OJ L103)",
+      "(CE) 1102/2009 du 16/11/2009 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - (CE) 881/2002 du 27/05/2002 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - (UE) 316/2012 du 12/04/2012 (ONU Al Qaeda Etat - Islamique - RCSNU 1267 (1999) et R (UE) 881/2002 ) - précédemment inscrite sous le nom Al Qa'ida/armée islamique",
       "1267 (ISIL (Da'esh) and Al-Qaida)",
       "1999-10-08",
-      "2001-10-06"
+      "2001-10-06",
+      "2002-05-30"
      ],
      "url": "https://www.opensanctions.org/entities/NK-ncB6saL459UrpWpopB8bsR/"
     }
@@ -1820,6 +1779,47 @@
       "726/2022 - excluded - 2022-10-19 - 2027-10-19"
      ],
      "url": "https://www.opensanctions.org/entities/Q438839/"
+    }
+   ]
+  },
+  "rostec": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-kNULoiM7XfTYeWLtTZ4UHg",
+     "name": "State Corporation Rostec",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Sanctions Map",
+      "French National Asset Freezing System",
+      "Japan METI End User List",
+      "Japan METI Russian List",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "US OFAC Consolidated (non-SDN) List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "126/2018 - updated - 2018-05-14 - 2021-05-14",
+      "133/2017 - excluded - 2017-05-15",
+      "133/2017 - expired - 2017-05-15 - 2018-05-15",
+      "176/2018 - expired - 2018-06-21 - 2021-06-21",
+      "2022-02-26"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-kNULoiM7XfTYeWLtTZ4UHg/"
     }
    ]
   },
@@ -1919,80 +1919,6 @@
     }
    ]
   },
-  "sber": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-aaC24ZNjyjpsbJCy3UySv6",
-     "name": "JOINT STOCK COMPANY SBERBANK",
-     "schema": "Company",
-     "score": 100.0,
-     "countries": [
-      "ru",
-      "ua"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Sanctions Map",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Consolidated (non-SDN) List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "107/2021 - updated - 2021-03-19 - 2024-03-19",
-      "2022/1270 (OJ L193)",
-      "364/2022 - expired - 2022-05-24 - 2024-03-19",
-      "57/2018 - expired - 2018-03-06 - 2019-03-06",
-      "63/2017 - expired - 2017-03-15 - 2018-03-15"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-aaC24ZNjyjpsbJCy3UySv6/"
-    },
-    {
-     "os_id": "NK-gToaaA9V47RYhVzXFMUG74",
-     "name": "PUBLIC JOINT STOCK COMPANY SBERBANK OF RUSSIA",
-     "schema": "Company",
-     "score": 100.0,
-     "countries": [
-      "cn",
-      "in",
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "EU Council Official Journal Sanctioned Entities",
-      "EU ESMA Suspensions and Removals",
-      "EU Financial Sanctions Files (FSF)",
-      "EU Sanctions Map",
-      "French National Asset Freezing System",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "UK HMT/OFSI Investment Bans",
-      "US OFAC Consolidated (non-SDN) List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE)2022/1270 du 21/07/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Sberbank est un établissement financier majeur en Russie. La banque centrale russe est l'actionnaire majoritaire de Sberbank. Le PDG de la banque était le ministre russe de l'économie et du commerce sous la présidence de Poutine de 2000 à 2007, et le président du conseil de surveillance de la banque est le ministre russe des finances. Sberbank étant la plus grande banque de Russie (représentant environ un quart de l'ensemble des actifs bancaires russes et un tiers du capital bancaire) et étant détenue en grande partie par le gouvernement russe, elle génère en outre des revenus élevés pour le gouvernement russe. Sberbank est donc une entité ou un organisme apportant un soutien financier au gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine, et tirant avantage de ce gouvernement, ainsi qu'une personne morale, une entité ou un organisme ayant une activité dans des secteurs économiques qui constituent une source substantielle de revenus pour le gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine.",
-      "126/2018 - updated - 2018-05-14 - 2021-05-14",
-      "133/2017 - excluded - 2017-05-15",
-      "133/2017 - expired - 2017-05-15 - 2018-05-15",
-      "176/2018 - expired - 2018-06-21 - 2021-06-21"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/"
-    }
-   ]
-  },
   "mikhail dorofeev": {
    "status": "candidate",
    "matches": [
@@ -2057,7 +1983,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2024/2455 du 12/09/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/260 du 23/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2025/1894 du 12/09/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - PSB Bank (anciennement PROMSVYAZBANK) est une banque d’État russe apportant un soutien financier au secteur russe de la défense et à l’armée russe, qui est responsable du déploiement massif de troupes russes le long de la frontière avec l’Ukraine et de la présence de troupes russes dans la péninsule de Crimée. PSB Bank reçoit directement des instructions du président de la Fédération de Russie, Vladimir Poutine, et apporte donc un soutien financier et matériel aux décideurs russes responsables de la déstabilisation de l’est de l’Ukraine et de l’annexion illégale de la Crimée. PSB Bank exerce ses activités dans la péninsule de Crimée et dans d’autres territoires ukrainiens occupés par la Russie. En 2023, PSB Bank a procédé à l’achat de deux banques, détenues par la RPD et la RPL. Elle réalise donc des transactions avec les groupes séparatistes de la région du Donbas en Ukraine.",
+      "(UE) 2022/260 du 23/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2024/2455 du 12/09/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2025/1894 du 12/09/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - PSB Bank (anciennement PROMSVYAZBANK) est une banque d’État russe apportant un soutien financier au secteur russe de la défense et à l’armée russe, qui est responsable du déploiement massif de troupes russes le long de la frontière avec l’Ukraine et de la présence de troupes russes dans la péninsule de Crimée. PSB Bank reçoit directement des instructions du président de la Fédération de Russie, Vladimir Poutine, et apporte donc un soutien financier et matériel aux décideurs russes responsables de la déstabilisation de l’est de l’Ukraine et de l’annexion illégale de la Crimée. PSB Bank exerce ses activités dans la péninsule de Crimée et dans d’autres territoires ukrainiens occupés par la Russie. En 2023, PSB Bank a procédé à l’achat de deux banques, détenues par la RPD et la RPL. Elle réalise donc des transactions avec les groupes séparatistes de la région du Donbas en Ukraine.",
       "2022-02-26",
       "2022-03-02",
       "2023/1765 (OJ L226) - 2023/571 (OJ L75 I)",
@@ -2125,7 +2051,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2021/339 du 25/02/2021 (UE Biélorussie - R (CE) 765/2006 ) - (UE) 2020/1648 du 06/11/2020 (UE Biélorussie - R (CE) 765/2006 ) - En tant que président de la Biélorussie disposant d'une autorité sur les organes de l'État, il est responsable de la violente répression menée par l'appareil d'État avant et après l'élection présidentielle de 2020, notamment du rejet des principales candidatures de l'opposition, des arrestations arbitraires et des mauvais traitements de manifestants pacifiques, ainsi que des intimidations et des violences à l'encontre de journalistes.",
+      "(UE) 2020/1648 du 06/11/2020 (UE Biélorussie - R (CE) 765/2006 ) - (UE) 2021/339 du 25/02/2021 (UE Biélorussie - R (CE) 765/2006 ) - En tant que président de la Biélorussie disposant d'une autorité sur les organes de l'État, il est responsable de la violente répression menée par l'appareil d'État avant et après l'élection présidentielle de 2020, notamment du rejet des principales candidatures de l'opposition, des arrestations arbitraires et des mauvais traitements de manifestants pacifiques, ainsi que des intimidations et des violences à l'encontre de journalistes.",
       "125/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод - вчинення іноземною державою, іноземною юридичною особою, юридичною особою, яка знаходиться під контролем іноземної юридичної особи чи фізичної особи-нерезидента, іноземцем, особою без громадянства, а також суб’єктами, які здійснюють терористичну діяльність, дій, зазначених у пункті 1 частини першої цієї статті, стосовно іншої іноземної держави, громадян чи юридичних осіб останньої - active - 2026-02-18 - 2036-02-18",
       "2021/339 (OJ L68) - 2020/1648 (OJ L370I)",
       "Actions Taken Pursuant to Section 7031(c) since Previous Report for Involvement in both Significant Corruption and a Gross Violation of Human Rights - (1)(B) Public Designation.",
@@ -2261,7 +2187,7 @@
      ],
      "sanctions": [
       "116/2023 - active - 2023-02-26 - 2033-02-26",
-      "CAR - Executive Order 13667 (CAR) - Executive Order 14024 (Russia) - 2023-01-26",
+      "CAR - Executive Order 14024 (Russia) - Executive Order 13667 (CAR) - 2023-01-26",
       "Russia / Russie - 1, Part 2 - 2023-04-05",
       "The Central African Republic (Sanctions) (EU Exit) Regulations 2020 - The Officer’s Union for International Security is an involved person under the Central African Republic (Sanctions) (EU Exit) Regulations 2020 as it is or has been a member of, or associated with, a person who has been involved in a relevant activity, the Wagner Group. The Wagner Group is or has been an involved person since it is or has engaged in a relevant activity namely the commission of violations of international humanitarian law in the Central African Republic including the deliberate targeting of civilians. - 2024-11-07"
      ],
@@ -2295,115 +2221,13 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Filiale de Lobaye Invest - Sewa Security Services est une entreprise privée établie en République centrafricaine (RCA) qui assure la protection de hauts fonctionnaires du gouvernement centrafricain. Elle sert de couverture aux activités du groupe Wagner en RCA. Il s’agit d’une filiale de Lobaye Invest, qui est gérée par Dimitri Sytii, un cadre supérieur du groupe Wagner, et par Yevgeny Khodotov, qui était associé à Yevgeny Prigozhin. Sewa Security est impliquée aux côtés du groupe Wagner dans une série d’attaques violentes qui ont eu lieu en RCA depuis l’élection présidentielle de décembre 2020. Sewa Security est associée au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. De par ses activités, Sewa Security Services soutient également de telles atteintes commises en RCA.",
+      "(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Filiale de Lobaye Invest - Sewa Security Services est une entreprise privée établie en République centrafricaine (RCA) qui assure la protection de hauts fonctionnaires du gouvernement centrafricain. Elle sert de couverture aux activités du groupe Wagner en RCA. Il s’agit d’une filiale de Lobaye Invest, qui est gérée par Dimitri Sytii, un cadre supérieur du groupe Wagner, et par Yevgeny Khodotov, qui était associé à Yevgeny Prigozhin. Sewa Security est impliquée aux côtés du groupe Wagner dans une série d’attaques violentes qui ont eu lieu en RCA depuis l’élection présidentielle de décembre 2020. Sewa Security est associée au groupe Wagner, inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. De par ses activités, Sewa Security Services soutient également de telles atteintes commises en RCA.",
       "116/2023 - active - 2023-02-26 - 2033-02-26",
       "2023/430 (OJ L59I)",
-      "CAR - Executive Order 13667 (CAR) - Executive Order 14024 (Russia) - 2023-01-26",
+      "CAR - Executive Order 14024 (Russia) - Executive Order 13667 (CAR) - 2023-01-26",
       "HR - 2024/2999 (OJ L03122024) - 2023-02-25"
      ],
      "url": "https://www.opensanctions.org/entities/NK-g4YnaxJbdXa7Cd2mpzrg84/"
-    }
-   ]
-  },
-  "ministry of defence": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-Ymjdg2mDzGMXkx6MVVsPys",
-     "name": "Ministry of Defense of Burma",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "mm"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Canadian Consolidated Autonomous Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "BURMA-EO14014 - Executive Order 14014 - 2023-06-21",
-      "Entity List (EL) - Bureau of Industry and Security - For All Items Subject to the EAR (See §744.11 of the EAR). - 2021-03-08",
-      "Myanmar (Burma) / Myanmar (Birmanie) - Part 1 - 2025-03-06"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-Ymjdg2mDzGMXkx6MVVsPys/"
-    },
-    {
-     "os_id": "NK-VkpdU6qsegzvbmymCe92aw",
-     "name": "Ministry of National Defence",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "kp"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Argentina RePET Sanctions",
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Hong Kong Targeted Financial Sanctions (Cap. 537)",
-      "Israel Prevention of Distribution and Financing of WMDs designations",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Moldovan Sanctions for Terrorism and Proliferation of WMD",
-      "Monaco National Fund Freezing List",
-      "Qatar Unified Record of Persons and Entities on Sanction List",
-      "South Africa Targeted Financial Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "Türkiye Asset Freezing Sanctions List (MASAK)",
-      "UK FCDO Sanctions List",
-      "UN Security Council Consolidated Sanctions",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine SFMS Blacklist"
-     ],
-     "sanctions": [
-      "(UE) 2018/12 du 08/01/2018 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - décision du comité des sanctions des Nations unies du 22/12/2017 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - (UE) 2017/1859 du 16/10/2017 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - décision du comité des sanctions des Nations unies du 07/03/2024 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - (UE) 2024/2070 du 29/07/2024 (UE Corée du Nord - Règlement (UE) 2017/1509) - Le Ministère de la défense nationale gère les besoins logistiques et administratifs généraux de l'Armée populaire coréenne.",
-      "1718 (DPRK)",
-      "2017-12-22",
-      "2018-01-09",
-      "2018-07-12"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-VkpdU6qsegzvbmymCe92aw/"
-    },
-    {
-     "os_id": "NK-jCBHogZtpVVPHwmQRVADPp",
-     "name": "Ministry of Defence of the Russian Federation",
-     "schema": "Organization",
-     "score": 91.4,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "EU Sanctions Map",
-      "French National Asset Freezing System",
-      "Japan METI End User List",
-      "Japan METI Russian List",
-      "Monaco National Fund Freezing List",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2022/2476 du 16/12/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Les forces armées de la Fédération de Russie sont l’appareil militaire de la Fédération de Russie. Le 24 février 2022, elles ont lancé la guerre d’agression contre l’Ukraine. Les soldats des forces armées de la Fédération de Russie ont commis des crimes de guerre et des violations des droits de l’homme à l’encontre de citoyens ukrainiens, y compris l’utilisation aveugle d’armes explosives dans des zones habitées et des attaques contre des civils tentant de fuir. Des exécutions sommaires, des internements illégaux, des actes de torture, des mauvais traitements, des viols et d’autres violences sexuelles ont eu lieu dans des zones occupées par les forces armées de la Fédération de Russie. Par conséquent, les forces armées de la Fédération de Russie sont responsables du soutien matériel apporté aux actions qui ont compromis ou menacé l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine",
-      "2022-02-26",
-      "2022/2476 (OJ L322-I)",
-      "726/2022 - active - 2022-10-19 - 2032-10-19",
-      "Armed Forces of the Russian Federation are the military forces of the Russian Federation. On 24 February 2022, they launched the war of aggression against Ukraine. Soldiers of the Armed Forces of the Russian Federation committed war crimes and violations of human rights against citizens of Ukraine, including the indiscriminate use of explosive weapons in populated areas and attacks on civilians attempting to flee. Summary executions, unlawful confinement, torture, ill-treatment, rape and other sexual violence took place in areas occupied by the Armed Forces of the Russian Federation. Therefore, the Armed Forces of the Russian Federation are responsible for supporting materially actions which undermined or threatened the territorial integrity, sovereignty and independence of Ukraine. - 2022-12-16"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-jCBHogZtpVVPHwmQRVADPp/"
     }
    ]
   },
@@ -2430,7 +2254,7 @@
      ],
      "sanctions": [
       "Autonomous (Russia) - 2022-05-18",
-      "ELECTION-EO13848 - Executive Order 13694 (Cyber) - Executive Order 13661 (Ukraine) - Executive Order 13848 (Election) - 2022-03-03",
+      "ELECTION-EO13848 - Executive Order 13848 (Election) - Executive Order 13661 (Ukraine) - Executive Order 13694 (Cyber) - 2022-03-03",
       "Russia / Russie - 1, Part 2 - 2023-02-02",
       "\"The Russia (Sanctions) (EU Exit) Regulations 2019 - United World International is an online news site which promotes pro-Russian disinformation. There are reasonable grounds to believe that this entity is or has been involved supporting, or promoting policies or actions which destabilises Ukraine or undermines or threatens the territorial integrity, sovereignty or independence of Ukraine.\n The trust services sanctions were imposed on 21/03/2023. - United World International is an online news site which promotes pro-Russian disinformation. There are reasonable grounds to believe that this entity is or has been involved supporting, or promoting policies or actions which destabilises Ukraine or undermines or threatens the territorial integrity, sovereignty or independence of Ukraine.  The trust services sanctions were imposed on 21/03/2023. - 2022-07-04\"",
       "資産凍結等の措置の対象となるロシア連邦の団体及び個人（団体（特定銀行を除く）） （注）資産凍結等の措置は、下記に掲げる団体（１及び160に掲げる団体を除く。）により株式の総数又は出資の総額に占める割合の50％以上を直接に所有されている団体（本邦内に主たる事務所を有する団体を除く。）に対しても適用されます。 - 2022-07-05"
@@ -2572,7 +2396,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2015/1514 du 14/09/2015 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2017/437 du 13/03/2017 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2020/398 du 13/03/2020 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2016/1661 du 15/09/2016 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 269/2014 du 17/03/2014 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Ancien président de la Douma d’État. A soutenu publiquement le déploiement de forces russes en Ukraine. A soutenu publiquement le traité de réunification de la Russie et de la Crimée et la loi constitutionnelle fédérale correspondante. Directeur du service des renseignements extérieurs de la Fédération de Russie depuis octobre 2016. Membre permanent et secrétaire du Conseil de sécurité de la Fédération de Russie. A soutenu publiquement l’indépendance de Donetsk et de Louhansk et leur annexion.",
+      "(UE) 2016/1661 du 15/09/2016 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 269/2014 du 17/03/2014 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2020/398 du 13/03/2020 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2017/437 du 13/03/2017 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2015/1514 du 14/09/2015 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Ancien président de la Douma d’État. A soutenu publiquement le déploiement de forces russes en Ukraine. A soutenu publiquement le traité de réunification de la Russie et de la Crimée et la loi constitutionnelle fédérale correspondante. Directeur du service des renseignements extérieurs de la Fédération de Russie depuis octobre 2016. Membre permanent et secrétaire du Conseil de sécurité de la Fédération de Russie. A soutenu publiquement l’indépendance de Donetsk et de Louhansk et leur annexion.",
       "126/2018 - updated - 2018-05-14",
       "133/2017 - excluded - 2017-05-15",
       "133/2017 - expired - 2017-05-15 - 2018-05-15",
@@ -2614,11 +2438,11 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/581 du 08/04/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2024/2455 du 12/09/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2025/1894 du 12/09/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Entités associées : Russian Machines, Military Industrial Company et Arzamas Machine-Building Plant. Oleg Deripaska est un homme d'affaires influent, propriétaire de Rusal, l'une des plus grandes entreprises du monde dans le secteur de l'aluminium. En mars 2023, il a participé au Forum économique de Krasnoïarsk, l'une des principales conférences économiques russes consacrée au développement régional. Il est également le représentant du conseil de surveillance de LLC “Basic Element”, qui comprend d'autres groupes ou sociétés, y compris Rusal and Gaz Group, un important conglomérat automobile russe. Par des stratégies de dissimulation, Oleg Deripaska a poursuivi ses activités au sein d'entreprises actives dans le secteur de la défense, telles que Military Industrial Company LLC, un important fournisseur d'armes et d'équipements militaires pour les forces armées russes. L'Arzamas Machine-Building Plant, qui fait partie de la société à responsabilité limitée Military Industrial Company, fabrique les véhicules blindés amphibies de transport de troupes BTR-80 qui ont été utilisés par la Russie dans le cadre de la guerre d'agression menée contre l'Ukraine. En 2024, il a été nommé par le président de la Fédération de Russie en tant que représentant de la Fédération de Russie auprès du conseil consultatif des entreprises du forum “Coopération économique Asie-Pacifique” pour la période 2025-2027. Oleg Deripaska est un homme d'affaires influent exerçant des activités en Russie ainsi qu'un homme d'affaires intervenant dans un secteur économique constituant une source substantielle de revenus pour le gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine. En outre, il apporte un soutien, matériel ou financier, au complexe militaire et industriel de la Russie et tire avantage de celui-ci.",
+      "(UE) 2022/581 du 08/04/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2024/2455 du 12/09/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2025/1894 du 12/09/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Entités associées : Russian Machines, Military Industrial Company et Arzamas Machine-Building Plant. Oleg Deripaska est un homme d'affaires influent, propriétaire de Rusal, l'une des plus grandes entreprises du monde dans le secteur de l'aluminium. En mars 2023, il a participé au Forum économique de Krasnoïarsk, l'une des principales conférences économiques russes consacrée au développement régional. Il est également le représentant du conseil de surveillance de LLC “Basic Element”, qui comprend d'autres groupes ou sociétés, y compris Rusal and Gaz Group, un important conglomérat automobile russe. Par des stratégies de dissimulation, Oleg Deripaska a poursuivi ses activités au sein d'entreprises actives dans le secteur de la défense, telles que Military Industrial Company LLC, un important fournisseur d'armes et d'équipements militaires pour les forces armées russes. L'Arzamas Machine-Building Plant, qui fait partie de la société à responsabilité limitée Military Industrial Company, fabrique les véhicules blindés amphibies de transport de troupes BTR-80 qui ont été utilisés par la Russie dans le cadre de la guerre d'agression menée contre l'Ukraine. En 2024, il a été nommé par le président de la Fédération de Russie en tant que représentant de la Fédération de Russie auprès du conseil consultatif des entreprises du forum “Coopération économique Asie-Pacifique” pour la période 2025-2027. Oleg Deripaska est un homme d'affaires influent exerçant des activités en Russie ainsi qu'un homme d'affaires intervenant dans un secteur économique constituant une source substantielle de revenus pour le gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine. En outre, il apporte un soutien, matériel ou financier, au complexe militaire et industriel de la Russie et tire avantage de celui-ci.",
       "126/2018 - updated - 2018-05-14 - 2021-05-14",
       "176/2018 - expired - 2018-06-21 - 2021-06-21",
       "2022-04-26",
-      "2023/1765 (OJ L226) - 2024/2455 (OJ L13092024) - 2023/571 (OJ L75 I)"
+      "2023/1765 (OJ L226) - 2023/571 (OJ L75 I) - 2024/2455 (OJ L13092024)"
      ],
      "url": "https://www.opensanctions.org/entities/Q315514/"
     }
@@ -2712,9 +2536,9 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Alexander Ivanov est le porte-parole du groupe Wagner en République centrafricaine (RCA). Il dirige également l'“Union des officiers pour la sécurité internationale” russe, également appelée communauté des officiers pour la sécurité internationale (COSI), une société écran du groupe Wagner qui envoie des instructeurs militaires russes en RCA. Ces instructeurs sont des mercenaires du groupe Wagner. Le groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l'homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. En sa qualité de représentant officiel des instructeurs militaires russes, Alexander Ivanov est impliqué dans les graves atteintes aux droits de l'homme commises par le groupe Wagner en RCA.",
+      "(UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Alexander Ivanov est le porte-parole du groupe Wagner en République centrafricaine (RCA). Il dirige également l'“Union des officiers pour la sécurité internationale” russe, également appelée communauté des officiers pour la sécurité internationale (COSI), une société écran du groupe Wagner qui envoie des instructeurs militaires russes en RCA. Ces instructeurs sont des mercenaires du groupe Wagner. Le groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l'homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. En sa qualité de représentant officiel des instructeurs militaires russes, Alexander Ivanov est impliqué dans les graves atteintes aux droits de l'homme commises par le groupe Wagner en RCA.",
       "116/2023 - active - 2023-02-26 - 2033-02-26",
-      "2023/2722 (OJ L05122023) - 2023/430 (OJ L59I)",
+      "2023/430 (OJ L59I) - 2023/2722 (OJ L05122023)",
       "\"Alexander Ivanov est le porte-parole du groupe Wagner en République centrafricaine (RCA). Il dirige également l’“Union des officiers pour la sécurité internationale” russe, également appelée communauté des officiers pour la sécurité internationale (COSI), une société écran du groupe Wagner qui envoie des instructeurs militaires russes en RCA. Ces instructeurs sont des mercenaires du groupe Wagner.\r\nLe groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA.\r\nEn sa qualité de représentant officiel des instructeurs militaires russes, Alexander Ivanov est impliqué dans les graves atteintes aux droits de l’homme commises par le groupe Wagner en RCA.\"",
       "Alexander Ivanov is the spokesperson for the Wagner Group in the Central African Republic (CAR). He is also the head of the Russian “Officers Union for International Security”, also called the Officers Community for International Security (COSI), a Wagner front company which sends Russian military instructors to CAR. Those instructors are Wagner Group mercenaries. The Wagner Group is listed for serious human rights abuses, including torture and extrajudicial, summary or arbitrary executions and killings, in several countries, including CAR. In his position as official representative of Russian military instructors, Alexander Ivanov is involved in the serious human rights abuses committed by the Wagner Group in CAR. - 2023-02-25"
      ],
@@ -2758,11 +2582,11 @@
       "Ukraine SFMS Blacklist"
      ],
      "sanctions": [
+      "\"(UE) 2018/325 du 05/03/2018 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - (UE) 1276/2014 du 01/12/2014 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - (UE) 691/2014 du 23/06/2014 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - Décision du comité des sanctions des Nations Unies du 09/05/2014 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - (UE) 2017/906 du 29/05/2017 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - Fils de Martine Kofio - depuis le coup d'État du 24 mars 2013, Bozizé a apporté un appui matériel et financier à des miliciens qui s'emploient à faire dérailler la transition en cours et à le ramener au pouvoir. François Bozizé a, en liaison avec ses partisans, encouragé l'attaque du 05/12/2013 contre Bangui. La situation en République centrafricaine s'est rapidement détériorée après cette attaque des forces antibalaka qui a fait 700 morts. Depuis lors, il poursuit ses opérations de déstabilisation et s'efforce de fédérer les milices antibalaka pour entretenir les tensions dans la capitale de la République centrafricaine. Il a tenté de réorganiser de nombreux éléments des forces armées centrafricaines qui s'étaient dispersés dans la campagne après le coup d'État. Les forces qui lui sont loyales participent désormais aux représailles menées contre la population musulmane du pays - il a demandé à ses milices de poursuivre les atrocités contre le régime actuel et les islamistes\nLa date de naissance 16/12/1948 à Izo, Soudan du Sud, est associée uniquement à l'alias Samuel Peter Mudde\"",
       "2014-05-09",
-      "2020/1171 (OJ L260) - 2018/325 (OJ L63)",
+      "2018/325 (OJ L63) - 2020/1171 (OJ L260)",
       "2127 (Central African Republic)",
-      "Bozize was listed on 9 May 2014 pursuant to paragraph 36 of resolution 2134 (2014) as ‘engaging in or providing support for acts that undermine the peace, stability or security of CAR’ - In liaison with his supporters, Bozize encouraged the attack of 5 December 2013 on Bangui. Since then, he has continued trying to run destabilization operations in order to maintain tensions in the capital of CAR. Bozize reportedly created the anti-Balaka militia group before he fled the CAR on March 24, 2013. In a communique, Bozize called on his militia to pursue the atrocities against the current regime and the Islamists. Bozize reportedly provided financial and material support to militiamen who are working to destabilize the ongoing transition and to bring Bozize back to power. The bulk of the anti-Balaka are from the Central African Armed Forces who dispersed into the countryside after the coup d'état and were subsequently reorganized by Bozize. Bozize and his supporters control more than half the anti-Balaka units. Forces loyal to Bozize were armed with assault rifles, mortars and rocket-launchers and they have become increasingly involved in reprisal attacks against CAR's Muslim population. The situation in CAR deteriorated rapidly after the December 5, 2013, attack in Bangui by anti-Balaka forces that left over 700 people dead - 2014-06-24",
-      "CAF - 2020/1171 (OJ L260) - 2014-05-09"
+      "Bozize was listed on 9 May 2014 pursuant to paragraph 36 of resolution 2134 (2014) as ‘engaging in or providing support for acts that undermine the peace, stability or security of CAR’ - In liaison with his supporters, Bozize encouraged the attack of 5 December 2013 on Bangui. Since then, he has continued trying to run destabilization operations in order to maintain tensions in the capital of CAR. Bozize reportedly created the anti-Balaka militia group before he fled the CAR on March 24, 2013. In a communique, Bozize called on his militia to pursue the atrocities against the current regime and the Islamists. Bozize reportedly provided financial and material support to militiamen who are working to destabilize the ongoing transition and to bring Bozize back to power. The bulk of the anti-Balaka are from the Central African Armed Forces who dispersed into the countryside after the coup d'état and were subsequently reorganized by Bozize. Bozize and his supporters control more than half the anti-Balaka units. Forces loyal to Bozize were armed with assault rifles, mortars and rocket-launchers and they have become increasingly involved in reprisal attacks against CAR's Muslim population. The situation in CAR deteriorated rapidly after the December 5, 2013, attack in Bangui by anti-Balaka forces that left over 700 people dead - 2014-06-24"
      ],
      "url": "https://www.opensanctions.org/entities/Q57452/"
     }
@@ -2848,7 +2672,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/336 du 28/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2025/1894 du 12/09/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2024/849 du 12/03/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Fédération de Russie, Vladimir Poutine, et il est, dans l’ensemble, présenté comme l’un de ses confidents. Il tire avantage de ses relations avec des décideurs russes. Il est le fondateur de Volga Group, un groupe d’investissement disposant d’un portefeuille d’investissements dans des secteurs essentiels de l’économie russe, dont il est par ailleurs actionnaire. Volga Group contribue de manière significative à l’économie russe et à son développement. Gennady Timchenko est aussi actionnaire de Bank Rossiya, qui est considérée comme étant la banque de Poutine et des personnes qui lui sont associées. Depuis l’annexion illégale de la Crimée, Bank Rossiya a ouvert des succursales en Crimée et à Sébastopol, consolidant ainsi leur intégration dans la Fédération de Russie. En outre, Bank Rossiya détient des participations dans le National Media Group, une société holding de médias, qui contrôle 28 entreprises de médias en Russie diffusant activement de la propagande et de la désinformation liées à la guerre d’agression menée par la Russie contre l’Ukraine. Gennady Timchenko est également le deuxième actionnaire principal de PAO Novatek, l’un des plus grands producteurs de gaz en Russie. Il est aussi président du conseil des dirigeants d’entreprise russo-chinois. En cette qualité, il a pris part à la visite d’État du président de la Fédération de Russie, Vladimir Poutine, en Chine en mai 2024, au cours de laquelle la situation en Ukraine a été discutée. Gennady Timchenko est donc un homme d’affaires influent exerçant des activités en Russie ainsi qu’un homme d’affaires actif dans des secteurs économiques constituant une source substantielle de revenus pour le gouvernement de la Fédération de Russie, qui est responsable de l’annexion de la Crimée et de la déstabilisation de l’Ukraine. Il est également responsable de soutenir des actions ou des politiques qui compromettent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine. Il est en outre responsable de fournir un soutien financier ou matériel aux décideurs russes responsables de l’annexion de la Crimée et de la déstabilisation de l’Ukraine, et tire avantage de ces décideurs.",
+      "(UE) 2022/336 du 28/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2024/849 du 12/03/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/1765 du 13/09/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2025/1894 du 12/09/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Fédération de Russie, Vladimir Poutine, et il est, dans l’ensemble, présenté comme l’un de ses confidents. Il tire avantage de ses relations avec des décideurs russes. Il est le fondateur de Volga Group, un groupe d’investissement disposant d’un portefeuille d’investissements dans des secteurs essentiels de l’économie russe, dont il est par ailleurs actionnaire. Volga Group contribue de manière significative à l’économie russe et à son développement. Gennady Timchenko est aussi actionnaire de Bank Rossiya, qui est considérée comme étant la banque de Poutine et des personnes qui lui sont associées. Depuis l’annexion illégale de la Crimée, Bank Rossiya a ouvert des succursales en Crimée et à Sébastopol, consolidant ainsi leur intégration dans la Fédération de Russie. En outre, Bank Rossiya détient des participations dans le National Media Group, une société holding de médias, qui contrôle 28 entreprises de médias en Russie diffusant activement de la propagande et de la désinformation liées à la guerre d’agression menée par la Russie contre l’Ukraine. Gennady Timchenko est également le deuxième actionnaire principal de PAO Novatek, l’un des plus grands producteurs de gaz en Russie. Il est aussi président du conseil des dirigeants d’entreprise russo-chinois. En cette qualité, il a pris part à la visite d’État du président de la Fédération de Russie, Vladimir Poutine, en Chine en mai 2024, au cours de laquelle la situation en Ukraine a été discutée. Gennady Timchenko est donc un homme d’affaires influent exerçant des activités en Russie ainsi qu’un homme d’affaires actif dans des secteurs économiques constituant une source substantielle de revenus pour le gouvernement de la Fédération de Russie, qui est responsable de l’annexion de la Crimée et de la déstabilisation de l’Ukraine. Il est également responsable de soutenir des actions ou des politiques qui compromettent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine. Il est en outre responsable de fournir un soutien financier ou matériel aux décideurs russes responsables de l’annexion de la Crimée et de la déstabilisation de l’Ukraine, et tire avantage de ces décideurs.",
       "126/2018 - updated - 2018-05-14 - 2021-05-14",
       "133/2017 - excluded - 2017-05-15",
       "133/2017 - expired - 2017-05-15 - 2018-05-15",
@@ -2893,11 +2717,11 @@
       "US Trade Consolidated Screening List (CSL)"
      ],
      "sanctions": [
-      "(UE) 2026/1878 du 30/07/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2026/456 du 26/02/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2026/420 du 19/02/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 267/2012 du 23/03/2012- (UE Iran prolifération - R (UE) 267/2012) - responsable du programme nucléaire Iranien. Assure le contrôle opérationnel du programme de missiles balistiques de l'Iran. A tenté d'effectuer des acquisitions visant à soutenir le programme de missiles balistiques et le programme nucléaire de l'Iran",
+      "(UE) 2026/456 du 26/02/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2026/1878 du 30/07/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2026/420 du 19/02/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 267/2012 du 23/03/2012- (UE Iran prolifération - R (UE) 267/2012) - responsable du programme nucléaire Iranien. Assure le contrôle opérationnel du programme de missiles balistiques de l'Iran. A tenté d'effectuer des acquisitions visant à soutenir le programme de missiles balistiques et le programme nucléaire de l'Iran",
       "2018-10-23",
       "2019-04-15",
       "2026-02-20",
-      "267/2012 (OJ L88) - 668/2010 (OJ L195)"
+      "272/2011 (OJ L76)"
      ],
      "url": "https://www.opensanctions.org/entities/NK-ipVrFZf7o3drYzB3jPB6tu/"
     }
@@ -2985,8 +2809,8 @@
       "Ukraine SFMS Blacklist"
      ],
      "sanctions": [
+      "(UE) 2023/2196 du 16/10/2023 (UE Iran prolifération - R (UE) 267/2012) - (UE) 2024/2074 du 26/07/2024 (UE Iran prolifération - R (UE) 267/2012) - décision du comité des sanctions des Nations unies du 09/06/2010 (ONU Iran prolifération - RCSNU 1737 (2006) et R (UE) 267/2012) - Khatam al-Anbiya Construction Headquarters est une société de construction contrôlée par le Corps des gardiens de la révolution islamique (IRGC)",
       "(UE) 2024/1604 du 31/05/2024 (UE Iran - Soutien militaire dans le conflit Russie/Ukraine  - R(UE) 2023/1529) - Entités associées: Corps des gardiens de la révolution islamique (IRGC) - Personnes associées: Gholam Ali RASHID (commandant du KCHG) - Le Khatam al-Anbiya Central Headquarters (KCHG) est l’entité centrale de la chaîne de commandement des forces armées iraniennes, prenant les décisions militaires opérationnelles et assurant la coordination entre l’armée conventionnelle iranienne (Artesh) et le Corps des gardiens de la révolution islamique (IRGC), qui acquiert et déploie des véhicules aériens sans pilote (UAV). La mission du KCHG est de superviser les opérations offensives et défensives, notamment par l’intermédiaire de ses quartiers généraux régionaux et thématiques tels que ceux du golfe Persique ou du golfe d’Oman, qui dépendent du quartier général principal. Il est également chargé de la planification et de la coordination des opérations militaires conjointes, y compris les exercices. Le KCHG est dirigé par le commandant de l’IRGC, Gholam Ali Rashid, inscrit sur la liste de l’UE, qui a supervisé les déploiements d’UAV et la préparation au combat des UAV dans le cadre d’exercices. Placé au-dessus de l’IRGC et de l’Artesh dans la chaîne de commandement, et supervisant donc l’ensemble des forces armées et du renseignement iraniens ainsi que Khatam al-Anbiya Construction Headquarters, inscrite sur la liste de l’UE, Khatam al-Anbiya Central Headquarters est au cœur des forces militaires iraniennes et, par conséquent, est impliqué dans le transfert d’UAV vers la Russie à l’appui de la guerre d’agression que celle-ci mène contre l’Ukraine et vers des groupes et entités armés qui compromettent la paix et la sécurité au Moyen-Orient et dans la région de la mer Rouge. Par conséquent, le KCHG participe au programme iranien d’UAV.",
-      "(UE) 2024/2074 du 26/07/2024 (UE Iran prolifération - R (UE) 267/2012) - décision du comité des sanctions des Nations unies du 09/06/2010 (ONU Iran prolifération - RCSNU 1737 (2006) et R (UE) 267/2012) - (UE) 2023/2196 du 16/10/2023 (UE Iran prolifération - R (UE) 267/2012) - Khatam al-Anbiya Construction Headquarters est une société de construction contrôlée par le Corps des gardiens de la révolution islamique (IRGC)",
       "1737 (Iran)",
       "2010-06-09",
       "2018-07-12"
@@ -3088,6 +2912,80 @@
     }
    ]
   },
+  "sber": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-aaC24ZNjyjpsbJCy3UySv6",
+     "name": "JOINT STOCK COMPANY SBERBANK",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "ru",
+      "ua"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Sanctions Map",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "New Zealand Russia Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "US OFAC Consolidated (non-SDN) List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "107/2021 - updated - 2021-03-19 - 2024-03-19",
+      "2022/1270 (OJ L193)",
+      "364/2022 - expired - 2022-05-24 - 2024-03-19",
+      "57/2018 - expired - 2018-03-06 - 2019-03-06",
+      "63/2017 - expired - 2017-03-15 - 2018-03-15"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-aaC24ZNjyjpsbJCy3UySv6/"
+    },
+    {
+     "os_id": "NK-gToaaA9V47RYhVzXFMUG74",
+     "name": "PUBLIC JOINT STOCK COMPANY SBERBANK OF RUSSIA",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "cn",
+      "in",
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "EU Council Official Journal Sanctioned Entities",
+      "EU ESMA Suspensions and Removals",
+      "EU Financial Sanctions Files (FSF)",
+      "EU Sanctions Map",
+      "French National Asset Freezing System",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "UK HMT/OFSI Investment Bans",
+      "US OFAC Consolidated (non-SDN) List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE)2022/1270 du 21/07/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Sberbank est un établissement financier majeur en Russie. La banque centrale russe est l'actionnaire majoritaire de Sberbank. Le PDG de la banque était le ministre russe de l'économie et du commerce sous la présidence de Poutine de 2000 à 2007, et le président du conseil de surveillance de la banque est le ministre russe des finances. Sberbank étant la plus grande banque de Russie (représentant environ un quart de l'ensemble des actifs bancaires russes et un tiers du capital bancaire) et étant détenue en grande partie par le gouvernement russe, elle génère en outre des revenus élevés pour le gouvernement russe. Sberbank est donc une entité ou un organisme apportant un soutien financier au gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine, et tirant avantage de ce gouvernement, ainsi qu'une personne morale, une entité ou un organisme ayant une activité dans des secteurs économiques qui constituent une source substantielle de revenus pour le gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine.",
+      "126/2018 - updated - 2018-05-14 - 2021-05-14",
+      "133/2017 - excluded - 2017-05-15",
+      "133/2017 - expired - 2017-05-15 - 2018-05-15",
+      "176/2018 - expired - 2018-06-21 - 2021-06-21"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/"
+    }
+   ]
+  },
   "ilan shor": {
    "status": "confirmed",
    "matches": [
@@ -3119,9 +3017,9 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2026/898 du 21/04/2026 (UE Moldavie  - R (UE) 2023/888) - (UE) 2024/1243 du 26/04/2024 (UE Moldavie  - R (UE) 2023/888) - (UE) 2025/817 du 25/04/2025 (UE Moldavie  - R (UE) 2023/888) - (UE) 2023/1045 du 30/05/2023 (UE Moldavie  - R (UE) 2023/888) - Ilan Shor est un homme politique (chef du parti politique ȘOR) et un homme d’affaires originaire de la République de Moldavie qui est impliqué dans le financement illégal de partis politiques en République de Moldavie et dans des incitations à la violence contre l’opposition politique. Avant d’être déclaré anticonstitutionnel en juin 2023, le parti ȘOR, qui est dirigé par Ilan Shor, était impliqué dans le paiement et la formation de personnes dans le but de provoquer des troubles et de l’agitation lors des manifestations en République de Moldavie. Par décision du 13 avril 2023, la cour d’appel de Chișinău a condamné Ilan Shor pour fraude et blanchiment de capitaux dans l’affaire de “fraude bancaire” à 15 ans d’emprisonnement et à la confiscation d’avoirs pour une valeur de 254 millions d’euros. Des fonds issus de cette fraude bancaire à grande échelle et des accointances avec des oligarques corrompus et des entités basées à Moscou ont été et sont toujours utilisés, selon les autorités de la République de Moldavie, afin de fomenter artificiellement des troubles politiques dans le pays. Ses actions visant à saper la démocratie en République de Moldavie comprennent la fourniture d’un financement illégal en vue de soutenir une activité politique pro-Kremlin en République de Moldavie. À titre d’exemple d’utilisation de ces fonds, on peut citer l’organisation de manifestations et de rassemblements violents, principalement dans la capitale Chișinău, avec le concours de manifestants payés par le parti ȘOR, en 2022 et en 2023. Après que le parti ȘOR a été déclaré anticonstitutionnel, Ilan Shor a continué de favoriser l’influence de la Russie sur la scène politique de la République de Moldavie, en finançant illégalement d’autres partis et en tentant de soudoyer des responsables politiques. En finançant des campagnes d’achat de votes et de désinformation, il a également interféré dans les élections présidentielles de 2024, le référendum constitutionnel sur l’adhésion à l’Union et les élections législatives de 2025 en République de Moldavie. Par l’intermédiaire de l’association non gouvernementale Evrazia, basée en Russie, et du bloc politique “Victoire/Pobeda”, Ilan Shor promeut des discours de propagande russe et coordonne des activités de financement visant à influencer la situation politique en République de Moldavie. En dirigeant et en organisant des manifestations violentes, et du fait de ses manquements financiers graves concernant des fonds publics et de l’exportation non autorisée de capitaux, et en tentant de renverser l’ordre constitutionnel, Ilan Shor est responsable d’actions qui compromettent et menacent la souveraineté et l’indépendance de la République de Moldavie, ainsi que la démocratie, l’état de droit, la stabilité et la sécurité en République de Moldavie. Il est en outre associé à Evrazia.",
+      "(UE) 2023/1045 du 30/05/2023 (UE Moldavie  - R (UE) 2023/888) - (UE) 2026/898 du 21/04/2026 (UE Moldavie  - R (UE) 2023/888) - (UE) 2024/1243 du 26/04/2024 (UE Moldavie  - R (UE) 2023/888) - (UE) 2025/817 du 25/04/2025 (UE Moldavie  - R (UE) 2023/888) - Ilan Shor est un homme politique (chef du parti politique ȘOR) et un homme d’affaires originaire de la République de Moldavie qui est impliqué dans le financement illégal de partis politiques en République de Moldavie et dans des incitations à la violence contre l’opposition politique. Avant d’être déclaré anticonstitutionnel en juin 2023, le parti ȘOR, qui est dirigé par Ilan Shor, était impliqué dans le paiement et la formation de personnes dans le but de provoquer des troubles et de l’agitation lors des manifestations en République de Moldavie. Par décision du 13 avril 2023, la cour d’appel de Chișinău a condamné Ilan Shor pour fraude et blanchiment de capitaux dans l’affaire de “fraude bancaire” à 15 ans d’emprisonnement et à la confiscation d’avoirs pour une valeur de 254 millions d’euros. Des fonds issus de cette fraude bancaire à grande échelle et des accointances avec des oligarques corrompus et des entités basées à Moscou ont été et sont toujours utilisés, selon les autorités de la République de Moldavie, afin de fomenter artificiellement des troubles politiques dans le pays. Ses actions visant à saper la démocratie en République de Moldavie comprennent la fourniture d’un financement illégal en vue de soutenir une activité politique pro-Kremlin en République de Moldavie. À titre d’exemple d’utilisation de ces fonds, on peut citer l’organisation de manifestations et de rassemblements violents, principalement dans la capitale Chișinău, avec le concours de manifestants payés par le parti ȘOR, en 2022 et en 2023. Après que le parti ȘOR a été déclaré anticonstitutionnel, Ilan Shor a continué de favoriser l’influence de la Russie sur la scène politique de la République de Moldavie, en finançant illégalement d’autres partis et en tentant de soudoyer des responsables politiques. En finançant des campagnes d’achat de votes et de désinformation, il a également interféré dans les élections présidentielles de 2024, le référendum constitutionnel sur l’adhésion à l’Union et les élections législatives de 2025 en République de Moldavie. Par l’intermédiaire de l’association non gouvernementale Evrazia, basée en Russie, et du bloc politique “Victoire/Pobeda”, Ilan Shor promeut des discours de propagande russe et coordonne des activités de financement visant à influencer la situation politique en République de Moldavie. En dirigeant et en organisant des manifestations violentes, et du fait de ses manquements financiers graves concernant des fonds publics et de l’exportation non autorisée de capitaux, et en tentant de renverser l’ordre constitutionnel, Ilan Shor est responsable d’actions qui compromettent et menacent la souveraineté et l’indépendance de la République de Moldavie, ainsi que la démocratie, l’état de droit, la stabilité et la sécurité en République de Moldavie. Il est en outre associé à Evrazia.",
       "2023-05-30",
-      "2023/1045 (OJ L140 I) - 2024/1243 (OJ L29042024) - 2025/817 (OJ L202500817)",
+      "2024/1243 (OJ L29042024) - 2025/817 (OJ L202500817) - 2023/1045 (OJ L140 I)",
       "465/2025 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод - active - 2025-07-06 - 2035-07-06",
       "Corrigendum to Council Decision concerning restrictive measures in view of actions destabilising the Republic of Moldova"
      ],
@@ -3249,11 +3147,11 @@
       "Ukraine SFMS Blacklist"
      ],
      "sanctions": [
-      "(UE) 2016/354 du 11/03/2016 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - Décision du comité des sanctions des Nations Unies du 07/03/2016 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - (UE) 2017/906 du 29/05/2017 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - En janvier 2015, 500 éléments de la LRA auraient été expulsés du Soudan -  Est le fondateur et le chef du Lord's Resistance Army qui, sous son autorité, a enlevé, tué et mutilé des milliers de civils dans toute l'Afrique centrale. La LRA a enlevé, déplacé, soumis à des violences sexuelles et tué des centaines de personnes en République centrafricaine - elle a en outre pillé et détruit des biens appartenant à des civils. Le nom du père de Kony est Luizi Obol, celui de sa mère est Nora Obol",
       "2016-03-07",
       "2016/354 (OJ L67)",
       "2127 (Central African Republic)",
-      "CAF - 2017/906 (OJ L139) - 2016-03-07"
+      "CAF - 2017/906 (OJ L139) - 2016-03-07",
+      "CAR - 2016-03-07"
      ],
      "url": "https://www.opensanctions.org/entities/Q104419/"
     }
@@ -3293,257 +3191,13 @@
       "Ukraine SFMS Blacklist"
      ],
      "sanctions": [
-      "(UE) 2016/354 du 11/03/2016 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - Décision du comité des sanctions des Nations Unies du 07/03/2016 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - (UE) 2017/906 du 29/05/2017 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - A émergé dans le nord de l'Ouganda dans les années 80. A enlevé, tué et mutilé des milliers de civils en Afrique centrale, dont des centaines en République centrafricaine. Son chef est Joseph Kony - Inscrite pour s'être livrée ou avoir apporté un appui à des actes qui compromettent la paix, la stabilité ou la sécurité en République centrafricaine  - Pour y avoir préparé, donné l'ordre de commettre ou commis des actes contraires au droit international des droits de l'homme ou au droit international humanitaire ou constituant des atteintes aux droits de l'homme ou des violations de ces droits, notamment des violences sexuelles, attaques dirigées contre des civils, attentats à motivation ethnique ou religieuse, attentats commis contre des écoles et des hôpitaux, enlèvements, déplacements forcés , pour avoir recruté ou utilisé des enfants dans le conflit armé du pays, en violation du droit international et pour avoir apporté un appui à des groupes armés ou à des réseaux criminels par l'exploitation illégale ou le trafic de ressources naturelles de la République centrafricaine telles que les diamants, l'or, les espèces sauvages ou les produits qui en sont tirés.",
       "2016-03-07",
       "2016/354 (OJ L67)",
       "2127 (Central African Republic)",
-      "A émergé dans le nord de l'Ouganda dans les années 80. A enlevé, tué et mutilé des milliers de civils en Afrique centrale, dont des centaines en République centrafricaine. Son chef est Joseph Kony - Inscrite pour s'être livrée ou avoir apporté un appui à des actes qui compromettent la paix, la stabilité ou la sécurité en République centrafricaine  - Pour y avoir préparé, donné l'ordre de commettre ou commis des actes contraires au droit international des droits de l'homme ou au droit international humanitaire ou constituant des atteintes aux droits de l'homme ou des violations de ces droits, notamment des violences sexuelles, attaques dirigées contre des civils, attentats à motivation ethnique ou religieuse, attentats commis contre des écoles et des hôpitaux, enlèvements, déplacements forcés , pour avoir recruté ou utilisé des enfants dans le conflit armé du pays, en violation du droit international et pour avoir apporté un appui à des groupes armés ou à des réseaux criminels par l'exploitation illégale ou le trafic de ressources naturelles de la République centrafricaine telles que les diamants, l'or, les espèces sauvages ou les produits qui en sont tirés."
+      "A émergé dans le nord de l'Ouganda dans les années 80. A enlevé, tué et mutilé des milliers de civils en Afrique centrale, dont des centaines en République centrafricaine. Son chef est Joseph Kony - Inscrite pour s'être livrée ou avoir apporté un appui à des actes qui compromettent la paix, la stabilité ou la sécurité en République centrafricaine  - Pour y avoir préparé, donné l'ordre de commettre ou commis des actes contraires au droit international des droits de l'homme ou au droit international humanitaire ou constituant des atteintes aux droits de l'homme ou des violations de ces droits, notamment des violences sexuelles, attaques dirigées contre des civils, attentats à motivation ethnique ou religieuse, attentats commis contre des écoles et des hôpitaux, enlèvements, déplacements forcés , pour avoir recruté ou utilisé des enfants dans le conflit armé du pays, en violation du droit international et pour avoir apporté un appui à des groupes armés ou à des réseaux criminels par l'exploitation illégale ou le trafic de ressources naturelles de la République centrafricaine telles que les diamants, l'or, les espèces sauvages ou les produits qui en sont tirés.",
+      "CAF - 2017/906 (OJ L139) - 2016-03-07"
      ],
      "url": "https://www.opensanctions.org/entities/NK-PvDQVbwc4rjUy9awbAdyAH/"
-    }
-   ]
-  },
-  "federal financial monitoring service": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-JQh4AbEuaTtrHaJtXKFpJK",
-     "name": "Rosfinmonitoring",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2023/2875 du 18/12/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2025/1894 du 12/09/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Rosfinmonitoring est un organisme exécutif fédéral russe créé par un décret du président de la Fédération de Russie en 2001, chargé de lutter contre le blanchiment de capitaux et le financement du terrorisme. Toutes les activités entreprises par Rosfinmonitoring relèvent de la supervision directe du président de la Fédération de Russie, Vladimir Poutine. Depuis le lancement de la guerre d'agression menée par la Russie contre l'Ukraine en février 2022, Rosfinmonitoring coopère avec le ministère russe de la défense sur un projet de soutien aux banques et au trésor afin d'honorer la “nouvelle “commande de défense de l'État” de la Russie, imposée après que la guerre a commencé, dans le but de militariser l'économie russe. Rosfinmonitoring a constamment inscrit des personnes et des entités considérées comme critiques pour le Kremlin dans son registre “terrorisme et extrémisme”, y compris des journalistes et des plateformes occidentales de médias sociaux. Par conséquent, Rosfinmonitoring apporte un soutien matériel au gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine, et tire avantage de ce gouvernement.",
-      "191/2023 - active - 2023-04-01 - 2033-04-01",
-      "2023/2875 (OJ L18122023)",
-      "Autonomous (Russia) - 2023-05-18",
-      "Linked to Russian leadership, governance, or military bodies responsible for the undermining of Ukraine's sovereignty and territorial integrity - Sanctioned - 2023-03-31"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-JQh4AbEuaTtrHaJtXKFpJK/"
-    }
-   ]
-  },
-  "sberbank of russia": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-aaC24ZNjyjpsbJCy3UySv6",
-     "name": "JOINT STOCK COMPANY SBERBANK",
-     "schema": "Company",
-     "score": 100.0,
-     "countries": [
-      "ru",
-      "ua"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Sanctions Map",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Consolidated (non-SDN) List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "107/2021 - updated - 2021-03-19 - 2024-03-19",
-      "2022/1270 (OJ L193)",
-      "364/2022 - expired - 2022-05-24 - 2024-03-19",
-      "57/2018 - expired - 2018-03-06 - 2019-03-06",
-      "63/2017 - expired - 2017-03-15 - 2018-03-15"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-aaC24ZNjyjpsbJCy3UySv6/"
-    },
-    {
-     "os_id": "NK-gToaaA9V47RYhVzXFMUG74",
-     "name": "PUBLIC JOINT STOCK COMPANY SBERBANK OF RUSSIA",
-     "schema": "Company",
-     "score": 100.0,
-     "countries": [
-      "cn",
-      "in",
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "EU Council Official Journal Sanctioned Entities",
-      "EU ESMA Suspensions and Removals",
-      "EU Financial Sanctions Files (FSF)",
-      "EU Sanctions Map",
-      "French National Asset Freezing System",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "UK HMT/OFSI Investment Bans",
-      "US OFAC Consolidated (non-SDN) List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE)2022/1270 du 21/07/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Sberbank est un établissement financier majeur en Russie. La banque centrale russe est l'actionnaire majoritaire de Sberbank. Le PDG de la banque était le ministre russe de l'économie et du commerce sous la présidence de Poutine de 2000 à 2007, et le président du conseil de surveillance de la banque est le ministre russe des finances. Sberbank étant la plus grande banque de Russie (représentant environ un quart de l'ensemble des actifs bancaires russes et un tiers du capital bancaire) et étant détenue en grande partie par le gouvernement russe, elle génère en outre des revenus élevés pour le gouvernement russe. Sberbank est donc une entité ou un organisme apportant un soutien financier au gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine, et tirant avantage de ce gouvernement, ainsi qu'une personne morale, une entité ou un organisme ayant une activité dans des secteurs économiques qui constituent une source substantielle de revenus pour le gouvernement de la Fédération de Russie, qui est responsable de l'annexion de la Crimée et de la déstabilisation de l'Ukraine.",
-      "126/2018 - updated - 2018-05-14 - 2021-05-14",
-      "133/2017 - excluded - 2017-05-15",
-      "133/2017 - expired - 2017-05-15 - 2018-05-15",
-      "176/2018 - expired - 2018-06-21 - 2021-06-21"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/"
-    }
-   ]
-  },
-  "federal security service": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-SV95ipkZgCiqjoerehGX8a",
-     "name": "Federal Security Service(FSB)",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Canadian Consolidated Autonomous Sanctions List",
-      "Japan METI End User List",
-      "Japan METI Russian List",
-      "New Zealand Russia Sanctions",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "191/2023 - active - 2023-04-01 - 2033-04-01",
-      "CYBER2 - Executive Order 13382 (Non-proliferation) - CAATSA - Section 224 - Executive Order 13757 (Cyber) - Executive Order 14024 (Russia) - Executive Order 14078 (Hostages) - 2016-12-29",
-      "Entity List (EL) - Bureau of Industry and Security - All items subject to the EAR, apart from items that are related to transactions that are authorized by the Department of the Treasury’s Office of Foreign Assets Control pursuant to General License No. 1B of March 2, 2021.  (See §§ 734.9(g),3 746.8(a)(3), and 744.21(b) of the EAR) - 2017-01-04",
-      "Involved in the undermining of Ukraine’s sovereignty and territorial integrity - Sanctioned - 2023-05-05",
-      "Russia / Russie - 1, Part 2 - 2023-02-23"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-SV95ipkZgCiqjoerehGX8a/"
-    }
-   ]
-  },
-  "ministry of culture of the russian federation": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-YEAT7g4EUKs2EpyezmzsEk",
-     "name": "Ministry of Culture of the Russian Federation",
-     "schema": "LegalEntity",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Canadian Consolidated Autonomous Sanctions List"
-     ],
-     "sanctions": [
-      "Russia / Russie - 1, Part 2 - 2023-07-19"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-YEAT7g4EUKs2EpyezmzsEk/"
-    }
-   ]
-  },
-  "state research institute of aviation systems": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-WMieijfzcJkgiNBtCJ8sqm",
-     "name": "State Research Institute of Aviation Systems State Research Center of the Russian Federation",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "EU Sanctions Map",
-      "French National Asset Freezing System",
-      "Japan METI Russian List",
-      "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2026/2281 du 12/10/2026 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Federalnoe avtonomnoe uchrezhdenie Gosudarstvennyj nauchno-issledovatelskij institut aviatsionnyh sistem a été recensée par le gouvernement de la Fédération de Russie comme faisant partie du complexe militaro-industriel russe. De plus, en tant qu'employeur recensé comme étant actif dans le complexe militaro-industriel russe, Federalnoe avtonomnoe uchrezhdenie Gosudarstvennyj nauchno-issledovatelskij institut aviatsionnyh sistem est en droit de percevoir des subventions fédérales pour les frais de logement de ses employés. Par conséquent, Federalnoe avtonomnoe uchrezhdenie Gosudarstvennyj nauchno-issledovatelskij institut aviatsionnyh sistem fait partie du complexe militaire et industriel de la Russie.",
-      "2022-12-17",
-      "442/2025 - рішення та регламенти Ради Європейського Союзу щодо забезпечення національних інтересів та національної безпеки України - active - 2025-06-29 - 2035-06-29",
-      "726/2022 - active - 2022-10-19 - 2032-10-19",
-      "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See §§ 734.9(g),3 746.8(a)(3), and 744.21(b) of the EAR.) - 2022-09-30"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-WMieijfzcJkgiNBtCJ8sqm/"
-    }
-   ]
-  },
-  "llc military industrial company": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-er3avzC3uaER3Avtpwvjxv",
-     "name": "LLC Military Industrial Company",
-     "schema": "Company",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "EU Sanctions Map",
-      "French National Asset Freezing System",
-      "Japan METI Russian List",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/581 du 08/04/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - La Military Industrial Company est un important fournisseur d’armes et d’équipements militaires pour les forces armées russes. Elle fait partie de Russian Machines et est détenue par Oleg Deripaska. L’Arzamas Machine-Building Plant, qui fait partie de la Military Industrial Company, fabrique les véhicules blindés amphibies de transport de troupes BTR-80, qui ont été utilisés par la Russie lors de l’agression militaire non provoquée contre l’Ukraine en 2022. Par conséquent, la Military Industrial Company est responsable du soutien, matériel ou financier, apporté aux actions qui ont compromis ou menacé l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
-      "2022/581 (OJ L110) - 2023/571 (OJ L75 I)",
-      "2023-06-24",
-      "726/2022 - active - 2022-10-19 - 2027-10-19",
-      "Autonomous (Russia) - 2026-09-23"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-er3avzC3uaER3Avtpwvjxv/"
     }
    ]
   },
@@ -3622,7 +3276,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/581 du 08/04/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2025/527 du 14/03/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Personnes associées: Andrei Leonidovich Kostin (président du conseil de direction) - VTB Bank est un établissement financier d’importance systémique pour le gouvernement de la Fédération de Russie, qui est, quant à lui, l’un des principaux actionnaires de VTB Bank. La banque elle-même entretient des liens étroits avec le renseignement russe, et son PDG a été nommé par le président Vladimir Poutine et a défendu ses actions, y compris l’annexion de la péninsule de Crimée. Étant l’un des principaux établissements financiers de Russie, VTB, détenue en grande partie par le gouvernement de la Fédération de Russie, génère en outre d’importantes recettes pour ce dernier. En juin 2022, VTB a fait part de son intention de récupérer son ancienne filiale, RNCB Bank (principale banque de Crimée avec 70 % des clients de la péninsule), qui a été nationalisée à la suite des sanctions de 2014. En octobre 2022, le président Poutine a signé une loi autorisant le gouvernement à transférer 100 % des actions de RNCB à VTB. En novembre 2022, le directeur général de VTB a annoncé que le transfert de RNCB à VTB s’achèverait au cours du premier trimestre de 2023. VTB deviendrait ainsi la première banque de Crimée. VTB Bank est donc une entité ou un organisme apportant un soutien matériel ou financier au gouvernement de la Fédération de Russie, qui est responsable de l’annexion de la Crimée et de la déstabilisation de l’Ukraine, ou tirant avantage de ce gouvernement, ainsi qu’une personne morale, une entité ou un organisme ayant une activité dans des secteurs économiques qui constituent une source substantielle de revenus pour le gouvernement de la Fédération de Russie, qui est responsable de l’annexion de la Crimée et de la déstabilisation de l’Ukraine.",
+      "(UE) 2025/527 du 14/03/2025 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/581 du 08/04/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2023/571 du 13/03/2023 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Personnes associées: Andrei Leonidovich Kostin (président du conseil de direction) - VTB Bank est un établissement financier d’importance systémique pour le gouvernement de la Fédération de Russie, qui est, quant à lui, l’un des principaux actionnaires de VTB Bank. La banque elle-même entretient des liens étroits avec le renseignement russe, et son PDG a été nommé par le président Vladimir Poutine et a défendu ses actions, y compris l’annexion de la péninsule de Crimée. Étant l’un des principaux établissements financiers de Russie, VTB, détenue en grande partie par le gouvernement de la Fédération de Russie, génère en outre d’importantes recettes pour ce dernier. En juin 2022, VTB a fait part de son intention de récupérer son ancienne filiale, RNCB Bank (principale banque de Crimée avec 70 % des clients de la péninsule), qui a été nationalisée à la suite des sanctions de 2014. En octobre 2022, le président Poutine a signé une loi autorisant le gouvernement à transférer 100 % des actions de RNCB à VTB. En novembre 2022, le directeur général de VTB a annoncé que le transfert de RNCB à VTB s’achèverait au cours du premier trimestre de 2023. VTB deviendrait ainsi la première banque de Crimée. VTB Bank est donc une entité ou un organisme apportant un soutien matériel ou financier au gouvernement de la Fédération de Russie, qui est responsable de l’annexion de la Crimée et de la déstabilisation de l’Ukraine, ou tirant avantage de ce gouvernement, ainsi qu’une personne morale, une entité ou un organisme ayant une activité dans des secteurs économiques qui constituent une source substantielle de revenus pour le gouvernement de la Fédération de Russie, qui est responsable de l’annexion de la Crimée et de la déstabilisation de l’Ukraine.",
       "102/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним інтересам, національній безпеці, суверенітету і територіальній цілісності України, сприяють терористичній діяльності та/або порушують права і свободи людини і громадянина, інтереси суспільства та держави, призводять до окупації території, експропріації чи обмеження права власності, завдання майнових втрат, створення перешкод для сталого економічного розвитку, повноцінного здійснення громадянами України належних їм прав і свобод - active - 2026-02-07 - 2036-02-07",
       "126/2018 - updated - 2018-05-14 - 2021-05-14",
       "176/2018 - expired - 2018-06-21 - 2021-06-21",
@@ -3663,7 +3317,7 @@
      "sanctions": [
       "(UE) 2024/849 du 12/03/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/2430 du 12/12/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Le général de brigade Abdollah Mehrabi est le commandant de l'organisation du djihad pour la recherche et l'autosuffisance de la force aérospatiale du Corps des gardiens de la révolution islamique et un ancien copropriétaire de Oje Parvaz Mado Nafar Company (Mado), inscrite sur la liste de l'UE. Abdollah Mehrabi a acquis auprès de Mado des moteurs de véhicules aériens sans pilote (UAV) destinés à être utilisés par l'organisation du djihad pour la recherche et l'autosuffisance de la force aérospatiale du Corps des gardiens de la révolution islamique. Des moteurs fabriqués par Mado ont été trouvés dans des UAV iraniens Shahed-136 utilisés par la Fédération de Russie dans la guerre d'agression menée par la Russie contre l'Ukraine. Abdollah Mehrabi a dirigé la délégation iranienne dans les pourparlers sur les projets de construction d'une nouvelle usine en Russie qui pourrait fabriquer au moins 6 000  drones de conception iranienne. En conséquence, le général de brigade Abdollah Mehrabi soutient des actions qui compromettent ou menacent l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine.",
       "163/2023 - active - 2023-03-18 - 2033-03-18",
-      "2024/849 (OJ L13032024) - 2022/2430 (OJ L318-I )",
+      "2022/2430 (OJ L318-I ) - 2024/849 (OJ L13032024)",
       "Autonomous (Ukraine) - 2023-02-01",
       "Brigadier General Abdollah Mehrabi is the head of the Islamic Revolutionary Guard Corps Aerospace Force (IRGC AF) Research and Self-Sufficiency Jihad Organization and former co-owner of EU-listed Oje Parvaz Mado Nafar Company (Mado). Mehrabi has procured Unmanned Aerial Vehicle (UAV) engines from Mado for use by the IRGC AF Research and Self-Sufficiency Jihad Organization. Engines manufactured by Mado were found in Iranian Shahed-136 UAVs used by the Russian Federation in Russia’s war of aggression against Ukraine. Mehrabi led the Iranian delegation in the talks on plans to construct a new factory in Russia that could make at least 6 000 Iranian-designed drones. Therefore, Brigadier General Abdollah Mehrabi is supporting actions which undermine or threaten the territorial integrity, sovereignty and independence of Ukraine. - 2022-12-12"
      ],
@@ -3751,10 +3405,10 @@
      ],
      "sanctions": [
       "(UE) 2022/2229 du 14/11/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Qods Aviation Industries est une société iranienne qui conçoit et fabrique des véhicules aériens sans pilote (UAV). Il s’agit d’une filiale de l’Iran Aviation Industries Organization (IAIO), une entreprise publique placée sous le contrôle du ministère iranien de la défense et de la logistique des forces armées (MODAFL). Qods Aviation Industries produit des drones Mohajer-6, qui ont été fournis à la Fédération de Russie et utilisés dans la guerre d’agression contre l’Ukraine. Par conséquent, Qods Aviation Industries est responsable du soutien matériel apporté aux actions qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine.",
-      "(UE) 2023/2196 du 16/10/2023 (UE Iran prolifération - R (UE) 267/2012) - Décision du comité des sanctions des Nations Unies du 24/03/2007 (ONU Iran prolifération - RCSNU 1737 (2006) et R (UE) 267/2012) - Qods Aeronautics Industries est une société iranienne qui conçoit et fabrique des drones utilisés par le Corps des gardiens de la révolution islamique (IRGC). Il s’agit d’une filiale de l’Organisation des industries de l’aviation de l’Iran (IAIO), une entreprise publique relevant du ministère iranien de la défense et de la logistique des forces armées (MODAFL). Par conséquent, Qods Aeronautics est contrôlée par une entité fournissant un appui au gouvernement de l’Iran et des services essentiels à l’IRGC.",
       "163/2023 - active - 2023-03-18 - 2033-03-18",
       "1737 (Iran)",
-      "2007-03-24"
+      "2007-03-24",
+      "2018-07-12"
      ],
      "url": "https://www.opensanctions.org/entities/NK-e2UgHpngivKEyZU4epKYCR/"
     }
@@ -3839,7 +3493,7 @@
       "UK FCDO Sanctions List"
      ],
      "sanctions": [
-      "\"The Global Irregular Migration and Trafficking in Persons Sanctions Regulations 2025 - The Secretary of State considers that there are reasonable grounds to suspect that Mikhail LYAPIN is an involved person under the Global Irregular Migration and Trafficking in Persons Sanctions Regulations 2025 as he is or has been involved in a relevant activity, namely  trafficking in persons. Specifically, Mikhail LYAPIN engaged in the deception and recruitment of Kenyan nationals into Russia through his associations with Global Face Human Resources and the Russian Embassy but, upon the Kenyan nationals’ arrival in Russia, they were forced to fight on the front line of Russia’s war of aggression against Ukraine under coercion. - The Secretary of State considers that there are reasonable grounds to suspect that Mikhail LYAPIN is an involved person under the Global Irregular Migration and Trafficking in Persons Sanctions Regulations 2025 as he is or has been involved in a relevant activity, namely \ntrafficking in persons. Specifically, Mikhail LYAPIN engaged in the deception and recruitment of Kenyan nationals into Russia through his associations with Global Face Human Resources and the Russian Embassy but, upon the Kenyan nationals’ arrival in Russia, they were forced to fight on the front line of Russia’s war of aggression against Ukraine under coercion. - 2026-05-05\""
+      "\"The Global Irregular Migration and Trafficking in Persons Sanctions Regulations 2025 - The Secretary of State considers that there are reasonable grounds to suspect that Mikhail LYAPIN is an involved person under the Global Irregular Migration and Trafficking in Persons Sanctions Regulations 2025 as he is or has been involved in a relevant activity, namely \ntrafficking in persons. Specifically, Mikhail LYAPIN engaged in the deception and recruitment of Kenyan nationals into Russia through his associations with Global Face Human Resources and the Russian Embassy but, upon the Kenyan nationals’ arrival in Russia, they were forced to fight on the front line of Russia’s war of aggression against Ukraine under coercion. - The Secretary of State considers that there are reasonable grounds to suspect that Mikhail LYAPIN is an involved person under the Global Irregular Migration and Trafficking in Persons Sanctions Regulations 2025 as he is or has been involved in a relevant activity, namely  trafficking in persons. Specifically, Mikhail LYAPIN engaged in the deception and recruitment of Kenyan nationals into Russia through his associations with Global Face Human Resources and the Russian Embassy but, upon the Kenyan nationals’ arrival in Russia, they were forced to fight on the front line of Russia’s war of aggression against Ukraine under coercion. - 2026-05-05\""
      ],
      "url": "https://www.opensanctions.org/entities/NK-etfuqf2ZVsi7Dn6ogBibhb/"
     }
@@ -3897,7 +3551,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "\"(UE) 2015/1514 du 14/09/2015 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2017/1549 du 14/09/2017 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 826/2014 du 30/07/2014 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2020/398 du 13/03/2020 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2016/1661 du 15/09/2016 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Est étroitement lié aux séparatistes ukrainiens de l’est de l’Ukraine et de la Crimée. C’est un ancien employeur de M. BORODAI -  il a rencontré M. AKSYONOV, soi-disant \"\"Premier ministre\"\" de la soi-disant \"\"République de Crimée\"\", pendant le processus d’annexion de la Crimée - Le gouvernement ukrainien a ouvert une enquête pénale sur le soutien matériel et financier présumé apporté par ce dernier aux séparatistes. En outre, il a fait une série de déclarations publiques en faveur de l’annexion de la Crimée et de l’intégration de l’Ukraine dans la Russie et a notamment déclaré en juin 2014 - \"\"Vous ne pouvez pas intégrer toute l’Ukraine dans la Russie. L’est (de l’Ukraine) peut-être\"\". Par conséquent, M. MALOFEEV agit en faveur de la déstabilisation de l’est de l’Ukraine.\"",
+      "\"(UE) 2016/1661 du 15/09/2016 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2017/1549 du 14/09/2017 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2020/398 du 13/03/2020 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 826/2014 du 30/07/2014 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2015/1514 du 14/09/2015 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Est étroitement lié aux séparatistes ukrainiens de l’est de l’Ukraine et de la Crimée. C’est un ancien employeur de M. BORODAI -  il a rencontré M. AKSYONOV, soi-disant \"\"Premier ministre\"\" de la soi-disant \"\"République de Crimée\"\", pendant le processus d’annexion de la Crimée - Le gouvernement ukrainien a ouvert une enquête pénale sur le soutien matériel et financier présumé apporté par ce dernier aux séparatistes. En outre, il a fait une série de déclarations publiques en faveur de l’annexion de la Crimée et de l’intégration de l’Ukraine dans la Russie et a notamment déclaré en juin 2014 - \"\"Vous ne pouvez pas intégrer toute l’Ukraine dans la Russie. L’est (de l’Ukraine) peut-être\"\". Par conséquent, M. MALOFEEV agit en faveur de la déstabilisation de l’est de l’Ukraine.\"",
       "726/2022 - active - 2022-10-19 - 2027-10-19",
       "82/2019 - expired - 2019-03-19 - 2022-03-19",
       "826/2014 (OJ L226) - 2017/1549 (OJ L237)",
@@ -3972,7 +3626,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "\"(UE) 2022/261 du 23/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/1529 du 14/09/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Membre de la Douma d'État qui a voté en faveur de la résolution no 58243-8 \"\"concernant la demande de la Douma d'État de l'Assemblée fédérale de la Fédération de Russie adressée au président de la Fédération de Russie V.V. Poutine relative à la nécessité de reconnaître la République populaire de Donetsk et la République populaire de Louhansk\"\" et qui a, par conséquent, soutenu et mis en œuvre des actions et des politiques compromettant l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine et déstabilisé davantage l'Ukraine.\"",
+      "\"(UE) 2022/1529 du 14/09/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/261 du 23/02/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Membre de la Douma d'État qui a voté en faveur de la résolution no 58243-8 \"\"concernant la demande de la Douma d'État de l'Assemblée fédérale de la Fédération de Russie adressée au président de la Fédération de Russie V.V. Poutine relative à la nécessité de reconnaître la République populaire de Donetsk et la République populaire de Louhansk\"\" et qui a, par conséquent, soutenu et mis en œuvre des actions et des politiques compromettant l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine et déstabilisé davantage l'Ukraine.\"",
       "126/2018 - updated - 2018-05-14",
       "176/2018 - excluded - 2018-06-21",
       "2022/1529 (OJ L239)",
@@ -4177,8 +3831,8 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2021/339 du 25/02/2021 (UE Biélorussie - R (CE) 765/2006 ) - (UE) 2020/2129 du 17/12/2020 (UE Biélorussie - R (CE) 765/2006 ) - (UE) 2026/426 du 26/02/2026 (UE Biélorussie - R (CE) 765/2006 ) - (UE) 2022/300 du 24/02/2022 (UE Biélorussie - R (CE) 765/2006 ) - Il est l’un des principaux hommes d’affaires exerçant des activités en Biélorussie et il a eu des intérêts commerciaux dans les secteurs du pétrole, du transit de charbon et de la banque, notamment. Il est copropriétaire du groupe Bremino, société qui a bénéficié d’allègements fiscaux et d’autres formes de soutien de la part de l’administration biélorusse. Sa société BelKazTrans a obtenu un droit exclusif d’acheminer du charbon par la Biélorussie. En décembre 2020, il a transféré une partie de son patrimoine à ses proches associés. Selon les médias, il contrôle toujours les sociétés Interservice et Oil Bitumen Plant. Il entretient des activités commerciales et des relations étroites avec les autorités biélorusses et a offert deux voitures de luxe à Loukachenka. Il possède également des intérêts commerciaux en Ukraine et en Russie. Il a poursuivi ses activités commerciales après avoir commencé à faire l’objet de sanctions, en faisant appel à des intermédiaires pour contourner les mesures restrictives. Il tire donc profit du régime de Loukachenka et le soutient.",
-      "2020/2129 (OJ L426I) - 2021/339 (OJ L68)",
+      "(UE) 2020/2129 du 17/12/2020 (UE Biélorussie - R (CE) 765/2006 ) - (UE) 2022/300 du 24/02/2022 (UE Biélorussie - R (CE) 765/2006 ) - (UE) 2026/426 du 26/02/2026 (UE Biélorussie - R (CE) 765/2006 ) - (UE) 2021/339 du 25/02/2021 (UE Biélorussie - R (CE) 765/2006 ) - Il est l’un des principaux hommes d’affaires exerçant des activités en Biélorussie et il a eu des intérêts commerciaux dans les secteurs du pétrole, du transit de charbon et de la banque, notamment. Il est copropriétaire du groupe Bremino, société qui a bénéficié d’allègements fiscaux et d’autres formes de soutien de la part de l’administration biélorusse. Sa société BelKazTrans a obtenu un droit exclusif d’acheminer du charbon par la Biélorussie. En décembre 2020, il a transféré une partie de son patrimoine à ses proches associés. Selon les médias, il contrôle toujours les sociétés Interservice et Oil Bitumen Plant. Il entretient des activités commerciales et des relations étroites avec les autorités biélorusses et a offert deux voitures de luxe à Loukachenka. Il possède également des intérêts commerciaux en Ukraine et en Russie. Il a poursuivi ses activités commerciales après avoir commencé à faire l’objet de sanctions, en faisant appel à des intermédiaires pour contourner les mesures restrictives. Il tire donc profit du régime de Loukachenka et le soutient.",
+      "2021/339 (OJ L68) - 2020/2129 (OJ L426I)",
       "726/2022 - active - 2022-10-19 - 2032-10-19",
       "BELARUS - Executive Order 13405 (Belarus) - 2021-08-09",
       "BLR - 2022/300 (OJ L46) - 2020-12-17"
@@ -4420,7 +4074,7 @@
       "US Trade Consolidated Screening List (CSL)"
      ],
      "sanctions": [
-      "UKRAINE-EO13661 - Executive Order 13662 (Ukraine) - Executive Order 13661 (Ukraine) - 2018-12-19"
+      "UKRAINE-EO13661 - Executive Order 13661 (Ukraine) - Executive Order 13662 (Ukraine) - 2018-12-19"
      ],
      "url": "https://www.opensanctions.org/entities/NK-MbfWoP4nVQgLGXzQBbdToU/"
     }
@@ -4483,7 +4137,7 @@
       "US Trade Consolidated Screening List (CSL)"
      ],
      "sanctions": [
-      "(UE) 2023/1505 du 20/07/2023 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2026/1878 du 30/07/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2023/420 du 24/02/2023 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2021/1188 du 19/07/2021 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2025/206 du 30/01/2025 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2025/1578 du 29/07/2025 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2022/1230 du 18/07/2022 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2026/456 du 26/02/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 714/2013 du 25/07/2013 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - Conseil du Djihad et toutes les unités placées sous son autorité, dont l'Organisation de la sécurité extérieure.",
+      "(UE) 2026/456 du 26/02/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2021/1188 du 19/07/2021 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2023/1505 du 20/07/2023 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2026/1878 du 30/07/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2025/206 du 30/01/2025 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2025/1578 du 29/07/2025 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2023/420 du 24/02/2023 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 714/2013 du 25/07/2013 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2022/1230 du 18/07/2022 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - Conseil du Djihad et toutes les unités placées sous son autorité, dont l'Organisation de la sécurité extérieure.",
       "1373 (2001)",
       "1997-10-08",
       "2013-07-26",
@@ -4621,7 +4275,7 @@
       "US Trade Consolidated Screening List (CSL)"
      ],
      "sanctions": [
-      "(UE) 2026/1878 du 30/07/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - 2004/306/CE du 02/04/2004 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2023/420 du 24/02/2023 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2023/1505 du 20/07/2023 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2021/1188 du 19/07/2021 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2025/206 du 30/01/2025 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2025/1578 du 29/07/2025 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2022/1230 du 18/07/2022 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2026/456 du 26/02/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001)",
+      "(UE) 2026/456 du 26/02/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2021/1188 du 19/07/2021 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2023/1505 du 20/07/2023 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2026/1878 du 30/07/2026 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2025/206 du 30/01/2025 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2025/1578 du 29/07/2025 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - 2004/306/CE du 02/04/2004 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2023/420 du 24/02/2023 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001) - (UE) 2022/1230 du 18/07/2022 (UE personnes impliquées dans des actes de terrorisme - R (UE) 2580/2001)",
       "1373 (2001)",
       "1997-10-08",
       "2001-12-28",
@@ -4747,11 +4401,11 @@
       "Ukraine SFMS Blacklist"
      ],
      "sanctions": [
-      "(UE) 2016/1737 du 29/09/2016 (ONU Yemen - RCSNU 2140 (2014) et R (UE) 1352/2014) - décision du comité des sanctions des Nations unies du 14/04/2015 (ONU Yemen - RCSNU 2140 (2014) et R (UE) 1352/2014) - (UE) 2015/879 du 08/06/2015 (ONU Yemen - RCSNU 2140 (2014) et R (UE) 1352/2014) - Il s'est livré à des actes qui menacent la paix, la sécurité ou la stabilité du Yémen . Il dirige un groupe qui a perpétré des actes menaçant la paix, la sécurité et la stabilité du Yémen. En septembre 2014, les forces houthistes se sont emparées de Sanaa et, en janvier 2015, elles ont tenté de remplacer, de manière unilatérale, le Gouvernement légitime en place au Yémen par un gouvernement illégitime dominé par les Houthistes. Al-Houthi a pris la tête du mouvement houthiste du Yémen en 2004, après la mort de son frère, Hussein Badredden al-Houthi. À ce titre, il a menacé à plusieurs reprises les autorités yéménites de nouveaux troubles si elles ne donnaient pas à la suite de ses revendications, et il a détenu le président du Yémen, Hadi, le Premier ministre et des membres importants de son cabinet. Par la suite, Hadi s'est évadé et a fui à Aden. Les Houthistes ont alors lancé une autre offensive, contre Aden, aidés par des unités militaires fidèles à l'ancien président, Saleh, et à son fils, Ahmed Ali Saleh",
       "2015-04-14",
       "2016/1737 (OJ L264) - 2015/879 (OJ L 143)",
       "2140 (Yemen)",
-      "555/2021 - active - 2021-10-28"
+      "555/2021 - active - 2021-10-28",
+      "65/2021 - active - 2021-02-19"
      ],
      "url": "https://www.opensanctions.org/entities/Q2558262/"
     }
@@ -4886,7 +4540,7 @@
      ],
      "sanctions": [
       "(UE) 2022/1906 du 06/10/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2024/2455 du 12/09/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Ancien vice-ministre de la défense. En cette qualité, il était responsable de l’acquisition de biens militaires et de la construction d’installations militaires. Il occupait le dixième rang dans la hiérarchie générale du commandement militaire russe. Compte tenu de sa position clé dans l’entreprise militaire de la Fédération de Russie, il est responsable de l’ensemble de l’action de guerre russe. Pendant la guerre d’agression menée par la Russie contre l’Ukraine, il s’est rendu à plusieurs reprises dans la soi-disant “République populaire de Louhansk” et la soi-disant “République populaire de Donetsk” pour inspecter des installations qui sont en cours de construction par les forces d’occupation russes. En outre, il a remis diverses distinctions de l’État à des militaires russes blessés dans le cadre de la guerre d’agression menée par la Russie contre l’Ukraine. Ces actions sont la preuve qu’il soutient et défend activement la guerre contre l’Ukraine. Il est donc responsable d’actions et de politiques qui compromettent et menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine, et soutient et met en œuvre de telles actions et politiques.",
-      "2024/2455 (OJ L13092024) - 2022/1906 (OJ L259 I)",
+      "2022/1906 (OJ L259 I) - 2024/2455 (OJ L13092024)",
       "726/2022 - active - 2022-10-19 - 2032-10-19",
       "\"Ancien vice-ministre de la défense. En cette qualité, il était responsable de l’acquisition de biens militaires et de la construction d’installations militaires. Il occupait le dixième rang dans la hiérarchie générale du commandement militaire russe. Compte tenu de sa position clé dans l’entreprise militaire de la Fédération de Russie, il est responsable de l’ensemble de l’action de guerre russe. Pendant la guerre d’agression menée par la Russie contre l’Ukraine, il s’est rendu à plusieurs reprises dans la soi-disant “République populaire de Louhansk” et la soi-disant “République populaire de Donetsk” pour inspecter des installations qui sont en cours de construction par les forces d’occupation russes. En outre, il a remis diverses distinctions de l’État à des militaires russes blessés dans le cadre de la guerre d’agression menée par la Russie contre l’Ukraine. Ces actions sont la preuve qu’il soutient et défend activement la guerre contre l’Ukraine.\r\nIl est donc responsable d’actions et de politiques qui compromettent et menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine, et soutient et met en œuvre de telles actions et politiques.\"",
       "Autonomous (Ukraine) - 2022-02-25"
@@ -4925,7 +4579,7 @@
       "2019/84 (OJ L18 I)",
       "726/2022 - active - 2022-10-19 - 2032-10-19",
       "CHEM - 2019/84 (OJ L18 I) - 2019-01-21",
-      "CYBER2 - Executive Order 13757 (Cyber) - CAATSA - Section 224 - 2016-12-29"
+      "CYBER2 - CAATSA - Section 224 - Executive Order 13757 (Cyber) - 2016-12-29"
      ],
      "url": "https://www.opensanctions.org/entities/Q109491354/"
     }
@@ -5039,7 +4693,7 @@
      ],
      "sanctions": [
       "116/2023 - active - 2023-02-26 - 2033-02-26",
-      "CYBER2 - Executive Order 13694 (Cyber) - Executive Order 13661 (Ukraine) - Executive Order 13848 (Election) - 2020-09-23",
+      "CYBER2 - Executive Order 13848 (Election) - Executive Order 13661 (Ukraine) - Executive Order 13694 (Cyber) - 2020-09-23",
       "Russia / Russie - 1, Part 1 - 2023-07-19",
       "The Central African Republic (Sanctions) (EU Exit) Regulations 2020 - KHODOTOV is or has been a member of, or associated with, a person, namely the Wagner Group, who is or has been involved in a relevant activity, namely actions, policies or activities which undermine or threaten the peace, stability and security of the Central African Republic (CAR) and the commission of serious human rights abuses in the Central African Republic including the deliberate targeting of civilians. - 2024-11-07"
      ],
@@ -5195,7 +4849,7 @@
       "(UE) 2026/1843 du 23/07/2026 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Type d'entité: société publique par actions. Lieu d'enregistrement: Moscou. Date d'enregistrement: 16.7.1993. Principal établissement: Fédération de Russie. - Sistema est un vaste conglomérat d'entreprises qui contrôle des sociétés dans divers secteurs de l'économie russe, notamment BESK (énergie), Agroholding Steppe (agriculture), Binnofarm (secteur pharmaceutique), Cosmos Hotel Group (tourisme), Element (électronique), Intourist (tourisme), Medsi (soins de santé), Ozon (commerce électronique), Region AO (industrie militaire) et Segezha (industrie forestière, du bois et des pâtes et papiers). Sistema exerce également des activités dans les secteurs de l'information, des communications et des technologies numériques, notamment par l'intermédiaire de sa participation dans la société publique par actions Mobile TeleSystems (MTS). Sistema est contrôlée conjointement par Vladimir Petrovich Yevtushenkov, un homme d'affaires inscrit sur la liste de l'Union, et son fils Felix Vladimirovich Yevtushenkov. Par l'intermédiaire de BESK et de ses filiales Bashkirenergo, BSK et BESK Engineering, Sistema est active dans le secteur de l'énergie. Par conséquent, Sistema est une personne morale qui intervient dans un secteur économique constituant une source substantielle de revenus pour le gouvernement de la Fédération de Russie. Elle est également associée à Vladimir Petrovich Yevtushenkov.",
       "2026/1845 (OJ L202601845)",
       "Ordinance of 4 March 2022 on measures related to the situation in Ukraine (RS 946.231.176.72), annexes 2, 8, 9, 10, 11, 12,13, 14, 14a, 15, 15a, 15b, 15c, 25, 33, 35, 36, 37, 39, 40 and 41 - Sistema is a vast business conglomerate which controls companies in various sectors of the Russian economy including BESK (energy), Agroholding Steppe (agriculture), Binnofarm (pharmaceutics), Cosmos Hotel Group (tourism), Element (electronics), Intourist (tourism), Medsi (healthcare), Ozon (e-commerce), Region AO (military industry) and Segezha (forest, woodworking, pulp and paper industry). Sistema is also involved in the information, communications and digital technologies sectors, including through its share in the Mobile TeleSystems (MTS) Public Joint Stock Company. Sistema is jointly controlled by Vladimir Petrovich Yevtushenkov, a businessman listed by the Union and his son Felix Vladimirovich Yevtushenkov. Through BESK and its subsidiaries Bashkirenergo, BSK and Besk Engineering, Sistema is involved in the energy sector. Therefore, Sistema is a legal person involved in an economic sector providing a substantial source of revenue to the Government of the Russian Federation. It is also associated with Vladimir Petrovich Yevtushenkov. - 2026-11-04",
-      "RUSSIA-EO14024 - Executive Order 13662 (Ukraine) - Executive Order 14024 (Russia) - 2023-11-02",
+      "RUSSIA-EO14024 - Executive Order 14024 (Russia) - Executive Order 13662 (Ukraine) - 2023-11-02",
       "Russia / Russie - 1, Part 2 - 2026-02-19"
      ],
      "url": "https://www.opensanctions.org/entities/NK-iug77aFLjrD5aszCuhtyhb/"
@@ -5267,7 +4921,7 @@
       "Ukraine NSDC State Register of Sanctions"
      ],
      "sanctions": [
-      "(UE) 2016/353 du 10/03/2016 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2015/1514 du 14/09/2015 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2015/240 du 09/02/2015 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2020/398 du 13/03/2020 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2016/1661 du 15/09/2016 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - En cette qualité, il a activement soutenu des actions et des politiques qui compromettent l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine, et il a déstabilisé davantage l'Ukraine",
+      "(UE) 2016/1661 du 15/09/2016 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2015/240 du 09/02/2015 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2020/398 du 13/03/2020 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2016/353 du 10/03/2016 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2015/1514 du 14/09/2015 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - En cette qualité, il a activement soutenu des actions et des politiques qui compromettent l'intégrité territoriale, la souveraineté et l'indépendance de l'Ukraine, et il a déstabilisé davantage l'Ukraine",
       "126/2018 - updated - 2018-05-14 - 2021-05-14",
       "133/2017 - excluded - 2017-05-15",
       "133/2017 - expired - 2017-05-15 - 2018-05-15",
@@ -5311,7 +4965,7 @@
      "sanctions": [
       "(UE) 2024/849 du 12/03/2024 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/2476 du 16/12/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2026/695 du 14/03/2026 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Yan Petrovskiy est le chef et commandant du groupe paramilitaire russe “Task Force ‘Rusich’”, qui entretient des liens avec le groupe Wagner, société militaire privée russe, et semble opérer en tant que sous-unité de Wagner. La Task Force “Rusich” participe aux combats aux côtés de l’armée russe dans la guerre d’agression contre l’Ukraine. “Rusich” combat depuis longtemps aux côtés d’éléments qui agissent avec le soutien de la Russie dans la région ukrainienne du Donbass. En 2015, des mercenaires de “Rusich” ont été accusés de commettre, et filmés en train de commettre, des atrocités contre des soldats ukrainiens décédés et capturés. En mars 2025, le tribunal de district d’Helsinki, en Finlande, a condamné M. Petrovskiy à la réclusion à perpétuité pour avoir mené en 2014 une attaque à la frontière orientale de l’Ukraine faisant 21 morts dans les rangs ukrainiens, à l’occasion de laquelle des atrocités sur des soldats ukrainiens morts ou captifs ont été commises. En sa qualité de chef et commandant de la Task Force “Rusich”, Yan Petrovskiy est responsable d’actions ou de politiques qui compromettent ou menacent l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine, ou la stabilité ou la sécurité en Ukraine, ou qui font obstruction à l’action d’organisations internationales en Ukraine, ou soutient ou met en œuvre de telles actions ou politiques.",
       "191/2023 - active - 2023-04-01 - 2033-04-01",
-      "2024/849 (OJ L13032024) - 2022/2476 (OJ L322-I)",
+      "2022/2476 (OJ L322-I) - 2024/849 (OJ L13032024)",
       "Autonomous (Ukraine) - 2023-02-23",
       "Council Decision concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine"
      ],
