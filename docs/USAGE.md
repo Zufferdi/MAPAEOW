@@ -30,7 +30,7 @@ théâtres principaux : Mali, Centrafrique, Syrie, Ukraine.
 
 ### 3. Cliquer ouvre les enquêtes
 
-Cliquez sur n'importe quel point : la sidebar à gauche s'ouvre et liste
+Cliquez sur n'importe quel point : le panneau de droite (en bas sur téléphone) s'ouvre et liste
 toutes les enquêtes qui mentionnent ce lieu, triées de la plus récente à
 la plus ancienne. Cliquez sur une enquête pour l'ouvrir dans un nouvel
 onglet.
@@ -71,11 +71,17 @@ co-occurrence est forte.
 Très utile pour révéler les **axes** : Moscou ↔ Bangui, Bamako ↔ Kidal,
 Saint-Pétersbourg ↔ Khartoum, etc.
 
-### Visite guidée
+### Visites guidées
 
-Cliquez sur **« Visite »** dans le header (ou tapez `T`). La carte vous
-emmène automatiquement sur les 6 lieux les plus mentionnés, avec une pause
-de quelques secondes sur chacun. Bon point de départ pour découvrir l'outil.
+Cliquez sur **« Tour »** dans le header (ou tapez `T`) et choisissez une visite :
+
+- **Les lieux les plus cités** : les 6 lieux les plus mentionnés avec les filtres actifs ;
+- **des visites par thème**, en 5 étapes commentées : *L'or de Wagner*, *De Wagner à
+  Africa Corps*, *La Libye, plateforme logistique*, *Les usines à influence*,
+  *Les origines : Syrie et Ukraine*.
+
+La carte passe d'elle-même à l'étape suivante ; « Suivant » avance tout de suite,
+« Arrêter » interrompt la visite. Bon point de départ pour découvrir l'outil.
 
 ### Mode comparaison
 
@@ -108,10 +114,13 @@ suggestion pour zoomer dessus.
 ### Partage par lien
 
 L'URL change automatiquement quand vous filtrez ou sélectionnez un lieu.
-Pour **partager une vue précise** avec un collègue, copiez juste l'URL
-(ou utilisez le bouton "Copier le lien" dans la sidebar quand un lieu
-est sélectionné). À l'ouverture, votre destinataire verra la carte dans
-le même état que vous.
+Pour **partager une vue précise** avec un collègue, copiez juste l'URL.
+À l'ouverture, votre destinataire verra la carte dans le même état que vous.
+
+Pour un lieu, le bouton **« Copier le lien »** du panneau donne une adresse
+`…/partage/<lieu>.html` : envoyée par WhatsApp, Signal, X ou LinkedIn, elle
+s'affiche avec le nom du lieu et le nombre d'enquêtes (« Bangui — 12 enquêtes »),
+puis ouvre la carte sur ce lieu. Les filtres ne sont pas repris dans ce lien.
 
 Exemple : `https://zufferdi.github.io/MAPAEOW/#cat=Hybrid+Warfare&from=2024-01&to=2024-12`
 ouvre la carte filtrée sur la catégorie Hybrid Warfare en 2024.
@@ -121,7 +130,11 @@ ouvre la carte filtrée sur la catégorie Hybrid Warfare en 2024.
 ### Frise chronologique et catégories
 
 La frise en bas de la carte sélectionne une période (poignées à glisser) ;
-le bouton ▶ rejoue la chronologie des enquêtes. Les points prennent la couleur
+le bouton ▶ rejoue la chronologie des enquêtes. Les **losanges** marquent des
+repères : invasion de l'Ukraine, coups d'État au Burkina et au Niger, mutinerie
+de juin 2023, mort de Prigojine, Africa Corps, chute d'Assad, départ de Wagner du
+Mali (date et libellé au survol ; pendant la lecture, le repère du mois s'affiche
+à côté de la date). Les points prennent la couleur
 de la catégorie de l'enquête (AEOW, Hybrid Warfare, Russia & Partners,
 Strategic arms), désactivable avec « Catégories ».
 
@@ -141,6 +154,28 @@ avec le passage qui la fonde et ses dates. Le menu « Situation en <année> »
 montre les relations attestées une année donnée. Le bouton « Données » télécharge
 la base au format FollowTheMoney (Aleph, OpenSanctions).
 
+- **Tri** : plus citées, alphabétique, plus récentes, sanctionnées d'abord, plus de
+  relations ; filtre **« Avec relations »**.
+- **Imprimer / PDF** : la fiche s'imprime ou s'enregistre en PDF (passages sources
+  dépliés, adresse et date en pied de page).
+- **Données (FtM)** : la fiche seule au format FollowTheMoney — l'acteur, ses
+  relations validées, les entités et enquêtes liées — à importer dans Aleph.
+
+### Le livre « La Méthode Wagner »
+
+Le livre de Lou Osborn et Dimitri Zufferey (Éditions du Faubourg, 2025) est une
+source de la carte au même titre qu'une enquête : catégorie **« Livre »**, un
+élément par chapitre avec ses pages. Il compte pour **une** enquête par lieu, quel
+que soit le nombre de chapitres. Son texte n'est pas publié : seuls les lieux, les
+acteurs et de courts passages avec leur page servent de référence.
+
+### État de la base
+
+La page **« État de la base »** (lien en bas de l'accueil et dans l'index) donne
+les chiffres à jour : enquêtes, lieux, entités, relations validées et à revoir,
+sanctions confirmées et à vérifier, rapports PDF illisibles, date de la dernière
+mise à jour.
+
 ### Export
 
 Les lieux et enquêtes affichés (après filtres) s'exportent en CSV depuis
@@ -155,7 +190,7 @@ l'onglet statistiques. Chaque enquête a une copie archivée sur la Wayback Mach
 | `H` | Toggle heatmap |
 | `M` | Toggle markers |
 | `L` | Toggle liens de co-occurrence |
-| `T` | Lancer / arrêter la visite guidée |
+| `T` | Choisir une visite guidée / l'arrêter |
 | `C` | Activer / désactiver le mode comparaison |
 | `S` | Toggle onglet statistiques |
 | `R` | Réinitialiser tous les filtres |
@@ -170,7 +205,7 @@ La carte est mise à jour **toutes les semaines** automatiquement. Le
 processus :
 
 1. Récupération de **toutes les enquêtes** publiées sur alleyesonwagner.org
-2. Téléchargement automatique des **rapports PDF** liés via Google Drive
+2. Téléchargement automatique des **rapports PDF** liés (seulement ceux d'AEOW / INPACT)
 3. Extraction des **noms de lieux** par reconnaissance d'entités nommées
    (NER), en français, anglais et russe
 4. **Géocodage** des lieux via OpenStreetMap (Nominatim)
@@ -188,7 +223,8 @@ Le tout est entièrement reproductible et maintenu sur
 ## Limites à connaître
 
 - **Couverture** : la carte ne reflète **que ce qui est publié sur
-  alleyesonwagner.org**. Les enquêtes d'autres médias (Le Monde, RFI,
+  alleyesonwagner.org**, plus le livre *La Méthode Wagner*. Les rapports de
+  partenaires liés depuis les enquêtes ne sont pas lus. Les enquêtes d'autres médias (Le Monde, RFI,
   Bellingcat…) ne sont pas indexées.
 - **Géocodage automatique** : malgré les filtres et la curation, il peut
   rester des erreurs ponctuelles sur des homonymes (un nom de ville qui
@@ -208,8 +244,9 @@ Le tout est entièrement reproductible et maintenu sur
 
 - **Enquêtes** : [All Eyes On Wagner](https://alleyesonwagner.org)
 - **Écosystème** : [INPACT](https://inpact-network.com)
+- **Livre** : Lou Osborn et Dimitri Zufferey, *La Méthode Wagner*, Éditions du Faubourg, 2025
 - **Carte** : [Leaflet](https://leafletjs.com) +
-  [CartoDB](https://carto.com/) (tuiles) +
+  [Esri](https://www.esri.com/) (fond de carte) +
   [OpenStreetMap](https://www.openstreetmap.org)
 - **Code source** : [github.com/Zufferdi/MAPAEOW](https://github.com/Zufferdi/MAPAEOW)
 
