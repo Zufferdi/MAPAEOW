@@ -64,6 +64,7 @@ def entity_matcher(entities: list[dict], curation: dict):
 
 
 DRIVE_RE = re.compile(r"drive\.google\.com/(?:file/d/|open\?id=)([\w-]{20,})")
+SITE_PDF_RE = re.compile(r'href="(https://alleyesonwagner\.org/wp-content/uploads/[^"]+?\.pdf)"', re.I)
 ALL = {"*", "toutes", "all", "tout"}
 
 
@@ -95,7 +96,8 @@ def series_sentences(series: str, covered_groups: set | None = None) -> list[dic
         a, text = versions[0]
         post = next(p for p in posts if p.get("slug") == a["id"])
         docs = [("article", text)]
-        for fid in dict.fromkeys(DRIVE_RE.findall(post["content"]["rendered"])):
+        html_src = post["content"]["rendered"]
+        for fid in dict.fromkeys(DRIVE_RE.findall(html_src) + [html_module.unescape(u) for u in SITE_PDF_RE.findall(html_src)]):
             t = (reports.get(fid) or {}).get("text") or ""
             if t.strip():
                 docs.append(("pdf", re.sub(r"\s+", " ", t)))

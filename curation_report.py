@@ -111,7 +111,10 @@ def main() -> int:
                      f"[`rapports/`]({REPO_URL}/tree/main/rapports) sous le nom `<identifiant>.pdf` (mode d'emploi dans ce dossier).")
         lines.append("")
         for slug, fid in empty_pdfs:
-            lines.append(f"- [{fid}](https://drive.google.com/file/d/{fid}/view) — enquête `{slug}` → déposer `rapports/{fid}.pdf`")
+            if fid.startswith("http"):   # PDF hébergé sur le site AEOW
+                lines.append(f"- [{fid.rsplit('/', 1)[-1]}]({fid}) — enquête `{slug}` (PDF du site : réessayé au prochain run)")
+            else:
+                lines.append(f"- [{fid}](https://drive.google.com/file/d/{fid}/view) — enquête `{slug}` → déposer `rapports/{fid}.pdf`")
     else:
         lines.append("Rien à faire.")
     lines.append("")

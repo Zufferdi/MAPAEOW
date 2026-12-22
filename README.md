@@ -170,10 +170,14 @@ passage source et enquête. Téléchargeable depuis l'index (bouton « Données 
 
 - `archive_sources.py` demande une copie Wayback Machine de chaque enquête et de chaque rapport PDF
   (10 minutes maximum par run, le reste au run suivant) ; le lien « copie archivée » apparaît dans la carte.
+- Rapports lus : les PDF liés sur Google Drive et ceux qu'AEOW publie sur son propre site
+  (`alleyesonwagner.org/wp-content/uploads/…pdf`). Les PDF d'autres sites (ONU, ONG, journaux
+  officiels) sont des sources citées : ils ne sont pas lus.
 - Rapport PDF que Drive refuse de télécharger : le déposer dans [`rapports/`](rapports/) sous le nom
   `<identifiant Drive>.pdf` (voir le mode d'emploi du dossier).
 - Versions FR / EN / RU d'une même enquête : regroupées automatiquement (`translations.py`) ;
-  une paire non reconnue s'impose dans `translations.json`.
+  une paire non reconnue s'impose dans `translations.json` (`pairs`) ; une enquête republiée
+  deux fois dans la même langue se regroupe avec `duplicates`.
 
 ### Ticket « Curation à faire »
 

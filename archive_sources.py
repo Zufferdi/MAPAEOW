@@ -78,6 +78,8 @@ def main() -> int:
         html = p.get("content", {}).get("rendered", "") if isinstance(p.get("content"), dict) else ""
         for fid in DRIVE_RE.findall(html):
             urls.append(f"https://drive.google.com/file/d/{fid}/view")
+        for u in re.findall(r'href="(https://alleyesonwagner\.org/wp-content/uploads/[^"]+?\.pdf)"', html, re.I):
+            urls.append(u.replace("&amp;", "&"))
     urls = list(dict.fromkeys(urls))
     todo = [u for u in urls if not cache.get(u, {}).get("snapshot")]
     print(f"[archive] {len(urls)} adresses, {len(urls) - len(todo)} déjà archivées, {len(todo)} à traiter")

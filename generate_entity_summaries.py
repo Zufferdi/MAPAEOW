@@ -226,7 +226,8 @@ def main() -> None:
         if not entities:
             sys.exit(f"⚠  Entité {args.entity!r} introuvable.")
     if args.min_mentions > 1:
-        entities = [e for e in entities if e["count"] >= args.min_mentions]
+        # Les entités curées (gardées à la main) ont un résumé même citées une seule fois
+        entities = [e for e in entities if e["count"] >= args.min_mentions or e.get("curated")]
     if args.only_missing:
         entities = [e for e in entities if not summaries.get(e["key"], {}).get(args.lang)]
     if args.limit:
