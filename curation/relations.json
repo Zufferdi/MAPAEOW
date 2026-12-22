@@ -617,8 +617,9 @@
       "period": "",
       "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
       "evidence": "The participation of Boyarkin, a former GRU officer who served oligarch Oleg Deripaska, in this meeting, alongside Mirzayants, one of the leading figures of the Redut PMC, is noteworthy: his employer, Deripaska, is cited as one of Redut’s alleged backers .",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "l'enquête parle d'un financeur présumé (« alleged backers »)"
     },
     {
       "id": "pol-050",
@@ -1881,8 +1882,9 @@
       "period": "",
       "article": "not-yet-uhuru-russias-campaign-against-the-uk-in-kenya",
       "evidence": "When compared with spending across other campaigns in other countries, the anti-British campaign in Kenya ranks consistently high, underscoring the importance placed on it by Politology and Russia’s SVR.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "le passage (dépenses de la campagne au Kenya) n'établit pas le lien"
     },
     {
       "id": "auto-002",
@@ -1892,8 +1894,9 @@
       "period": "",
       "article": "france-names-fsb-16th-center-for-cyber-intrusion",
       "evidence": "Description of French Cyber Watchdog ANSSI The FSB 16th Center (Unit 71330) is Russia’s premier signals intelligence (SIGINT) and cryptanalysis organization, tracing its origins to the Soviet KGB’s 16th Directorate established in 1973 and inheriting decades of communications interception and codebreaking expertise.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "le passage ne le dit pas (connaissance extérieure)"
     },
     {
       "id": "auto-003",
@@ -1939,8 +1942,9 @@
       "period": "",
       "article": "the-legacy-of-influence-the-south-african-chapter",
       "evidence": "But this meeting, along with more than 1,400 pages of leaked data received by The Continent and shared with our media consortium, reveal the clandestine maneuvers of Africa Politology, the ex-influence branch of the Wagner Group, now controlled by the SVR, Russia’s Foreign Intelligence Service ( E1 , E2 and E3 ).",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "le passage n'établit pas cette succession"
     },
     {
       "id": "auto-007",
@@ -1996,9 +2000,10 @@
       "period": "",
       "article": "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
       "evidence": "Il est notable de relever qu’une cérémonie religieuse s’est tenue à la maison russe de Brazzaville - Source 15 Janvier 2026 L'EOR utilise fréquemment les infrastructures de transport contrôlées ou facilitées par Africa Corps pour acheminer du matériel liturgique, de l'aide humanitaire et du personnel.",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "le passage parle d'une cérémonie, pas d'un contrôle"
     },
     {
       "id": "auto-012",
@@ -2274,8 +2279,9 @@
       "period": "2024",
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "In 2024, Catrosa Reactiv received approximately $6,300 across nine payments for unspecified goods from the 18th Central Research Institute, known as Military Unit 11135, which is part of Russia’s GRU military intelligence service.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "paiements d'un institut du ministère de la Défense, pas du GRU"
     },
     {
       "id": "auto-037",
@@ -2384,9 +2390,10 @@
       "period": "",
       "article": "global-kombat",
       "evidence": "Source Number of articles TASS 4620 RIA Novosti 3880 Lenta 3630 Komsomolskaya Pravda 2790 Russia Today 2700 11 Russia Today (Arabic) 1710 Telegram “Llord of War” 1700 Tsargrad TV 1660 Telegram “Lovmokaa” 1470 Ren TV 1390 Telegram “Gek_genoeg” 1260 Telegram “Russia Today French” 1150 Telegram “Leblokrizov” 1090 Telegram “Denazi_UA” 1070 Telegram “SolovievLive” 1040 News-Front.su 988 Telegram “MGzpravy” 974…",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "tableau de sources lu comme une relation"
     },
     {
       "id": "auto-047",
@@ -2396,9 +2403,10 @@
       "period": "",
       "article": "global-kombat",
       "evidence": "Source Number of articles TASS 4620 RIA Novosti 3880 Lenta 3630 Komsomolskaya Pravda 2790 Russia Today 2700 11 Russia Today (Arabic) 1710 Telegram “Llord of War” 1700 Tsargrad TV 1660 Telegram “Lovmokaa” 1470 Ren TV 1390 Telegram “Gek_genoeg” 1260 Telegram “Russia Today French” 1150 Telegram “Leblokrizov” 1090 Telegram “Denazi_UA” 1070 Telegram “SolovievLive” 1040 News-Front.su 988 Telegram “MGzpravy” 974…",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "tableau de sources lu comme une relation"
     },
     {
       "id": "auto-048",
@@ -2529,8 +2537,9 @@
       "period": "",
       "article": "3-years-beyond-ukraine",
       "evidence": "INPACT/AEOW has now spent three years researching and documenting a key instrument of Putin’s aggressive policy: the Wagner group and its multiple iteration on the African continent, in the Middle East, in Ukraine and back in Russia.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "formulation interprétative (« instrument de la politique de Poutine »)"
     },
     {
       "id": "auto-060",
@@ -2540,8 +2549,9 @@
       "period": "",
       "article": "la-libye-de-la-deuxieme-chance-pour-la-russie",
       "evidence": "Alors que des rencontres ont lieu entre la Russie et l’Algérie, autre partenaire clef de la Russie dans la région, c’est bien la Libye de Haftar que la Russie réinvestit dans un mouvement commencé il y a quelques mois déjà avec la négociation d’une base navale et l’arrivée de troupes de l’Africa Corps.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "faux : le passage ne dit pas qu'Africa Corps cible Haftar"
     },
     {
       "id": "auto-061",
@@ -2563,9 +2573,10 @@
       "period": "",
       "article": "la-libye-de-la-deuxieme-chance-pour-la-russie",
       "evidence": "Se sachant en difficulté à la fois sur le bilan sécuritaire ou économique, les juntes de l’Alliance des Etats du Sahel ont la volonté de se maintenir en employant les services de l’Africa Corps.",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "faux : le passage ne dit pas que l'AES travaille pour Africa Corps"
     },
     {
       "id": "auto-063",
@@ -2718,8 +2729,9 @@
       "period": "",
       "article": "wagner-legion-istra-the-return-of-veterans-in-concert",
       "evidence": "By emphasizing the quality of the contract and publicizing the former stars of Wagner, it seems that the Russian Ministry of Defense is attempting to remobilize Russian men for recruitment, in a way acknowledging the failure of the Africa Corps project and the power of the Wagner brand created by Prigozhin.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "le passage ne parle pas de la création de Wagner"
     },
     {
       "id": "auto-077",
@@ -2751,8 +2763,9 @@
       "period": "",
       "article": "mediterranean-sea-objective-for-the-african-corps",
       "evidence": "He thinks “great chaos is brewing.” With Verstka , an independent media, and the support of Radio Svoboda , the Russian service of RFE/RL, we discovered that thousands of Russian Defense Ministry personnel as well as “Wagner” recruits were transferred to Libya since the beginning of the year under the cover of a paramilitary organisation, probably African Corps.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "le passage est hors sujet"
     },
     {
       "id": "auto-080",
@@ -2905,8 +2918,9 @@
       "period": "",
       "article": "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
       "evidence": "According to the quarterly reports of Aeroflot PJSC, it can be seen that Grekhov took this position in 2016, replacing Denis Kazarin – The Insider also calls him a GRU agent.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "passage tronqué, lien avec le GRU à vérifier"
     },
     {
       "id": "auto-094",
@@ -2982,8 +2996,9 @@
       "period": "",
       "article": "denis-pavlov-the-man-in-bangui",
       "evidence": "Yunus Bek Yevkurov and President Touadéra but also Andrei Averyanov, from the GRU, Valery Golubsov, military attaché of the Russian embassy in Sudan and Konstantin Myrzoyants, linked to the paramilitary organisation REDUT can be spotted on the photos released in the media on this occasion.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "le passage est une liste de noms"
     },
     {
       "id": "auto-101",
@@ -2993,8 +3008,9 @@
       "period": "",
       "article": "denis-pavlov-the-man-in-bangui",
       "evidence": "Mr and Mrs Pavlov: Family of Intelligence Agents Pavlov’s wife, Evgenya Pavlova, maiden name Merinova, worked with her husband during their stay in Geneva.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "relation familiale (épouse) : à écarter sauf rôle établi"
     },
     {
       "id": "auto-102",
@@ -3015,8 +3031,9 @@
       "period": "",
       "article": "opa-russe-sur-le-burkina",
       "evidence": "Depuis, les rencontres n’ont cessé avec notamment trois délégations russes du Ministère de la Défense les 31 août, 16 Septembre et 5 Octobre au Burkina Faso avec de droite à gauche sur la photo ci-dessous: Yunus-Bek Yevkurov , vice-ministre de la Défense russe, le général Andrei Averyanov , commandant de l’unité 29155 de la GRU, Konstantin Myrzayants , lié à l’organisation paramilitaire REDUT – un front du GRU –…",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "le passage parle de délégations du ministère de la Défense au Burkina"
     },
     {
       "id": "auto-104",
@@ -3059,9 +3076,10 @@
       "period": "",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "Figure 01 - Munitions nord coréennes (source - Twitter) Le 20 juillet 2023, l'OFAC a mis sous sanction deux individus pour avoir faciliter la fourniture de munitions vers la Fédération de Russie: Yong Hyok Rim, un citoyen nord-coréen et Valery Chekalov, citoyen russe et haut cadre de Wagner faisant partie des passagers dans le crash d’avion qui a tué Prigojine en août 2023.",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "le passage parle de sanctions OFAC, pas d'appartenance à Wagner"
     },
     {
       "id": "auto-108",
@@ -3119,9 +3137,10 @@
       "period": "",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "L'entreprise fournissait autrefois des services de restauration à Voentorg, une filiale du ministère russe de la Défense, gros client des services de restauration fournis par Prigojine.",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "Prigojine était fournisseur du ministère, pas employé"
     },
     {
       "id": "auto-113",
@@ -3131,9 +3150,10 @@
       "period": "",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "Les deux filières identifiées présentent des caractéristiques différentes: - l’utilisation d’un intermédiaire étatique russe du secteur pour l’acquisition d’imagerie - l’utilisation d’une des sociétés de la galaxie Prigojine liée à Valery Chekalov pour contourner les sanctions mises en place sur Evro Polis et le groupe Wagner afin de procéder à l’acquisition de deux satellites pour 30 millions de dollars dans un…",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "le passage est hors sujet"
     },
     {
       "id": "auto-114",
@@ -3143,9 +3163,10 @@
       "period": "",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "Les deux filières identifiées présentent des caractéristiques différentes: - l’utilisation d’un intermédiaire étatique russe du secteur pour l’acquisition d’imagerie - l’utilisation d’une des sociétés de la galaxie Prigojine liée à Valery Chekalov pour contourner les sanctions mises en place sur Evro Polis et le groupe Wagner afin de procéder à l’acquisition de deux satellites pour 30 millions de dollars dans un…",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "le passage est hors sujet"
     },
     {
       "id": "auto-115",
@@ -3155,9 +3176,10 @@
       "period": "",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "Figure 05: Filière d’acquisition d’imagerie satellite Prigojine fait l’acquisition en direct de deux satellites chinois Figure 06: Filière d’acquisition de satellites 12 Les Soutiens Asiatiques de Wagner AEOW - Octobre 2023 Nika Frut LLC: des crèmes glacées aux images satellites Nika Fruit LLC est une société créée le 26 Janvier 2015 (numéro NIF: 5027223645) et dont l’adresse est à Domodedovo près de Moscou.",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "légende de figure, lien non établi"
     },
     {
       "id": "auto-116",
@@ -3167,8 +3189,9 @@
       "period": "",
       "article": "la-chasse-continue",
       "evidence": "Evgeny Prigojine, propriétaire des lieux, vêtu d’un polo blanc et d’un jean sans chic, se fait photographier avec Freddy Mapouka, le chef du protocole du président centrafricain Faustin-Archange Touadéra et Justin Tagouh , le président du groupe de presse International Afrique Média, qui détient Afrique Média TV, une chaîne de télévision qui relaie abondamment les récits pro-russes.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "le passage décrit une photo, pas un relais"
     },
     {
       "id": "auto-117",
@@ -3189,8 +3212,9 @@
       "period": "2023",
       "article": "la-chasse-continue",
       "evidence": "Dans un message du 24 juin, Prigojine arrête la progression de sa “marche pour la Justice” après un accord négocié avec Alexander Lukashenko le président de Biélorussie et Vladimir Poutine.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "le passage parle de l'accord avec Loukachenko"
     },
     {
       "id": "auto-119",
@@ -3200,8 +3224,9 @@
       "period": "",
       "article": "la-chasse-continue",
       "evidence": "C’est un outil du Kremlin pour atteindre ses objectifs d’influence géopolitique avec à sa tête Evgeny Prigojine membre des cercles du pouvoir qui s’est nourri grâce au système Poutine.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "formulation interprétative, et sujet de la phrase = Wagner"
     },
     {
       "id": "auto-120",
@@ -3211,8 +3236,9 @@
       "period": "",
       "article": "la-chasse-continue",
       "evidence": "C’est un outil du Kremlin pour atteindre ses objectifs d’influence géopolitique avec à sa tête Evgeny Prigojine membre des cercles du pouvoir qui s’est nourri grâce au système Poutine.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "formulation interprétative, et sujet de la phrase = Wagner"
     },
     {
       "id": "auto-121",
@@ -3244,8 +3270,9 @@
       "period": "",
       "article": "la-chasse-continue",
       "evidence": "Les recrutements sous le radar s’organisent discrètement en Russie tandis que la comm africaine est sous stéréoide: Prigojine s’exprime sur Afrique Média, Dmitri Sytyi donne des interviews sur les actions humanitaires du groupe et la loyauté de Prigojine envers ses partenaires.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "sens inversé : c'est Afrique Média qui relaie Prigojine"
     },
     {
       "id": "auto-124",
@@ -3354,8 +3381,9 @@
       "period": "",
       "article": "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert",
       "evidence": "The channel supports Russian interest by amplifying content designed for Russian influence on the African continent: relaying Prigozhin CAR affiliated radio, Lengo Songo , or promoting Prigozhin produced films like the Tourist .",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "sens inversé : c'est Lengo Songo qui relaie"
     },
     {
       "id": "auto-134",
@@ -3365,8 +3393,9 @@
       "period": "",
       "article": "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert",
       "evidence": "Viktor appears in Madagascar in september 2018 at a conference organised by Prigozhin-affiliated think tank AFRIC , which is listed by the US Treasury , in the company of Kemi Seba, a Franco-Beninese who has been financially supported by Evgeny Prigozhin .",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "le passage parle d'autre chose (conférence d'AFRIC)"
     },
     {
       "id": "auto-135",
@@ -3387,8 +3416,9 @@
       "period": "2018",
       "article": "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert",
       "evidence": "AFRIC appeared in Madagascar in August 2018 to support candidates endorsed by the Kremlin at the 2018 Madagascar Presidential Elections.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "le passage parle de candidats soutenus par le Kremlin"
     },
     {
       "id": "auto-137",
@@ -3398,8 +3428,9 @@
       "period": "",
       "article": "burkina-faso-under-influence",
       "evidence": "Par ailleurs, des actions coordonnées à partir de comptes non authentiques ont pu être détectées manuellement et font ressurgir un réseau bien connu des actions d’influence pro-russe démantelé en 2021 par Facebook: le réseau d’actifs numériques de l’ONG Aimons Notre Afrique dirigée par Harouna Douamba, une organisation financée par la Lobaye Invest – la société historique du groupe Wagner en Centrafrique –…",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "passage hors sujet (doublon d'auto-048)"
     },
     {
       "id": "auto-138",
@@ -3409,9 +3440,10 @@
       "period": "",
       "article": "burkina-faso-under-influence",
       "evidence": "This persistent and insidious campaign aims to grow pro-Russian sentiment and influence the perception amongst the Burkinabe people. 1 All Eyes On Wagner Burkina Faso under influence - February 2023 Prigozhin’s Internet Research Agency’s influence campaigns throughout the US election cycle highlight that no country is immune to the Kremlin’s information warfare.",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "le passage est hors sujet"
     },
     {
       "id": "auto-139",
@@ -3433,9 +3465,10 @@
       "period": "",
       "article": "burkina-faso-under-influence",
       "evidence": "Facebook states that “Several people can manage these Pages and see all the followers and content of the group.”: Other techniques are used to spread calls to demonstrate, such as reporsting propaganda and relaying info through political influencers. 10 All Eyes On Wagner Burkina Faso under influence - February 2023 Here, Malian influencer Le Patriote Politologue amplified identical propoganda on Burkina Faso by…",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "le passage est hors sujet"
     },
     {
       "id": "auto-141",
@@ -3491,8 +3524,9 @@
       "period": "",
       "article": "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
       "evidence": "Il développe à cette occasion un savoir-faire sur les stratégies marketing produits et digitales CV obtenu et analysé par le Dossier Center D’après des éléments collectés par le Dossier Center, Sytyi aurait travaillé à l’ Internet Research Agency , au service de traduction en tant que spécialiste de la manipulation des opinions publiques.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "conditionnel (« aurait travaillé »)"
     },
     {
       "id": "auto-146",
@@ -3535,8 +3569,9 @@
       "period": "",
       "article": "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
       "evidence": "Photo obtenue par le Dossier Center: Dimitri Sytyi est à l’extrême gauche à un événement officiel avec la gemmologue de Diamville Svetlana Troistkaia Mais, elle gère également les actions d’influence du groupe Wagner en Centrafrique en finançant la radio Lengo Songo mais aussi l’ONG panafricaine Aimons Notre Afrique ou encore une galaxie de sites internet d’information comme Le Monde En Vrai , vague copie du…",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "le passage décrit une photo"
     },
     {
       "id": "auto-150",
@@ -3603,9 +3638,10 @@
       "period": "",
       "article": "rca-les-diamants-de-sang-de-prigojine",
       "evidence": "C'est la seule entreprise pour laquelle elle a travaillé dont elle ne cite pas le nom et/ou le site internet sur son CV Figure 8: Gros plan sur le compte Linkedin de Svetlana Troitskaia Diamville, nouveau nom de Wagner en RCA Comme d'autres sociétés liées à Wagner13, son dirigeant est officiellement un ressortissant centrafricain : Bienvenu Patrick Setem Bonguende, selon le registre du commerce centrafricain.",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "passage sur un CV, lien à vérifier"
     },
     {
       "id": "auto-156",
@@ -3675,9 +3711,10 @@
       "period": "",
       "article": "rca-les-diamants-de-sang-de-prigojine",
       "evidence": "Service K LLC, une société pivot De plus, l'enquête révèle que Svetlana Troitskaia a signé un contrat avec Service K LLC, une société basée en Russie, détenue21 par Yana Nikitina.",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "faux, et personnes privées"
     },
     {
       "id": "auto-162",
@@ -3699,9 +3736,10 @@
       "period": "",
       "article": "rca-les-diamants-de-sang-de-prigojine",
       "evidence": "Selon les données partagées et analysées par le Dossier Center, Yana Nikitina pourrait avoir un rôle plus de ressources humaines lié à d'autres entités bien connues et affiliées à Prigojine : EvroPolis, M -Invest, M-Finance et Broker Expert.",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "spéculatif (« pourrait avoir un rôle »)"
     },
     {
       "id": "auto-164",
@@ -3711,9 +3749,10 @@
       "period": "",
       "article": "rca-les-diamants-de-sang-de-prigojine",
       "evidence": "Selon les données partagées et analysées par le Dossier Center, Yana Nikitina pourrait avoir un rôle plus de ressources humaines lié à d'autres entités bien connues et affiliées à Prigojine : EvroPolis, M -Invest, M-Finance et Broker Expert.",
-      "status": "validated",
+      "status": "proposed",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "spéculatif (« pourrait avoir un rôle »)"
     },
     {
       "id": "auto-165",
@@ -3734,8 +3773,9 @@
       "period": "",
       "article": "the-serma-yirma-killings-why-documenting-is-important",
       "evidence": "The elements visible in the photos (clothing, outfit, vehicles of the dead) and the information gathered suggest that the two men killed were fighters from the JNIM (“Jama’a Nusrat ul-Islam wa al-Muslimi”, a jihadist coalition affiliated with al-Qaeda), who were travelling on two motorcycles at the time of the confrontation.",
-      "status": "validated",
-      "by": "claude"
+      "status": "proposed",
+      "by": "claude",
+      "doute": "le passage est hors sujet"
     },
     {
       "id": "lec-001",
