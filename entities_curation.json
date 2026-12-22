@@ -510,7 +510,9 @@
       "Yunus Bek Yevkurov",
       "Yunus-Bek Yevkurov",
       "Yunusbek Yevkurov",
-      "yunusbek yevkurov"
+      "yunusbek yevkurov",
+      "Evkourov",
+      "Iounous-bek Evkourov"
     ],
     "notes": "Vice-ministre russe de la Défense, principal négociateur des opérations africaines post-Prigojine.",
     "name_en": "Yunus-Bek Yevkurov"
@@ -538,7 +540,9 @@
       "Sytyi",
       "Dimitry Sytyi",
       "Wagner Dimitry Sytyi",
-      "wagner dimitry sytyi"
+      "wagner dimitry sytyi",
+      "Dmitri Syty",
+      "Syty"
     ],
     "notes": "Cadre de l'écosystème Prigojine en Centrafrique, responsable d'Africa Politology et de la Russian House à Bangui."
   },
@@ -827,10 +831,17 @@
     "canonical_name": "Maxime Chougaleï",
     "aliases": [
       "Shugaley",
-      "Maxime Chougaleï"
+      "Maxime Chougaleï",
+      "Maxim Chougaleï",
+      "Chougaleï",
+      "Chougalei"
     ],
     "notes": "Sociologue russe lié à l'écosystème Prigojine, arrêté en Libye en 2019 pour ingérence électorale, libéré en 2020. Cadre des opérations d'influence russes en Afrique.",
-    "name_en": "Maxim Shugaley"
+    "name_en": "Maxim Shugaley",
+    "detect": [
+      "Shugaley",
+      "Chougaleï"
+    ]
   },
   "evro polis": {
     "keep": true,
@@ -1455,7 +1466,18 @@
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Valery Chekalov",
-    "notes": "Cadre logistique de Wagner, mort dans le crash d'avion du 23 août 2023 avec Yevgeny Prigojine et Dmitri Utkin."
+    "notes": "Cadre logistique de Wagner, mort dans le crash d'avion du 23 août 2023 avec Yevgeny Prigojine et Dmitri Utkin.",
+    "aliases": [
+      "Valery Chekalov",
+      "Valeri Tchekalov",
+      "Valery Tchekalov",
+      "Tchekalov",
+      "Chekalov"
+    ],
+    "detect": [
+      "Chekalov",
+      "Tchekalov"
+    ]
   },
   "ivan maslov": {
     "keep": true,
@@ -1471,7 +1493,16 @@
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Mikhail Potepkin",
-    "notes": "Cadre Wagner / Prigojine au Soudan, géré M-Invest pour les opérations aurifères."
+    "notes": "Cadre Wagner / Prigojine au Soudan, géré M-Invest pour les opérations aurifères.",
+    "aliases": [
+      "Mikhaïl Potepkine",
+      "Potepkine",
+      "Mikhail Potepkin"
+    ],
+    "detect": [
+      "Potepkin",
+      "Potepkine"
+    ]
   },
   "evgeny primakov": {
     "keep": true,
@@ -3247,7 +3278,16 @@
       "Dmitri Uktin",
       "dmitri uktin",
       "dmitri ukti",
-      "Dmitri Ukti"
+      "Dmitri Ukti",
+      "Dmitri Utkin",
+      "Dmitry Utkin",
+      "Outkine",
+      "Dmitri Outkine",
+      "Utkin"
+    ],
+    "detect": [
+      "Utkin",
+      "Outkine"
     ]
   },
   "saber jendoubi": {
@@ -5113,6 +5153,24 @@
     ],
     "detect": [
       "Elb International"
+    ]
+  },
+  "sergei shoigu": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Sergueï Choïgou",
+    "name_en": "Sergei Shoigu",
+    "notes": "Ministre russe de la Défense de 2012 à mai 2024, puis secrétaire du Conseil de sécurité ; cible des attaques publiques de Prigojine pendant la bataille de Bakhmout et la mutinerie de juin 2023.",
+    "aliases": [
+      "Sergei Shoigu",
+      "Sergey Shoigu",
+      "Sergueï Choïgou",
+      "Shoigu",
+      "Choïgou"
+    ],
+    "detect": [
+      "Shoigu",
+      "Choïgou"
     ]
   }
 }
