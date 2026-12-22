@@ -1,0 +1,202 @@
+{
+ "book": {
+  "id": "onu-s-2023-93",
+  "type": "onu",
+  "symbol": "S/2023/93",
+  "title": "Rapport final du Groupe d'experts sur le Soudan (S/2023/93)",
+  "title_en": "Final report of the Panel of Experts on the Sudan (S/2023/93)",
+  "authors": [
+   "Groupe d'experts sur le Soudan, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2023-02-07",
+  "url": "https://docs.un.org/fr/S/2023/93",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2023/93&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Soudan"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2023-93",
+   "part": "Soudan",
+   "title": "Rapport final 2023 (S/2023/93)",
+   "summary": "Rapport final du Groupe d'experts sur le Soudan, publié par le Conseil de sécurité (2023).",
+   "pages": [
+    1,
+    62
+   ],
+   "places": [
+    "Addis-Abeba",
+    "Arabie saoudite",
+    "Benghazi",
+    "Bénin",
+    "France",
+    "Inde",
+    "Khartoum",
+    "Libye",
+    "Maroc",
+    "Niamey",
+    "Niger",
+    "Qatar",
+    "Royaume-Uni",
+    "Russie",
+    "République centrafricaine",
+    "République démocratique du Congo",
+    "Soudan",
+    "Soudan du Sud",
+    "Syrte",
+    "Tchad",
+    "Tripoli",
+    "Égypte",
+    "Émirats arabes unis",
+    "Éthiopie"
+   ],
+   "core_places": [],
+   "entities": [
+    "haftar",
+    "hemetti",
+    "lna"
+   ],
+   "place_pages": {
+    "Addis-Abeba": [
+     14
+    ],
+    "Arabie saoudite": [
+     4,
+     13
+    ],
+    "Benghazi": [
+     35
+    ],
+    "Bénin": [
+     26
+    ],
+    "France": [
+     6
+    ],
+    "Inde": [
+     6
+    ],
+    "Khartoum": [
+     6,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     20
+    ],
+    "Libye": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "Maroc": [
+     10
+    ],
+    "Niamey": [
+     2,
+     7,
+     8,
+     13
+    ],
+    "Niger": [
+     26
+    ],
+    "Qatar": [
+     4,
+     8,
+     13
+    ],
+    "Royaume-Uni": [
+     13
+    ],
+    "Russie": [
+     6
+    ],
+    "République centrafricaine": [
+     4,
+     11,
+     12
+    ],
+    "République démocratique du Congo": [
+     10
+    ],
+    "Soudan": [
+     1,
+     2,
+     3,
+     6,
+     8,
+     9,
+     10,
+     11
+    ],
+    "Soudan du Sud": [
+     3,
+     4,
+     9,
+     12,
+     13,
+     18,
+     22,
+     24
+    ],
+    "Syrte": [
+     18
+    ],
+    "Tchad": [
+     9,
+     10,
+     12,
+     19,
+     20,
+     26,
+     35,
+     36
+    ],
+    "Tripoli": [
+     11,
+     25
+    ],
+    "Égypte": [
+     6,
+     11,
+     13
+    ],
+    "Émirats arabes unis": [
+     4,
+     6,
+     8,
+     13,
+     25,
+     27
+    ],
+    "Éthiopie": [
+     6,
+     26
+    ]
+   },
+   "entity_pages": {
+    "haftar": [
+     11
+    ],
+    "hemetti": [
+     31
+    ],
+    "lna": [
+     11,
+     25
+    ]
+   }
+  }
+ ]
+}

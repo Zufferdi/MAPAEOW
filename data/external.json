@@ -23,8 +23,8 @@
   },
   "stats": {
    "wikidata": {
-    "confirmed": 21,
-    "candidate": 75
+    "confirmed": 32,
+    "candidate": 128
    },
    "war": {
     "confirmed": 13,
@@ -262,26 +262,6 @@
     "candidates": []
    }
   },
-  "yunus bek yevkurov": {
-   "wikidata": {
-    "status": "confirmed",
-    "matches": [
-     {
-      "id": "Q319464",
-      "label": "Iounous-bek Evkourov",
-      "description": "homme politique et militaire russe",
-      "description_en": "Russian politician",
-      "birth": "1963-07-30",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Iounous-bek_Evkourov",
-      "wiki_en": "https://en.wikipedia.org/wiki/Yunus-bek_Yevkurov",
-      "url": "https://www.wikidata.org/wiki/Q319464",
-      "score": 100.0
-     }
-    ],
-    "candidates": []
-   }
-  },
   "haftar": {
    "wikidata": {
     "status": "candidate",
@@ -300,6 +280,26 @@
       "score": 100.0
      }
     ]
+   }
+  },
+  "yunus bek yevkurov": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q319464",
+      "label": "Iounous-bek Evkourov",
+      "description": "homme politique et militaire russe",
+      "description_en": "Russian politician",
+      "birth": "1963-07-30",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Iounous-bek_Evkourov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Yunus-bek_Yevkurov",
+      "url": "https://www.wikidata.org/wiki/Q319464",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
    }
   },
   "touadera": {
@@ -546,6 +546,26 @@
     ]
    }
   },
+  "assimi goita": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q98497406",
+      "label": "Assimi Goïta",
+      "description": "militaire et homme d'État malien",
+      "description_en": "Mali's president and military officer",
+      "birth": "1983-11-09",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Assimi_Goïta",
+      "wiki_en": "https://en.wikipedia.org/wiki/Assimi_Goita",
+      "url": "https://www.wikidata.org/wiki/Q98497406",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "maxim shugaley": {
    "war": {
     "status": "confirmed",
@@ -695,26 +715,6 @@
     ]
    }
   },
-  "assimi goita": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q98497406",
-      "label": "Assimi Goïta",
-      "description": "militaire et homme d'État malien",
-      "description_en": "Mali's president and military officer",
-      "birth": "1983-11-09",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Assimi_Goïta",
-      "wiki_en": "https://en.wikipedia.org/wiki/Assimi_Goita",
-      "url": "https://www.wikidata.org/wiki/Q98497406",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "jnim": {
    "wikidata": {
     "status": "candidate",
@@ -849,6 +849,26 @@
     "candidates": []
    }
   },
+  "francois bozize": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q57452",
+      "label": "François Bozizé",
+      "description": "homme d'État centrafricain",
+      "description_en": "6th President of the Central African Republic",
+      "birth": "1946-10-14",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/François_Bozizé",
+      "wiki_en": "https://en.wikipedia.org/wiki/François_Bozizé",
+      "url": "https://www.wikidata.org/wiki/Q57452",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
   "afrique media": {
    "wikidata": {
     "status": "candidate",
@@ -887,26 +907,6 @@
       "score": 100.0
      }
     ]
-   }
-  },
-  "francois bozize": {
-   "wikidata": {
-    "status": "confirmed",
-    "matches": [
-     {
-      "id": "Q57452",
-      "label": "François Bozizé",
-      "description": "homme d'État centrafricain",
-      "description_en": "6th President of the Central African Republic",
-      "birth": "1946-10-14",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/François_Bozizé",
-      "wiki_en": "https://en.wikipedia.org/wiki/François_Bozizé",
-      "url": "https://www.wikidata.org/wiki/Q57452",
-      "score": 100.0
-     }
-    ],
-    "candidates": []
    }
   },
   "kgb": {
@@ -1333,6 +1333,50 @@
     ]
    }
   },
+  "gatia": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q17629446",
+      "label": "Groupe autodéfense touareg Imghad et alliés",
+      "description": "groupe armé au Mali",
+      "description_en": "armed group in northern Mali",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_autodéfense_touareg_Imghad_et_alliés",
+      "wiki_en": "https://en.wikipedia.org/wiki/Imghad_Tuareg_Self-Defense_Group_and_Allies",
+      "url": "https://www.wikidata.org/wiki/Q17629446",
+      "score": 100.0
+     },
+     {
+      "id": "Q60437475",
+      "label": "Gatia",
+      "description": "établissement humain en Inde",
+      "description_en": "human settlement in Kandi community development block, Kandi subdivision, Murshidabad district, India",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q60437475",
+      "score": 100.0
+     },
+     {
+      "id": "Q22631060",
+      "label": "Gatia",
+      "description": "river in the Central African Republic",
+      "description_en": "river in the Central African Republic",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q22631060",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "hassan bouba": {
    "wikidata": {
     "status": "candidate",
@@ -1683,50 +1727,6 @@
     ]
    }
   },
-  "gatia": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q17629446",
-      "label": "Groupe autodéfense touareg Imghad et alliés",
-      "description": "groupe armé au Mali",
-      "description_en": "armed group in northern Mali",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_autodéfense_touareg_Imghad_et_alliés",
-      "wiki_en": "https://en.wikipedia.org/wiki/Imghad_Tuareg_Self-Defense_Group_and_Allies",
-      "url": "https://www.wikidata.org/wiki/Q17629446",
-      "score": 100.0
-     },
-     {
-      "id": "Q60437475",
-      "label": "Gatia",
-      "description": "établissement humain en Inde",
-      "description_en": "human settlement in Kandi community development block, Kandi subdivision, Murshidabad district, India",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q60437475",
-      "score": 100.0
-     },
-     {
-      "id": "Q22631060",
-      "label": "Gatia",
-      "description": "river in the Central African Republic",
-      "description_en": "river in the Central African Republic",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q22631060",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "taliban": {
    "wikidata": {
     "status": "candidate",
@@ -2046,6 +2046,26 @@
     ]
    }
   },
+  "cedeao": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q193272",
+      "label": "communauté économique des États de l'Afrique de l'Ouest",
+      "description": "organisation intergouvernementale ouest-africaine",
+      "description_en": "intergovernmental economic union",
+      "birth": "",
+      "inception": "1975-05-28",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Communauté_économique_des_États_de_l'Afrique_de_l'Ouest",
+      "wiki_en": "https://en.wikipedia.org/wiki/ECOWAS",
+      "url": "https://www.wikidata.org/wiki/Q193272",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "mikhail bogdanov": {
    "wikidata": {
     "status": "candidate",
@@ -2132,6 +2152,26 @@
       "score": 100.0
      }
     ]
+   }
+  },
+  "joseph kony": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q104419",
+      "label": "Joseph Kony",
+      "description": "chef de guerre ougandais",
+      "description_en": "Ugandan Leader of the Lord's Resistance Army",
+      "birth": "1961",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Joseph_Kony",
+      "wiki_en": "https://en.wikipedia.org/wiki/Joseph_Kony",
+      "url": "https://www.wikidata.org/wiki/Q104419",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
    }
   },
   "rybar": {
@@ -2506,26 +2546,6 @@
     ]
    }
   },
-  "cedeao": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q193272",
-      "label": "communauté économique des États de l'Afrique de l'Ouest",
-      "description": "organisation intergouvernementale ouest-africaine",
-      "description_en": "intergovernmental economic union",
-      "birth": "",
-      "inception": "1975-05-28",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Communauté_économique_des_États_de_l'Afrique_de_l'Ouest",
-      "wiki_en": "https://en.wikipedia.org/wiki/ECOWAS",
-      "url": "https://www.wikidata.org/wiki/Q193272",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "bancroft": {
    "wikidata": {
     "status": "candidate",
@@ -2589,6 +2609,50 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Bancroft_(cratère)",
       "wiki_en": "https://en.wikipedia.org/wiki/Bancroft_(crater)",
       "url": "https://www.wikidata.org/wiki/Q623473",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "abdoulaye maiga": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q113577661",
+      "label": "Abdoulaye Maïga",
+      "description": "militaire et homme d'État malien",
+      "description_en": "Interim Prime Minister of Mali",
+      "birth": "1981-05-12",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Abdoulaye_Maïga_(1981)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Abdoulaye_Maiga_(officer)",
+      "url": "https://www.wikidata.org/wiki/Q113577661",
+      "score": 100.0
+     },
+     {
+      "id": "Q56567157",
+      "label": "Abdoulaye Maïga",
+      "description": "researcher",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q56567157",
+      "score": 100.0
+     },
+     {
+      "id": "Q1141137",
+      "label": "Abdoulaye Maïga",
+      "description": "joueur de football malien",
+      "description_en": "Malian footballer",
+      "birth": "1987-08-01",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Abdoulaye_Maïga_(football)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Abdoulaye_Maïga_(footballer)",
+      "url": "https://www.wikidata.org/wiki/Q1141137",
       "score": 100.0
      }
     ]
@@ -2980,6 +3044,45 @@
     ]
    }
   },
+  "omar bashir": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q57265",
+      "label": "Omar el-Béchir",
+      "description": "militaire et homme d'État soudanais",
+      "description_en": "President of Sudan from 1989 to 2019",
+      "birth": "1944-01-01",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Omar_el-Bechir",
+      "wiki_en": "https://en.wikipedia.org/wiki/Omar_al-Bashir",
+      "url": "https://www.wikidata.org/wiki/Q57265",
+      "score": 100.0
+     }
+    ]
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "56047342",
+      "name": "OMAR BASHIR SHIBANI",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Libya"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56047342",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "mikhail khodorkovsky": {
    "wikidata": {
     "status": "candidate",
@@ -3330,6 +3433,26 @@
     ]
    }
   },
+  "iyad ag ghali": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q25520",
+      "label": "Iyad ag Ghali",
+      "description": "chef de guerre touareg",
+      "description_en": "Malian Tuareg militant",
+      "birth": "1954",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Iyad_Ag_Ghali",
+      "wiki_en": "https://en.wikipedia.org/wiki/Iyad_Ag_Ghali",
+      "url": "https://www.wikidata.org/wiki/Q25520",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
   "mikhaïl prudnikov": {
    "wikidata": {
     "status": "candidate",
@@ -3642,6 +3765,38 @@
     ]
    }
   },
+  "armée populaire de libération": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q200106",
+      "label": "Armée populaire de libération",
+      "description": "ensemble des forces armées de la république populaire de Chine",
+      "description_en": "principal military force of the People's Republic of China",
+      "birth": "",
+      "inception": "1927-08-01",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Armée_populaire_de_libération",
+      "wiki_en": "https://en.wikipedia.org/wiki/People's_Liberation_Army",
+      "url": "https://www.wikidata.org/wiki/Q200106",
+      "score": 100.0
+     },
+     {
+      "id": "Q2732263",
+      "label": "Armée populaire de libération",
+      "description": "guerrilla movement and organization of Colombia",
+      "description_en": "guerrilla movement and organization of Colombia",
+      "birth": "",
+      "inception": "1967",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Armée_populaire_de_libération_(Colombie)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Popular_Liberation_Army",
+      "url": "https://www.wikidata.org/wiki/Q2732263",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "oleg deripaska": {
    "wikidata": {
     "status": "confirmed",
@@ -3777,6 +3932,26 @@
     ]
    }
   },
+  "henri wanzet-linguissara": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q112080021",
+      "label": "Henri Wanzet Linguissara",
+      "description": "homme politique centrafricain",
+      "description_en": "Central African politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q112080021",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "yana nikitina": {
    "wikidata": {
     "status": "candidate",
@@ -3797,45 +3972,6 @@
     ]
    }
   },
-  "omar bashir": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q57265",
-      "label": "Omar el-Béchir",
-      "description": "militaire et homme d'État soudanais",
-      "description_en": "President of Sudan from 1989 to 2019",
-      "birth": "1944-01-01",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Omar_el-Bechir",
-      "wiki_en": "https://en.wikipedia.org/wiki/Omar_al-Bashir",
-      "url": "https://www.wikidata.org/wiki/Q57265",
-      "score": 100.0
-     }
-    ]
-   },
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "56047342",
-      "name": "OMAR BASHIR SHIBANI",
-      "role": "officers",
-      "leak": "Paradise Papers - Malta corporate registry",
-      "countries": [
-       "Libya"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/56047342",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "lev dengov": {
    "wikidata": {
     "status": "candidate",
@@ -3851,6 +3987,26 @@
       "wiki_fr": "",
       "wiki_en": "https://en.wikipedia.org/wiki/Lev_Dengov",
       "url": "https://www.wikidata.org/wiki/Q96357556",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "ibrahim boubacar keïta": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q324108",
+      "label": "Ibrahim Boubacar Keïta",
+      "description": "homme d'État malien",
+      "description_en": "Malian politician",
+      "birth": "1945-01-29",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Ibrahim_Boubacar_Keïta",
+      "wiki_en": "https://en.wikipedia.org/wiki/Ibrahim_Boubacar_Keïta",
+      "url": "https://www.wikidata.org/wiki/Q324108",
       "score": 100.0
      }
     ]
@@ -4341,6 +4497,222 @@
     ]
    }
   },
+  "arus": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q12472564",
+      "label": "Arus",
+      "description": "village indonésien",
+      "description_en": "village in East Manggarai Regency, East Nusa Tenggara, Indonesia",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q12472564",
+      "score": 100.0
+     },
+     {
+      "id": "Q25637877",
+      "label": "Arus",
+      "description": "établissement humain en Papouasie occidentale, Indonésie",
+      "description_en": "village in Maybrat Regency, West Papua, Indonesia",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q25637877",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "richard rakotonirina": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q89408569",
+      "label": "Richard Rakotonirina",
+      "description": "général et homme politique malgache",
+      "description_en": "Malagasy general and politician",
+      "birth": "1963-04-09",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Richard_Rakotonirina",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q89408569",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "mamitiana rajaonarison": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q138678989",
+      "label": "Mamitiana Rajaonarison",
+      "description": "Premier ministre malgache",
+      "description_en": "Malagasy military and stateperson",
+      "birth": "1973",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Mamitiana_Rajaonarison",
+      "wiki_en": "https://en.wikipedia.org/wiki/Mamitiana_Rajaonarison",
+      "url": "https://www.wikidata.org/wiki/Q138678989",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "marius vizer": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q11341013",
+      "label": "Marius Vizer",
+      "description": "judoka roumain",
+      "description_en": "Romanian judoka",
+      "birth": "1958-11-07",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Marius_Vizer",
+      "url": "https://www.wikidata.org/wiki/Q11341013",
+      "score": 100.0
+     },
+     {
+      "id": "Q105763561",
+      "label": "Marius Vizer Jr",
+      "description": "",
+      "description_en": "",
+      "birth": "1984",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Marius_Vizer_Jr",
+      "url": "https://www.wikidata.org/wiki/Q105763561",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "samifin": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q7409430",
+      "label": "Samifin",
+      "description": "",
+      "description_en": "",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Samifin",
+      "url": "https://www.wikidata.org/wiki/Q7409430",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "hasina andriamanjato": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q7070753",
+      "label": "Ny Hasina Andriamanjato",
+      "description": "homme politique malgache",
+      "description_en": "Malagasy politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Ny_Hasina_Andriamanjato",
+      "url": "https://www.wikidata.org/wiki/Q7070753",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "roman medvedev": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q4287316",
+      "label": "Roman Medvedev",
+      "description": "joueur de hockey sur glace kazakh",
+      "description_en": "Kazakhstani ice hockey player",
+      "birth": "1981-08-31",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4287316",
+      "score": 100.0
+     },
+     {
+      "id": "Q3940517",
+      "label": "Roman Medvedjev",
+      "description": "joueur de football ukrainien",
+      "description_en": "Ukrainian association football player",
+      "birth": "1990-11-06",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q3940517",
+      "score": 97.1
+     }
+    ]
+   }
+  },
+  "ilan shor": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q4526147",
+      "label": "Ilan Șor",
+      "description": "entrepreneur, homme politique et escroc moldave-israélien condamné",
+      "description_en": "Moldovan-Israeli entrepreneur, politician and convicted fraudster",
+      "birth": "1987-03-06",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Ilan_Șor",
+      "wiki_en": "https://en.wikipedia.org/wiki/Ilan_Shor",
+      "url": "https://www.wikidata.org/wiki/Q4526147",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "faure gnassingbé": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q4414",
+      "label": "Faure Essozimna Gnassingbé",
+      "description": "homme d'État togolais",
+      "description_en": "Togolese politician",
+      "birth": "1966-06-06",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Faure_Gnassingbé",
+      "wiki_en": "https://en.wikipedia.org/wiki/Faure_Gnassingbé",
+      "url": "https://www.wikidata.org/wiki/Q4414",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "aleksandr shabalin": {
    "offshore": {
     "status": "candidate",
@@ -4362,7 +4734,65 @@
     ]
    }
   },
+  "robert dussey": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q27756289",
+      "label": "Robert Dussey",
+      "description": "homme politique et ministre togolais",
+      "description_en": "Togolese politician and minister",
+      "birth": "1972-01-04",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Robert_Dussey",
+      "wiki_en": "https://en.wikipedia.org/wiki/Robert_Dussey",
+      "url": "https://www.wikidata.org/wiki/Q27756289",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "melanie zimmerman": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q1919020",
+      "label": "Melanie Webelhorst-Zimmermann",
+      "description": "Swiss actor and voice actor (1895–1959)",
+      "description_en": "Swiss actor and voice actor (1895–1959)",
+      "birth": "1895-09-15",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q1919020",
+      "score": 97.4
+     }
+    ]
+   }
+  },
   "timur shagivaleev": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q133303535",
+      "label": "Шагивалеев, Тимур Наилевич",
+      "description": "",
+      "description_en": "",
+      "birth": "1978-01-28",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q133303535",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
    "war": {
     "status": "confirmed",
     "matches": [
@@ -4382,7 +4812,185 @@
     "candidates": []
    }
   },
+  "vtb": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q1549389",
+      "label": "VTB",
+      "description": "banque russe",
+      "description_en": "Russian banking and financial services company",
+      "birth": "",
+      "inception": "1990",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/VTB",
+      "wiki_en": "https://en.wikipedia.org/wiki/VTB_Bank",
+      "url": "https://www.wikidata.org/wiki/Q1549389",
+      "score": 100.0
+     },
+     {
+      "id": "Q1373250",
+      "label": "Vitebsk Vostochny Airport",
+      "description": "aéroport en Biélorussie",
+      "description_en": "airport",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Vitebsk_Vostochny_Airport",
+      "url": "https://www.wikidata.org/wiki/Q1373250",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "oje parvaz mado nafar company": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q115804131",
+      "label": "Oje Parvaz Mado Nafar Company",
+      "description": "Iranian company",
+      "description_en": "Iranian company",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Mado_(manufacturer)",
+      "url": "https://www.wikidata.org/wiki/Q115804131",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "alabuga polytech": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q139736287",
+      "label": "Alabuga Polytech",
+      "description": "",
+      "description_en": "",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q139736287",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "dmitry faddeev": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q1232555",
+      "label": "Dmitri Faddeev",
+      "description": "mathématicien soviétique",
+      "description_en": "Soviet mathematician (1907–1989)",
+      "birth": "1907-06-17",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Dmitri_Faddeev",
+      "wiki_en": "https://en.wikipedia.org/wiki/Dmitry_Faddeev",
+      "url": "https://www.wikidata.org/wiki/Q1232555",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "ilya savelyev": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q6001505",
+      "label": "Ilia Saveliev",
+      "description": "joueur russe de volley-ball",
+      "description_en": "volleyball player",
+      "birth": "1971-06-10",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Ilia_Saveliev",
+      "wiki_en": "https://en.wikipedia.org/wiki/Ilya_Savelev",
+      "url": "https://www.wikidata.org/wiki/Q6001505",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "svetlana petrova": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q27914357",
+      "label": "Svetlana Petrova",
+      "description": "joueuse de badminton biélorusse",
+      "description_en": "badminton player",
+      "birth": "1987",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q27914357",
+      "score": 100.0
+     },
+     {
+      "id": "Q61157737",
+      "label": "Svetlana Petrova",
+      "description": "chercheuse",
+      "description_en": "researcher ORCID ID = 0000-0003-1516-1002",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q61157737",
+      "score": 100.0
+     },
+     {
+      "id": "Q98035706",
+      "label": "Svetlana Petrova",
+      "description": "Russian radio journalist",
+      "description_en": "Russian radio journalist",
+      "birth": "1955-12-07",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q98035706",
+      "score": 100.0
+     },
+     {
+      "id": "Q134382018",
+      "label": "Svetlana Petrova",
+      "description": "Soviet economic personnel and statesman resided in Estonia (1940-2021)",
+      "description_en": "Soviet economic personnel and statesman resided in Estonia (1940-2021)",
+      "birth": "1940-12-26",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q134382018",
+      "score": 100.0
+     },
+     {
+      "id": "Q126624829",
+      "label": "Svetlana Petrova",
+      "description": "",
+      "description_en": "",
+      "birth": "1952-07-30",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q126624829",
+      "score": 100.0
+     }
+    ]
+   },
    "offshore": {
     "status": "candidate",
     "matches": [],
@@ -4398,6 +5006,90 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/240054661",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "alexander prokhorov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q83552",
+      "label": "Alexandre Mikhaïlovitch Prokhorov",
+      "description": "physicien soviétique (1916—2002)",
+      "description_en": "Soviet and Russian physicist (1916-2002)",
+      "birth": "1916-07-11",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Mikhaïlovitch_Prokhorov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Prokhorov",
+      "url": "https://www.wikidata.org/wiki/Q83552",
+      "score": 100.0
+     },
+     {
+      "id": "Q88019471",
+      "label": "Alexander V Prokhorov",
+      "description": "researcher",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q88019471",
+      "score": 100.0
+     },
+     {
+      "id": "Q4382122",
+      "label": "Alexander Prokhorov",
+      "description": "",
+      "description_en": "",
+      "birth": "1953-04-22",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4382122",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "guy marius sagna": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q105883759",
+      "label": "Guy Marius Sagna",
+      "description": "homme politique sénégalais",
+      "description_en": "Senegalese politician",
+      "birth": "1975-01-15",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Guy_Marius_Sagna",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q105883759",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "independent patriots for change": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q98081326",
+      "label": "Patriotes indépendants pour le changement",
+      "description": "parti politique namibien",
+      "description_en": "political party in Namibia",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Patriotes_indépendants_pour_le_changement",
+      "wiki_en": "https://en.wikipedia.org/wiki/Independent_Patriots_for_Change",
+      "url": "https://www.wikidata.org/wiki/Q98081326",
       "score": 100.0
      }
     ]
@@ -4487,7 +5179,105 @@
     ]
    }
   },
+  "enangue holding": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q134645445",
+      "label": "Enangue Holding",
+      "description": "",
+      "description_en": "",
+      "birth": "",
+      "inception": "2020-09-01",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q134645445",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "emile parfait simb": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q106463630",
+      "label": "Emile Parfait Simb",
+      "description": "informaticien, entrepreneur et crypto investisseur Camerounais",
+      "description_en": "",
+      "birth": "1983-03-01",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Émile_Parfait_Simb",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q106463630",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "duduzile zuma-sambudla": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q118259067",
+      "label": "Duduzile Zuma-Sambudla",
+      "description": "femme politique sud-africaine",
+      "description_en": "daughter of former South African president Jacob Zuma",
+      "birth": "1982-05-20",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Duduzile_Zuma-Sambudla",
+      "wiki_en": "https://en.wikipedia.org/wiki/Duduzile_Zuma-Sambudla",
+      "url": "https://www.wikidata.org/wiki/Q118259067",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "agence malagasy de presse": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q136562618",
+      "label": "Agence Malagasy de Presse",
+      "description": "digital news outlet in Madagascar",
+      "description_en": "digital news outlet in Madagascar",
+      "birth": "",
+      "inception": "2020-02-07",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q136562618",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "konstantin malofeev": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q4278463",
+      "label": "Konstantin Malofeïev",
+      "description": "oligarque russe",
+      "description_en": "Russian businessman (born 1974)",
+      "birth": "1974-07-03",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Konstantin_Malofeïev",
+      "wiki_en": "https://en.wikipedia.org/wiki/Konstantin_Malofeev",
+      "url": "https://www.wikidata.org/wiki/Q4278463",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
    "war": {
     "status": "confirmed",
     "matches": [
@@ -4522,6 +5312,95 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/22079",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "leonid isaev": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q12075017",
+      "label": "Leonid Isaiev",
+      "description": "politician",
+      "description_en": "politician",
+      "birth": "1937-04-17",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q12075017",
+      "score": 100.0
+     },
+     {
+      "id": "Q4203554",
+      "label": "Leonid Issaïev",
+      "description": "",
+      "description_en": "",
+      "birth": "1899-11-03",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4203554",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "dmitry savelyev": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q19818062",
+      "label": "Dmitry Savelyev",
+      "description": "personnalité politique russe",
+      "description_en": "Russian politician (born 1971)",
+      "birth": "1971-05-25",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Dmitry_Savelyev_(politician,_born_1971)",
+      "url": "https://www.wikidata.org/wiki/Q19818062",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "Q19818061",
+      "label": "Dmitry Savelyev",
+      "description": "personnalité politique russe",
+      "description_en": "Russian politician (born 1968)",
+      "birth": "1968-08-03",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Dmitry_Savelyev_(politician,_born_1968)",
+      "url": "https://www.wikidata.org/wiki/Q19818061",
+      "score": 100.0
+     },
+     {
+      "id": "Q4403803",
+      "label": "Dmitry Savelyev",
+      "description": "Russian bandy player",
+      "description_en": "Russian bandy player",
+      "birth": "1979-02-22",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4403803",
+      "score": 100.0
+     },
+     {
+      "id": "Q85631602",
+      "label": "Dmitry A Savelyev",
+      "description": "researcher",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q85631602",
       "score": 100.0
      }
     ]
@@ -4598,7 +5477,129 @@
     ]
    }
   },
+  "ahoua don mello": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q402598",
+      "label": "Ahoua Don Mello",
+      "description": "homme politique ivoirien",
+      "description_en": "Ivorian politician",
+      "birth": "1958-06-23",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Ahoua_Don_Mello",
+      "wiki_en": "https://en.wikipedia.org/wiki/Ahoua_Don_Mello",
+      "url": "https://www.wikidata.org/wiki/Q402598",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "danon eric": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q3591062",
+      "label": "Éric Danon",
+      "description": "diplomate français",
+      "description_en": "French diplomat",
+      "birth": "1957-02-22",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Éric_Danon",
+      "wiki_en": "https://en.wikipedia.org/wiki/Éric_Danon",
+      "url": "https://www.wikidata.org/wiki/Q3591062",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "tatiana rakitina": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q89744995",
+      "label": "Tatiana V Rakitina",
+      "description": "researcher",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q89744995",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "maria tikhonova": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q95966250",
+      "label": "Maria Tikhonova",
+      "description": "chercheur",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q95966250",
+      "score": 100.0
+     },
+     {
+      "id": "Q65203329",
+      "label": "Maria Tikhonova",
+      "description": "joueuse de football ukrainienne",
+      "description_en": "Ukrainian footballer",
+      "birth": "1992-07-22",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q65203329",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "poly technologies inc": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q7226114",
+      "label": "Poly Technologies",
+      "description": "entreprise d’État chinoise de matériels et équipements civils et surtout militaires",
+      "description_en": "Chinese defense manufacturer",
+      "birth": "",
+      "inception": "1984",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Poly_Technologies",
+      "wiki_en": "https://en.wikipedia.org/wiki/Poly_Technologies",
+      "url": "https://www.wikidata.org/wiki/Q7226114",
+      "score": 100.0
+     },
+     {
+      "id": "Q134670629",
+      "label": "Poly Technologies",
+      "description": "",
+      "description_en": "",
+      "birth": "",
+      "inception": "1988-02-23",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q134670629",
+      "score": 100.0
+     }
+    ]
+   },
    "offshore": {
     "status": "candidate",
     "matches": [],
@@ -4669,7 +5670,45 @@
     ]
    }
   },
+  "norinco": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q1538336",
+      "label": "Norinco",
+      "description": "Chinese state-owned enterprise",
+      "description_en": "Chinese state-owned enterprise",
+      "birth": "",
+      "inception": "1980",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Norinco",
+      "wiki_en": "https://en.wikipedia.org/wiki/Norinco",
+      "url": "https://www.wikidata.org/wiki/Q1538336",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "china poly group": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q5099859",
+      "label": "China Poly Group Corporation",
+      "description": "Chinese company",
+      "description_en": "Chinese company",
+      "birth": "",
+      "inception": "1993",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/China_Poly_Group",
+      "wiki_en": "https://en.wikipedia.org/wiki/China_Poly_Group",
+      "url": "https://www.wikidata.org/wiki/Q5099859",
+      "score": 100.0
+     }
+    ]
+   },
    "offshore": {
     "status": "candidate",
     "matches": [],
@@ -4833,6 +5872,72 @@
    }
   },
   "xu peng xu peng": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q27989794",
+      "label": "Xu Peng",
+      "description": "Chinese ice skater in short track and long track",
+      "description_en": "Chinese ice skater in short track and long track",
+      "birth": "1991-07-18",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q27989794",
+      "score": 100.0
+     },
+     {
+      "id": "Q38800240",
+      "label": "Xu Peng",
+      "description": "researcher (ORCID 0000-0003-3926-7514)",
+      "description_en": "researcher (ORCID 0000-0003-3926-7514)",
+      "birth": "2000",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q38800240",
+      "score": 100.0
+     },
+     {
+      "id": "Q20063345",
+      "label": "Xu Peng",
+      "description": "politician",
+      "description_en": "politician",
+      "birth": "1451",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q20063345",
+      "score": 100.0
+     },
+     {
+      "id": "Q89286910",
+      "label": "Xu Peng",
+      "description": "researcher (ORCID 0000-0001-9502-6382)",
+      "description_en": "researcher (ORCID 0000-0001-9502-6382)",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q89286910",
+      "score": 100.0
+     },
+     {
+      "id": "Q87784801",
+      "label": "Xu Peng",
+      "description": "",
+      "description_en": "",
+      "birth": "1926",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q87784801",
+      "score": 100.0
+     }
+    ]
+   },
    "offshore": {
     "status": "candidate",
     "matches": [],
@@ -4903,6 +6008,91 @@
     ]
    }
   },
+  "boris titov": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q4458247",
+      "label": "Boris Titov",
+      "description": "entrepreneur et homme politique russe",
+      "description_en": "Russian politician and businessman",
+      "birth": "1960-12-24",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Boris_Titov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Boris_Titov",
+      "url": "https://www.wikidata.org/wiki/Q4458247",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "Q76419674",
+      "label": "Boris Titov",
+      "description": "animator (fl. in the 1930s and 1940s)",
+      "description_en": "animator (fl. in the 1930s and 1940s)",
+      "birth": "1915",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q76419674",
+      "score": 100.0
+     },
+     {
+      "id": "Q15071635",
+      "label": "Boris Titov",
+      "description": "",
+      "description_en": "",
+      "birth": "1903-12-20",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q15071635",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "somair": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q3488158",
+      "label": "Société des mines de l'Aïr",
+      "description": "compagnie minière nigérienne",
+      "description_en": "mining company of Niger",
+      "birth": "",
+      "inception": "1967-07-07",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Société_des_mines_de_l'Aïr",
+      "wiki_en": "https://en.wikipedia.org/wiki/SOMAIR",
+      "url": "https://www.wikidata.org/wiki/Q3488158",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "dimtri muraviev": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q63895667",
+      "label": "Dmitri Muraviev",
+      "description": "researcher",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q63895667",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "sts logistics llc": {
    "offshore": {
     "status": "candidate",
@@ -4951,6 +6141,24 @@
    }
   },
   "nikolay vorobey": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q76009895",
+      "label": "Mikalai Varabei",
+      "description": "Belarusian businessman",
+      "description_en": "Belarusian businessman",
+      "birth": "1963-05-04",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Mikalai_Varabei",
+      "url": "https://www.wikidata.org/wiki/Q76009895",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
    "offshore": {
     "status": "candidate",
     "matches": [],
@@ -4973,6 +6181,24 @@
    }
   },
   "alexander zaytsev": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q901593",
+      "label": "Alexandre Mikhaïlovitch Zaïtsev",
+      "description": "chimiste russe",
+      "description_en": "Russian chemist (1841–1910)",
+      "birth": "1841-06-20",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Zaïtsev_(chimiste)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Zaytsev_(chemist)",
+      "url": "https://www.wikidata.org/wiki/Q901593",
+      "score": 100.0
+     }
+    ]
+   },
    "offshore": {
     "status": "candidate",
     "matches": [],
@@ -5020,6 +6246,48 @@
    }
   },
   "oleg petrov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q59702",
+      "label": "Oleg Petrov",
+      "description": "joueur de hockey sur glace russe",
+      "description_en": "Russian ice hockey player",
+      "birth": "1971-04-18",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Oleg_Petrov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Oleg_Petrov",
+      "url": "https://www.wikidata.org/wiki/Q59702",
+      "score": 100.0
+     },
+     {
+      "id": "Q7086112",
+      "label": "Oleg Petrov",
+      "description": "joueur de football russe",
+      "description_en": "Russian footballer",
+      "birth": "1968-05-29",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Oleg_Petrov_(footballer)",
+      "url": "https://www.wikidata.org/wiki/Q7086112",
+      "score": 100.0
+     },
+     {
+      "id": "Q79256628",
+      "label": "Oleg V. Petrov",
+      "description": "researcher",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q79256628",
+      "score": 100.0
+     }
+    ]
+   },
    "offshore": {
     "status": "candidate",
     "matches": [],
@@ -5055,6 +6323,24 @@
    }
   },
   "oleg barabanov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q4077569",
+      "label": "Oleg Barabanov",
+      "description": "historien russe",
+      "description_en": "Russian historian",
+      "birth": "1971-03-18",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4077569",
+      "score": 100.0
+     }
+    ]
+   },
    "offshore": {
     "status": "candidate",
     "matches": [],
@@ -5146,6 +6432,72 @@
    }
   },
   "andrey gromov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q2783327",
+      "label": "Andreï Gromov",
+      "description": "acteur et réalisateur russe (1883-1922)",
+      "description_en": "Russian actor and film director (1887-1922)",
+      "birth": "1887-01-03",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Andreï_Gromov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Andrey_Gromov",
+      "url": "https://www.wikidata.org/wiki/Q2783327",
+      "score": 100.0
+     },
+     {
+      "id": "Q85350461",
+      "label": "Andrey Gromov",
+      "description": "researcher",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q85350461",
+      "score": 100.0
+     },
+     {
+      "id": "Q4150189",
+      "label": "Andrey Gromov",
+      "description": "acteur russe",
+      "description_en": "Russian actor",
+      "birth": "1959-06-16",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4150189",
+      "score": 100.0
+     },
+     {
+      "id": "Q102303119",
+      "label": "Andrey L. Gromov",
+      "description": "Ph.D. St. Petersburg State University 1992",
+      "description_en": "Ph.D. St. Petersburg State University 1992",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q102303119",
+      "score": 100.0
+     },
+     {
+      "id": "Q16528536",
+      "label": "Andrey Valerevich Gromov",
+      "description": "",
+      "description_en": "",
+      "birth": "1970-02-24",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q16528536",
+      "score": 100.0
+     }
+    ]
+   },
    "offshore": {
     "status": "candidate",
     "matches": [],
@@ -5231,6 +6583,74 @@
     ]
    }
   },
+  "hezbollah": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q41053",
+      "label": "Hezbollah",
+      "description": "parti politique et organisation armée islamiste chiite soutenu par l'Iran au Liban",
+      "description_en": "Iranian-backed Shia Islamist political party and terrorist organization in Lebanon",
+      "birth": "",
+      "inception": "1982",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Hezbollah",
+      "wiki_en": "https://en.wikipedia.org/wiki/Hezbollah",
+      "url": "https://www.wikidata.org/wiki/Q41053",
+      "score": 100.0
+     },
+     {
+      "id": "Q97223481",
+      "label": "Ḥizb Allāh",
+      "description": "faction de croyants en Islam",
+      "description_en": "faction of believers in Islam",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q97223481",
+      "score": 100.0
+     },
+     {
+      "id": "Q16126787",
+      "label": "Hezbollah",
+      "description": "Yemeni political party",
+      "description_en": "Yemeni political party",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q16126787",
+      "score": 100.0
+     },
+     {
+      "id": "Q136217989",
+      "label": "Hezbollah",
+      "description": "monographie publiée par Pluto Press (2016)",
+      "description_en": "book 2016",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q136217989",
+      "score": 100.0
+     },
+     {
+      "id": "Q136102639",
+      "label": "Hezbollah",
+      "description": "Arabic word meaning 'Party of God'",
+      "description_en": "Arabic word meaning 'Party of God'",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q136102639",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "mohamed abdulsalam": {
    "offshore": {
     "status": "candidate",
@@ -5247,6 +6667,114 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/56065781",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "viktor bout": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q314650",
+      "label": "Viktor Bout",
+      "description": "trafiquant d'armes russe",
+      "description_en": "Russian convicted illegal arms dealer",
+      "birth": "1967-01-13",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Viktor_Bout",
+      "wiki_en": "https://en.wikipedia.org/wiki/Viktor_Bout",
+      "url": "https://www.wikidata.org/wiki/Q314650",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "pavel korolev": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q12549877",
+      "label": "Pavel Korolyov",
+      "description": "skieur kazakh",
+      "description_en": "Kazakhstani cross-country skier",
+      "birth": "1968-03-21",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Pavel_Korolyov",
+      "url": "https://www.wikidata.org/wiki/Q12549877",
+      "score": 100.0
+     },
+     {
+      "id": "Q12269937",
+      "label": "Pavel Korolyov",
+      "description": "",
+      "description_en": "",
+      "birth": "1915-07-29",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q12269937",
+      "score": 100.0
+     },
+     {
+      "id": "Q133301680",
+      "label": "Королев, Павел Владимирович",
+      "description": "",
+      "description_en": "",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q133301680",
+      "score": 100.0
+     },
+     {
+      "id": "Q131408615",
+      "label": "Pavel Korolev",
+      "description": "",
+      "description_en": "",
+      "birth": "1877",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q131408615",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "hamas": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q38799",
+      "label": "Hamas",
+      "description": "organisation armée islamiste palestinienne",
+      "description_en": "Palestinian Islamist political and military organization",
+      "birth": "",
+      "inception": "1987-12-10",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Hamas",
+      "wiki_en": "https://en.wikipedia.org/wiki/Hamas",
+      "url": "https://www.wikidata.org/wiki/Q38799",
+      "score": 100.0
+     },
+     {
+      "id": "Q22006558",
+      "label": "Hamas",
+      "description": "race horse",
+      "description_en": "race horse",
+      "birth": "1989-04-28",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Hamas_(horse)",
+      "url": "https://www.wikidata.org/wiki/Q22006558",
       "score": 100.0
      }
     ]
@@ -5394,6 +6922,38 @@
     ]
    }
   },
+  "dmitri efimov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q4177379",
+      "label": "Dmitry Yefimov",
+      "description": "Russian architect (1811-1864)",
+      "description_en": "Russian architect (1811-1864)",
+      "birth": "1811",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4177379",
+      "score": 100.0
+     },
+     {
+      "id": "Q19908916",
+      "label": "Dmitry Yefimov",
+      "description": "",
+      "description_en": "",
+      "birth": "1904",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q19908916",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "ritm llc": {
    "war": {
     "status": "candidate",
@@ -5415,7 +6975,69 @@
     ]
    }
   },
+  "albert avdolyan": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q4055562",
+      "label": "Albert Avdolyan",
+      "description": "Russian businessman",
+      "description_en": "Russian businessman",
+      "birth": "1970-11-08",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Albert_Avdolyan",
+      "url": "https://www.wikidata.org/wiki/Q4055562",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
   "anna sergeyeva": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q47471227",
+      "label": "Anna Sergeeva",
+      "description": "rameuse russe",
+      "description_en": "Russian rower",
+      "birth": "1975-05-07",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Anna_Sergeyeva",
+      "url": "https://www.wikidata.org/wiki/Q47471227",
+      "score": 100.0
+     },
+     {
+      "id": "Q4416861",
+      "label": "Anna Sergeyeva-Klyatis",
+      "description": "Russian scientist",
+      "description_en": "Russian scientist",
+      "birth": "1970-07-03",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4416861",
+      "score": 100.0
+     },
+     {
+      "id": "Q139470992",
+      "label": "Anna Sergeyeva",
+      "description": "actor",
+      "description_en": "actor",
+      "birth": "1909-12-09",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q139470992",
+      "score": 100.0
+     }
+    ]
+   },
    "offshore": {
     "status": "candidate",
     "matches": [],
@@ -5453,6 +7075,219 @@
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/240054428",
       "score": 96.2
+     }
+    ]
+   }
+  },
+  "denis anatolevich dmitrov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q120854945",
+      "label": "Denis Anatolevich Dmitrov",
+      "description": "member of the Wagner PMC 1990-07-25",
+      "description_en": "member of the Wagner PMC 1990-07-25",
+      "birth": "1990-07-25",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q120854945",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "valerian shuvaev": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q4527247",
+      "label": "Valériane Chouvaïev",
+      "description": "diplomate russe",
+      "description_en": "Russian diplomat (1955-2024)",
+      "birth": "1955-03-16",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Valerian_Shuvaev",
+      "url": "https://www.wikidata.org/wiki/Q4527247",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "vladimir baibakov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q124314082",
+      "label": "Vladimir Baibakov",
+      "description": "Estonian boxer (1946-2007)",
+      "description_en": "Estonian boxer (1946-2007)",
+      "birth": "1946-10-24",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q124314082",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "alexandre zolotov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q15067127",
+      "label": "Alexander Zolotov",
+      "description": "",
+      "description_en": "",
+      "birth": "1959-09-17",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q15067127",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "timur ivanov": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q4196341",
+      "label": "Timour Ivanov",
+      "description": "vice-ministre russe de la Défense (2016-)",
+      "description_en": "Russian military officer",
+      "birth": "1975-08-15",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Timour_Ivanov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Timur_Ivanov",
+      "url": "https://www.wikidata.org/wiki/Q4196341",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "Q27526020",
+      "label": "Timur Ivanov",
+      "description": "joueur d'échecs",
+      "description_en": "chess player",
+      "birth": "1969-03-18",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q27526020",
+      "score": 100.0
+     },
+     {
+      "id": "Q140368474",
+      "label": "Timur Ivanov",
+      "description": "Russian footballer",
+      "description_en": "Russian footballer",
+      "birth": "2005-02-21",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Timur_Ivanov_(footballer)",
+      "url": "https://www.wikidata.org/wiki/Q140368474",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "vladimir alekseev": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q4061637",
+      "label": "Vladimir Mikhaïlovitch Alekseïev",
+      "description": "mathématicien russe",
+      "description_en": "Russian mathematician (1932–1980)",
+      "birth": "1932-06-17",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Vladimir_Alekseev_(mathematician)",
+      "url": "https://www.wikidata.org/wiki/Q4061637",
+      "score": 100.0
+     },
+     {
+      "id": "Q102379705",
+      "label": "Vladimir E. Alekseev",
+      "description": "",
+      "description_en": "",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q102379705",
+      "score": 100.0
+     },
+     {
+      "id": "Q126726918",
+      "label": "Vladimir Alekseev",
+      "description": "merchant",
+      "description_en": "merchant",
+      "birth": "1795-07-04",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q126726918",
+      "score": 100.0
+     },
+     {
+      "id": "Q126620734",
+      "label": "Vladimir Alekseev",
+      "description": "",
+      "description_en": "",
+      "birth": "1954-03-01",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q126620734",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "bienvenu zokoué": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q139915818",
+      "label": "Bienvenu Zokoué",
+      "description": "policier et homme politique centrafricain",
+      "description_en": "Centrafrican policeman and politician",
+      "birth": "1979",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q139915818",
+      "score": 100.0
+     },
+     {
+      "id": "Q141276721",
+      "label": "Bienvenu Zokoué",
+      "description": "homme politique centrafricain, ministre de l'Intérieur et de la Sécurité publique",
+      "description_en": "",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q141276721",
+      "score": 100.0
      }
     ]
    }

@@ -1,0 +1,461 @@
+{
+ "book": {
+  "id": "onu-s-2023-578",
+  "type": "onu",
+  "symbol": "S/2023/578",
+  "title": "Rapport final du Groupe d'experts sur le Mali (S/2023/578)",
+  "title_en": "Final report of the Panel of Experts on Mali (S/2023/578)",
+  "authors": [
+   "Groupe d'experts sur le Mali, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2023-08-03",
+  "url": "https://docs.un.org/fr/S/2023/578",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2023/578&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Mali"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2023-578",
+   "part": "Mali",
+   "title": "Rapport final 2023 (S/2023/578)",
+   "summary": "Rapport final du Groupe d'experts sur le Mali, publié par le Conseil de sécurité (2023).",
+   "pages": [
+    1,
+    109
+   ],
+   "places": [
+    "Abidjan",
+    "Agadez",
+    "Alger",
+    "Algérie",
+    "Allemagne",
+    "Angola",
+    "Anéfis",
+    "Arlit",
+    "Bamako",
+    "Belgique",
+    "Bruxelles",
+    "Burkina Faso",
+    "Bénin",
+    "Conakry",
+    "Côte d'Ivoire",
+    "Dakar",
+    "Douentza",
+    "France",
+    "Gabon",
+    "Gao",
+    "Ghana",
+    "Guinée",
+    "Italie",
+    "Jordanie",
+    "Kidal",
+    "Koulikoro",
+    "Lagos",
+    "Libye",
+    "Lomé",
+    "Mali",
+    "Maroc",
+    "Mauritanie",
+    "Mopti",
+    "Moscou",
+    "Ménaka",
+    "Namibie",
+    "Nia-Ouro",
+    "Niamey",
+    "Niger",
+    "Nigeria",
+    "Niono",
+    "Ouagadougou",
+    "Rome",
+    "Royaume-Uni",
+    "Russie",
+    "République centrafricaine",
+    "Sierra Leone",
+    "Sikasso",
+    "Soudan",
+    "Suisse",
+    "Ségou",
+    "Sénégal",
+    "Sévaré",
+    "Tchad",
+    "Tessalit",
+    "Togo",
+    "Tombouctou",
+    "Vienne",
+    "Émirats arabes unis",
+    "États-Unis"
+   ],
+   "core_places": [],
+   "entities": [
+    "assimi goita",
+    "cedeao",
+    "cma",
+    "eigs",
+    "fama",
+    "gatia",
+    "iyad ag ghali",
+    "minusma",
+    "mouvement pour le salut de lazawad",
+    "wagner group"
+   ],
+   "place_pages": {
+    "Abidjan": [
+     24
+    ],
+    "Agadez": [
+     23,
+     25
+    ],
+    "Alger": [
+     7,
+     8,
+     81
+    ],
+    "Algérie": [
+     8,
+     23,
+     28,
+     51
+    ],
+    "Allemagne": [
+     5
+    ],
+    "Angola": [
+     16
+    ],
+    "Anéfis": [
+     12,
+     21
+    ],
+    "Arlit": [
+     23
+    ],
+    "Bamako": [
+     14,
+     20,
+     23,
+     24,
+     25,
+     36,
+     37,
+     38
+    ],
+    "Belgique": [
+     5
+    ],
+    "Bruxelles": [
+     5
+    ],
+    "Burkina Faso": [
+     3,
+     5,
+     13,
+     14,
+     16,
+     17,
+     24,
+     30
+    ],
+    "Bénin": [
+     14,
+     23,
+     38
+    ],
+    "Conakry": [
+     23
+    ],
+    "Côte d'Ivoire": [
+     5,
+     14,
+     24,
+     38
+    ],
+    "Dakar": [
+     23
+    ],
+    "Douentza": [
+     30
+    ],
+    "France": [
+     5,
+     24
+    ],
+    "Gabon": [
+     16
+    ],
+    "Gao": [
+     2,
+     8,
+     11,
+     12,
+     18,
+     21,
+     23,
+     24
+    ],
+    "Ghana": [
+     14,
+     23,
+     38
+    ],
+    "Guinée": [
+     16,
+     23,
+     24
+    ],
+    "Italie": [
+     5
+    ],
+    "Jordanie": [
+     5
+    ],
+    "Kidal": [
+     2,
+     3,
+     11,
+     12,
+     13,
+     20,
+     21,
+     22
+    ],
+    "Koulikoro": [
+     26,
+     27
+    ],
+    "Lagos": [
+     23
+    ],
+    "Libye": [
+     16,
+     18,
+     23,
+     25,
+     26,
+     28
+    ],
+    "Lomé": [
+     16,
+     23,
+     36
+    ],
+    "Mali": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11
+    ],
+    "Maroc": [
+     5
+    ],
+    "Mauritanie": [
+     5,
+     13,
+     15,
+     24,
+     38
+    ],
+    "Mopti": [
+     2,
+     24,
+     29,
+     30,
+     31,
+     32,
+     34,
+     35
+    ],
+    "Moscou": [
+     20
+    ],
+    "Ménaka": [
+     2,
+     3,
+     8,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "Namibie": [
+     16
+    ],
+    "Nia-Ouro": [
+     32
+    ],
+    "Niamey": [
+     23,
+     25,
+     36
+    ],
+    "Niger": [
+     3,
+     5,
+     13,
+     16,
+     18,
+     23,
+     24,
+     25
+    ],
+    "Nigeria": [
+     23,
+     24,
+     28,
+     51
+    ],
+    "Niono": [
+     31
+    ],
+    "Ouagadougou": [
+     17
+    ],
+    "Rome": [
+     81
+    ],
+    "Royaume-Uni": [
+     5
+    ],
+    "Russie": [
+     5
+    ],
+    "République centrafricaine": [
+     16
+    ],
+    "Sierra Leone": [
+     23
+    ],
+    "Sikasso": [
+     26,
+     27
+    ],
+    "Soudan": [
+     26
+    ],
+    "Suisse": [
+     5,
+     49,
+     51
+    ],
+    "Ségou": [
+     29
+    ],
+    "Sénégal": [
+     5,
+     14,
+     15,
+     23,
+     25,
+     38
+    ],
+    "Sévaré": [
+     29
+    ],
+    "Tchad": [
+     26
+    ],
+    "Tessalit": [
+     23,
+     26
+    ],
+    "Togo": [
+     14,
+     16,
+     23,
+     38,
+     51
+    ],
+    "Tombouctou": [
+     19,
+     23,
+     29,
+     30,
+     31,
+     35
+    ],
+    "Vienne": [
+     28
+    ],
+    "Émirats arabes unis": [
+     5
+    ],
+    "États-Unis": [
+     25,
+     37
+    ]
+   },
+   "entity_pages": {
+    "assimi goita": [
+     11
+    ],
+    "cedeao": [
+     3,
+     5,
+     13,
+     14,
+     15,
+     16,
+     39
+    ],
+    "cma": [
+     6,
+     7,
+     76,
+     83
+    ],
+    "eigs": [
+     2
+    ],
+    "fama": [
+     2,
+     13,
+     20,
+     22,
+     29,
+     31,
+     32,
+     33
+    ],
+    "gatia": [
+     21,
+     53
+    ],
+    "iyad ag ghali": [
+     18,
+     19,
+     23
+    ],
+    "minusma": [
+     6,
+     7,
+     20,
+     21,
+     29,
+     30,
+     33,
+     34
+    ],
+    "mouvement pour le salut de lazawad": [
+     18,
+     19,
+     21,
+     26,
+     33
+    ],
+    "wagner group": [
+     20,
+     83
+    ]
+   }
+  }
+ ]
+}

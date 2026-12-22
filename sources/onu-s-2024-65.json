@@ -1,0 +1,208 @@
+{
+ "book": {
+  "id": "onu-s-2024-65",
+  "type": "onu",
+  "symbol": "S/2024/65",
+  "title": "Rapport final du Groupe d'experts sur le Soudan (S/2024/65)",
+  "title_en": "Final report of the Panel of Experts on the Sudan (S/2024/65)",
+  "authors": [
+   "Groupe d'experts sur le Soudan, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2024-01-15",
+  "url": "https://docs.un.org/fr/S/2024/65",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2024/65&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Soudan"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2024-65",
+   "part": "Soudan",
+   "title": "Rapport final 2024 (S/2024/65)",
+   "summary": "Rapport final du Groupe d'experts sur le Soudan, publié par le Conseil de sécurité (2024).",
+   "pages": [
+    1,
+    59
+   ],
+   "places": [
+    "Addis-Abeba",
+    "Arabie saoudite",
+    "Bangui",
+    "France",
+    "Genève",
+    "Khartoum",
+    "Le Caire",
+    "Libye",
+    "Ndélé",
+    "Omdurman",
+    "Ouganda",
+    "Port-Soudan",
+    "Qatar",
+    "Royaume-Uni",
+    "République centrafricaine",
+    "Soudan",
+    "Soudan du Sud",
+    "Tchad",
+    "Égypte",
+    "Émirats arabes unis",
+    "États-Unis",
+    "Éthiopie"
+   ],
+   "core_places": [],
+   "entities": [
+    "cour pénale internationale",
+    "haftar",
+    "lna",
+    "omar bashir"
+   ],
+   "place_pages": {
+    "Addis-Abeba": [
+     6,
+     41,
+     42
+    ],
+    "Arabie saoudite": [
+     41
+    ],
+    "Bangui": [
+     19
+    ],
+    "France": [
+     5
+    ],
+    "Genève": [
+     12
+    ],
+    "Khartoum": [
+     3,
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "Le Caire": [
+     38,
+     42,
+     43,
+     45
+    ],
+    "Libye": [
+     2,
+     3,
+     9,
+     13,
+     17,
+     18,
+     39,
+     43
+    ],
+    "Ndélé": [
+     45
+    ],
+    "Omdurman": [
+     34
+    ],
+    "Ouganda": [
+     5,
+     16,
+     45
+    ],
+    "Port-Soudan": [
+     3,
+     7,
+     8,
+     10,
+     12,
+     13,
+     16
+    ],
+    "Qatar": [
+     5
+    ],
+    "Royaume-Uni": [
+     5
+    ],
+    "République centrafricaine": [
+     18,
+     19,
+     34,
+     43,
+     45
+    ],
+    "Soudan": [
+     1,
+     3,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11
+    ],
+    "Soudan du Sud": [
+     2,
+     3,
+     5,
+     18,
+     20,
+     34,
+     42,
+     43
+    ],
+    "Tchad": [
+     2,
+     3,
+     5,
+     13,
+     16,
+     17,
+     20,
+     24
+    ],
+    "Égypte": [
+     5,
+     43
+    ],
+    "Émirats arabes unis": [
+     5,
+     16,
+     17,
+     38,
+     40,
+     41
+    ],
+    "États-Unis": [
+     42
+    ],
+    "Éthiopie": [
+     5,
+     42,
+     43
+    ]
+   },
+   "entity_pages": {
+    "cour pénale internationale": [
+     9
+    ],
+    "haftar": [
+     45
+    ],
+    "lna": [
+     17,
+     18,
+     45,
+     46
+    ],
+    "omar bashir": [
+     12
+    ]
+   }
+  }
+ ]
+}

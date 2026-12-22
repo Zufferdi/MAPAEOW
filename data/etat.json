@@ -32,7 +32,7 @@
   "published": 369
  },
  "sanctions": {
-  "confirmed": 127,
+  "confirmed": 128,
   "to_verify": 6,
   "delisted": 0,
   "checked": "2026-12-22"
@@ -43,13 +43,13 @@
   "skipped": 5
  },
  "archives": {
-  "archived": 175,
-  "known": 175
+  "archived": 179,
+  "known": 179
  },
  "external": {
   "wikidata": {
-   "confirmed": 21,
-   "candidate": 75
+   "confirmed": 32,
+   "candidate": 128
   },
   "war": {
    "confirmed": 13,
@@ -62,7 +62,7 @@
  },
  "un_reports": {
   "listed": 20,
-  "read": 16
+  "read": 20
  },
  "gold": {
   "flows": 205,

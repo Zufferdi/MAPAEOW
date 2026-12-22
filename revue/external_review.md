@@ -77,6 +77,9 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `240131277` · ALEKSANDR IVANOV · score 100.0 · Pandora Papers - Alpha Consulting · officers · Russia — https://offshoreleaks.icij.org/nodes/240131277
 - `12146434` · IVANOV ALEXANDR SEGEEVICH · score 97.1 · Panama Papers · officers · Russia — https://offshoreleaks.icij.org/nodes/12146434
 
+### Omar el-Béchir (`omar bashir`, PERSON, 4 mentions)
+- `56047342` · OMAR BASHIR SHIBANI · score 100.0 · Paradise Papers - Malta corporate registry · officers · Libya — https://offshoreleaks.icij.org/nodes/56047342
+
 ### United World International (`united world international`, ORG, 3 mentions)
 - `149435` · UNITED WORLD INTERNATIONAL CORP. · score 91.2 · Offshore Leaks · British Virgin Islands · entities · British Virgin Islands — https://offshoreleaks.icij.org/nodes/149435
 - `10062447` · WORLD UNION INTERNATIONAL LIMITED · score 90.2 · Panama Papers · British Virgin Islands · entities · Hong Kong — https://offshoreleaks.icij.org/nodes/10062447
@@ -107,9 +110,6 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 
 ### Barrick Gold (`barrick gold`, ORG, 3 mentions)
 - `10003157` · GOLD BRICK COMPANY LIMITED · score 90.9 · Panama Papers · Samoa · entities · Panama — https://offshoreleaks.icij.org/nodes/10003157
-
-### Omar el-Béchir (`omar bashir`, PERSON, 3 mentions)
-- `56047342` · OMAR BASHIR SHIBANI · score 100.0 · Paradise Papers - Malta corporate registry · officers · Libya — https://offshoreleaks.icij.org/nodes/56047342
 
 ### Guennadi Timtchenko (`gennady timchenko`, PERSON, 3 mentions)
 - `12154018` · Guennadi TIMTCHENKO · score 100.0 · Panama Papers · officers · Switzerland — https://offshoreleaks.icij.org/nodes/12154018
@@ -278,7 +278,7 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 
 ## Wikidata
 
-### Groupe Wagner (`wagner group`, ORG, 126 mentions)
+### Groupe Wagner (`wagner group`, ORG, 127 mentions)
 - `Q105582728` · Wagner Group GmbH · score 100.0 · company based in Langenhagen, Germany — https://www.wikidata.org/wiki/Q105582728
 
 ### Vladimir Poutine (`vladimir putin`, PERSON, 58 mentions)
@@ -295,7 +295,7 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q1739284` · Kremlin · score 100.0 · jeu de société — https://www.wikidata.org/wiki/Q1739284
 - `Q135104` · Le Kremlin-Bicêtre · score 100.0 · commune française du département du Val-de-Marne — https://www.wikidata.org/wiki/Q135104
 
-### Khalifa Haftar (`haftar`, PERSON, 20 mentions)
+### Khalifa Haftar (`haftar`, PERSON, 23 mentions)
 - `Q2298768` · Khalifa Belqasim Haftar · score 100.0 · militaire libyen · 1943-11-07 — https://www.wikidata.org/wiki/Q2298768
 
 ### Faustin-Archange Touadéra (`touadera`, PERSON, 19 mentions)
@@ -306,7 +306,7 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q17927056` · FANCA · score 100.0 · gène de l'espèce Homo sapiens — https://www.wikidata.org/wiki/Q17927056
 - `Q5448115` · Fiji Cycling Association · score 100.0 · national governing body of cycle racing in Fiji — https://www.wikidata.org/wiki/Q5448115
 
-### MINUSMA (`minusma`, ORG, 15 mentions)
+### MINUSMA (`minusma`, ORG, 16 mentions)
 - `Q12525579` · mission multidimensionnelle intégrée des Nations unies pour la stabilisation au Mali · score 100.0 · opération de maintien de la paix — https://www.wikidata.org/wiki/Q12525579
 
 ### Sergueï Lavrov (`sergey lavrov`, PERSON, 14 mentions)
@@ -322,6 +322,9 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 ### Kemi Seba (`kemi seba`, PERSON, 13 mentions)
 - `Q3201104` · Kémi Séba · score 100.0 · activiste politique béninois, diplomate · 1981-12-09 — https://www.wikidata.org/wiki/Q3201104
 
+### Assimi Goïta (`assimi goita`, PERSON, 12 mentions)
+- `Q98497406` · Assimi Goïta · score 100.0 · militaire et homme d'État malien · 1983-11-09 — https://www.wikidata.org/wiki/Q98497406
+
 ### Dmitri Utkin (`dmitri utkin`, PERSON, 12 mentions)
 - `Q5285624` · Dmitri Utkin · score 100.0 · joueur de hockey sur glace russe · 1984-07-10 — https://www.wikidata.org/wiki/Q5285624
 - `Q91988710` · Dmitry Utkin · score 100.0 · researcher (ORCID 0000-0002-6620-2073) — https://www.wikidata.org/wiki/Q91988710
@@ -333,9 +336,6 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q2177146` · Maison russe · score 100.0 · bâtiment de l'arrondissement de Mitte, Berlin, Allemagne — https://www.wikidata.org/wiki/Q2177146
 - `Q133756385` · Russian House · score 100.0 · Russian cultural centre in Fitzroy, Victoria, Australia — https://www.wikidata.org/wiki/Q133756385
 - `Q29890450` · Russian House · score 100.0 · residential building in Wassen in the canton of Uri, Switzerland — https://www.wikidata.org/wiki/Q29890450
-
-### Assimi Goïta (`assimi goita`, PERSON, 11 mentions)
-- `Q98497406` · Assimi Goïta · score 100.0 · militaire et homme d'État malien · 1983-11-09 — https://www.wikidata.org/wiki/Q98497406
 
 ### JNIM (`jnim`, ORG, 10 mentions)
 - `Q28877411` · Groupe de soutien à l'islam et aux musulmans · score 100.0 · organisation militaire et terroriste africaine, d'idéologie salafiste djihadiste — https://www.wikidata.org/wiki/Q28877411
@@ -380,6 +380,11 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q3713655` · Donald Trump, Jr. · score 100.0 · fils de Donald Trump · 1977-12-31 — https://www.wikidata.org/wiki/Q3713655
 - `Q23000825` · Donald Trump III · score 100.0 · fils de Donald Trump Jr. · 2009-02-18 — https://www.wikidata.org/wiki/Q23000825
 
+### GATIA (`gatia`, ORG, 7 mentions)
+- `Q17629446` · Groupe autodéfense touareg Imghad et alliés · score 100.0 · groupe armé au Mali — https://www.wikidata.org/wiki/Q17629446
+- `Q60437475` · Gatia · score 100.0 · établissement humain en Inde — https://www.wikidata.org/wiki/Q60437475
+- `Q22631060` · Gatia · score 100.0 · river in the Central African Republic — https://www.wikidata.org/wiki/Q22631060
+
 ### Hassan Bouba (`hassan bouba`, PERSON, 7 mentions)
 - `Q112083123` · Hassan Bouba · score 100.0 · homme politique centrafricain — https://www.wikidata.org/wiki/Q112083123
 
@@ -405,11 +410,6 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 ### Alabuga Start (`alabuga start`, ORG, 6 mentions)
 - `Q135413159` · Alabuga Start · score 100.0 — https://www.wikidata.org/wiki/Q135413159
 
-### GATIA (`gatia`, ORG, 6 mentions)
-- `Q17629446` · Groupe autodéfense touareg Imghad et alliés · score 100.0 · groupe armé au Mali — https://www.wikidata.org/wiki/Q17629446
-- `Q60437475` · Gatia · score 100.0 · établissement humain en Inde — https://www.wikidata.org/wiki/Q60437475
-- `Q22631060` · Gatia · score 100.0 · river in the Central African Republic — https://www.wikidata.org/wiki/Q22631060
-
 ### Talibans (`taliban`, ORG, 6 mentions)
 - `Q42418` · taliban · score 100.0 · faction armée afghane fondamentaliste islamique majoritaire pashtoune — https://www.wikidata.org/wiki/Q42418
 - `Q123190696` · Talibans · score 100.0 · song by Byron Messia — https://www.wikidata.org/wiki/Q123190696
@@ -432,6 +432,9 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 
 ### Sadio Camara (`sadio camara`, PERSON, 5 mentions)
 - `Q100152366` · Садио Камара · score 100.0 · militaire et homme politique malien · 1979-03-22 — https://www.wikidata.org/wiki/Q100152366
+
+### CEDEAO (`cedeao`, ORG, 5 mentions)
+- `Q193272` · communauté économique des États de l'Afrique de l'Ouest · score 100.0 · organisation intergouvernementale ouest-africaine — https://www.wikidata.org/wiki/Q193272
 
 ### Mikhaïl Bogdanov (`mikhail bogdanov`, PERSON, 5 mentions)
 - `Q4089252` · Mikhaïl Bogdanov · score 100.0 · diplomate russe · 1952-03-02 — https://www.wikidata.org/wiki/Q4089252
@@ -478,15 +481,17 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 ### Hery Rajaonarimampianina (`rajaonarimampianina`, PERSON, 4 mentions)
 - `Q15382355` · Hery Rajaonarimampianina · score 100.0 · homme d'État malgache · 1958-11-06 — https://www.wikidata.org/wiki/Q15382355
 
-### CEDEAO (`cedeao`, ORG, 4 mentions)
-- `Q193272` · communauté économique des États de l'Afrique de l'Ouest · score 100.0 · organisation intergouvernementale ouest-africaine — https://www.wikidata.org/wiki/Q193272
-
 ### Bancroft (`bancroft`, ORG, 4 mentions)
 - `Q1850051` · Bancroft · score 100.0 · localité canadienne — https://www.wikidata.org/wiki/Q1850051
 - `Q2460565` · Bancroft · score 100.0 · village du Nebraska — https://www.wikidata.org/wiki/Q2460565
 - `Q1833104` · Bancroft · score 100.0 · ville américaine de l'État de l'Iowa — https://www.wikidata.org/wiki/Q1833104
 - `Q1516899` · Bancroft · score 100.0 · ville américaine de l'État de l'Idaho — https://www.wikidata.org/wiki/Q1516899
 - `Q623473` · Bancroft · score 100.0 · cratère lunaire — https://www.wikidata.org/wiki/Q623473
+
+### Abdoulaye Maïga (`abdoulaye maiga`, PERSON, 4 mentions)
+- `Q113577661` · Abdoulaye Maïga · score 100.0 · militaire et homme d'État malien · 1981-05-12 — https://www.wikidata.org/wiki/Q113577661
+- `Q56567157` · Abdoulaye Maïga · score 100.0 · researcher — https://www.wikidata.org/wiki/Q56567157
+- `Q1141137` · Abdoulaye Maïga · score 100.0 · joueur de football malien · 1987-08-01 — https://www.wikidata.org/wiki/Q1141137
 
 ### Abdourahamane Tchiani (`abdourahamane tchiani`, PERSON, 4 mentions)
 - `Q120965176` · Abdourahamane Tchiani · score 100.0 · militaire et homme d'État nigérien · 1961 — https://www.wikidata.org/wiki/Q120965176
@@ -510,6 +515,9 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q1575927` · Globus · score 100.0 · groupe de rock symphonique américain, inspiré par la musique de bandes-annonces du studio Immediate Music qui a fondé Globus — https://www.wikidata.org/wiki/Q1575927
 - `Q683505` · Globus · score 100.0 · chaîne de magasins suisse fondée en 1907 à Zurich — https://www.wikidata.org/wiki/Q683505
 - `Q3641768` · globus hystericus · score 100.0 · impression de boule dans la gorge — https://www.wikidata.org/wiki/Q3641768
+
+### Omar el-Béchir (`omar bashir`, PERSON, 4 mentions)
+- `Q57265` · Omar el-Béchir · score 100.0 · militaire et homme d'État soudanais · 1944-01-01 — https://www.wikidata.org/wiki/Q57265
 
 ### Mikhaïl Khodorkovski (`mikhail khodorkovsky`, PERSON, 4 mentions)
 - `Q152503` · Mikhaïl Khodorkovski · score 100.0 · oligarque russe · 1963-06-26 — https://www.wikidata.org/wiki/Q152503
@@ -559,6 +567,10 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q109743517` · Sergueï Kirillovitch Narychkine · score 100.0 · 1819-04-07 — https://www.wikidata.org/wiki/Q109743517
 - `Q103518923` · Sergey Mikhaylovich Naryshkin · score 100.0 · 1706 — https://www.wikidata.org/wiki/Q103518923
 
+### Armée populaire de libération (`armée populaire de libération`, ORG, 3 mentions)
+- `Q200106` · Armée populaire de libération · score 100.0 · ensemble des forces armées de la république populaire de Chine — https://www.wikidata.org/wiki/Q200106
+- `Q2732263` · Armée populaire de libération · score 100.0 · guerrilla movement and organization of Colombia — https://www.wikidata.org/wiki/Q2732263
+
 ### Barrick Gold (`barrick gold`, ORG, 3 mentions)
 - `Q808908` · Société minière Barrick · score 100.0 · entreprise d'exploitation minière canadienne — https://www.wikidata.org/wiki/Q808908
 
@@ -567,14 +579,17 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q97659094` · Aeroflot · score 100.0 · compagnie aérienne nationale de l'URSS — https://www.wikidata.org/wiki/Q97659094
 - `Q112632149` · Aeroflot · score 100.0 · gare ferroviaire russe — https://www.wikidata.org/wiki/Q112632149
 
+### Henri Wanzet-Linguissara (`henri wanzet-linguissara`, PERSON, 3 mentions)
+- `Q112080021` · Henri Wanzet Linguissara · score 100.0 · homme politique centrafricain — https://www.wikidata.org/wiki/Q112080021
+
 ### Yana Nikitina (`yana nikitina`, PERSON, 3 mentions)
 - `Q18405867` · Yana Vitalyevna Nikitina · score 100.0 · actrice azérie · 1975-08-15 — https://www.wikidata.org/wiki/Q18405867
 
-### Omar el-Béchir (`omar bashir`, PERSON, 3 mentions)
-- `Q57265` · Omar el-Béchir · score 100.0 · militaire et homme d'État soudanais · 1944-01-01 — https://www.wikidata.org/wiki/Q57265
-
 ### Lev Dengov (`lev dengov`, PERSON, 3 mentions)
 - `Q96357556` · Lev Dengov · score 100.0 · Russian politician and businessman · 1984-06-06 — https://www.wikidata.org/wiki/Q96357556
+
+### Ibrahim Boubacar Keïta (`ibrahim boubacar keïta`, PERSON, 3 mentions)
+- `Q324108` · Ibrahim Boubacar Keïta · score 100.0 · homme d'État malien · 1945-01-29 — https://www.wikidata.org/wiki/Q324108
 
 ### Slavonic Corps (`slavonic corps`, ORG, 3 mentions)
 - `Q18168371` · Corps slave · score 100.0 · Hong Kong military contractor — https://www.wikidata.org/wiki/Q18168371
@@ -608,4 +623,202 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 
 ### Alice N'Diaye (`alice ndiaye`, PERSON, 2 mentions)
 - `Q138792966` · Alice N'Diaye · score 100.0 · femme politique malgache — https://www.wikidata.org/wiki/Q138792966
+
+### Arus (`arus`, ORG, 2 mentions)
+- `Q12472564` · Arus · score 100.0 · village indonésien — https://www.wikidata.org/wiki/Q12472564
+- `Q25637877` · Arus · score 100.0 · établissement humain en Papouasie occidentale, Indonésie — https://www.wikidata.org/wiki/Q25637877
+
+### Richard Rakotonirina (`richard rakotonirina`, PERSON, 2 mentions)
+- `Q89408569` · Richard Rakotonirina · score 100.0 · général et homme politique malgache · 1963-04-09 — https://www.wikidata.org/wiki/Q89408569
+
+### Mamitiana Rajaonarison (`mamitiana rajaonarison`, PERSON, 2 mentions)
+- `Q138678989` · Mamitiana Rajaonarison · score 100.0 · Premier ministre malgache · 1973 — https://www.wikidata.org/wiki/Q138678989
+
+### Marius Vizer (`marius vizer`, PERSON, 2 mentions)
+- `Q11341013` · Marius Vizer · score 100.0 · judoka roumain · 1958-11-07 — https://www.wikidata.org/wiki/Q11341013
+- `Q105763561` · Marius Vizer Jr · score 100.0 · 1984 — https://www.wikidata.org/wiki/Q105763561
+
+### SAMIFIN (`samifin`, ORG, 2 mentions)
+- `Q7409430` · Samifin · score 100.0 — https://www.wikidata.org/wiki/Q7409430
+
+### Ny Hasina Andriamanjato (`hasina andriamanjato`, PERSON, 2 mentions)
+- `Q7070753` · Ny Hasina Andriamanjato · score 100.0 · homme politique malgache — https://www.wikidata.org/wiki/Q7070753
+
+### Roman Medvedev (`roman medvedev`, PERSON, 2 mentions)
+- `Q4287316` · Roman Medvedev · score 100.0 · joueur de hockey sur glace kazakh · 1981-08-31 — https://www.wikidata.org/wiki/Q4287316
+- `Q3940517` · Roman Medvedjev · score 97.1 · joueur de football ukrainien · 1990-11-06 — https://www.wikidata.org/wiki/Q3940517
+
+### Faure Gnassingbé (`faure gnassingbé`, PERSON, 2 mentions)
+- `Q4414` · Faure Essozimna Gnassingbé · score 100.0 · homme d'État togolais · 1966-06-06 — https://www.wikidata.org/wiki/Q4414
+
+### Robert Dussey (`robert dussey`, PERSON, 2 mentions)
+- `Q27756289` · Robert Dussey · score 100.0 · homme politique et ministre togolais · 1972-01-04 — https://www.wikidata.org/wiki/Q27756289
+
+### Melanie Zimmerman (`melanie zimmerman`, PERSON, 2 mentions)
+- `Q1919020` · Melanie Webelhorst-Zimmermann · score 97.4 · Swiss actor and voice actor (1895–1959) · 1895-09-15 — https://www.wikidata.org/wiki/Q1919020
+
+### VTB (`vtb`, ORG, 2 mentions)
+- `Q1549389` · VTB · score 100.0 · banque russe — https://www.wikidata.org/wiki/Q1549389
+- `Q1373250` · Vitebsk Vostochny Airport · score 100.0 · aéroport en Biélorussie — https://www.wikidata.org/wiki/Q1373250
+
+### Oje Parvaz Mado Nafar Company (`oje parvaz mado nafar company`, ORG, 2 mentions)
+- `Q115804131` · Oje Parvaz Mado Nafar Company · score 100.0 · Iranian company — https://www.wikidata.org/wiki/Q115804131
+
+### Alabuga Polytech (`alabuga polytech`, ORG, 2 mentions)
+- `Q139736287` · Alabuga Polytech · score 100.0 — https://www.wikidata.org/wiki/Q139736287
+
+### Dmitry Faddeev (`dmitry faddeev`, PERSON, 2 mentions)
+- `Q1232555` · Dmitri Faddeev · score 100.0 · mathématicien soviétique · 1907-06-17 — https://www.wikidata.org/wiki/Q1232555
+
+### Ilya Savelyev (`ilya savelyev`, PERSON, 2 mentions)
+- `Q6001505` · Ilia Saveliev · score 100.0 · joueur russe de volley-ball · 1971-06-10 — https://www.wikidata.org/wiki/Q6001505
+
+### Svetlana Petrova (`svetlana petrova`, PERSON, 2 mentions)
+- `Q27914357` · Svetlana Petrova · score 100.0 · joueuse de badminton biélorusse · 1987 — https://www.wikidata.org/wiki/Q27914357
+- `Q61157737` · Svetlana Petrova · score 100.0 · chercheuse — https://www.wikidata.org/wiki/Q61157737
+- `Q98035706` · Svetlana Petrova · score 100.0 · Russian radio journalist · 1955-12-07 — https://www.wikidata.org/wiki/Q98035706
+- `Q134382018` · Svetlana Petrova · score 100.0 · Soviet economic personnel and statesman resided in Estonia (1940-2021) · 1940-12-26 — https://www.wikidata.org/wiki/Q134382018
+- `Q126624829` · Svetlana Petrova · score 100.0 · 1952-07-30 — https://www.wikidata.org/wiki/Q126624829
+
+### Alexander Prokhorov (`alexander prokhorov`, PERSON, 2 mentions)
+- `Q83552` · Alexandre Mikhaïlovitch Prokhorov · score 100.0 · physicien soviétique (1916—2002) · 1916-07-11 — https://www.wikidata.org/wiki/Q83552
+- `Q88019471` · Alexander V Prokhorov · score 100.0 · researcher — https://www.wikidata.org/wiki/Q88019471
+- `Q4382122` · Alexander Prokhorov · score 100.0 · 1953-04-22 — https://www.wikidata.org/wiki/Q4382122
+
+### Guy Marius Sagna (`guy marius sagna`, PERSON, 2 mentions)
+- `Q105883759` · Guy Marius Sagna · score 100.0 · homme politique sénégalais · 1975-01-15 — https://www.wikidata.org/wiki/Q105883759
+
+### Independent Patriots for Change (`independent patriots for change`, ORG, 2 mentions)
+- `Q98081326` · Patriotes indépendants pour le changement · score 100.0 · parti politique namibien — https://www.wikidata.org/wiki/Q98081326
+
+### Enangue Holding (`enangue holding`, ORG, 2 mentions)
+- `Q134645445` · Enangue Holding · score 100.0 — https://www.wikidata.org/wiki/Q134645445
+
+### Emile Parfait Simb (`emile parfait simb`, PERSON, 2 mentions)
+- `Q106463630` · Emile Parfait Simb · score 100.0 · informaticien, entrepreneur et crypto investisseur Camerounais · 1983-03-01 — https://www.wikidata.org/wiki/Q106463630
+
+### Duduzile Zuma-Sambudla (`duduzile zuma-sambudla`, PERSON, 2 mentions)
+- `Q118259067` · Duduzile Zuma-Sambudla · score 100.0 · femme politique sud-africaine · 1982-05-20 — https://www.wikidata.org/wiki/Q118259067
+
+### Agence Malagasy de Presse (`agence malagasy de presse`, ORG, 2 mentions)
+- `Q136562618` · Agence Malagasy de Presse · score 100.0 · digital news outlet in Madagascar — https://www.wikidata.org/wiki/Q136562618
+
+### Leonid Isaev (`leonid isaev`, PERSON, 2 mentions)
+- `Q12075017` · Leonid Isaiev · score 100.0 · politician · 1937-04-17 — https://www.wikidata.org/wiki/Q12075017
+- `Q4203554` · Leonid Issaïev · score 100.0 · 1899-11-03 — https://www.wikidata.org/wiki/Q4203554
+
+### Dmitry Savelyev (`dmitry savelyev`, PERSON, 2 mentions)
+- `Q19818061` · Dmitry Savelyev · score 100.0 · personnalité politique russe · 1968-08-03 — https://www.wikidata.org/wiki/Q19818061
+- `Q4403803` · Dmitry Savelyev · score 100.0 · Russian bandy player · 1979-02-22 — https://www.wikidata.org/wiki/Q4403803
+- `Q85631602` · Dmitry A Savelyev · score 100.0 · researcher — https://www.wikidata.org/wiki/Q85631602
+
+### Ahoua Don Mello (`ahoua don mello`, PERSON, 2 mentions)
+- `Q402598` · Ahoua Don Mello · score 100.0 · homme politique ivoirien · 1958-06-23 — https://www.wikidata.org/wiki/Q402598
+
+### Eric Danon (`danon eric`, PERSON, 2 mentions)
+- `Q3591062` · Éric Danon · score 100.0 · diplomate français · 1957-02-22 — https://www.wikidata.org/wiki/Q3591062
+
+### Tatiana Rakitina (`tatiana rakitina`, PERSON, 2 mentions)
+- `Q89744995` · Tatiana V Rakitina · score 100.0 · researcher — https://www.wikidata.org/wiki/Q89744995
+
+### Maria Tikhonova (`maria tikhonova`, PERSON, 2 mentions)
+- `Q95966250` · Maria Tikhonova · score 100.0 · chercheur — https://www.wikidata.org/wiki/Q95966250
+- `Q65203329` · Maria Tikhonova · score 100.0 · joueuse de football ukrainienne · 1992-07-22 — https://www.wikidata.org/wiki/Q65203329
+
+### Poly Technologies (`poly technologies inc`, ORG, 2 mentions)
+- `Q7226114` · Poly Technologies · score 100.0 · entreprise d’État chinoise de matériels et équipements civils et surtout militaires — https://www.wikidata.org/wiki/Q7226114
+- `Q134670629` · Poly Technologies · score 100.0 — https://www.wikidata.org/wiki/Q134670629
+
+### NORINCO (`norinco`, ORG, 2 mentions)
+- `Q1538336` · Norinco · score 100.0 · Chinese state-owned enterprise — https://www.wikidata.org/wiki/Q1538336
+
+### China Poly Group (`china poly group`, ORG, 2 mentions)
+- `Q5099859` · China Poly Group Corporation · score 100.0 · Chinese company — https://www.wikidata.org/wiki/Q5099859
+
+### Xu Peng (`xu peng xu peng`, PERSON, 2 mentions)
+- `Q27989794` · Xu Peng · score 100.0 · Chinese ice skater in short track and long track · 1991-07-18 — https://www.wikidata.org/wiki/Q27989794
+- `Q38800240` · Xu Peng · score 100.0 · researcher (ORCID 0000-0003-3926-7514) · 2000 — https://www.wikidata.org/wiki/Q38800240
+- `Q20063345` · Xu Peng · score 100.0 · politician · 1451 — https://www.wikidata.org/wiki/Q20063345
+- `Q89286910` · Xu Peng · score 100.0 · researcher (ORCID 0000-0001-9502-6382) — https://www.wikidata.org/wiki/Q89286910
+- `Q87784801` · Xu Peng · score 100.0 · 1926 — https://www.wikidata.org/wiki/Q87784801
+
+### Boris Titov (`boris titov`, PERSON, 2 mentions)
+- `Q76419674` · Boris Titov · score 100.0 · animator (fl. in the 1930s and 1940s) · 1915 — https://www.wikidata.org/wiki/Q76419674
+- `Q15071635` · Boris Titov · score 100.0 · 1903-12-20 — https://www.wikidata.org/wiki/Q15071635
+
+### SOMAIR (`somair`, ORG, 2 mentions)
+- `Q3488158` · Société des mines de l'Aïr · score 100.0 · compagnie minière nigérienne — https://www.wikidata.org/wiki/Q3488158
+
+### Dmitri Muraviev (`dimtri muraviev`, PERSON, 2 mentions)
+- `Q63895667` · Dmitri Muraviev · score 100.0 · researcher — https://www.wikidata.org/wiki/Q63895667
+
+### Alexandre Zaïtsev (`alexander zaytsev`, PERSON, 2 mentions)
+- `Q901593` · Alexandre Mikhaïlovitch Zaïtsev · score 100.0 · chimiste russe · 1841-06-20 — https://www.wikidata.org/wiki/Q901593
+
+### Oleg Petrov (`oleg petrov`, PERSON, 2 mentions)
+- `Q59702` · Oleg Petrov · score 100.0 · joueur de hockey sur glace russe · 1971-04-18 — https://www.wikidata.org/wiki/Q59702
+- `Q7086112` · Oleg Petrov · score 100.0 · joueur de football russe · 1968-05-29 — https://www.wikidata.org/wiki/Q7086112
+- `Q79256628` · Oleg V. Petrov · score 100.0 · researcher — https://www.wikidata.org/wiki/Q79256628
+
+### Oleg Barabanov (`oleg barabanov`, PERSON, 2 mentions)
+- `Q4077569` · Oleg Barabanov · score 100.0 · historien russe · 1971-03-18 — https://www.wikidata.org/wiki/Q4077569
+
+### Andrey Gromov (`andrey gromov`, PERSON, 2 mentions)
+- `Q2783327` · Andreï Gromov · score 100.0 · acteur et réalisateur russe (1883-1922) · 1887-01-03 — https://www.wikidata.org/wiki/Q2783327
+- `Q85350461` · Andrey Gromov · score 100.0 · researcher — https://www.wikidata.org/wiki/Q85350461
+- `Q4150189` · Andrey Gromov · score 100.0 · acteur russe · 1959-06-16 — https://www.wikidata.org/wiki/Q4150189
+- `Q102303119` · Andrey L. Gromov · score 100.0 · Ph.D. St. Petersburg State University 1992 — https://www.wikidata.org/wiki/Q102303119
+- `Q16528536` · Andrey Valerevich Gromov · score 100.0 · 1970-02-24 — https://www.wikidata.org/wiki/Q16528536
+
+### Hezbollah (`hezbollah`, ORG, 2 mentions)
+- `Q41053` · Hezbollah · score 100.0 · parti politique et organisation armée islamiste chiite soutenu par l'Iran au Liban — https://www.wikidata.org/wiki/Q41053
+- `Q97223481` · Ḥizb Allāh · score 100.0 · faction de croyants en Islam — https://www.wikidata.org/wiki/Q97223481
+- `Q16126787` · Hezbollah · score 100.0 · Yemeni political party — https://www.wikidata.org/wiki/Q16126787
+- `Q136217989` · Hezbollah · score 100.0 · monographie publiée par Pluto Press (2016) — https://www.wikidata.org/wiki/Q136217989
+- `Q136102639` · Hezbollah · score 100.0 · Arabic word meaning 'Party of God' — https://www.wikidata.org/wiki/Q136102639
+
+### Pavel Korolev (`pavel korolev`, PERSON, 2 mentions)
+- `Q12549877` · Pavel Korolyov · score 100.0 · skieur kazakh · 1968-03-21 — https://www.wikidata.org/wiki/Q12549877
+- `Q12269937` · Pavel Korolyov · score 100.0 · 1915-07-29 — https://www.wikidata.org/wiki/Q12269937
+- `Q133301680` · Королев, Павел Владимирович · score 100.0 — https://www.wikidata.org/wiki/Q133301680
+- `Q131408615` · Pavel Korolev · score 100.0 · 1877 — https://www.wikidata.org/wiki/Q131408615
+
+### Hamas (`hamas`, ORG, 2 mentions)
+- `Q38799` · Hamas · score 100.0 · organisation armée islamiste palestinienne — https://www.wikidata.org/wiki/Q38799
+- `Q22006558` · Hamas · score 100.0 · race horse · 1989-04-28 — https://www.wikidata.org/wiki/Q22006558
+
+### Dmitri Efimov (`dmitri efimov`, PERSON, 2 mentions)
+- `Q4177379` · Dmitry Yefimov · score 100.0 · Russian architect (1811-1864) · 1811 — https://www.wikidata.org/wiki/Q4177379
+- `Q19908916` · Dmitry Yefimov · score 100.0 · 1904 — https://www.wikidata.org/wiki/Q19908916
+
+### Anna Sergeyeva (`anna sergeyeva`, PERSON, 2 mentions)
+- `Q47471227` · Anna Sergeeva · score 100.0 · rameuse russe · 1975-05-07 — https://www.wikidata.org/wiki/Q47471227
+- `Q4416861` · Anna Sergeyeva-Klyatis · score 100.0 · Russian scientist · 1970-07-03 — https://www.wikidata.org/wiki/Q4416861
+- `Q139470992` · Anna Sergeyeva · score 100.0 · actor · 1909-12-09 — https://www.wikidata.org/wiki/Q139470992
+
+### Denis Anatolevich Dmitrov (`denis anatolevich dmitrov`, PERSON, 2 mentions)
+- `Q120854945` · Denis Anatolevich Dmitrov · score 100.0 · member of the Wagner PMC 1990-07-25 · 1990-07-25 — https://www.wikidata.org/wiki/Q120854945
+
+### Valerian Chouvaev (`valerian shuvaev`, PERSON, 2 mentions)
+- `Q4527247` · Valériane Chouvaïev · score 100.0 · diplomate russe · 1955-03-16 — https://www.wikidata.org/wiki/Q4527247
+
+### Vladimir Baïbakov (`vladimir baibakov`, PERSON, 2 mentions)
+- `Q124314082` · Vladimir Baibakov · score 100.0 · Estonian boxer (1946-2007) · 1946-10-24 — https://www.wikidata.org/wiki/Q124314082
+
+### Alexandre Zolotov (`alexandre zolotov`, PERSON, 2 mentions)
+- `Q15067127` · Alexander Zolotov · score 100.0 · 1959-09-17 — https://www.wikidata.org/wiki/Q15067127
+
+### Timour Ivanov (`timur ivanov`, PERSON, 2 mentions)
+- `Q27526020` · Timur Ivanov · score 100.0 · joueur d'échecs · 1969-03-18 — https://www.wikidata.org/wiki/Q27526020
+- `Q140368474` · Timur Ivanov · score 100.0 · Russian footballer · 2005-02-21 — https://www.wikidata.org/wiki/Q140368474
+
+### Vladimir Alekseev (`vladimir alekseev`, PERSON, 2 mentions)
+- `Q4061637` · Vladimir Mikhaïlovitch Alekseïev · score 100.0 · mathématicien russe · 1932-06-17 — https://www.wikidata.org/wiki/Q4061637
+- `Q102379705` · Vladimir E. Alekseev · score 100.0 — https://www.wikidata.org/wiki/Q102379705
+- `Q126726918` · Vladimir Alekseev · score 100.0 · merchant · 1795-07-04 — https://www.wikidata.org/wiki/Q126726918
+- `Q126620734` · Vladimir Alekseev · score 100.0 · 1954-03-01 — https://www.wikidata.org/wiki/Q126620734
+
+### Bienvenu Zokoué (`bienvenu zokoué`, PERSON, 2 mentions)
+- `Q139915818` · Bienvenu Zokoué · score 100.0 · policier et homme politique centrafricain · 1979 — https://www.wikidata.org/wiki/Q139915818
+- `Q141276721` · Bienvenu Zokoué · score 100.0 · homme politique centrafricain, ministre de l'Intérieur et de la Sécurité publique — https://www.wikidata.org/wiki/Q141276721
 

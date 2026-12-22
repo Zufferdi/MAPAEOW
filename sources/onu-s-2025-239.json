@@ -1,0 +1,182 @@
+{
+ "book": {
+  "id": "onu-s-2025-239",
+  "type": "onu",
+  "symbol": "S/2025/239",
+  "title": "Rapport final du Groupe d'experts sur le Soudan (S/2025/239)",
+  "title_en": "Final report of the Panel of Experts on the Sudan (S/2025/239)",
+  "authors": [
+   "Groupe d'experts sur le Soudan, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2025-04-17",
+  "url": "https://docs.un.org/fr/S/2025/239",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2025/239&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Soudan"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2025-239",
+   "part": "Soudan",
+   "title": "Rapport final 2025 (S/2025/239)",
+   "summary": "Rapport final du Groupe d'experts sur le Soudan, publié par le Conseil de sécurité (2025).",
+   "pages": [
+    1,
+    47
+   ],
+   "places": [
+    "Addis-Abeba",
+    "Arabie saoudite",
+    "Bangui",
+    "Khartoum",
+    "Le Caire",
+    "Libye",
+    "Omdurman",
+    "Ouganda",
+    "Port-Soudan",
+    "République centrafricaine",
+    "Soudan",
+    "Soudan du Sud",
+    "Suisse",
+    "Tchad",
+    "Vakaga",
+    "Égypte",
+    "Émirats arabes unis",
+    "États-Unis",
+    "Éthiopie"
+   ],
+   "core_places": [],
+   "entities": [
+    "armée populaire de libération",
+    "francois bozize",
+    "haftar",
+    "ministere de la defense russe"
+   ],
+   "place_pages": {
+    "Addis-Abeba": [
+     8,
+     24,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "Arabie saoudite": [
+     29
+    ],
+    "Bangui": [
+     25
+    ],
+    "Khartoum": [
+     33,
+     34,
+     36
+    ],
+    "Le Caire": [
+     23,
+     24,
+     27
+    ],
+    "Libye": [
+     2,
+     3,
+     9,
+     24,
+     25,
+     27,
+     31,
+     32
+    ],
+    "Omdurman": [
+     33
+    ],
+    "Ouganda": [
+     5
+    ],
+    "Port-Soudan": [
+     5,
+     8,
+     23,
+     24,
+     25,
+     26,
+     28,
+     29
+    ],
+    "République centrafricaine": [
+     25,
+     31,
+     32
+    ],
+    "Soudan": [
+     1,
+     2,
+     5,
+     7,
+     14,
+     22,
+     23,
+     24
+    ],
+    "Soudan du Sud": [
+     2,
+     3,
+     14,
+     22,
+     26,
+     27,
+     28,
+     31
+    ],
+    "Suisse": [
+     29
+    ],
+    "Tchad": [
+     2,
+     5,
+     7,
+     8,
+     9,
+     23,
+     24,
+     25
+    ],
+    "Vakaga": [
+     25
+    ],
+    "Égypte": [
+     29,
+     32
+    ],
+    "Émirats arabes unis": [
+     5,
+     29
+    ],
+    "États-Unis": [
+     29
+    ],
+    "Éthiopie": [
+     5
+    ]
+   },
+   "entity_pages": {
+    "armée populaire de libération": [
+     7
+    ],
+    "francois bozize": [
+     25
+    ],
+    "haftar": [
+     27
+    ],
+    "ministere de la defense russe": [
+     26
+    ]
+   }
+  }
+ ]
+}

@@ -249,13 +249,13 @@
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 14,
-        "input_tokens": 3704,
-        "output_tokens": 174,
-        "articles_count_fr": 14
+        "articles_count": 23,
+        "input_tokens": 4272,
+        "output_tokens": 215,
+        "articles_count_fr": 23
       },
       "en": "Khalifa Haftar, commander of Libya's eastern-based National Army, emerges as Russia's primary strategic partner in Libya across these investigations. Russian Defense Ministry delegations, led by Deputy Minister Yunus Bek Yevkurov, conducted multiple visits to meet Haftar from August 2023 onward, coinciding with deployments of approximately 1,800 Russian soldiers to territories under his control. Haftar hosted official Russian and Belarusian delegations in May 2025 at a military parade in a facility named after him, demonstrating deepened institutional cooperation alongside equipment transfers from Russia and Belarus.",
-      "fr": "Khalifa Haftar, commandant de l'Armée nationale libyenne, apparaît dans les enquêtes comme allié clé de la Russie en Libye depuis 2023. Après la mort de Prigozhin, le vice-ministre russe de la Défense Yevkurov effectue plusieurs visites en Libye pour rencontrer Haftar, qui reçoit à Moscou en septembre 2023 une offre de protection et d'équipements militaires. Des déploiements russes croissants (1 800 soldats en 2024) se concentrent en Cyrénaïque dans les territoires contrôlés par son armée et ses milices affiliées."
+      "fr": "Khalifa Haftar, commandant de l'Armée nationale libyenne basée en Cyrénaïque, apparaît dans les enquêtes comme l'allié politique et militaire clé de la Russie en Libye. Entre 2022 et 2025, le Ministère russe de la Défense a multiplié les visites diplomatiques (notamment celle de Yunus Bek Yevkurov en août 2023), offrant assistance militaire et équipements en échange d'accès stratégique. Les enquêtes documentent son renforcement capacitaire via matériel russe et biélorusse, illustré par le défilé militaire de mai 2025 à la « Khalifa Haftar Military City », tandis que ses troupes occupent les territoires accueillant les bases russes essentielles comme Al Khadim."
     },
     "touadera": {
       "meta": {
@@ -316,14 +316,14 @@
       "en": "Yulia Afanasyeva Berg, a former operative from the Prigozhin era, led AFRIC, a fake think tank that built profiles of pan-African figures in Russia and abroad while conducting political campaigns and fictitious election observation missions across Africa. She organized Africa Politology strategy in South Africa to support the ANC during the 2019 elections, with travel records from March 2024 documenting her movement between Moscow, Dubai, and Johannesburg; she was sanctioned by the US Treasury in 2021."
     },
     "lna": {
-      "fr": "L'Armée nationale libyenne apparaît dans les enquêtes comme partenaire militaire de la Russie en Libye, contrôlant une partie du territoire cyrénéen. Les documents décrivent son implication dans des exercices militaires (mars 2024), l'accueil de contingents russes sur plusieurs bases affiliées (Kharouba, Jufra, Tobruk, sud libyen), et les visites de haut niveau russe au maréchal Haftar, notamment celle du vice-ministre de la Défense Yevkurov en août 2023, confirmant le rôle stratégique renouvelé de la Libye dans l'expansion russe vers le Sahel.",
+      "fr": "L'Armée nationale libyenne apparaît dans les enquêtes comme partenaire militaire clé de la Russie en Libye, contrôlant une partie du territoire libyen et accueillant des contingents russes sur plusieurs bases (Kharouba, Jufra, Tobruk, Ghardabiya). Les documents montrent une présence russe renouvelée depuis 2023, incluant des exercices militaires conjoints et une coordination stratégique avec le Vice-Ministre de la Défense russe, la Libye servant de plateforme logistique et de lien vers l'expansion russe au Sahel.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 9,
-        "input_tokens": 3214,
-        "output_tokens": 176,
-        "articles_count_fr": 9
+        "articles_count": 15,
+        "input_tokens": 3598,
+        "output_tokens": 159,
+        "articles_count_fr": 15
       },
       "en": "The Libyan National Army, commanded by Marshal Haftar and controlling eastern Libya, served as Russia's primary military partner documented across six investigations. Investigations tracked Russian presence at multiple LNA bases (Kharouba, Jufra, Tobruk, Ghardabiya) from 2023 onwards, Russian military adviser deployments coinciding with LNA exercises, and high-level meetings between Russian defense officials and Haftar, positioning Libya as a strategic hub linking Russian Sahel operations and Mediterranean objectives."
     },
@@ -4279,24 +4279,26 @@
       "en": "Robert Dussey is cited in connection with Togo's potential alignment with the Alliance of Sahel States (AES). In January 2025, he characterized AES membership as \"not impossible,\" marking the opening of public debate on the issue in Togo, which subsequently unveiled a 2026-2028 Togo-Sahel Strategy in April 2026 centered on security cooperation and intelligence-sharing."
     },
     "cedeao": {
-      "fr": "La CEDEAO apparaît dans deux enquêtes comme un cadre institutionnel régional traversé par des tensions géopolitiques. Elle est mentionnée au sein de fractures émergentes en Afrique de l'Ouest, où certains États membres maintiennent des partenariats avec les puissances occidentales tandis que d'autres se réorientent vers des accords de sécurité avec la Russie. Des représentants de la CEDEAO ont également participé au deuxième Russia-Africa Ministerial Partnership Forum au Caire en décembre 2025.",
+      "fr": "La CEDEAO apparaît dans les enquêtes comme cadre de fracture géopolitique en Afrique de l'Ouest, ses États membres se divisant entre ceux restant alignés sur les partenaires occidentaux (France, UE, États-Unis) et ceux basculant vers des partenariats sécuritaires russes ou vers l'AES. Des représentants de la CEDEAO ont participé au deuxième Russia-Africa Ministerial Partnership Forum au Caire en décembre, illustrant la concurrence d'influence dans la région.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 2,
-        "input_tokens": 1177,
-        "output_tokens": 89
+        "articles_count": 5,
+        "input_tokens": 1671,
+        "output_tokens": 136,
+        "articles_count_fr": 5
       },
       "en": "CEDEAO appears in investigations documenting Russian diplomatic engagement with West Africa and shifting regional alignments. The organization is cited as a framework within which member states show diverging security partnerships, with some remaining aligned with Western partners while others pivot toward Russian agreements, potentially deepening fractures within the regional bloc. CEDEAO representatives participated in the December 2024 Russia–Africa Ministerial Partnership Forum in Cairo."
     },
     "mouvement pour le salut de lazawad": {
-      "fr": "Le Mouvement pour le Salut de l'Azawad (MSA) apparaît dans deux enquêtes comme une milice du Nord Mali à majorité touareg, alignée avec la junte et l'Africa Corps. Dirigé par Moussa Ag Acharatoumane, membre du CNT, le MSA participe à des patrouilles mixtes avec l'Africa Corps et les FAMa, notamment lors de la bataille d'Anéfis en juillet 2026 et dans des opérations de contrôle territorial au Mali.",
+      "fr": "Le MSA apparaît dans les enquêtes comme groupe armé pro-junte au Mali engagé aux côtés de l'Africa Corps. Il participe à des patrouilles mixtes avec Wagner/Africa Corps lors d'opérations de contrôle territorial, notamment lors de l'offensive contre Anéfis en juillet 2026, où une centaine de ses combattants renforcent le convoi parti de Gao. Des images documentent ses combattants portant des insignes russes durant ces opérations conjointes.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 2,
-        "input_tokens": 1263,
-        "output_tokens": 109
+        "articles_count": 5,
+        "input_tokens": 1740,
+        "output_tokens": 129,
+        "articles_count_fr": 5
       },
       "en": "The Mouvement pour le Salut de l'Azawad (MSA) appears as a Northern Mali militia aligned with the junta, led by Moussa Ag Acharatoumane, a member of the CNT. It conducted mixed patrols with the Africa Corps and FAMa against the FLA-JNIM coalition during the July 2026 Anéfis offensive, and participated in territorial control operations in Northern Mali alongside Russian-backed forces."
     },

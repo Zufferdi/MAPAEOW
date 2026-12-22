@@ -4,7 +4,7 @@ _Généré le 2026-12-22 par `scripts/match_sanctions.py`._
 
 Correspondances de **nom** trouvées automatiquement : à vérifier (date de naissance, pays, fonctions) avant de les ajouter à `curation/sanctions_curation.json` → `confirm` (ou `reject` pour un homonyme).
 
-## Cour pénale internationale (CPI) (`cour pénale internationale`, ORG, 9 mentions)
+## Cour pénale internationale (CPI) (`cour pénale internationale`, ORG, 10 mentions)
 > Juridiction internationale de La Haye, cible récurrente des campagnes de Politology, notamment autour de l'affaire Figueira en Centrafrique.
 
 | id | nom OpenSanctions | score | pays | naissance | listes |
