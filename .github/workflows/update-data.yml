@@ -72,6 +72,7 @@ on:
       - "article_categories.json"
       - "sanctions_curation.json"
       - "rapports/**"
+      - "sources/**"
       - ".github/workflows/update-data.yml"
 
 permissions:

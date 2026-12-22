@@ -70,7 +70,7 @@ const Timeline = (() => {
       if (state.focusGroup && groupOf(a) !== state.focusGroup) continue;
       if (!langOk(a)) continue;
       const k = a.date.substring(0, 7);
-      (seen[k] = seen[k] || new Set()).add(groupOf(a));
+      (seen[k] = seen[k] || new Set()).add((a.source && a.source.book) || groupOf(a));
     }
     bins.forEach(b => { b.count = seen[b.month] ? seen[b.month].size : 0; });
   }

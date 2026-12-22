@@ -325,7 +325,10 @@
     "l’Europe",
     "l'Europe",
     "Malikov",
-    "Walanda"
+    "Walanda",
+    "français",
+    "française",
+    "francais"
   ],
   "overrides": {
     "Moyen-Orient": {
@@ -522,6 +525,11 @@
       "lat": 76.0,
       "lng": 40.0,
       "country": "—"
+    },
+    "Palma": {
+      "lat": -10.7766,
+      "lng": 40.4797,
+      "country": "Mozambique"
     }
   }
 }

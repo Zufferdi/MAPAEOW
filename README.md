@@ -166,6 +166,24 @@ celui d'OpenSanctions et d'Aleph : une entité par ligne. On y trouve les person
 passage source et enquête. Téléchargeable depuis l'index (bouton « Données ») ; import dans Aleph :
 `alephclient write-entities -i export/mapaeow.ftm.json -f <collection>`.
 
+### Le livre « La Méthode Wagner » comme source (`sources/`)
+
+Le livre de Lou Osborn et Dimitri Zufferey (Éditions du Faubourg, 2025) est une source de la
+carte **sans que son texte soit publié** : il n'est ni en ligne ni dans le dépôt (droits de
+l'éditeur). `sources/la-methode-wagner.json` ne contient que des données dérivées, par chapitre :
+titre, pages, un résumé écrit pour la carte, les lieux cités et les personnes ou organisations
+de l'index citées. Chaque chapitre devient une entrée « Livre » (couleur verte) : il apparaît
+dans les lieux et les fiches d'entités avec ses pages, et compte pour une seule source dans les
+totaux et la frise. Les relations tirées du livre (préfixe `mw`) citent la page et une phrase.
+
+- Régénérer après une modification de la curation (nouvel alias, nouvelle entité) :
+  `python sources/build_book_source.py chemin/vers/le-livre.pdf` (sur un poste de l'équipe ;
+  ne jamais déposer le PDF dans le dépôt).
+- Lieux du livre absents des enquêtes en ligne : relus à la main dans `PLACES_KEEP` du script,
+  gardés même s'ils ne sont cités que dans un chapitre.
+- Entités : seules celles de l'index ou de la curation sont retenues (pas de journalistes,
+  chercheurs, témoins ou victimes cités par le livre).
+
 ### Archives et rapports PDF
 
 - `archive_sources.py` demande une copie Wayback Machine de chaque enquête et de chaque rapport PDF

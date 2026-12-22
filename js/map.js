@@ -83,7 +83,7 @@ function fillLandingStats(data) {
   const countries = new Set(data.places.map(p => p.country).filter(c => c && c !== '—'));
   el('landing-stat-countries').textContent = countries.size;
   // Chiffres de la page « À propos », toujours à jour
-  const about = { articles: data.articles.length, investigations: countInvestigations(data.articles),
+  const about = { articles: data.articles.filter(a => !a.source).length, investigations: countInvestigations(data.articles),
                   places: data.places.length, entities: ENTITIES?.entities?.length };
   document.querySelectorAll('[data-about]').forEach(s => {
     const v = about[s.dataset.about];
@@ -335,7 +335,7 @@ async function runSplash() {
   if (splashStarted) return;
   splashStarted = true;
   await new Promise(r => setTimeout(r, 1200));
-  await animateCounter(DATA.articles.length, t('splash_articles'));
+  await animateCounter(DATA.articles.filter(a => !a.source).length, t('splash_articles'));
   await new Promise(r => setTimeout(r, 250));
   await animateCounter(DATA.places.length, t('splash_places'));
   await new Promise(r => setTimeout(r, 600));
@@ -420,6 +420,7 @@ const CAT_COLORS = {
   'Hybrid Warfare': '#b48cff',
   'Russia & Partners': '#6f9dff',
   'Strategic arms and Disruptive Tech': '#f2d35b',
+  'Livre': '#5fd3a0',
 };
 const CAT_FALLBACK = '#c9ccd3';
 function catColor(cat) { return CAT_COLORS[cat] || CAT_FALLBACK; }
@@ -445,8 +446,13 @@ function thumbUrl(url, w) {
   return url;
 }
 
+// Les chapitres d'un livre comptent pour une seule source
 function countInvestigations(articles) {
-  return new Set(articles.map(groupOf)).size;
+  return new Set(articles.map(a => (a.source && a.source.book) || groupOf(a))).size;
+}
+// « Livre · p. 176–184 » pour un chapitre de livre
+function bookPagesLabel(a) {
+  return `${t('book_label')} · p. ${a.source.pages}`;
 }
 
 function articleMatchesFilters(a, range) {
@@ -1093,11 +1099,11 @@ function renderSidebar(place) {
         <div class="meta-row">
           <span class="category">${escapeHtml(a.category)}</span>
           ${isCore(a) ? `<span class="core-tag" title="${escapeHtml(t('core_hint'))}">${t('core_tag')}</span>` : ''}
-          <span class="date">${fmtDate(a.date)}</span>
+          <span class="date">${a.source ? escapeHtml(bookPagesLabel(a)) : fmtDate(a.date)}</span>
         </div>
         <h3>${escapeHtml(a.title)}</h3>
         <p class="excerpt">${escapeHtml(a.excerpt || '')}</p>
-        <span class="arrow">${t('sidebar_read')}</span>
+        <span class="arrow">${a.source ? t('book_read') : t('sidebar_read')}</span>
       </a>
       <div class="article-actions">
         <button class="show-on-map" data-group="${escapeHtml(groupOf(a))}">◎ ${t('inv_show_on_map')}</button>
