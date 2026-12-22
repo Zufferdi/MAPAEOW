@@ -1,0 +1,5 @@
+{
+  "_doc": "Corrections manuelles du rapprochement des traductions (translations.py). pairs : forcer deux slugs comme versions d'une même enquête. separate : empêcher deux slugs d'être reliés.",
+  "pairs": [],
+  "separate": []
+}

@@ -36,6 +36,7 @@ from bs4 import BeautifulSoup
 from tqdm import tqdm
 
 from passages import clean_report_text  # garde-fous : rapports en allemand, listes nominatives
+from translations import group_translations
 
 # ----------------------------------------------------------------------
 # Config
@@ -159,6 +160,7 @@ class Article:
     category: str
     lang: str
     excerpt: str
+    group: str = ""   # id commun aux traductions d'une même enquête (translations.py)
     text: str = ""
 
     def to_public(self) -> dict:
@@ -999,6 +1001,16 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
               f"Utilisation du cache.")
         categories = categories_fallback(raw_posts)
     articles = [post_to_article(p, categories) for p in raw_posts]
+
+    # Traductions : un même identifiant de groupe pour les versions FR/EN/RU d'une enquête
+    html_by_id = {(p.get("slug") or str(p["id"])): p.get("content", {}).get("rendered", "") for p in raw_posts}
+    groups = group_translations([
+        {"id": a.id, "lang": a.lang, "date": a.date, "title": a.title, "html": html_by_id.get(a.id, "")}
+        for a in articles
+    ])
+    for a in articles:
+        a.group = groups.get(a.id, a.id)
+    print(f"[traductions] {len(articles)} articles = {len(set(groups.values()))} enquêtes distinctes")
 
     lang_counts: dict[str, int] = {}
     for a in articles:

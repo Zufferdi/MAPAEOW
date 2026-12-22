@@ -61,8 +61,22 @@ const Timeline = (() => {
     return [leftIdx, rightIdx];
   }
 
+  // Barres et total suivent les filtres catégorie + langue (pas la date) ;
+  // on compte des enquêtes : les traductions d'une même enquête comptent une fois.
+  function recount() {
+    const seen = {};
+    for (const a of DATA.articles) {
+      if (state.filters.categories.size && !state.filters.categories.has(a.category)) continue;
+      if (!langOk(a)) continue;
+      const k = a.date.substring(0, 7);
+      (seen[k] = seen[k] || new Set()).add(groupOf(a));
+    }
+    bins.forEach(b => { b.count = seen[b.month] ? seen[b.month].size : 0; });
+  }
+
   function draw() {
     if (!bins.length) return;
+    recount();
     setupSize();
     const innerW = dims.w - PAD_LEFT - PAD_RIGHT;
     const innerH = dims.h - PAD_TOP - PAD_BOTTOM;
@@ -150,12 +164,15 @@ const Timeline = (() => {
       const months = CURRENT_LANG === 'en' ? monthsEN : monthsFR;
       return `${months[parseInt(mo,10)-1]} ${y}`;
     };
-    const total1 = bins.slice(leftIdx, rightIdx + 1).reduce((s, b) => s + b.count, 0);
     const start = bins[leftIdx]?.month, end = bins[rightIdx]?.month;
     const filtersActive = state.filters.dateRange !== null;
+    // Total exact (une enquête à cheval sur deux mois ne compte qu'une fois)
+    const r = [bins[leftIdx]?.startISO, bins[rightIdx]?.endISO];
+    const total1Exact = countInvestigations(DATA.articles.filter(a =>
+      a.date >= r[0] && a.date <= r[1] &&
+      (!state.filters.categories.size || state.filters.categories.has(a.category)) && langOk(a)));
     const lbl = filtersActive ? t('timeline_range') : t('timeline_coverage');
-    const word1 = total1 > 1 ? t('timeline_inv_many') : t('timeline_inv_one');
-    let html = `${lbl} : <strong>${fmt(start)} → ${fmt(end)}</strong> · ${total1} ${word1}`;
+    let html = `${lbl} : <strong>${fmt(start)} → ${fmt(end)}</strong> · ${total1Exact} ${total1Exact > 1 ? t('timeline_inv_many') : t('timeline_inv_one')}`;
     if (state.compareMode && state.filters.dateRange2 && leftIdx2 >= 0) {
       const total2 = bins.slice(leftIdx2, rightIdx2 + 1).reduce((s, b) => s + b.count, 0);
       const s2 = bins[leftIdx2]?.month, e2 = bins[rightIdx2]?.month;
@@ -349,7 +366,7 @@ getFilteredData = function(range) {
     const validArticleIds = new Set(
       DATA.articles.filter(a => {
         if (state.filters.categories.size && !state.filters.categories.has(a.category)) return false;
-        if (state.filters.languages.size && !state.filters.languages.has(a.lang)) return false;
+        if (!langOk(a)) return false;
         return a.date.slice(0, 7) <= scrubMonth;
       }).map(a => a.id)
     );
