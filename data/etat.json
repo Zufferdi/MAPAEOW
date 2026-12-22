@@ -32,8 +32,8 @@
   "published": 369
  },
  "sanctions": {
-  "confirmed": 107,
-  "to_verify": 31,
+  "confirmed": 127,
+  "to_verify": 6,
   "delisted": 0,
   "checked": "2026-12-22"
  },
@@ -50,28 +50,8 @@
   "relations_to_review": [],
   "sanctions_to_verify": [
    {
-    "key": "ahmed mohamed yahya hamed",
-    "name": "Ahmed Mohamed Yahya Hamed (« Abu Mahfouz »)"
-   },
-   {
-    "key": "alexander malkevich",
-    "name": "Alexandre Malkevitch"
-   },
-   {
-    "key": "alexey milchakov",
-    "name": "Alexeï Miltchakov"
-   },
-   {
-    "key": "anatoly karazi",
-    "name": "Anatoli Karazi"
-   },
-   {
     "key": "andrey andreev",
     "name": "Andreï Andreïev"
-   },
-   {
-    "key": "bois rouge",
-    "name": "Bois Rouge (Wood International)"
    },
    {
     "key": "cour pénale internationale",
@@ -82,88 +62,8 @@
     "name": "Dmitri Filatov"
    },
    {
-    "key": "dmitry savelyev",
-    "name": "Dmitry Savelyev"
-   },
-   {
-    "key": "evgeny khodotov",
-    "name": "Evgueni Khodotov"
-   },
-   {
     "key": "evgeny zubarev",
     "name": "Evgueni Zoubarev"
-   },
-   {
-    "key": "gennady timchenko",
-    "name": "Guennadi Timtchenko"
-   },
-   {
-    "key": "ibrahim zolfaghari",
-    "name": "Ibrahim Zolfaghari"
-   },
-   {
-    "key": "irina yakovenko",
-    "name": "Irina Iakovenko"
-   },
-   {
-    "key": "khatam al-anbiya central headquarters",
-    "name": "Quartier général central Khatam al-Anbiya"
-   },
-   {
-    "key": "leonid gorbachev",
-    "name": "Léonide Gorbatchev (« Léonide de Kline »)"
-   },
-   {
-    "key": "mikhail dorofeev",
-    "name": "Mikhaïl Dorofeïev"
-   },
-   {
-    "key": "moran security group",
-    "name": "Moran Security Group"
-   },
-   {
-    "key": "mouvement pour le salut de lazawad",
-    "name": "Mouvement pour le salut de l'Azawad (MSA)"
-   },
-   {
-    "key": "pavel korolev",
-    "name": "Pavel Korolev"
-   },
-   {
-    "key": "psb",
-    "name": "Promsvyazbank (PSB)"
-   },
-   {
-    "key": "sber",
-    "name": "Sber (Sberbank)"
-   },
-   {
-    "key": "sergei shoigu",
-    "name": "Sergueï Choïgou"
-   },
-   {
-    "key": "service k llc",
-    "name": "Service K"
-   },
-   {
-    "key": "shahid kaveh",
-    "name": "Shahid Kaveh"
-   },
-   {
-    "key": "sistema",
-    "name": "Sistema"
-   },
-   {
-    "key": "stroytransgaz",
-    "name": "Stroytransgaz"
-   },
-   {
-    "key": "task force rusich",
-    "name": "Task Force Rusich"
-   },
-   {
-    "key": "yan petrovsky",
-    "name": "Yan Petrovsky"
    },
    {
     "key": "yana nikitina",

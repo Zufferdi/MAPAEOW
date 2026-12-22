@@ -6,12 +6,382 @@
   "threshold": 90.0,
   "targets_count": 65827,
   "entities_count": 452,
-  "confirmed": 107,
-  "candidate": 31,
+  "confirmed": 127,
+  "candidate": 6,
   "unknown_confirmed_ids": 0,
   "delisted": 0,
-  "to_review": 33,
-  "changes": [],
+  "to_review": 8,
+  "changes": [
+   {
+    "type": "confirmed",
+    "key": "task force rusich",
+    "name": "Task Force Rusich",
+    "os_id": "NK-SGoKLj97jDeyJGnSyRhJJN",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Belgian Financial Sanctions",
+     "Canadian Consolidated Autonomous Sanctions List",
+     "EU Council Official Journal Sanctioned Entities",
+     "EU Financial Sanctions Files (FSF)",
+     "French National Asset Freezing System",
+     "Japan MOF Economic Sanctions and List of Designated Persons",
+     "Monaco National Fund Freezing List",
+     "New Zealand Russia Sanctions",
+     "Switzerland SECO Sanctions/Embargoes",
+     "UK FCDO Sanctions List",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "sergei shoigu",
+    "name": "Sergueï Choïgou",
+    "os_id": "Q32024",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Belgian Financial Sanctions",
+     "Canadian Consolidated Autonomous Sanctions List",
+     "EU Consolidated Travel Bans",
+     "EU Council Official Journal Sanctioned Entities",
+     "EU Financial Sanctions Files (FSF)",
+     "French National Asset Freezing System",
+     "Japan MOF Economic Sanctions and List of Designated Persons",
+     "Monaco National Fund Freezing List",
+     "New Zealand Russia Sanctions",
+     "Switzerland SECO Sanctions/Embargoes",
+     "UK FCDO Sanctions List",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "bois rouge",
+    "name": "Bois Rouge (Wood International)",
+    "os_id": "NK-Y2rNkbkf7gkscGgia6k3yi",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List",
+     "UK FCDO Sanctions List",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "mikhail dorofeev",
+    "name": "Mikhaïl Dorofeïev",
+    "os_id": "NK-CT8uEGewKZctnvjxatgbZ8",
+    "lists": [
+     "Belgian Financial Sanctions",
+     "EU Council Official Journal Sanctioned Entities",
+     "EU Financial Sanctions Files (FSF)",
+     "French National Asset Freezing System",
+     "Monaco National Fund Freezing List",
+     "Switzerland SECO Sanctions/Embargoes"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "psb",
+    "name": "Promsvyazbank (PSB)",
+    "os_id": "NK-Q2UkkGgQpeU7femaMrXgEX",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Belgian Financial Sanctions",
+     "Canadian Consolidated Autonomous Sanctions List",
+     "EU Council Official Journal Sanctioned Entities",
+     "EU Financial Sanctions Files (FSF)",
+     "EU Sanctions Map",
+     "French National Asset Freezing System",
+     "Japan MOF Economic Sanctions and List of Designated Persons",
+     "Monaco National Fund Freezing List",
+     "New Zealand Russia Sanctions",
+     "Singapore Targeted Financial Sanctions",
+     "Switzerland SECO Sanctions/Embargoes",
+     "Taiwan Strategic High-Tech Commodities Entity List",
+     "UK FCDO Sanctions List",
+     "US FinCEN 311 and 9714 Special Measures",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "gennady timchenko",
+    "name": "Guennadi Timtchenko",
+    "os_id": "Q1502398",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Belgian Financial Sanctions",
+     "Canadian Consolidated Autonomous Sanctions List",
+     "EU Consolidated Travel Bans",
+     "EU Council Official Journal Sanctioned Entities",
+     "EU Financial Sanctions Files (FSF)",
+     "French National Asset Freezing System",
+     "Japan MOF Economic Sanctions and List of Designated Persons",
+     "Monaco National Fund Freezing List",
+     "New Zealand Russia Sanctions",
+     "Switzerland SECO Sanctions/Embargoes",
+     "Taiwan Strategic High-Tech Commodities Entity List",
+     "UK FCDO Sanctions List",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "shahid kaveh",
+    "name": "Shahid Kaveh",
+    "os_id": "NK-mLdmyVBNxuKj7heX6qnXUc",
+    "lists": [
+     "EU Council Official Journal Sanctioned Entities",
+     "Monaco National Fund Freezing List"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "ibrahim zolfaghari",
+    "name": "Ibrahim Zolfaghari",
+    "os_id": "Q138779798",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "khatam al-anbiya central headquarters",
+    "name": "Quartier général central Khatam al-Anbiya",
+    "os_id": "eu-oj-0b836dc51e1a8a0a51a8924e741a3386fe42e02d",
+    "lists": [
+     "EU Council Official Journal Sanctioned Entities"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "sber",
+    "name": "Sber (Sberbank)",
+    "os_id": "NK-gToaaA9V47RYhVzXFMUG74",
+    "lists": [
+     "EU Council Official Journal Sanctioned Entities",
+     "EU ESMA Suspensions and Removals",
+     "EU Financial Sanctions Files (FSF)",
+     "EU Sanctions Map",
+     "French National Asset Freezing System",
+     "Switzerland SECO Sanctions/Embargoes",
+     "Taiwan Strategic High-Tech Commodities Entity List",
+     "UK FCDO Sanctions List",
+     "UK HMT/OFSI Investment Bans",
+     "US OFAC Consolidated (non-SDN) List",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "dmitry savelyev",
+    "name": "Dmitry Savelyev",
+    "os_id": "Q19818062",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Belgian Financial Sanctions",
+     "Canadian Consolidated Autonomous Sanctions List",
+     "EU Consolidated Travel Bans",
+     "EU Council Official Journal Sanctioned Entities",
+     "EU Financial Sanctions Files (FSF)",
+     "French National Asset Freezing System",
+     "Japan MOF Economic Sanctions and List of Designated Persons",
+     "Monaco National Fund Freezing List",
+     "New Zealand Russia Sanctions",
+     "Switzerland SECO Sanctions/Embargoes",
+     "Taiwan Strategic High-Tech Commodities Entity List",
+     "UK FCDO Sanctions List",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "moran security group",
+    "name": "Moran Security Group",
+    "os_id": "NK-eQStdcgF763BDUkRNezydV",
+    "lists": [
+     "Belgian Financial Sanctions",
+     "Canadian Consolidated Autonomous Sanctions List",
+     "EU Council Official Journal Sanctioned Entities",
+     "EU Financial Sanctions Files (FSF)",
+     "French National Asset Freezing System",
+     "Monaco National Fund Freezing List",
+     "Switzerland SECO Sanctions/Embargoes",
+     "Taiwan Strategic High-Tech Commodities Entity List",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "evgeny khodotov",
+    "name": "Evgueni Khodotov",
+    "os_id": "NK-JaePGE9QGgusBoeF2A6GhQ",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List",
+     "UK FCDO Sanctions List",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "stroytransgaz",
+    "name": "Stroytransgaz",
+    "os_id": "NK-KqzE6QanuXvUsMrCBNj8f4",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List",
+     "Monaco National Fund Freezing List",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "stroytransgaz",
+    "name": "Stroytransgaz",
+    "os_id": "NK-YHEnUgo9Gce98TK7i7JRAn",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Belgian Financial Sanctions",
+     "Canadian Consolidated Autonomous Sanctions List",
+     "EU Council Official Journal Sanctioned Entities",
+     "EU Financial Sanctions Files (FSF)",
+     "French National Asset Freezing System",
+     "Switzerland SECO Sanctions/Embargoes",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "leonid gorbachev",
+    "name": "Léonide Gorbatchev (« Léonide de Kline »)",
+    "os_id": "Q13478424",
+    "lists": [
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "alexander malkevich",
+    "name": "Alexandre Malkevitch",
+    "os_id": "Q4279423",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Belgian Financial Sanctions",
+     "Canadian Consolidated Autonomous Sanctions List",
+     "EU Consolidated Travel Bans",
+     "EU Council Official Journal Sanctioned Entities",
+     "EU Financial Sanctions Files (FSF)",
+     "French National Asset Freezing System",
+     "Japan MOF Economic Sanctions and List of Designated Persons",
+     "Monaco National Fund Freezing List",
+     "Switzerland SECO Sanctions/Embargoes",
+     "UK FCDO Sanctions List",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "sistema",
+    "name": "Sistema",
+    "os_id": "NK-iug77aFLjrD5aszCuhtyhb",
+    "lists": [
+     "Belgian Financial Sanctions",
+     "Canadian Consolidated Autonomous Sanctions List",
+     "EU Council Official Journal Sanctioned Entities",
+     "EU ESMA Suspensions and Removals",
+     "EU Financial Sanctions Files (FSF)",
+     "French National Asset Freezing System",
+     "Monaco National Fund Freezing List",
+     "Switzerland SECO Sanctions/Embargoes",
+     "UK FCDO Sanctions List",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "anatoly karazi",
+    "name": "Anatoli Karazi",
+    "os_id": "Q120854288",
+    "lists": [
+     "Belgian Financial Sanctions",
+     "EU Consolidated Travel Bans",
+     "EU Council Official Journal Sanctioned Entities",
+     "EU Financial Sanctions Files (FSF)",
+     "French National Asset Freezing System",
+     "Monaco National Fund Freezing List",
+     "Switzerland SECO Sanctions/Embargoes",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "alexey milchakov",
+    "name": "Alexeï Miltchakov",
+    "os_id": "Q114267696",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Belgian Financial Sanctions",
+     "Canadian Consolidated Autonomous Sanctions List",
+     "EU Consolidated Travel Bans",
+     "EU Council Official Journal Sanctioned Entities",
+     "EU Financial Sanctions Files (FSF)",
+     "French National Asset Freezing System",
+     "Japan MOF Economic Sanctions and List of Designated Persons",
+     "Monaco National Fund Freezing List",
+     "New Zealand Russia Sanctions",
+     "Switzerland SECO Sanctions/Embargoes",
+     "UK FCDO Sanctions List",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   },
+   {
+    "type": "confirmed",
+    "key": "yan petrovsky",
+    "name": "Yan Petrovsky",
+    "os_id": "Q107586452",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Belgian Financial Sanctions",
+     "Canadian Consolidated Autonomous Sanctions List",
+     "EU Consolidated Travel Bans",
+     "EU Council Official Journal Sanctioned Entities",
+     "EU Financial Sanctions Files (FSF)",
+     "French National Asset Freezing System",
+     "Japan MOF Economic Sanctions and List of Designated Persons",
+     "Monaco National Fund Freezing List",
+     "New Zealand Russia Sanctions",
+     "Switzerland SECO Sanctions/Embargoes",
+     "UK FCDO Sanctions List",
+     "US OFAC Specially Designated Nationals (SDN) List",
+     "US Trade Consolidated Screening List (CSL)",
+     "Ukraine NSDC State Register of Sanctions"
+    ]
+   }
+  ],
   "_doc": "status=confirmed : validé dans curation/sanctions_curation.json (affiché). status=candidate : correspondance de nom NON vérifiée (jamais affichée)."
  },
  "entities": {
@@ -702,7 +1072,7 @@
    ]
   },
   "task force rusich": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-SGoKLj97jDeyJGnSyRhJJN",
@@ -742,7 +1112,7 @@
    ]
   },
   "sergei shoigu": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q32024",
@@ -1129,7 +1499,7 @@
    ]
   },
   "bois rouge": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-Y2rNkbkf7gkscGgia6k3yi",
@@ -1389,41 +1759,6 @@
       "Russia / Russie - 1, Part 2 - 2025-03-01"
      ],
      "url": "https://www.opensanctions.org/entities/NK-cfkU2bTQAFc4aXLNS63gR4/"
-    }
-   ]
-  },
-  "service k llc": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-gfdL2PPoAwnv9ySBvSiz77",
-     "name": "Joint Stock Company 218 Aviation Repair Plant",
-     "schema": "Company",
-     "score": 90.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "EU Sanctions Map",
-      "French National Asset Freezing System",
-      "Japan METI Russian List",
-      "Monaco National Fund Freezing List",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2026/2281 du 12/10/2026 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Aktsionernoe obschestvo Odk-servis a été recensée par le gouvernement de la Fédération de Russie comme faisant partie du complexe militaro-industriel russe. De plus, en tant qu'employeur recensé comme étant actif dans le complexe militaro-industriel russe, Aktsionernoe obschestvo Odk-servis est en droit de percevoir des subventions fédérales pour les frais de logement de ses employés. Par conséquent, Aktsionernoe obschestvo Odk-servis fait partie du complexe militaire et industriel de la Russie.",
-      "2022-12-17",
-      "726/2022 - active - 2022-10-19 - 2027-10-19",
-      "\"Aktsionernoe obschestvo Odk-servis a été recensée par le gouvernement de la Fédération de Russie comme faisant partie du complexe militaro-industriel russe. De plus, en tant qu'employeur recensé comme étant actif dans le complexe militaro-industriel russe, Aktsionernoe obschestvo Odk-servis est en droit de percevoir des subventions fédérales pour les frais de logement de ses employés.\nPar conséquent, Aktsionernoe obschestvo Odk-servis fait partie du complexe militaire et industriel de la Russie.\"",
-      "Aktsionernoe obschestvo Odk-servis has been identified by the Government of the Russian Federation as being part of the Russian military-industrial complex. Moreover, as an employer identified as being active in the Russian military-industrial complex, Aktsionernoe obschestvo Odk-servis is entitled to receive federal subsidies for the housing costs of its employees. Therefore, Aktsionernoe obschestvo Odk-servis is forming part of Russia’s military and industrial complex. - 2026-10-12"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-gfdL2PPoAwnv9ySBvSiz77/"
     }
    ]
   },
@@ -1920,7 +2255,7 @@
    ]
   },
   "mikhail dorofeev": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-CT8uEGewKZctnvjxatgbZ8",
@@ -1949,7 +2284,7 @@
    ]
   },
   "psb": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-Q2UkkGgQpeU7femaMrXgEX",
@@ -2639,7 +2974,7 @@
    ]
   },
   "gennady timchenko": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q1502398",
@@ -2728,7 +3063,7 @@
    ]
   },
   "shahid kaveh": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-mLdmyVBNxuKj7heX6qnXUc",
@@ -2750,7 +3085,7 @@
    ]
   },
   "ibrahim zolfaghari": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q138779798",
@@ -2772,51 +3107,8 @@
    ]
   },
   "khatam al-anbiya central headquarters": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
-    {
-     "os_id": "NK-jj3vAETxpV67TYbc8GCkrw",
-     "name": "Khatam al-Anbiya Construction Headquarters (KAA)",
-     "schema": "Company",
-     "score": 100.0,
-     "countries": [
-      "ir"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Argentina RePET Sanctions",
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Israel Prevention of Distribution and Financing of WMDs designations",
-      "Japan METI End User List",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Monaco National Fund Freezing List",
-      "Qatar Unified Record of Persons and Entities on Sanction List",
-      "South Africa Targeted Financial Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "Türkiye Asset Freezing Sanctions List (MASAK)",
-      "UK FCDO Sanctions List",
-      "UN Security Council Consolidated Sanctions",
-      "US FinCEN 311 and 9714 Special Measures",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions",
-      "Ukraine SFMS Blacklist"
-     ],
-     "sanctions": [
-      "(UE) 2023/2196 du 16/10/2023 (UE Iran prolifération - R (UE) 267/2012) - (UE) 2024/2074 du 26/07/2024 (UE Iran prolifération - R (UE) 267/2012) - décision du comité des sanctions des Nations unies du 09/06/2010 (ONU Iran prolifération - RCSNU 1737 (2006) et R (UE) 267/2012) - Khatam al-Anbiya Construction Headquarters est une société de construction contrôlée par le Corps des gardiens de la révolution islamique (IRGC)",
-      "(UE) 2024/1604 du 31/05/2024 (UE Iran - Soutien militaire dans le conflit Russie/Ukraine  - R(UE) 2023/1529) - Entités associées: Corps des gardiens de la révolution islamique (IRGC) - Personnes associées: Gholam Ali RASHID (commandant du KCHG) - Le Khatam al-Anbiya Central Headquarters (KCHG) est l’entité centrale de la chaîne de commandement des forces armées iraniennes, prenant les décisions militaires opérationnelles et assurant la coordination entre l’armée conventionnelle iranienne (Artesh) et le Corps des gardiens de la révolution islamique (IRGC), qui acquiert et déploie des véhicules aériens sans pilote (UAV). La mission du KCHG est de superviser les opérations offensives et défensives, notamment par l’intermédiaire de ses quartiers généraux régionaux et thématiques tels que ceux du golfe Persique ou du golfe d’Oman, qui dépendent du quartier général principal. Il est également chargé de la planification et de la coordination des opérations militaires conjointes, y compris les exercices. Le KCHG est dirigé par le commandant de l’IRGC, Gholam Ali Rashid, inscrit sur la liste de l’UE, qui a supervisé les déploiements d’UAV et la préparation au combat des UAV dans le cadre d’exercices. Placé au-dessus de l’IRGC et de l’Artesh dans la chaîne de commandement, et supervisant donc l’ensemble des forces armées et du renseignement iraniens ainsi que Khatam al-Anbiya Construction Headquarters, inscrite sur la liste de l’UE, Khatam al-Anbiya Central Headquarters est au cœur des forces militaires iraniennes et, par conséquent, est impliqué dans le transfert d’UAV vers la Russie à l’appui de la guerre d’agression que celle-ci mène contre l’Ukraine et vers des groupes et entités armés qui compromettent la paix et la sécurité au Moyen-Orient et dans la région de la mer Rouge. Par conséquent, le KCHG participe au programme iranien d’UAV.",
-      "1737 (Iran)",
-      "2010-06-09",
-      "2018-07-12"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-jj3vAETxpV67TYbc8GCkrw/"
-    },
     {
      "os_id": "eu-oj-0b836dc51e1a8a0a51a8924e741a3386fe42e02d",
      "name": "Khatam al-Anbiya Central Headquarters",
@@ -2831,30 +3123,6 @@
       "The Khatam al-Anbiya Central Headquarters (KCHG) is the central entity in the command chain of Iran’s armed forces making operational military decisions, as well as coordinating between Iran’s conventional army (Artesh) and the Islamic Revolutionary Guard Corps (IRGC), which both procure and deploy unmanned aerial vehicles (UAVs). The KCHG’s mission is to oversee offensive and defensive operations, including through its regional and thematic headquarters such as the ones in the Persian Gulf or Gulf of Oman, which report to the main headquarters. It is also responsible for planning and coordinating joint military operations, including drills. The KCHG is headed by the EU-listed IRGC commander Gholam Ali Rashid, who has overseen UAV deployments and supervised UAV battlefield readiness in drills and exercises. Preceding IRGC and Artesh in the command chain, thereby overseeing all of Iran’s armed forces, intelligence and EU-listed Khatam al-Anbiya Construction Headquarters, Khatam al-Anbiya Central Headquarters is at the core of Iran’s military forces and therefore involved in transferring UAVs to Russia in support of its war of aggression against Ukraine and to armed groups and entities undermining peace and security in the Middle East and the Red Sea region. Furthermore, the KCHG is involved in Iran’s UAV programme. - 2024-05-31"
      ],
      "url": "https://www.opensanctions.org/entities/eu-oj-0b836dc51e1a8a0a51a8924e741a3386fe42e02d/"
-    }
-   ]
-  },
-  "irina yakovenko": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-WvxAa8zpn9wMBEP3oMdmxf",
-     "name": "Iakovenko Irina",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1966-07-29",
-     "datasets": [
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "133/2017 - expired - 2017-05-15 - 2020-05-15",
-      "184/2020 - expired - 2020-05-14 - 2023-05-14",
-      "280/2023 - active - 2023-05-12 - 2028-05-12"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-WvxAa8zpn9wMBEP3oMdmxf/"
     }
    ]
   },
@@ -2913,42 +3181,8 @@
    ]
   },
   "sber": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
-    {
-     "os_id": "NK-aaC24ZNjyjpsbJCy3UySv6",
-     "name": "JOINT STOCK COMPANY SBERBANK",
-     "schema": "Company",
-     "score": 100.0,
-     "countries": [
-      "ru",
-      "ua"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Sanctions Map",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Consolidated (non-SDN) List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "107/2021 - updated - 2021-03-19 - 2024-03-19",
-      "2022/1270 (OJ L193)",
-      "364/2022 - expired - 2022-05-24 - 2024-03-19",
-      "57/2018 - expired - 2018-03-06 - 2019-03-06",
-      "63/2017 - expired - 2017-03-15 - 2018-03-15"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-aaC24ZNjyjpsbJCy3UySv6/"
-    },
     {
      "os_id": "NK-gToaaA9V47RYhVzXFMUG74",
      "name": "PUBLIC JOINT STOCK COMPANY SBERBANK OF RUSSIA",
@@ -3024,40 +3258,6 @@
       "Corrigendum to Council Decision concerning restrictive measures in view of actions destabilising the Republic of Moldova"
      ],
      "url": "https://www.opensanctions.org/entities/Q4526147/"
-    }
-   ]
-  },
-  "mouvement pour le salut de lazawad": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-SHgWpt8jnkJtoqb9Aq4Mtc",
-     "name": "Machine Sazi Arak",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "ir"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "Switzerland SECO Sanctions/Embargoes",
-      "UK FCDO Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "(UE) 2025/1980 du 29/09/2025 (UE Iran prolifération - R (UE) 267/2012) - Machine Sazi Arak est une société iranienne de fabrication de machines et d’équipements industriels. Elle fabrique des équipements destinés à des activités posant un risque de prolifération et compte l’Organisation iranienne de l’énergie atomique (AEOI) ainsi que le MODAFL parmi ses clients. Elle est également affiliée à IDRO, qui fournit un appui au programme nucléaire par des activités de production. Machine Sazi Arak a aussi participé à la construction du réacteur à eau lourde d’Arak. Elle soutient également les activités d’exploration de gisements de gaz et de pétrole supervisées par le ministère du pétrole ainsi que par NIOC et ses filiales. Par conséquent, Machine Sazi Arak participe aux programmes nucléaires et balistiques et fournit un appui au gouvernement iranien.",
-      "2025/1980 (OJ L202501980)",
-      "IRAN - Executive Order 13599 (Iran) - 2010-08-03",
-      "IRN - 2025/1980 (OJ L202501980) - 2025-09-29",
-      "Machine Sazi Arak est une société iranienne de fabrication de machines et d’équipements industriels. Elle fabrique des équipements destinés à des activités posant un risque de prolifération et compte l’Organisation iranienne de l’énergie atomique (AEOI) ainsi que le MODAFL parmi ses clients. Elle est également affiliée à IDRO, qui fournit un appui au programme nucléaire par des activités de production. Machine Sazi Arak a aussi participé à la construction du réacteur à eau lourde d’Arak. Elle soutient également les activités d’exploration de gisements de gaz et de pétrole supervisées par le ministère du pétrole ainsi que par NIOC et ses filiales. Par conséquent, Machine Sazi Arak participe aux programmes nucléaires et balistiques et fournit un appui au gouvernement iranien."
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-SHgWpt8jnkJtoqb9Aq4Mtc/"
     }
    ]
   },
@@ -3562,42 +3762,8 @@
    ]
   },
   "dmitry savelyev": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
-    {
-     "os_id": "Q19818061",
-     "name": "Dmitry Vladimirovich Savelyev",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru"
-     ],
-     "birth_date": "1968-03-08;1968-08-03",
-     "datasets": [
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Consolidated Travel Bans",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "New Zealand Russia Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "UK FCDO Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "\"(UE) 2022/396 du 09/03/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - (UE) 2022/1529 du 14/09/2022 (UE Ukraine intégrité territoriale - R (UE) 269/2014) - Membre du Conseil de la Fédération ayant ratifié les décisions du gouvernement concernant le \"\"traité d'amitié, de coopération et d'assistance mutuelle entre la Fédération de Russie et la République populaire de Donetsk et entre la Fédération de Russie et la République populaire de Louhansk\"\".\"",
-      "126/2018 - updated - 2018-05-14",
-      "176/2018 - excluded - 2018-06-21",
-      "2022/396 (OJ L80) - 2022/1529 (OJ L239)",
-      "637/2022 - active - 2022-09-07 - 2032-09-07"
-     ],
-     "url": "https://www.opensanctions.org/entities/Q19818061/"
-    },
     {
      "os_id": "Q19818062",
      "name": "Dmitry Ivanovich Saveliev",
@@ -4217,32 +4383,6 @@
     }
    ]
   },
-  "pavel korolev": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-nzb73oCrao83ueDEB5uCXp",
-     "name": "Pavel Eduardovich KOROLEV",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ru",
-      "ua"
-     ],
-     "birth_date": "1960-02-22",
-     "datasets": [
-      "Canadian Consolidated Autonomous Sanctions List",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "126/2018 - updated - 2018-05-14",
-      "176/2018 - active - 2018-06-21",
-      "Ukraine - Part 1 - 2019-03-15"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-nzb73oCrao83ueDEB5uCXp/"
-    }
-   ]
-  },
   "hamas": {
    "status": "confirmed",
    "matches": [
@@ -4282,88 +4422,6 @@
       "2023/1505 (OJ L184) - 2003/902/EC (OJ L340) - 2025/206 (L 202500206)"
      ],
      "url": "https://www.opensanctions.org/entities/NK-mgmfKXHzsq6m7L7XsHFTWT/"
-    }
-   ]
-  },
-  "ahmed mohamed yahya hamed": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-9M3nUpJWE92nEEEraJehTZ",
-     "name": "Hamed Dehghan",
-     "schema": "Person",
-     "score": 90.0,
-     "countries": [
-      "ir"
-     ],
-     "birth_date": "1985-02-06",
-     "datasets": [
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "NPWMD - Executive Order 13382 (Non-proliferation) - 2019-08-28"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-9M3nUpJWE92nEEEraJehTZ/"
-    },
-    {
-     "os_id": "NK-WRNxaVRCKDF9zikpJoxCUM",
-     "name": "Ahmed Afraah",
-     "schema": "Person",
-     "score": 90.0,
-     "countries": [
-      "mv"
-     ],
-     "birth_date": "1985-08-17",
-     "datasets": [
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "SDGT - Executive Order 13224 (Terrorism) - 2023-07-31"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-WRNxaVRCKDF9zikpJoxCUM/"
-    },
-    {
-     "os_id": "NK-NKAfQGcKFzeRHncqXwDi57",
-     "name": "Hamed Zargar Bab Aldashti",
-     "schema": "Person",
-     "score": 90.0,
-     "countries": [
-      "ae",
-      "ir"
-     ],
-     "birth_date": "1977-04-27",
-     "datasets": [
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "IFSR - Executive Order 13382 (Non-proliferation) - 2025-04-29"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-NKAfQGcKFzeRHncqXwDi57/"
-    },
-    {
-     "os_id": "NK-njaEFhuZrRqVhzyJZhGXvF",
-     "name": "Hamed Ghashghavi",
-     "schema": "Person",
-     "score": 90.0,
-     "countries": [
-      "ir"
-     ],
-     "birth_date": "1989-04-23",
-     "datasets": [
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "IFSR - Executive Order 13224 (Terrorism) - 2019-02-13"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-njaEFhuZrRqVhzyJZhGXvF/"
     }
    ]
   },
@@ -4635,7 +4693,7 @@
    ]
   },
   "moran security group": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-eQStdcgF763BDUkRNezydV",
@@ -4672,7 +4730,7 @@
    ]
   },
   "evgeny khodotov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-JaePGE9QGgusBoeF2A6GhQ",
@@ -4702,7 +4760,7 @@
    ]
   },
   "stroytransgaz": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-KqzE6QanuXvUsMrCBNj8f4",
@@ -4760,7 +4818,7 @@
    ]
   },
   "leonid gorbachev": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q13478424",
@@ -4782,7 +4840,7 @@
    ]
   },
   "alexander malkevich": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q4279423",
@@ -4821,7 +4879,7 @@
    ]
   },
   "sistema": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "NK-iug77aFLjrD5aszCuhtyhb",
@@ -4857,7 +4915,7 @@
    ]
   },
   "anatoly karazi": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q120854288",
@@ -4890,7 +4948,7 @@
    ]
   },
   "alexey milchakov": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q114267696",
@@ -4932,7 +4990,7 @@
    ]
   },
   "yan petrovsky": {
-   "status": "candidate",
+   "status": "confirmed",
    "matches": [
     {
      "os_id": "Q107586452",
