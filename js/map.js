@@ -935,7 +935,8 @@ const ForestLayer = L.GridLayer.extend({
       } catch (e) { done(e, tile); }
     };
     img.onerror = () => done(null, tile);
-    const z = coords.z;
+    // Tuiles de 512 px : à un zoom z de la carte, la grille est celle du zoom z − 1 en 256 px
+    const z = coords.z - 1;
     img.src = FOREST_URL.replace('{z}', z).replace('{x}', coords.x).replace('{y}', coords.y);
     return tile;
   },
@@ -949,12 +950,12 @@ function renderForest() {
     return;
   }
   if (!forestLayer) {
-    forestLayer = new ForestLayer({ tileSize: 512, zoomOffset: -1, minZoom: 2, maxNativeZoom: 12, opacity: 0.9,
+    forestLayer = new ForestLayer({ tileSize: 512, minZoom: 2, maxNativeZoom: 13, opacity: 0.9,
       attribution: 'Hansen / UMD / Google / USGS / NASA · <a href="https://www.globalforestwatch.org/" target="_blank" rel="noopener">Global Forest Watch</a>' });
   }
-  if (!map.hasLayer(forestLayer)) forestLayer.addTo(map);
   const years = forestRange().join('-');
-  if (years !== forestYears) { forestYears = years; forestLayer.redraw(); }
+  if (!map.hasLayer(forestLayer)) { forestYears = years; forestLayer.addTo(map); }
+  else if (years !== forestYears) { forestYears = years; forestLayer.redraw(); }
   if (legend) {
     legend.style.display = '';
     const [a, b] = forestRange();
