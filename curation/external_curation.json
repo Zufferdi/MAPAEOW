@@ -1,0 +1,3 @@
+{
+  "_doc": "Validation des correspondances avec d'autres bases (scripts/match_external.py, revue dans revue/external_review.md). Par entité puis par base — wikidata, war (War & Sanctions, renseignement militaire ukrainien), offshore (ICIJ Offshore Leaks) : 'confirm' = identifiants vérifiés, affichés dans l'index ; 'reject' = homonymes écartés, ne reviennent plus. Exemple : \"evgeny prigozhin\": { \"wikidata\": { \"confirm\": [\"Q20850503\"], \"reject\": [] } }. Les identifiants déjà confirmés comme sanctions (curation/sanctions_curation.json) sont confirmés d'office."
+}

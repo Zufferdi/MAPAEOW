@@ -86,6 +86,12 @@ def main() -> int:
     owned = {r["target"] for r in rel_doc.get("relations", [])
              if r.get("status") == "validated" and r.get("type") == "actionnaire_de"}
 
+    ext_path = Path("data/external.json")
+    try:
+        ext = json.loads(ext_path.read_text(encoding="utf-8")).get("entities", {})
+    except (FileNotFoundError, json.JSONDecodeError):
+        ext = {}
+
     out = []
     for e in ents:
         schema = "Person" if e.get("type") == "PERSON" else ("Company" if e["key"] in owned else "Organization")
@@ -104,6 +110,10 @@ def main() -> int:
             qids = [m["os_id"] for m in s.get("matches", []) if str(m.get("os_id", "")).startswith("Q")]
             if qids:
                 props["wikidataId"] = list(dict.fromkeys(qids))[:1]
+        # Identifiant Wikidata vérifié (scripts/match_external.py)
+        wd = [m["id"] for m in ((ext.get(e["key"]) or {}).get("wikidata") or {}).get("matches", [])]
+        if wd and "wikidataId" not in props:
+            props["wikidataId"] = wd[:1]
         out.append({"id": ent_id(e["key"]), "schema": schema, "properties": props})
 
     for a in arts:

@@ -250,6 +250,18 @@ jobs:
         continue-on-error: true
         run: python -u scripts/match_sanctions.py
 
+      - name: Croisement Wikidata, War & Sanctions, Offshore Leaks
+        # Sur schedule / dispatch : relecture des trois bases (Wikidata : 200 entités par run, 1 req/s).
+        # Sur push : réapplique seulement curation/external_curation.json. Non bloquant.
+        continue-on-error: true
+        timeout-minutes: 25
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] && [ -f data/external.json ]; then
+            python -u scripts/match_external.py --apply-only
+          else
+            python -u scripts/match_external.py
+          fi
+
       - name: État de la base (data/etat.json, page etat.html)
         continue-on-error: true
         run: python -u scripts/build_status.py
@@ -291,6 +303,9 @@ jobs:
           [ -d export ] && git add export/
           [ -d partage ] && git add -A partage/
           [ -f data/etat.json ] && git add data/etat.json
+          [ -f data/external.json ] && git add data/external.json
+          [ -f revue/external_review.md ] && git add revue/external_review.md
+          [ -f cache/wikidata.json ] && git add cache/wikidata.json
           [ -d cache ] && git ls-files --others --exclude-standard cache/ | xargs -r git add
           [ -d cache ] && git add -u cache/
           [ -f curation/place_aliases.json ] && git add curation/place_aliases.json

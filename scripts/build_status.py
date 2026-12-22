@@ -35,6 +35,7 @@ def main():
     archives = load("cache/archives.json", {}) or {}
     psum = (load("data/place_summaries.json", {}) or {}).get("summaries", {})
     esum = (load("data/entity_summaries.json", {}) or {}).get("summaries", {})
+    ext = load("data/external.json", {}) or {}
 
     arts = data["articles"]
     web = [a for a in arts if not (a.get("source") or {}).get("book")]
@@ -100,6 +101,7 @@ def main():
             "skipped": skipped,
         },
         "archives": {"archived": archived, "known": len(archives)},
+        "external": (ext.get("_meta") or {}).get("stats") or {},
         "lists": {
             "relations_to_review": [
                 {"id": r["id"], "source": names.get(r["source"], r["source"]), "type": r["type"],
