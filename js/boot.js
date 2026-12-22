@@ -20,6 +20,7 @@
   ENTITIES = entitiesResult;
   SUMMARIES = summariesResult;
   articlesById = Object.fromEntries(DATA.articles.map(a => [a.id, a]));
+  indexGroups();
   if (ENTITIES && ENTITIES.entities) {
     // Index pour lookup rapide par lieu
     entitiesByPlace = {};

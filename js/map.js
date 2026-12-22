@@ -77,7 +77,7 @@ function shouldSkipLanding() {
 
 function fillLandingStats(data) {
   const el = id => document.getElementById(id);
-  el('landing-stat-articles').textContent = data.articles.length;
+  el('landing-stat-articles').textContent = countInvestigations(data.articles);
   el('landing-stat-places').textContent = data.places.length;
   // Compte des pays uniques
   const countries = new Set(data.places.map(p => p.country).filter(c => c && c !== '—'));
@@ -359,9 +359,34 @@ function initMap() {
 // ============================================================
 // FILTRAGE
 // ============================================================
+// ------------------------------------------------------------
+// Traductions : une enquête peut exister en FR, EN et RU (data.json → a.group).
+// Filtre de langue = « version FR / EN / RU quand elle existe, sinon l'autre » :
+// une enquête publiée seulement en anglais reste visible en mode FR, une seule fois.
+// ------------------------------------------------------------
+let groupMembers = {};
+const LANG_FALLBACK = ['en', 'fr', 'ru'];
+function groupOf(a) { return a.group || a.id; }
+function indexGroups() {
+  groupMembers = {};
+  DATA.articles.forEach(a => { (groupMembers[groupOf(a)] = groupMembers[groupOf(a)] || []).push(a); });
+}
+function langOk(a, langs) {
+  langs = langs || state.filters.languages;
+  if (!langs.size || langs.has(a.lang)) return true;
+  const members = groupMembers[groupOf(a)] || [a];
+  if (members.some(m => langs.has(m.lang))) return false;   // la version choisie existe
+  const rank = l => { const i = LANG_FALLBACK.indexOf(l); return i < 0 ? 99 : i; };
+  const preferred = members.slice().sort((x, y) => rank(x.lang) - rank(y.lang) || x.id.localeCompare(y.id))[0];
+  return preferred === a;
+}
+function countInvestigations(articles) {
+  return new Set(articles.map(groupOf)).size;
+}
+
 function articleMatchesFilters(a, range) {
   if (state.filters.categories.size && !state.filters.categories.has(a.category)) return false;
-  if (state.filters.languages.size && !state.filters.languages.has(a.lang)) return false;
+  if (!langOk(a)) return false;
   const r = range !== undefined ? range : state.filters.dateRange;
   if (r) {
     const [s, e] = r;
@@ -410,7 +435,7 @@ function computeEmergingPlaces() {
     const a = articlesById[id];
     if (!a) return false;
     if (state.filters.categories.size && !state.filters.categories.has(a.category)) return false;
-    if (state.filters.languages.size && !state.filters.languages.has(a.lang)) return false;
+    if (!langOk(a)) return false;
     return true;
   };
 
@@ -502,7 +527,7 @@ function buildTooltipHtml(place) {
   const langFilter = state.filters.languages;
   const articlesAll = place.articles.map(aid => articlesById[aid]).filter(Boolean);
   const articles = (langFilter && langFilter.size > 0)
-    ? articlesAll.filter(a => langFilter.has(a.lang))
+    ? articlesAll.filter(a => langOk(a))
     : articlesAll;
   if (!articles.length) return `<strong>${escapeHtml(place.name)}</strong>`;
 
@@ -677,7 +702,8 @@ function renderStats(filteredPlaces, validArticleIds) {
   const totalMentions = filteredPlaces.reduce((acc, p) => acc + p.articles.length, 0);
   const filtersActive = state.filters.categories.size > 0 || state.filters.languages.size > 0 || state.filters.dateRange !== null;
   document.getElementById('stat-places').textContent = filteredPlaces.length;
-  document.getElementById('stat-articles').textContent = validArticleIds.size;
+  document.getElementById('stat-articles').textContent =
+    countInvestigations([...validArticleIds].map(id => articlesById[id]).filter(Boolean));
   document.getElementById('stat-mentions').textContent = totalMentions;
   document.querySelectorAll('.stats strong').forEach(el => el.classList.toggle('filtered', filtersActive));
 }
@@ -689,7 +715,7 @@ function renderFilterBar() {
   // Pour compteurs dynamiques, on calcule les comptes en simulant chaque filtre seul retiré
   // Mais simpler version : sur le subset actuel post-autres-filtres
   const articleEligibleForCat = a => {
-    if (state.filters.languages.size && !state.filters.languages.has(a.lang)) return false;
+    if (!langOk(a)) return false;
     if (state.filters.dateRange) {
       const [s, e] = state.filters.dateRange;
       if (a.date < s || a.date > e) return false;
@@ -738,6 +764,8 @@ function renderFilterBar() {
   const totalByLang = {}, dynByLang = {};
   for (const a of DATA.articles) {
     totalByLang[a.lang] = (totalByLang[a.lang] || 0) + 1;
+    // Compteur = articles publiés dans cette langue (les enquêtes sans
+    // version dans la langue choisie restent affichées dans leur langue d'origine)
     if (articleEligibleForLang(a)) dynByLang[a.lang] = (dynByLang[a.lang] || 0) + 1;
   }
   const langLabels = { fr: 'FR', en: 'EN', ru: 'RU', ar: 'AR' };
