@@ -909,7 +909,21 @@
     "keep": false
   },
   "bois rouge": {
-    "keep": false
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Bois Rouge (Wood International)",
+    "name_en": "Bois Rouge (Wood International)",
+    "notes": "Société forestière du groupe Wagner en Centrafrique, au cœur de l'enquête « Come follow the redwood trees » ; remplacée en 2024 par Ripperwood selon des sources d'AEOW.",
+    "aliases": [
+      "Bois Rouge",
+      "Wood International",
+      "Wood International sarlu"
+    ],
+    "detect": [
+      "Bois Rouge",
+      "Wood International",
+      "Wood International sarlu"
+    ]
   },
   "the russian embassy": {
     "keep": false
@@ -990,7 +1004,21 @@
     "keep": false
   },
   "ibac": {
-    "keep": false
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "IBAC (Centre international d'accélération des affaires)",
+    "name_en": "IBAC (International Business Acceleration Center)",
+    "notes": "Structure dirigée par Yulia Afanasyeva Berg, cofondée avec Andrey Gromov (GR Group) ; promeut les intérêts russes (énergie, construction) en Afrique.",
+    "aliases": [
+      "IBAC",
+      "International Business Acceleration Center",
+      "International Business Promotion Center"
+    ],
+    "detect": [
+      "IBAC",
+      "International Business Acceleration Center",
+      "International Business Promotion Center"
+    ]
   },
   "anacom": {
     "keep": false
@@ -1259,7 +1287,21 @@
     "keep": false
   },
   "psb": {
-    "keep": false
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Promsvyazbank (PSB)",
+    "name_en": "Promsvyazbank (PSB)",
+    "notes": "Banque russe sanctionnée au service du complexe militaro-industriel ; son numéro deux, Mikhaïl Dorofeev, est venu à Madagascar en janvier 2026.",
+    "aliases": [
+      "Promsvyazbank",
+      "Promsviazbank",
+      "PSB"
+    ],
+    "detect": [
+      "Promsvyazbank",
+      "Promsviazbank",
+      "PSB"
+    ]
   },
   "aruci": {
     "keep": false
@@ -3111,15 +3153,6 @@
     "canonical_name": "NORINCO",
     "notes": "Groupe chinois d'armement d'État, associé aux transferts de technologie militaire russo-chinois."
   },
-  "michael randrianirina": {
-    "keep": true,
-    "canonical_name": "Michael Randrianirina",
-    "notes": "Colonel à la tête de l'unité CAPSAT, devenu président de Madagascar en octobre 2025 ; rencontre l'ambassadeur russe quatre jours après sa prestation de serment.",
-    "aliases": [
-      "Randrianirina",
-      "randrianirina"
-    ]
-  },
   "siteny randrianasoloniaiko": {
     "keep": true,
     "canonical_name": "Siteny Randrianasoloniaiko",
@@ -4092,8 +4125,7 @@
     "name_en": "Rapid Support Forces (RSF)",
     "notes": "Force paramilitaire soudanaise de Mohamed Hamdan Dagalo (« Hemetti »), approvisionnée en armes via la Libye selon des informations relayées en 2023.",
     "aliases": [
-      "Rapid Support Forces",
-      "RSF"
+      "Rapid Support Forces"
     ]
   },
   "pravda": {
@@ -4202,8 +4234,9 @@
     "type": "PERSON",
     "canonical_name": "Michaël Randrianirina",
     "name_en": "Michaël Randrianirina",
-    "notes": "Colonel, chef du CAPSAT, président de Madagascar depuis octobre 2025 ; reçu à Moscou en février 2026.",
+    "notes": "Colonel à la tête de l'unité CAPSAT, président de Madagascar depuis octobre 2025 ; rencontre l'ambassadeur russe quatre jours après sa prestation de serment, puis est reçu à Moscou en février 2026.",
     "aliases": [
+      "Michael Randrianirina",
       "michael randrianirina"
     ]
   },
@@ -4679,5 +4712,271 @@
   "the 102nd motorised infantry regiment": {
     "keep": false,
     "_motif": "Mention incidente."
+  },
+  "oneclickvisa": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "OneClickVisa",
+    "name_en": "OneClickVisa",
+    "notes": "Service de visas pour la Russie (oneclickvisa.pro, renommé ReloCare), façade d'une infrastructure de recrutement d'Africains pour l'armée russe ; opéré par Skala Technologies LLC selon l'enquête Human Networks.",
+    "aliases": [
+      "OneClickVisa",
+      "One Click Visa",
+      "ReloCare"
+    ],
+    "detect": [
+      "OneClickVisa",
+      "One Click Visa",
+      "ReloCare"
+    ]
+  },
+  "zw today": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "ZW Today",
+    "name_en": "ZW Today",
+    "notes": "Site d'information synthétique créé en mai 2026 avec Afri Beat et Zim Daily, rattaché à l'infrastructure de recrutement OneClickVisa.",
+    "aliases": [
+      "ZW Today"
+    ],
+    "detect": [
+      "ZW Today"
+    ]
+  },
+  "dosaaf": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "DOSAAF",
+    "name_en": "DOSAAF",
+    "notes": "Société volontaire d'assistance à l'armée, à l'aviation et à la flotte (Russie) ; sa branche du Tatarstan est la principale source de revenus du recruteur Ramsar LLC.",
+    "aliases": [
+      "DOSAAF",
+      "ДОСААФ"
+    ],
+    "detect": [
+      "DOSAAF",
+      "ДОСААФ"
+    ]
+  },
+  "mpal": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "MPAL (Mouvement panafricain pour une Afrique libre)",
+    "name_en": "MPAL (Pan-African Movement for a Free Africa)",
+    "notes": "Structure centrafricaine qui a remplacé le CICAUSAC, dirigée par Socrate Gutenberg Taramboye ; financée en partie par Politology selon ses documents internes.",
+    "aliases": [
+      "MPAL",
+      "Mouvement Panafricain pour une Afrique Libre"
+    ],
+    "detect": [
+      "MPAL",
+      "Mouvement Panafricain pour une Afrique Libre"
+    ]
+  },
+  "perspective sahélienne": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "La Perspective Sahélienne",
+    "name_en": "La Perspective Sahélienne",
+    "notes": "Organisation malienne issue d'African Initiative, dirigée par le blogueur Mahmadou Bah, active autour de la Maison russe de Bamako.",
+    "aliases": [
+      "Perspective Sahélienne",
+      "Perspective Sahelienne"
+    ],
+    "detect": [
+      "Perspective Sahélienne",
+      "Perspective Sahelienne"
+    ]
+  },
+  "galaxy panafricaine": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Galaxy Panafricaine",
+    "name_en": "Galaxy Panafricaine",
+    "notes": "Mouvement centrafricain à l'origine en 2026 d'une campagne contre l'Église catholique, relayée par Radio Lengo Songo.",
+    "aliases": [
+      "Galaxy Panafricaine"
+    ],
+    "detect": [
+      "Galaxy Panafricaine"
+    ]
+  },
+  "ndjoni songo": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Ndjoni Songo",
+    "name_en": "Ndjoni Songo",
+    "notes": "Média centrafricain présent dans les budgets de Politology ; relaie ses campagnes, notamment contre Joseph Figueira et des diplomates français.",
+    "aliases": [
+      "Ndjoni Songo",
+      "Njoni Songo"
+    ],
+    "detect": [
+      "Ndjoni Songo",
+      "Njoni Songo"
+    ]
+  },
+  "globus": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "GlobUS",
+    "name_en": "GlobUS",
+    "notes": "Plateforme reprenant l'ancienne équipe d'AFRIC, utilisée par Yulia Afanasyeva Berg pour ses missions en Afrique (Afrique du Sud).",
+    "aliases": [
+      "GlobUS"
+    ],
+    "detect": [
+      "GlobUS"
+    ]
+  },
+  "aftrade": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Aftrade",
+    "name_en": "Aftrade",
+    "notes": "Société d'Alexandre Zingman (Aftrade DMCC) ; a obtenu en 2025 à Madagascar un contrat de 30,8 millions d'euros hors appel d'offres. Maison mère de Bison Agro Machinery.",
+    "aliases": [
+      "Aftrade"
+    ],
+    "detect": [
+      "Aftrade"
+    ]
+  },
+  "liberty madagascar": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Liberty Madagascar",
+    "name_en": "Liberty Madagascar",
+    "notes": "Société détenue depuis 2012 par Siteny Randrianasoloniaiko et son fils.",
+    "aliases": [
+      "Liberty Madagascar"
+    ],
+    "detect": [
+      "Liberty Madagascar"
+    ]
+  },
+  "rpmu": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "RPMU (Réveil patriotique de Madagascar uni)",
+    "name_en": "RPMU (Patriotic Awakening of United Madagascar)",
+    "notes": "Parti pro-russe lancé en mars 2026 par Richard Rakotonirina, Liva Velondrazana et Eulalie Yvette Bodosoa ; promu par African Initiative.",
+    "aliases": [
+      "RPMU",
+      "Réveil Patriotique de Madagascar Uni"
+    ],
+    "detect": [
+      "RPMU",
+      "Réveil Patriotique de Madagascar Uni"
+    ]
+  },
+  "fraternité madagascar-russie": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Fraternité Madagascar-Russie",
+    "name_en": "Madagascar-Russia Fraternity",
+    "notes": "Association d'amitié dirigée par Mahazaka Solofonantenaina, qui a fondé le parti pro-russe Madagascar Uni.",
+    "aliases": [
+      "Fraternité Madagascar-Russie"
+    ],
+    "detect": [
+      "Fraternité Madagascar-Russie"
+    ]
+  },
+  "alexander malkevich": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Alexandre Malkevitch",
+    "name_en": "Alexander Malkevich",
+    "notes": "Ancien membre d'Africa Politology à l'époque de Prigojine, sous sanctions internationales ; auteur en 2025 d'un documentaire de propagande visant les Églises occidentales.",
+    "aliases": [
+      "Alexander Malkevich",
+      "Alexandre Malkevitch",
+      "Malkevich"
+    ],
+    "detect": [
+      "Alexander Malkevich",
+      "Alexandre Malkevitch",
+      "Malkevich"
+    ]
+  },
+  "leonid gorbachev": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Léonide Gorbatchev (« Léonide de Kline »)",
+    "name_en": "Leonid Gorbachev (\"Leonid of Klin\")",
+    "notes": "Métropolite orthodoxe russe, ancien exarque pour l'Afrique (2021-2023), surnommé « le Prigojine en soutane » pour ses liens avec le groupe Wagner.",
+    "aliases": [
+      "Leonid Gorbachev",
+      "Leonid of Klin",
+      "Léonide de Kline"
+    ],
+    "detect": [
+      "Leonid Gorbachev",
+      "Leonid of Klin",
+      "Léonide de Kline"
+    ]
+  },
+  "socrate gutenberg taramboye": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Socrate Gutenberg Taramboye",
+    "name_en": "Socrate Gutenberg Taramboye",
+    "notes": "Responsable de la jeunesse catholique centrafricaine, dirigeant du CICAUSAC puis du MPAL ; relaie des campagnes conçues par Politology (contre les ONG américaines, pour Alabuga).",
+    "aliases": [
+      "Socrate Gutenberg Taramboye",
+      "Taramboye"
+    ],
+    "detect": [
+      "Socrate Gutenberg Taramboye",
+      "Taramboye"
+    ]
+  },
+  "alexander volkhonsky": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Alexandre Volkhonsky",
+    "name_en": "Alexander Volkhonsky",
+    "notes": "Figure de la sphère Prigojine, impliqué dans les camps d'entraînement de la guerre hybride en Europe (Moldavie) ; en contact avec Valery Zakharov en Centrafrique.",
+    "aliases": [
+      "Alexandre Volkhonsky",
+      "Alexander Volkhonsky",
+      "Volkhonsky"
+    ],
+    "detect": [
+      "Alexandre Volkhonsky",
+      "Alexander Volkhonsky",
+      "Volkhonsky"
+    ]
+  },
+  "igor khimich": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Igor Khimitch",
+    "name_en": "Igor Khimich",
+    "notes": "Proche associé d'Ilan Shor, représentant d'A7 LLC ; à Madagascar en janvier 2026 avec Mikhaïl Dorofeev.",
+    "aliases": [
+      "Igor Khimich",
+      "Igor Khimitch"
+    ],
+    "detect": [
+      "Igor Khimich",
+      "Igor Khimitch"
+    ]
+  },
+  "sber": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Sber (Sberbank)",
+    "name_en": "Sber (Sberbank)",
+    "notes": "Banque publique russe sanctionnée ; a signé au printemps 2026 un partenariat avec Madagascar, négocié notamment par Roman Medvedev.",
+    "aliases": [
+      "Sber",
+      "Sberbank"
+    ],
+    "detect": [
+      "Sber",
+      "Sberbank"
+    ]
   }
 }

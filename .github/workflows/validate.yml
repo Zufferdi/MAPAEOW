@@ -40,7 +40,7 @@ jobs:
           python - <<'PY'
           import json, sys
           errs = []
-          for name, allowed in [("entities_curation.json", {"keep", "aliases", "canonical_name", "name_en", "type", "notes", "_motif", "homonyms"}),
+          for name, allowed in [("entities_curation.json", {"keep", "aliases", "canonical_name", "name_en", "type", "notes", "_motif", "homonyms", "detect"}),
                                 ("sanctions_curation.json", {"confirm", "reject", "note"})]:
               data = json.load(open(name, encoding="utf-8"))
               for key, val in data.items():
@@ -57,6 +57,28 @@ jobs:
                           errs.append(f"{name} › {key!r} : homonyme {target!r} sans entrée propre (nom, note)")
                   if val.get("type") not in (None, "PERSON", "ORG"):
                       errs.append(f"{name} › {key!r} : type doit être PERSON ou ORG")
+          # Relations : types connus, entités et enquêtes existantes, statut valide
+          rel = json.load(open("relations.json", encoding="utf-8"))
+          ents = {e["key"] for e in json.load(open("entities.json", encoding="utf-8"))["entities"]}
+          arts = {a["id"] for a in json.load(open("data.json", encoding="utf-8"))["articles"]}
+          ids = set()
+          for r in rel.get("relations", []):
+              rid = r.get("id", "?")
+              if rid in ids:
+                  errs.append(f"relations.json › {rid} : identifiant en double")
+              ids.add(rid)
+              if r.get("type") not in rel.get("types", {}):
+                  errs.append(f"relations.json › {rid} : type inconnu {r.get('type')!r}")
+              if r.get("status") not in ("proposed", "validated", "rejected"):
+                  errs.append(f"relations.json › {rid} : status doit être proposed, validated ou rejected")
+              if r.get("status") == "validated":
+                  for side in ("source", "target"):
+                      if r.get(side) not in ents:
+                          errs.append(f"relations.json › {rid} : {side} {r.get(side)!r} absente de l'index (entité renommée ou écartée ?)")
+              if r.get("article") not in arts:
+                  errs.append(f"relations.json › {rid} : enquête {r.get('article')!r} introuvable")
+              if not r.get("evidence"):
+                  errs.append(f"relations.json › {rid} : passage (evidence) manquant")
           print("\n".join(errs) or "Curation cohérente.")
           sys.exit(1 if errs else 0)
           PY

@@ -16,6 +16,7 @@ const state = {
 };
 
 let sanctionsByKey = {};       // ../sanctions.json, uniquement status=confirmed
+let delistedByKey = {};        // status=delisted : plus sur aucune liste (sanction levée)
 let sanctionsMeta = {};
 let articlesById = {};         // chargé depuis ../data.json pour avoir les titres/dates
 let placesById = {};
@@ -38,14 +39,18 @@ const UI = {
         inv1: 'enquête', invN: 'enquêtes', back: '← Retour', print: 'Exporter / Imprimer', copy: 'Copier le lien',
         copied: '✓ Copié', entities: 'entités', none: 'Aucune entité ne correspond aux filtres.',
         pick: 'Sélectionne une entité pour voir sa fiche, ses articles et ses liens.',
-        search: 'Rechercher une personne, une organisation…' },
+        search: 'Rechercher une personne, une organisation…',
+        relations: 'Relations établies par les enquêtes', source: 'Source',
+        relHint: 'Chaque relation est tirée d\'une enquête publiée et relue par l\'équipe.' },
   en: { person: 'Person', org: 'Organization', persons: 'People', orgs: 'Organizations',
         mentions: 'Mentions', places: 'Related places', ents: 'Related entities', period: 'Period',
         langs: 'Languages', coPlaces: 'Co-mentioned places', coEnts: 'Co-mentioned entities',
         inv1: 'investigation', invN: 'investigations', back: '← Back', print: 'Export / Print', copy: 'Copy link',
         copied: '✓ Copied', entities: 'entities', none: 'No entity matches the filters.',
         pick: 'Select an entity to see its card, articles and links.',
-        search: 'Search for a person, an organization…' },
+        search: 'Search for a person, an organization…',
+        relations: 'Relations established by the investigations', source: 'Source',
+        relHint: 'Each relation comes from a published investigation and was reviewed by the team.' },
 };
 function u(k) { return (UI[LANG] || UI.fr)[k]; }
 
@@ -93,6 +98,7 @@ async function loadAll() {
       sanctionsMeta = sData._meta || {};
       Object.entries(sData.entities || {}).forEach(([k, v]) => {
         if (v && v.status === 'confirmed' && (v.matches || []).length) sanctionsByKey[k] = v;
+        if (v && v.status === 'delisted') delistedByKey[k] = v;
       });
     }
 
@@ -441,6 +447,23 @@ function renderDetail() {
       })()}
 
       ${(() => {
+        const old = delistedByKey[ent.key];
+        if (!old || sanctionsByKey[ent.key]) return '';
+        const en = LANG === 'en';
+        const lists = [...new Set((old.matches || []).flatMap(m => m.datasets || []))];
+        return `
+        <div class="detail-section">
+          <div class="detail-section-title">${en ? 'Formerly sanctioned' : 'Anciennement sanctionné(e)'}</div>
+          <div class="sanction-delisted">
+            ${en ? 'No longer on any sanctions list tracked by OpenSanctions' : 'Ne figure plus sur aucune liste de sanctions suivie par OpenSanctions'}
+            ${old.since ? `(${en ? 'noted on' : 'constaté le'} ${escapeHtml(old.since)})` : ''}.
+            ${lists.length ? `<br>${en ? 'Last known lists' : 'Dernières listes connues'} : ${lists.map(escapeHtml).join(', ')}` : ''}
+          </div>
+          <div class="sanction-source">${en ? 'Source' : 'Source'} : <a href="https://www.opensanctions.org/" target="_blank" rel="noopener">OpenSanctions</a> (CC BY-NC 4.0)</div>
+        </div>`;
+      })()}
+
+      ${(() => {
         const sanc = sanctionsByKey[ent.key];
         if (!sanc) return '';
         const en = LANG === 'en';
@@ -465,6 +488,29 @@ function renderDetail() {
       <div class="detail-section">
         <div class="detail-section-title">${u('langs')}</div>
         ${langPills}
+      </div>` : ''}
+
+      ${(ent.relations || []).length ? `
+      <div class="detail-section">
+        <div class="detail-section-title" title="${escapeHtml(u('relHint'))}">${u('relations')}</div>
+        <ul class="relations-list">
+          ${ent.relations.slice().sort((x, y) => x.type.localeCompare(y.type) || x.other_name.localeCompare(y.other_name)).map(r => {
+            const T = (state.meta.relation_types || {})[r.type] || {};
+            const verb = r.dir === 'out' ? (T[LANG] || T.fr || r.type) : (T[LANG + '_inv'] || T.fr_inv || r.type);
+            const otherEnt = state.entities.find(x => x.key === r.other);
+            const otherName = (LANG === 'en' && r.other_name_en) || r.other_name;
+            return `<li class="relation">
+              <span class="relation-verb">${escapeHtml(verb)}</span>
+              <button class="related-pill entity" data-type="${otherEnt ? otherEnt.type : 'ORG'}" data-jump-key="${escapeHtml(r.other)}">${escapeHtml(otherName)}</button>
+              ${r.period ? `<span class="relation-period">${escapeHtml(r.period)}</span>` : ''}
+              <details class="relation-source">
+                <summary>${u('source')} : ${escapeHtml(r.article_title || r.article)}${r.from ? (LANG === 'en' ? ' (PDF report)' : ' (rapport PDF)') : ''}</summary>
+                <blockquote>${escapeHtml(r.evidence)}</blockquote>
+                ${r.article_url ? `<a href="${escapeHtml(r.article_url)}" target="_blank" rel="noopener">${LANG === 'en' ? 'Read the investigation' : 'Lire l\'enquête'} →</a>` : ''}
+              </details>
+            </li>`;
+          }).join('')}
+        </ul>
       </div>` : ''}
 
       ${coPlaces.length ? `

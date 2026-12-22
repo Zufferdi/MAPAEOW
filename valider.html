@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Valider les relations · MAPAEOW</title>
+<style>
+  :root {
+    --bg: #0a0b0e; --bg-elev: #13151a; --bg-elev-2: #1a1d24;
+    --border: #262932; --text: #e6e7ea; --text-dim: #a3a7b1; --text-faint: #80848f;
+    --accent: #ff8a3d; --accent-soft: rgba(255,138,61,0.12);
+    --ok: #9aff8a; --err: #ff6b6b;
+    --sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+  main { max-width: 900px; margin: 0 auto; padding: 40px 24px 120px; }
+  h1 { font-size: 28px; font-weight: 500; margin: 0 0 6px; }
+  .sub { color: var(--text-dim); margin: 0 0 24px; }
+  a { color: var(--accent); }
+  .card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 8px; padding: 18px 20px; margin-bottom: 16px; }
+  .card h2 { font-size: 12px; font-family: var(--mono); font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 10px; }
+  input, select { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 7px 10px; font: inherit; font-size: 14px; }
+  input[type=password] { width: 100%; font-family: var(--mono); font-size: 13px; }
+  input:focus, select:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button { background: var(--bg-elev-2); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 7px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+  button:hover { border-color: var(--text-dim); }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #111; font-weight: 600; }
+  button:disabled { opacity: 0.45; cursor: not-allowed; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .status { font-family: var(--mono); font-size: 13px; color: var(--text-dim); white-space: pre-wrap; min-height: 1.4em; }
+  .status.ok { color: var(--ok); } .status.err { color: var(--err); }
+  .filters { position: sticky; top: 0; z-index: 5; background: rgba(10,11,14,0.96); padding: 12px 0; border-bottom: 1px solid var(--border); margin-bottom: 16px; backdrop-filter: blur(4px); }
+  .counts { font-family: var(--mono); font-size: 12px; color: var(--text-faint); margin-left: auto; }
+  .rel { background: var(--bg-elev); border: 1px solid var(--border); border-left: 3px solid var(--border); border-radius: 6px; padding: 14px 16px; margin-bottom: 12px; }
+  .rel.validated { border-left-color: var(--ok); }
+  .rel.rejected { border-left-color: var(--err); opacity: 0.6; }
+  .rel.changed { box-shadow: 0 0 0 1px var(--accent); }
+  .rel-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 15px; }
+  .ent { font-weight: 600; }
+  .rel-head select { padding: 4px 8px; font-size: 13px; font-family: var(--mono); }
+  .rel-head input.period { width: 140px; padding: 4px 8px; font-size: 13px; }
+  .rel-id { font-family: var(--mono); font-size: 11px; color: var(--text-faint); margin-left: auto; }
+  blockquote { margin: 10px 0 8px; padding: 8px 12px; border-left: 2px solid var(--border); color: var(--text-dim); font-style: italic; line-height: 1.5; background: var(--bg); border-radius: 0 4px 4px 0; }
+  blockquote mark { background: var(--accent-soft); color: var(--text); font-style: normal; padding: 0 2px; }
+  .rel-foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; }
+  .rel-foot .src { color: var(--text-faint); margin-right: auto; }
+  .b-ok.on { background: rgba(154,255,138,0.15); border-color: var(--ok); color: var(--ok); }
+  .b-no.on { background: rgba(255,107,107,0.12); border-color: var(--err); color: var(--err); }
+  .savebar { position: fixed; left: 0; right: 0; bottom: 0; background: var(--bg-elev); border-top: 1px solid var(--accent); padding: 12px 24px; display: none; }
+  .savebar.show { display: block; }
+  .savebar .inner { max-width: 900px; margin: 0 auto; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .hint { color: var(--text-faint); font-size: 13px; }
+  details summary { cursor: pointer; color: var(--text-dim); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Valider les relations</h1>
+  <p class="sub">Relations entre personnes et organisations proposées à partir des enquêtes. Seules les relations
+    <strong>validées</strong> apparaissent dans <a href="./entities/">l'index</a>. Règle : la relation doit être
+    établie par le passage cité, sans déduction.</p>
+
+  <div class="card" id="token-card">
+    <h2>Clé GitHub</h2>
+    <div id="token-state" class="hint"></div>
+    <details id="token-form">
+      <summary>Ajouter ou changer la clé</summary>
+      <p class="hint">La même clé que pour la page <a href="./actualiser.html">Actualiser</a> (droit « Contents : Read and write » sur
+        Zufferdi/MAPAEOW). Elle reste dans ce navigateur uniquement.</p>
+      <div class="row"><input type="password" id="token" placeholder="github_pat_…" autocomplete="off" style="flex:1">
+        <button id="token-save">Enregistrer</button><button id="token-del">Effacer</button></div>
+    </details>
+  </div>
+
+  <div class="filters">
+    <div class="row">
+      <select id="f-status">
+        <option value="proposed">À valider</option>
+        <option value="validated">Validées</option>
+        <option value="rejected">Écartées</option>
+        <option value="">Toutes</option>
+      </select>
+      <select id="f-series"><option value="">Toutes les séries</option></select>
+      <input id="f-q" type="search" placeholder="Filtrer (nom, enquête…)">
+      <span class="counts" id="counts"></span>
+    </div>
+  </div>
+
+  <div id="status" class="status"></div>
+  <div id="list"></div>
+</main>
+
+<div class="savebar" id="savebar">
+  <div class="inner">
+    <strong id="pending"></strong>
+    <button class="primary" id="save">Enregistrer dans le dépôt</button>
+    <button id="discard">Annuler les modifications</button>
+    <span class="status" id="save-status"></span>
+  </div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+  const REPO = 'Zufferdi/MAPAEOW', BRANCH = 'main', PATH = 'relations.json', GH = 'https://api.github.com';
+  const TOKEN_KEY = 'mapaeow_gh_token';
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const getToken = () => { try { return localStorage.getItem(TOKEN_KEY) || ''; } catch (e) { return ''; } };
+  const setToken = v => { try { v ? localStorage.setItem(TOKEN_KEY, v) : localStorage.removeItem(TOKEN_KEY); } catch (e) {} };
+  const b64dec = b64 => { const bin = atob(b64.replace(/\s/g, '')); const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new TextDecoder('utf-8').decode(u); };
+  const b64enc = str => { const b = new TextEncoder().encode(str); let s = ''; for (let i = 0; i < b.length; i += 0x8000) s += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000)); return btoa(s); };
+  const ghH = extra => ({ 'X-GitHub-Api-Version': '2022-11-28', Authorization: `Bearer ${getToken()}`, ...extra });
+  const ghErr = code => new Error({ 401: 'clé GitHub invalide ou expirée.', 403: 'la clé n\'a pas le droit d\'écrire (Contents : Read and write).', 404: 'fichier ou dépôt introuvable avec cette clé.' }[code] || `GitHub a répondu ${code}.`);
+
+  let doc = null, ents = {}, arts = {};
+  const edits = new Map();   // id -> {status?, type?, period?, source?, target?}
+
+  function status(msg, cls) { const s = $('status'); s.textContent = msg || ''; s.className = 'status' + (cls ? ' ' + cls : ''); }
+
+  async function ghRead() {
+    const r = await fetch(`${GH}/repos/${REPO}/contents/${PATH}?ref=${BRANCH}`, { cache: 'no-store', credentials: 'omit', headers: ghH({ Accept: 'application/vnd.github.object+json' }) });
+    if (!r.ok) throw ghErr(r.status);
+    const info = await r.json();
+    return { sha: info.sha, json: JSON.parse(b64dec(info.content)) };
+  }
+
+  async function load() {
+    status('Chargement…');
+    const [e, d] = await Promise.all([
+      fetch('./entities.json', { cache: 'no-store' }).then(r => r.json()).catch(() => ({ entities: [] })),
+      fetch('./data.json', { cache: 'no-store' }).then(r => r.json()).catch(() => ({ articles: [] })),
+    ]);
+    (e.entities || []).forEach(x => { ents[x.key] = x; });
+    (d.articles || []).forEach(a => { arts[a.id] = a; });
+    // Version à jour depuis GitHub si une clé est présente, sinon la version publiée
+    try {
+      doc = getToken() ? (await ghRead()).json : await fetch('./relations.json', { cache: 'no-store' }).then(r => r.json());
+    } catch (err) {
+      status('Lecture via GitHub impossible (' + err.message + ') : version publiée affichée.', 'err');
+      doc = await fetch('./relations.json', { cache: 'no-store' }).then(r => r.json());
+    }
+    const prefixes = [...new Set(doc.relations.map(r => r.id.split('-')[0]))].sort();
+    $('f-series').innerHTML = '<option value="">Toutes les séries</option>' + prefixes.map(p => `<option value="${esc(p)}">${esc(p)}</option>`).join('');
+    status('');
+    render();
+  }
+
+  const current = r => ({ ...r, ...(edits.get(r.id) || {}) });
+  const name = k => (ents[k] && ents[k].name) || k;
+
+  function highlight(text, r) {
+    let h = esc(text);
+    const names = new Set();
+    [r.source, r.target].forEach(k => {
+      const e = ents[k]; if (!e) return;
+      [e.name, e.name_en, k].forEach(n => { if (n) names.add(n.replace(/\s*\(.*?\)/, '').trim()); });
+    });
+    [...names].filter(n => n.length >= 3).sort((a, b) => b.length - a.length).forEach(n => {
+      const re = new RegExp('(' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+      h = h.replace(re, '<mark>$1</mark>');
+    });
+    return h;
+  }
+
+  function render() {
+    const fs = $('f-status').value, fp = $('f-series').value, q = $('f-q').value.trim().toLowerCase();
+    const all = doc.relations.map(current);
+    const shown = all.filter(r => (!fs || r.status === fs) && (!fp || r.id.startsWith(fp + '-')) &&
+      (!q || [name(r.source), name(r.target), r.evidence, (arts[r.article] || {}).title, r.id].join(' ').toLowerCase().includes(q)));
+    const c = s => all.filter(r => r.status === s).length;
+    $('counts').textContent = `${c('proposed')} à valider · ${c('validated')} validées · ${c('rejected')} écartées`;
+    const types = doc.types || {};
+    $('list').innerHTML = shown.map(r => {
+      const a = arts[r.article] || {};
+      const opts = Object.entries(types).map(([k, v]) => `<option value="${k}" ${k === r.type ? 'selected' : ''}>${esc(v.fr)}</option>`).join('');
+      return `<div class="rel ${r.status}${edits.has(r.id) ? ' changed' : ''}" data-id="${esc(r.id)}">
+        <div class="rel-head">
+          <span class="ent">${esc(name(r.source))}</span>
+          <select data-f="type" aria-label="Type de relation">${opts}</select>
+          <span class="ent">${esc(name(r.target))}</span>
+          <button data-a="swap" title="Inverser le sens">⇄</button>
+          <input class="period" data-f="period" value="${esc(r.period || '')}" placeholder="période" aria-label="Période">
+          <span class="rel-id">${esc(r.id)}</span>
+        </div>
+        <blockquote>${highlight(r.evidence, r)}</blockquote>
+        <div class="rel-foot">
+          <span class="src">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title || r.article)}</a>` : esc(r.article)} ${a.date ? '· ' + esc(a.date) : ''}${r.from ? ' · <em>rapport PDF lié</em>' : ''}</span>
+          <button class="b-ok ${r.status === 'validated' ? 'on' : ''}" data-a="validated">✓ Valider</button>
+          <button class="b-no ${r.status === 'rejected' ? 'on' : ''}" data-a="rejected">✗ Écarter</button>
+          ${r.status !== 'proposed' ? '<button data-a="proposed" title="Remettre à valider">↺</button>' : ''}
+        </div>
+      </div>`;
+    }).join('') || '<p class="hint">Aucune relation pour ces filtres.</p>';
+    const n = edits.size;
+    $('savebar').classList.toggle('show', n > 0);
+    $('pending').textContent = `${n} modification${n > 1 ? 's' : ''} non enregistrée${n > 1 ? 's' : ''}`;
+    $('save').disabled = !getToken();
+    $('save').title = getToken() ? '' : 'Ajoutez d\'abord la clé GitHub (en haut de la page)';
+  }
+
+  function edit(id, patch) {
+    const orig = doc.relations.find(r => r.id === id);
+    const next = { ...(edits.get(id) || {}), ...patch };
+    // Retire ce qui revient à l'état d'origine
+    Object.keys(next).forEach(k => { if (next[k] === orig[k]) delete next[k]; });
+    Object.keys(next).length ? edits.set(id, next) : edits.delete(id);
+    render();
+  }
+
+  $('list').addEventListener('click', e => {
+    const b = e.target.closest('button[data-a]'); if (!b) return;
+    const id = b.closest('.rel').dataset.id, r = current(doc.relations.find(x => x.id === id));
+    if (b.dataset.a === 'swap') edit(id, { source: r.target, target: r.source });
+    else edit(id, { status: b.dataset.a });
+  });
+  $('list').addEventListener('change', e => {
+    const f = e.target.dataset.f; if (!f) return;
+    edit(e.target.closest('.rel').dataset.id, { [f]: e.target.value.trim() });
+  });
+  ['f-status', 'f-series'].forEach(id => $(id).addEventListener('change', render));
+  $('f-q').addEventListener('input', render);
+
+  $('discard').addEventListener('click', () => { if (confirmDiscard()) { edits.clear(); render(); } });
+  function confirmDiscard() { return edits.size === 0 || window.confirm('Annuler toutes les modifications non enregistrées ?'); }
+
+  $('save').addEventListener('click', async () => {
+    const s = $('save-status'); s.className = 'status'; s.textContent = 'Enregistrement…';
+    $('save').disabled = true;
+    try {
+      for (let attempt = 0; attempt < 2; attempt++) {
+        // Relit la dernière version et n'applique que nos modifications (pas d'écrasement)
+        const { sha, json } = await ghRead();
+        let nv = 0, nr = 0, nm = 0;
+        json.relations.forEach(r => {
+          const p = edits.get(r.id); if (!p) return;
+          Object.assign(r, p);
+          if (p.status === 'validated') nv++; else if (p.status === 'rejected') nr++; else nm++;
+        });
+        const msg = `Relations : ${nv} validée(s), ${nr} écartée(s)${nm ? `, ${nm} modifiée(s)` : ''} (page de validation)`;
+        const r = await fetch(`${GH}/repos/${REPO}/contents/${PATH}`, {
+          method: 'PUT', cache: 'no-store', credentials: 'omit',
+          headers: ghH({ Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' }),
+          body: JSON.stringify({ message: msg, content: b64enc(JSON.stringify(json, null, 2) + '\n'), branch: BRANCH, sha }),
+        });
+        if (r.ok) { doc = json; edits.clear(); render(); s.className = 'status ok'; s.textContent = ''; status('✓ Enregistré. L\'index sera mis à jour dans une dizaine de minutes.', 'ok'); return; }
+        if (r.status !== 409 || attempt === 1) throw ghErr(r.status);
+      }
+    } catch (err) {
+      s.className = 'status err'; s.textContent = '✗ ' + err.message;
+    } finally { $('save').disabled = !getToken(); }
+  });
+
+  window.addEventListener('beforeunload', e => { if (edits.size) { e.preventDefault(); e.returnValue = ''; } });
+
+  function showToken() {
+    const t = getToken();
+    $('token-state').textContent = t ? 'Clé présente dans ce navigateur : les modifications peuvent être enregistrées.' : 'Pas de clé : consultation seulement.';
+    $('token-form').open = !t;
+  }
+  $('token-save').addEventListener('click', () => { const v = $('token').value.trim(); if (v) { setToken(v); $('token').value = ''; showToken(); load(); } });
+  $('token-del').addEventListener('click', () => { setToken(''); showToken(); render(); });
+  showToken();
+  load().catch(err => status('✗ ' + err.message, 'err'));
+})();
+</script>
+</body>
+</html>

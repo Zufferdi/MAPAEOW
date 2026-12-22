@@ -1,5 +1,30 @@
 {
   "_doc": "Corrections manuelles du rapprochement des traductions (translations.py). pairs : forcer deux slugs comme versions d'une même enquête. separate : empêcher deux slugs d'être reliés.",
-  "pairs": [],
+  "pairs": [
+    [
+      "dig-dig-baby-russian-gold-tales-in-central-africa",
+      "allez-creuse-bebe-contes-russes-de-lor-en-afrique-centrale"
+    ],
+    [
+      "faces-of-the-gpci-network",
+      "les-visages-du-reseau-gpci"
+    ],
+    [
+      "3-years-beyond-ukraine",
+      "3-ans-au-dela-de-lukraine"
+    ],
+    [
+      "burkina-faso-under-influence",
+      "le-burkina-faso-sous-influence"
+    ],
+    [
+      "hit-and-sunk",
+      "touche-coule"
+    ],
+    [
+      "africa-politology-loffensive-feutree-de-moscou",
+      "%d0%b0%d1%84%d1%80%d0%b8%d0%ba%d0%b0%d0%bd%d1%81%d0%ba%d0%b0%d1%8f-%d0%bf%d0%be%d0%bb%d0%b8%d1%82%d0%be%d0%bb%d0%be%d0%b3%d0%b8%d1%8f-%d1%82%d0%b8%d1%85%d0%be%d0%b5-%d0%bd%d0%b0%d1%81%d1%82%d1%83"
+    ]
+  ],
   "separate": []
 }

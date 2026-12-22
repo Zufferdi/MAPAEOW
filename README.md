@@ -125,6 +125,26 @@ Secours si le site refuse GitHub : bouton favori ([actualiser.html](https://zuff
 (voir [ACTUALISER.md](ACTUALISER.md)) ; l'envoi de `cache/articles.json` déclenche
 la mise à jour de la carte.
 
+**Détection forcée** : pour une entité que la reconnaissance automatique ne repère pas (marque en un
+mot comme OneClickVisa, nom rare), ajouter dans son entrée `"detect": ["OneClickVisa", "ReloCare"]` :
+ces noms exacts sont cherchés tels quels dans le titre et le texte des enquêtes.
+
+### Relations entre entités (`relations.json`)
+
+Les relations (« dirige », « finance », « membre de », « cible »…) sont établies par les
+enquêtes publiées : chacune cite l'enquête et le passage qui la fonde. Claude les **propose**,
+l'équipe les **valide** ; seules les relations validées apparaissent dans l'index.
+
+- **Validation : page [valider.html](https://zufferdi.github.io/MAPAEOW/valider.html)** — chaque proposition avec son passage, boutons Valider / Écarter, type et sens modifiables, enregistrement direct (même clé GitHub que la page Actualiser).
+- Revue : `relations_review.md` (régénéré à chaque run) liste les propositions, groupées par
+  enquête, avec le passage. Dans `relations.json`, passer `status` à `validated` ou `rejected`
+  (garder les écartées : elles ne seront pas reproposées).
+- Nouvelle série : Actions → Update map data → Run workflow, champ « Proposer des relations »
+  (mot-clé, ex. `Madagascar`, ou `toutes` pour toutes les enquêtes qui n'ont encore aucune relation) et un préfixe (ex. `mdg`). Ou en local :
+  `python extract_relations.py --series Madagascar --prefix mdg`.
+- Règles : jamais de relation déduite ni de connaissance extérieure ; pas de lien vers des
+  victimes, témoins, recrues ou sources ; une co-mention n'est pas une relation.
+
 ### Ticket « Curation à faire »
 
 Après chaque run, `curation_report.py` met à jour un ticket GitHub (étiquette `curation`) qui liste
@@ -206,6 +226,14 @@ dans les logs (`⚠ id confirmé … absent`). En local :
 
 La liste téléchargée (`cache/opensanctions_targets.csv`) n'est pas commitée.
 Si OpenSanctions est indisponible, l'étape échoue sans bloquer la mise à jour de la carte.
+
+**Suivi hebdomadaire** : chaque run compare la liste OpenSanctions à la vérification précédente.
+Une entité confirmée qui ne figure plus sur aucune liste passe en « anciennement sanctionnée »
+(avec la date et les dernières listes connues) ; les listes ajoutées ou retirées, les nouvelles
+confirmations et les levées sont postées dans le ticket « Curation à faire » et gardées dans
+`sanctions_history.json`. Les nouvelles correspondances (y compris pour une entité déjà confirmée)
+arrivent dans `sanctions_review.md`. Garde-fou : si le fichier OpenSanctions compte 30 % de cibles
+de moins que la fois précédente, rien n'est modifié.
 
 ### Curer les données
 

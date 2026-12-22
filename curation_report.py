@@ -43,17 +43,25 @@ def main() -> int:
 
     no_note = sorted((e for e in entities if not e.get("notes")), key=lambda e: -e.get("count", 0))
 
-    n = sum(1 for v in (sanctions.get("entities") or {}).values()
-            if isinstance(v, dict) and v.get("status") == "candidate")
+    # Toutes les entités ayant des correspondances non tranchées, y compris celles déjà confirmées
+    smeta = sanctions.get("_meta") or {}
+    n = smeta.get("to_review", sum(1 for v in (sanctions.get("entities") or {}).values()
+                                   if isinstance(v, dict) and v.get("status") == "candidate"))
+    s_changes = smeta.get("changes") or [] if smeta.get("generated") == __import__("datetime").date.today().isoformat() else []
 
     unclassed = [a for a in data.get("articles", []) if a.get("category") in UNCATEGORIZED]
+    reports = load("cache/reports.json") or {}
+    empty_pdfs = sorted((v.get("article_slug", "?"), k) for k, v in reports.items()
+                        if isinstance(v, dict) and not (v.get("text") or "").strip())
+    rel_doc = load("relations.json") or {}
+    n_rel = sum(1 for r in rel_doc.get("relations", []) if r.get("status") == "proposed")
 
     new_places = []
     if previous:
         old_ids = {p["id"] for p in previous.get("places", [])}
         new_places = [p for p in data.get("places", []) if p["id"] not in old_ids]
 
-    total = len(no_note) + n + len(unclassed)   # les nouveaux lieux vont en commentaire
+    total = len(no_note) + n + len(unclassed) + n_rel + len(empty_pdfs)   # les nouveaux lieux vont en commentaire
     lines = [
         "Liste mise à jour automatiquement après chaque run de **Update map data**. "
         "Le ticket se ferme tout seul quand il n'y a plus rien à faire.",
@@ -87,6 +95,26 @@ def main() -> int:
         lines.append("Rien à faire.")
     lines.append("")
 
+    lines.append(f"## Relations à valider ({n_rel})")
+    if n_rel:
+        lines.append(f"À faire sur la [page de validation]({SITE_URL}/valider.html) (boutons Valider / Écarter). "
+                     f"Liste complète, avec le passage de chaque enquête : [`relations_review.md`]({REPO_URL}/blob/main/relations_review.md).")
+    else:
+        lines.append("Rien à faire.")
+    lines.append("")
+
+    lines.append(f"## Rapports PDF sans texte ({len(empty_pdfs)})")
+    if empty_pdfs:
+        lines.append("Le texte n'a pas pu être extrait (téléchargement refusé, ou PDF scanné sans texte) : "
+                     "le rapport ne nourrit ni les lieux, ni les entités, ni les résumés. Le pipeline réessaie à chaque run ; "
+                     "si cela persiste, vérifier que le fichier Drive est public, ou fournir une version texte.")
+        lines.append("")
+        for slug, fid in empty_pdfs:
+            lines.append(f"- [{fid}](https://drive.google.com/file/d/{fid}/view) — enquête `{slug}`")
+    else:
+        lines.append("Rien à faire.")
+    lines.append("")
+
     lines.append(f"## Articles sans catégorie ({len(unclassed)})")
     if unclassed:
         lines.append("Ajouter `\"slug\": \"Catégorie\"` dans `article_categories.json`.")
@@ -106,11 +134,21 @@ def main() -> int:
         for p in sorted(new_places, key=lambda p: -len(p.get("articles", []))):
             places_lines.append(f"- {p['name']} ({p.get('country') or '?'}) — {len(p.get('articles', []))} enquête(s) "
                                 f"— [voir]({SITE_URL}/#place={p['id']})")
+    # Évolutions des sanctions constatées ce run (levées, listes ajoutées/retirées, nouvelles confirmations)
+    if s_changes:
+        labels = {"delisted": "⚠ Sanction levée : plus sur aucune liste", "lists_added": "Nouvelle(s) liste(s)",
+                  "lists_removed": "Retiré(e) de", "confirmed": "Confirmée (curation)"}
+        places_lines += ["", f"### Évolutions des sanctions ({len(s_changes)})",
+                         "Constatées en comparant OpenSanctions à la vérification précédente. "
+                         "Une sanction levée fait passer l'entité en « anciennement sanctionnée » dans l'index.", ""]
+        for ch in s_changes:
+            places_lines.append(f"- **{ch['name']}** (`{ch['key']}`) — {labels.get(ch['type'], ch['type'])} : "
+                                f"{', '.join(ch.get('lists', [])) or '—'}")
     Path(args.places_out).write_text("\n".join(places_lines), "utf-8")
 
     Path(args.out).write_text("\n".join(lines), "utf-8")
     print(f"{total} point(s) à traiter : {len(no_note)} entités sans note, {n} sanctions à vérifier, "
-          f"{len(unclassed)} articles non classés ; {len(new_places)} nouveaux lieux")
+          f"{len(unclassed)} articles non classés, {n_rel} relations à valider ; {len(new_places)} nouveaux lieux")
     # Sortie pour GitHub Actions
     print(f"::notice title=Curation::{total} point(s) à traiter")
     if os.environ.get("GITHUB_OUTPUT"):

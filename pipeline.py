@@ -463,23 +463,32 @@ def fetch_drive_pdf_text(file_id: str) -> str:
         print(f"  ⚠  download Drive {file_id!r} échec : {e}")
         return ""
 
-    # Si Drive renvoie une page HTML de confirmation (gros fichiers > 25 Mo)
+    # Si Drive renvoie une page HTML (gros fichiers : « impossible d'analyser ce fichier »),
+    # on suit le formulaire de confirmation, puis on tente le téléchargement direct.
     ctype = r.headers.get("Content-Type", "")
     if "text/html" in ctype:
-        # Extraire le token de confirmation
-        body = r.text[:50000]  # limite pour ne pas exploser la mémoire
-        token_match = re.search(r'name="confirm"\s+value="([^"]+)"', body) or \
-                      re.search(r'confirm=([0-9A-Za-z_-]+)', body)
-        if token_match:
-            token = token_match.group(1)
+        body = r.text[:200000]
+        attempts = []
+        form = re.search(r'<form[^>]+action="([^"]+)"', body)
+        if form:
+            params = dict(re.findall(r'<input[^>]+type="hidden"[^>]+name="([^"]+)"[^>]+value="([^"]*)"', body))
+            attempts.append((html_module.unescape(form.group(1)), params))
+        token = re.search(r'confirm=([0-9A-Za-z_-]+)', body)
+        if token:
+            attempts.append((base_url, {"confirm": token.group(1)}))
+        attempts.append(("https://drive.usercontent.google.com/download",
+                         {"id": file_id, "export": "download", "confirm": "t"}))
+        for url, params in attempts:
             try:
-                r = sess.get(f"{base_url}&confirm={token}", timeout=120, allow_redirects=True, stream=True)
+                r = sess.get(url, params=params, timeout=180, allow_redirects=True, stream=True)
                 r.raise_for_status()
             except Exception as e:
-                print(f"  ⚠  download Drive (confirm) {file_id!r} échec : {e}")
-                return ""
+                print(f"  ⚠  download Drive {file_id!r} ({url}) échec : {e}")
+                continue
+            if "text/html" not in r.headers.get("Content-Type", ""):
+                break
         else:
-            print(f"  ⚠  Drive renvoie HTML pour {file_id!r} (privé ?)")
+            print(f"  ⚠  Drive renvoie toujours une page HTML pour {file_id!r} (fichier privé ou trop gros pour l'analyse antivirus)")
             return ""
 
     # Limite de taille
@@ -550,7 +559,9 @@ def enrich_articles_with_drive_reports(articles: list, raw_posts: list[dict],
 
         added = []
         for fid in drive_ids:
-            cached_ok = fid in reports_cache and reports_cache[fid].get("extractor") == PDF_EXTRACTOR
+            # Un PDF dont le texte est vide (téléchargement raté, scan) est retenté à chaque run
+            cached_ok = (fid in reports_cache and reports_cache[fid].get("extractor") == PDF_EXTRACTOR
+                         and bool((reports_cache[fid].get("text") or "").strip()))
             if cached_ok and not refresh:
                 # Déjà extrait
                 cached = reports_cache[fid]
@@ -1197,6 +1208,31 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
                 if (len(cand), sum(1 for c in cand if c.isupper())) > \
                    (len(cur), sum(1 for c in cur if c.isupper())):
                     ent["name"] = cand
+    # Détection forcée : noms que la reconnaissance automatique manque (marques en un mot,
+    # noms rares). Champ "detect" d'une entité curée : liste de noms exacts, cherchés tels
+    # quels (mot entier, sans tenir compte de la casse) dans le titre et le texte des enquêtes.
+    n_forced = 0
+    for key, info in entity_curation.items():
+        if not isinstance(info, dict) or info.get("keep") is False or not info.get("detect"):
+            continue
+        pats = [re.compile(r"(?<!\w)" + re.escape(n) + r"(?!\w)", re.I) for n in info["detect"] if len(n) >= 3]
+        for art in articles:
+            text = f"{art.title} {art.text}"
+            if not any(pt.search(text) for pt in pats):
+                continue
+            ent = entity_data.setdefault(key, {
+                "key": key, "name": info.get("canonical_name") or info["detect"][0],
+                "type": info.get("type") or "ORG", "count": 0, "articles": [], "langs": {},
+                "name_en": info.get("name_en", ""), "notes": info.get("notes", ""), "curated": True,
+            })
+            if art.id in ent["articles"]:
+                continue
+            ent["count"] += 1
+            ent["articles"].append(art.id)
+            ent["langs"][art.lang] = ent["langs"].get(art.lang, 0) + 1
+            n_forced += 1
+    if n_forced:
+        print(f"[ner] détection forcée (champ detect) : {n_forced} mentions ajoutées")
     print(f"[ner] {len(place_to_articles)} lieux uniques · {len(entity_data)} entités candidates")
 
     # Étape 2 : filtre par fréquence (avant géocodage = on évite des appels Nominatim inutiles)
