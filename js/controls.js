@@ -71,7 +71,7 @@ function setupSearch() {
       html += places.map(p => `<button class="search-item" data-action="place" data-id="${escapeHtml(p.id)}">
         <span class="search-icon">●</span>
         <span class="search-name">${escapeHtml(pName(p))}</span>
-        <span class="search-meta">${escapeHtml(countryLabel(p.country))} · ${p.articles.length}</span>
+        <span class="search-meta">${escapeHtml(countryLabel(p.country))} · ${nInv(p)}</span>
       </button>`).join('');
     }
     if (entities.length) {

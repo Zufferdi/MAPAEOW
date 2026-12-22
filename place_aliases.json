@@ -180,7 +180,8 @@
     "Тессалит": "Tessalit",
     "Мали": "Mali",
     "Амачач": "Amachach",
-    "лагере Амачач": "Amachach"
+    "лагере Амачач": "Amachach",
+    "Anefis": "Anéfis"
   },
   "blacklist": [
     "afp",
@@ -328,7 +329,10 @@
     "Walanda",
     "français",
     "française",
-    "francais"
+    "francais",
+    "le monde",
+    "russian",
+    "серия"
   ],
   "overrides": {
     "Moyen-Orient": {

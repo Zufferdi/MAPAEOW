@@ -447,12 +447,16 @@ function thumbUrl(url, w) {
 }
 
 // Les chapitres d'un livre comptent pour une seule source
+// Nombre d'enquêtes d'un lieu (filtré ou non)
+function nInv(p) {
+  return p.nInv != null ? p.nInv : countInvestigations(dedupeIds(p.articles).map(id => articlesById[id]).filter(Boolean));
+}
 function countInvestigations(articles) {
   return new Set(articles.map(a => (a.source && a.source.book) || groupOf(a))).size;
 }
 // « Livre · p. 176–184 » pour un chapitre de livre
 function bookPagesLabel(a) {
-  return `${t('book_label')} · p. ${a.source.pages}`;
+  return `p. ${a.source.pages}`;
 }
 
 function articleMatchesFilters(a, range) {
@@ -482,7 +486,11 @@ function filteredFromBase(baseOk) {
   const base = new Set(DATA.articles.filter(baseOk).map(a => a.id));
   const validArticleIds = new Set([...base].filter(id => langOk(articlesById[id])));
   const places = DATA.places
-    .map(p => ({ ...p, articles: dedupeIds(p.articles.filter(id => base.has(id))) }))
+    .map(p => {
+      const articles = dedupeIds(p.articles.filter(id => base.has(id)));
+      // nInv : nombre d'enquêtes (les chapitres du livre comptent pour une seule source)
+      return { ...p, articles, nInv: countInvestigations(articles.map(id => articlesById[id]).filter(Boolean)) };
+    })
     .filter(p => p.articles.length > 0);
   return { validArticleIds, places };
 }
@@ -543,7 +551,7 @@ function computeHotPlaces(filteredPlaces) {
   // Un lieu est "hot" s'il est dans le top 5% des mentions sur la vue filtrée
   // (les pays et grandes zones n'entrent dans le calcul que s'ils sont affichés)
   const source = (filteredPlaces || DATA.places).filter(p => state.showCountries || !isCountry(p));
-  const sorted = [...source].sort((a, b) => b.articles.length - a.articles.length);
+  const sorted = [...source].sort((a, b) => nInv(b) - nInv(a));
   const cutoff = Math.max(1, Math.ceil(sorted.length * 0.05));
   state.hotPlaceIds = new Set(sorted.slice(0, cutoff).map(p => p.id));
 }
@@ -641,7 +649,7 @@ function renderHeatmap(filteredPlaces) {
     ? filteredPlaces
     : filteredPlaces.filter(p => !isCountry(p));
   if (!placesForHeat.length) return;
-  const points = placesForHeat.map(p => [p.lat, p.lng, Math.min(p.articles.length, 10)]);
+  const points = placesForHeat.map(p => [p.lat, p.lng, Math.min(nInv(p), 10)]);
   heatLayer = L.heatLayer(points, {
     radius: 30, blur: 30, maxZoom: 8, minOpacity: 0.22, max: 10,
     gradient: { 0.0: '#6b3412', 0.4: '#c2611f', 0.75: '#ff8a3d', 1.0: '#ffd2a8' },
@@ -676,8 +684,9 @@ function buildTooltipHtml(place) {
   const last = articles.slice().sort((a, b) => b.date.localeCompare(a.date))[0];
   const isHot = state.hotPlaceIds.has(place.id);
   const isEmerging = state.emergingPlaceIds.has(place.id);
-  const word = articles.length > 1 ? t('tooltip_many') : t('tooltip_one');
-  const tags = [`${articles.length} ${word}`, escapeHtml(countryLabel(place.country))];
+  const nArt = countInvestigations(articles);
+  const word = nArt > 1 ? t('tooltip_many') : t('tooltip_one');
+  const tags = [`${nArt} ${word}`, escapeHtml(countryLabel(place.country))];
   if (isHot) tags.push(t('tooltip_hotspot'));
   let html = `<strong>${escapeHtml(pName(place))}</strong>`;
   if (isEmerging) html += `<span class="tooltip-emerging" style="display:block;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin-top:2px">${t('tooltip_emerging')}</span>`;
@@ -717,9 +726,9 @@ function renderMarkers(filteredPlaces) {
     ? getConnectedPlaceIds(state.selectedPlaceId, filteredPlaces)
     : null;
 
-  const sorted = [...filteredPlaces].sort((a, b) => b.articles.length - a.articles.length);
+  const sorted = [...filteredPlaces].sort((a, b) => nInv(b) - nInv(a));
   sorted.forEach((place, idx) => {
-    const count = place.articles.length;
+    const count = nInv(place);
     const placeIsCountry = isCountry(place);
     // Si pays et toggle off : on saute carrément (pas de marker du tout)
     if (placeIsCountry && !state.showCountries) return;
@@ -944,7 +953,7 @@ function renderTopPlaces(filteredPlaces) {
     ? filteredPlaces
     : filteredPlaces.filter(p => !isCountry(p));
   const top = [...eligible]
-    .sort((a, b) => b.articles.length - a.articles.length)
+    .sort((a, b) => nInv(b) - nInv(a))
     .slice(0, 10);
   list.innerHTML = top.map((p, idx) => {
     const isSelected = p.id === state.selectedPlaceId;
@@ -955,7 +964,7 @@ function renderTopPlaces(filteredPlaces) {
         <span class="top-place-name">${escapeHtml(pName(p))}${isEmerging ? `<span class="top-place-emerging-badge">${t('top_places_emerging')}</span>` : ''}</span>
         <span class="top-place-country">${escapeHtml(countryLabel(p.country))}</span>
       </span>
-      <span class="top-place-count">${p.articles.length}</span>
+      <span class="top-place-count">${nInv(p)}</span>
     </button>`;
   }).join('');
   list.querySelectorAll('.top-place-row').forEach(row => {
@@ -1075,7 +1084,7 @@ function renderSidebar(place) {
     .sort((a, b) => b.date.localeCompare(a.date));
 
   const fullPlace = DATA.places.find(p => p.id === place.id);
-  const totalForPlace = fullPlace ? dedupeIds(fullPlace.articles).length : allArticles.length;
+  const totalForPlace = countInvestigations((fullPlace ? dedupeIds(fullPlace.articles) : allArticles.map(a => a.id)).map(id => articlesById[id]).filter(Boolean));
   const filtersActive = state.filters.categories.size > 0 || state.filters.languages.size > 0 || state.filters.dateRange !== null;
   const totalLine = filtersActive ? `<span class="total">/ ${totalForPlace} ${t('sidebar_count_total')}</span>` : '';
   const isEmerging = state.emergingPlaceIds.has(place.id);
@@ -1107,7 +1116,7 @@ function renderSidebar(place) {
       </a>
       <div class="article-actions">
         <button class="show-on-map" data-group="${escapeHtml(groupOf(a))}">◎ ${t('inv_show_on_map')}</button>
-        ${a.archive ? `<a class="archive-link" href="${escapeHtml(a.archive)}" target="_blank" rel="noopener" title="${escapeHtml(t('archive_hint'))}">⧉ ${t('archive_link')}</a>` : ''}
+        ${a.archive && !a.source ? `<a class="archive-link" href="${escapeHtml(a.archive)}" target="_blank" rel="noopener" title="${escapeHtml(t('archive_hint'))}">⧉ ${t('archive_link')}</a>` : ''}
       </div>
     </li>`;
 
@@ -1180,7 +1189,7 @@ function renderSidebar(place) {
       <div class="country">${escapeHtml(countryLabel(place.country))}</div>
       ${periodLine}
       <div class="count">
-        <strong>${articlesInLang.length}</strong>
+        <strong>${countInvestigations(articlesInLang)}</strong>
         <span>${countWord}</span>
         ${totalLine}
       </div>
@@ -1313,7 +1322,7 @@ function renderStatsPanel(filteredPlaces, validArticleIds) {
     .map(id => DATA.places.find(p => p.id === id))
     .filter(Boolean)
     .filter(p => filteredPlaces.some(fp => fp.id === p.id))
-    .sort((a, b) => b.articles.length - a.articles.length)
+    .sort((a, b) => nInv(b) - nInv(a))
     .slice(0, 5);
 
   const sidebar = document.getElementById('sidebar');
@@ -1390,7 +1399,7 @@ function renderStatsPanel(filteredPlaces, validArticleIds) {
                   <div class="stats-bar-name" style="color:var(--emerging)">↑ ${escapeHtml(pName(p))}</div>
                   <div class="top-place-country">${escapeHtml(countryLabel(p.country))}</div>
                 </div>
-                <div class="stats-bar-count" style="color:var(--emerging)">${p.articles.length}</div>
+                <div class="stats-bar-count" style="color:var(--emerging)">${nInv(p)}</div>
               </div>
             `).join('')}
           </div>
@@ -1434,7 +1443,7 @@ function exportCsv(kind) {
     places.forEach(p => {
       const full = DATA.places.find(x => x.id === p.id) || p;
       rows.push([p.id, p.name, full.name_en || '', p.country || '', full.country_en || '', p.lat, p.lng,
-        p.articles.length, mainCategory(p), p.articles.map(id => articlesById[id]?.url).filter(Boolean).join(' ')]);
+        nInv(p), mainCategory(p), p.articles.map(id => articlesById[id]?.url).filter(Boolean).join(' ')]);
     });
   } else {
     rows = [['date', 'title', 'lang', 'category', 'url', 'places']];

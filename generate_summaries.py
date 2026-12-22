@@ -164,6 +164,14 @@ def save_summaries(summaries: dict) -> None:
     )
 
 
+def is_stale(entry: dict, lang: str, current: int) -> bool:
+    """Le résumé a été écrit quand l'entrée comptait beaucoup moins d'enquêtes."""
+    meta = entry.get("meta") or {}
+    old = meta.get(f"articles_count_{lang}", meta.get("articles_count"))
+    if not old:
+        return False
+    return current - old >= 3 and current >= old * 1.5
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__,
         formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -196,8 +204,19 @@ def main() -> None:
     summaries_data = load_existing_summaries()
     summaries = summaries_data.get("summaries", {})
 
+    # Lieux cités seulement par le livre (texte non publié) : pas de résumé, faute de
+    # passages à citer ; un résumé écrit à partir des seuls titres de chapitres serait inventé.
+    book_only = {p["id"] for p in data["places"]
+                 if p["articles"] and all((articles_by_id.get(a) or {}).get("source") for a in p["articles"])}
+    dropped = [pid for pid in book_only if pid in summaries]
+    for pid in dropped:
+        summaries.pop(pid)
+    if dropped:
+        print(f"  {len(dropped)} résumé(s) retiré(s) : lieux cités seulement par le livre")
+        save_summaries(summaries_data)
+
     # Sélection des lieux à traiter
-    places = data["places"]
+    places = [p for p in data["places"] if p["id"] not in book_only]
     if args.place:
         target = args.place.lower()
         places = [p for p in places if p["name"].lower() == target or p["id"] == target]
@@ -207,7 +226,10 @@ def main() -> None:
         places = [p for p in places if len(p["articles"]) >= args.min_articles]
     if args.only_missing:
         # Skip les lieux pour lesquels on a déjà un résumé dans la même langue
-        places = [p for p in places if not summaries.get(p["id"], {}).get(args.lang)]
+        # Résumé absent, ou devenu trop ancien : l'entrée est citée dans nettement plus
+        # d'enquêtes qu'au moment où son résumé a été écrit (au moins +3 et +50 %)
+        places = [p for p in places if not summaries.get(p["id"], {}).get(args.lang)
+                 or is_stale(summaries.get(p["id"], {}), args.lang, len(p["articles"]))]
     if args.limit:
         places = places[:args.limit]
 
@@ -260,9 +282,11 @@ def main() -> None:
             entry = summaries.get(place["id"], {})
             entry[args.lang] = summary_text
             entry["meta"] = {
+                **entry.get("meta", {}),
                 "model": model,
                 "generated": time.strftime("%Y-%m-%d"),
                 "articles_count": len(articles),
+                f"articles_count_{args.lang}": len(articles),
                 "input_tokens": in_t,
                 "output_tokens": out_t,
             }

@@ -227,7 +227,7 @@ def wp_get(path: str, params: dict) -> requests.Response:
             )
         except requests.RequestException as e:
             if attempt == WP_MAX_RETRIES:
-                raise
+                raise WPUnavailable(f"site injoignable ({e})")
             print(f"  [wp] erreur réseau ({e}), nouvelle tentative dans {delay:.0f} s")
             time.sleep(delay)
             delay *= 2
@@ -252,7 +252,9 @@ def fetch_categories() -> dict[int, str]:
         r = wp_get("categories", {"per_page": 20, "page": page})
         if r.status_code == 400:
             break
-        r.raise_for_status()
+        if r.status_code != 200:
+            # 403 (filtre de sécurité du site), 429, 5xx : on garde les articles en cache
+            raise WPUnavailable(f"le site a répondu HTTP {r.status_code}")
         batch = wp_json(r)
         if not batch:
             break
@@ -297,7 +299,9 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
         r = wp_get("posts", {"per_page": 20, "page": page})
         if r.status_code == 400:
             break
-        r.raise_for_status()
+        if r.status_code != 200:
+            # 403 (filtre de sécurité du site), 429, 5xx : on garde les articles en cache
+            raise WPUnavailable(f"le site a répondu HTTP {r.status_code}")
         batch = wp_json(r)
         if not batch:
             break
