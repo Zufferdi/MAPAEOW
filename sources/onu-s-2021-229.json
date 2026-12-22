@@ -1,0 +1,543 @@
+{
+ "book": {
+  "id": "onu-s-2021-229",
+  "type": "onu",
+  "symbol": "S/2021/229",
+  "title": "Rapport final du Groupe d'experts sur la Libye (S/2021/229)",
+  "title_en": "Final report of the Panel of Experts on Libya (S/2021/229)",
+  "authors": [
+   "Groupe d'experts sur la Libye, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2021-03-08",
+  "url": "https://docs.un.org/fr/S/2021/229",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2021/229&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Libye"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2021-229",
+   "part": "Libye",
+   "title": "Rapport final 2021 (S/2021/229)",
+   "summary": "Rapport final du Groupe d'experts sur la Libye, publié par le Conseil de sécurité (2021).",
+   "pages": [
+    1,
+    557
+   ],
+   "places": [
+    "Afghanistan",
+    "Afrique du Sud",
+    "Algérie",
+    "Allemagne",
+    "Amman",
+    "Angola",
+    "Bangladesh",
+    "Benghazi",
+    "Bishkek",
+    "Botswana",
+    "Bulgarie",
+    "Canada",
+    "Chine",
+    "Chypre",
+    "Damas",
+    "Danemark",
+    "Dubaï",
+    "France",
+    "Genève",
+    "Hong Kong",
+    "Indonésie",
+    "Irak",
+    "Iran",
+    "Israël",
+    "Istanbul",
+    "Italie",
+    "Japon",
+    "Johannesburg",
+    "Jordanie",
+    "Kazakhstan",
+    "Khartoum",
+    "Kiev",
+    "Le Caire",
+    "Liban",
+    "Libye",
+    "Londres",
+    "Mali",
+    "Mersin",
+    "Molkino",
+    "Moscou",
+    "Mozambique",
+    "Niger",
+    "Nigeria",
+    "Oman",
+    "Ouganda",
+    "Pays-Bas",
+    "Pretoria",
+    "Royaume-Uni",
+    "Russie",
+    "Saint-Pétersbourg",
+    "Sebha",
+    "Serbie",
+    "Seychelles",
+    "Soudan",
+    "Soudan du Sud",
+    "Suisse",
+    "Syrie",
+    "Syrte",
+    "Tadjikistan",
+    "Taiwan",
+    "Tanzanie",
+    "Taraz",
+    "Tchad",
+    "Tobrouk",
+    "Tripoli",
+    "Tunisie",
+    "Turquie",
+    "Téhéran",
+    "Ukraine",
+    "Zimbabwe",
+    "Égypte",
+    "Émirats arabes unis",
+    "États-Unis"
+   ],
+   "core_places": [],
+   "entities": [
+    "dmitri utkin",
+    "evgeny prigozhin",
+    "gru",
+    "haftar",
+    "lna",
+    "megaline",
+    "ministere de la defense russe",
+    "saddam haftar",
+    "sergey chubko",
+    "wagner group"
+   ],
+   "place_pages": {
+    "Afghanistan": [
+     336
+    ],
+    "Afrique du Sud": [
+     36,
+     62,
+     77,
+     314,
+     318,
+     320,
+     321,
+     334
+    ],
+    "Algérie": [
+     168
+    ],
+    "Allemagne": [
+     48
+    ],
+    "Amman": [
+     36,
+     240,
+     242,
+     279,
+     280,
+     318,
+     321,
+     344
+    ],
+    "Angola": [
+     314,
+     321,
+     349,
+     350,
+     351,
+     418
+    ],
+    "Bangladesh": [
+     15,
+     75,
+     160
+    ],
+    "Benghazi": [
+     7,
+     12,
+     15,
+     24,
+     36,
+     42,
+     45,
+     117
+    ],
+    "Bishkek": [
+     245
+    ],
+    "Botswana": [
+     77,
+     314,
+     319,
+     321,
+     322,
+     332,
+     348,
+     349
+    ],
+    "Bulgarie": [
+     26,
+     75,
+     79,
+     339,
+     345
+    ],
+    "Canada": [
+     78
+    ],
+    "Chine": [
+     72,
+     459
+    ],
+    "Chypre": [
+     328
+    ],
+    "Damas": [
+     277,
+     278,
+     280
+    ],
+    "Danemark": [
+     78
+    ],
+    "Dubaï": [
+     334,
+     411
+    ],
+    "France": [
+     314
+    ],
+    "Genève": [
+     16
+    ],
+    "Hong Kong": [
+     459
+    ],
+    "Indonésie": [
+     78,
+     79
+    ],
+    "Irak": [
+     8
+    ],
+    "Iran": [
+     75
+    ],
+    "Israël": [
+     75
+    ],
+    "Istanbul": [
+     80,
+     161,
+     162,
+     266,
+     449
+    ],
+    "Italie": [
+     13,
+     165
+    ],
+    "Japon": [
+     23
+    ],
+    "Johannesburg": [
+     352
+    ],
+    "Jordanie": [
+     17,
+     28,
+     31,
+     36,
+     37,
+     48
+    ],
+    "Kazakhstan": [
+     35,
+     74,
+     75,
+     224,
+     246,
+     248,
+     264,
+     268
+    ],
+    "Khartoum": [
+     106,
+     441,
+     458
+    ],
+    "Kiev": [
+     275,
+     282,
+     321
+    ],
+    "Le Caire": [
+     343
+    ],
+    "Liban": [
+     21,
+     23,
+     78,
+     79,
+     160,
+     161
+    ],
+    "Libye": [
+     1,
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "Londres": [
+     345
+    ],
+    "Mali": [
+     336
+    ],
+    "Mersin": [
+     168,
+     171
+    ],
+    "Molkino": [
+     456
+    ],
+    "Moscou": [
+     38,
+     458,
+     459
+    ],
+    "Mozambique": [
+     336,
+     456
+    ],
+    "Niger": [
+     8,
+     75
+    ],
+    "Nigeria": [
+     75,
+     344
+    ],
+    "Oman": [
+     53
+    ],
+    "Ouganda": [
+     46,
+     349
+    ],
+    "Pays-Bas": [
+     75,
+     343
+    ],
+    "Pretoria": [
+     320
+    ],
+    "Royaume-Uni": [
+     41,
+     51,
+     314
+    ],
+    "Russie": [
+     18,
+     28,
+     29,
+     30,
+     33
+    ],
+    "Saint-Pétersbourg": [
+     458
+    ],
+    "Sebha": [
+     82,
+     91,
+     445
+    ],
+    "Serbie": [
+     31
+    ],
+    "Seychelles": [
+     458
+    ],
+    "Soudan": [
+     8,
+     9,
+     456
+    ],
+    "Soudan du Sud": [
+     224,
+     246,
+     286
+    ],
+    "Suisse": [
+     76
+    ],
+    "Syrie": [
+     76,
+     82,
+     277,
+     441,
+     449,
+     452
+    ],
+    "Syrte": [
+     2
+    ],
+    "Tadjikistan": [
+     76,
+     223
+    ],
+    "Taiwan": [
+     78
+    ],
+    "Tanzanie": [
+     76
+    ],
+    "Taraz": [
+     224,
+     264,
+     284
+    ],
+    "Tchad": [
+     7,
+     8,
+     9
+    ],
+    "Tobrouk": [
+     24,
+     29,
+     44
+    ],
+    "Tripoli": [
+     2,
+     8,
+     10,
+     11,
+     12,
+     13,
+     15,
+     16
+    ],
+    "Tunisie": [
+     7,
+     44,
+     162,
+     176,
+     177,
+     179,
+     180
+    ],
+    "Turquie": [
+     13,
+     17,
+     18,
+     19,
+     20,
+     23,
+     25,
+     26
+    ],
+    "Téhéran": [
+     280
+    ],
+    "Ukraine": [
+     35,
+     74,
+     76,
+     78,
+     269,
+     275,
+     282,
+     289
+    ],
+    "Zimbabwe": [
+     77
+    ],
+    "Égypte": [
+     15,
+     17,
+     28,
+     52,
+     53,
+     74,
+     179,
+     220
+    ],
+    "Émirats arabes unis": [
+     7,
+     9,
+     15,
+     17,
+     18,
+     20,
+     33,
+     37
+    ],
+    "États-Unis": [
+     28,
+     32,
+     77,
+     78,
+     79,
+     324,
+     334,
+     339
+    ]
+   },
+   "entity_pages": {
+    "dmitri utkin": [
+     456,
+     457,
+     459
+    ],
+    "evgeny prigozhin": [
+     440
+    ],
+    "gru": [
+     456
+    ],
+    "haftar": [
+     2,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "lna": [
+     6,
+     7,
+     45,
+     82
+    ],
+    "megaline": [
+     456
+    ],
+    "ministere de la defense russe": [
+     38
+    ],
+    "saddam haftar": [
+     464
+    ],
+    "sergey chubko": [
+     79
+    ],
+    "wagner group": [
+     10,
+     38
+    ]
+   }
+  }
+ ]
+}

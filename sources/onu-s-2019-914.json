@@ -1,0 +1,363 @@
+{
+ "book": {
+  "id": "onu-s-2019-914",
+  "type": "onu",
+  "symbol": "S/2019/914",
+  "title": "Rapport final du Groupe d'experts sur la Libye (S/2019/914)",
+  "title_en": "Final report of the Panel of Experts on Libya (S/2019/914)",
+  "authors": [
+   "Groupe d'experts sur la Libye, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2019-12-09",
+  "url": "https://docs.un.org/fr/S/2019/914",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2019/914&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Libye"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2019-914",
+   "part": "Libye",
+   "title": "Rapport final 2019 (S/2019/914)",
+   "summary": "Rapport final du Groupe d'experts sur la Libye, publié par le Conseil de sécurité (2019).",
+   "pages": [
+    1,
+    381
+   ],
+   "places": [
+    "Afrique du Sud",
+    "Allemagne",
+    "Angola",
+    "Benghazi",
+    "Botswana",
+    "Bulgarie",
+    "Canada",
+    "Chine",
+    "Chypre",
+    "Dubaï",
+    "Estonie",
+    "France",
+    "Genève",
+    "Iran",
+    "Istanbul",
+    "Jordanie",
+    "Kazakhstan",
+    "Khartoum",
+    "Kiev",
+    "Le Caire",
+    "Liban",
+    "Libye",
+    "Londres",
+    "Mersin",
+    "Niger",
+    "Nigeria",
+    "Paris",
+    "Pays-Bas",
+    "Qatar",
+    "Royaume-Uni",
+    "Russie",
+    "République centrafricaine",
+    "Sebha",
+    "Seychelles",
+    "Sierra Leone",
+    "Somalie",
+    "Soudan",
+    "Syrte",
+    "Tchad",
+    "Tibesti",
+    "Togo",
+    "Tripoli",
+    "Tunisie",
+    "Turquie",
+    "Téhéran",
+    "Ukraine",
+    "Égypte",
+    "Émirats arabes unis",
+    "États-Unis",
+    "Éthiopie"
+   ],
+   "core_places": [],
+   "entities": [
+    "haftar",
+    "lna"
+   ],
+   "place_pages": {
+    "Afrique du Sud": [
+     197,
+     263,
+     264
+    ],
+    "Allemagne": [
+     90
+    ],
+    "Angola": [
+     89
+    ],
+    "Benghazi": [
+     12,
+     24,
+     25,
+     28,
+     46,
+     58,
+     129,
+     225
+    ],
+    "Botswana": [
+     89
+    ],
+    "Bulgarie": [
+     89
+    ],
+    "Canada": [
+     10,
+     69,
+     104
+    ],
+    "Chine": [
+     36
+    ],
+    "Chypre": [
+     55
+    ],
+    "Dubaï": [
+     325
+    ],
+    "Estonie": [
+     90
+    ],
+    "France": [
+     29,
+     254
+    ],
+    "Genève": [
+     123,
+     166,
+     270
+    ],
+    "Iran": [
+     41,
+     320
+    ],
+    "Istanbul": [
+     38,
+     53,
+     200,
+     211,
+     304,
+     305,
+     312,
+     313
+    ],
+    "Jordanie": [
+     2,
+     21,
+     27,
+     28,
+     29,
+     31,
+     32
+    ],
+    "Kazakhstan": [
+     36,
+     195,
+     325,
+     329,
+     331
+    ],
+    "Khartoum": [
+     10
+    ],
+    "Kiev": [
+     304,
+     312
+    ],
+    "Le Caire": [
+     63
+    ],
+    "Liban": [
+     90
+    ],
+    "Libye": [
+     1,
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "Londres": [
+     41,
+     275,
+     319
+    ],
+    "Mersin": [
+     23,
+     217
+    ],
+    "Niger": [
+     11,
+     16,
+     17
+    ],
+    "Nigeria": [
+     265
+    ],
+    "Paris": [
+     11
+    ],
+    "Pays-Bas": [
+     25,
+     64,
+     226
+    ],
+    "Qatar": [
+     11,
+     23
+    ],
+    "Royaume-Uni": [
+     47,
+     56,
+     59
+    ],
+    "Russie": [
+     45
+    ],
+    "République centrafricaine": [
+     12
+    ],
+    "Sebha": [
+     196,
+     278,
+     279,
+     329,
+     364,
+     365
+    ],
+    "Seychelles": [
+     90,
+     226,
+     227,
+     237,
+     239
+    ],
+    "Sierra Leone": [
+     55
+    ],
+    "Somalie": [
+     27
+    ],
+    "Soudan": [
+     7,
+     10,
+     11,
+     17,
+     41
+    ],
+    "Syrte": [
+     41
+    ],
+    "Tchad": [
+     11,
+     12,
+     16,
+     17
+    ],
+    "Tibesti": [
+     11
+    ],
+    "Togo": [
+     91
+    ],
+    "Tripoli": [
+     2,
+     6,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14
+    ],
+    "Tunisie": [
+     6,
+     7,
+     23,
+     54,
+     56,
+     63,
+     207,
+     211
+    ],
+    "Turquie": [
+     2,
+     21,
+     22,
+     23,
+     24,
+     33,
+     38,
+     39
+    ],
+    "Téhéran": [
+     320
+    ],
+    "Ukraine": [
+     38,
+     39,
+     91,
+     191,
+     304,
+     305,
+     307,
+     312
+    ],
+    "Égypte": [
+     24,
+     63,
+     225,
+     227
+    ],
+    "Émirats arabes unis": [
+     2,
+     21,
+     25,
+     30,
+     35,
+     36
+    ],
+    "États-Unis": [
+     92,
+     264
+    ],
+    "Éthiopie": [
+     90
+    ]
+   },
+   "entity_pages": {
+    "haftar": [
+     2,
+     6,
+     8,
+     10,
+     11,
+     12,
+     14,
+     15
+    ],
+    "lna": [
+     2,
+     7,
+     8,
+     11,
+     26
+    ]
+   }
+  }
+ ]
+}

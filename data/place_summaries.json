@@ -114,24 +114,26 @@
       "en": "Libya served as a critical logistics and operational hub for Russian activities in Africa, hosting the al Khadim airbase used for weapons transfers, personnel rotations, and resource extraction coordination. The country was central to Wagner's influence operations through political consulting networks, military deployments to Mali and Sudan, and strategic partnerships with Libyan military leadership, particularly Marshal Haftar's forces."
     },
     "niger": {
-      "fr": "Le Niger apparaît comme terrain stratégique majeur pour les opérations russes en Afrique de l'Ouest : présence militaire directe de Wagner et Africa Corps, opérations d'influence par Africa Politology visant à discréditer les concurrents occidentaux (notamment Orano pour l'uranium), et infrastructure aérienne. L'attaque de l'aéroport de Niamey en janvier 2026 a révélé l'implication russe dans la base aérienne adjacente, tandis que le transport d'uranium depuis le Niger vers le Togo constitue un axe logistique clé des intérêts russes régionaux.",
+      "fr": "Le Niger apparaît dans ces enquêtes comme un théâtre majeur du déploiement russe en Afrique de l'Ouest, notamment via l'Africa Corps et les opérations d'influence du groupe Wagner passées sous contrôle du SVR. Les présences militaire russe à Niamey, les activités minières d'uranium et les campagnes de désinformation contre les intérêts occidentaux (notamment Orano) constituent les principaux enjeux documentés. Le pays est aussi un point de transit stratégique pour les convois logistiques acheminant des ressources naturelles vers les alliés russes.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 25,
-        "input_tokens": 4539,
-        "output_tokens": 81
+        "generated": "2026-12-22",
+        "articles_count": 43,
+        "input_tokens": 6077,
+        "output_tokens": 152,
+        "articles_count_fr": 43
       },
       "en": "Niger appears in investigations as a key site of Russian military and influence operations coordinated between Wagner, Africa Corps, and Russian intelligence services. Russian presence includes drone operations at Niamey airport, uranium transport corridors controlled by armed groups, lobbying campaigns against French mining interests (Orano), and covert influence work by Africa Politology targeting domestic policies and strategic resource markets."
     },
     "burkina-faso": {
-      "fr": "Le Burkina Faso est un centre stratégique pour les opérations d'influence russe en Afrique de l'Ouest, où Wagner Group et ses structures de remplacement ont déployé des campagnes massives de désinformation sur les réseaux sociaux depuis 2022, parallèlement à des négociations avec la junte militaire locale pour des services de sécurité. Africa Politology, coordonnée par le SVR, opère dans le pays aux côtés de Africa Corps, tandis que le SVR soutient les objectifs politico-militaires de l'État burkinabè et d'une union sahélienne régionale incluant Mali, Niger et Guinée.",
+      "fr": "Le Burkina Faso figure dans ces enquêtes comme un théâtre majeur des opérations d'influence russes au Sahel, où la Russie a déployé des campagnes informationnelles massives via des réseaux comme Africa Politology et le GPCI, particulièrement après le coup d'État de 2022. Le pays accueille également des unités d'Africa Corps intégrées aux dispositifs militaires russes, et constitue un élément clé de l'AES (Alliance des États du Sahel) que Moscou cherche à structurer politiquement et diplomatiquement.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 24,
-        "input_tokens": 4301,
-        "output_tokens": 87
+        "generated": "2026-12-22",
+        "articles_count": 37,
+        "input_tokens": 5496,
+        "output_tokens": 149,
+        "articles_count_fr": 37
       },
       "en": "Burkina Faso appears in investigations as a key site of Russian military and influence operations in the Sahel. The Africa Corps deployed forces there while Russia's intelligence services (SVR) and Africa Politology conducted coordinated disinformation campaigns on social media and established local front organizations to shape political narratives and support the military junta's geopolitical alignment with Moscow and the AES alliance."
     },
@@ -172,13 +174,14 @@
       "en": "China appears in these investigations primarily through military-technical cooperation with Russia, including acquisition networks for weapons, semiconductors, and satellite capabilities channeled through intermediaries like Rostec and Poly Technologies. Additionally, China is documented as a supplier of armed drones to regional actors in Africa and the Red Sea, and collaborates with Russia on hybrid operations, sanctions circumvention, and resource extraction networks across Africa."
     },
     "bielorussie": {
-      "fr": "La Biélorussie apparaît comme un hub logistique et militaire clé pour les opérations russes. Elle accueille des bases de recrutement et d'entraînement Wagner, notamment à Asipovichy, et sert de zone de transit pour des mercenaires africains amenés à s'engager dans l'armée russe. Elle figure aussi dans les réseaux de transport de produits chimiques vers la Russie et constitue un levier de déstabilisation migratoire aux frontières de l'Europe.",
+      "fr": "La Biélorussie apparaît comme un hub logistique et territorial clé pour les opérations russes : elle accueille la base d'Asipovichy, siège du commandement de Wagner après la mutinerie de juin 2023, et sert de corridor de transit pour les recrues africaines et les fournitures militaires vers la Russie. Elle figure également comme partenaire dans les arrangements d'intégration économique régionale que la Russie envisage de reproduire avec d'autres pays, et comme point de transit pour les armes chimiques acheminées via des réseaux logistiques européens.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 14,
-        "input_tokens": 3509,
-        "output_tokens": 94
+        "generated": "2026-12-22",
+        "articles_count": 22,
+        "input_tokens": 4282,
+        "output_tokens": 150,
+        "articles_count_fr": 22
       },
       "en": "Belarus served as a key operational hub for Wagner Group activities following Yevgeny Prigozhin's failed mutiny in June 2023. The Asipovichy military base housed Wagner personnel and command structures, while Belarus functioned as a transit route for African recruits entering Russian military service and as a logistics corridor for chemical weapons shipments to Russia. The country also facilitated Russian hybrid operations targeting Europe through migration pressures."
     },
@@ -206,13 +209,14 @@
       "en": "Togo serves as a hub for Russian influence operations and energy interests in West Africa. The country hosts GPCI (Groupe Panafricain pour le Commerce et l'Investissement), a disinformation network based in Lomé, while also being a destination for Russian renewable energy lobbying efforts and a transit point for uranium shipments from Niger. Additionally, Togo's government has documented cases of its citizens recruited as foreign fighters in the Russian army through fraudulent educational and employment promises."
     },
     "egypte": {
-      "fr": "L'Égypte apparaît comme un partenaire stratégique clé de la Russie en Afrique du Nord, accueillant le deuxième Forum de partenariat ministériel Russie-Afrique en décembre 2024 et maintenant des relations de sécurité importantes liées à l'industrie d'armement russe. Elle figure également parmi les zones d'opération d'Africa Politology, l'une des structures d'influence russe identifiée dans les documents internes de « La Société », démontrant l'ampleur des activités de désinformation et de manipulation politiques orchestrées par Moscou en Afrique.",
+      "fr": "L'Égypte apparaît comme un partenaire stratégique clé de la Russie en Afrique du Nord, accueillant le forum ministériel Russie-Afrique en décembre et servant de principal client de l'armement russe sur le continent. Elle figure également dans le réseau géographique d'Africa Politology, la branche d'influence du groupe Wagner, et aurait contribué à l'effort de guerre russe en Ukraine selon les documents d'enquête.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 13,
-        "input_tokens": 2397,
-        "output_tokens": 86
+        "generated": "2026-12-22",
+        "articles_count": 20,
+        "input_tokens": 3065,
+        "output_tokens": 119,
+        "articles_count_fr": 20
       },
       "en": "Egypt appears as a hub for Russian strategic engagement in Africa and the Mediterranean. It hosted the second Russia-Africa Ministerial Partnership Forum in December, reflecting its status as a major African client of Russian defense industries and security partner. Additionally, Africa Politology, a Russian influence operation network, maintained active operations in Egypt as part of its broader continental campaign targeting disinformation and political manipulation across multiple African states."
     },
@@ -229,13 +233,14 @@
       "en": "Iran appears as a strategic partner of Russia in military and technological cooperation, particularly regarding drone manufacturing and weapons systems. The investigations document Iranian involvement in the Alabuga special economic zone's drone production program, weapons acquisitions tracked through sanction evasion networks, and Iranian arming of regional proxy forces including the Houthis in the Red Sea, demonstrating deepening Russia-Iran collaboration across military, industrial and hybrid warfare domains."
     },
     "emirats-arabes-unis": {
-      "fr": "Les Émirats arabes unis, notamment Dubaï, apparaissent comme centre clé du blanchiment des ressources extraites en Afrique centrale par les réseaux Wagner et ses sociétés écrans, particulièrement l'or et les diamants. Ils constituent également un hub logistique et diplomatique pour les opérations russes, facilitant les contacts avec la Chine et coordonnant les activités du SVR dans la stabilisation en Somalie et en République démocratique du Congo.",
+      "fr": "Les Émirats arabes unis apparaissent comme un carrefour commercial majeur pour les réseaux d'extraction et de blanchiment de ressources africaines liées à Wagner, notamment l'or et les diamants en provenance de Centrafrique et de RDC. Dubaï fonctionne comme principal point de vente des diamants bruts africains et accueille des agences de voyage recrutant des combattants étrangers, tandis que le SVR y coordonne des contacts diplomatiques pour étendre l'influence russe en Afrique subsaharienne.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 12,
-        "input_tokens": 2867,
-        "output_tokens": 75
+        "generated": "2026-12-22",
+        "articles_count": 23,
+        "input_tokens": 3694,
+        "output_tokens": 139,
+        "articles_count_fr": 23
       },
       "en": "The UAE, particularly Dubai, emerges as a critical commercial hub in Russian resource extraction networks across Africa. Diamville exported conflict diamonds from the Central African Republic to Dubai, while the country facilitates Wagner's gold trafficking from Central Africa and serves as a transit point for Russian influence operations coordinated by the SVR in the Democratic Republic of Congo and Somalia."
     },
@@ -276,13 +281,14 @@
       "en": "Cameroon appears in investigations as a recruitment hub for African soldiers fighting in Russian forces, with 335 nationals identified in leaked databases. The country also serves as a transit route for smuggled diamonds from Central African Republic and a site of high-level meetings for Chinese arms dealer Poly Technologies, while hosting Wagner-linked operations and disinformation campaigns through Africa Politology."
     },
     "kidal": {
-      "fr": "Kidal est un centre stratégique du déploiement de Wagner au Mali depuis 2021, où le groupe a établi l'une de ses bases principales dans le nord. La capture symbolique de la ville par les séparatistes du Front de Libération de l'Azawad en 2023 marque un tournant majeur : elle démontre l'effondrement du mythe de supériorité de l'Africa Corps face aux forces locales armées, entraînant des pertes significatives et compromettant la crédibilité opérationnelle russe dans la région.",
+      "fr": "Wagner a établi une base militaire majeure à Kidal après son déploiement au Mali en 2021, utilisant les installations laissées par la MINUSMA. La ville symbolique a été capturée par le 13e régiment des forces spéciales russes avant d'être perdue en avril 2026 lors d'une offensive coordonnée du Front de Libération de l'Azawad et du JNIM, marquant l'effondrement du mythe de l'invincibilité de Wagner et Africa Corps en Afrique de l'Ouest.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 11,
-        "input_tokens": 3056,
-        "output_tokens": 94
+        "generated": "2026-12-22",
+        "articles_count": 17,
+        "input_tokens": 3711,
+        "output_tokens": 138,
+        "articles_count_fr": 17
       },
       "en": "Kidal served as a symbolic stronghold for Wagner Group and Africa Corps operations in northern Mali following their arrival in late 2021. The city's capture by Wagner in late 2023 was widely publicized but subsequently lost to northern Mali separatists and armed groups, marking a critical tactical defeat that undermined Russia's operational credibility in the region and raised questions about the actual combat effectiveness of Wagner forces deployed across multiple northern Mali bases."
     },
@@ -310,24 +316,26 @@
       "en": "Asia appears in these investigations primarily as a region where Russia conducts recruitment, procurement, and strategic positioning. Russian military aircraft operations involve Asian transit points (Seychelles); recruitment networks target young professionals from Asia for Russian work programs; and procurement networks source chemicals from Asian suppliers (Thailand, China, India) for weapons development. Additionally, Asia features in Russia's ideological positioning toward the Global Majority and in Chinese-Russian military-technological cooperation through entities like Poly Technologies."
     },
     "dubai": {
-      "fr": "Dubaï constitue un carrefour logistique majeur pour les opérations du groupe Wagner et de ses réseaux d'influence: diamants centrafricains exportés via l'émirat, recrutement de combattants étrangers transitant par la ville vers la Russie, et circulation de personnel opérationnel. L'émirat sert également de plateforme pour le transit de recrues en provenance du Moyen-Orient, notamment via des liens avec des représentants des Houthis au Yémen.",
+      "fr": "Dubaï constitue un hub logistique et commercial majeur pour les opérations russes en Afrique et au-delà. La ville sert de point de transit pour le recrutement de soldats africains vers la Russie, de centre de vente pour les diamants extraits en Centrafrique par des entreprises liées à Prigozhin, et de base opérationnelle pour les agents du réseau d'influence du SVR ciblant le Sud Global.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 10,
-        "input_tokens": 2331,
-        "output_tokens": 80
+        "generated": "2026-12-22",
+        "articles_count": 19,
+        "input_tokens": 3087,
+        "output_tokens": 114,
+        "articles_count_fr": 19
       },
       "en": "Dubai emerges as a key financial and logistical hub in Wagner-linked operations across Africa and the Middle East. The emirate serves as a primary marketplace for diamonds exported from Central African Republic via Diamville, a transit point for Houthi-linked recruits traveling to Russia, and an operational base for Russian intelligence agents coordinating influence campaigns in the Global South."
     },
     "kirghizistan": {
-      "fr": "Le Kirghizistan apparaît dans ces enquêtes à plusieurs titres : comme pays dépendant de technologies russes de surveillance de télécommunications (système SORM) présentant des risques de portes dérobées, comme site de présentation du programme de recrutement Alabuga pour la fabrication de drones, et comme destination fictive utilisée dans des schémas de contournement de sanctions pour des exportations de produits chimiques destinés à la Russie. Ces éléments reflètent l'implication du pays dans les réseaux logistiques, technologiques et de recrutement russes en Asie centrale.",
+      "fr": "Le Kirghizistan apparaît dans ces enquêtes en tant que pays dépendant de technologies russes de surveillance (systèmes SORM) comportant des risques de backdoors gouvernementales, et comme destination déclarée falsifiée dans des réseaux de contournement de sanctions. Il est également mentionné comme site de présentation du programme de recrutement d'Alabuga via les Maisons russes, et comme partenaire historique du recrutement russe de ressortissants étrangers pour l'effort de guerre.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 10,
-        "input_tokens": 2295,
-        "output_tokens": 87
+        "generated": "2026-12-22",
+        "articles_count": 16,
+        "input_tokens": 2862,
+        "output_tokens": 130,
+        "articles_count_fr": 16
       },
       "en": "Kyrgyzstan appears in investigations on Russian surveillance infrastructure, recruitment networks, and sanctions evasion. The country is cited as a site where Russia deployed internet censorship technology (SORM systems) despite local security concerns, as a location where Russian cultural centres promoted recruitment for drone manufacturing programmes, and as a false destination listed on export documents to conceal shipments of chemical materials intended for Russian weapons development."
     },
@@ -402,24 +410,26 @@
       "en": "Germany appears in investigations as a transit destination for African recruits targeted by Russian military recruitment networks. Individuals from the African continent were directed through Eastern Europe toward Russia via illegal border crossings, with Germany and the Netherlands mentioned as intended destinations before recruitment into the Russian armed forces in Ukraine."
     },
     "guinee": {
-      "fr": "La Guinée apparaît comme un nœud logistique et diplomatique clé dans le dispositif d'influence russe en Afrique de l'Ouest. Des matériels militaires en provenance de Russie transitent par le port de Conakry vers le Mali, tandis que Moscou y déploie des instruments de soft power via l'ouverture d'une Maison russe en juillet 2025 et opère des réseaux d'influence intégrés aux accords militaires avec Africa Corps.",
+      "fr": "La Guinée apparaît comme carrefour logistique clé des opérations russes en Afrique de l'Ouest. Des chargements militaires en provenance de Russie transiteraient par le port de Conakry vers le Mali, tandis qu'une Maison russe y aurait été ouverte en juillet 2025, s'inscrivant dans la stratégie d'influence de Moscou aux côtés de l'Africa Corps déployé au Mali, Burkina Faso et Niger. Le Golfe de Guinée représente également un hub maritime stratégique reliant Lomé aux États de l'AES où la Russie maintient une présence militaire.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 7,
-        "input_tokens": 1961,
-        "output_tokens": 92
+        "generated": "2026-12-22",
+        "articles_count": 11,
+        "input_tokens": 2668,
+        "output_tokens": 169,
+        "articles_count_fr": 11
       },
       "en": "Guinea serves as a logistics hub for Russian military reinforcements destined for Mali, with shipments observed off Conakry in early 2025 followed by convoys entering Bamako. Russia has established cultural and influence infrastructure in Guinea, including a Russian House opened in Conakry in July 2025, while coordinating disinformation campaigns and soft power operations through entities like African Initiative across the Sahel region."
     },
     "maroc": {
-      "fr": "Le Maroc apparaît dans ces enquêtes selon trois angles : comme point de transit maritime pour les opérations russes en Méditerranée et vers la Libye ; comme siège d'une branche du réseau GPCI, structure de désinformation russe en Afrique implantée à Casablanca ; et comme territoire où s'effectuent des recrutements de soldats étrangers pour l'armée russe, avec des critères financiers établis par le consulat russe local. Le pays figure aussi parmi les postes diplomatiques stratégiques pour des ambassadeurs russes arabisants affectés à la région.",
+      "fr": "Le Maroc apparaît comme un pôle d'opérations de désinformation et d'influence russe en Afrique du Nord et de l'Ouest. Le Groupe Panafricain pour le Commerce et l'Investissement (GPCI), réseau de manipulation informationnelle russe, y maintient un siège à Casablanca, tandis que la Russie y déploie du personnel diplomatique arabophone expérimenté et mène des campagnes de recrutement pour l'armée russe et les études en Russie.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 8,
-        "input_tokens": 2100,
-        "output_tokens": 86
+        "generated": "2026-12-22",
+        "articles_count": 14,
+        "input_tokens": 2934,
+        "output_tokens": 134,
+        "articles_count_fr": 14
       },
       "en": "Morocco appears in these investigations primarily as a geographic and operational node in Russian influence networks across North Africa and the Mediterranean. The GPCI disinformation network maintains offices in Casablanca, while Russian diplomatic personnel with regional expertise are positioned in Morocco and neighboring countries. Additionally, Morocco serves as a transit point for Russian naval operations and a location where visa procedures are facilitated for African recruitment into Russian armed forces."
     },
@@ -471,24 +481,26 @@
       "en": "Abidjan appears as a hub for Russian influence operations and media coverage of Wagner-related events in Mali. The city hosted the launch of SOPA-CI, a pro-Russian, pan-African civil society platform in February 2024, and served as a base for diaspora interviews documenting alleged massacres during joint Mali military-Wagner operations, amplifying narratives about civilian casualties through social media platforms."
     },
     "bruxelles": {
-      "fr": "Bruxelles apparaît comme siège de la présence diplomatique russe auprès de l'Union européenne, avec des activités de représentation politique menées par des personnages liés aux opérations Wagner et aux services russes. La ville figure également dans le réseau des Maisons russes opérant en Europe malgré les sanctions occidentales, servant de relais pour le soft power culturel et la diffusion de discours anti-occidentaux en parallèle aux stratégies de confrontation idéologique promues par Moscou.",
+      "fr": "Bruxelles figure dans ces enquêtes comme siège de la Mission permanente de la Russie auprès de l'Union Européenne, d'où opèrent des conseillers politiques impliqués dans les réseaux d'influence russe. La ville accueille également une Maison russe, l'un des nombreux centres culturels russes maintenus en Europe malgré les sanctions occidentales, servant d'instruments de soft power et de diffusion de propagande.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 7,
-        "input_tokens": 1727,
-        "output_tokens": 85
+        "generated": "2026-12-22",
+        "articles_count": 11,
+        "input_tokens": 2141,
+        "output_tokens": 115,
+        "articles_count_fr": 11
       },
       "en": "Brussels appears in these investigations primarily as a hub for Russian diplomatic and cultural operations in Europe. Denis Pavlov, identified as a Wagner-linked operative, served as political adviser at Russia's permanent mission to the European Union in Brussels. The city is also cited as one of multiple locations where Russian Houses cultural centres continue operating despite Western sanctions, functioning as platforms for Russian influence and propaganda dissemination across Europe."
     },
     "benin": {
-      "fr": "Le Bénin apparaît dans ces enquêtes comme l'un des pays africains où opère Africa Politology, la structure russe d'influence clandestine identifiée par le consortium d'investigation. Le pays est également mentionné en tant que route d'exportation d'uranium fermée depuis 2023, conduisant les trafiquants à contourner ses frontières, et comme lieu de réunions de haut niveau impliquant le président de Poly Technologies, fournisseur d'armes chinois soutenant la Russie.",
+      "fr": "Le Bénin figure dans les opérations d'influence de Russia Politology et apparaît comme point de passage logistique dans les trajectoires russo-africaines, notamment en raison de sa proximité avec le Togo où la Russie a établi un partenariat de sécurité ratifié. Des diplomates russes y ont mené des rencontres officielles, et le territoire béninois s'inscrit dans les corridors de transport d'armements et de ressources stratégiques entre le Niger et les ports togolais contrôlés par Moscou.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 7,
-        "input_tokens": 1856,
-        "output_tokens": 76
+        "generated": "2026-12-22",
+        "articles_count": 12,
+        "input_tokens": 2662,
+        "output_tokens": 137,
+        "articles_count_fr": 12
       },
       "en": "Benin appears in investigations on Russian influence operations in Africa, primarily as a location where the consulting firm Africa Politology conducted covert influence campaigns between 2024-2025. The country also features in uranium trafficking routes and arms dealings involving Russian-aligned actors, including high-level meetings between Chinese weapons supplier Poly Technologies and Russian-linked officials."
     },
@@ -551,14 +563,14 @@
       "en": "Beijing serves as a diplomatic and commercial hub for Russia-China cooperation since the 2022 Ukraine conflict, including an unlimited partnership framework and arms trade facilitation through entities like Poly Technologies and ROSTEC. The city hosts technology transfer networks and procurement channels for sensitive dual-use goods, while also functioning as a coordination center for aligned disinformation narratives targeting Western democracies."
     },
     "tripoli": {
-      "fr": "Tripoli figure dans ces enquêtes comme centre de pouvoir contesté en Libye, où le gouvernement reconnu internationalement s'oppose aux forces du Maréchal Haftar, soutenues par la Russie et Wagner. La ville constitue un point stratégique pour les opérations russes : port logistique pour les livraisons militaires et point d'appui pour le redéploiement de la présence russe depuis la Syrie, notamment avec l'Africa Corps, ainsi que théâtre de tensions croissantes entre milices locales.",
+      "fr": "Tripoli apparaît comme un centre stratégique des opérations russes en Libye, notamment le port utilisé pour les livraisons militaires et les déploiements de navires en Méditerranée. La ville est le siège du gouvernement libyen et un enjeu majeur des confrontations entre l'Armée Nationale Libyenne soutenue par la Russie et les forces basées à Tripoli, avec Wagner Group impliqué dans les offensives militaires et les réseaux logistiques russes.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 11,
-        "input_tokens": 2889,
-        "output_tokens": 133,
-        "articles_count_fr": 11
+        "articles_count": 17,
+        "input_tokens": 3273,
+        "output_tokens": 129,
+        "articles_count_fr": 17
       },
       "en": "Tripoli serves as a critical logistics hub and port facility for Russian military operations in Libya and the Mediterranean, handling weapons deliveries, troop deployments, and maritime operations. The capital is contested between the internationally-recognized government and forces backed by General Haftar's Libyan National Army, which received Russian military support and Wagner Group involvement in operations, with tensions escalating over Russian arms transfers and militia violence."
     },
@@ -655,14 +667,14 @@
       "en": "Cairo hosted the second Russia-Africa Ministerial Partnership Forum in December, a diplomatic event bringing together African countries and ECOWAS representatives to assess Moscow's strategic engagement with the continent. The city appears in investigations documenting Russia's recruitment of African nationals as foreign soldiers and the broader context of Russian influence operations across Africa amid the Ukraine conflict."
     },
     "liban": {
-      "fr": "Le Liban apparaît dans ces enquêtes en tant que zone géopolitique contestée et carrefour logistique régional. Le bloc pétrolier offshore 1, disputé entre le Liban et la Syrie, était exploité par des filiales du groupe Wagner financées par l'empire de Prigozhin. Des liaisons commerciales aériennes relient également Bangui au Liban, utilisées pour les circuits de diamants de la Centrafricaine. Le Liban figure enfin dans les calculs stratégiques des groupes armés iraniens impliqués dans les conflits régionaux.",
+      "fr": "Le Liban apparaît comme point de transit logistique et financier dans les opérations de la galaxie Prigozhin-Wagner : liaisons aériennes commerciales depuis Bangui vers Beyrouth pour les circuits de diamants, et blocs pétroliers offshore disputés entre le Liban et la Syrie exploités par le groupe Wagner via des filiales syriennes. Le Liban est également mentionné comme enjeu géopolitique régional dans les opérations hybrides iraniennes impliquant les Houthis, qui présentent l'arrêt de la guerre au Liban comme condition pour cesser leurs attaques maritimes.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 9,
-        "input_tokens": 2018,
-        "output_tokens": 147,
-        "articles_count_fr": 9
+        "articles_count": 15,
+        "input_tokens": 2406,
+        "output_tokens": 159,
+        "articles_count_fr": 15
       },
       "en": "Lebanon appears in investigations mapping Russian asset extraction networks and regional conflict dynamics. The country features as a transit hub for illicit diamond flows from the Central African Republic and as a disputed offshore oil block between Lebanon and Syria operated by Wagner-affiliated entities. Lebanon is also referenced in the context of Houthi maritime attacks in the Red Sea, where regional armed groups have linked cessation of attacks to conflict resolution in Lebanon."
     },
@@ -678,13 +690,14 @@
       "en": "Namibia appears as an operational site for Africa Politology, the influence network previously controlled by Wagner and now operated under Russian intelligence supervision. The organization conducted political interference activities ahead of elections, targeting opposition figures and promoting specific candidates within the ruling party, exemplifying Russia's covert influence strategy in strategically important African nations."
     },
     "niamey": {
-      "fr": "Niamey apparaît dans ces enquêtes à trois titres : comme siège d'une base aérienne russe révélée lors d'une attaque en janvier 2026, comme lieu d'implantation d'une Maison russe culturelle ouverte en avril 2025, et comme point de transit du convoi uranium « Madmax » acheminé vers le Togo via le Burkina Faso. Ces trois domaines—présence militaire russe, instruments de soft power, et logistique de matières premières—reflètent l'engagement multiforme de la Russie au Niger.",
+      "fr": "Niamey apparaît comme centre stratégique de la présence russe au Niger : site d'une attaque aérienne en janvier 2026 révélant l'implication russe dans les opérations de défense, et siège d'une Maison russe ouverte en avril 2025 servant les opérations de soft power. La capitale constitue également un carrefour logistique clé pour le transport d'uranium présumément destiné à la Russie, traversant le Niger via Niamey vers le Togo à travers des zones contrôlées par des groupes armés.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 6,
-        "input_tokens": 2146,
-        "output_tokens": 87
+        "generated": "2026-12-22",
+        "articles_count": 11,
+        "input_tokens": 2860,
+        "output_tokens": 147,
+        "articles_count_fr": 11
       },
       "en": "Niamey appears as a hub for Russian military and hybrid operations in Niger. The city hosts a Russian airbase involved in counter-insurgency operations, a Russian House cultural center opened in April 2025 as part of Rossotrudnichestvo's network, and serves as a transit point for uranium convoys routed through terrorist-controlled territory toward Togo, possibly for Russian acquisition."
     },
@@ -725,13 +738,14 @@
       "en": "Angola served as an operational base for Africa Politology, a Russian influence network. Two Russian nationals were arrested in August for terrorism financing and destabilization operations; electronic equipment, SIM cards, and cash were seized from their residence. The country was included in Africa Politology's documented activities between 2024 and 2025, alongside Russian Houses' operations promoting Russian and Wagner interests through sociological studies, informant networks, and public events."
     },
     "belgique": {
-      "fr": "La Belgique apparaît comme centre de transit et de distribution dans les réseaux d'influence russe en Afrique. Diamville, société d'export de diamants affiliée à la galaxie Prigozhin/Wagner basée en Centrafricaine, a exporté des diamants vers Anvers. Denis Pavlov, officier de renseignement russe opérant en Centrafrique, a maintenu une présence discrète à Bruxelles, figurant sur le radar des services de renseignement européens. La plateforme de désinformation Pravda Network cible également la Belgique via plusieurs domaines.",
+      "fr": "La Belgique apparaît comme point de transit et de renseignement dans les opérations de la galaxie Prigozhin-Wagner. Anvers est identifiée comme destination d'exportation de diamants centrafricains via Diamville, tandis que Bruxelles figure comme centre de surveillance des réseaux diplomatiques russes et cible des campagnes de désinformation du réseau Pravda.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 5,
-        "input_tokens": 1524,
-        "output_tokens": 86
+        "generated": "2026-12-22",
+        "articles_count": 9,
+        "input_tokens": 1913,
+        "output_tokens": 100,
+        "articles_count_fr": 9
       },
       "en": "Belgium appears in these investigations through three main angles: diamond trafficking networks connected to Prigozhin, with Diamville company exporting diamonds to Antwerp; Russian intelligence operations, including a Wagner-linked SVR officer maintaining a low profile despite being monitored in Brussels; and disinformation infrastructure, with the Pravda Network maintaining dedicated French and Walloon-language sites targeting Belgian audiences."
     },
@@ -748,13 +762,14 @@
       "en": "Berlin appears as a location where Russian intelligence officers conducted covert operations, including an SVR official working as a political advisor from 2006 to 2008. The city is also identified as one of several European capitals where Russian Houses continue operating despite international sanctions, serving as platforms for Russian cultural and political influence activities linked to broader operations in Africa and beyond."
     },
     "chypre": {
-      "fr": "Chypre apparaît comme point de passage dans les corridors logistiques de Wagner et de l'Africa Corps en Méditerranée. Des avions militaires russes (Ilyushin 76) transitent par l'espace aérien chypriote en route vers la Syrie, tandis que des navires de débarquement russes ont été détectés au large de l'île se redéployant de la mer du Nord vers la Libye pour des opérations de transport d'armements.",
+      "fr": "Chypre apparaît comme point de passage aérien dans les corridors logistiques du groupe Wagner reliant la Libye à la Syrie : un avion-cargo Ilyushin 76 y a été identifié en avril 2024 en route vers Latakia. L'île figure également comme point de référence géographique dans les mouvements de navires militaires russes en Méditerranée orientale, observés au large de Chypre avant leur arrivée aux ports libyens de débarquement.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 5,
-        "input_tokens": 1344,
-        "output_tokens": 63
+        "generated": "2026-12-22",
+        "articles_count": 11,
+        "input_tokens": 1888,
+        "output_tokens": 130,
+        "articles_count_fr": 11
       },
       "en": "Cyprus appears as a transit point in Wagner Group's logistics operations across the Mediterranean. Aircraft and naval vessels identified in investigations passed through Cypriot airspace or were observed off its coast while transporting weapons and military equipment between Libya and Syria, where Russian armed forces and Wagner contingents maintain positions."
     },
@@ -781,13 +796,14 @@
       "en": "Gaza appears in these investigations as a focal point for regional geopolitical alignment and proxy conflict. Russian diplomatic engagement with Houthi leadership in 2024 centered on discussing the Gaza conflict and maritime attacks, while China's military preparations are contextualized against the backdrop of international attention drawn to Gaza, allowing Chinese arms companies to operate with reduced scrutiny."
     },
     "hong-kong": {
-      "fr": "Hong Kong apparaît comme hub logistique et commercial pour trois activités connexes au réseau Prigozhin-Wagner : réexportation de composants électroniques de pointe (GPU NVIDIA) vers la Chine contournant les sanctions, couverture opérationnelle du GRU via Aeroflot, et commercialisation de diamants à travers des sociétés de négoce de pierres précieuses. Ces activités illustrent l'utilisation d'infrastructures portuaires et financières hongkongaises comme points de passage pour des flux de biens et de renseignement russes.",
+      "fr": "Hong Kong apparaît comme centre logistique et commercial pour des réseaux liés à Wagner et aux services de renseignement russes. Des entreprises basées à Hong Kong sont impliquées dans le commerce de diamants centrafricains contournant le Processus de Kimberley, tandis que la ville sert de plateforme pour les transferts de technologies sensibles vers la Chine et de couverture pour des officiers du renseignement russe opérant sous couverture diplomatique.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 5,
-        "input_tokens": 1731,
-        "output_tokens": 79
+        "generated": "2026-12-22",
+        "articles_count": 8,
+        "input_tokens": 2238,
+        "output_tokens": 120,
+        "articles_count_fr": 8
       },
       "en": "Hong Kong appears as a transshipment and commercial hub for Russian and Chinese technology networks and diamond trafficking. The city hosted GRU intelligence operatives embedded in Aeroflot offices, served as incorporation point for entities channeling NVIDIA GPUs to Chinese AI companies, and accommodated diamond trading companies linked to Prigozhin's commercial galaxy in Central Africa."
     },
@@ -804,14 +820,14 @@
       "en": "India appears in investigations regarding two distinct networks. First, the Alabuga drone manufacturing program recruitment initiative, presented in India among other countries, connects to Russian hybrid warfare activities. Second, India hosts diamond trading companies (SGS Gems in Mumbai, Bharat Diamond Bourse) linked to individuals associated with Diamville and the Prigozhin/Wagner network's conflict minerals operations in Central Africa."
     },
     "italie": {
-      "fr": "L'Italie apparaît dans ces enquêtes sur trois axes principaux. D'abord, comme client de technologies de surveillance développées par Protei, l'entreprise russe spécialisée dans l'interception légale et le filtrage du trafic Internet. Ensuite, comme cible de campagnes de désinformation orchestrées par le réseau Politology, notamment sur les migrations et les alliances géopolitiques. Enfin, l'Italie accueille une filiale de Scharlab, entreprise espagnole impliquée dans le réseau Catrosa de contournement des sanctions chimiques russes.",
+      "fr": "L'Italie apparaît dans ces enquêtes selon trois axes principaux : d'abord comme client de technologies de surveillance russes (systèmes SORM et filtrage de trafic commercialisés par Protei), ensuite comme cible de campagnes de désinformation du réseau Politology portant sur les migrations et les alliances politiques, enfin comme base opérationnelle du réseau Catrosa via une filiale de l'entreprise Scharlab impliquée dans le contournement des sanctions contre les fournisseurs d'armes chimiques russes.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 8,
-        "input_tokens": 1955,
-        "output_tokens": 154,
-        "articles_count_fr": 8
+        "articles_count": 14,
+        "input_tokens": 2335,
+        "output_tokens": 141,
+        "articles_count_fr": 14
       },
       "en": "Italy appears in investigations concerning two distinct Russian influence operations. First, the country was a customer of Protei's surveillance technology, purchasing systems for legal interception and traffic filtering alongside states in Central Asia, the Middle East, and Africa. Second, Italy hosted subsidiaries of Scharlab S.L., a Spanish company embedded in the Catrosa network supplying chemicals to Russian weapons developers and intelligence-linked agencies."
     },
@@ -852,25 +868,26 @@
       "en": "Molkino is a village in Russia's Krasnodar region that hosts a known Wagner Group training camp and recruitment hub. The base serves as a gathering point for mercenary recruitment operations targeting Ukraine and Africa/Middle-East deployments, with candidates directed there via nearby Goryashiy Klyuch railway station. After Wagner's 2023 mutiny, the camp's flag was symbolically transferred to a new command position in Belarus."
     },
     "ouagadougou": {
-      "fr": "Ouagadougou figure comme point de déploiement de l'influence russe en Afrique de l'Ouest, avec l'ouverture en 2025 d'une Maison russe gérée par Rossotrudnichestvo pour le soft power culturel et diplomatique. La capitale burkinabè est aussi un point de transit stratégique pour les opérations logistiques régionales, notamment le convoi d'uranium traversant les zones contrôlées par des groupes armés terroristes, et un site de contacts présumés entre acteurs russes et autorités militaires locales.",
+      "fr": "Ouagadougou accueille plusieurs manifestations de l'influence russe au Burkina Faso : ouverture d'une Maison russe par Rossotrudnichestvo en 2025 pour le soft power culturel, arrivée d'un avion militaire russe en novembre avec personnel en uniforme, et visite de représentants du Patriarcat de Moscou en 2024. La capitale figure également comme point de transit dans l'acheminement d'uranium du Niger vers le Togo, traversant des zones à présence de groupes armés.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 5,
-        "input_tokens": 2054,
-        "output_tokens": 77
+        "generated": "2026-12-22",
+        "articles_count": 8,
+        "input_tokens": 2692,
+        "output_tokens": 139,
+        "articles_count_fr": 8
       },
       "en": "Ouagadougou appears as a hub for Russian state soft power expansion and as a transit point in regional resource networks. Russian cultural institutions opened there in 2024-2025 under private franchises, while the capital also features in uranium transport routes crossing areas controlled by armed terrorist groups, connecting broader Russian economic and security interests in the Sahel."
     },
     "royaume-uni": {
-      "fr": "Le Royaume-Uni figure dans les enquêtes comme cible de campagnes de désinformation via le réseau Politology et comme acteur des régimes de sanctions internationales contre la Russie, la Corée du Nord et les entités russes comme Sber. Les opérations d'influence russe visent à discréditer les perceptions occidentales et à contourner les restrictions imposées par Londres, Washington et l'Union européenne sur les marchés énergétiques et les armements.",
+      "fr": "Le Royaume-Uni figure dans ces enquêtes principalement comme puissance occidentale ciblée par les opérations de désinformation du réseau Politology contrôlé par le SVR, notamment sur les migrations et les alliances européennes. Il apparaît aussi dans les contextes de sanctions internationales contre la Russie et la Corée du Nord, et comme sujet de stratégies de remodelage des perceptions géopolitiques par les opérations d'influence russes visant à contester l'ordre néocolonialiste occidental.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 12,
-        "input_tokens": 2583,
-        "output_tokens": 120,
-        "articles_count_fr": 12
+        "articles_count": 20,
+        "input_tokens": 3103,
+        "output_tokens": 130,
+        "articles_count_fr": 20
       },
       "en": "The United Kingdom appears in these investigations as a target of Russian influence operations and strategic objectives. Russian intelligence services, including the SVR operating through successor entities to the Wagner Group, seek to shape international perceptions and counter Western diplomatic positions at the United Nations, alongside efforts to secure access to resources and markets globally."
     },
@@ -899,35 +916,38 @@
       "en": "Afghanistan appears in these investigations as a diplomatic and strategic focus for Russian influence operatives who shifted from Wagner's military operations to covert political activities. GR Group and associated operatives worked on Taliban government recognition in December 2023 and laid groundwork for renewed Russia-Taliban cooperation, while also managing parallel disinformation campaigns targeting African audiences and political figures."
     },
     "anefis": {
-      "fr": "Anefis servait de base stratégique clé au réseau d'implantation de Wagner dans le Nord Mali, accueillant environ 21 mercenaires répartis entre cinq points militaires avancés et deux unités de drones. Le 12 juin 2025, un convoi logistique de trente véhicules partait d'Anefis pour ravitailler le camp d'Aguelhok et construire une infrastructure aéroportuaire, illustrant le rôle de hub logistique de ce poste dans les opérations de l'Africa Corps.",
+      "fr": "Anéfis est une position militaire clé au Mali où s'est déroulée une offensive majeure le 4 juillet 2026 : la coalition du Front de libération de l'Azawad et du JNIM a lancé une attaque coordonnée contre la ville, prise le premier jour, tandis que la garnison mixte FAMa-Africa Corps s'est retranchée dans le camp militaire assiégé pendant une semaine. Le 13e bataillon d'assaut Wagner y a établi l'un de ses 36 postes militaires temporaires dans la région, avec environ 142 combattants déployés.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 4,
-        "input_tokens": 1679,
-        "output_tokens": 73
+        "generated": "2026-12-22",
+        "articles_count": 8,
+        "input_tokens": 1795,
+        "output_tokens": 158,
+        "articles_count_fr": 8
       },
       "en": "Anefis served as a key Wagner and Africa Corps logistics and military hub in northern Mali, housing combat units, drone operations, and acting as a supply base for regional operations. The town exemplifies Wagner's network of forward positions across Azawad, though the group faced significant operational challenges and losses in the region during 2025."
     },
     "arabie-saoudite": {
-      "fr": "L'Arabie saoudite intervient dans deux contextes distincts de l'influence russe en région : elle fait partie de l'alliance internationale soutenant le Général Haftar et l'Armée Nationale Libyenne aux côtés du groupe Wagner, et elle constitue un élément central des discussions diplomatiques entre Moscou et les Houthis concernant les attaques contre les navires et l'évolution des relations régionales. Ces deux axes reflètent les stratégies russes de positionnement au Moyen-Orient et en Afrique du Nord.",
+      "fr": "L'Arabie saoudite intervient dans deux contextes régionaux distincts documentés par les enquêtes : d'une part comme membre d'une alliance internationale soutenant l'Armée nationale libyenne et le Général Haftar aux côtés des Émirats arabes unis et de l'Égypte, notamment via le financement des opérations de Wagner en Libye ; d'autre part comme acteur régional impliqué dans la dynamique yéménite, où Moscou maintient un double jeu diplomatique entre les Houthis et les intérêts saoudiens.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 4,
-        "input_tokens": 1313,
-        "output_tokens": 71
+        "generated": "2026-12-22",
+        "articles_count": 8,
+        "input_tokens": 1728,
+        "output_tokens": 146,
+        "articles_count_fr": 8
       },
       "en": "Saudi Arabia features in investigations of Russian hybrid operations in the Middle East and North Africa. Moscow maintained diplomatic engagement with the Houthis while navigating existing relationships in the region, and Saudi Arabia was part of an international coalition supporting the Libyan National Army alongside the UAE and Egypt, with Wagner Group providing military assistance to that force."
     },
     "benghazi": {
-      "fr": "Benghazi accueille la base aérienne d'Al Khadim, principal hub opérationnel du groupe Wagner en Libye, utilisée pour le transit de personnels vers la Centrafrique et le transfert d'armements vers le Soudan. La ville est également siège de l'Armée Nationale Libyenne dirigée par le Maréchal Haftar, partenaire clé des opérations russes et africaines, avec présence documentée de nouveaux contingents et camps d'entraînement dans la région.",
+      "fr": "Benghazi héberge la base aérienne d'Al Khadim, un hub opérationnel majeur du groupe Wagner en Libye servant au transit de personnel et d'armements vers d'autres théâtres africains, notamment la République centrafricaine et le Soudan. La ville accueille également le siège de l'Armée Nationale Libyenne dirigée par le Maréchal Haftar, partenaire clé de la présence russe, avec des visites diplomatiques de hauts responsables russes et des installations militaires en construction.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 4,
-        "input_tokens": 1725,
-        "output_tokens": 81
+        "generated": "2026-12-22",
+        "articles_count": 12,
+        "input_tokens": 2541,
+        "output_tokens": 138,
+        "articles_count_fr": 12
       },
       "en": "Benghazi serves as a strategic hub for Russian military presence in eastern Libya, particularly through al Khadim airbase located 8km north of the city. Wagner Group and affiliated entities operate from this base for resource extraction, weapons transfers to Sudan, and training operations, while Russian personnel coordinate with the Libyan National Army leadership headquartered in Benghazi."
     },
@@ -943,24 +963,26 @@
       "en": "Bolivia appears as one of multiple target countries where Africa Politology, the Wagner Group's influence branch now controlled by Russian intelligence (SVR), deployed covert operations between 2024 and 2025. Strategic documents discuss establishing a political consulting and strategic communication office in Bolivia, reflecting the broader geographic scope of Russian influence activities across the Global South."
     },
     "bulgarie": {
-      "fr": "La Bulgarie est mentionnée comme destination de voyage proposée par Rhema Group, une agence basée au Cameroun qui organise le recrutement et le départ de soldats étrangers africains vers l'armée russe. Parallèlement, la Bulgarie figure dans les travaux du réseau Pravda, identifié comme un vecteur de désinformation russe opérant à l'échelle internationale, et dans les documents internes de structures de désinformation contrôlées par le SVR.",
+      "fr": "La Bulgarie est mentionnée comme destination proposée par des agences de voyage opérant depuis l'Afrique, parallèlement à des offres de recrutement de combattants étrangers pour l'armée russe en Ukraine. Elle apparaît également dans les rapports onusiens sur la Libye en tant que point d'intérêt dans le contexte des opérations et financements liés aux conflits régionaux.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 4,
-        "input_tokens": 1023,
-        "output_tokens": 67
+        "generated": "2026-12-22",
+        "articles_count": 8,
+        "input_tokens": 1450,
+        "output_tokens": 106,
+        "articles_count_fr": 8
       },
       "en": "Bulgaria appears in investigations as a destination offered by Rhema Group, a travel agency based in Cameroon that recruits African men to fight as foreign soldiers in the Russian army. The agency advertises visa facilitation services and travel arrangements to multiple countries including Bulgaria, alongside recruitment operations for Russian military service in Ukraine."
     },
     "canada": {
-      "fr": "Le Canada apparaît dans les enquêtes à trois titres distincts. D'abord comme cible de désinformation du réseau Pravda contrôlé par la Russie, qui dispose d'un site localisé pour le marché canadien. Ensuite, comme destination de services de voyage proposés par l'agence Rhema Group aux côtés de recrutement pour l'armée russe en Ukraine. Enfin, comme lieu d'exil mentionné dans un contexte historique de propagande sur les criminels de guerre.",
+      "fr": "Le Canada apparaît dans ces enquêtes selon trois angles distincts : comme cible de désinformation via le réseau Pravda, comme destination proposée par des agences de voyage camerounaises facilitant le recrutement de combattants étrangers pour l'armée russe, et comme lieu d'accueil mentionné dans une narration du SVR sur les criminels de guerre historiques. Ces références illustrent l'implication du territoire canadien dans les opérations hybrides russes, de la propagande informationnelle au recrutement de mercenaires.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 4,
-        "input_tokens": 1512,
-        "output_tokens": 79
+        "generated": "2026-12-22",
+        "articles_count": 8,
+        "input_tokens": 1939,
+        "output_tokens": 133,
+        "articles_count_fr": 8
       },
       "en": "Canada appears in these investigations as a destination offered by Rhema Group, a Cameroon-based travel agency that recruits African men for service in the Russian army in Ukraine. The country is also referenced in disinformation narratives produced by SVR-controlled operatives and in the geographic expansion of the Pravda Network, a Russian influence operation targeting multiple countries."
     },
@@ -1011,13 +1033,14 @@
       "en": "Kenya served as a recruitment hub for African nationals seeking to join the Russian armed forces in Ukraine. Russian operatives and local recruitment companies posted job offers on WhatsApp employment channels and advertised fake positions, with 45 Kenyans registered in recruitment databases. The country was also mentioned in Russian disinformation campaigns targeting non-Orthodox Christian groups as purported Western agents operating in Central Africa."
     },
     "mopti": {
-      "fr": "Mopti apparaît comme un centre stratégique contesté au Mali où Wagner et l'Africa Corps ont établi des bases militaires majeures, notamment à Sévaré. La ville et ses environs, incluant les localités de Yirma et Serma, ont été le théâtre d'affrontements directs et de violences documentées, tandis que la présence des forces russes a intensifié le recrutement par les groupes djihadistes comme le JNIM, perturbant les corridors logistiques civils et militaires.",
+      "fr": "Mopti, centre administratif et logistique au Mali, a été le théâtre d'affrontements directs entre l'Africa Corps et les groupes djihadistes, notamment le JNIM. La ville figure dans les enquêtes pour documenter des violations des droits humains, des massacres et des perturbations des couloirs de transport civil et militaire, ainsi que pour l'analyse des narratifs de recrutement djihadiste associés aux opérations de Wagner.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 4,
-        "input_tokens": 1407,
-        "output_tokens": 94
+        "generated": "2026-12-22",
+        "articles_count": 7,
+        "input_tokens": 1758,
+        "output_tokens": 114,
+        "articles_count_fr": 7
       },
       "en": "Mopti served as a key operational zone for Africa Corps deployment in Mali, with the city targeted by opposition forces (JNIM) to disrupt civil and military logistics corridors. Documented incidents in the region, including killings on roads near Mopti between March and May 2022, reflect the broader pattern of violence and humanitarian abuses accompanying Wagner's presence, while recruitment campaigns by armed groups exploited local insecurity."
     },
@@ -1045,13 +1068,14 @@
       "en": "Nigeria appears in investigations as a secondary node in Russian influence networks rather than a primary operational theater. A crypto financing platform (A7) with branches in Nigeria and Zimbabwe facilitated by Russian officials serves as a financial infrastructure component, while Port Harcourt hosts a travel agency recruiting African mercenaries for Russian military service, connecting West African recruitment to broader hybrid operations."
     },
     "oman": {
-      "fr": "Oman apparaît comme un pivot logistique dans les réseaux de recrutement et d'acheminement de combattants, notamment via Muscat et Salalah où opèrent des sociétés enregistrées facilitant le transport de personnel du Yémen vers d'autres théâtres. La présence diplomatique russe, incarnée par un ambassadeur ayant servi dans plusieurs pays stratégiques du Moyen-Orient et du Maghreb, s'inscrit dans une stratégie plus large de consolidation de l'influence russe en Méditerranée et en Afrique.",
+      "fr": "Oman apparaît comme un nœud logistique clé dans le recrutement et le transit de combattants en provenance du Yémen vers d'autres théâtres d'opération. Moscou maintient une présence diplomatique stratégique via des ambassadeurs russes opérant à Muscat et disposant de compétences linguistiques et de réseaux régionaux, utilisant des entreprises civiles enregistrées comme couverture pour faciliter ces mouvements.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 4,
-        "input_tokens": 1628,
-        "output_tokens": 82
+        "generated": "2026-12-22",
+        "articles_count": 8,
+        "input_tokens": 2054,
+        "output_tokens": 121,
+        "articles_count_fr": 8
       },
       "en": "Oman serves as a transit hub for fighter recruitment and trafficking operations, with Muscat and the Salalah region hosting a tour operator company used to route combatants from Yemen through the country. Russian diplomatic presence in Oman, represented by ambassadors with KGB backgrounds and Arabic-language expertise, appears integrated into broader Moscow operations across the Middle East and Mediterranean region."
     },
@@ -1067,37 +1091,38 @@
       "en": "Sofara appears as a site of documented civilian casualties and alleged abuses during joint FAMA-Wagner counter-terrorism operations in Mali in September 2022. The location is associated with reports of systematic violence against detainees at the Sofara military camp, attributed to foreign operatives alongside Malian military forces, exemplifying patterns of alleged human rights violations documented during Wagner's presence in Mali."
     },
     "somalie": {
-      "fr": "La Somalie accueille le Centre Pouchkine, une Maison russe franchisée servant d'instrument de soft power culturel. Le SVR y coordonne le positionnement russe sur les questions de sécurité en facilitant les contacts diplomatiques entre la Russie, la Chine et les Émirats arabes unis, dans le cadre du transfert du contrôle des opérations d'influence de Wagner vers les services de renseignement russes.",
+      "fr": "La Somalie accueille le Centre Pouchkine, une Maison russe franchisée servant d'instrument de soft power culturel. Le SVR y coordonne des opérations d'influence visant à positionner la Russie sur les enjeux de sécurité régionale, notamment par le rapprochement avec la Chine et les Émirats arabes unis.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 8,
-        "input_tokens": 1736,
-        "output_tokens": 115,
-        "articles_count_fr": 8
+        "articles_count": 12,
+        "input_tokens": 1992,
+        "output_tokens": 95,
+        "articles_count_fr": 12
       },
       "en": "Somalia hosts a Russian cultural centre (Pushkin Centre) established as part of Russia's privatised soft power network across Africa. The SVR intelligence service operates influence operations in Somalia focused on positioning Russian security interests and facilitating diplomatic contacts with regional and international actors."
     },
     "suisse": {
-      "fr": "La Suisse apparaît comme point de transit et de coordination pour les opérations d'influence russe en Afrique, notamment via des déplacements d'acteurs liés à Africa Politology et des événements aux Nations unies à Genève impliquant des officiers du renseignement russe. Le territoire suisse abrite également une importante communauté orthodoxe faisant l'objet d'une surveillance accrue des autorités fédérales en raison d'activités présumées de renseignement et de désinformation liées aux structures ecclésiastiques russes.",
+      "fr": "La Suisse figure dans les enquêtes comme point de transit et centre diplomatique pour les opérations d'influence russe. Elle accueille des représentants russes auprès de l'ONU à Genève impliqués dans des activités officielles et de renseignement, tandis que des figures liées à des réseaux de désinformation (Africa Politology) y ont transité pour participer à des conférences. Les autorités suisses surveillent également les communautés orthodoxes locales en raison de suspicions d'espionnage et d'activités hybrides.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 8,
-        "input_tokens": 2101,
-        "output_tokens": 141,
-        "articles_count_fr": 8
+        "articles_count": 12,
+        "input_tokens": 2357,
+        "output_tokens": 142,
+        "articles_count_fr": 12
       },
       "en": "Switzerland appears as a transit point in Russian disinformation and influence operations targeting Africa. Documents related to Africa Politology's budget show Switzerland was used as a departure location for operatives involved in coordinating influence campaigns, including those organized around the Sochi summit and Russian outreach efforts on the African continent."
     },
     "tanzanie": {
-      "fr": "La Tanzanie apparaît comme un point d'ancrage pour les opérations de soft power russe en Afrique, notamment par le biais du lobbying énergétique via des intermédiaires comme Yulia Afanasyeva Berg, qui promeut les partenariats en énergies renouvelables russes. Les Maisons russes y servent également de relais pour des activités de propagande culturelle et militaire, avec des événements impliquant la marine et l'enseignement du russe coordonné par des responsables de la Défense.",
+      "fr": "La Tanzanie apparaît dans ces enquêtes comme terrain d'opérations de soft power russe post-Wagner, incluant des activités de lobbying dans les énergies renouvelables menées via des structures comme l'IBAC et l'ARÉA. Les Maisons russes, notamment à Dar es-Salam, servent de vecteurs de communication officielle et culturelle, accueillant des événements militaires et religieux orthodoxes destinés à renforcer l'influence russe auprès des audiences locales.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 4,
-        "input_tokens": 1264,
-        "output_tokens": 74
+        "generated": "2026-12-22",
+        "articles_count": 10,
+        "input_tokens": 2121,
+        "output_tokens": 132,
+        "articles_count_fr": 10
       },
       "en": "Tanzania appears in investigations documenting Russian influence operations beyond Wagner's military presence. Russian political consultants and lobbying organizations, including those focused on renewable energy partnerships, conduct activities across the country. Russian Houses in Tanzania serve as cultural centres hosting military-related events and language courses, often involving defence ministry officials, functioning as hybrid soft power and strategic engagement platforms."
     },
@@ -1113,13 +1138,14 @@
       "en": "Tatarstan hosts the Alabuga Special Economic Zone, a major Russian drone production hub that underwent significant expansion in late 2024 through 2025 to increase manufacturing output to over 6,000 attacks per month. Russia recruits African youth through networks across the continent to supply both military forces in Ukraine and production lines at Tatarstan's weapons factories, leveraging economic desperation to sustain its war machine."
     },
     "tunisie": {
-      "fr": "La Tunisie apparaît comme un centre de recrutement pour l'armée russe, avec des agences d'emploi basées à Ariana menant des opérations de recrutement auprès de ressortissants africains. Elle constitue également un nœud diplomatique clé dans la stratégie russe en Méditerranée et en Afrique du Nord, avec un ambassadeur arabophone expérimenté en poste depuis 2022 s'inscrivant dans la doctrine Primakov.",
+      "fr": "La Tunisie apparaît comme un centre de recrutement pour l'armée russe, avec des agences de voyages opérant depuis Tunis et Ariana qui proposent des offres d'emploi dissimulées facilitant l'enrôlement de soldats étrangers africains. Elle constitue également un point d'ancrage diplomatique stratégique pour la Russie en Méditerranée, avec un ambassadeur arabisant et francophone depuis 2022 s'inscrivant dans la stratégie d'influence régionale russe aux côtés des représentations au Maroc, en Libye et en Algérie.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 4,
-        "input_tokens": 1291,
-        "output_tokens": 70
+        "generated": "2026-12-22",
+        "articles_count": 9,
+        "input_tokens": 1783,
+        "output_tokens": 158,
+        "articles_count_fr": 9
       },
       "en": "Tunisia appears in investigations as a recruitment hub for African soldiers joining Russian forces and as a diplomatic hub for Moscow's Mediterranean strategy. Recruitment agencies operating from Tunisian cities post job offers directing candidates to Russia, while Russian ambassadors with Arabic and French expertise are stationed there to advance Moscow's regional influence in North Africa and the Mediterranean."
     },
@@ -1135,13 +1161,14 @@
       "en": "Vienna appears in investigations of Russian intelligence operations and hybrid influence campaigns. The city hosted SVR operatives conducting clandestine activities abroad, including an intelligence officer who worked there before posts in Berlin. Russian cultural centres (Maisons russes) operating in Vienna function as platforms for state propaganda and anti-Western messaging across Europe, continuing operations despite international sanctions."
     },
     "zambie": {
-      "fr": "La Zambie est identifiée comme site de recrutement pour le programme de démarrage d'Alabuga, présenté à la Maison russe du pays, qui fournit des travailleurs pour une zone économique spéciale impliquée dans la fabrication de drones en collaboration avec l'Iran. Le pays a également connu des cas de citoyens zambiens recrutés comme soldats étrangers dans l'armée russe sous de fausses promesses d'éducation et d'emploi, incluant un décès au front en 2022.",
+      "fr": "La Zambie apparaît comme site de recrutement pour des programmes russes : la Maison russe de Zambie a servi à promouvoir le programme Alabuga de fabrication de drones en collaboration avec l'Iran. Le pays figure également dans les opérations de recrutement de soldats étrangers pour l'armée russe, avec des cas documentés de jeunes zambiens trompés par des promesses d'emploi et d'éducation, ainsi que des procédures d'enregistrement d'entités religieuses russes en 2022-2023.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 4,
-        "input_tokens": 1264,
-        "output_tokens": 71
+        "generated": "2026-12-22",
+        "articles_count": 7,
+        "input_tokens": 1896,
+        "output_tokens": 140,
+        "articles_count_fr": 7
       },
       "en": "Russian Houses in Zambia served as recruitment hubs for the Alabuga industrial programme, which sources personnel for drone manufacturing operations in collaboration with Iran. The country also documented cases of citizens recruited under false promises of education and employment who subsequently fought as foreign soldiers in the Russian army, including at least one fatality reported at the front."
     },
@@ -1158,13 +1185,14 @@
       "en": "Argentina is listed among countries where Africa Politology, an organization linked to SVR operations, deployed teams between 2024 and 2025. The investigations document the geographic scope of covert influence operations coordinated through Wagner-related networks across multiple continents."
     },
     "bahrein": {
-      "fr": "Bahreïn apparaît comme client de Protei, une entreprise russe de technologies de surveillance Internet. Les données volées révèlent que la société a vendu des systèmes d'interception légale et d'inspection profonde des paquets (DPI) à Bahreïn, aux côtés d'autres gouvernements et régions, illustrant l'étendue géographique du réseau commercial russe de technologies de contrôle des communications.",
+      "fr": "Bahreïn figure dans les enquêtes comme client de Protei, une entreprise russe de technologies de surveillance et de censure Internet. Parmi les marchés internationaux de ce fournisseur de systèmes d'interception légale et de filtrage de trafic basés sur les normes russes SORM, Bahreïn représente l'une des acquisitions documentées dans les réseaux de télécommunications.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 3,
-        "input_tokens": 983,
-        "output_tokens": 61
+        "generated": "2026-12-22",
+        "articles_count": 6,
+        "input_tokens": 1345,
+        "output_tokens": 106,
+        "articles_count_fr": 6
       },
       "en": "Bahrain appears in investigations on Russian internet censorship technology exports. Protei, a Russian company, sold surveillance and traffic filtering systems based on SORM standards to Bahrain alongside Pakistan, Kazakhstan, Mexico, Italy, and African nations, as revealed through leaked corporate documents."
     },
@@ -1238,24 +1266,26 @@
       "en": "Spain served as a base for the Catrosa network, a company structure run by a Russian-Spanish family that exported chemicals to Russian weapons developers and intelligence-linked agencies. Spanish police seized prohibited chemicals destined for Russia and arrested nine suspects for violating EU export controls, while investigators identified clients including manufacturers involved in novichok chemical weapons development."
     },
     "estonie": {
-      "fr": "L'Estonie est mentionnée comme destination proposée par Rhema Group, une agence de voyage camerounaise facilitant le recrutement de soldats étrangers pour l'armée russe en Ukraine. Cette agence opère un réseau d'influence hybride en Afrique, organisant des trajets vers plusieurs pays dont la Russie, l'Estonie et la Bulgarie, tout en se vantant de son efficacité pour obtenir des visas russes en moins d'un mois.",
+      "fr": "L'Estonie apparaît comme destination de voyages proposée par des agences de recrutement pour l'armée russe opérant en Afrique, aux côtés d'autres pays. Elle figure également en tant que pays ayant pris des mesures de sécurité contre l'influence russe en refusant le renouvellement du permis de séjour du chef de l'Église orthodoxe locale affiliée à Moscou, considéré comme présentant un risque lié à ses liens avec les services russes et sa justification de la guerre en Ukraine.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 3,
-        "input_tokens": 925,
-        "output_tokens": 70
+        "generated": "2026-12-22",
+        "articles_count": 6,
+        "input_tokens": 1565,
+        "output_tokens": 139,
+        "articles_count_fr": 6
       },
       "en": "Estonia appears in investigations as one of several travel destinations offered by Rhema Group, a Cameroon-based recruitment agency that arranges passage for African nationals to fight as foreign soldiers in the Russian army in Ukraine. The agency advertises visa facilitation services and travel arrangements to multiple countries including Estonia, alongside Russia and other destinations."
     },
     "georgie": {
-      "fr": "La Géorgie figure comme point de transit dans un réseau de contrebande de produits chimiques dirigé par une famille russo-espagnole vers la Russie et les développeurs d'armes russes. Le pays sert de destination intermédiaire apparente, les autorités de l'UE enquêtant pour déterminer si les biens y restaient réellement ou transitaient vers la Russie via des entreprises comme Vlate Logistics.",
+      "fr": "La Géorgie figure dans les enquêtes comme point de transit dans les réseaux de contrebande de biens stratégiques destinés à la Russie. Les autorités de l'Union européenne identifient le pays comme une plaque tournante logistique où transitent des produits chimiques interdits et des matériaux sensibles, officiellement déclarés à destination de la Géorgie mais redirigeés vers la Russie pour contourner les sanctions internationales.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 3,
-        "input_tokens": 963,
-        "output_tokens": 68
+        "generated": "2026-12-22",
+        "articles_count": 6,
+        "input_tokens": 1309,
+        "output_tokens": 114,
+        "articles_count_fr": 6
       },
       "en": "Georgia served as a transshipment hub for chemicals exported from EU companies linked to Russian chemical weapons developers. The country was used in smuggling networks that routed restricted substances through third countries like Turkey and Kazakhstan, with final destinations traced back to Russia, according to European anti-fraud authorities investigating the Catrosa network."
     },
@@ -1363,24 +1393,26 @@
       "en": "Nairobi emerged as a key recruitment hub for Russian military forces in Africa, with recruitment networks operating through private companies like Global Face HR and facilitated by Russian intermediaries based in the city. Kenyan authorities arrested recruitment operatives and expelled Russian businessmen involved in the scheme, while the Russian embassy systematically denied organizing recruitment activities despite evidence of hundreds of Kenyan nationals enlisted for the Ukraine conflict."
     },
     "pakistan": {
-      "fr": "Le Pakistan apparaît dans ces enquêtes selon trois angles distincts : comme client de technologies de censure et d'interception Internet vendues par l'entreprise russe Protei ; comme zone d'origine de travailleurs migrants employés dans les mines d'or illégales du Mali contrôlées par Wagner ; et comme destination commerciale pour le bois précieux de Centrafrique, via des entreprises pakistanaises impliquées dans le trafic vers des marchés internationaux.",
+      "fr": "Le Pakistan apparaît comme client de technologies de surveillance de Protei, une entreprise russe spécialisée dans l'interception légale et le filtrage du trafic Internet. Il est également mentionné comme destination d'importation de bois provenant de Bois Rouge, une entreprise impliquée dans le commerce de ressources depuis la Centrafrique, ainsi que comme zone d'accueil de travailleurs étrangers dans les mines d'or illégales du Mali.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 3,
-        "input_tokens": 1341,
-        "output_tokens": 60
+        "generated": "2026-12-22",
+        "articles_count": 7,
+        "input_tokens": 1765,
+        "output_tokens": 116,
+        "articles_count_fr": 7
       },
       "en": "Pakistan appears in investigations documenting Russian technology exports and illicit commodity networks. Russian surveillance company Protei sold internet filtering and interception systems to Pakistan, while Pakistani trading companies facilitated the export of timber from Central African operations linked to Wagner-controlled networks in Mali and CAR."
     },
     "pays-bas": {
-      "fr": "Les Pays-Bas figurent dans les enquêtes comme destination potentielle pour des migrants africains interceptés lors de trajets clandestins organisés en Europe de l'Est. Des citoyens du continent africain, arrivés initialement en Biélorussie avec des visas d'étudiant, envisageaient de traverser illégalement les frontières pour atteindre l'Allemagne ou les Pays-Bas, avant d'être détournés vers la Russie et enrôlés comme soldats étrangers dans l'armée russe.",
+      "fr": "Les Pays-Bas sont mentionnés comme destination potentielle dans les parcours migratoires de ressortissants africains recrutés par des agences de voyage mystérieuses pour l'armée russe. Des migrants en transit par la Biélorussie envisageaient d'atteindre les Pays-Bas ou l'Allemagne avant d'être réorientés vers la Russie et engagés comme soldats étrangers en Ukraine. Ce pays figure dans le réseau de trajectoires de recrutement hybride touchant l'Europe occidentale.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 3,
-        "input_tokens": 936,
-        "output_tokens": 59
+        "generated": "2026-12-22",
+        "articles_count": 9,
+        "input_tokens": 1491,
+        "output_tokens": 137,
+        "articles_count_fr": 9
       },
       "en": "The Netherlands appears as a transit destination in recruitment networks targeting African migrants for Russian military service. Individuals intercepted while attempting to reach Western Europe illegally, including through the Netherlands, were diverted into Russian armed forces via coercive channels, with some subsequently deployed to Ukraine."
     },
@@ -1407,13 +1439,14 @@
       "en": "Prague appears in investigations documenting Russian Houses operating across European capitals as instruments for propaganda dissemination and anti-Western narratives despite international sanctions. The city is also referenced regarding assessments of Russian internal power dynamics, specifically discussions of the failed Wagner mutiny and its implications for the Russian leadership structure."
     },
     "rome": {
-      "fr": "Rome figure dans ces enquêtes comme siège des Maisons russes, centres culturels privatisés servant à diffuser la propagande d'État russe et des narratifs anti-occidentaux en Europe malgré les sanctions internationales. La ville apparaît également dans le cadre de théories conspiratives promues par des médias contrôlés par le SVR, notamment concernant le Vatican et les institutions religieuses non-orthodoxes.",
+      "fr": "Rome apparaît comme un centre de diffusion de récits conspirationnistes par des médias contrôlés par le SVR, notamment concernant le Vatican et les théories du philosophe Dugin. La ville est également mentionnée parmi les capitales européennes où continuent d'opérer les Maisons russes malgré les sanctions imposées en 2023, qui servaient d'instruments de propagande et de soft power face à la guerre en Ukraine.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 3,
-        "input_tokens": 1281,
-        "output_tokens": 82
+        "generated": "2026-12-22",
+        "articles_count": 8,
+        "input_tokens": 1766,
+        "output_tokens": 109,
+        "articles_count_fr": 8
       },
       "en": "Russian Houses operating in Rome serve as cultural centres that have been privatised and franchised to Russian organisations, continuing operations despite sanctions imposed for supporting the war in Ukraine. The city also features in narratives propagated by SVR-controlled media figures who promote conspiratorial theories about Western institutions, including the Vatican, as part of broader disinformation campaigns targeting Africa and undermining Western influence."
     },
@@ -1451,24 +1484,26 @@
       "en": "Taiwan appears in investigations tracking semiconductor supply chains and geopolitical alignments. NVIDIA GPUs destined for Chinese companies route through Taiwan and Vietnam; Russian-Chinese collaboration on military technology transfers includes Taiwan as a strategic focus point; and the Pravda disinformation network maintains a dedicated Taiwan-language domain as part of its global influence expansion."
     },
     "tobrouk": {
-      "fr": "Tobrouk est mentionné comme siège du gouvernement rival contrôlant l'est libyen et allié du Maréchal Haftar, qui collabore avec la Russie pour le verrouillage du sud du pays et le contrôle des ressources pétrolières. Le port de Tobrouk figure dans les circuits logistiques russes de livraison d'armements depuis la Syrie, servant de hub à l'Africa Corps pour renforcer sa présence militaire en Méditerranée et en Libye.",
+      "fr": "Tobrouk accueille le gouvernement parallèle rival en Libye et constitue un centre de contrôle territorial pour l'Armée nationale libyenne dirigée par le maréchal Haftar, partenaire clé de la Russie. Le port de Tobrouk figure comme point de réception pour les livraisons d'équipements militaires russes en provenance de Syrie, intégré dans la stratégie de redéploiement logistique russe suite au changement de régime syrien, et permet de verrouiller l'accès aux ressources pétrolières libyennes.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 3,
-        "input_tokens": 1393,
-        "output_tokens": 71
+        "generated": "2026-12-22",
+        "articles_count": 9,
+        "input_tokens": 1966,
+        "output_tokens": 149,
+        "articles_count_fr": 9
       },
       "en": "Tobrouk serves as the seat of the eastern Libyan government controlling southern territories and petroleum infrastructure. Russian military support, including weapons deliveries via Syria and coordination with Marshal Haftar's forces, strengthens this administration's ability to consolidate control over rival tribal groups and maintain leverage over Libya's oil resources and financial flows."
     },
     "teheran": {
-      "fr": "Téhéran apparaît comme centre de partenariat stratégique militaire avec la Russie, impliquant transferts d'armes avancées (lanceurs Verba, missiles, chasseurs Su-35) et échanges technologiques sur les drones. La Russie a financé la production de drones iraniens Shahed à travers des versements en or et via des canaux bancaires passant par les Émirats Arabes Unis, renforçant les capacités offensives de l'Iran au Moyen-Orient.",
+      "fr": "Téhéran apparaît comme centre stratégique de partenariat militaro-technologique avec la Russie : financement de la production de drones (1,7 milliard USD versés par Moscou), transfert de connaissances via Alabuga, et livraison russe de systèmes d'armes avancés (lanceurs Verba, missiles, chasseurs Su-35). L'Iran intègre ces technologies pour perfectionner ses drones Shahed, testés en Ukraine, dans une dynamique d'échange d'expertise profitant aux deux régimes.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 3,
-        "input_tokens": 1209,
-        "output_tokens": 97
+        "generated": "2026-12-22",
+        "articles_count": 6,
+        "input_tokens": 1580,
+        "output_tokens": 142,
+        "articles_count_fr": 6
       },
       "en": "Tehran appears in investigations documenting Russian-Iranian military cooperation and financial arrangements. Russia provided substantial funding, reportedly 1.7 billion USD partly in gold bullots, to establish drone manufacturing in Alabuga, alongside technology transfer agreements. Russia also supplied advanced defense systems including Verba anti-drone launchers and Su-35 fighters, while Iran's Shahed drones were tested in Ukraine, creating mutual expertise benefits for both nations' military capabilities."
     },
@@ -1506,24 +1541,26 @@
       "en": "Aden served as a site of Russian arms negotiations with the Houthis, with Viktor Bout, a prominent Russian arms dealer, documented conducting weapons sales discussions there in early October. These transactions formed part of a broader pattern of Moscow's dual engagement in Yemen, involving simultaneous diplomatic outreach to the Houthis and formal diplomatic channels, demonstrating coordinated military and political support for the armed group."
     },
     "aguelhok": {
-      "fr": "Aguelhok figure comme l'une des bases militaires clés occupées par Wagner et l'Africa Corps dans le nord du Mali à partir de 2025, servant de point d'appui logistique et de ravitaillement. Le site accueillait des unités de défense aérienne et des unités d'appui, ainsi qu'au moins une unité de combat du 13e détachement d'assaut, intégrant l'infrastructure militaire russe dans la région.",
+      "fr": "Aguelhok est l'un des principaux bastions occupés par Wagner et l'Africa Corps au Mali à partir de 2025, servant de base logistique et de poste de défense aérienne. La ville a été le théâtre d'une offensive coordonnée le 4 juillet 2026 menée par la coalition du FLA et du JNIM contre les positions de Wagner, illustrant l'effondrement tactique du groupe en Azawad.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 2,
-        "input_tokens": 1115,
-        "output_tokens": 68
+        "generated": "2026-12-22",
+        "articles_count": 5,
+        "input_tokens": 1742,
+        "output_tokens": 111,
+        "articles_count_fr": 5
       },
       "en": "Aguelhok served as one of several military bases occupied by Wagner and Africa Corps in northern Mali following the MINUSMA withdrawal. The location hosted combat units, air defense installations, and logistics operations, including a supply convoy dispatched in June 2025 to construct an airstrip and reinforce the garrison."
     },
     "amman": {
-      "fr": "Amman apparaît comme point de recrutement dans un réseau d'acheminement de combattants yéménites vers Oman, opéré conjointement par des représentants russes et des membres des Houthis. Des hommes y sont recrutés dans des restaurants avant d'être acheminés via une société enregistrée en Oman et disposant d'une licence de tour opérateur, technique également utilisée pour d'autres réseaux de transport de combattants en Afrique.",
+      "fr": "Amman apparaît comme point de recrutement dans un réseau d'acheminement de combattants vers Oman, opéré conjointement par des représentants russes et des membres des Houthis. Des hommes sont recrutés au Yémen, certains dans des restaurants à Amman, avant d'être transférés à Muscat via une société enregistrée en Oman, illustrant les mécanismes logistiques du rapprochement entre Moscou et les Houthis.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 2,
-        "input_tokens": 1027,
-        "output_tokens": 73
+        "generated": "2026-12-22",
+        "articles_count": 6,
+        "input_tokens": 1453,
+        "output_tokens": 127,
+        "articles_count_fr": 6
       },
       "en": "Amman appears in investigations into Russian recruitment networks supplying fighters to Houthi forces in Yemen. The city served as a recruitment hub where men were enlisted, often in restaurants, before being transported through Oman to join armed operations. This logistics chain involved Russian and Houthi representatives coordinating fighter movements across the Middle East."
     },
@@ -1562,13 +1599,14 @@
       "en": "Bangkok appears as a business location for ColourDiam HK, one of two companies linked to Dharmil Shah involved in diamond trading networks. This entity forms part of a broader chain of diamond export operations connected to the Prigozhin/Wagner sphere, alongside operations based in India and Hong Kong, suggesting an international distribution network for diamonds sourced from Central African Republic."
     },
     "bangladesh": {
-      "fr": "Le Bangladesh figure dans les enquêtes comme un point de transit stratégique des chaînes d'approvisionnement militaires chinoises, permettant l'acquisition d'armements sensibles et de composants technologiques en contournement des sanctions internationales. Ce rôle de pays allié dans la région du Sud-Est asiatique s'inscrit dans une dynamique plus large de préparation militaire chinoise, parallèlement aux relations Russie-Chine renforcées depuis la guerre en Ukraine.",
+      "fr": "Le Bangladesh apparaît dans les enquêtes comme point de transit des chaînes d'approvisionnement militaires chinoises contournant les sanctions internationales, notamment pour l'acquisition d'armements et de technologies sensibles. Il est également mentionné en tant que zone de recrutement pour l'armée russe, via des réseaux de recrutement opérant sur les réseaux sociaux pour attirer des candidats africains et internationaux.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 2,
-        "input_tokens": 1043,
-        "output_tokens": 60
+        "generated": "2026-12-22",
+        "articles_count": 7,
+        "input_tokens": 1723,
+        "output_tokens": 108,
+        "articles_count_fr": 7
       },
       "en": "Bangladesh appears as part of China's military supply chain network used to circumvent international sanctions targeting Chinese conglomerates. The country serves as a transit point for the acquisition of sensitive weapons, technologies, and components from Europe and the United States, alongside other Southeast Asian allies like Indonesia."
     },
@@ -1584,24 +1622,26 @@
       "en": "Barcelona appears in investigations of Russian influence networks through two distinct connections. A Wagner operative completed a master's degree at the International University of Catalonia, while a front business linked to Russian chemical weapons developers operated a wine and tapas restaurant in the Poblenou district, used as cover for dual-use chemical exports to Russia."
     },
     "bishkek": {
-      "fr": "Bishkek a servi de base de lancement à Viktor Lukovenko pour annoncer en avril 2023 la création de la Central Asian Initiative, prolongement des opérations d'influence russes en Afrique initiées par l'African Initiative. Cette ville du Kirghizistan représente un point d'ancrage géographique pour le déploiement des réseaux de lobbying et de communication russes au-delà de l'Afrique, avant l'arrestation ultérieure de Lukovenko pour espionnage.",
+      "fr": "Bishkek a servi de base au lancement de la Central Asian Initiative en avril 2023, une structure de lobbying et d'influence russe destinée à poursuivre les opérations de communication initiées en Afrique. Cette initiative s'inscrit dans la continuité des réseaux d'influence russes visant à maintenir une présence stratégique dans les affaires continentales après le retrait de Wagner.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 2,
-        "input_tokens": 1018,
-        "output_tokens": 68
+        "generated": "2026-12-22",
+        "articles_count": 6,
+        "input_tokens": 1431,
+        "output_tokens": 101,
+        "articles_count_fr": 6
       },
       "en": "Bishkek served as the launch point for the Central Asian Initiative in April 2023, an influence operation announced by a key figure previously involved in Russian political consulting networks targeting Africa. The initiative represented part of Moscow's shift from military to information-based influence strategies, with its leadership later facing espionage charges."
     },
     "botswana": {
-      "fr": "Le Botswana apparaît comme un lieu de réunions de haut niveau impliquant Wang Xingye, président de Poly Technologies, société chinoise fournisseur de matériel militaire et de forces de l'ordre. Poly Technologies, bras commercial de l'armée populaire de libération chinoise, coordonne son soutien à la Russie en Ukraine tout en maintenant des réseaux d'armement en Afrique, notamment via des transactions avec des régimes autoritaires.",
+      "fr": "Le Botswana apparaît comme lieu de réunions diplomatiques de haut niveau impliquant Poly Technologies, le fournisseur d'armements chinois lié à la Russie et aux régimes autoritaires africains. Le pays est également identifié comme base opérationnelle pour des réseaux de recrutement en ligne promouvant l'enrôlement dans l'armée russe, utilisant des comptes de réseaux sociaux pour cibler des recrues potentielles en Afrique et au-delà.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 2,
-        "input_tokens": 1066,
-        "output_tokens": 70
+        "generated": "2026-12-22",
+        "articles_count": 5,
+        "input_tokens": 1618,
+        "output_tokens": 129,
+        "articles_count_fr": 5
       },
       "en": "Botswana hosted high-level meetings involving Wang Xingye, President of Poly Technologies, the Chinese state-owned arms dealer supplying authoritarian regimes across Africa. These meetings reflect the broader network of Poly Technologies' engagement in military equipment distribution and its strategic coordination with Russian defense interests amid the Ukraine conflict."
     },
@@ -1794,13 +1834,14 @@
       "en": "Japan appears in investigations of Russian hybrid operations as a target of disinformation campaigns and sanction circumvention efforts. The Pravda Network expanded its disinformation scope to include Japan among its targeted countries, while Russian military-industrial activities related to drone production and sanctions evasion are documented as part of broader global hybrid warfare operations."
     },
     "jordanie": {
-      "fr": "Protei, fournisseur de technologies de surveillance et de filtrage Internet (SORM et DPI), est basée en Jordanie après son départ de Russie. Le pays accueille également Aidar Aghanin, ambassadeur russe en Libye, qui y a précédemment servi et coordonne les opérations diplomatiques russes en Méditerranée depuis la région.",
+      "fr": "La Jordanie apparaît comme siège régional de Protei, fournisseur russe de technologies de surveillance et de contrôle Internet (SORM et DPI), piratée en novembre 2025. Elle figure également comme point de passage diplomatique pour les opérations russes en Libye, l'ambassadeur russe ayant servi en Jordanie avant de coordonner les activités militaires et diplomatiques de la Russie en Méditerranée orientale et en Afrique du Nord.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 2,
-        "input_tokens": 1107,
-        "output_tokens": 85
+        "generated": "2026-12-22",
+        "articles_count": 7,
+        "input_tokens": 1597,
+        "output_tokens": 123,
+        "articles_count_fr": 7
       },
       "en": "Jordan appears in these investigations as a base location for Russian surveillance technology infrastructure and as a diplomatic posting for Russian officials. The country hosts Protei, a Russian firm providing SORM and DPI censorship technologies that was targeted in a November 2025 cyberattack, and served as a previous assignment for the Russian ambassador to Libya involved in coordinating diplomatic and military activities in North Africa."
     },
@@ -1926,13 +1967,14 @@
       "en": "Muscat serves as a transit hub in a fighter recruitment and transport network operating between Yemen and other regions. Russian representatives coordinate with Houthi-affiliated operatives and local company managers to move recruits through the city, using a tour operator license as cover for the logistics operation."
     },
     "menaka": {
-      "fr": "Ménaka accueille une base stratégique occupée par Wagner après le départ de la MINUSMA, servant de point d'appui pour les opérations dans le nord du Mali. Les mercenaires y ont été déployés à partir de juin 2022, s'inscrivant dans une stratégie d'occupation de plusieurs positions clés (Gao, Anefis, Aguelhok, Kidal, Tessalit) pour contrôler les installations militaires et les lignes logistiques régionales.",
+      "fr": "Ménaka constitue l'une des bases stratégiques du dispositif de Wagner au Mali, occupée après le départ de la MINUSMA. La ville figure dans les opérations logistiques et les déploiements de mercenaires documentés entre 2022 et 2025, aux côtés d'autres positions nord-maliennes formant un réseau d'occupation militaire et de contrôle territorial.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 2,
-        "input_tokens": 1085,
-        "output_tokens": 93
+        "generated": "2026-12-22",
+        "articles_count": 6,
+        "input_tokens": 1507,
+        "output_tokens": 101,
+        "articles_count_fr": 6
       },
       "en": "Wagner Group established a military base in Ménaka as part of its network of northern Mali positions (Gao, Anefis, Aguelhok, Kidal, Tessalit) following MINUSMA's departure, utilizing existing infrastructure. The location served as a deployment hub for logistics operations and troop movements, documented in June 2022 as mercenaries were stationed in and around the town."
     },
@@ -2036,13 +2078,14 @@
       "en": "Qardabiyah is a military base in Libya controlled by Wagner Group as part of its broader logistics infrastructure in the country. The base serves Wagner's regional operations, including weapons deliveries to allied forces in Sudan and support for activities across the Sahel, while also functioning as a rotation and transit point for Wagner personnel deployed to Mali and Central African Republic."
     },
     "qatar": {
-      "fr": "Le Qatar apparaît comme point de passage et contexte d'emploi pour le recrutement de soldats étrangers. Un enseignant ghanéen, profitant de l'afflux de travailleurs lors de la Coupe du Monde 2022, s'y retrouve au chômage et est approché par un recruteur qui lui propose de rejoindre l'armée russe. Le pays exemplifie comment les difficultés économiques des migrants étrangers facilitent le recrutement pour Wagner.",
+      "fr": "Le Qatar apparaît comme point de départ du recrutement de soldats étrangers pour l'armée russe. Des travailleurs migrants, notamment en provenance d'Afrique de l'Ouest, au chômage ou en situation précaire suite à des contrats de travail temporaires, ont été approchés par des recruteurs et dirigés vers la Russie. Les rapports d'experts de l'ONU sur la Libye et la République centrafricaine mentionnent également le Qatar en contexte d'implication régionale.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 2,
-        "input_tokens": 990,
-        "output_tokens": 73
+        "generated": "2026-12-22",
+        "articles_count": 7,
+        "input_tokens": 1486,
+        "output_tokens": 130,
+        "articles_count_fr": 7
       },
       "en": "Qatar appears as a transit point in recruitment networks targeting African workers. A Ghanaian teacher arrived there in 2019 to work during the FIFA World Cup period, then was approached by a recruiter and subsequently enlisted in the Russian army. The country exemplifies how economic opportunity and unemployment vulnerability create conditions for foreign recruitment into Russian military forces."
     },
@@ -2081,13 +2124,14 @@
       "en": "Sanaa serves as the administrative seat for the Humanitarian Operations Coordination Centre (HOCC), a military entity officially affiliated with the Supreme Commander of the Armed Forces. The HOCC was established through decree to coordinate humanitarian messaging during military operations in the Red Sea and Arabian Sea theater, as documented in investigations examining maritime hybrid warfare conducted by regional armed groups since October 2023."
     },
     "segou": {
-      "fr": "Ségou figure dans les enquêtes comme zone d'implantation du groupe Wagner au Mali, environ un an après l'arrivée des mercenaires dans le pays. La région est documentée dans le contexte des rapports de violations des droits humains et de massacres, ainsi que des campagnes d'influence publique menées parallèlement à l'expansion territoriale de Wagner.",
+      "fr": "Ségou accueille un déploiement significatif du groupe Wagner au Mali à partir de 2021, avec environ 200 mercenaires stationnés dans cette région du nord-est. La présence de Wagner à Ségou s'inscrit dans une expansion territoriale du groupe accompagnée de rapports d'exactions et de violations des droits humains, parallèlement au retrait des forces françaises.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-05-04",
-        "articles_count": 2,
-        "input_tokens": 565,
-        "output_tokens": 60
+        "generated": "2026-12-22",
+        "articles_count": 5,
+        "input_tokens": 1145,
+        "output_tokens": 100,
+        "articles_count_fr": 5
       },
       "en": "Ségou appears in investigations documenting Wagner's operational presence in Mali following the group's arrival approximately one year prior. The location features in reports documenting humanitarian abuses and massacres across the country during this period, alongside Wagner's concurrent public influence campaign activities in the region."
     },
@@ -2203,13 +2247,14 @@
       "en": "Tenkodogo lies on the route of a uranium transport corridor from Niger to the port of Lomé in Togo, reportedly destined for Russian buyers. The convoy traverses territory controlled by armed terrorist groups, including JNIM-affiliated forces, presenting significant security risks along this commercial passage through Burkina Faso."
     },
     "tombouctou": {
-      "fr": "Tombouctou figure dans les enquêtes sur les opérations du groupe Wagner au Mali, notamment en tant que zone où des massacres et exécutions sommaires ont été documentés entre 2024 et 2025, particulièrement contre les populations peules. La région est aussi mentionnée concernant les opérations militaires et la présence de patrouilles mixtes, qui ont engendré un climat de peur parmi les populations locales.",
+      "fr": "Tombouctou apparaît dans ces enquêtes comme ville stratégique dans le nord malien, point de passage clé entre l'extrême nord et Gao, impliquant Wagner et l'Africa Corps dans le contrôle territorial face aux coalitions rebelles. La ville est également documentée comme théâtre de violences indiscriminées entre novembre 2024 et mai 2025, incluant exécutions sommaires et massacres ciblés contre des populations civiles, notamment peules, selon les rapports de Human Rights Watch et des Nations Unies.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 2,
-        "input_tokens": 1117,
-        "output_tokens": 86
+        "generated": "2026-12-22",
+        "articles_count": 6,
+        "input_tokens": 1782,
+        "output_tokens": 133,
+        "articles_count_fr": 6
       },
       "en": "Tombouctou appears in investigations documenting Wagner Group operations and alleged human rights violations in Mali between 2022 and 2025. The location is cited in reports of extrajudicial executions, targeted massacres against Peul populations, and security incidents, as well as accounts of local populations avoiding markets due to patrols by mixed Russian-Malian units during this period."
     },
@@ -2236,13 +2281,14 @@
       "en": "The Vatican appears as a target of Russian intelligence operations and disinformation campaigns. Russian services, including the SVR, systematically targeted the Vatican and non-Orthodox Christian groups through coordinated information warfare, labeling them as Western agents to undermine Western influence, particularly in Africa. The Russian Orthodox Church served as a politicized vector of influence in this broader strategy of cultural and strategic confrontation."
     },
     "venezuela": {
-      "fr": "Le Venezuela est mentionné comme un portefeuille important de la politique étrangère russe, notable par son absence des documents internes révélant le transfert du contrôle de l'appareil d'influence de Wagner du groupe militaire aux services de renseignement russes (SVR). Cette omission suggère que les opérations d'influence russe au Venezuela relèvent d'autres canaux ou structures de contrôle distinct du réseau documenté.",
+      "fr": "Le Venezuela apparaît dans ces enquêtes comme un élément stratégique des relations étrangères russes, mentionné dans le contexte des opérations d'influence du groupe Wagner désormais contrôlé par le SVR. Le pays figure également sur les listes de recrutement de l'armée russe, classé parmi les nations partenaires clés dont les citoyens ont initialement été interdits d'engagement en 2026, révélant l'importance du Venezuela dans les calculs géopolitiques russes en Amérique latine.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 2,
-        "input_tokens": 1051,
-        "output_tokens": 74
+        "generated": "2026-12-22",
+        "articles_count": 5,
+        "input_tokens": 1586,
+        "output_tokens": 131,
+        "articles_count_fr": 5
       },
       "en": "Venezuela appears in these investigations as a notable absence from documented files on Russian foreign policy and Wagner Group influence operations. The investigations note that while countries like those in West Africa receive detailed coverage in intelligence documents, important portfolios such as Venezuela and Syria are omitted, suggesting these regions may be handled through separate channels or represent distinct operational priorities within Russian strategic communications."
     },
@@ -2304,13 +2350,14 @@
       "en": "Aleppo appears in investigations on Russian operations due to its role as a contested military site during Syria's conflict. North Korean military advisers were reportedly deployed there alongside Syrian regular forces and Russian aviation support, while the city served as part of Russia's broader logistics network for operations extending into Africa before Russian forces withdrew from Syria in late 2024."
     },
     "istanbul": {
-      "fr": "Istanbul apparaît comme siège d'une infrastructure de communication pro-russe liée à l'écosystème Prigozhin : le site United World International, contrôlé par la Gorev Foundation et ayant accueilli Darya Dugina, a servi à amplifier des campagnes de désinformation notamment sur les enjeux libyens. La ville figure également dans les chaînes logistiques du groupe Wagner, avec des expéditions de bois en provenance de République centrafricaine dirigées vers des entreprises turques importatrices, témoignant de réseaux de contournement des marchés internationaux.",
+      "fr": "Istanbul apparaît comme centre logistique et de coordination pour les opérations d'influence russes en Afrique, notamment via United World International, structure contrôlée par la Fondation Gorev et liée à la galaxie Prigozhin, qui soutient des campagnes de désinformation sur les dossiers libyens et africains. La ville sert également de hub pour les transactions commerciales du groupe Wagner, incluant le commerce de bois en provenance d'Afrique centrale vers les marchés internationaux via des intermédiaires turcs.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-21",
-        "articles_count": 2,
-        "input_tokens": 972,
-        "output_tokens": 96
+        "generated": "2026-12-22",
+        "articles_count": 9,
+        "input_tokens": 1598,
+        "output_tokens": 133,
+        "articles_count_fr": 9
       },
       "en": "Istanbul appears as a hub for two distinct Russian influence operations in Africa. United World International, a website controlled by the Gorev Foundation and linked to Yevgeny Prigozhin's network, operated from the city to coordinate disinformation campaigns on Libya and African affairs. Additionally, Istanbul served as a destination for timber shipments from Central African Republic logging operations allegedly connected to Wagner Group, routed through Turkish intermediaries to access international markets."
     },
@@ -2649,13 +2696,14 @@
       "en": "Mauritius appears in investigations of Russian military and religious operations in the Indian Ocean region. An Orthodox priest based in Mauritius participated in a service for Africa Corps troops in Madagascar in May 2026, while Mauritius is also documented as a recruitment source for foreign nationals subsequently deployed to fight in Ukraine as part of Russian military operations."
     },
     "mersin": {
-      "fr": "Mersin apparaît comme le port conteneurs turc de référence dans un projet de corridor logistique reliant la Turquie à Lomé, au Togo, pour accéder à l'espace sahélien. Cette initiative s'inscrit dans une stratégie d'infrastructure portuaire concurrente, aux côtés des investissements européens et américains pour sécuriser et moderniser les ports ouest-africains clés.",
+      "fr": "Mersin apparaît comme port pivot dans une stratégie turque de pénétration du Sahel via un corridor logistique reliant le premier port conteneurs turc à Lomé. Cette connexion s'inscrit dans une dynamique croissante d'échanges commerciaux turco-togolais et de compétition entre acteurs externes pour le contrôle des infrastructures portuaires ouest-africaines stratégiques.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 2,
-        "input_tokens": 1044,
-        "output_tokens": 79
+        "articles_count": 5,
+        "input_tokens": 1407,
+        "output_tokens": 104,
+        "articles_count_fr": 5
       },
       "en": "Turkey designated Mersin, its leading container port, as the hub for a logistics corridor to Lomé, Togo, aimed at penetrating Sahel markets. This strategic infrastructure project reflects competition among multiple powers—Russia, Turkey, the European Union, and the United States—over control of West African maritime gateways and their role in regional supply chains."
     },
@@ -2923,13 +2971,14 @@
       "en": "Hama appears in investigations documenting the collapse of Russian military operations in Syria following the fall of the Assad regime in December 2024. Rebel forces advanced toward the city while Russian aviation conducted strikes in the region, disrupting logistics networks that had supplied Wagner and Africa Corps operations across Africa."
     },
     "syrte": {
-      "fr": "Syrte est le siège d'une brigade de l'Armée Nationale Libyenne commandée par Saddam Haftar, fils du maréchal Haftar. Des véhicules blindés russes de type Tiger ont été livrés à cette unité, illustrant le soutien militaire direct de Wagner et de la Russie aux forces du maréchal Haftar contrôlant l'est libyen. Cette présence russe s'inscrit dans la stratégie d'influence de Moscou en Libye, notamment pour sécuriser des positions en Méditerranée.",
+      "fr": "Syrte est un centre stratégique de concentration des forces de l'Armée Nationale Libyenne, notamment la 106e brigade commandée par Saddam Haftar, fils du maréchal Haftar. La région fait l'objet de déploiements militaires russes via Wagner et Africa Corps, avec livraisons de véhicules blindés Tiger et équipements de fabrication russe destinés aux unités de l'ANL stationnées dans cette zone.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 2,
-        "input_tokens": 871,
-        "output_tokens": 81
+        "articles_count": 8,
+        "input_tokens": 1425,
+        "output_tokens": 115,
+        "articles_count_fr": 8
       },
       "en": "Syrte appears as the operational base of a Libyan National Army brigade commanded by Saddam Haftar, son of Marshal Khalifa Haftar. Russian-supplied Tiger armored personnel carriers were delivered to the 106th Syrte Brigade, demonstrating Wagner and African Corps military support to Haftar-aligned forces in Libya's eastern territories."
     },

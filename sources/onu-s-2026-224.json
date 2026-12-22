@@ -1,0 +1,381 @@
+{
+ "book": {
+  "id": "onu-s-2026-224",
+  "type": "onu",
+  "symbol": "S/2026/224",
+  "title": "Rapport final du Groupe d'experts sur la Libye (S/2026/224)",
+  "title_en": "Final report of the Panel of Experts on Libya (S/2026/224)",
+  "authors": [
+   "Groupe d'experts sur la Libye, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2026-03-24",
+  "url": "https://docs.un.org/fr/S/2026/224",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2026/224&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Libye"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2026-224",
+   "part": "Libye",
+   "title": "Rapport final 2026 (S/2026/224)",
+   "summary": "Rapport final du Groupe d'experts sur la Libye, publié par le Conseil de sécurité (2026).",
+   "pages": [
+    1,
+    306
+   ],
+   "places": [
+    "Allemagne",
+    "Arabie saoudite",
+    "Bahreïn",
+    "Bamako",
+    "Belgique",
+    "Benghazi",
+    "Biélorussie",
+    "Cameroun",
+    "Chine",
+    "Chypre",
+    "Dubaï",
+    "Espagne",
+    "France",
+    "Gambie",
+    "Hong Kong",
+    "Iran",
+    "Istanbul",
+    "Italie",
+    "Kirghizistan",
+    "Libye",
+    "Luxembourg",
+    "Mali",
+    "Minsk",
+    "Mumbai",
+    "Niger",
+    "Pakistan",
+    "Pékin",
+    "Rome",
+    "Royaume-Uni",
+    "Somalie",
+    "Soudan",
+    "Suisse",
+    "Syrte",
+    "Tanzanie",
+    "Tchad",
+    "Tobrouk",
+    "Togo",
+    "Tripoli",
+    "Tunisie",
+    "Ukraine",
+    "Égypte",
+    "Émirats arabes unis",
+    "États-Unis"
+   ],
+   "core_places": [],
+   "entities": [
+    "dosaaf",
+    "haftar",
+    "lna",
+    "ministere de la defense russe",
+    "saddam haftar"
+   ],
+   "place_pages": {
+    "Allemagne": [
+     31,
+     38,
+     64
+    ],
+    "Arabie saoudite": [
+     32,
+     65
+    ],
+    "Bahreïn": [
+     65
+    ],
+    "Bamako": [
+     180,
+     181
+    ],
+    "Belgique": [
+     38
+    ],
+    "Benghazi": [
+     3,
+     8,
+     17,
+     18,
+     20,
+     21,
+     23,
+     24
+    ],
+    "Biélorussie": [
+     27,
+     28,
+     30,
+     31,
+     32,
+     33,
+     62,
+     66
+    ],
+    "Cameroun": [
+     64,
+     91,
+     95,
+     96,
+     97,
+     98,
+     99,
+     101
+    ],
+    "Chine": [
+     32,
+     101,
+     185,
+     186,
+     189,
+     193,
+     287,
+     297
+    ],
+    "Chypre": [
+     183
+    ],
+    "Dubaï": [
+     140,
+     153,
+     154,
+     195,
+     196,
+     197,
+     288
+    ],
+    "Espagne": [
+     3,
+     5,
+     28,
+     29,
+     38
+    ],
+    "France": [
+     66,
+     295
+    ],
+    "Gambie": [
+     98,
+     99,
+     107
+    ],
+    "Hong Kong": [
+     32,
+     185,
+     186,
+     189,
+     193,
+     287
+    ],
+    "Iran": [
+     91
+    ],
+    "Istanbul": [
+     77,
+     138,
+     140,
+     189,
+     190
+    ],
+    "Italie": [
+     3,
+     27,
+     29,
+     30,
+     66,
+     120,
+     190,
+     191
+    ],
+    "Kirghizistan": [
+     27,
+     32,
+     64,
+     65,
+     66
+    ],
+    "Libye": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9
+    ],
+    "Luxembourg": [
+     65
+    ],
+    "Mali": [
+     12
+    ],
+    "Minsk": [
+     28,
+     165,
+     169,
+     171,
+     172,
+     224,
+     268,
+     273
+    ],
+    "Mumbai": [
+     184
+    ],
+    "Niger": [
+     11,
+     12,
+     13
+    ],
+    "Pakistan": [
+     240
+    ],
+    "Pékin": [
+     228
+    ],
+    "Rome": [
+     120
+    ],
+    "Royaume-Uni": [
+     31,
+     32,
+     179,
+     187
+    ],
+    "Somalie": [
+     21,
+     27,
+     38,
+     135,
+     143,
+     149,
+     154
+    ],
+    "Soudan": [
+     2,
+     11,
+     13,
+     14,
+     21,
+     38,
+     75,
+     119
+    ],
+    "Suisse": [
+     64
+    ],
+    "Syrte": [
+     17
+    ],
+    "Tanzanie": [
+     91,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     102
+    ],
+    "Tchad": [
+     11,
+     12,
+     13,
+     14
+    ],
+    "Tobrouk": [
+     3,
+     24,
+     37,
+     38,
+     39
+    ],
+    "Togo": [
+     107
+    ],
+    "Tripoli": [
+     2,
+     8,
+     9,
+     10,
+     15,
+     17,
+     18,
+     20
+    ],
+    "Tunisie": [
+     9
+    ],
+    "Ukraine": [
+     249
+    ],
+    "Égypte": [
+     27,
+     37,
+     38,
+     39,
+     45,
+     76,
+     146,
+     149
+    ],
+    "Émirats arabes unis": [
+     20,
+     21,
+     23,
+     24,
+     27,
+     28,
+     29,
+     31
+    ],
+    "États-Unis": [
+     31
+    ]
+   },
+   "entity_pages": {
+    "dosaaf": [
+     47,
+     264,
+     265
+    ],
+    "haftar": [
+     9,
+     12,
+     35
+    ],
+    "lna": [
+     35
+    ],
+    "ministere de la defense russe": [
+     8,
+     9,
+     10,
+     18,
+     24,
+     25
+    ],
+    "saddam haftar": [
+     3,
+     11,
+     14,
+     20,
+     34,
+     35,
+     41,
+     72
+    ]
+   }
+  }
+ ]
+}

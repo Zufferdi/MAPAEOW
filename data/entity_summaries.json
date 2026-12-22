@@ -18,13 +18,14 @@
       "en": "Wagner Group operated as Russia's primary paramilitary force across Africa, the Middle East, and Europe from 2021 until its founder Yevgeny Prigozhin's death in August 2023. In Mali, the group deployed regularly in combat operations alongside the Armed Forces (FAMa) starting late 2021; in Libya, it controlled airbases and resource extraction sites; in Central African Republic, it trained security forces and exploited gold and diamond resources. After Prigozhin's death, Wagner's operational structures and influence networks were systematically transferred to Russian state intelligence services (SVR, GRU), reorganizing under the Africa Corps brand while maintaining recruitment and covert influence campaigns across the Global South."
     },
     "evgeny prigozhin": {
-      "fr": "Evgeny Prigozhin apparaît comme fondateur et architecte central de l'empire Wagner et de ses réseaux d'influence en Afrique, notamment Africa Politology, identifiés dans les enquêtes du consortium AEOW. Après sa mort en août 2023, ses structures – opérations mercenaires au Mali, Burkina Faso et Centrafrique, actifs pétroliers en Syrie, commerce de diamants et de bois – ont été progressivement reprises par le SVR et le GRU, marquant la transition de l'influence privée vers le contrôle institutionnel russe.",
+      "fr": "Evgueni Prigojine, fondateur du groupe Wagner et de l'empire économique Concord, apparaît dans le corpus comme l'architecte des opérations d'influence russes en Afrique (Madagascar 2018, Togo, Mali, Centrafrique, Burkina Faso, Libye) via sa branche Politology, et des réseaux de prédation économique (diamants, bois, or, ressources minières). Après sa mort en août 2023, ses structures d'influence ont été reprises par le SVR et les services russes, tandis que Wagner s'est réorganisé sous diverses dénominations (Africa Corps, Legion Istra) pour poursuivre ses opérations paramilitaires et logistiques.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 52,
-        "input_tokens": 7224,
-        "output_tokens": 120
+        "generated": "2026-12-22",
+        "articles_count": 79,
+        "input_tokens": 9460,
+        "output_tokens": 186,
+        "articles_count_fr": 79
       },
       "en": "Evgeny Prigozhin founded and directed the Wagner Group and its influence operations across Africa, the Middle East, and beyond until his death in August 2023. His multifaceted empire encompassed military contracting in Mali, Burkina Faso, the Central African Republic, and Libya; covert disinformation through Africa Politology and media networks; natural resource extraction including diamonds and timber; and recruitment of foreign fighters. Following his death, Russian intelligence services (SVR, GRU) absorbed his influence apparatus and operational assets."
     },
@@ -177,13 +178,14 @@
       "en": "Lobaye Invest appears as the principal front company for Wagner's resource extraction operations in the Central African Republic, managing gold and diamond mining through subsidiaries like Midas Resources and Diamville across CAR, the DRC, and the UAE. The company financed the NGO Aimons Notre Afrique and the influence network GPCI, coordinating pro-Russian digital campaigns in CAR and Burkina Faso before its dismantling by Facebook in 2021."
     },
     "minusma": {
-      "fr": "La MINUSMA apparaît dans les enquêtes comme infrastructure et symbole du déploiement russe au Mali. Ses bases abandonnées après son retrait fin 2023 ont été réoccupées par l'Africa Corps et les FAMa (notamment à Kidal, Gao, Ménaka), avec récupération de ses équipements logistiques. Les opérations d'influence russes incluaient des campagnes de désinformation contre la mission sur les réseaux sociaux pour accélérer son départ.",
+      "fr": "La MINUSMA apparaît dans le corpus principalement comme infrastructure et symbole de présence occidentale au Mali, que les opérations russes ont progressivement occupées. Les enquêtes documentent l'utilisation par l'Africa Corps et la FAMa des bases, camps et installations de la MINUSMA après son retrait de 2023 (Anéfis, Kidal, Gao, Ménaka), ainsi que des campagnes d'influence numériques coordonnées contre la mission entre 2021 et 2026, menées par le réseau AFRIC et les fermes à trolls affiliées à Wagner.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 9,
-        "input_tokens": 3270,
-        "output_tokens": 95
+        "generated": "2026-12-22",
+        "articles_count": 15,
+        "input_tokens": 3992,
+        "output_tokens": 153,
+        "articles_count_fr": 15
       },
       "en": "MINUSMA bases in northern Mali served as operational infrastructure for Wagner and Africa Corps deployments following the UN mission's withdrawal. Investigations document Wagner's occupation of former MINUSMA installations at Kidal, Gao, and other northern sites from 2022 onwards, while Russian influence networks conducted coordinated campaigns against MINUSMA's presence and credibility across francophone and anglophone Africa through social media and influencer networks."
     },
@@ -651,12 +653,13 @@
       "fr": "Les Forces armées maliennes apparaissent dans les enquêtes comme partenaires opérationnels de Wagner dans des opérations antiterroristes conjointes au Mali, notamment à Goni-Habé en septembre 2022, où elles ont lancé une offensive décrite par leur DIRPA comme ayant neutralisé des terroristes. Les enquêtes documentent également des critiques des réseaux Wagner accusant les FAMa d'avoir abandonné leurs alliés lors d'une défaite militaire en Azawad, illustrant les tensions au sein de ce partenariat.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 5,
-        "input_tokens": 2024,
-        "output_tokens": 91
+        "generated": "2026-12-22",
+        "articles_count": 10,
+        "input_tokens": 2518,
+        "output_tokens": 109,
+        "articles_count_en": 10
       },
-      "en": "Malian Armed Forces (FAMa) conducted joint counter-terrorist operations with Wagner in Mali from at least September 2022, including an offensive in Goni-Habé documented in military communications. Following a military defeat to northern independentists in which a complete FAMa unit was destroyed and captured, Wagner and Africa Corps networks criticized FAMa on social media for allegedly abandoning their Russian allies during combat."
+      "en": "Mali's Armed Forces (FAMa) operated alongside Wagner and Africa Corps in counterterrorism operations across the country from 2021 onwards, documented in multiple press releases and military operations in locations including Hombori and Goni-Habé. Investigations examine FAMa's combat uniform patterns, official communications via DIRPA (the armed forces' communication directorate), and tensions between FAMa and Wagner operatives following military setbacks in northern Mali, where the alliance faced documented defeats."
     },
     "mali kibarou tv": {
       "fr": "Mali Kibarou TV apparaît dans quatre enquêtes comme relais de diffusion de contenus liés aux opérations conjointes FAMA/Wagner au Mali en 2022. La chaîne a publié sur Facebook des vidéos de résidents de Goni Habé (19 et 22 septembre 2022) témoignant de massacres civils, et a relayé un reportage de Voice of America décrivant les difficultés des survivants, s'inscrivant dans la couverture médiatique des opérations antiterroristes et de leurs conséquences humanitaires.",
@@ -682,13 +685,14 @@
       "fr": "Le JNIM apparaît dans les enquêtes comme une coalition djihadiste affiliée à Al-Qaïda opérant au Mali et au Sahel, impliquée dans des offensives coordonnées contre des positions militaires : prise du camp d'Amachach en mai 2026 avec le FLA, offensive multi-sites en juillet 2026 contre Anéfis, Gao et autres villes. Les enquêtes documentent également l'opposition du JNIM à Wagner au Mali et ses incursions au Togo depuis 2022, menées par des groupes affiliés."
     },
     "gatia": {
-      "fr": "GATIA apparaît dans les enquêtes comme une milice pro-gouvernementale malienne engagée aux côtés de l'Africa Corps dans le nord Mali. Elle participe à des patrouilles mixtes avec les forces russes, notamment dans des opérations de contrôle territorial à Kidal, et assure la sécurité de sites miniers d'or après la capture de la ville en novembre 2023, générant des revenus via des taxes prélevées auprès des travailleurs.",
+      "fr": "Le GATIA, milice pro-gouvernementale malienne commandée par le général El Haj Gamou, apparaît dans les enquêtes comme participant aux opérations conjointes avec l'Africa Corps au Mali, notamment lors de la défense d'Anéfis en juillet 2026 et des patrouilles mixtes de contrôle territorial. L'organisation assure également la sécurité de sites aurifères stratégiques, dont la gestion lui a été confiée après la capture de Kidal en novembre 2024.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 3,
-        "input_tokens": 1490,
-        "output_tokens": 99
+        "generated": "2026-12-22",
+        "articles_count": 6,
+        "input_tokens": 2229,
+        "output_tokens": 131,
+        "articles_count_fr": 6
       },
       "en": "GATIA appears in investigations documenting Wagner's presence in Mali from 2021 onward. The militia conducted mixed patrols with the Africa Corps in territorial control operations in northern Mali and assumed security management of gold mining sites, including at Kidal after November 2023, generating revenue through taxation of mining activities. GATIA's alignment with Bamako and the Africa Corps positioned it against independence-focused armed groups in the region's shifting territorial dynamics."
     },
@@ -919,13 +923,14 @@
       "en": "Mikhail Potepkin led Meroe Gold, Wagner's gold mining subsidiary in Sudan since 2017, coordinating the group's economic activities in the country. He also appeared as a key figure in paramilitaries training camps discovered in Bosnia and Serbia, suggesting deployment of Wagner operational expertise from African theaters to hybrid warfare operations in Europe."
     },
     "saddam haftar": {
-      "fr": "Saddam Haftar commande la 106e brigade « Syrte » de l'Armée nationale libyenne, unité qui a reçu des véhicules blindés russes (APC Tigre, véhicules TAG Terrier) en 2019 et par la suite. Il apparaît aux défilés militaires organisés en Libye sous supervision russe, notamment lors du 26 mai 2025 à Qaminis où son père, le maréchal Khalifa Haftar, a reçu le vice-ministre russe de la Défense Yunus Bek Yevkurov.",
+      "fr": "Saddam Haftar commande la 106e brigade « Syrte » de l'Armée nationale libyenne, unité qui a reçu des véhicules blindés Tiger en provenance de Russie entre 2019 et 2023. Il apparaît dans les enquêtes comme officier en charge des troupes affiliées au maréchal Haftar, participant à des défilés militaires en Libye en présence de représentants russes, notamment lors de la cérémonie du 26 mai 2025 à Qaminis en présence du vice-ministre russe de la Défense.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 3,
-        "input_tokens": 1622,
-        "output_tokens": 108
+        "generated": "2026-12-22",
+        "articles_count": 7,
+        "input_tokens": 2146,
+        "output_tokens": 152,
+        "articles_count_fr": 7
       },
       "en": "Saddam Haftar commands the Libyan National Army's 106th \"Syrte\" Brigade, which received Russian-supplied Tiger APCs and TAG Terrier vehicles, with deliveries documented between 2019 and 2025. His unit participated in a military parade at Khalifa Haftar Military City in May 2025 under Russian oversight, demonstrating increased capabilities from Russian and Belarusian equipment supplies to forces affiliated with his father Marshal Haftar."
     },

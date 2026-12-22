@@ -1,0 +1,1778 @@
+{
+ "_meta": {
+  "generated": "2026-12-22",
+  "source": "UN Comtrade Database (comtradeapi.un.org), SH 7108 « or, sous formes brutes ou mi-ouvrées »",
+  "unit": "dollars US courants ; kg (poids net déclaré)",
+  "note": "Valeur la plus forte entre la déclaration de l'importateur et celle de l'exportateur. La Russie ne publie plus ses statistiques commerciales depuis 2022."
+ },
+ "countries": {
+  "ARE": {
+   "fr": "Émirats arabes unis",
+   "en": "United Arab Emirates",
+   "lat": 24.4,
+   "lng": 54.4
+  },
+  "BEL": {
+   "fr": "Belgique",
+   "en": "Belgium",
+   "lat": 50.8,
+   "lng": 4.4
+  },
+  "BFA": {
+   "fr": "Burkina Faso",
+   "en": "Burkina Faso",
+   "lat": 12.3,
+   "lng": -1.6
+  },
+  "CAF": {
+   "fr": "Centrafrique",
+   "en": "Central African Republic",
+   "lat": 6.6,
+   "lng": 20.9
+  },
+  "CHE": {
+   "fr": "Suisse",
+   "en": "Switzerland",
+   "lat": 46.9,
+   "lng": 7.4
+  },
+  "CHN": {
+   "fr": "Chine",
+   "en": "China",
+   "lat": 39.9,
+   "lng": 116.4
+  },
+  "EGY": {
+   "fr": "Égypte",
+   "en": "Egypt",
+   "lat": 30.0,
+   "lng": 31.2
+  },
+  "GBR": {
+   "fr": "Royaume-Uni",
+   "en": "United Kingdom",
+   "lat": 51.5,
+   "lng": -0.1
+  },
+  "HKG": {
+   "fr": "Hong Kong",
+   "en": "Hong Kong",
+   "lat": 22.3,
+   "lng": 114.2
+  },
+  "IND": {
+   "fr": "Inde",
+   "en": "India",
+   "lat": 28.6,
+   "lng": 77.2
+  },
+  "ISR": {
+   "fr": "Israël",
+   "en": "Israel",
+   "lat": 31.8,
+   "lng": 35.2
+  },
+  "LBY": {
+   "fr": "Libye",
+   "en": "Libya",
+   "lat": 27.0,
+   "lng": 17.0
+  },
+  "MDG": {
+   "fr": "Madagascar",
+   "en": "Madagascar",
+   "lat": -19.0,
+   "lng": 46.7
+  },
+  "MLI": {
+   "fr": "Mali",
+   "en": "Mali",
+   "lat": 17.0,
+   "lng": -4.0
+  },
+  "NER": {
+   "fr": "Niger",
+   "en": "Niger",
+   "lat": 17.6,
+   "lng": 8.1
+  },
+  "RUS": {
+   "fr": "Russie",
+   "en": "Russia",
+   "lat": 55.8,
+   "lng": 37.6
+  },
+  "SAU": {
+   "fr": "Arabie saoudite",
+   "en": "Saudi Arabia",
+   "lat": 24.7,
+   "lng": 46.7
+  },
+  "SDN": {
+   "fr": "Soudan",
+   "en": "Sudan",
+   "lat": 15.6,
+   "lng": 30.2
+  },
+  "TGO": {
+   "fr": "Togo",
+   "en": "Togo",
+   "lat": 6.1,
+   "lng": 1.2
+  },
+  "TUR": {
+   "fr": "Turquie",
+   "en": "Türkiye",
+   "lat": 39.9,
+   "lng": 32.9
+  },
+  "ZAF": {
+   "fr": "Afrique du Sud",
+   "en": "South Africa",
+   "lat": -25.7,
+   "lng": 28.2
+  }
+ },
+ "flows": [
+  {
+   "from": "SDN",
+   "to": "ARE",
+   "year": 2017,
+   "usd": 2388483582,
+   "kg": 64937,
+   "reported_by": "importer"
+  },
+  {
+   "from": "LBY",
+   "to": "ARE",
+   "year": 2017,
+   "usd": 1631140947,
+   "kg": 53753,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "CHE",
+   "year": 2017,
+   "usd": 1576822491,
+   "kg": 39126,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "ZAF",
+   "year": 2017,
+   "usd": 777651069,
+   "kg": 18776,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "CHE",
+   "year": 2017,
+   "usd": 572465674,
+   "kg": 14464,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "IND",
+   "year": 2017,
+   "usd": 553551925,
+   "kg": 16047,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "ARE",
+   "year": 2017,
+   "usd": 385819176,
+   "kg": 11088,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "ARE",
+   "year": 2017,
+   "usd": 103447119,
+   "kg": 3358,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "ARE",
+   "year": 2017,
+   "usd": 86928659,
+   "kg": 2526,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "IND",
+   "year": 2017,
+   "usd": 41948842,
+   "kg": 1140,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "CHE",
+   "year": 2017,
+   "usd": 37985997,
+   "kg": 990,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "LBY",
+   "to": "TUR",
+   "year": 2017,
+   "usd": 36162297,
+   "kg": 1156,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "ZAF",
+   "year": 2017,
+   "usd": 27676266,
+   "kg": 662,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MDG",
+   "to": "HKG",
+   "year": 2017,
+   "usd": 15948791,
+   "kg": 526,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "TUR",
+   "year": 2017,
+   "usd": 15174501,
+   "kg": 423,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "ARE",
+   "year": 2017,
+   "usd": 7195795,
+   "kg": 209,
+   "reported_by": "importer"
+  },
+  {
+   "from": "SDN",
+   "to": "SAU",
+   "year": 2017,
+   "usd": 6126341,
+   "kg": 151,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "SDN",
+   "to": "TUR",
+   "year": 2017,
+   "usd": 6053378,
+   "kg": 149,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "NER",
+   "to": "TUR",
+   "year": 2017,
+   "usd": 729899,
+   "kg": 17,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "CHN",
+   "year": 2017,
+   "usd": 472315,
+   "kg": 0,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "CAF",
+   "to": "HKG",
+   "year": 2017,
+   "usd": 426929,
+   "kg": 0,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "CAF",
+   "to": "ARE",
+   "year": 2017,
+   "usd": 328480,
+   "kg": 14,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "CHE",
+   "year": 2017,
+   "usd": 317912,
+   "kg": 11,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "BEL",
+   "year": 2017,
+   "usd": 158751,
+   "kg": 6,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "CAF",
+   "to": "TUR",
+   "year": 2017,
+   "usd": 65778,
+   "kg": 2,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "BEL",
+   "year": 2017,
+   "usd": 62050,
+   "kg": 2,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "BEL",
+   "year": 2017,
+   "usd": 49769,
+   "kg": 2,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "CHE",
+   "year": 2017,
+   "usd": 18142,
+   "kg": 1,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "SAU",
+   "year": 2017,
+   "usd": 13805,
+   "kg": 1,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MDG",
+   "to": "ZAF",
+   "year": 2017,
+   "usd": 3073,
+   "kg": 0,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "CHE",
+   "year": 2018,
+   "usd": 1678474414,
+   "kg": 40997,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "ZAF",
+   "year": 2018,
+   "usd": 1363917963,
+   "kg": 31388,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "ARE",
+   "year": 2018,
+   "usd": 1332841807,
+   "kg": 38591,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "CHE",
+   "year": 2018,
+   "usd": 1242056561,
+   "kg": 29083,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "SDN",
+   "to": "ARE",
+   "year": 2018,
+   "usd": 1025711723,
+   "kg": 26519,
+   "reported_by": "importer"
+  },
+  {
+   "from": "LBY",
+   "to": "ARE",
+   "year": 2018,
+   "usd": 680215778,
+   "kg": 22976,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "IND",
+   "year": 2018,
+   "usd": 633695309,
+   "kg": 19528,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "ARE",
+   "year": 2018,
+   "usd": 295682797,
+   "kg": 8631,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "CHE",
+   "year": 2018,
+   "usd": 208575927,
+   "kg": 6189,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "LBY",
+   "to": "TUR",
+   "year": 2018,
+   "usd": 112447973,
+   "kg": 4718,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "ARE",
+   "year": 2018,
+   "usd": 105934646,
+   "kg": 3382,
+   "reported_by": "importer"
+  },
+  {
+   "from": "SDN",
+   "to": "TUR",
+   "year": 2018,
+   "usd": 11166496,
+   "kg": 0,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "BEL",
+   "year": 2018,
+   "usd": 5770752,
+   "kg": 146,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "ARE",
+   "year": 2018,
+   "usd": 5100263,
+   "kg": 150,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "HKG",
+   "year": 2018,
+   "usd": 3014365,
+   "kg": 96,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "NER",
+   "to": "TUR",
+   "year": 2018,
+   "usd": 2097093,
+   "kg": 51,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "ARE",
+   "year": 2018,
+   "usd": 1310694,
+   "kg": 0,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "TUR",
+   "year": 2018,
+   "usd": 1183280,
+   "kg": 32,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "CAF",
+   "to": "CHE",
+   "year": 2018,
+   "usd": 723311,
+   "kg": 480,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "BEL",
+   "year": 2018,
+   "usd": 606148,
+   "kg": 16,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "TUR",
+   "year": 2018,
+   "usd": 79060,
+   "kg": 5,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "GBR",
+   "year": 2018,
+   "usd": 1301,
+   "kg": 1,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "ARE",
+   "year": 2019,
+   "usd": 3218691767,
+   "kg": 80986,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "CHE",
+   "year": 2019,
+   "usd": 1717926855,
+   "kg": 43237,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "ZAF",
+   "year": 2019,
+   "usd": 1326651684,
+   "kg": 32216,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "CHE",
+   "year": 2019,
+   "usd": 1297435539,
+   "kg": 32547,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "SDN",
+   "to": "ARE",
+   "year": 2019,
+   "usd": 1166868084,
+   "kg": 27456,
+   "reported_by": "importer"
+  },
+  {
+   "from": "LBY",
+   "to": "ARE",
+   "year": 2019,
+   "usd": 970227207,
+   "kg": 30127,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "IND",
+   "year": 2019,
+   "usd": 633432676,
+   "kg": 17839,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "ARE",
+   "year": 2019,
+   "usd": 457014681,
+   "kg": 11858,
+   "reported_by": "importer"
+  },
+  {
+   "from": "LBY",
+   "to": "TUR",
+   "year": 2019,
+   "usd": 219452217,
+   "kg": 7296,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "ARE",
+   "year": 2019,
+   "usd": 113825025,
+   "kg": 3291,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "ARE",
+   "year": 2019,
+   "usd": 9981787,
+   "kg": 261,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "HKG",
+   "year": 2019,
+   "usd": 5822687,
+   "kg": 172,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "ARE",
+   "year": 2019,
+   "usd": 5287948,
+   "kg": 136,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "CHE",
+   "year": 2019,
+   "usd": 3019614,
+   "kg": 185,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "BEL",
+   "year": 2019,
+   "usd": 2845371,
+   "kg": 80,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "CHN",
+   "year": 2019,
+   "usd": 2585612,
+   "kg": 58,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "TUR",
+   "year": 2019,
+   "usd": 2557746,
+   "kg": 59,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "CHN",
+   "year": 2019,
+   "usd": 1102665,
+   "kg": 18,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "GBR",
+   "year": 2019,
+   "usd": 700946,
+   "kg": 15,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "HKG",
+   "year": 2019,
+   "usd": 694030,
+   "kg": 17,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "SDN",
+   "to": "TUR",
+   "year": 2019,
+   "usd": 377813,
+   "kg": 10,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "TUR",
+   "year": 2019,
+   "usd": 192800,
+   "kg": 5,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "HKG",
+   "year": 2019,
+   "usd": 190957,
+   "kg": 6,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "ISR",
+   "year": 2019,
+   "usd": 163516,
+   "kg": 2,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "GBR",
+   "year": 2019,
+   "usd": 46386,
+   "kg": 1,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "NER",
+   "to": "BEL",
+   "year": 2019,
+   "usd": 39693,
+   "kg": 1,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "CHE",
+   "year": 2020,
+   "usd": 3260036006,
+   "kg": 57389,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "ARE",
+   "year": 2020,
+   "usd": 2949512308,
+   "kg": 54472,
+   "reported_by": "importer"
+  },
+  {
+   "from": "SDN",
+   "to": "ARE",
+   "year": 2020,
+   "usd": 1768412856,
+   "kg": 33085,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "ARE",
+   "year": 2020,
+   "usd": 1743491022,
+   "kg": 34265,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "CHE",
+   "year": 2020,
+   "usd": 1498123748,
+   "kg": 28712,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "ZAF",
+   "year": 2020,
+   "usd": 1447105333,
+   "kg": 28704,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "LBY",
+   "to": "TUR",
+   "year": 2020,
+   "usd": 1312379651,
+   "kg": 30446,
+   "reported_by": "importer"
+  },
+  {
+   "from": "LBY",
+   "to": "ARE",
+   "year": 2020,
+   "usd": 338431709,
+   "kg": 9688,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "IND",
+   "year": 2020,
+   "usd": 311374834,
+   "kg": 6977,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "ARE",
+   "year": 2020,
+   "usd": 127397717,
+   "kg": 2718,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "ARE",
+   "year": 2020,
+   "usd": 29323667,
+   "kg": 582,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "ZAF",
+   "year": 2020,
+   "usd": 8057073,
+   "kg": 133,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "ARE",
+   "year": 2020,
+   "usd": 7488570,
+   "kg": 139,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "HKG",
+   "year": 2020,
+   "usd": 4584258,
+   "kg": 100,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "BEL",
+   "year": 2020,
+   "usd": 3984884,
+   "kg": 82,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "GBR",
+   "year": 2020,
+   "usd": 3108676,
+   "kg": 52,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "CHE",
+   "year": 2020,
+   "usd": 3078328,
+   "kg": 6,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "SDN",
+   "to": "TUR",
+   "year": 2020,
+   "usd": 2972105,
+   "kg": 56,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "TUR",
+   "year": 2020,
+   "usd": 2125463,
+   "kg": 48,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "HKG",
+   "year": 2020,
+   "usd": 966102,
+   "kg": 22,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "CAF",
+   "to": "CHN",
+   "year": 2020,
+   "usd": 471069,
+   "kg": 14,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "TUR",
+   "year": 2020,
+   "usd": 286859,
+   "kg": 6,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "TUR",
+   "year": 2020,
+   "usd": 280540,
+   "kg": 6,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "SAU",
+   "year": 2020,
+   "usd": 151501,
+   "kg": 3,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "ARE",
+   "year": 2021,
+   "usd": 7324042088,
+   "kg": 174296,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "CHE",
+   "year": 2021,
+   "usd": 3457924811,
+   "kg": 59431,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "SDN",
+   "to": "ARE",
+   "year": 2021,
+   "usd": 2819349804,
+   "kg": 50640,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "ARE",
+   "year": 2021,
+   "usd": 2677274825,
+   "kg": 50327,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "ZAF",
+   "year": 2021,
+   "usd": 1606086853,
+   "kg": 30434,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "CHE",
+   "year": 2021,
+   "usd": 1412727024,
+   "kg": 26770,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "IND",
+   "year": 2021,
+   "usd": 489401367,
+   "kg": 10670,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "ARE",
+   "year": 2021,
+   "usd": 143128148,
+   "kg": 2490,
+   "reported_by": "importer"
+  },
+  {
+   "from": "LBY",
+   "to": "ARE",
+   "year": 2021,
+   "usd": 136392533,
+   "kg": 2410,
+   "reported_by": "importer"
+  },
+  {
+   "from": "LBY",
+   "to": "TUR",
+   "year": 2021,
+   "usd": 99994032,
+   "kg": 2076,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "ARE",
+   "year": 2021,
+   "usd": 30428180,
+   "kg": 549,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "ZAF",
+   "year": 2021,
+   "usd": 23270160,
+   "kg": 426,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "ARE",
+   "year": 2021,
+   "usd": 17399236,
+   "kg": 302,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "TUR",
+   "year": 2021,
+   "usd": 8263587,
+   "kg": 141,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "TUR",
+   "year": 2021,
+   "usd": 7650472,
+   "kg": 132,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "GBR",
+   "year": 2021,
+   "usd": 4925685,
+   "kg": 84,
+   "reported_by": "importer"
+  },
+  {
+   "from": "SDN",
+   "to": "TUR",
+   "year": 2021,
+   "usd": 2269762,
+   "kg": 43,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "BEL",
+   "year": 2021,
+   "usd": 1814939,
+   "kg": 37,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "CAF",
+   "to": "CHE",
+   "year": 2021,
+   "usd": 1032773,
+   "kg": 1,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "TUR",
+   "year": 2021,
+   "usd": 153017,
+   "kg": 4,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "CAF",
+   "to": "BEL",
+   "year": 2021,
+   "usd": 53107,
+   "kg": 1,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "TGO",
+   "year": 2021,
+   "usd": 13650,
+   "kg": 0,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "ARE",
+   "year": 2022,
+   "usd": 5574052590,
+   "kg": 95658,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "CHE",
+   "year": 2022,
+   "usd": 3023257715,
+   "kg": 61458,
+   "reported_by": "importer"
+  },
+  {
+   "from": "SDN",
+   "to": "ARE",
+   "year": 2022,
+   "usd": 2288234816,
+   "kg": 38966,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "ARE",
+   "year": 2022,
+   "usd": 2239331864,
+   "kg": 42409,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "ZAF",
+   "year": 2022,
+   "usd": 1507062087,
+   "kg": 32378,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "CHE",
+   "year": 2022,
+   "usd": 1260985446,
+   "kg": 23970,
+   "reported_by": "importer"
+  },
+  {
+   "from": "LBY",
+   "to": "ARE",
+   "year": 2022,
+   "usd": 608405007,
+   "kg": 10516,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "ARE",
+   "year": 2022,
+   "usd": 445676992,
+   "kg": 8934,
+   "reported_by": "importer"
+  },
+  {
+   "from": "LBY",
+   "to": "TUR",
+   "year": 2022,
+   "usd": 135857693,
+   "kg": 2928,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "IND",
+   "year": 2022,
+   "usd": 69512742,
+   "kg": 1371,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "ARE",
+   "year": 2022,
+   "usd": 62983561,
+   "kg": 1118,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "IND",
+   "year": 2022,
+   "usd": 31163212,
+   "kg": 653,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "ARE",
+   "year": 2022,
+   "usd": 30157115,
+   "kg": 515,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "ZAF",
+   "year": 2022,
+   "usd": 29280386,
+   "kg": 523,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "NER",
+   "to": "TUR",
+   "year": 2022,
+   "usd": 20257675,
+   "kg": 347,
+   "reported_by": "importer"
+  },
+  {
+   "from": "SDN",
+   "to": "EGY",
+   "year": 2022,
+   "usd": 12480055,
+   "kg": 222,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "TUR",
+   "year": 2022,
+   "usd": 12254446,
+   "kg": 261,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "CAF",
+   "to": "CHE",
+   "year": 2022,
+   "usd": 3179015,
+   "kg": 18,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "SDN",
+   "to": "TUR",
+   "year": 2022,
+   "usd": 2197690,
+   "kg": 43,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "GBR",
+   "year": 2022,
+   "usd": 2066943,
+   "kg": 37,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "TGO",
+   "year": 2022,
+   "usd": 1499252,
+   "kg": 0,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "TGO",
+   "year": 2022,
+   "usd": 1431217,
+   "kg": 0,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "IND",
+   "year": 2022,
+   "usd": 1068182,
+   "kg": 20,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "TUR",
+   "year": 2022,
+   "usd": 594828,
+   "kg": 12,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "BEL",
+   "year": 2022,
+   "usd": 412372,
+   "kg": 8,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "IND",
+   "year": 2022,
+   "usd": 141929,
+   "kg": 1,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "CAF",
+   "to": "CHN",
+   "year": 2022,
+   "usd": 117425,
+   "kg": 2,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "BEL",
+   "year": 2022,
+   "usd": 54040,
+   "kg": 1,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "BEL",
+   "year": 2022,
+   "usd": 52055,
+   "kg": 1,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "ARE",
+   "year": 2023,
+   "usd": 4831382588,
+   "kg": 77462,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "CHE",
+   "year": 2023,
+   "usd": 2982693373,
+   "kg": 56586,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "ZAF",
+   "year": 2023,
+   "usd": 1821221500,
+   "kg": 38196,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "SDN",
+   "to": "ARE",
+   "year": 2023,
+   "usd": 1031471313,
+   "kg": 17088,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "CHE",
+   "year": 2023,
+   "usd": 1022554090,
+   "kg": 18121,
+   "reported_by": "importer"
+  },
+  {
+   "from": "LBY",
+   "to": "ARE",
+   "year": 2023,
+   "usd": 745787326,
+   "kg": 11873,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "ARE",
+   "year": 2023,
+   "usd": 471267550,
+   "kg": 7751,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "ARE",
+   "year": 2023,
+   "usd": 433002641,
+   "kg": 7474,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "TUR",
+   "year": 2023,
+   "usd": 124374090,
+   "kg": 2039,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "CAF",
+   "to": "ARE",
+   "year": 2023,
+   "usd": 110230551,
+   "kg": 1767,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "IND",
+   "year": 2023,
+   "usd": 98588316,
+   "kg": 1934,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "ARE",
+   "year": 2023,
+   "usd": 69366226,
+   "kg": 1107,
+   "reported_by": "importer"
+  },
+  {
+   "from": "LBY",
+   "to": "TUR",
+   "year": 2023,
+   "usd": 51863854,
+   "kg": 1013,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "TUR",
+   "year": 2023,
+   "usd": 14837712,
+   "kg": 275,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "ZAF",
+   "year": 2023,
+   "usd": 11221236,
+   "kg": 178,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "IND",
+   "year": 2023,
+   "usd": 10880650,
+   "kg": 184,
+   "reported_by": "importer"
+  },
+  {
+   "from": "SDN",
+   "to": "TUR",
+   "year": 2023,
+   "usd": 2257653,
+   "kg": 38,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "TGO",
+   "year": 2023,
+   "usd": 1499256,
+   "kg": 0,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "TGO",
+   "year": 2023,
+   "usd": 912287,
+   "kg": 0,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "BEL",
+   "year": 2023,
+   "usd": 605568,
+   "kg": 11,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "CAF",
+   "to": "RUS",
+   "year": 2023,
+   "usd": 61849,
+   "kg": 1,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "TUR",
+   "year": 2023,
+   "usd": 57551,
+   "kg": 1,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "SDN",
+   "to": "EGY",
+   "year": 2023,
+   "usd": 4548,
+   "kg": 0,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "CHE",
+   "year": 2023,
+   "usd": 4270,
+   "kg": 1,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "CHE",
+   "year": 2024,
+   "usd": 3119627016,
+   "kg": 49627,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "ZAF",
+   "year": 2024,
+   "usd": 2027842748,
+   "kg": 41202,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "ARE",
+   "year": 2024,
+   "usd": 1439484533,
+   "kg": 22392,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "CHE",
+   "year": 2024,
+   "usd": 118315080,
+   "kg": 2270,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MLI",
+   "to": "ARE",
+   "year": 2024,
+   "usd": 77662801,
+   "kg": 1618,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "ZAF",
+   "year": 2024,
+   "usd": 51516461,
+   "kg": 683,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "IND",
+   "year": 2024,
+   "usd": 26785783,
+   "kg": 569,
+   "reported_by": "importer"
+  },
+  {
+   "from": "SDN",
+   "to": "EGY",
+   "year": 2024,
+   "usd": 17389621,
+   "kg": 263,
+   "reported_by": "importer"
+  },
+  {
+   "from": "CAF",
+   "to": "ARE",
+   "year": 2024,
+   "usd": 5618631,
+   "kg": 0,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "LBY",
+   "to": "TUR",
+   "year": 2024,
+   "usd": 4685507,
+   "kg": 86,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "ARE",
+   "year": 2024,
+   "usd": 4152841,
+   "kg": 49,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "TUR",
+   "year": 2024,
+   "usd": 843298,
+   "kg": 10,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "ARE",
+   "year": 2024,
+   "usd": 673008,
+   "kg": 8,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MDG",
+   "to": "BEL",
+   "year": 2024,
+   "usd": 134769,
+   "kg": 2,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "HKG",
+   "year": 2024,
+   "usd": 71788,
+   "kg": 1,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "TUR",
+   "year": 2024,
+   "usd": 54806,
+   "kg": 1,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MDG",
+   "to": "GBR",
+   "year": 2024,
+   "usd": 1891,
+   "kg": 0,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "ARE",
+   "year": 2025,
+   "usd": 5733600730,
+   "kg": 58893,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "CHE",
+   "year": 2025,
+   "usd": 4197006690,
+   "kg": 38428,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "BFA",
+   "to": "IND",
+   "year": 2025,
+   "usd": 154753242,
+   "kg": 1384,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "SDN",
+   "to": "EGY",
+   "year": 2025,
+   "usd": 112091447,
+   "kg": 1209,
+   "reported_by": "importer"
+  },
+  {
+   "from": "NER",
+   "to": "ARE",
+   "year": 2025,
+   "usd": 68688255,
+   "kg": 693,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "CHE",
+   "year": 2025,
+   "usd": 48906483,
+   "kg": 547,
+   "reported_by": "importer"
+  },
+  {
+   "from": "BFA",
+   "to": "ZAF",
+   "year": 2025,
+   "usd": 29611634,
+   "kg": 295,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "LBY",
+   "to": "TUR",
+   "year": 2025,
+   "usd": 13321398,
+   "kg": 131,
+   "reported_by": "importer"
+  },
+  {
+   "from": "MDG",
+   "to": "ARE",
+   "year": 2025,
+   "usd": 1264342,
+   "kg": 14,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "NER",
+   "to": "IND",
+   "year": 2025,
+   "usd": 614605,
+   "kg": 6,
+   "reported_by": "exporter"
+  },
+  {
+   "from": "MLI",
+   "to": "HKG",
+   "year": 2025,
+   "usd": 103202,
+   "kg": 1,
+   "reported_by": "importer"
+  }
+ ]
+}

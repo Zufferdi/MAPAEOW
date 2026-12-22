@@ -1,0 +1,395 @@
+{
+ "book": {
+  "id": "onu-s-2023-673",
+  "type": "onu",
+  "symbol": "S/2023/673",
+  "title": "Rapport final du Groupe d'experts sur la Libye (S/2023/673)",
+  "title_en": "Final report of the Panel of Experts on Libya (S/2023/673)",
+  "authors": [
+   "Groupe d'experts sur la Libye, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2023-09-15",
+  "url": "https://docs.un.org/fr/S/2023/673",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2023/673&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Libye"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2023-673",
+   "part": "Libye",
+   "title": "Rapport final 2023 (S/2023/673)",
+   "summary": "Rapport final du Groupe d'experts sur la Libye, publié par le Conseil de sécurité (2023).",
+   "pages": [
+    1,
+    295
+   ],
+   "places": [
+    "Allemagne",
+    "Amman",
+    "Bahreïn",
+    "Bangladesh",
+    "Belgique",
+    "Benghazi",
+    "Bishkek",
+    "Bulgarie",
+    "Cameroun",
+    "Canada",
+    "Chypre",
+    "Damas",
+    "Dubaï",
+    "Espagne",
+    "France",
+    "Irak",
+    "Istanbul",
+    "Italie",
+    "Jordanie",
+    "Kazakhstan",
+    "Kirghizistan",
+    "Lattaquié",
+    "Le Caire",
+    "Liban",
+    "Libye",
+    "Maroc",
+    "Mersin",
+    "Niger",
+    "Nigeria",
+    "Oman",
+    "Pakistan",
+    "Pays-Bas",
+    "Qatar",
+    "Rome",
+    "Royaume-Uni",
+    "Russie",
+    "République centrafricaine",
+    "Sebha",
+    "Somalie",
+    "Soudan",
+    "Soudan du Sud",
+    "Syrie",
+    "Syrte",
+    "Tanzanie",
+    "Tchad",
+    "Tobrouk",
+    "Tripoli",
+    "Tunisie",
+    "Ukraine",
+    "Égypte",
+    "Émirats arabes unis",
+    "États-Unis",
+    "Éthiopie"
+   ],
+   "core_places": [],
+   "entities": [
+    "haftar",
+    "ministere de la defense russe",
+    "saddam haftar"
+   ],
+   "place_pages": {
+    "Allemagne": [
+     20,
+     99
+    ],
+    "Amman": [
+     36,
+     99,
+     184,
+     193,
+     198,
+     203,
+     205,
+     207
+    ],
+    "Bahreïn": [
+     46,
+     66
+    ],
+    "Bangladesh": [
+     20,
+     23,
+     62,
+     64,
+     99,
+     119
+    ],
+    "Belgique": [
+     43,
+     46,
+     66
+    ],
+    "Benghazi": [
+     2,
+     3,
+     6,
+     10,
+     11,
+     17,
+     19,
+     22
+    ],
+    "Bishkek": [
+     212
+    ],
+    "Bulgarie": [
+     39,
+     64,
+     186,
+     187,
+     188
+    ],
+    "Cameroun": [
+     252
+    ],
+    "Canada": [
+     47,
+     292
+    ],
+    "Chypre": [
+     34,
+     99
+    ],
+    "Damas": [
+     99,
+     119
+    ],
+    "Dubaï": [
+     99,
+     222
+    ],
+    "Espagne": [
+     226
+    ],
+    "France": [
+     20,
+     99,
+     228,
+     238
+    ],
+    "Irak": [
+     14
+    ],
+    "Istanbul": [
+     47,
+     266,
+     292
+    ],
+    "Italie": [
+     20,
+     29,
+     31,
+     32,
+     99,
+     255
+    ],
+    "Jordanie": [
+     27,
+     32,
+     35,
+     36,
+     38,
+     39
+    ],
+    "Kazakhstan": [
+     184
+    ],
+    "Kirghizistan": [
+     39
+    ],
+    "Lattaquié": [
+     34
+    ],
+    "Le Caire": [
+     99,
+     119
+    ],
+    "Liban": [
+     20,
+     66,
+     99,
+     119,
+     229
+    ],
+    "Libye": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9
+    ],
+    "Maroc": [
+     20,
+     32,
+     38,
+     99,
+     105
+    ],
+    "Mersin": [
+     36,
+     146,
+     229
+    ],
+    "Niger": [
+     20,
+     99
+    ],
+    "Nigeria": [
+     99
+    ],
+    "Oman": [
+     67
+    ],
+    "Pakistan": [
+     20,
+     23,
+     99,
+     119
+    ],
+    "Pays-Bas": [
+     66,
+     67
+    ],
+    "Qatar": [
+     99
+    ],
+    "Rome": [
+     31,
+     33
+    ],
+    "Royaume-Uni": [
+     29,
+     31,
+     33,
+     38,
+     39
+    ],
+    "Russie": [
+     31,
+     38,
+     192
+    ],
+    "République centrafricaine": [
+     34
+    ],
+    "Sebha": [
+     81
+    ],
+    "Somalie": [
+     20,
+     99
+    ],
+    "Soudan": [
+     2,
+     11,
+     13,
+     20,
+     99
+    ],
+    "Soudan du Sud": [
+     66,
+     187
+    ],
+    "Syrie": [
+     99,
+     119,
+     229
+    ],
+    "Syrte": [
+     2,
+     9,
+     17,
+     19,
+     24
+    ],
+    "Tanzanie": [
+     64,
+     252
+    ],
+    "Tchad": [
+     15
+    ],
+    "Tobrouk": [
+     9
+    ],
+    "Tripoli": [
+     2,
+     6,
+     7,
+     8,
+     9,
+     15,
+     16,
+     17
+    ],
+    "Tunisie": [
+     64,
+     266
+    ],
+    "Ukraine": [
+     64,
+     65,
+     136,
+     137
+    ],
+    "Égypte": [
+     20,
+     27,
+     31,
+     33,
+     47,
+     64,
+     99,
+     105
+    ],
+    "Émirats arabes unis": [
+     20,
+     27,
+     33,
+     34,
+     36,
+     37,
+     38,
+     39
+    ],
+    "États-Unis": [
+     36,
+     66,
+     67,
+     239,
+     240
+    ],
+    "Éthiopie": [
+     20,
+     99
+    ]
+   },
+   "entity_pages": {
+    "haftar": [
+     2,
+     3,
+     7,
+     9,
+     10,
+     11,
+     13,
+     14
+    ],
+    "ministere de la defense russe": [
+     8,
+     36,
+     238
+    ],
+    "saddam haftar": [
+     2,
+     9,
+     10
+    ]
+   }
+  }
+ ]
+}

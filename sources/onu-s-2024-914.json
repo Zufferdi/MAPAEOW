@@ -1,0 +1,482 @@
+{
+ "book": {
+  "id": "onu-s-2024-914",
+  "type": "onu",
+  "symbol": "S/2024/914",
+  "title": "Rapport final du Groupe d'experts sur la Libye (S/2024/914)",
+  "title_en": "Final report of the Panel of Experts on Libya (S/2024/914)",
+  "authors": [
+   "Groupe d'experts sur la Libye, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2024-12-13",
+  "url": "https://docs.un.org/fr/S/2024/914",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2024/914&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Libye"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2024-914",
+   "part": "Libye",
+   "title": "Rapport final 2024 (S/2024/914)",
+   "summary": "Rapport final du Groupe d'experts sur la Libye, publié par le Conseil de sécurité (2024).",
+   "pages": [
+    1,
+    305
+   ],
+   "places": [
+    "Afrique du Sud",
+    "Algérie",
+    "Allemagne",
+    "Amman",
+    "Bahreïn",
+    "Bangladesh",
+    "Belgique",
+    "Benghazi",
+    "Bruxelles",
+    "Cameroun",
+    "Canada",
+    "Chine",
+    "Danemark",
+    "Dubaï",
+    "Espagne",
+    "France",
+    "Ghana",
+    "Géorgie",
+    "Inde",
+    "Indonésie",
+    "Irak",
+    "Iran",
+    "Istanbul",
+    "Italie",
+    "Jordanie",
+    "Kidal",
+    "Kirghizistan",
+    "Le Caire",
+    "Liban",
+    "Libye",
+    "Londres",
+    "Luxembourg",
+    "Lyon",
+    "Madrid",
+    "Mali",
+    "Maroc",
+    "Mumbai",
+    "Muscat",
+    "Niamey",
+    "Niger",
+    "Nigeria",
+    "Oman",
+    "Pakistan",
+    "Paris",
+    "Pays-Bas",
+    "Qatar",
+    "Royaume-Uni",
+    "Russie",
+    "République centrafricaine",
+    "Somalie",
+    "Soudan",
+    "Soudan du Sud",
+    "Suisse",
+    "Syrie",
+    "Syrte",
+    "Tanzanie",
+    "Tchad",
+    "Tibesti",
+    "Tobrouk",
+    "Tripoli",
+    "Tunisie",
+    "Ukraine",
+    "Égypte",
+    "Émirats arabes unis",
+    "États-Unis",
+    "Éthiopie"
+   ],
+   "core_places": [],
+   "entities": [
+    "fama",
+    "haftar",
+    "ministere de la defense russe",
+    "saddam haftar"
+   ],
+   "place_pages": {
+    "Afrique du Sud": [
+     32,
+     35,
+     78,
+     229
+    ],
+    "Algérie": [
+     10,
+     19,
+     119,
+     121,
+     148,
+     152
+    ],
+    "Allemagne": [
+     35,
+     43,
+     78,
+     148,
+     273
+    ],
+    "Amman": [
+     226
+    ],
+    "Bahreïn": [
+     43,
+     77,
+     272,
+     273
+    ],
+    "Bangladesh": [
+     19,
+     77,
+     119,
+     121,
+     122,
+     153
+    ],
+    "Belgique": [
+     27,
+     42,
+     46
+    ],
+    "Benghazi": [
+     2,
+     3,
+     7,
+     9,
+     15,
+     17,
+     18,
+     20
+    ],
+    "Bruxelles": [
+     226,
+     270,
+     292
+    ],
+    "Cameroun": [
+     119,
+     250,
+     251,
+     252,
+     253,
+     257,
+     267
+    ],
+    "Canada": [
+     78
+    ],
+    "Chine": [
+     33,
+     78
+    ],
+    "Danemark": [
+     35,
+     154
+    ],
+    "Dubaï": [
+     178,
+     226
+    ],
+    "Espagne": [
+     33,
+     34,
+     35
+    ],
+    "France": [
+     30,
+     34,
+     153,
+     154,
+     170,
+     174,
+     207,
+     275
+    ],
+    "Ghana": [
+     31,
+     78,
+     224
+    ],
+    "Géorgie": [
+     77
+    ],
+    "Inde": [
+     264
+    ],
+    "Indonésie": [
+     77
+    ],
+    "Irak": [
+     11
+    ],
+    "Iran": [
+     78,
+     153
+    ],
+    "Istanbul": [
+     220,
+     231,
+     265
+    ],
+    "Italie": [
+     14,
+     28,
+     29,
+     30,
+     33,
+     34,
+     35,
+     148
+    ],
+    "Jordanie": [
+     34,
+     36
+    ],
+    "Kidal": [
+     95
+    ],
+    "Kirghizistan": [
+     35,
+     77,
+     78,
+     210,
+     211
+    ],
+    "Le Caire": [
+     277
+    ],
+    "Liban": [
+     78,
+     119,
+     121
+    ],
+    "Libye": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9
+    ],
+    "Londres": [
+     273
+    ],
+    "Luxembourg": [
+     49,
+     52,
+     78,
+     272,
+     291
+    ],
+    "Lyon": [
+     226
+    ],
+    "Madrid": [
+     150
+    ],
+    "Mali": [
+     12,
+     95,
+     101,
+     119
+    ],
+    "Maroc": [
+     223
+    ],
+    "Mumbai": [
+     264
+    ],
+    "Muscat": [
+     174
+    ],
+    "Niamey": [
+     10,
+     100
+    ],
+    "Niger": [
+     2,
+     10,
+     12,
+     14,
+     78,
+     93,
+     95,
+     100
+    ],
+    "Nigeria": [
+     119,
+     121
+    ],
+    "Oman": [
+     26,
+     78
+    ],
+    "Pakistan": [
+     119,
+     121
+    ],
+    "Paris": [
+     226
+    ],
+    "Pays-Bas": [
+     35,
+     78
+    ],
+    "Qatar": [
+     78
+    ],
+    "Royaume-Uni": [
+     34,
+     43,
+     44
+    ],
+    "Russie": [
+     29,
+     34
+    ],
+    "République centrafricaine": [
+     41
+    ],
+    "Somalie": [
+     119
+    ],
+    "Soudan": [
+     2,
+     11,
+     12,
+     13,
+     19,
+     91,
+     119,
+     121
+    ],
+    "Soudan du Sud": [
+     119
+    ],
+    "Suisse": [
+     78
+    ],
+    "Syrie": [
+     119
+    ],
+    "Syrte": [
+     14,
+     23,
+     24
+    ],
+    "Tanzanie": [
+     248,
+     250,
+     251,
+     252,
+     253
+    ],
+    "Tchad": [
+     2,
+     10,
+     11,
+     12,
+     19,
+     105,
+     119
+    ],
+    "Tibesti": [
+     105
+    ],
+    "Tobrouk": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     26,
+     29
+    ],
+    "Tripoli": [
+     2,
+     6,
+     7,
+     8,
+     13,
+     14,
+     15,
+     16
+    ],
+    "Tunisie": [
+     19,
+     23,
+     31,
+     44,
+     119,
+     223
+    ],
+    "Ukraine": [
+     142
+    ],
+    "Égypte": [
+     19,
+     119,
+     121,
+     148,
+     152
+    ],
+    "Émirats arabes unis": [
+     27,
+     35,
+     36
+    ],
+    "États-Unis": [
+     31,
+     32,
+     48,
+     49,
+     50,
+     76
+    ],
+    "Éthiopie": [
+     121
+    ]
+   },
+   "entity_pages": {
+    "fama": [
+     12,
+     95
+    ],
+    "haftar": [
+     10,
+     13,
+     14,
+     15,
+     17,
+     18,
+     30,
+     31
+    ],
+    "ministere de la defense russe": [
+     9,
+     18,
+     25
+    ],
+    "saddam haftar": [
+     2,
+     10,
+     12,
+     37,
+     90,
+     126,
+     217
+    ]
+   }
+  }
+ ]
+}

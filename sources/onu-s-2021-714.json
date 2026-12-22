@@ -1,0 +1,406 @@
+{
+ "book": {
+  "id": "onu-s-2021-714",
+  "type": "onu",
+  "symbol": "S/2021/714",
+  "title": "Rapport final du Groupe d'experts sur le Mali (S/2021/714)",
+  "title_en": "Final report of the Panel of Experts on Mali (S/2021/714)",
+  "authors": [
+   "Groupe d'experts sur le Mali, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2021-08-06",
+  "url": "https://docs.un.org/fr/S/2021/714",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2021/714&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Mali"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2021-714",
+   "part": "Mali",
+   "title": "Rapport final 2021 (S/2021/714)",
+   "summary": "Rapport final du Groupe d'experts sur le Mali, publié par le Conseil de sécurité (2021).",
+   "pages": [
+    1,
+    93
+   ],
+   "places": [
+    "Abidjan",
+    "Agadez",
+    "Aguelhok",
+    "Alger",
+    "Algérie",
+    "Anéfis",
+    "Bamako",
+    "Burkina Faso",
+    "Bénin",
+    "Côte d'Ivoire",
+    "Douentza",
+    "France",
+    "Gambie",
+    "Gao",
+    "Ghana",
+    "Gourma",
+    "Guinée",
+    "Hama",
+    "Kidal",
+    "Koulikoro",
+    "Libye",
+    "Lomé",
+    "Mali",
+    "Maroc",
+    "Mauritanie",
+    "Mopti",
+    "Ménaka",
+    "Niamey",
+    "Niger",
+    "Niono",
+    "Ouagadougou",
+    "Rome",
+    "Sikasso",
+    "Soudan",
+    "Ségou",
+    "Sénégal",
+    "Tchad",
+    "Tessalit",
+    "Togo",
+    "Tombouctou",
+    "Turquie",
+    "Émirats arabes unis"
+   ],
+   "core_places": [],
+   "entities": [
+    "abdoulaye maiga",
+    "alghabass ag intallah",
+    "assimi goita",
+    "cma",
+    "eigs",
+    "elhadj gamou",
+    "fama",
+    "gatia",
+    "ibrahim boubacar keïta",
+    "jnim",
+    "ministere de la defense russe",
+    "minusma",
+    "mouvement pour le salut de lazawad",
+    "sadio camara"
+   ],
+   "place_pages": {
+    "Abidjan": [
+     21,
+     67
+    ],
+    "Agadez": [
+     4
+    ],
+    "Aguelhok": [
+     11,
+     23,
+     38
+    ],
+    "Alger": [
+     3,
+     6,
+     11
+    ],
+    "Algérie": [
+     13,
+     21,
+     24,
+     25,
+     71
+    ],
+    "Anéfis": [
+     11
+    ],
+    "Bamako": [
+     3,
+     5,
+     6,
+     7,
+     10,
+     12,
+     13,
+     15
+    ],
+    "Burkina Faso": [
+     27,
+     31,
+     35,
+     36,
+     77,
+     78
+    ],
+    "Bénin": [
+     20,
+     27
+    ],
+    "Côte d'Ivoire": [
+     21,
+     24
+    ],
+    "Douentza": [
+     8,
+     11,
+     31,
+     37
+    ],
+    "France": [
+     13
+    ],
+    "Gambie": [
+     21
+    ],
+    "Gao": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     12,
+     14
+    ],
+    "Ghana": [
+     20,
+     27
+    ],
+    "Gourma": [
+     4,
+     14,
+     15,
+     17,
+     22,
+     26,
+     28,
+     29
+    ],
+    "Guinée": [
+     24
+    ],
+    "Hama": [
+     89
+    ],
+    "Kidal": [
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13
+    ],
+    "Koulikoro": [
+     8
+    ],
+    "Libye": [
+     14,
+     20,
+     24
+    ],
+    "Lomé": [
+     20,
+     22
+    ],
+    "Mali": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     11
+    ],
+    "Maroc": [
+     21
+    ],
+    "Mauritanie": [
+     19,
+     20,
+     21,
+     23,
+     30
+    ],
+    "Mopti": [
+     2,
+     8,
+     11,
+     31,
+     32,
+     34,
+     37,
+     88
+    ],
+    "Ménaka": [
+     4,
+     5,
+     7,
+     12,
+     14,
+     23,
+     25,
+     32
+    ],
+    "Niamey": [
+     4,
+     15,
+     20,
+     21,
+     22,
+     27,
+     28
+    ],
+    "Niger": [
+     5,
+     13,
+     20,
+     21,
+     22,
+     23,
+     24,
+     26
+    ],
+    "Niono": [
+     8
+    ],
+    "Ouagadougou": [
+     24
+    ],
+    "Rome": [
+     3,
+     25
+    ],
+    "Sikasso": [
+     8
+    ],
+    "Soudan": [
+     35
+    ],
+    "Ségou": [
+     8,
+     22,
+     32
+    ],
+    "Sénégal": [
+     20
+    ],
+    "Tchad": [
+     35
+    ],
+    "Tessalit": [
+     24,
+     35
+    ],
+    "Togo": [
+     27
+    ],
+    "Tombouctou": [
+     5,
+     8,
+     12,
+     15,
+     17,
+     18,
+     19,
+     20
+    ],
+    "Turquie": [
+     13
+    ],
+    "Émirats arabes unis": [
+     27
+    ]
+   },
+   "entity_pages": {
+    "abdoulaye maiga": [
+     8,
+     9
+    ],
+    "alghabass ag intallah": [
+     25
+    ],
+    "assimi goita": [
+     14
+    ],
+    "cma": [
+     3,
+     4,
+     6,
+     9,
+     10,
+     11,
+     14,
+     15
+    ],
+    "eigs": [
+     15,
+     31,
+     34,
+     35,
+     36,
+     37
+    ],
+    "elhadj gamou": [
+     14,
+     25,
+     26
+    ],
+    "fama": [
+     2,
+     13,
+     16,
+     17,
+     22,
+     26,
+     29,
+     31
+    ],
+    "gatia": [
+     3,
+     4,
+     13,
+     14,
+     15,
+     22,
+     25,
+     26
+    ],
+    "ibrahim boubacar keïta": [
+     13,
+     14,
+     16
+    ],
+    "jnim": [
+     58
+    ],
+    "ministere de la defense russe": [
+     6
+    ],
+    "minusma": [
+     5,
+     7,
+     12,
+     20,
+     31,
+     38,
+     39,
+     58
+    ],
+    "mouvement pour le salut de lazawad": [
+     3,
+     13,
+     25
+    ],
+    "sadio camara": [
+     6,
+     9
+    ]
+   }
+  }
+ ]
+}

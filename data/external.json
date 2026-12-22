@@ -282,6 +282,26 @@
     "candidates": []
    }
   },
+  "haftar": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q2298768",
+      "label": "Khalifa Belqasim Haftar",
+      "description": "militaire libyen",
+      "description_en": "Libyan war criminal",
+      "birth": "1943-11-07",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Khalifa_Haftar",
+      "wiki_en": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+      "url": "https://www.wikidata.org/wiki/Q2298768",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "touadera": {
    "wikidata": {
     "status": "candidate",
@@ -361,6 +381,26 @@
       "wiki_fr": "",
       "wiki_en": "https://en.wikipedia.org/wiki/Fiji_Cycling_Association",
       "url": "https://www.wikidata.org/wiki/Q5448115",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "minusma": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q12525579",
+      "label": "mission multidimensionnelle intégrée des Nations unies pour la stabilisation au Mali",
+      "description": "opération de maintien de la paix",
+      "description_en": "United Nations Multidimensional  Integrated Stabilization Mission in Mali",
+      "birth": "",
+      "inception": "2013-04-25",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Mission_multidimensionnelle_intégrée_des_Nations_unies_pour_la_stabilisation_au_Mali",
+      "wiki_en": "https://en.wikipedia.org/wiki/United_Nations_Multidimensional_Integrated_Stabilization_Mission_in_Mali",
+      "url": "https://www.wikidata.org/wiki/Q12525579",
       "score": 100.0
      }
     ]
@@ -466,26 +506,6 @@
     ]
    }
   },
-  "haftar": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q2298768",
-      "label": "Khalifa Belqasim Haftar",
-      "description": "militaire libyen",
-      "description_en": "Libyan war criminal",
-      "birth": "1943-11-07",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Khalifa_Haftar",
-      "wiki_en": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
-      "url": "https://www.wikidata.org/wiki/Q2298768",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "africa initiative": {
    "wikidata": {
     "status": "candidate",
@@ -501,26 +521,6 @@
       "wiki_fr": "",
       "wiki_en": "https://en.wikipedia.org/wiki/African_Initiative",
       "url": "https://www.wikidata.org/wiki/Q141178820",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "minusma": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q12525579",
-      "label": "mission multidimensionnelle intégrée des Nations unies pour la stabilisation au Mali",
-      "description": "opération de maintien de la paix",
-      "description_en": "United Nations Multidimensional  Integrated Stabilization Mission in Mali",
-      "birth": "",
-      "inception": "2013-04-25",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Mission_multidimensionnelle_intégrée_des_Nations_unies_pour_la_stabilisation_au_Mali",
-      "wiki_en": "https://en.wikipedia.org/wiki/United_Nations_Multidimensional_Integrated_Stabilization_Mission_in_Mali",
-      "url": "https://www.wikidata.org/wiki/Q12525579",
       "score": 100.0
      }
     ]
@@ -565,6 +565,51 @@
      }
     ],
     "candidates": []
+   }
+  },
+  "dmitri utkin": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q45666735",
+      "label": "Dmitri Outkine",
+      "description": "militaire russe et fondateur du groupe Wagner",
+      "description_en": "Russian military officer, founder of Wagner Group (1970–2023)",
+      "birth": "1970-06-11",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Dmitri_Outkine",
+      "wiki_en": "https://en.wikipedia.org/wiki/Dmitry_Utkin",
+      "url": "https://www.wikidata.org/wiki/Q45666735",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "Q5285624",
+      "label": "Dmitri Utkin",
+      "description": "joueur de hockey sur glace russe",
+      "description_en": "Russian ice hockey player",
+      "birth": "1984-07-10",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Dmitri_Utkin",
+      "url": "https://www.wikidata.org/wiki/Q5285624",
+      "score": 100.0
+     },
+     {
+      "id": "Q91988710",
+      "label": "Dmitry Utkin",
+      "description": "researcher (ORCID 0000-0002-6620-2073)",
+      "description_en": "researcher (ORCID 0000-0002-6620-2073)",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q91988710",
+      "score": 100.0
+     }
+    ]
    }
   },
   "rossotrudnichestvo": {
@@ -645,6 +690,46 @@
       "jurisdiction": "Malta",
       "incorporation": "27-OCT-2011",
       "url": "https://offshoreleaks.icij.org/nodes/55049165",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "assimi goita": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q98497406",
+      "label": "Assimi Goïta",
+      "description": "militaire et homme d'État malien",
+      "description_en": "Mali's president and military officer",
+      "birth": "1983-11-09",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Assimi_Goïta",
+      "wiki_en": "https://en.wikipedia.org/wiki/Assimi_Goita",
+      "url": "https://www.wikidata.org/wiki/Q98497406",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "jnim": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q28877411",
+      "label": "Groupe de soutien à l'islam et aux musulmans",
+      "description": "organisation militaire et terroriste africaine, d'idéologie salafiste djihadiste",
+      "description_en": "militant jihadist organisation",
+      "birth": "",
+      "inception": "2017-03-01",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_de_soutien_à_l'islam_et_aux_musulmans",
+      "wiki_en": "https://en.wikipedia.org/wiki/Jama'at_Nusrat_al-Islam_wal-Muslimin",
+      "url": "https://www.wikidata.org/wiki/Q28877411",
       "score": 100.0
      }
     ]
@@ -764,71 +849,6 @@
     "candidates": []
    }
   },
-  "dmitri utkin": {
-   "wikidata": {
-    "status": "confirmed",
-    "matches": [
-     {
-      "id": "Q45666735",
-      "label": "Dmitri Outkine",
-      "description": "militaire russe et fondateur du groupe Wagner",
-      "description_en": "Russian military officer, founder of Wagner Group (1970–2023)",
-      "birth": "1970-06-11",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Dmitri_Outkine",
-      "wiki_en": "https://en.wikipedia.org/wiki/Dmitry_Utkin",
-      "url": "https://www.wikidata.org/wiki/Q45666735",
-      "score": 100.0
-     }
-    ],
-    "candidates": [
-     {
-      "id": "Q5285624",
-      "label": "Dmitri Utkin",
-      "description": "joueur de hockey sur glace russe",
-      "description_en": "Russian ice hockey player",
-      "birth": "1984-07-10",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Dmitri_Utkin",
-      "url": "https://www.wikidata.org/wiki/Q5285624",
-      "score": 100.0
-     },
-     {
-      "id": "Q91988710",
-      "label": "Dmitry Utkin",
-      "description": "researcher (ORCID 0000-0002-6620-2073)",
-      "description_en": "researcher (ORCID 0000-0002-6620-2073)",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q91988710",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "assimi goita": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q98497406",
-      "label": "Assimi Goïta",
-      "description": "militaire et homme d'État malien",
-      "description_en": "Mali's president and military officer",
-      "birth": "1983-11-09",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Assimi_Goïta",
-      "wiki_en": "https://en.wikipedia.org/wiki/Assimi_Goita",
-      "url": "https://www.wikidata.org/wiki/Q98497406",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "afrique media": {
    "wikidata": {
     "status": "candidate",
@@ -889,21 +909,69 @@
     "candidates": []
    }
   },
-  "jnim": {
+  "kgb": {
    "wikidata": {
     "status": "candidate",
     "matches": [],
     "candidates": [
      {
-      "id": "Q28877411",
-      "label": "Groupe de soutien à l'islam et aux musulmans",
-      "description": "organisation militaire et terroriste africaine, d'idéologie salafiste djihadiste",
-      "description_en": "militant jihadist organisation",
+      "id": "Q80919",
+      "label": "KGB",
+      "description": "principal service de renseignements de l'URSS post-stalinienne",
+      "description_en": "main Soviet security agency from 1954 to 1991",
       "birth": "",
-      "inception": "2017-03-01",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_de_soutien_à_l'islam_et_aux_musulmans",
-      "wiki_en": "https://en.wikipedia.org/wiki/Jama'at_Nusrat_al-Islam_wal-Muslimin",
-      "url": "https://www.wikidata.org/wiki/Q28877411",
+      "inception": "1954-03-13",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB",
+      "wiki_en": "https://en.wikipedia.org/wiki/KGB",
+      "url": "https://www.wikidata.org/wiki/Q80919",
+      "score": 100.0
+     },
+     {
+      "id": "Q15633500",
+      "label": "KGB",
+      "description": "album by KGB",
+      "description_en": "album by KGB",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q15633500",
+      "score": 100.0
+     },
+     {
+      "id": "Q1329608",
+      "label": "KGB",
+      "description": "service de renseignement extérieur biélorusse",
+      "description_en": "National intelligence agency of Belarus",
+      "birth": "",
+      "inception": "1991-10-23",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB_(Biélorussie)",
+      "wiki_en": "https://en.wikipedia.org/wiki/State_Security_Committee_of_the_Republic_of_Belarus",
+      "url": "https://www.wikidata.org/wiki/Q1329608",
+      "score": 100.0
+     },
+     {
+      "id": "Q3191393",
+      "label": "KGB",
+      "description": "jeu vidéo de 1992",
+      "description_en": "1992 video game",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB_(jeu_vidéo)",
+      "wiki_en": "https://en.wikipedia.org/wiki/KGB_(video_game)",
+      "url": "https://www.wikidata.org/wiki/Q3191393",
+      "score": 100.0
+     },
+     {
+      "id": "Q1718628",
+      "label": "KGB",
+      "description": "groupe de musique américain",
+      "description_en": "US musical group",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q1718628",
       "score": 100.0
      }
     ]
@@ -1265,74 +1333,6 @@
     ]
    }
   },
-  "kgb": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q80919",
-      "label": "KGB",
-      "description": "principal service de renseignements de l'URSS post-stalinienne",
-      "description_en": "main Soviet security agency from 1954 to 1991",
-      "birth": "",
-      "inception": "1954-03-13",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB",
-      "wiki_en": "https://en.wikipedia.org/wiki/KGB",
-      "url": "https://www.wikidata.org/wiki/Q80919",
-      "score": 100.0
-     },
-     {
-      "id": "Q15633500",
-      "label": "KGB",
-      "description": "album by KGB",
-      "description_en": "album by KGB",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q15633500",
-      "score": 100.0
-     },
-     {
-      "id": "Q1329608",
-      "label": "KGB",
-      "description": "service de renseignement extérieur biélorusse",
-      "description_en": "National intelligence agency of Belarus",
-      "birth": "",
-      "inception": "1991-10-23",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB_(Biélorussie)",
-      "wiki_en": "https://en.wikipedia.org/wiki/State_Security_Committee_of_the_Republic_of_Belarus",
-      "url": "https://www.wikidata.org/wiki/Q1329608",
-      "score": 100.0
-     },
-     {
-      "id": "Q3191393",
-      "label": "KGB",
-      "description": "jeu vidéo de 1992",
-      "description_en": "1992 video game",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB_(jeu_vidéo)",
-      "wiki_en": "https://en.wikipedia.org/wiki/KGB_(video_game)",
-      "url": "https://www.wikidata.org/wiki/Q3191393",
-      "score": 100.0
-     },
-     {
-      "id": "Q1718628",
-      "label": "KGB",
-      "description": "groupe de musique américain",
-      "description_en": "US musical group",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q1718628",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "hassan bouba": {
    "wikidata": {
     "status": "candidate",
@@ -1461,6 +1461,26 @@
       "incorporation": "09-SEP-2014",
       "url": "https://offshoreleaks.icij.org/nodes/240371052",
       "score": 94.7
+     }
+    ]
+   }
+  },
+  "saddam haftar": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q116754004",
+      "label": "Saddam Haftar",
+      "description": "homme politique et militaire libyen",
+      "description_en": "Libyan politician (born 1991)",
+      "birth": "1991",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Saddam_Haftar",
+      "wiki_en": "https://en.wikipedia.org/wiki/Saddam_Haftar",
+      "url": "https://www.wikidata.org/wiki/Q116754004",
+      "score": 100.0
      }
     ]
    }
@@ -1658,6 +1678,50 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Alabuga_Start",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q135413159",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "gatia": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q17629446",
+      "label": "Groupe autodéfense touareg Imghad et alliés",
+      "description": "groupe armé au Mali",
+      "description_en": "armed group in northern Mali",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_autodéfense_touareg_Imghad_et_alliés",
+      "wiki_en": "https://en.wikipedia.org/wiki/Imghad_Tuareg_Self-Defense_Group_and_Allies",
+      "url": "https://www.wikidata.org/wiki/Q17629446",
+      "score": 100.0
+     },
+     {
+      "id": "Q60437475",
+      "label": "Gatia",
+      "description": "établissement humain en Inde",
+      "description_en": "human settlement in Kandi community development block, Kandi subdivision, Murshidabad district, India",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q60437475",
+      "score": 100.0
+     },
+     {
+      "id": "Q22631060",
+      "label": "Gatia",
+      "description": "river in the Central African Republic",
+      "description_en": "river in the Central African Republic",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q22631060",
       "score": 100.0
      }
     ]
@@ -1960,6 +2024,26 @@
      }
     ],
     "candidates": []
+   }
+  },
+  "sadio camara": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q100152366",
+      "label": "Садио Камара",
+      "description": "militaire et homme politique malien",
+      "description_en": "Malian military officer (1979—2026)",
+      "birth": "1979-03-22",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Sadio_Camara",
+      "wiki_en": "https://en.wikipedia.org/wiki/Sadio_Camara",
+      "url": "https://www.wikidata.org/wiki/Q100152366",
+      "score": 100.0
+     }
+    ]
    }
   },
   "mikhail bogdanov": {
@@ -2422,65 +2506,21 @@
     ]
    }
   },
-  "sadio camara": {
+  "cedeao": {
    "wikidata": {
     "status": "candidate",
     "matches": [],
     "candidates": [
      {
-      "id": "Q100152366",
-      "label": "Садио Камара",
-      "description": "militaire et homme politique malien",
-      "description_en": "Malian military officer (1979—2026)",
-      "birth": "1979-03-22",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Sadio_Camara",
-      "wiki_en": "https://en.wikipedia.org/wiki/Sadio_Camara",
-      "url": "https://www.wikidata.org/wiki/Q100152366",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "gatia": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q17629446",
-      "label": "Groupe autodéfense touareg Imghad et alliés",
-      "description": "groupe armé au Mali",
-      "description_en": "armed group in northern Mali",
+      "id": "Q193272",
+      "label": "communauté économique des États de l'Afrique de l'Ouest",
+      "description": "organisation intergouvernementale ouest-africaine",
+      "description_en": "intergovernmental economic union",
       "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_autodéfense_touareg_Imghad_et_alliés",
-      "wiki_en": "https://en.wikipedia.org/wiki/Imghad_Tuareg_Self-Defense_Group_and_Allies",
-      "url": "https://www.wikidata.org/wiki/Q17629446",
-      "score": 100.0
-     },
-     {
-      "id": "Q60437475",
-      "label": "Gatia",
-      "description": "établissement humain en Inde",
-      "description_en": "human settlement in Kandi community development block, Kandi subdivision, Murshidabad district, India",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q60437475",
-      "score": 100.0
-     },
-     {
-      "id": "Q22631060",
-      "label": "Gatia",
-      "description": "river in the Central African Republic",
-      "description_en": "river in the Central African Republic",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q22631060",
+      "inception": "1975-05-28",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Communauté_économique_des_États_de_l'Afrique_de_l'Ouest",
+      "wiki_en": "https://en.wikipedia.org/wiki/ECOWAS",
+      "url": "https://www.wikidata.org/wiki/Q193272",
       "score": 100.0
      }
     ]
@@ -2689,6 +2729,26 @@
       "incorporation": "23-JUL-2013",
       "url": "https://offshoreleaks.icij.org/nodes/200515327",
       "score": 91.4
+     }
+    ]
+   }
+  },
+  "elhadj gamou": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q16011279",
+      "label": "El Hadj Ag Gamou",
+      "description": "militaire touareg malien",
+      "description_en": "Malian army officer and governor (born 1964)",
+      "birth": "1964",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/El_Hadj_Ag_Gamou",
+      "wiki_en": "https://en.wikipedia.org/wiki/El_Hadj_Ag_Gamou",
+      "url": "https://www.wikidata.org/wiki/Q16011279",
+      "score": 100.0
      }
     ]
    }
@@ -2940,6 +3000,38 @@
     ]
    }
   },
+  "dosaaf": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q1154782",
+      "label": "DOSAAF",
+      "description": "organisation d'aviation sportive et paramilitaire en Russie",
+      "description_en": "paramilitary aviation sport and education organization in the USSR",
+      "birth": "",
+      "inception": "1927-01-23",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/DOSAAF",
+      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF",
+      "url": "https://www.wikidata.org/wiki/Q1154782",
+      "score": 100.0
+     },
+     {
+      "id": "Q5205886",
+      "label": "DOSAAF",
+      "description": "Belarusian paramilitary organization",
+      "description_en": "Belarusian paramilitary organization",
+      "birth": "",
+      "inception": "2003",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF_(Belarus)",
+      "url": "https://www.wikidata.org/wiki/Q5205886",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "united world international": {
    "offshore": {
     "status": "candidate",
@@ -3102,6 +3194,55 @@
     ]
    }
   },
+  "sber": {
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "NK-gToaaA9V47RYhVzXFMUG74",
+      "name": "SBERBANK INDIA",
+      "birth_date": "",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "\"It is the largest financial institution in the russian federation and serves as a key financial contributor to the russian state. It plays one of the key roles in providing financial support to enterprises in the defense-industrial complex and fulfilling state defense contracts. Historically, the bank has been one of the largest operators servicing defense contracts. Starting in 2018, a significant portion of defense loans and special accounts was centrally transferred to Promsvyazbank (PSB) in order to reduce sanctions risk for the bank’s civilian operations. However, the bank has retained its classified infrastructure, licenses, and permits to conduct activities related to state secrets, and continues to service specialized contracts within the scope of classified lists. \"\"Sberbank of russia\"\" services or has serviced accounts of russian enterprises involved in the production of ballistic and cruise missiles, fighter jets, guided aerial bombs, and other weapons used by the russian federation in the war against Ukraine, including \"\"CONCERN VKO ‘ALMAZ-ANTEY’\"\" JSC, \"\"NPK ‘KBM’\"\" JSC, \"\"VMP ‘AVITEK’\"\" JSC, and others. Through the \"\"Domklik\"\" service, the bank implements a special state mortgage program for employees of defense industry enterprises. The bank holds a license as an information system operator for the issuance of digital financial assets, which allows it to create additional channels for internal settlements outside of traditional international payment channels and the associated sanctions control mechanisms.\""
+      ],
+      "url": "https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "240104727",
+      "name": "SBERBANK OF RUSSIA PJSC",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240104727",
+      "score": 100.0
+     },
+     {
+      "id": "240104731",
+      "name": "SBERBANK OF RUSSIA PJSC",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240104731",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "andrey andreev": {
    "wikidata": {
     "status": "candidate",
@@ -3184,26 +3325,6 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/20723",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "cedeao": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q193272",
-      "label": "communauté économique des États de l'Afrique de l'Ouest",
-      "description": "organisation intergouvernementale ouest-africaine",
-      "description_en": "intergovernmental economic union",
-      "birth": "",
-      "inception": "1975-05-28",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Communauté_économique_des_États_de_l'Afrique_de_l'Ouest",
-      "wiki_en": "https://en.wikipedia.org/wiki/ECOWAS",
-      "url": "https://www.wikidata.org/wiki/Q193272",
       "score": 100.0
      }
     ]
@@ -3573,26 +3694,6 @@
     ]
    }
   },
-  "saddam haftar": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q116754004",
-      "label": "Saddam Haftar",
-      "description": "homme politique et militaire libyen",
-      "description_en": "Libyan politician (born 1991)",
-      "birth": "1991",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Saddam_Haftar",
-      "wiki_en": "https://en.wikipedia.org/wiki/Saddam_Haftar",
-      "url": "https://www.wikidata.org/wiki/Q116754004",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "barrick gold": {
    "wikidata": {
     "status": "candidate",
@@ -3671,26 +3772,6 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q112632149",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "elhadj gamou": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q16011279",
-      "label": "El Hadj Ag Gamou",
-      "description": "militaire touareg malien",
-      "description_en": "Malian army officer and governor (born 1964)",
-      "birth": "1964",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/El_Hadj_Ag_Gamou",
-      "wiki_en": "https://en.wikipedia.org/wiki/El_Hadj_Ag_Gamou",
-      "url": "https://www.wikidata.org/wiki/Q16011279",
       "score": 100.0
      }
     ]
@@ -3878,38 +3959,6 @@
       "incorporation": "25-JAN-2002",
       "url": "https://offshoreleaks.icij.org/nodes/199833",
       "score": 91.4
-     }
-    ]
-   }
-  },
-  "dosaaf": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q1154782",
-      "label": "DOSAAF",
-      "description": "organisation d'aviation sportive et paramilitaire en Russie",
-      "description_en": "paramilitary aviation sport and education organization in the USSR",
-      "birth": "",
-      "inception": "1927-01-23",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/DOSAAF",
-      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF",
-      "url": "https://www.wikidata.org/wiki/Q1154782",
-      "score": 100.0
-     },
-     {
-      "id": "Q5205886",
-      "label": "DOSAAF",
-      "description": "Belarusian paramilitary organization",
-      "description_en": "Belarusian paramilitary organization",
-      "birth": "",
-      "inception": "2003",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF_(Belarus)",
-      "url": "https://www.wikidata.org/wiki/Q5205886",
-      "score": 100.0
      }
     ]
    }
@@ -4288,55 +4337,6 @@
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/80072428",
       "score": 90.0
-     }
-    ]
-   }
-  },
-  "sber": {
-   "war": {
-    "status": "confirmed",
-    "matches": [
-     {
-      "id": "NK-gToaaA9V47RYhVzXFMUG74",
-      "name": "SBERBANK INDIA",
-      "birth_date": "",
-      "countries": [
-       "ru"
-      ],
-      "notes": [
-       "\"It is the largest financial institution in the russian federation and serves as a key financial contributor to the russian state. It plays one of the key roles in providing financial support to enterprises in the defense-industrial complex and fulfilling state defense contracts. Historically, the bank has been one of the largest operators servicing defense contracts. Starting in 2018, a significant portion of defense loans and special accounts was centrally transferred to Promsvyazbank (PSB) in order to reduce sanctions risk for the bank’s civilian operations. However, the bank has retained its classified infrastructure, licenses, and permits to conduct activities related to state secrets, and continues to service specialized contracts within the scope of classified lists. \"\"Sberbank of russia\"\" services or has serviced accounts of russian enterprises involved in the production of ballistic and cruise missiles, fighter jets, guided aerial bombs, and other weapons used by the russian federation in the war against Ukraine, including \"\"CONCERN VKO ‘ALMAZ-ANTEY’\"\" JSC, \"\"NPK ‘KBM’\"\" JSC, \"\"VMP ‘AVITEK’\"\" JSC, and others. Through the \"\"Domklik\"\" service, the bank implements a special state mortgage program for employees of defense industry enterprises. The bank holds a license as an information system operator for the issuance of digital financial assets, which allows it to create additional channels for internal settlements outside of traditional international payment channels and the associated sanctions control mechanisms.\""
-      ],
-      "url": "https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/",
-      "score": 100.0
-     }
-    ],
-    "candidates": []
-   },
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "240104727",
-      "name": "SBERBANK OF RUSSIA PJSC",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240104727",
-      "score": 100.0
-     },
-     {
-      "id": "240104731",
-      "name": "SBERBANK OF RUSSIA PJSC",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240104731",
-      "score": 100.0
      }
     ]
    }

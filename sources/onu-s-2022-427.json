@@ -1,0 +1,362 @@
+{
+ "book": {
+  "id": "onu-s-2022-427",
+  "type": "onu",
+  "symbol": "S/2022/427",
+  "title": "Rapport final du Groupe d'experts sur la Libye (S/2022/427)",
+  "title_en": "Final report of the Panel of Experts on Libya (S/2022/427)",
+  "authors": [
+   "Groupe d'experts sur la Libye, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2022-05-27",
+  "url": "https://docs.un.org/fr/S/2022/427",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2022/427&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Libye"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2022-427",
+   "part": "Libye",
+   "title": "Rapport final 2022 (S/2022/427)",
+   "summary": "Rapport final du Groupe d'experts sur la Libye, publié par le Conseil de sécurité (2022).",
+   "pages": [
+    1,
+    373
+   ],
+   "places": [
+    "Afrique du Sud",
+    "Amman",
+    "Bangui",
+    "Benghazi",
+    "Bishkek",
+    "Biélorussie",
+    "Bulgarie",
+    "Chypre",
+    "Damas",
+    "Dubaï",
+    "France",
+    "Hongrie",
+    "Irak",
+    "Iran",
+    "Istanbul",
+    "Italie",
+    "Johannesburg",
+    "Jordanie",
+    "Kazakhstan",
+    "Kiev",
+    "Kirghizistan",
+    "Liban",
+    "Libye",
+    "Mali",
+    "Minsk",
+    "Niger",
+    "Oman",
+    "Pakistan",
+    "Qatar",
+    "Royaume-Uni",
+    "Russie",
+    "République centrafricaine",
+    "Soudan",
+    "Soudan du Sud",
+    "Suisse",
+    "Syrie",
+    "Syrte",
+    "Tchad",
+    "Tibesti",
+    "Tobrouk",
+    "Tripoli",
+    "Turquie",
+    "Ukraine",
+    "Venezuela",
+    "Zambie",
+    "Égypte",
+    "Émirats arabes unis",
+    "États-Unis"
+   ],
+   "core_places": [],
+   "entities": [
+    "dmitri utkin",
+    "evgeny prigozhin",
+    "haftar",
+    "kgb",
+    "lna",
+    "ministere de la defense russe",
+    "sber",
+    "wagner group"
+   ],
+   "place_pages": {
+    "Afrique du Sud": [
+     60,
+     308
+    ],
+    "Amman": [
+     277,
+     278,
+     279,
+     285,
+     289,
+     314
+    ],
+    "Bangui": [
+     239
+    ],
+    "Benghazi": [
+     8,
+     16,
+     24,
+     26,
+     29,
+     100,
+     171,
+     279
+    ],
+    "Bishkek": [
+     256,
+     274
+    ],
+    "Biélorussie": [
+     60,
+     313
+    ],
+    "Bulgarie": [
+     60,
+     193,
+     314
+    ],
+    "Chypre": [
+     314
+    ],
+    "Damas": [
+     244
+    ],
+    "Dubaï": [
+     268,
+     287
+    ],
+    "France": [
+     90
+    ],
+    "Hongrie": [
+     62
+    ],
+    "Irak": [
+     12
+    ],
+    "Iran": [
+     60
+    ],
+    "Istanbul": [
+     41,
+     252
+    ],
+    "Italie": [
+     26,
+     37,
+     127
+    ],
+    "Johannesburg": [
+     285,
+     289,
+     290,
+     308
+    ],
+    "Jordanie": [
+     30
+    ],
+    "Kazakhstan": [
+     60,
+     252,
+     256,
+     257,
+     278,
+     280,
+     289,
+     290
+    ],
+    "Kiev": [
+     254,
+     265
+    ],
+    "Kirghizistan": [
+     31,
+     32
+    ],
+    "Liban": [
+     61
+    ],
+    "Libye": [
+     1,
+     2,
+     3,
+     5,
+     7,
+     8,
+     9,
+     11
+    ],
+    "Mali": [
+     29,
+     240
+    ],
+    "Minsk": [
+     252,
+     313
+    ],
+    "Niger": [
+     28
+    ],
+    "Oman": [
+     42
+    ],
+    "Pakistan": [
+     275
+    ],
+    "Qatar": [
+     13
+    ],
+    "Royaume-Uni": [
+     40
+    ],
+    "Russie": [
+     28,
+     29,
+     30
+    ],
+    "République centrafricaine": [
+     29
+    ],
+    "Soudan": [
+     12,
+     13,
+     14,
+     28,
+     31
+    ],
+    "Soudan du Sud": [
+     282,
+     283
+    ],
+    "Suisse": [
+     42,
+     59
+    ],
+    "Syrie": [
+     244
+    ],
+    "Syrte": [
+     14
+    ],
+    "Tchad": [
+     12,
+     13,
+     61
+    ],
+    "Tibesti": [
+     13
+    ],
+    "Tobrouk": [
+     8,
+     10
+    ],
+    "Tripoli": [
+     8,
+     9,
+     10,
+     12,
+     14,
+     16,
+     18,
+     21
+    ],
+    "Turquie": [
+     14,
+     21,
+     27,
+     28,
+     31,
+     32,
+     41,
+     42
+    ],
+    "Ukraine": [
+     31,
+     61,
+     159,
+     160,
+     248,
+     254,
+     255,
+     258
+    ],
+    "Venezuela": [
+     110
+    ],
+    "Zambie": [
+     3
+    ],
+    "Égypte": [
+     21,
+     28,
+     41,
+     42,
+     171
+    ],
+    "Émirats arabes unis": [
+     28,
+     29,
+     42
+    ],
+    "États-Unis": [
+     62,
+     320,
+     321,
+     355
+    ]
+   },
+   "entity_pages": {
+    "dmitri utkin": [
+     328
+    ],
+    "evgeny prigozhin": [
+     328,
+     329
+    ],
+    "haftar": [
+     3,
+     5,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "kgb": [
+     32,
+     45,
+     274,
+     277
+    ],
+    "lna": [
+     8,
+     12,
+     24
+    ],
+    "ministere de la defense russe": [
+     19,
+     28
+    ],
+    "sber": [
+     62
+    ],
+    "wagner group": [
+     14
+    ]
+   }
+  }
+ ]
+}
