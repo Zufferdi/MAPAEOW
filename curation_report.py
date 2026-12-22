@@ -43,8 +43,11 @@ def main() -> int:
 
     no_note = sorted((e for e in entities if not e.get("notes")), key=lambda e: -e.get("count", 0))
 
-    n = sum(1 for v in (sanctions.get("entities") or {}).values()
-            if isinstance(v, dict) and v.get("status") == "candidate")
+    # Toutes les entités ayant des correspondances non tranchées, y compris celles déjà confirmées
+    smeta = sanctions.get("_meta") or {}
+    n = smeta.get("to_review", sum(1 for v in (sanctions.get("entities") or {}).values()
+                                   if isinstance(v, dict) and v.get("status") == "candidate"))
+    s_changes = smeta.get("changes") or [] if smeta.get("generated") == __import__("datetime").date.today().isoformat() else []
 
     unclassed = [a for a in data.get("articles", []) if a.get("category") in UNCATEGORIZED]
     reports = load("cache/reports.json") or {}
@@ -131,6 +134,16 @@ def main() -> int:
         for p in sorted(new_places, key=lambda p: -len(p.get("articles", []))):
             places_lines.append(f"- {p['name']} ({p.get('country') or '?'}) — {len(p.get('articles', []))} enquête(s) "
                                 f"— [voir]({SITE_URL}/#place={p['id']})")
+    # Évolutions des sanctions constatées ce run (levées, listes ajoutées/retirées, nouvelles confirmations)
+    if s_changes:
+        labels = {"delisted": "⚠ Sanction levée : plus sur aucune liste", "lists_added": "Nouvelle(s) liste(s)",
+                  "lists_removed": "Retiré(e) de", "confirmed": "Confirmée (curation)"}
+        places_lines += ["", f"### Évolutions des sanctions ({len(s_changes)})",
+                         "Constatées en comparant OpenSanctions à la vérification précédente. "
+                         "Une sanction levée fait passer l'entité en « anciennement sanctionnée » dans l'index.", ""]
+        for ch in s_changes:
+            places_lines.append(f"- **{ch['name']}** (`{ch['key']}`) — {labels.get(ch['type'], ch['type'])} : "
+                                f"{', '.join(ch.get('lists', [])) or '—'}")
     Path(args.places_out).write_text("\n".join(places_lines), "utf-8")
 
     Path(args.out).write_text("\n".join(lines), "utf-8")

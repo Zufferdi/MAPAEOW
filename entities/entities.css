@@ -785,3 +785,6 @@ main {
   .relation-verb { min-width: 0; }
   .relation-source { margin-left: 0; }
 }
+
+/* Sanction levée */
+.sanction-delisted { font-size: 13px; color: var(--text-dim); line-height: 1.6; padding: 8px 12px; border: 1px dashed var(--border); border-radius: 6px; }

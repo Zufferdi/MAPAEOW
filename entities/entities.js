@@ -16,6 +16,7 @@ const state = {
 };
 
 let sanctionsByKey = {};       // ../sanctions.json, uniquement status=confirmed
+let delistedByKey = {};        // status=delisted : plus sur aucune liste (sanction levée)
 let sanctionsMeta = {};
 let articlesById = {};         // chargé depuis ../data.json pour avoir les titres/dates
 let placesById = {};
@@ -97,6 +98,7 @@ async function loadAll() {
       sanctionsMeta = sData._meta || {};
       Object.entries(sData.entities || {}).forEach(([k, v]) => {
         if (v && v.status === 'confirmed' && (v.matches || []).length) sanctionsByKey[k] = v;
+        if (v && v.status === 'delisted') delistedByKey[k] = v;
       });
     }
 
@@ -441,6 +443,23 @@ function renderDetail() {
         <div class="detail-section">
           <div class="detail-section-title">${label}</div>
           <div class="detail-summary">${escapeHtml(text)}</div>
+        </div>`;
+      })()}
+
+      ${(() => {
+        const old = delistedByKey[ent.key];
+        if (!old || sanctionsByKey[ent.key]) return '';
+        const en = LANG === 'en';
+        const lists = [...new Set((old.matches || []).flatMap(m => m.datasets || []))];
+        return `
+        <div class="detail-section">
+          <div class="detail-section-title">${en ? 'Formerly sanctioned' : 'Anciennement sanctionné(e)'}</div>
+          <div class="sanction-delisted">
+            ${en ? 'No longer on any sanctions list tracked by OpenSanctions' : 'Ne figure plus sur aucune liste de sanctions suivie par OpenSanctions'}
+            ${old.since ? `(${en ? 'noted on' : 'constaté le'} ${escapeHtml(old.since)})` : ''}.
+            ${lists.length ? `<br>${en ? 'Last known lists' : 'Dernières listes connues'} : ${lists.map(escapeHtml).join(', ')}` : ''}
+          </div>
+          <div class="sanction-source">${en ? 'Source' : 'Source'} : <a href="https://www.opensanctions.org/" target="_blank" rel="noopener">OpenSanctions</a> (CC BY-NC 4.0)</div>
         </div>`;
       })()}
 

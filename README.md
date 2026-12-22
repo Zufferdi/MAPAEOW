@@ -227,6 +227,14 @@ dans les logs (`⚠ id confirmé … absent`). En local :
 La liste téléchargée (`cache/opensanctions_targets.csv`) n'est pas commitée.
 Si OpenSanctions est indisponible, l'étape échoue sans bloquer la mise à jour de la carte.
 
+**Suivi hebdomadaire** : chaque run compare la liste OpenSanctions à la vérification précédente.
+Une entité confirmée qui ne figure plus sur aucune liste passe en « anciennement sanctionnée »
+(avec la date et les dernières listes connues) ; les listes ajoutées ou retirées, les nouvelles
+confirmations et les levées sont postées dans le ticket « Curation à faire » et gardées dans
+`sanctions_history.json`. Les nouvelles correspondances (y compris pour une entité déjà confirmée)
+arrivent dans `sanctions_review.md`. Garde-fou : si le fichier OpenSanctions compte 30 % de cibles
+de moins que la fois précédente, rien n'est modifié.
+
 ### Curer les données
 
 `place_aliases.json` est édité à la main. C'est le levier principal pour la

@@ -60,6 +60,7 @@ ENTITY_CURATION_FILE = Path("entities_curation.json")
 CURATION_FILE = Path("sanctions_curation.json")
 OUTPUT_FILE = Path("sanctions.json")
 REVIEW_FILE = Path("sanctions_review.md")
+HISTORY_FILE = Path("sanctions_history.json")   # évolutions constatées, run après run
 CACHE_CSV = Path("cache/opensanctions_targets.csv")
 
 SOURCE_URL = "https://data.opensanctions.org/datasets/latest/sanctions/targets.simple.csv"
@@ -301,8 +302,25 @@ def main() -> int:
     if args.entity:
         entities = [e for e in entities if args.entity.lower() in e["key"]]
 
+    # Vérification précédente : pour repérer levées de sanctions et listes ajoutées/retirées
+    prev_ents, prev_count = {}, 0
+    if OUTPUT_FILE.exists():
+        try:
+            prev_doc = json.loads(OUTPUT_FILE.read_text(encoding="utf-8"))
+            prev_ents = prev_doc.get("entities", {})
+            prev_count = int(prev_doc.get("_meta", {}).get("targets_count") or 0)
+        except Exception:
+            prev_ents = {}
+    # Garde-fou : un fichier OpenSanctions tronqué ferait croire à des dizaines de levées
+    if prev_count and len(targets) < 0.7 * prev_count and not args.csv:
+        print(f"✗ OpenSanctions : {len(targets)} cibles contre {prev_count} la fois précédente "
+              f"(téléchargement incomplet ?). Rien n'est modifié.", file=sys.stderr)
+        return 1
+    today = date.today().isoformat()
+    changes = []
+
     out, review = {}, []
-    stats = {"confirmed": 0, "candidate": 0, "unknown_confirmed_ids": 0}
+    stats = {"confirmed": 0, "candidate": 0, "unknown_confirmed_ids": 0, "delisted": 0}
     for ent in entities:
         key = ent["key"]
         c = cur.get(key) or {}
@@ -311,21 +329,49 @@ def main() -> int:
         matches = match_entity(ent, ent_cur, targets, index, args.threshold)
         scores = {tg["id"]: s for tg, s in matches}
 
-        confirmed = []
+        prev = prev_ents.get(key) or {}
+        prev_by_id = {m.get("os_id"): m for m in prev.get("matches", [])}
+        confirmed, missing = [], []
         for os_id in sorted(confirm):
             tg = by_id.get(os_id)
             if tg is None:
-                # Id validé mais absent du jeu courant (radié ou renommé) : on le signale
+                # Id validé mais absent du jeu courant : sanction levée (ou fiche fusionnée/renommée)
                 stats["unknown_confirmed_ids"] += 1
                 print(f"⚠ {key}: id confirmé {os_id} absent du jeu OpenSanctions actuel")
+                missing.append(os_id)
                 continue
-            confirmed.append(public_match(tg, scores.get(os_id)))
+            m = public_match(tg, scores.get(os_id))
+            confirmed.append(m)
+            # Listes ajoutées / retirées depuis la vérification précédente
+            if prev.get("status") == "confirmed" and os_id in prev_by_id:
+                old, new = set(prev_by_id[os_id].get("datasets", [])), set(m["datasets"])
+                if new - old:
+                    changes.append({"type": "lists_added", "key": key, "name": ent["name"], "os_id": os_id,
+                                    "lists": sorted(new - old)})
+                if old - new:
+                    changes.append({"type": "lists_removed", "key": key, "name": ent["name"], "os_id": os_id,
+                                    "lists": sorted(old - new)})
+            elif prev.get("status") != "confirmed":
+                changes.append({"type": "confirmed", "key": key, "name": ent["name"], "os_id": os_id,
+                                "lists": m["datasets"]})
+        for os_id in missing:
+            if prev.get("status") == "confirmed" and os_id in prev_by_id:
+                changes.append({"type": "delisted", "key": key, "name": ent["name"], "os_id": os_id,
+                                "lists": prev_by_id[os_id].get("datasets", [])})
         candidates = [public_match(tg, s) for tg, s in matches
                       if tg["id"] not in confirm and tg["id"] not in reject]
 
         if confirmed:
             out[key] = {"status": "confirmed", "matches": confirmed}
             stats["confirmed"] += 1
+        elif missing:
+            # Plus aucune sanction en vigueur : « anciennement sanctionné », avec les dernières listes connues
+            since = prev.get("since") if prev.get("status") == "delisted" else today
+            last = [prev_by_id[i] for i in missing if i in prev_by_id] or \
+                   [{"os_id": i, "url": f"https://www.opensanctions.org/entities/{i}/", "name": ent["name"],
+                     "datasets": []} for i in missing]
+            out[key] = {"status": "delisted", "since": since, "matches": last}
+            stats["delisted"] += 1
         elif candidates:
             out[key] = {"status": "candidate", "matches": candidates[:5]}
             stats["candidate"] += 1
@@ -347,14 +393,23 @@ def main() -> int:
             "targets_count": len(targets),
             "entities_count": len(entities),
             **stats,
+            "to_review": len(review),
+            "changes": changes,
             "_doc": "status=confirmed : validé dans sanctions_curation.json (affiché). "
                     "status=candidate : correspondance de nom NON vérifiée (jamais affichée).",
         },
         "entities": out,
     }
     OUTPUT_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    # Historique des évolutions (une entrée par run qui a constaté un changement)
+    if changes:
+        hist = json.loads(HISTORY_FILE.read_text(encoding="utf-8")) if HISTORY_FILE.exists() else []
+        hist.append({"date": today, "changes": changes})
+        HISTORY_FILE.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
+        for c in changes:
+            print(f"  ↺ {c['type']} · {c['name']} · {', '.join(c['lists'][:3])}")
     write_review(review)
-    print(f"✓ {OUTPUT_FILE} : {stats['confirmed']} confirmées, "
+    print(f"✓ {OUTPUT_FILE} : {stats['confirmed']} confirmées, {stats['delisted']} levées, "
           f"{stats['candidate']} candidates à vérifier → {REVIEW_FILE}")
     return 0
 
