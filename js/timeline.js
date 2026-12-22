@@ -67,6 +67,7 @@ const Timeline = (() => {
     const seen = {};
     for (const a of DATA.articles) {
       if (state.filters.categories.size && !state.filters.categories.has(a.category)) continue;
+      if (state.focusGroup && groupOf(a) !== state.focusGroup) continue;
       if (!langOk(a)) continue;
       const k = a.date.substring(0, 7);
       (seen[k] = seen[k] || new Set()).add(groupOf(a));
@@ -169,7 +170,8 @@ const Timeline = (() => {
     const r = [bins[leftIdx]?.startISO, bins[rightIdx]?.endISO];
     const total1Exact = countInvestigations(DATA.articles.filter(a =>
       a.date >= r[0] && a.date <= r[1] &&
-      (!state.filters.categories.size || state.filters.categories.has(a.category)) && langOk(a)));
+      (!state.filters.categories.size || state.filters.categories.has(a.category)) &&
+      (!state.focusGroup || groupOf(a) === state.focusGroup) && langOk(a)));
     const lbl = filtersActive ? t('timeline_range') : t('timeline_coverage');
     let html = `${lbl} : <strong>${fmt(start)} → ${fmt(end)}</strong> · ${total1Exact} ${total1Exact > 1 ? t('timeline_inv_many') : t('timeline_inv_one')}`;
     if (state.compareMode && state.filters.dateRange2 && leftIdx2 >= 0) {
@@ -320,6 +322,47 @@ const Timeline = (() => {
     document.removeEventListener('touchend', endDrag);
   }
 
+  // Lecture animée : la carte se remplit mois après mois (mode scrub automatique)
+  let playTimer = null;
+  function setPlayLabel(playing) {
+    const btn = document.getElementById('timeline-play-btn');
+    if (!btn) return;
+    btn.textContent = t(playing ? 'timeline_pause' : 'timeline_play');
+    btn.classList.toggle('active', playing);
+  }
+  function stopPlay(finished) {
+    clearInterval(playTimer);
+    playTimer = null;
+    setPlayLabel(false);
+    if (finished) {
+      state.scrubMode = false;
+      document.getElementById('timeline-scrub-btn').classList.remove('active');
+      document.getElementById('timeline-hint').textContent = t('timeline_hint');
+      render();
+    }
+  }
+  function togglePlay() {
+    if (playTimer) { stopPlay(false); return; }
+    let i = 0;
+    // Reprend là où la lecture s'était arrêtée, sinon depuis le début
+    if (state.scrubMode && state.scrubDate) {
+      i = Math.max(0, bins.findIndex(b => b.startISO <= state.scrubDate && b.endISO >= state.scrubDate));
+      if (i >= bins.length - 1) i = 0;
+    }
+    state.scrubMode = true;
+    state.scrubDate = bins[i].startISO;
+    document.getElementById('timeline-scrub-btn').classList.add('active');
+    document.getElementById('timeline-hint').textContent = t('timeline_play_hint');
+    setPlayLabel(true);
+    render();
+    playTimer = setInterval(() => {
+      i++;
+      if (i >= bins.length) { stopPlay(true); return; }
+      state.scrubDate = bins[i].startISO;
+      render();
+    }, 350);
+  }
+
   function init() {
     svgEl = document.getElementById('timeline-svg');
     bins = buildBins(DATA.articles);
@@ -336,8 +379,11 @@ const Timeline = (() => {
     });
     window.addEventListener('resize', () => draw());
 
+    document.getElementById('timeline-play-btn').addEventListener('click', togglePlay);
+
     // Bouton scrub
     document.getElementById('timeline-scrub-btn').addEventListener('click', () => {
+      if (playTimer) stopPlay(false);
       state.scrubMode = !state.scrubMode;
       document.getElementById('timeline-scrub-btn').classList.toggle('active', state.scrubMode);
       if (state.scrubMode) {

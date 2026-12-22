@@ -17,7 +17,7 @@
   const WP = `${location.origin}/wp-json/wp/v2`;
   const REPO = 'Zufferdi/MAPAEOW', BRANCH = 'main';
   // Champs gardés. Ne pas les demander via _fields : le proxy du site renvoie alors sa page d'accueil.
-  const FIELDS = ['id', 'date', 'modified', 'link', 'slug', 'title', 'categories', 'content', 'excerpt'];
+  const FIELDS = ['id', 'date', 'modified', 'link', 'slug', 'title', 'categories', 'content', 'excerpt', 'jetpack_featured_media_url'];
   const pick = (o, keys) => Object.fromEntries(keys.filter(k => k in o).map(k => [k, o[k]]));
   const PER_PAGE = 20, MIN_INTERVAL = 1100;
 

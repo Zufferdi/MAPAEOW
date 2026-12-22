@@ -211,9 +211,9 @@
         <div class="about-section">
           <div class="about-section-title">Ce que contient cette carte</div>
           <ul class="about-list">
-            <li>Plus de 100 articles publiés par AEOW en français, anglais et russe (une même enquête est souvent publiée en deux langues), ainsi que les rapports PDF qui les accompagnent</li>
-            <li>Près de 200 lieux géolocalisés mentionnés dans ces enquêtes</li>
-            <li>Près de 300 personnes et organisations indexées, chacune avec une note éditoriale (<a href="./entities/">voir l'index</a>)</li>
+            <li><span data-about="articles">129</span> articles publiés par AEOW en français, anglais et russe, soit <span data-about="investigations">89</span> enquêtes distinctes (une même enquête est souvent publiée en deux langues), ainsi que les rapports PDF qui les accompagnent</li>
+            <li><span data-about="places">228</span> lieux géolocalisés mentionnés dans ces enquêtes</li>
+            <li><span data-about="entities">402</span> personnes et organisations indexées, chacune avec une note éditoriale (<a href="./entities/">voir l'index</a>)</li>
             <li>Des résumés générés par IA pour chaque lieu et chaque entité</li>
             <li>Le croisement des entités avec les listes de sanctions internationales</li>
             <li>Mise à jour automatique chaque lundi</li>
@@ -267,9 +267,9 @@
         <div class="about-section">
           <div class="about-section-title">What this map contains</div>
           <ul class="about-list">
-            <li>More than 100 articles published by AEOW in French, English and Russian (the same investigation is often published in two languages), along with their PDF reports</li>
-            <li>Nearly 200 geolocated places mentioned in these investigations</li>
-            <li>Nearly 300 indexed people and organizations, each with an editorial note (<a href="./entities/">see the index</a>)</li>
+            <li><span data-about="articles">129</span> articles published by AEOW in French, English and Russian, i.e. <span data-about="investigations">89</span> distinct investigations (the same investigation is often published in two languages), along with their PDF reports</li>
+            <li><span data-about="places">228</span> geolocated places mentioned in these investigations</li>
+            <li><span data-about="entities">402</span> indexed people and organizations, each with an editorial note (<a href="./entities/">see the index</a>)</li>
             <li>AI-generated summaries for every place and entity</li>
             <li>Entities cross-checked against international sanctions lists</li>
             <li>Automatic update every Monday</li>
@@ -333,6 +333,7 @@
         <button data-layer="heat" class="active" data-i18n="layer_heatmap">Heatmap</button>
         <button data-layer="markers" class="active" data-i18n="layer_points">Points</button>
         <button data-layer="links" data-i18n="layer_links">Liens</button>
+        <button data-layer="cats" class="active" data-i18n="layer_cats">Catégories</button>
       </div>
       <div class="toggle-group" role="group" aria-label="Modes" data-i18n-aria="group_modes">
         <button id="compare-btn" class="compare-btn" data-i18n="layer_compare">Compare</button>
@@ -385,6 +386,10 @@
           <button class="legend-toggle" id="legend-toggle" aria-label="Replier" data-i18n-aria="aria_collapse">−</button>
         </div>
         <div class="legend-body">
+          <div class="legend-section" id="legend-categories">
+            <div class="legend-section-label" data-i18n="legend_categories">Couleur = catégorie principale</div>
+            <div class="legend-cats" id="legend-cats"></div>
+          </div>
           <div class="legend-section">
             <div class="legend-section-label" data-i18n="legend_density">Zones les plus citées</div>
             <div class="legend-gradient"></div>
@@ -427,6 +432,7 @@
     <div class="timeline-readout" id="timeline-readout"></div>
     <div class="timeline-hint" id="timeline-hint" data-i18n="timeline_hint">Glisse pour sélectionner · double-clic pour réinitialiser</div>
     <svg id="timeline-svg"></svg>
+    <button class="timeline-mode-btn timeline-play-btn" id="timeline-play-btn" data-i18n="timeline_play" data-i18n-title="timeline_play_hint">▶ Lecture</button>
     <button class="timeline-mode-btn" id="timeline-scrub-btn" title="Curseur temporel (S)" data-i18n="timeline_scrub">Scrub</button>
   </div>
 </div>

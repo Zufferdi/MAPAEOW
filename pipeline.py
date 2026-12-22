@@ -161,6 +161,7 @@ class Article:
     lang: str
     excerpt: str
     group: str = ""   # id commun aux traductions d'une même enquête (translations.py)
+    image: str = ""   # image principale de l'article (fournie par le site)
     text: str = ""
 
     def to_public(self) -> dict:
@@ -274,7 +275,8 @@ def categories_fallback(raw_posts: list[dict]) -> dict[int, str]:
     return cats
 
 
-POST_FIELDS = ("id", "date", "modified", "link", "slug", "title", "categories", "content", "excerpt")
+POST_FIELDS = ("id", "date", "modified", "link", "slug", "title", "categories", "content", "excerpt",
+               "jetpack_featured_media_url")
 
 
 def fetch_all_posts(cache_articles: bool) -> list[dict]:
@@ -339,6 +341,20 @@ def fill_missing_categories(articles: list) -> int:
     return left
 
 
+CONTENT_IMG_RE = re.compile(r'<img[^>]+src="(https?://[^"]+?\.(?:jpe?g|png|webp))[^"]*"', re.I)
+
+
+def article_image(post: dict, content_html: str) -> str:
+    """Image de l'article : image principale déclarée, sinon première image du contenu."""
+    featured = (post.get("jetpack_featured_media_url") or "").strip()
+    if featured:
+        return featured
+    for src in CONTENT_IMG_RE.findall(content_html or ""):
+        if "emoji" not in src and "gravatar" not in src:
+            return src
+    return ""
+
+
 def post_to_article(post: dict, categories: dict[int, str]) -> Article:
     title = clean_html(post["title"]["rendered"])
     content_html = post["content"]["rendered"]
@@ -353,6 +369,7 @@ def post_to_article(post: dict, categories: dict[int, str]) -> Article:
         id=post.get("slug") or str(post["id"]),
         title=title, url=post["link"], date=post["date"][:10],
         category=category, lang=lang, excerpt=excerpt, text=text,
+        image=article_image(post, content_html),
     )
 
 
