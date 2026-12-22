@@ -582,6 +582,11 @@ def fetch_drive_pdf_text(file_id: str) -> str:
 
 # Rapports PDF publiés par AEOW sur son propre site (wp-content/uploads). Les PDF d'autres
 # sites (ONU, ONG, journaux officiels) sont des sources citées : on ne les lit pas.
+# PDF du site qui ne sont pas des rapports d'enquête (programme d'un forum russe, listes) :
+# leur texte ne ferait qu'ajouter des noms sans contexte à l'index.
+SITE_PDF_SKIP = {
+    "https://alleyesonwagner.org/wp-content/uploads/2026/04/program.pdf",
+}
 SITE_PDF_RE = re.compile(r'href="(https://alleyesonwagner\.org/wp-content/uploads/[^"]+?\.pdf)"', re.I)
 
 
@@ -653,7 +658,8 @@ def enrich_articles_with_drive_reports(articles: list, raw_posts: list[dict],
     for art in articles:
         raw_html = raw_html_by_slug.get(art.id, "")
         drive_ids = extract_drive_links(raw_html)
-        drive_ids += [html_module.unescape(u) for u in dict.fromkeys(SITE_PDF_RE.findall(raw_html or ""))]
+        drive_ids += [u for u in (html_module.unescape(x) for x in dict.fromkeys(SITE_PDF_RE.findall(raw_html or "")))
+                      if u not in SITE_PDF_SKIP]
         if not drive_ids:
             continue
 

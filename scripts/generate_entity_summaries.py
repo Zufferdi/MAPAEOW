@@ -32,6 +32,7 @@ from pathlib import Path
 
 import requests
 
+from summary_guard import is_meta_answer
 from passages import find_passages, load_corpus
 
 DATA_FILE = Path("data/data.json")
@@ -225,6 +226,15 @@ def main() -> None:
 
     summaries_data = load_existing_summaries()
     summaries = summaries_data.get("summaries", {})
+    # Retire les « résumés » qui sont en fait des commentaires sur la consigne : régénérés ci-dessous
+    purged = 0
+    for entry in summaries.values():
+        for lg in ("fr", "en"):
+            if entry.get(lg) and is_meta_answer(entry[lg]):
+                entry.pop(lg)
+                purged += 1
+    if purged:
+        print(f"  {purged} résumé(s) non conforme(s) retiré(s)")
 
     # Entités citées seulement par le livre (texte non publié) : pas de résumé IA, faute de
     # passages à citer ; la note éditoriale suffit.
@@ -287,6 +297,10 @@ def main() -> None:
         cur = curation.get(entity["key"]) if isinstance(curation.get(entity["key"]), dict) else {}
         names = [entity["name"], entity.get("name_en", ""), *(cur.get("aliases") or [])]
         passages = find_passages(corpus, article_ids, names)
+        if not passages:
+            # Aucun passage du texte ne cite l'entrée : le modèle n'aurait que des titres et
+            # inventerait ou commenterait la consigne. Pas de résumé.
+            continue
         prompt = build_user_prompt(entity, articles, passages)
         type_letter = "P" if entity['type'] == 'PERSON' else "O"
         print(f"[{i}/{len(entities)}] [{type_letter}] {entity['name']} ({len(articles)} enquêtes)…",
@@ -302,6 +316,10 @@ def main() -> None:
 
         try:
             summary_text, usage = call_claude(api_key, model, system_prompt, prompt)
+            if is_meta_answer(summary_text):
+                print(f"     ⚠ réponse écartée (commentaire sur la consigne, pas un résumé) : {summary_text[:80]!r}")
+                fails += 1
+                continue
             in_t = usage.get("input_tokens", 0)
             out_t = usage.get("output_tokens", 0)
             total_input += in_t

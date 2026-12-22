@@ -2316,7 +2316,6 @@
       "en": "France appears in investigations documenting Russian military recruitment and Wagner's strategic positioning. One investigation traces recruitment of foreign fighters from African and Maghreb countries into Russian armed forces, with documented cases of individuals expressing anti-European hostility and threats toward France. The second investigation contextualizes Wagner's Sahel operations as part of broader Russian interests in controlling regional resources, with France implicitly positioned as a competing external power in the region."
     },
     "le-monde": {
-      "fr": "Le Monde apparaît comme source de référence dans les enquêtes sur les réseaux diamantifères liés à Prigozhin en Centrafrique, notamment via des investigations antérieures sur les opérations de Wagner. Les passages cités correspondent à des travaux journalistiques documentant les connexions entre dirigeants de sociétés d'export de diamants et les structures du groupe Wagner opérant en Afrique.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
@@ -2745,7 +2744,6 @@
       "en": "Russia organized an international security forum in Moscow in May featuring Russian state agencies and foreign delegations. Wagner's operations in Mali were accompanied by a coordinated influence campaign discrediting France while promoting Russian and Wagner involvement, coupled with restricted internet access that hampered verification of reported abuses."
     },
     "x98889": {
-      "fr": "Серия est mentionnée dans le contexte d'une documentation administrative russe concernant les licences et enregistrements d'entreprises liées au groupe Concord. Les passages cités proviennent d'extraits de registres officiels russes (ЕГРЮЛ) détaillant des numéros de licences et des autorisations pour l'exploitation d'installations chimiquement dangereuses, illustrant la structure administrative et les activités commerciales des entités du groupe Wagner-Concord.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
@@ -2763,8 +2761,7 @@
         "articles_count": 2,
         "input_tokens": 931,
         "output_tokens": 67
-      },
-      "en": "Seria appears in investigations mapping Yevgeny Prigozhin's Concord holding company structure. The passages cite Russian administrative documents (EGRUL registry extracts) listing business licenses and registrations linked to entities within the Concord Group, illustrating the corporate infrastructure underlying Wagner's operations."
+      }
     },
     "louhansk": {
       "fr": "Louhansk apparaît comme zone de déploiement opérationnel de Wagner, notamment lors de la phase d'essai du groupe dans le Donbass en 2014 avec la Task Force Rusich, et lors des combats ultérieurs incluant le recrutement de prisonniers. Le lieu est également mentionné comme destination finale de recrues africaines acheminées via des agences de voyage, qui intègrent des écoles militaires russes avant d'être déployées dans les opérations de terrain.",
@@ -2998,7 +2995,6 @@
       "en": "Vakaga, a northeastern prefecture of the Central African Republic bordering Chad and Mali, appears in investigations documenting Wagner Group's operational expansion across the Sahel region. The location figures in accounts of violence and security deterioration linked to Russian military presence in Central Africa, as part of broader patterns of Wagner's influence across Sahel states including Burkina Faso, Chad, and Niger."
     },
     "x73096": {
-      "fr": "Les passages fournis ne contiennent que des extraits administratifs russes (numéros de licences, registres commerciaux) sans contexte explicite reliant Серия à l'enquête sur Wagner ou Concord. Les documents semblent référencer des archives légales relatives à des entités russes, mais le lieu n'est pas clairement positionné dans le récit des opérations ou réseaux étudiés.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
@@ -3071,8 +3067,7 @@
         "articles_count": 1,
         "input_tokens": 494,
         "output_tokens": 59
-      },
-      "en": "Caracas appears in an investigation examining the Wagner Group's export model of private military operations beyond its primary theaters. The city is cited as part of a broader analysis of Russian private military expansion into Latin America, though specific operational details regarding Venezuela are not detailed in the extracted passages."
+      }
     },
     "comores": {
       "fr": "Les Comores figurent dans le contexte des opérations d'influence de Wagner en Afrique, notamment au travers des stratégies de déploiement du groupe dans la région et des enjeux géopolitiques liés aux interventions russes. Le lieu est mentionné en relation avec les activités de Wagner dans le cadre de sa présence panafricaine et de ses opérations d'influence politique et militaire sur le continent.",

@@ -1088,7 +1088,7 @@ function renderSidebar(place) {
   const filtersActive = state.filters.categories.size > 0 || state.filters.languages.size > 0 || state.filters.dateRange !== null;
   const totalLine = filtersActive ? `<span class="total">/ ${totalForPlace} ${t('sidebar_count_total')}</span>` : '';
   const isEmerging = state.emergingPlaceIds.has(place.id);
-  const countWord = articlesInLang.length === 1 ? t('sidebar_count_one') : t('sidebar_count_many');
+  const countWord = countInvestigations(articlesInLang) === 1 ? t('sidebar_count_one') : t('sidebar_count_many');
   const sidebar = document.getElementById('sidebar');
 
   // Période couverte par les enquêtes qui citent le lieu (remplace les coordonnées)

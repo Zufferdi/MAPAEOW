@@ -112,8 +112,7 @@
         "articles_count": 17,
         "input_tokens": 2258,
         "output_tokens": 87
-      },
-      "en": "The Federal Security Service (FSB) appears minimally across the investigations, with no detailed passages directly attributing operational roles to it. References occur tangentially within discussions of Russian security services' broader restructuring following Wagner's decline and Prigozhin's death, particularly regarding control of successor organizations and asset management, but the FSB itself is not documented executing specific hybrid operations or influence campaigns in the mapped theaters."
+      }
     },
     "dimitri sytyi": {
       "fr": "Dimitri Sytyi apparaît en Centrafrique comme cadre clé de l'écosystème Wagner-Prigojine, dirigeant la Maison russe de Bangui (constituée en 2021) et coordonnant des opérations d'influence. Les enquêtes le documentent animant des campagnes informationnelles auprès de jeunes Centrafricains, facilitant des investissements russes, et opérant au cœur de la transition de contrôle du groupe Wagner du SVR après la mort de Prigojine en 2023.",
@@ -204,7 +203,6 @@
       "en": "Rossotrudnichestvo, Russia's federal cultural agency, operates a network of Russian Houses across Africa and globally as instruments for political influence and military support operations. Investigations document its franchise model delegating management to external entities in Mali, Madagascar, Burkina Faso, Niger and Guinea, with Russian Houses serving as recruitment centers and propaganda amplification platforms while facilitating sanctions evasion and coordination between Russian state actors and local intermediaries."
     },
     "assimi goita": {
-      "fr": "Assimi Goïta, chef de la junte malienne depuis le coup d'État de mai 2021, apparaît comme cible principale des opérations politiques russes au Mali documentées dans les enquêtes. Les passages détaillent des stratégies russes visant à sécuriser sa légitimité internationale et électorale, incluant des campagnes d'influence sur sondages, des réformes institutionnelles et un contrôle médiatique coordonné par le SVR, ainsi que des enjeux tactiques liés aux revers militaires de l'Africa Corps fragilisant sa position politique face aux groupes rebelles.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -237,7 +235,6 @@
       "en": "AFRIC was a fake think tank and electoral observation network operating across Africa as the front for covert Russian influence operations directed by Yulia Afanasyeva Berg. It coordinated political campaigns in Angola, Sudan, Mali, and during the 2019 South African elections; promoted pan-African figures like Nathalie Yamb and Kemi Seba as proxies for Russian messaging; and conducted disinformation campaigns against UN missions (MINUSMA, MINUSCA), operating as the public face of Prigozhin's \"Africa back office\" communications apparatus."
     },
     "haftar": {
-      "fr": "Khalifa Haftar apparaît dans les enquêtes comme le principal allié libyen de la Russie, commandant de l'Armée Nationale Libyenne contrôlant la Cyrénaïque. Les passages documentent sa réception à Moscou en septembre 2023, les visites du Vice-Ministre de la Défense russe Yunus Bek Yevkurov en août 2023 et mai 2025, le déploiement de 1 800 soldats russes dans les territoires qu'il contrôle, et l'inauguration en mai 2025 de la « Khalifa Haftar Military City » avec le soutien de délégations officielles russo-biélorusses.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -248,7 +245,6 @@
       "en": "Khalifa Haftar, commander of Libya's eastern-based National Army, emerges as Russia's primary strategic partner in Libya across these investigations. Russian Defense Ministry delegations, led by Deputy Minister Yunus Bek Yevkurov, conducted multiple visits to meet Haftar from August 2023 onward, coinciding with deployments of approximately 1,800 Russian soldiers to territories under his control. Haftar hosted official Russian and Belarusian delegations in May 2025 at a military parade in a facility named after him, demonstrating deepened institutional cooperation alongside equipment transfers from Russia and Belarus."
     },
     "touadera": {
-      "fr": "Touadéra apparaît dans les enquêtes en tant que président centrafricain au cœur du dispositif Wagner/Prigojine en Centrafrique. Les passages documentent ses conseillers à la sécurité (Zakharov, Perfilev), la gestion de ses campagnes numériques par des figures du réseau d'influence GPCI, et sa rencontre officielle en septembre avec une délégation russe de haut niveau (ministère de la Défense, GRU). Les enquêtes couvrent principalement 2018-2022 et tracent l'intégration des opérations Wagner aux structures de sécurité et de communication présidentielles.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -475,8 +471,7 @@
         "articles_count": 4,
         "input_tokens": 1800,
         "output_tokens": 80
-      },
-      "en": "The KGB appears in investigations as a historical reference point for Russian influence operations in Africa. Passages cite Soviet-era KGB narratives used in contemporary disinformation against the Vatican and Ukraine, and identify Russian diplomats managing North African operations around Libya as \"Primakov school\" figures trained in the KGB's successor institutions during the 1990s foreign policy establishment."
+      }
     },
     "ksenia valeryevna soboleva": {
       "fr": "Ksenia Valeryevna Soboleva, responsable du département médias d'Africa Politology, apparaît dans les enquêtes pour son implication directe dans les opérations de manipulation numérique. En août 2024, elle a commandé la création de faux comptes Facebook et géré les budgets promotionnels de plusieurs chaînes Telegram (Sovereign, Arab Africa, Galloping Across Africa, Algeria Today, SHARQ, Abbas Djuma) visant à amplifier les récits de l'organisation en Afrique subsaharienne et au Moyen-Orient.",
@@ -644,7 +639,6 @@
       "en": "Mali Kibarou TV published videos on September 19 and 22, 2022, featuring residents of Goni Habé interviewed in Abidjan following a joint FAMA/Wagner counter-terror operation that resulted in reported civilian deaths. The channel amplified testimonies from displaced villagers and content from international outlets, functioning as a media platform for documenting civilian accounts in the aftermath of the September 15-16 operation in Mali."
     },
     "jnim": {
-      "fr": "Le JNIM apparaît dans les enquêtes sur Wagner au Mali comme acteur armé opposé au déploiement russe. Les passages documentent des attaques coordonnées menées par le JNIM sous la direction d'Iyad Ag Ghali, sa présence dans les corridors de mouvement près des bases Wagner à Ménaka et Gao, et son opposition déclarée au groupe de mercenaires, notamment par des revendications d'enlèvement de membres Wagner. Ces opérations sont situées entre 2022 et 2023 au Mali.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -930,15 +924,13 @@
       "en": "Barrick Gold appears as a Canadian mining operator targeted in Mali's context of state repression against foreign companies. The investigations document the seizure of approximately three tonnes of gold from the company's Loulo-Gounkoto mine reserve in January 2025, occurring within the period of Wagner's expanded presence and influence operations in Mali since late 2021."
     },
     "andrey ivanov": {
-      "fr": "Je n'ai pas accès aux passages textuels extraits des enquêtes mentionnées. Les résumés d'enquête fournis ci-dessus sont tronqués et ne contiennent pas les citations spécifiques où Andrey Ivanov (« Kep ») apparaît.\n\nPour rédiger un résumé factuel conforme aux règles strictes (pas d'invention, uniquement basé sur les passages fournis), j'ai besoin des extraits complets du texte intégral des enquêtes [1], [2], [3] et [4] où cette entité est citée.\n\nPourriez-vous fournir ces passages textuels ?",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
         "articles_count": 4,
         "input_tokens": 1031,
         "output_tokens": 104
-      },
-      "en": "No passages were provided from the four investigations mentioning Andrey Ivanov. The investigations listed ([1] through [4]) appear to concern Wagner Legion Istra recruitment efforts and the post-Prigozhin restructuring of Wagner operations, but specific textual excerpts detailing Ivanov's role, activities in Mali, or his command of the battalion after Tin Zaouatine are absent from this submission. Unable to generate a factual summary without source material."
+      }
     },
     "patriot media": {
       "fr": "Patriot Media, pôle médias de Prigojine, n'aurait pas été repris lors de la liquidation des actifs Concord après 2023, restant en attente de restructuration. Les enquêtes documentent son rôle dans la gestion des fermes à trolls et comptes d'influence (notamment pour des opérations au Mali), avec arrêts temporaires et redémarrages des activités suite à l'arrestation de figures clés en juin 2024.",
@@ -1205,7 +1197,6 @@
       "en": "Le Groupe des Patriotes du Mali est un groupe d'activistes locaux collaborant avec la Maison russe au Mali dans le cadre d'opérations de soft power et d'influence moscovite. L'organisation affiche ouvertement son alignement politique sur les vues russes et figure parmi les partenaires locaux mobilisés pour amplifier la présence d'influence russe au Mali aux côtés d'autres entités comme l'African Initiative et la Perspective Sahelienne."
     },
     "recep tayyip erdoğan": {
-      "fr": "Erdoğan apparaît dans les enquêtes comme objet d'intérêt stratégique pour l'acteur russe : Africa Politology documente les activités turques en Libye et Afrique, notamment au travers d'un mémo d'octobre 2024 analysant les divisions au sein de l'élite turque et les incertitudes quant à la succession présidentielle post-2028. Les passages montrent également les rapports pragmatiques établis entre Erdoğan et Poutine depuis 2016, particulièrement en Syrie et en Libye où ils soutiennent des camps opposés tout en maintenant une gestion coordonnée de leurs intérêts divergents.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -1410,8 +1401,7 @@
         "articles_count": 2,
         "input_tokens": 1191,
         "output_tokens": 78
-      },
-      "en": "Mohamed Abdou Moussa, an Egyptian based in Russia, founded and operates Tasaheel, a website facilitating student visa applications to Russia and recruitment of African students. The investigations document his role as creator and manager of this agency, which attracts African students through engineering study offers, though the passages do not detail the subsequent deployment or activities of recruited individuals."
+      }
     },
     "rhema group": {
       "fr": "Rhema Group, agence de voyage camerounaise, apparaît dans les enquêtes sur le recrutement de combattants africains pour l'armée russe en Ukraine. Elle organise les déplacements vers la Russie et se vante sur les réseaux sociaux d'obtenir des visas russes pour des ressortissants camerounais en moins d'un mois, tout en proposant d'autres destinations comme le Canada, les Émirats arabes unis et l'Estonie.",
@@ -1788,7 +1778,6 @@
       "en": "Sylvain Takoué founded and led SOTOVPOA (Soutien Total à Vladimir Poutine en Afrique), a pro-Russian activist network operating in Burkina Faso and Ivory Coast with explicit support from Russian embassy and cultural centre officials. His activities documented in the investigations span advocacy for Russian and Chinese interests across West Africa through locally-based groups affiliated with SOTOVPOA."
     },
     "amitié burkina russie": {
-      "fr": "Les passages fournis mentionnent Amitié Burkina-Russie dans le contexte des Maisons russes, centres culturels privatisés et concédés en franchise à des organisations russes comme instruments de soft power. L'organisation apparaît dans une enquête sur la double fonction de ces structures (promotion culturelle et opérations hybrides) au Burkina Faso, sans que les passages précisent davantage son rôle ou ses activités spécifiques dans ce réseau.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -1898,7 +1887,6 @@
       "en": "Poly Technologies functions as a strategic intermediary for Chinese military technology acquisition from Russia, particularly specializing in sensitive equipment for airborne operations. The arms company maintains extensive operations across Africa and operates globally through offices in Asia, Australia, the USA, and the UK, serving as a key channel through which the People's Liberation Army procures Russian technology transfers."
     },
     "norinco": {
-      "fr": "NORINCO est mentionné dans deux enquêtes portant sur les transferts d'armements sino-russes en Afrique comme principal concurrent de Poly Technologies Inc., la société d'armement créée en 1984 par l'Armée populaire de libération pour exporter des armes à l'étranger. Les passages ne détaillent pas le rôle direct de NORINCO dans les opérations documentées, mais le situent dans le contexte du marché chinois des exportations militaires aux côtés de Poly Technologies.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -1909,7 +1897,6 @@
       "en": "NORINCO appears in investigations examining Chinese military-industrial support to Russia since the Ukraine war. The entity is cited as an established state arms exporter that Poly Technologies was created in 1984 to compete against, both operating as People's Liberation Army instruments for weapons exports and military revenue generation across Africa and globally."
     },
     "china poly group": {
-      "fr": "China Poly Group apparaît dans deux enquêtes (version anglaise et française identique) portant sur les relations sino-russes post-2022. Les passages documentent sa structure : conglomérat d'État contrôlé par la Commission d'administration des actifs publics et la Commission militaire chinoise, opérant plus de 2 600 filiales couvrant l'immobilier, le commerce d'armes et les ventes d'art. Son rôle historique d'exportateur d'équipements militaires de surplus de l'APL y est replacé dans le contexte du partenariat avec ROSTEC russe en Afrique.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -1938,8 +1925,7 @@
         "articles_count": 2,
         "input_tokens": 1275,
         "output_tokens": 95
-      },
-      "en": "Wang Xingye appears as President of Poly Technologies INC in investigations documenting the company's arms supply networks across Africa, Central Asia, and the Middle East. The passages record his participation in high-level meetings in Cameroon, Botswana, Benin, Bahrain, and Montenegro, coinciding with Poly Technologies' documented provision of military equipment to authoritarian regimes and munitions to Russian forces in Ukraine."
+      }
     },
     "cetc international": {
       "fr": "CETC International apparaît dans deux enquêtes (versions anglaise et française) comme partie prenante dans des transferts de technologie coordonnés entre la Russie et la Chine. Les documents consultés documentent son implication aux côtés de Rosoboronexport et d'autres entreprises chinoises dans des accords portant sur l'acquisition d'expertise et d'équipements militaires pour opérations aéroportées, dans un contexte soupçonné de préparation à une invasion de Taïwan.",
@@ -2026,8 +2012,7 @@
         "articles_count": 2,
         "input_tokens": 1237,
         "output_tokens": 83
-      },
-      "en": "Irina Muraviev Oleinikova appears in investigations mapping the Catrosa network, a business group operated by a Russian-Spanish family involved in selling chemicals to Russian weapons developers and intelligence-linked agencies. The passages document her professional background in food delivery and hospitality sectors in Spain, and her role expanding family business operations between Spain and Russia alongside her brother and mother."
+      }
     },
     "vyacheslav muraviev oleinikova": {
       "fr": "Vyacheslav Muraviev Oleinikova apparaît comme membre de la famille dirigeant le réseau Catrosa, aux côtés de sa sœur Irina et de leur mère Maria Oleinikova. Ayant étudié l'architecture, il a participé à l'expansion de l'entreprise familiale depuis l'Espagne vers la Russie, en partenariat avec Pavel Grinin, développant la marque Catrosa impliquée dans la vente de produits chimiques à des développeurs d'armes et agences russes.",
@@ -2074,15 +2059,13 @@
       "en": "Scharlab SL, a Spanish logistics company, was used as part of a supply network to ship chemicals to Catrosa Reactive LLC in Russia, primarily routing shipments through Poland and Belarus. The company operated alongside Complexe Sancu SL within a broader European logistics infrastructure serving Russian chemical weapons developers and intelligence-connected agencies, as documented in the Catrosa Network investigation."
     },
     "dimtri muraviev": {
-      "fr": "Je n'ai pas accès aux passages extraits du texte intégral des enquêtes mentionnées. Pour rédiger le résumé contextuel selon vos règles strictes (factuel, basé uniquement sur les passages fournis, sans invention), je dois recevoir les citations précises où Dmitri Muraviev apparaît dans ces deux enquêtes du réseau Catrosa.\n\nPourriez-vous fournir les passages textuels extraits de ces enquêtes qui mentionnent Dmitri Muraviev ?",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
         "articles_count": 2,
         "input_tokens": 825,
         "output_tokens": 118
-      },
-      "en": "I am ready to generate the summary for Dmitri Muraviev. However, I notice that the PASSAGES extracted from the full text of these investigations have not been provided—only the investigation titles and general descriptions are given.\n\nTo write an accurate, factual summary of how Dmitri Muraviev appears concretely in the investigations (his specific role, activities, theaters, time periods), I need the actual text passages where he is cited.\n\nPlease provide the PASSAGES section so I can proceed with the summary following the strict rules outlined."
+      }
     },
     "lavarsan llc": {
       "fr": "Lavarsan LLC est une entreprise russe créée en septembre 2012 par le couple fondateur de Catrosa et Pavel Grinin, chimiste associé. Les enquêtes du réseau Catrosa la situent au cœur d'un réseau de sociétés commercialisant des produits chimiques vers des développeurs d'armes et des agences liées aux services de renseignement russes, sans détailler ses activités spécifiques au-delà de cette appartenance structurelle au groupe.",
@@ -2092,8 +2075,7 @@
         "articles_count": 2,
         "input_tokens": 1232,
         "output_tokens": 85
-      },
-      "en": "Lavarsan LLC was established in Russia in September 2012 by a Russian-Spanish couple and chemist Pavel Grinin as part of a network of companies involved in chemical supply. The investigations document the entity as part of a broader corporate structure selling chemicals to Russian weapons developers and intelligence-connected agencies, though specific operational details of Lavarsan LLC itself are not detailed in the passages."
+      }
     },
     "dennis volkoff": {
       "fr": "Dennis Volkoff, responsable des achats russe pour le réseau Catrosa, était basé en Thaïlande pour diversifier les sources d'approvisionnement en produits chimiques en Asie. Selon son profil LinkedIn, il a noué des contrats avec des entreprises chinoises (Concord Technology Tianjin Co, Liaoning Oxiranphex Inc.) et des fournisseurs indiens pour le compte du réseau.",
@@ -2151,37 +2133,31 @@
       "en": "NK Muras LLC, a Kyrgyz company, served as a transit point for sanctioned NMP chemical shipments between Spanish exporter Complexe Sancu and Russian-linked entity Catrosa Reactiv in 2023–2024. Financial records show Catrosa Reactiv paid NK Muras over $240,000 in 2023 for three shipments of pharmaceutical ingredients, functioning as an intermediary in a sanctions-evasion network linked to Russian chemical weapons development."
     },
     "alexey oleksin": {
-      "fr": "Je n'ai pas accès aux passages extraits du texte intégral des enquêtes mentionnées. Pour générer un résumé factuel et précis selon vos règles, je dois recevoir les citations spécifiques où Alexeï Oleksine est cité dans les enquêtes « Le Réseau Catrosa » (FR) et « The Catrosa Network » (EN).\n\nPourriez-vous fournir ces passages afin que je puisse synthétiser concrètement ses apparitions dans le corpus, sans inventer aucune information ?",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
         "articles_count": 2,
         "input_tokens": 836,
         "output_tokens": 70
-      },
-      "en": "I cannot provide a summary as requested because no passages from the investigations have been supplied. The entry contains only investigation titles and descriptions, not the specific text passages where Alexeï Oleksine appears and his concrete role is documented. To generate an accurate contextual summary following the stated rules, passages citing this entity are required."
+      }
     },
     "nikolay vorobey": {
-      "fr": "Je n'ai pas accès aux passages extraits du texte intégral des enquêtes mentionnées. Pour générer un résumé factuel et précis selon vos règles strictes, j'aurais besoin des citations concrètes des sections où Nikolaï Vorobeï apparaît dans ces deux enquêtes du réseau Catrosa.\n\nPourriez-vous fournir les passages spécifiques où il est mentionné ?",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
         "articles_count": 2,
         "input_tokens": 837,
         "output_tokens": 115
-      },
-      "en": "I need the passages extracted from the investigations to write an accurate summary. The context provided shows that Nikolaï Vorobeï appears in two investigations (French and English versions of the same Catrosa Network investigation) about chemical sales to Russian weapons developers and intelligence agencies, but without the specific passages citing him, I cannot determine his exact role or activities in this network.\n\nPlease provide the PASSAGES where Nikolaï Vorobeï is mentioned so I can synthesize his concrete appearances in the investigations according to the guidelines."
+      }
     },
     "alexander zaytsev": {
-      "fr": "Je n'ai pas accès aux passages extraits du texte intégral des enquêtes mentionnées. Vous m'avez fourni les titres et descriptions générales des deux enquêtes du réseau Catrosa, mais pas les extraits spécifiques où Alexandre Zaïtsev est cité.\n\nPour générer un résumé factuel conforme aux règles que vous avez énoncées, j'aurais besoin des passages exacts du corpus AEOW où son nom apparaît, avec le contexte de sa mention (rôle, activités, liens documentés, périodes, théâtres).\n\nPourriez-vous fournir ces passages ?",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
         "articles_count": 2,
         "input_tokens": 834,
         "output_tokens": 119
-      },
-      "en": "I am ready to generate the summary for Alexandre Zaïtsev. However, I notice that no specific PASSAGES from the investigations have been provided in your message—only the investigation titles and general descriptions.\n\nTo write an accurate contextual summary following the strict rules (factual, descriptive, based only on what appears in the passages), I need you to provide the actual extracted passages where Alexandre Zaïtsev is mentioned in these two investigations.\n\nCould you please share those passages so I can synthesize his concrete appearances in the AEOW corpus?"
+      }
     },
     "oleg gerasim": {
       "fr": "Oleg Gerasim figure dans l'enquête Catrosa comme copropriétaire de Vlate Logistics suite à un changement de structure actionnariale en 2020, opéré par un groupe d'individus (dont Gerasim, Petrov, Krahotin, Barabanov, Zamulevich et Arkadyev) présentant des liens étroits avec les propriétaires du groupe Bremino. Cette restructuration intervient un an avant les sanctions de 2021 contre les anciens propriétaires, apparemment destinée à contourner les mesures restrictives de l'UE tout en maintenant le contrôle effectif du réseau de distribution de produits chimiques.",
@@ -2206,15 +2182,13 @@
       "en": "Oleg Petrov became co-owner of Vlate Logistics in 2020 as part of a restructuring that followed EU sanctions against previous owners linked to Alexander Lukashenko's circle. The investigations document that he and other newly added owners maintained close ties to the Bremino Group and were positioned as owners primarily to circumvent sanctions on a company supplying chemicals to Russian weapons developers and intelligence-connected agencies."
     },
     "evegeniy krahotin": {
-      "fr": "Je dois vous signaler que aucun passage du texte intégral n'a été fourni pour cette entité. Les enquêtes citées sont identifiées par leurs titres et descriptions générales, mais sans les extraits spécifiques où Evgueni Krakhotine est mentionné.\n\nPour générer un résumé factuel conforme aux règles établies, j'aurais besoin des passages exacts du corpus AEOW qui le citent. Pouvez-vous fournir ces extraits ?",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
         "articles_count": 2,
         "input_tokens": 814,
         "output_tokens": 64
-      },
-      "en": "I note that no passages were provided from the two investigations mentioning Evgueni Krakhotine. Without the extracted text citations, I cannot synthesize his concrete appearances in the AEOW corpus according to your instructions. Please provide the relevant passages to generate an accurate contextual summary."
+      }
     },
     "oleg barabanov": {
       "fr": "Oleg Barabanov apparaît dans les enquêtes sur le réseau Catrosa comme l'un des propriétaires nominaux de Vlate Logistics, une entreprise de logistique biélorusse impliquée dans la fourniture de précurseurs chimiques à des développeurs d'armes russes et à des agences de renseignement. Il a été ajouté à la structure de propriété de l'entreprise en 2020 aux côtés d'autres individus liés au groupe Bremino, dans une apparente tentative de contourner les sanctions internationales imposées aux propriétaires précédents.",
@@ -2437,7 +2411,6 @@
       "en": "BSS Holding, a Burkinabè security services firm, appears in investigations as a potential operational support structure for the GPCI Russian influence network in the Sahel. The investigations question whether BSS Holding functioned as the engine behind GPCI's website development and media operations alongside its official activities, though the company did not respond to requests for comment."
     },
     "the united hearts movement": {
-      "fr": "Les passages fournis ne contiennent pas de détails spécifiques sur le rôle ou les activités du Mouvement Cœurs unis dans les enquêtes mentionnées. L'entité est citée dans le contexte des recherches sur les réseaux d'influence russes en Afrique de l'Ouest, mais sans documentation concrète de ses opérations, partenariats ou implication dans les campagnes d'influence documentées.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -2569,15 +2542,13 @@
       "en": "Abdelmalek al-Houthi appears as the leader of the Houthi movement whose strategic approval is required for key government decisions, though he operates from an undisclosed location. The investigations document his authority within the Houthi governance structure in Yemen during the period following October 7, 2023, when regional armed groups declared support for Palestinian armed organizations against Israel."
     },
     "hussein badr al-din al-houthi": {
-      "fr": "Hussein Badr al-Din al-Houthi est mentionné dans les enquêtes sur la guerre maritime en mer Rouge comme fondateur du mouvement Houthi et frère d'Abdelmalek al-Houthi, leader actuel. Les passages l'identifient comme point de référence généalogique et idéologique du mouvement, sans détailler ses activités dans le contexte des opérations navales documentées depuis octobre 2023.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
         "articles_count": 2,
         "input_tokens": 1228,
         "output_tokens": 101
-      },
-      "en": "Hussein Badr al-Din al-Houthi is cited in investigations on maritime warfare in the Red Sea as the founder of the Houthi movement and brother of current leader Abdelmalek al-Houthi. The passages reference him in relation to Ahmed Mohamed Yahya Hamed, a Houthi government official, who shares the same birthplace and year (Marran, 1972) with the movement's founder."
+      }
     },
     "scmcha": {
       "fr": "Le SCMCHA est mentionné dans deux enquêtes sur la guerre maritime houthie en Mer Rouge depuis octobre 2023. Organisation créée en 2019 pour superviser l'importation et la distribution de l'aide humanitaire dans les territoires contrôlés par les Houthis, elle remplace une structure antérieure de gestion des affaires humanitaires. Les enquêtes la situent dans le contexte des activités régionales houthies sans détailler son rôle dans les opérations hybrides documentées.",
@@ -2642,11 +2613,9 @@
         "articles_count": 2,
         "input_tokens": 1183,
         "output_tokens": 91
-      },
-      "en": "Aurum LLC appears as a company within the Concord holding group in which Pavel Prigozhin held majority shares as of end-2023, following Evgeny Prigozhin's death. The investigations document it as part of the broader Concord business empire alongside other flagship entities, though its specific operational role in catering, mining, oil, or other sectors is not detailed in the passages."
+      }
     },
     "concord m llc": {
-      "fr": "Concord M LLC apparaît dans les deux enquêtes comme une société dont Pavel Prigojine détient de facto le contrôle au sein de sa holding Concord à la fin 2023. Les passages la citent aux côtés d'autres entités phares du groupe (Concord Management and Consulting LLC, Aurum LLC) sans détailler ses activités spécifiques, dans le contexte du maintien du contrôle familial de l'empire commercial malgré les rumeurs de pressions du ministère de la Défense russe pour le transfert des actifs miniers et pétroliers.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -2811,7 +2780,6 @@
       "en": "Stella Kougue Ibanga appears as director of Mining Industries sarlu, an OFAC-sanctioned company operating in the Central African Republic under Wagner's commercial reorganization. The company obtained a permit in November 2022 to exploit a gold and diamond deposit in the Birao region for three years, documented in investigations mapping Wagner's post-2023 business restructuring in Central Africa."
     },
     "ruslan petrovich zaprudskiy": {
-      "fr": "Les passages fournis ne contiennent pas de détails spécifiques sur Ruslan Petrovich Zaprudskiy. Les enquêtes le citent en contexte de restructuration post-Prigojine du groupe Wagner, mais sans préciser ses activités, son déploiement géographique ou son rôle opérationnel pendant la période couverte par le corpus AEOW.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -2888,7 +2856,6 @@
       "en": "Fawasel Media documented Russian military presence in Libya, filming and publishing reports of Russian vessels arriving at the port of Tobruk in April 2024. The media outlet's video footage was used by investigators to identify Russian military equipment including 2S12 mortars and armored transport vehicles (BTR and BM) delivered to the port as part of Russian operations in North Africa."
     },
     "aidar aghanin": {
-      "fr": "Les enquêtes citent Aïdar Agánine en relation avec les opérations russes en Libye, notamment dans le contexte des contacts entre Moscou et le Maréchal Haftar autour de 2023. Son rôle spécifique dans ces échanges diplomatiques ou militaires n'est pas détaillé dans les passages fournis.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -2987,7 +2954,6 @@
       "en": "Maxim Grekhov, identified as a GRU officer who served as head of Aeroflot's Hong Kong representative office, founded RPOST-M LLC in October 2023 and directed its Damascus branch opened in January 2024 to provide security services and oil installation defense. The company appears to have been established as part of GRU efforts to assume control of Prigozhin's former petroleum assets in Syria following the privateer's death."
     },
     "aeroflot": {
-      "fr": "Aeroflot apparaît dans les enquêtes sur le démantèlement de l'empire de Prigojine en tant que structure de couverture du GRU. Les passages documentent l'utilisation de bureaux d'Aeroflot à l'étranger, notamment à Hong Kong, par des officiers du renseignement militaire russe pour des activités de couverture officielle, avant le redéploiement de ce personnel après l'arrêt des vols commerciaux en 2020.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -3273,15 +3239,13 @@
       "en": "SANA News is cited in investigations of Prigozhin's diamond operations as a source documenting Mercury company's acquisition of oil and gas exploration blocks in Syria. The reference appears in the context of mapping financial and commercial networks linking Russian entities to Syrian assets, though the agency's role is limited to providing public reporting rather than direct involvement in the operations under investigation."
     },
     "souleymane dembelé": {
-      "fr": "Les passages fournis ne détaillent pas le rôle spécifique de Souleymane Dembélé dans les enquêtes. Bien que cité dans le contexte de l'arrivée de Wagner au Mali et de la campagne d'influence qui l'accompagne, son implication concrète n'est pas explicitée dans les extraits disponibles.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
         "articles_count": 2,
         "input_tokens": 769,
         "output_tokens": 61
-      },
-      "en": "The passages provided do not detail Souleymane Dembélé's specific role or activities within the investigations. He is mentioned in the context of Wagner's arrival in Mali and the accompanying public influence campaign, but his concrete involvement or statements are not described in the extracted text."
+      }
     },
     "sahel maghreb tv": {
       "fr": "Sahel Maghreb TV apparaît dans les enquêtes sur Wagner au Mali comme relais de documentation des incidents impliquant les mercenaires. La chaîne a publié sur Twitter une photo communautaire suite à l'enlèvement d'un civil de la communauté Kel Essouk à Gossi en août 2022, illustrant son rôle de plateforme de diffusion des événements locaux pendant la période d'expansion opérationnelle de Wagner dans le pays.",
@@ -3317,7 +3281,6 @@
       "en": "Dmitri Utkin appears in investigations documenting Wagner's deployment in Mali, cited as one of the figures who entrusted operational command of mercenary units deployed there to other officers. The investigations reference him in relation to Wagner's chain of command during its initial year of operations in Mali, though detailed specifics of his direct role in the country are not elaborated."
     },
     "commission nationale des droits de lhomme du mali": {
-      "fr": "La Commission nationale des droits de l'homme du Mali est mentionnée dans les enquêtes sur les opérations conjointes FAMA-Wagner de 2022, notamment concernant le massacre de Gouni-Habé en septembre 2022. Les passages fournis ne détaillent pas le contenu spécifique de ses communiqués ou sa position documentée par AEOW.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-17",
@@ -3346,8 +3309,7 @@
         "articles_count": 3,
         "input_tokens": 1302,
         "output_tokens": 92
-      },
-      "en": "Ibrahim Traoré appears in investigations documenting Wagner's deployment to Burkina Faso in late 2022, where Russian military personnel were reportedly stationed to protect him and the military junta against coup attempts and terrorist threats. He is also cited in the Mali investigation as a historical reference point in discussions of Russia-Mali military cooperation, though the specific details of his role in that context are not elaborated in the provided passages."
+      }
     },
     "al-qaeda": {
       "fr": "Al-Qaïda apparaît dans les enquêtes uniquement par sa relation formelle avec la JNIM, coalition djihadiste sahélienne opérant au Mali. La documentation porte sur des affrontements entre Wagner et des combattants du JNIM en mars 2022 dans la région de Serma, sans détail sur les activités ou la stratégie d'Al-Qaïda elle-même.",
@@ -3372,15 +3334,13 @@
       "en": "Konstantin Malofeev appears as a critical entrepreneur of influence in the Russian Orthodox Church's expansion into Africa, alongside Yevgeny Prigozhin, leveraging his status as a Kremlin-aligned oligarch and ultra-orthodox ideologue. His media outlet Tsargrad TV features prominently in the Pravda Network's content distribution infrastructure, ranking among top sources for Russian curated disinformation, suggesting involvement in Moscow's hybrid influence operations."
     },
     "sopa-ci": {
-      "fr": "Les passages fournis mentionnent SOPA-CI comme plateforme pro-russe créée en février 2024 à Abidjan, mais ne détaillent pas son rôle spécifique dans les enquêtes citées. Les deux enquêtes sur les maisons russes ne contiennent pas de contenu exploitable concernant ses activités, opérations ou implications concrètes dans le corpus documenté.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-21",
         "articles_count": 2,
         "input_tokens": 828,
         "output_tokens": 61
-      },
-      "en": "The passages provided do not contain specific details about SOPA-CI's activities, operations, or role within the investigations. While the entity is cited in both reports on Russian Houses and hybrid warfare in Ivory Coast, the extracts do not describe its documented involvement in these narratives."
+      }
     },
     "the information and communication office": {
       "fr": "Le BIC est mentionné comme centre d'influence opéré par Wagner au sein de la présidence centrafricaine. Les enquêtes le citent en lien avec des réseaux de propagande russe en Afrique, notamment le GPCI, sans détailler ses activités spécifiques au-delà de son rôle dans l'infrastructure d'influence de Wagner en Afrique centrale.",
@@ -3394,26 +3354,22 @@
       "en": "The Bureau d'Information et de Communication appears in investigations as a component of Russian influence operations in Central Africa, linked to the GPCI network identified as conducting propaganda activities across the Sahel region. Its role in coordinating informational campaigns and media manipulation in the Central African Republic positions it within a broader documented infrastructure of hybrid influence operations targeting African informational ecosystems."
     },
     "cpc": {
-      "fr": "Je dois vous signaler que les passages fournis ne contiennent pas de détails spécifiques sur comment la Coalition des patriotes pour le changement (CPC) apparaît dans ces enquêtes. Les deux enquêtes citées portent sur les activités forestières et commerciales de Wagner en Centrafrique, mais les extraits disponibles ne décrivent pas le rôle ou les interactions de la CPC dans ces contextes. Pour produire un résumé factuel conforme aux règles demandées, j'aurais besoin des passages textuels complets où la CPC est mentionnée.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-21",
         "articles_count": 2,
         "input_tokens": 791,
         "output_tokens": 69
-      },
-      "en": "Passages were not provided for this entity. Based on the investigation titles alone, the Coalition des patriotes pour le changement appears in investigations examining Wagner's timber operations in the Central African Republic, but the specific passages detailing its documented role, activities, or interactions within these investigations are needed to generate an accurate contextual summary."
+      }
     },
     "gspr": {
-      "fr": "Je n'ai pas accès aux passages textuels extraits des enquêtes mentionnées. Pour générer un résumé factuel et précis conformément aux règles strictes fixées, je dois disposer des citations exactes où le GSPR apparaît dans \"Wood for Mercenaries\" et \"Come follow the redwood trees\".\n\nPourriez-vous fournir les passages spécifiques où le GSPR est mentionné dans ces deux enquêtes ?",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-21",
         "articles_count": 2,
         "input_tokens": 789,
         "output_tokens": 127
-      },
-      "en": "I cannot generate the summary as requested because no PASSAGES from the investigations have been provided in your submission. You have listed two investigations that mention GSPR (\"Wood for Mercenaries\" and \"Come follow the redwood trees\"), but only their titles and descriptions are shown—not the actual text excerpts where GSPR is cited and its role described.\n\nTo write an accurate contextual summary following the stated rules, I need the specific passages extracted from these investigations that mention GSPR. Please provide those passages and I will synthesize them into 2 sentences (60–100 words)."
+      }
     },
     "spetsagregat llc": {
       "fr": "Spetsagregat LLC, société russe basée à Saint-Pétersbourg, fournit des camions forestiers importés par Bois Rouge en République centrafricaine au cours de 2021-2022. L'enquête « Wood for Mercenaries » documente cette chaîne d'approvisionnement en équipements lourds reliant le fournisseur russe aux opérations forestières liées à l'écosystème Wagner-Prigozhin en Afrique centrale.",
@@ -3515,7 +3471,6 @@
       "en": "Viktor Popov, a Russian geologist, was tasked by Wagner to prospect gold mines in Mali beginning in 2021 through companies Alpha Development and Marko Mining. He and fellow geologist Serguei Laktionov sought negotiating rights to major concessions including Fekola (B2Gold) and Loulo-Gounkoto (Barrick Gold), as part of Wagner's strategy to finance operations through natural resource exploitation in the country."
     },
     "fekola": {
-      "fr": "La mine de Fekola est mentionnée dans les enquêtes sur l'arrivée et l'expansion de Wagner au Mali comme l'un des trois permis aurifères d'intérêt stratégique pour le groupe. Elle apparaît dans le contexte des enjeux économiques de la présence du groupe en Afrique de l'Ouest, aux côtés des mines de Loulo-Gounkoto et Syama, sans détails opérationnels spécifiques documentés dans les passages fournis.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-21",
@@ -3526,15 +3481,13 @@
       "en": "Fekola mine appears in investigations as one of three major gold mining permits in Mali identified as targets of Wagner's strategic interests following the group's arrival in the country around September 2021. The investigations reference the mine in the context of analyzing Wagner's potential economic objectives in Mali, though they do not detail specific operational activities or control attempts at the site."
     },
     "cma": {
-      "fr": "Les enquêtes citent la CMA comme acteur présent au Mali durant la période d'arrivée de Wagner, sans détailler ses interactions spécifiques avec le groupe privé russe. Les passages fournis ne décrivent pas le rôle concret de la CMA dans les opérations documentées, limitant l'analyse à sa présence dans le contexte d'expansion de Wagner et des rapports d'abus documentés entre 2021 et 2022.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-21",
         "articles_count": 2,
         "input_tokens": 802,
         "output_tokens": 67
-      },
-      "en": "The investigations document CMA's presence in Mali during Wagner's first year of deployment, with references to the armed coalition's circulation axes intersecting with Wagner positions following the French military withdrawal. However, the provided passages do not detail CMA's specific role, interactions, or activities in relation to Wagner operations during this period."
+      }
     },
     "hamadoun kouffa": {
       "fr": "Hamadoun Kouffa, émir du JNIM dans la région du Macina, apparaît en juin 2022 dans les enquêtes Wagner au Mali suite au massacre de Moura. Il publie une vidéo accusant explicitement les mercenaires de Wagner et les Forces armées maliennes d'être responsables de la tuerie, affirmant que seule une trentaine de combattants djihadistes étaient présents lors des événements. Cette accusation intervient dans le contexte de rapports généralisés d'abus et de massacres accompagnant l'arrivée et l'expansion de Wagner au Mali.",
@@ -3878,7 +3831,6 @@
       "en": "Colonel Yuri Mikheev appeared in investigations documenting GRU operations in Madagascar and the Indian Ocean region. Previously unpublished in connection with Russian African operations, he was identified as a central figure in a new Russian military effort to establish presence in Madagascar, alongside other senior Russian officials nominated to official positions in October 2025."
     },
     "anton papshev": {
-      "fr": "Capitaine de vaisseau de la marine russe, Anton Papshev apparaît dans deux enquêtes parallèles (versions française et anglaise) consacrées aux opérations du GRU à Madagascar. Les passages le désignent comme une figure centrale, non secondaire, dans un nouvel effort russe visant à établir une présence à Madagascar, bien qu'il n'ait jamais été publiquement associé aux opérations russes en Afrique avant cette révélation.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
@@ -4043,7 +3995,6 @@
       "en": "Mamitiana Rajaonarison appears as a key political figure advancing Madagascar's ties with Russia. Before becoming prime minister in late 2025, he headed SAMIFIN, Madagascar's financial intelligence unit, providing him knowledge of the country's financial oversight system. Investigations document him among prominent Madagascan politicians supporting strengthened Russian relations and his role in the new government formed in 2025."
     },
     "eulalie yvette bodosoa": {
-      "fr": "Eulalie Yvette Bodosoa figure parmi les personnalités politiques malgaches identifiées dans les enquêtes du GRU en Océan Indien comme soutenant le renforcement des liens avec la Russie. Elle apparaît aux côtés d'autres figures pro-Moscou à Madagascar dans les analyses de l'influence russe sur la scène politique locale, sans que son rôle spécifique ne soit détaillé dans les passages disponibles.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
@@ -4054,7 +4005,6 @@
       "en": "Eulalie Yvette Bodosoa appears in investigations documenting Russian influence operations in Madagascar as one of several Malagasy political figures identified as strongly supporting deepened ties with Russia. She is listed among pro-Moscow personalities in the context of GRU efforts to secure strategic access to the Indian Ocean region."
     },
     "mahazaka solofonantenaina": {
-      "fr": "Mahazaka Solofonantenaina est identifiée comme l'une des personnalités politiques malgaches soutenant fermement le renforcement des liens avec la Russie, selon l'enquête du GRU sur Madagascar. Elle apparaît aux côtés d'autres figures pro-Moscou dans une analyse des appuis politiques locaux aux intérêts russes dans la région de l'Océan Indien, sans que son rôle spécifique soit détaillé dans les passages consultés.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
@@ -4065,7 +4015,6 @@
       "en": "Mahazaka Solofonantenaina is identified in investigations of GRU operations in Madagascar as a Malagasy political figure supporting deepened ties with Russia, appearing in a visual grouping of pro-Moscow personalities within Madagascar's political establishment. The investigations provide no additional details on his specific role or activities beyond this classification."
     },
     "marius vizer": {
-      "fr": "Marius Vizer apparaît dans les enquêtes sur Madagascar comme un intermédiaire des réseaux d'influence russes via le judo. Les passages le décrivent comme proche de Vladimir Poutine et en relation avec Siteny Randrianasoloniaiko, président du Parlement national malgache et président de l'Union africaine de judo, sugérant un canal d'accès du GRU aux élites politiques malgaches par les structures sportives internationales.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
@@ -4116,8 +4065,7 @@
         "articles_count": 2,
         "input_tokens": 1241,
         "output_tokens": 76
-      },
-      "en": "Liva Velondrazana appears in investigations of GRU operations in Madagascar as one of several Malagasy political figures documented as supporting strengthened ties with Russia. The investigations identify her as part of a network of local politicians aligned with Moscow's interests in the Indian Ocean region, though her specific role or activities are not detailed in the passages."
+      }
     },
     "gemcorp capital llp": {
       "fr": "Gemcorp Capital LLP figure dans les enquêtes sur l'offensive du GRU à Madagascar, mentionnée comme signataire d'un accord-cadre de financement du commerce Russie-Afrique en octobre 2019. Aux côtés de Sberbank, du Centre russe des exportations et du groupe VEB.RF, cette structure a participé à la création d'un mécanisme de financement de 5 milliards de dollars destiné à soutenir les ventes russes en Afrique dans les secteurs de l'énergie, de la santé, de la chimie, de l'éducation et de l'agriculture.",
@@ -4160,8 +4108,7 @@
         "articles_count": 2,
         "input_tokens": 1202,
         "output_tokens": 94
-      },
-      "en": "Ilan Shor is identified as a close associate of Igor Khimich, who represents A7 LLC, a company described as central to Russia's alternative financial architecture. The investigations document Khimich's October 2025 visit to Madagascar alongside other Russian financial operatives, coinciding with GRU activities in the Indian Ocean region, though Shor's direct involvement in this operation is not detailed in the passages."
+      }
     },
     "a7 llc": {
       "fr": "A7 LLC est présentée dans les enquêtes sur Madagascar comme la société à l'origine de l'architecture financière alternative de la Russie. Igor Khimitch, associé d'Ilan Shor, la représente lors d'une visite à Madagascar en 2025 coïncidant avec celle d'autres acteurs russes du complexe militaro-industriel, dans un contexte d'opérations du GRU visant à renforcer l'accès russe à l'Océan Indien.",
@@ -4655,8 +4602,7 @@
         "articles_count": 2,
         "input_tokens": 989,
         "output_tokens": 80
-      },
-      "en": "Sberbank of Russia appears as a participant listed in the program of Russia's International Security Forum scheduled for May 2026 in Moscow, specifically mentioned as an organizer or contributor to a round table on \"International Cooperation on Information Security\" alongside Russian state agencies and technology corporations. The passages do not detail the bank's specific role or activities within the forum's agenda."
+      }
     },
     "ministry of justice": {
       "fr": "Le Ministry of Justice russe accueille une table ronde au Forum International sur la Sécurité de Moscou (mai 2024) intitulée « ONG comme outil de déstabilisation de la sécurité nationale ». Cette participation s'inscrit dans le programme officiel du forum organisé par la Russie pour rassembler délégations étrangères et acteurs de sécurité russes autour de thèmes de confrontation géopolitique.",
@@ -4688,8 +4634,7 @@
         "articles_count": 2,
         "input_tokens": 988,
         "output_tokens": 97
-      },
-      "en": "Chemical appears in the program agenda of Russia's International Security Forum (May 2026) as part of a scheduled round table on \"Countering Hybrid Terrorist Threats Associated with Radiation, Chemical, and Biological Incidents and Accidents,\" hosted by the Federal Medical and Biological Agency. The forum assembled foreign delegations and Russian state actors to discuss security matters, though the passages do not detail Chemical's specific role or participation beyond this agenda listing."
+      }
     },
     "federal security service": {
       "fr": "Le FSB participe au Forum international sur la sécurité de Russie organisé à Moscou fin mai, en animant une table ronde sur la coopération internationale contre la propagation de l'idéologie radicale. Cette présence l'inscrit parmi les acteurs clés russes mobilisés dans une plateforme de dialogue sécuritaire internationale.",
@@ -4787,8 +4732,7 @@
         "articles_count": 2,
         "input_tokens": 1086,
         "output_tokens": 65
-      },
-      "en": "The investigations do not detail the role or activities of this entity. The passages provided consist solely of a Russian business registry extract listing administrative data (gender, citizenship, director position) related to Yevgeny Prigozhin's company registration, without describing operational involvement in Wagner activities or influence operations."
+      }
     },
     "нежилым недвижимым": {
       "fr": "Les enquêtes citent la location et gestion de biens immobiliers non résidentiels (code d'activité 68.20.2) comme activités enregistrées au sein de structures du groupe Concord, documentées dans les extraits du registre d'État des personnes morales russes (ÉGRYUL). Cette mention apparaît dans le contexte de l'analyse de l'empire commercial de Prigojine, sans détail sur l'usage spécifique de ces propriétés.",
@@ -4802,7 +4746,6 @@
       "en": "The investigations cite \"nежилым недвижимым\" (non-residential real estate) as a registered business activity within the Concord Group's corporate structure. This activity appears in Russian business registry records (ЕГРЮЛ) dated 2017 and 2023, listed alongside rental and management services for owned or leased non-residential property, as part of the extensive network of companies used by Prigozhin's empire."
     },
     "егрюл": {
-      "fr": "ЕГРЮЛ (Registre d'État Unifié des Personnes Morales) est mentionné dans deux enquêtes comme source documentant les entités juridiques du groupe Concord. Les passages cités reproduisent des extraits du registre datant de décembre 2023, montrant l'enregistrement de sociétés comme \"CONCORDIA Management et Consulting\" avec leurs numéros d'enregistrement (ГРН) et dates d'inscription, illustrant la structure administrative des structures commerciales liées à l'empire Prigozhin.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
@@ -4813,18 +4756,15 @@
       "en": "ЕГРЮЛ (the Unified State Register of Legal Entities) appears in investigations as the official Russian registry documenting Concord Group companies. Two investigations examining Wagner's post-2023 structure reference ЕГРЮЛ entries to trace Prigozhin's business holdings, including LLC \"Concord Management and Consulting\" registered on 08.01.2003, as evidence of the corporate infrastructure underlying Wagner operations."
     },
     "изменений в": {
-      "fr": "Je ne peux pas générer un résumé fiable pour cette entité. Les passages fournis ne contiennent que des extraits administratifs russes (numéros d'enregistrement, dates techniques, références à l'ÉGRUL) sans contexte substantiel sur le rôle ou les activités de l'entité dans les enquêtes. Les deux enquêtes citées traitent de Wagner et de la holding Concord, mais le passage fourni ne documente pas d'apparition concrète de l'entité dans ces contenus.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
         "articles_count": 2,
         "input_tokens": 1054,
         "output_tokens": 74
-      },
-      "en": "The passages provided consist solely of Russian administrative registry documentation (ЕГРЮЛ entries) detailing technical corrections and registration date modifications for a legal entity, with no substantive information about the entity's role or activities. The investigations do not detail this entity's concrete involvement in operations or theaters related to Wagner, Russian influence, or the investigations' scope."
+      }
     },
     "петербургу сведения": {
-      "fr": "Les enquêtes citent cette entité dans des extraits de documents administratifs russes relatifs à l'enregistrement juridique et fiscal de sociétés. Les passages font référence à des modifications de données enregistrées au registre des personnes morales russes (ÉGRUL) par l'inspection des impôts inter-districts de Saint-Pétersbourg, sans détailler le rôle spécifique de cette entité dans les opérations documentées.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
@@ -4835,15 +4775,13 @@
       "en": "The investigations cite this entity without detailing its role. The passage contains only Russian administrative registration data from the Saint Petersburg tax authority (Межрайонная инспекция по Санкт-Петербургу) recording corporate changes in the unified state registry of legal entities, with no contextual information about its operational significance in the investigations."
     },
     "допущенными регистрирующим": {
-      "fr": "Les enquêtes citent cette entité dans le contexte d'extraits de registres administratifs russes relatifs à des modifications de dossiers d'entreprises du groupe Concord. Les passages montrent des corrections apportées aux enregistrements au Registre d'État unifié des personnes morales (ÉGRUL) par des organes d'enregistrement fiscaux, notamment la Direction interdistrict du Service fédéral des impôts à Saint-Pétersbourg, sans détailler le rôle spécifique de cette entité au-delà de sa fonction administrative dans la gestion des dossiers.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
         "articles_count": 2,
         "input_tokens": 1064,
         "output_tokens": 109
-      },
-      "en": "The investigations cite this entity without detailing its role. The passages reference it only as a registration authority (Межрайонная инспекция Федеральной налоговой службы №15 по Санкт-Петербургу, Interregional Inspection of the Federal Tax Service No. 15 for Saint Petersburg) in Russian corporate registry documents related to Concord Group entities, noting corrections made to legal records due to technical errors by the registering organ."
+      }
     },
     "sergey chubko": {
       "fr": "Vétéran du groupe Wagner immatriculé M-2870, Sergueï Tchoubko (« Pioneer ») apparaît dans les enquêtes à l'occasion de la mutinerie de juin 2023, où Evgueni Prigojine lui remet le commandement de la base d'Asipovichy en Biélorussie. Les documents analysés constituent la base de la série « Les Visages de la Terreur » documentant les combattants Wagner.",
@@ -5044,26 +4982,22 @@
       "en": "Kraoma, a Malagasy public chromite company, entered a joint venture with Ferrum Mining (linked to Prigozhin interests) in 2018 during Wagner's support for Madagascar's presidential elections, exporting over 39,000 tons of chromite before operations ceased in July 2019. Subsequently, M-Finance exported equipment to Kraoma as part of broader Prigozhin-affiliated business networks spanning Madagascar's mining and Central African diamond sectors."
     },
     "gennady timchenko": {
-      "fr": "Je suis prêt à générer le résumé, mais je ne dispose pas des passages extraits du texte intégral des trois enquêtes. Pour respecter les règles strictes imposées — rester factuel, ne rien inventer au-delà des passages, nommer avec exactitude les rôles et activités documentés — j'ai besoin que tu me fournis les extraits spécifiques où Guennadi Timtchenko est cité dans ces trois livres.\n\nPeux-tu me transmettre ces passages ?",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
         "articles_count": 3,
         "input_tokens": 817,
         "output_tokens": 92
-      },
-      "en": "I cannot generate the summary as requested because no passages from the investigations have been provided. To write a factual, evidence-based summary of how Guennadi Timtchenko appears in these investigations, I require the actual excerpts from \"La Méthode Wagner\" (volumes I, III, and IV) where he is cited. Please provide the extracted passages so I can synthesize his documented role across these works."
+      }
     },
     "slavonic corps": {
-      "fr": "Je dois clarifier que vous ne m'avez fourni que les **titres et contexte des enquêtes**, pas les passages textuels extraits où Slavonic Corps est mentionnée.\n\nPour générer le résumé demandé selon vos règles (factuel, basé uniquement sur les passages fournis, sans invention), j'aurais besoin des citations précises du texte intégral où Slavonic Corps apparaît dans ces trois volumes de \"La Méthode Wagner\".\n\nPouvez-vous me transmettre les passages textuels (PASSAGES) où cette entité est citée, comme indiqué dans vos instructions ?",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
         "articles_count": 3,
         "input_tokens": 805,
         "output_tokens": 117
-      },
-      "en": "I cannot generate the summary as requested because no passages from the investigations have been provided. You have listed three investigations that mention Slavonic Corps, but their actual text extracts—where the entity is cited and described—are missing.\n\nTo produce an accurate factual summary following your guidelines, I need the PASSAGES extracted from these three books showing how Slavonic Corps appears in the corpus, what activities or theaters are documented, and in what contexts it is mentioned.\n\nPlease provide those passages so I can synthesize them into a 2-sentence summary."
+      }
     },
     "megaline": {
       "fr": "Megaline LLC apparaît dans les enquêtes comme une ancienne filiale directe de Prigojine, identifiée via ses employés qui ont circulé entre plusieurs structures de son réseau (Evropolis LLC, Agro Kapital LLC/DM LLC). La cartographie documentée révèle des liens administratifs et financiers entre ces entités, notamment via des auditeurs communs comme Broker Expert LLC, illustrant la toile de sociétés écran utilisée par le groupe.",
@@ -5077,37 +5011,31 @@
       "en": "Megaline LLC appears in investigations as a Prigozhin-affiliated subsidiary whose employees staffed other front companies involved in Wagner operations. Specifically, an employee documented as working for Megaline LLC later appeared on rosters of Evropolis LLC, linking the entity to administrative networks supporting mercenary logistics, though the investigations do not detail Megaline LLC's direct operational role."
     },
     "moran security group": {
-      "fr": "Je dois vous signaler que les passages textuels extraits des enquêtes n'ont pas été fournis. Les deux références mentionnent Moran Security Group dans leurs titres ou chapitres (\"Les précurseurs de Wagner\" et \"La triade wagnérienne\"), mais sans les PASSAGES spécifiques où l'entité est citée et contextualisée.\n\nPour respecter la règle stricte « n'invente rien qui ne soit pas dans les passages fournis », je ne peux rédiger le résumé qu'avec le texte réel des enquêtes. \n\nPouvez-vous fournir les extraits des passages où Moran Security Group apparaît dans ces deux livres ?",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
         "articles_count": 2,
         "input_tokens": 749,
         "output_tokens": 81
-      },
-      "en": "No passages from the investigations were provided to extract concrete information about Moran Security Group's activities, roles, or documented appearances. Based on the investigation titles alone, the entity is identified as a predecessor organization to Wagner in the genealogy of Russian private military structures, but the specific operational details, theaters, or activities documented in the corpus cannot be synthesized without the actual text extracts."
+      }
     },
     "evgeny khodotov": {
-      "fr": "Khodotov apparaît comme un intermédiaire économique clé du dispositif Prigojine en Centrafrique, mentionné dans les enquêtes sur la prédation des ressources minières et forestières via sa direction de M-Finance et ses sociétés. Les passages documentent son rôle dans la capture des revenus centrafricains et son implication dans le laboratoire opérationnel que Wagner établit auprès du président Touadéra entre 2018 et 2021.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
         "articles_count": 2,
         "input_tokens": 731,
         "output_tokens": 74
-      },
-      "en": "I need the passages from the investigations to generate the summary. The entity name and investigation titles have been provided, but the actual extracted passages where Evgueni Khodotov is cited are missing.\n\nPlease provide the PASSAGES extracted from these investigations so I can write an accurate contextual summary of how this entity actually appears in the corpus."
+      }
     },
     "stroytransgaz": {
-      "fr": "Je dois vous signaler que les passages spécifiques extraits du texte intégral n'ont pas été fournis. Vous me donnez le titre des enquêtes et leurs thèmes généraux, mais sans les citations précises où Stroytransgaz est mentionnée, je ne peux pas respecter l'instruction stricte : « N'invente RIEN qui ne soit pas dans les passages fournis. »\n\nPour produire un résumé factuel et vérifié, j'aurais besoin des PASSAGES textuels (excerpts) où Stroytransgaz apparaît dans ces deux enquêtes de *La Méthode Wagner*.\n\nPouvez-vous fournir ces passages ?",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
         "articles_count": 2,
         "input_tokens": 746,
         "output_tokens": 94
-      },
-      "en": "I need the actual passages from these investigations to generate an accurate summary. The context provided shows that Stroytransgaz is mentioned in two books from the La Méthode Wagner series, but no specific text excerpts have been supplied where the entity appears.\n\nPlease provide the PASSAGES extracted from these investigations where Stroytransgaz is cited. Without these passages, I cannot fulfill the task accurately and would risk inventing information."
+      }
     },
     "antiterror": {
       "fr": "Antiterror est identifiée dans l'enquête « La Méthode Wagner » comme l'un des précurseurs directs du groupe Wagner, aux côtés de Moran Security Group et du Slavonic Corps. Le groupe, fondé à Orel par des vétérans du renseignement et des forces spéciales, a développé des activités de sécurité privée à l'étranger dans les années 2000, posant les fondations opérationnelles et idéologiques du modèle mercenaire qui caractérisera Wagner.",
@@ -5143,7 +5071,6 @@
       "en": "Sergueï Epichkine appears as director of Antiterror-Orel, a veteran security network documented as a precursor to modern Russian mercenary structures. The investigation identifies Antiterror among the foundational organizations—alongside Moran Security Group and Slavonic Corps—that established the ideological and operational framework preceding Wagner's emergence."
     },
     "vadim gusev": {
-      "fr": "Je n'ai pas reçu les passages textuels extraits de l'enquête \"La Méthode Wagner — I. La fabrique du « mercenaire » russe\" qui mentionnent Vadim Goussev. Sans ces extraits du corpus AEOW, je ne peux rédiger qu'un résumé basé sur le \"contexte général connu\" fourni, ce qui violerait les règles strictes (ne rédiger que d'après les passages, pas d'invention).\n\nPour procéder correctement, peux-tu fournir les **passages exacts** (citations) où Vadim Goussev est mentionné dans cette enquête ? Je pourrai alors synthétiser son rôle et ses activités tels que documentés dans le corpus.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
@@ -5154,15 +5081,13 @@
       "en": "Vadim Goussev appears in the investigation as a predecessor figure in Russian private military contracting history, identified as a former Moran employee and leader of Slavonic Corps from 2012 onward. The investigation traces his organization as part of the lineage of entities preceding Wagner Group, within the broader context of Russian private military development and ideology."
     },
     "anatoly karazi": {
-      "fr": "Je dois indiquer que les passages textuels extraits des enquêtes n'ont pas été fournis dans votre demande. Vous mentionnez le contexte général (placement par le GRU à la tête de Redut selon « La Méthode Wagner »), mais sans les passages concrets du corpus AEOW, je ne peux pas rédiger un résumé factuel respectant les règles strictes imposées.\n\nPour procéder correctement, veuillez me transmettre les PASSAGES textuels exacts où Anatoli Karazi est cité dans « La Méthode Wagner — III. La triade wagnérienne ». Je pourrai alors synthétiser ses apparitions concrètes dans le corpus.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
         "articles_count": 1,
         "input_tokens": 667,
         "output_tokens": 58
-      },
-      "en": "Anatoli Karazi appears in investigations as a GRU-appointed head of Redut, a private military company. The investigations identify him as part of Wagner's operational structure, though his specific activities and theater of operations are not detailed in the available passages."
+      }
     },
     "teplosintez": {
       "fr": "Teplosintez LLC apparaît dans l'enquête « La Méthode Wagner » comme une filiale du groupe Concord de Prigojine, attributaire de marchés d'entretien et de maintenance de la base du GRU à Molkino. Cette entreprise illustre les liens contractuels étroits entre la nébuleuse Prigojine et les installations militaires du renseignement russe, participant à la structuration logistique et opérationnelle du dispositif Wagner.",
@@ -5209,7 +5134,6 @@
       "en": "Evgueni Zoubarev appears as director of Patriot Media, Prigozhin's media holding, in the investigation's examination of troll factories and election manipulation operations. The investigation documents his confirmation in 2023 of troll farm existence dating to 2009, linking him to Prigozhin's broader influence and information warfare apparatus."
     },
     "jose matemulane": {
-      "fr": "Je n'ai pas accès aux passages extraits du texte intégral de l'enquête « La Méthode Wagner — VII. Mad Men à la conquête de l'Afrique » qui détailleraient comment José Matemulane y apparaît concrètement. Sans ces passages, je ne peux pas rédiger le résumé factuel demandé selon vos règles strictes (aucune invention, synthèse uniquement des faits documentés).\n\nPourriez-vous fournir les passages spécifiques où Matemulane est cité dans cette enquête ?",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
