@@ -1,0 +1,8 @@
+{
+  "_doc": "Rapports PDF liés depuis les enquêtes mais à ne PAS lire : la carte et l'index ne s'appuient que sur les rapports d'All Eyes On Wagner / INPACT. Clé = identifiant Google Drive ou adresse du PDF ; valeur = raison. Le texte déjà extrait est retiré du cache au run suivant.",
+  "14l-GqjAUi26BY_MQCtP_S5n6E-0sMvme": "« Death Benefits » : rapport de Code for Africa (partenaire), pas d'AEOW / INPACT",
+  "https://alleyesonwagner.org/wp-content/uploads/2026/04/program.pdf": "programme du Forum international sur la sécurité (document russe)",
+  "https://alleyesonwagner.org/wp-content/uploads/2024/08/concord-management-and-consulting-llc.pdf": "extrait du registre russe des sociétés (EGRUL), pièce justificative",
+  "https://alleyesonwagner.org/wp-content/uploads/2024/08/concord-management-_-aout-2024.pdf": "extrait du registre russe des sociétés (EGRUL), pièce justificative",
+  "https://alleyesonwagner.org/wp-content/uploads/2026/03/42d0a1d182d180d0b0d182d0b5d0b3d0b8d18f-611.pdf": "document stratégique russe cité par l'enquête, pas un rapport AEOW / INPACT"
+}

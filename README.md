@@ -195,6 +195,9 @@ totaux et la frise. Les relations tirées du livre (préfixe `mw`) citent la pag
 - Rapports lus : les PDF liés sur Google Drive et ceux qu'AEOW publie sur son propre site
   (`alleyesonwagner.org/wp-content/uploads/…pdf`). Les PDF d'autres sites (ONU, ONG, journaux
   officiels) sont des sources citées : ils ne sont pas lus.
+- Rapports écartés : `curation/reports_skip.json` (identifiant Drive ou adresse → raison). Seuls les
+  rapports d'AEOW / INPACT sont lus ; les rapports de partenaires, pièces justificatives (extraits de
+  registre) et documents russes cités sont écartés, et leur texte retiré du cache.
 - Rapport PDF que Drive refuse de télécharger : le déposer dans [`rapports/`](rapports/) sous le nom
   `<identifiant Drive>.pdf` (voir le mode d'emploi du dossier).
 - Versions FR / EN / RU d'une même enquête : regroupées automatiquement (`scripts/translations.py`) ;
