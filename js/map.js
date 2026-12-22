@@ -67,6 +67,7 @@ function hideLanding() {
 }
 
 function shouldSkipLanding() {
+  if (document.documentElement.classList.contains('embed')) return true;
   // Skip si la langue est explicitement dans l'URL ou si le user a déjà choisi
   if (urlUiLang()) return true;
   try {
@@ -178,13 +179,15 @@ let SUMMARIES = null;           // Optionnel : résumés thématiques par lieu
 let entitiesByPlace = {};       // place_id -> [entities]
 let articlesById = {};
 let map;
+const EMBED = document.documentElement.classList.contains('embed');   // carte intégrée (?embed=1)
 let heatLayer = null;
 let markerLayer;
 let linkLayer;
 let goldLayer;
 let forestLayer = null;   // perte de couvert forestier (Global Forest Watch), créée à la demande
 let forestYears = '';
-let GOLD = null;   // data/or.json (UN Comtrade), chargé par boot.js
+let GOLD = null;
+let PAYS = {};    // data/pays.json : pays qui ont une page (pays/<slug>.html)   // data/or.json (UN Comtrade), chargé par boot.js
 let placeMarkers = {};
 let cooccLinkRefs = [];   // pour highlight focus narrative
 
@@ -246,6 +249,11 @@ function readUrlState() {
     state.layers.forest = ls.includes('forest');
   }
   if (params.has('inv')) state.focusGroup = params.get('inv');
+  // Vue imposée (pages par pays) : « vue=lat,lng,zoom »
+  if (params.has('vue')) {
+    const [la, ln, z] = params.get('vue').split(',').map(Number);
+    if (isFinite(la) && isFinite(ln)) state.initialView = [la, ln, isFinite(z) ? z : 5];
+  }
   if (params.has('countries')) state.showCountries = params.get('countries') === '1';
   if (params.has('tab')) state.sidebarTab = params.get('tab') === 'stats' ? 'stats' : 'place';
 }
@@ -278,6 +286,10 @@ function writeUrlState() {
     if (state.sidebarTab === 'stats') params.set('tab', 'stats');
     if (state.focusGroup) params.set('inv', state.focusGroup);
     const hash = params.toString();
+    if (EMBED) {
+      const bar = document.getElementById('embed-bar');
+      if (bar) bar.href = fullMapUrl(hash);
+    }
     const newUrl = hash ? `#${hash}` : window.location.pathname + window.location.search;
     history.replaceState(null, '', newUrl);
   });
@@ -369,7 +381,7 @@ async function runSplash() {
 // ============================================================
 function initMap() {
   map = L.map('map', {
-    center: [22, 12], zoom: 3, minZoom: 2, maxZoom: 12,
+    center: state.initialView ? state.initialView.slice(0, 2) : [22, 12], zoom: state.initialView ? state.initialView[2] : 3, minZoom: 2, maxZoom: 12,
     worldCopyJump: true, zoomControl: false, attributionControl: true,
   });
   L.control.zoom({ position: 'bottomright' }).addTo(map);
@@ -1222,8 +1234,36 @@ function selectPlace(placeId) {
     row.classList.toggle('selected', row.dataset.placeId === placeId);
   });
   map.flyTo([place.lat, place.lng], Math.max(map.getZoom(), 5), { duration: 0.6 });
-  renderSidebar(place);
+  if (EMBED) {
+    // Pas de panneau dans la carte intégrée : une bulle avec le lien vers la carte complète
+    const n = nInv(place);
+    L.popup({ className: 'embed-popup', offset: [0, -6] }).setLatLng([place.lat, place.lng])
+      .setContent(`<strong>${escapeHtml(pName(place))}</strong><br>${n} ${t(n > 1 ? 'sidebar_count_many' : 'sidebar_count_one')}<br>
+        <a href="${escapeHtml(fullMapUrl(`place=${encodeURIComponent(place.id)}`))}" target="_blank" rel="noopener">${t('embed_see')} ↗</a>`).openOn(map);
+  } else {
+    renderSidebar(place);
+  }
   writeUrlState();
+}
+// Signaler une erreur : ouvre un ticket prérempli sur GitHub (compte GitHub nécessaire).
+// Si REPORT_EMAIL est renseigné, un courriel prérempli est proposé à la place.
+const REPORT_EMAIL = '';
+function reportUrl(kind, name, url) {
+  const title = `[Signalement] ${kind} : ${name}`;
+  const body = `Page : ${url}\n\nCe qui est faux ou manque :\n\n\nSource qui permet de corriger (lien, document) :\n`;
+  if (REPORT_EMAIL) return `mailto:${REPORT_EMAIL}?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+  return `https://github.com/Zufferdi/MAPAEOW/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}&labels=signalement`;
+}
+// Adresse de la carte complète (depuis la carte intégrée)
+function fullMapUrl(hash) {
+  const base = location.origin + location.pathname;
+  return hash ? `${base}#${hash}` : base;
+}
+// Code à coller pour intégrer la vue actuelle dans un article
+function embedCode() {
+  const h = location.hash.replace(/^#/, '').split('&').filter(p => p && !p.startsWith('ui=')).join('&');
+  const src = `${location.origin}${location.pathname}?embed=1${h ? `#${h}&ui=${CURRENT_LANG}` : `#ui=${CURRENT_LANG}`}`;
+  return `<iframe src="${src}" width="100%" height="520" style="border:0" loading="lazy" title="${escapeHtml(t('embed_title'))}"></iframe>`;
 }
 
 function fmtDate(d) {
@@ -1383,7 +1423,7 @@ function renderSidebar(place) {
       <button class="close-btn" id="sidebar-close" aria-label="${t('aria_close')}">✕</button>
       <div class="crumb">${t('sidebar_crumb')}</div>
       <h2>${escapeHtml(pName(place))}${isEmerging ? `<span class="emerging-tag">${t('sidebar_emerging')}</span>` : ''}</h2>
-      <div class="country">${escapeHtml(countryLabel(place.country))}</div>
+      <div class="country">${escapeHtml(countryLabel(place.country))}${PAYS[place.country] ? ` · <a class="country-page" href="pays/${encodeURIComponent(PAYS[place.country])}${CURRENT_LANG === 'en' ? '.en' : ''}.html">${t('country_page')} →</a>` : ''}</div>
       ${periodLine}
       <div class="count">
         <strong>${countInvestigations(articlesInLang)}</strong>
@@ -1392,6 +1432,13 @@ function renderSidebar(place) {
       </div>
       ${nCore ? `<div class="core-line" title="${escapeHtml(t('core_hint'))}"><span class="core-dot"></span>${nCore} ${t(nCore > 1 ? 'core_many' : 'core_one')}</div>` : ''}
       <div class="share-row">
+        <button class="share-btn" id="embed-code-btn" title="${escapeHtml(t('share_embed_hint'))}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
+          <span>${t('share_embed')}</span>
+        </button>
+        <a class="share-btn report-link" href="${escapeHtml(reportUrl('lieu', pName(place), fullMapUrl('place=' + encodeURIComponent(place.id))))}" target="_blank" rel="noopener" title="${escapeHtml(t('report_hint'))}">
+          <span>⚑ ${t('report_error')}</span>
+        </a>
         <button class="share-btn" id="copy-link-btn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
           <span>${t('sidebar_copy_link')}</span>
@@ -1411,6 +1458,12 @@ function renderSidebar(place) {
   attachTabHandlers();
   document.getElementById('sidebar-close').addEventListener('click', clearSelection);
   document.getElementById('copy-link-btn').addEventListener('click', e => copyShareUrl(e.currentTarget));
+  document.getElementById('embed-code-btn').addEventListener('click', async e => {
+    const btn = e.currentTarget, span = btn.querySelector('span'), orig = span.textContent;
+    try { await navigator.clipboard.writeText(embedCode()); span.textContent = t('share_embed_copied'); }
+    catch (err) { window.prompt(t('share_embed'), embedCode()); }
+    setTimeout(() => { span.textContent = orig; }, 1800);
+  });
   sidebar.querySelectorAll('.show-on-map').forEach(b => b.addEventListener('click', () => openInvestigation(b.dataset.group)));
   const showOther = document.getElementById('show-other-lang-btn');
   if (showOther) {

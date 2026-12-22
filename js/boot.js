@@ -10,18 +10,20 @@
   applyI18n();
 
   // 2. Charge les données (data/data.json + data/entities.json + summaries.json en parallèle)
-  const [dataResult, entitiesResult, summariesResult, reperes, visites, gold] = await Promise.all([
+  const [dataResult, entitiesResult, summariesResult, reperes, visites, gold, pays] = await Promise.all([
     loadData(),
     loadEntities(),
     loadSummaries(),
     fetch('./curation/reperes.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null),
     fetch('./curation/visites.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null),
     fetch('./data/or.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null),
+    fetch('./data/pays.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null),
   ]);
   // Repères de la frise et visites guidées par thème (fichiers de curation, optionnels)
   REPERES = (reperes && reperes.reperes) || [];
   VISITES = (visites && visites.visites) || [];
-  GOLD = gold && (gold.flows || []).length ? gold : null;   // flux d'or (UN Comtrade), optionnel
+  GOLD = gold && (gold.flows || []).length ? gold : null;
+  PAYS = (pays && pays.pays) || {};   // flux d'or (UN Comtrade), optionnel
   if (!dataResult) { showLoadError(); return; }
   DATA = dataResult;
   ENTITIES = entitiesResult;
@@ -88,6 +90,16 @@
 
   // 6. Premier rendu
   render();
+
+  // Carte intégrée : lien vers la carte complète, et bulle du lieu demandé
+  if (EMBED) {
+    const bar = document.getElementById('embed-bar');
+    if (bar) bar.href = fullMapUrl(location.hash.replace(/^#/, ''));
+    if (state.selectedPlaceId) setTimeout(() => selectPlace(state.selectedPlaceId), 300);
+    const v = new URLSearchParams(location.search).get('visite');
+    const visite = v && VISITES.find(x => x.id === v);
+    if (visite) setTimeout(() => startTour(visite), 800);
+  }
 
   // 7. Si une URL a une sélection, fly to
   if (state.selectedPlaceId) {

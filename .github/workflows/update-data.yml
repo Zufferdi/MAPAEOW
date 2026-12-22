@@ -55,8 +55,19 @@ on:
         description: "Croiser les entités avec les listes de sanctions (OpenSanctions)"
         type: boolean
         default: true
+      taches:
+        description: "Relevés à faire : tout, articles (site AEOW), sanctions (OpenSanctions, Wikidata, War & Sanctions, Offshore Leaks, EGRUL), sources (ONU, Comtrade), controles (archives, vérifications)"
+        type: choice
+        options: ["tout", "articles", "sanctions", "sources", "controles"]
+        default: "tout"
+  # Un relevé par jour, du lundi au jeudi (4 h UTC) :
+  #   lundi : articles d'AEOW (site relu, résumés, traductions) ;
+  #   mardi : sanctions et bases croisées (OpenSanctions, Wikidata, War & Sanctions, Offshore Leaks, EGRUL) ;
+  #   mercredi : sources (rapports de l'ONU, flux d'or Comtrade) ;
+  #   jeudi : contrôles (archives Wayback, vérifications de cohérence).
+  # Chaque run reconstruit aussi tout ce qui en découle (index, export, pages, état de la base).
   schedule:
-    - cron: "0 4 * * 1"
+    - cron: "0 4 * * 1-4"
   # Relance automatique quand on modifie le pipeline, la curation ou qu'on dépose
   # des articles à la main (bouton favori)
   push:
@@ -89,6 +100,23 @@ jobs:
         with:
           fetch-depth: 2
 
+      - name: Relevés du jour
+        # TACHES : ce que ce run relève à l'extérieur. Lancement manuel : au choix (défaut tout) ;
+        # modification poussée sur main : rien (tout est reconstruit à partir des caches).
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            case "$(date -u +%u)" in
+              1) T=articles ;; 2) T=sanctions ;; 3) T=sources ;; 4) T=controles ;; *) T=controles ;;
+            esac
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            T="${{ github.event.inputs.taches || 'tout' }}"
+          else
+            T=aucune
+          fi
+          [ "$T" = "tout" ] && T="articles,sanctions,sources,controles"
+          echo "TACHES=$T" >> "$GITHUB_ENV"
+          echo "Relevés de ce run : $T"
+
       - name: Setup Python
         uses: actions/setup-python@v6
         with:
@@ -108,8 +136,9 @@ jobs:
           python -m spacy download xx_ent_wiki_sm
 
       - name: Rapports des groupes d'experts de l'ONU (sources/onu-*.json)
-        # Lit les rapports de curation/onu_rapports.json pas encore traités (8 par run au plus) :
-        # seuls les lieux, acteurs et pages sont gardés. Non bloquant.
+        # Mercredi (sources). Lit les rapports de curation/onu_rapports.json pas encore traités
+        # (8 par run au plus) : seuls les lieux, acteurs et pages sont gardés. Non bloquant.
+        if: contains(env.TACHES, 'sources')
         continue-on-error: true
         timeout-minutes: 30
         run: |
@@ -138,9 +167,8 @@ jobs:
           # articles en cache : pas de requêtes inutiles vers le site, dont le filtre de
           # sécurité bloque GitHub s'il est sollicité trop souvent.
           # Si le site ne répond pas correctement, le pipeline garde les articles en cache.
-          if [ "${{ github.event_name }}" != "push" ]; then
-            ARGS="$ARGS --refresh"
-          fi
+          # Lundi (articles) et lancement manuel « tout » ou « articles » seulement.
+          case "$TACHES" in *articles*) ARGS="$ARGS --refresh" ;; esac
           python -u scripts/pipeline.py $ARGS
 
       - name: Generate place summaries (Claude API)
@@ -246,6 +274,7 @@ jobs:
       - name: Archivage des sources (Wayback Machine)
         # Copie des enquêtes et des rapports PDF sur l'Internet Archive ; quelques
         # demandes par run, le reste au run suivant. Non bloquant.
+        if: contains(env.TACHES, 'articles') || contains(env.TACHES, 'controles')
         continue-on-error: true
         timeout-minutes: 15
         run: python -u scripts/archive_sources.py --max-new 25 --max-minutes 10
@@ -253,9 +282,9 @@ jobs:
       - name: Match sanctions (OpenSanctions)
         # Sur schedule : toujours. Sur dispatch : selon input (défaut oui).
         # Non bloquant : si OpenSanctions est indisponible, la carte est quand même mise à jour.
+        # Mardi (sanctions), ou lancement manuel avec la case cochée.
         if: |
-          github.event_name == 'schedule' ||
-          github.event.inputs.match_sanctions != 'false'
+          contains(env.TACHES, 'sanctions') && github.event.inputs.match_sanctions != 'false'
         continue-on-error: true
         run: python -u scripts/match_sanctions.py
 
@@ -265,16 +294,18 @@ jobs:
         continue-on-error: true
         timeout-minutes: 25
         run: |
-          if [ "${{ github.event_name }}" = "push" ] && [ -f data/external.json ]; then
-            python -u scripts/match_external.py --apply-only
-          else
+          # Mardi : relecture des trois bases. Les autres jours : la validation est réappliquée.
+          if [[ "$TACHES" == *sanctions* ]] || [ ! -f data/external.json ]; then
             python -u scripts/match_external.py
+          else
+            python -u scripts/match_external.py --apply-only
           fi
 
       - name: Registre russe des sociétés (EGRUL via OpenSanctions)
         # Ne fait rien sans le secret OPENSANCTIONS_API_KEY. Non bloquant.
         continue-on-error: true
         timeout-minutes: 15
+        if: contains(env.TACHES, 'sanctions')
         env:
           OPENSANCTIONS_API_KEY: ${{ secrets.OPENSANCTIONS_API_KEY }}
         run: python -u scripts/match_egrul.py --max 60
@@ -284,9 +315,19 @@ jobs:
         continue-on-error: true
         timeout-minutes: 10
         run: |
-          if [ "${{ github.event_name }}" != "push" ] || [ ! -f data/or.json ]; then
+          # Mercredi (sources), ou si le fichier n'existe pas encore
+          if [[ "$TACHES" == *sources* ]] || [ ! -f data/or.json ]; then
             python -u scripts/fetch_gold.py
           fi
+
+      - name: Pages par pays (pays/*.html)
+        continue-on-error: true
+        run: python -u scripts/build_country_pages.py
+
+      - name: Contrôles de cohérence (revue/controles.md)
+        # À chaque run : relations, lieux, sources, pages. Ne bloque pas la publication.
+        continue-on-error: true
+        run: python -u scripts/check_data.py
 
       - name: État de la base (data/etat.json, page etat.html)
         continue-on-error: true
@@ -331,6 +372,9 @@ jobs:
           [ -d sources ] && git add sources/
           [ -f data/etat.json ] && git add data/etat.json
           [ -f data/or.json ] && git add data/or.json
+          [ -d pays ] && git add -A pays/
+          [ -f data/pays.json ] && git add data/pays.json
+          [ -f revue/controles.md ] && git add revue/controles.md
           [ -f data/egrul.json ] && git add data/egrul.json
           [ -f cache/egrul.json ] && git add cache/egrul.json
           [ -f revue/egrul_review.md ] && git add revue/egrul_review.md

@@ -386,6 +386,42 @@ sont relues ; après une modification de la curation, la validation est seulemen
   enchaînements de relations validées, chacune avec son passage et sa source. À défaut, le
   chemin par les enquêtes communes, signalé comme n'établissant aucun lien.
 
+### Relevés de la semaine
+
+Le robot tourne du lundi au jeudi à 4 h UTC, un thème par jour, et reconstruit chaque fois
+tout ce qui en découle (index, export, pages par pays, aperçus de partage, état de la base) :
+
+| Jour | Relevé |
+|---|---|
+| Lundi | articles d'AEOW (site relu), résumés, traductions, archives Wayback |
+| Mardi | OpenSanctions, Wikidata, War & Sanctions, Offshore Leaks, registre russe (EGRUL) |
+| Mercredi | rapports de l'ONU, flux d'or (Comtrade) |
+| Jeudi | archives Wayback, contrôles |
+
+Lancement manuel : choix « taches » (tout, articles, sanctions, sources, controles). Une
+modification poussée sur `main` ne relit rien à l'extérieur. À chaque run,
+`scripts/check_data.py` écrit `revue/controles.md` (relations orphelines ou en double, lieux
+sans page, sources qui citent un lieu ou un acteur inconnu, visites cassées…).
+
+### Pages par pays, chronologie, intégration, signalement
+
+- **Pages par pays** (`scripts/build_country_pages.py` → `pays/<pays>.html` et `.en.html`,
+  liste dans `pays/index.html`) : pays cités dans au moins 8 enquêtes. Chiffres, carte intégrée,
+  enquêtes par année avec les repères, enquêtes, livre, rapports de l'ONU, acteurs et leurs
+  relations, lieux, or déclaré. Pages statiques, lisibles sans JavaScript et indexables.
+- **Chronologie d'un acteur** (index) : enquêtes par mois, relations (barre si la période est
+  connue, sinon cercle à la date de l'enquête qui l'établit : champ `attested`), sanctions (date
+  de désignation lue dans la décision).
+- **Dater les relations** : `valider.html` a un filtre « Sans date » et propose les années
+  citées dans le passage et la date de l'enquête ; un clic remplit la période. Rien n'est daté
+  d'office : une année citée peut concerner un autre événement.
+- **Carte intégrable** : `?embed=1` (la carte seule, avec un lien vers la carte complète),
+  `&frise=0` sans frise, `&visite=<id>` lance une visite. Bouton « Intégrer » dans le panneau
+  d'un lieu : copie le code `<iframe>` de la vue actuelle.
+- **Signaler une erreur** : lien sur chaque lieu, chaque fiche et chaque page pays, qui ouvre un
+  ticket GitHub prérempli (label `signalement`). Pour un courriel à la place : renseigner
+  `REPORT_EMAIL` dans `js/map.js`.
+
 ### Curer les données
 
 `curation/place_aliases.json` est édité à la main. C'est le levier principal pour la

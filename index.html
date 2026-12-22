@@ -49,6 +49,11 @@
   integrity="sha256-65UqrlgGoRAnKfKRuriH3eeDrOhZgZo1SCenduc+SGo=" crossorigin=""></script>
 
 <link rel="stylesheet" href="./css/map.css">
+<script>
+  // Carte intégrée dans un article (?embed=1) : décidé avant l'affichage, sans écran d'accueil
+  if (/[?&]embed=1\b/.test(location.search)) document.documentElement.classList.add('embed');
+  if (/[?&]frise=0\b/.test(location.search)) document.documentElement.classList.add('embed-nofrise');
+</script>
 </head>
 <body>
 
@@ -164,6 +169,7 @@
     </div>
     <div class="landing-footer">
       <span>© <span id="landing-year"></span> INPACT · All Eyes On Wagner</span>
+      <a href="pays/" data-i18n="landing_countries_link">Pays</a>
       <a href="etat.html" data-i18n="landing_status_link">État de la base</a>
       <a href="https://alleyesonwagner.org" target="_blank" rel="noopener">alleyesonwagner.org →</a>
     </div>
@@ -402,6 +408,7 @@
   </div>
 
   <main>
+    <a class="embed-bar" id="embed-bar" target="_blank" rel="noopener" href="./"><span data-i18n="embed_open">Carte des enquêtes · All Eyes On Wagner</span> ↗</a>
     <div id="map">
       <div class="map-left-stack">
       <div class="top-places" id="top-places">
