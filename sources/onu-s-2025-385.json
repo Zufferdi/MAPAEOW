@@ -1,0 +1,234 @@
+{
+ "book": {
+  "id": "onu-s-2025-385",
+  "type": "onu",
+  "symbol": "S/2025/385",
+  "title": "Rapport final du Groupe d'experts sur la République centrafricaine (S/2025/385)",
+  "title_en": "Final report of the Panel of Experts on the Central African Republic (S/2025/385)",
+  "authors": [
+   "Groupe d'experts sur la République centrafricaine, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2025-06-15",
+  "url": "https://docs.un.org/fr/S/2025/385",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2025/385&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Centrafrique"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2025-385",
+   "part": "Centrafrique",
+   "title": "Rapport final 2025 (S/2025/385)",
+   "summary": "Rapport final du Groupe d'experts sur la République centrafricaine, publié par le Conseil de sécurité (2025).",
+   "pages": [
+    1,
+    97
+   ],
+   "places": [
+    "Angola",
+    "Bamingui-Bangoran",
+    "Bangui",
+    "Bruxelles",
+    "Burkina Faso",
+    "Cameroun",
+    "Douala",
+    "France",
+    "Hama",
+    "Haute-Kotto",
+    "Khartoum",
+    "Libye",
+    "Ndélé",
+    "Ouganda",
+    "Paris",
+    "République centrafricaine",
+    "République démocratique du Congo",
+    "Soudan",
+    "Soudan du Sud",
+    "Tchad",
+    "Vakaga",
+    "Émirats arabes unis"
+   ],
+   "core_places": [],
+   "entities": [
+    "faca",
+    "francois bozize",
+    "joseph kony",
+    "lra",
+    "ministere de la defense russe",
+    "touadera",
+    "upc",
+    "wagner group"
+   ],
+   "place_pages": {
+    "Angola": [
+     12,
+     13
+    ],
+    "Bamingui-Bangoran": [
+     34
+    ],
+    "Bangui": [
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     13
+    ],
+    "Bruxelles": [
+     5
+    ],
+    "Burkina Faso": [
+     23
+    ],
+    "Cameroun": [
+     2,
+     4,
+     7,
+     14,
+     16,
+     21,
+     23,
+     24
+    ],
+    "Douala": [
+     7,
+     14
+    ],
+    "France": [
+     28
+    ],
+    "Hama": [
+     16
+    ],
+    "Haute-Kotto": [
+     9,
+     35,
+     57,
+     58
+    ],
+    "Khartoum": [
+     9
+    ],
+    "Libye": [
+     5
+    ],
+    "Ndélé": [
+     34
+    ],
+    "Ouganda": [
+     2,
+     11
+    ],
+    "Paris": [
+     28
+    ],
+    "République centrafricaine": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "République démocratique du Congo": [
+     5,
+     35
+    ],
+    "Soudan": [
+     2,
+     5,
+     7,
+     9,
+     10,
+     13,
+     19,
+     20
+    ],
+    "Soudan du Sud": [
+     2,
+     5,
+     10,
+     11,
+     13,
+     19
+    ],
+    "Tchad": [
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     12,
+     13
+    ],
+    "Vakaga": [
+     2,
+     9,
+     10,
+     19,
+     20,
+     57,
+     59
+    ],
+    "Émirats arabes unis": [
+     25,
+     26
+    ]
+   },
+   "entity_pages": {
+    "faca": [
+     3,
+     4,
+     10,
+     14,
+     15,
+     16,
+     18,
+     21
+    ],
+    "francois bozize": [
+     12,
+     15
+    ],
+    "joseph kony": [
+     35,
+     36
+    ],
+    "lra": [
+     35,
+     36
+    ],
+    "ministere de la defense russe": [
+     31
+    ],
+    "touadera": [
+     6,
+     9,
+     11,
+     26,
+     27,
+     33
+    ],
+    "upc": [
+     6,
+     16,
+     19,
+     33,
+     78
+    ],
+    "wagner group": [
+     30
+    ]
+   }
+  }
+ ]
+}

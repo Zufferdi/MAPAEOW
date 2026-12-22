@@ -1,0 +1,313 @@
+{
+ "book": {
+  "id": "onu-s-2023-360",
+  "type": "onu",
+  "symbol": "S/2023/360",
+  "title": "Rapport final du Groupe d'experts sur la République centrafricaine (S/2023/360)",
+  "title_en": "Final report of the Panel of Experts on the Central African Republic (S/2023/360)",
+  "authors": [
+   "Groupe d'experts sur la République centrafricaine, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2023-05-18",
+  "url": "https://docs.un.org/fr/S/2023/360",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2023/360&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Centrafrique"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2023-360",
+   "part": "Centrafrique",
+   "title": "Rapport final 2023 (S/2023/360)",
+   "summary": "Rapport final du Groupe d'experts sur la République centrafricaine, publié par le Conseil de sécurité (2023).",
+   "pages": [
+    1,
+    88
+   ],
+   "places": [
+    "Angola",
+    "Bambari",
+    "Bamingui-Bangoran",
+    "Bangassou",
+    "Bangui",
+    "Biélorussie",
+    "Bria",
+    "Cameroun",
+    "France",
+    "Haute-Kotto",
+    "Khartoum",
+    "Libye",
+    "Mali",
+    "Ndélé",
+    "Omdurman",
+    "Ouaka",
+    "Ouganda",
+    "Paoua",
+    "Rome",
+    "Royaume-Uni",
+    "Russie",
+    "Rwanda",
+    "République centrafricaine",
+    "République démocratique du Congo",
+    "Soudan",
+    "Soudan du Sud",
+    "Tchad",
+    "Vakaga",
+    "États-Unis"
+   ],
+   "core_places": [],
+   "entities": [
+    "afrique media",
+    "cour pénale internationale",
+    "evro polis",
+    "faca",
+    "francois bozize",
+    "hassan bouba",
+    "joseph kony",
+    "lengo songo",
+    "midas resources",
+    "ministere de la defense russe",
+    "ndassima",
+    "upc",
+    "valery zakharov",
+    "wagner group"
+   ],
+   "place_pages": {
+    "Angola": [
+     3,
+     12,
+     13
+    ],
+    "Bambari": [
+     29,
+     32
+    ],
+    "Bamingui-Bangoran": [
+     6,
+     10,
+     26
+    ],
+    "Bangassou": [
+     5
+    ],
+    "Bangui": [
+     5,
+     10,
+     11,
+     15,
+     16,
+     17,
+     18,
+     20
+    ],
+    "Biélorussie": [
+     24
+    ],
+    "Bria": [
+     20,
+     28,
+     29,
+     31
+    ],
+    "Cameroun": [
+     3,
+     16
+    ],
+    "France": [
+     39
+    ],
+    "Haute-Kotto": [
+     9,
+     20,
+     36
+    ],
+    "Khartoum": [
+     7,
+     23
+    ],
+    "Libye": [
+     5,
+     10,
+     24
+    ],
+    "Mali": [
+     10
+    ],
+    "Ndélé": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     10,
+     17,
+     25
+    ],
+    "Omdurman": [
+     22
+    ],
+    "Ouaka": [
+     4,
+     30
+    ],
+    "Ouganda": [
+     54
+    ],
+    "Paoua": [
+     5,
+     15,
+     16,
+     29
+    ],
+    "Rome": [
+     16
+    ],
+    "Royaume-Uni": [
+     20
+    ],
+    "Russie": [
+     3,
+     8,
+     24,
+     25,
+     26,
+     29,
+     31,
+     40
+    ],
+    "Rwanda": [
+     12
+    ],
+    "République centrafricaine": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "République démocratique du Congo": [
+     5,
+     12,
+     53
+    ],
+    "Soudan": [
+     3,
+     5,
+     7,
+     8,
+     17,
+     18,
+     19,
+     20
+    ],
+    "Soudan du Sud": [
+     5,
+     12,
+     22
+    ],
+    "Tchad": [
+     3,
+     5,
+     7,
+     8,
+     12,
+     13,
+     14,
+     15
+    ],
+    "Vakaga": [
+     2,
+     5,
+     6,
+     7,
+     10,
+     16,
+     23,
+     26
+    ],
+    "États-Unis": [
+     10
+    ]
+   },
+   "entity_pages": {
+    "afrique media": [
+     13
+    ],
+    "cour pénale internationale": [
+     13,
+     22
+    ],
+    "evro polis": [
+     25
+    ],
+    "faca": [
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "francois bozize": [
+     3,
+     12,
+     13,
+     15,
+     22,
+     35
+    ],
+    "hassan bouba": [
+     17
+    ],
+    "joseph kony": [
+     35
+    ],
+    "lengo songo": [
+     22
+    ],
+    "midas resources": [
+     25
+    ],
+    "ministere de la defense russe": [
+     3,
+     17,
+     25,
+     28
+    ],
+    "ndassima": [
+     3,
+     25,
+     26
+    ],
+    "upc": [
+     6,
+     7,
+     9,
+     12,
+     13,
+     18,
+     19,
+     20
+    ],
+    "valery zakharov": [
+     3,
+     24
+    ],
+    "wagner group": [
+     9,
+     10,
+     35,
+     36
+    ]
+   }
+  }
+ ]
+}

@@ -6,13 +6,14 @@
   },
   "summaries": {
     "wagner group": {
-      "fr": "Le Groupe Wagner apparaît dans 82 enquêtes couvrant son déploiement opérationnel en Afrique (Mali, Centrafrique, Libye, Soudan, Burkina Faso) et ses activités de prédation économique (or, diamants, exploitation forestière). Après la mort de Prigojine en août 2023, son infrastructure d'influence a été transférée au SVR, tandis que ses éléments militaires ont été réorganisés sous l'Africa Corps, moins engagé directement au combat mais toujours positionné au Mali et en Libye pour soutenir les juntes militaires et contrôler les ressources naturelles.",
+      "fr": "Le Groupe Wagner apparaît comme une organisation paramilitaire russe opérant sur plusieurs théâtres africains (Mali, Centrafrique, Libye, Madagascar) et au-delà, impliquée dans des opérations militaires, l'extraction de ressources (or, diamants, bois) et le recrutement de mercenaires. Après la mort de son fondateur Evgeny Prigojine en 2023, ses structures d'influence (réseau Politology) ont été transférées au contrôle direct du SVR, tandis que ses éléments militaires ont été réorganisés en Africa Corps, perpétuant les opérations sous nouvelle architecture.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 82,
-        "input_tokens": 10189,
-        "output_tokens": 157
+        "generated": "2026-12-22",
+        "articles_count": 123,
+        "input_tokens": 13527,
+        "output_tokens": 164,
+        "articles_count_fr": 123
       },
       "en": "Wagner Group operated as Russia's primary paramilitary force across Africa, the Middle East, and Europe from 2021 until its founder Yevgeny Prigozhin's death in August 2023. In Mali, the group deployed regularly in combat operations alongside the Armed Forces (FAMa) starting late 2021; in Libya, it controlled airbases and resource extraction sites; in Central African Republic, it trained security forces and exploited gold and diamond resources. After Prigozhin's death, Wagner's operational structures and influence networks were systematically transferred to Russian state intelligence services (SVR, GRU), reorganizing under the Africa Corps brand while maintaining recruitment and covert influence campaigns across the Global South."
     },
@@ -336,14 +337,14 @@
       "en": "Midas Resources operates the N'dassima gold mine in the Central African Republic as part of the Wagner/Prigozhin network. The company appears across investigations into gold and diamond extraction chains, receiving equipment from Russian-affiliated entities like M-Finance and Kraoma, and exporting products to European and international markets alongside other front companies including Lobaye Invest and Diamville."
     },
     "faca": {
-      "fr": "La FACA apparaît dans les enquêtes comme l'armée centrafricaine encadrée et soutenue par Wagner dans des opérations de sécurisation en Centrafrique, notamment dans les régions de Lobaye et autour de zones d'exploitation aurifère (Bouar, Ndiba, Boda). Les incidents documentés incluent des pertes militaires (janvier 2023 à Beloko), des opérations conjointes contre des groupes armés opposés, et la présence de soldats FACA portant l'insigne Wagner. Les enquêtes couvrent principalement 2021-2023 et lient la FACA à la stratégie de contrôle territorial de Wagner en Centrafrique.",
+      "fr": "Les FACA sont mentionnées dans les enquêtes sur les opérations de contrôle territorial et de sécurisation des zones d'exploitation aurifère et forestière en Centrafrique, notamment à Beloko, Ndiba et Boda entre 2021 et 2023, en coordination avec les instructeurs et éléments armés de Wagner. Selon les rapports d'incidents et les données de violence, les FACA figurent parmi les acteurs armés centrafricains responsables de violences, avec un taux inférieur à celui du groupe Wagner dans les incidents ciblant les civils.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 9,
-        "input_tokens": 2905,
-        "output_tokens": 180,
-        "articles_count_fr": 9
+        "articles_count": 17,
+        "input_tokens": 3449,
+        "output_tokens": 146,
+        "articles_count_fr": 17
       },
       "en": "FACA soldiers are documented operating alongside Wagner personnel in security operations across the Central African Republic, particularly in the Lobaye and Nana-Mambéré regions during 2021–2023. The investigations track FACA involvement in military campaigns to remove armed groups, gold-mining security, and customs border control, while noting FACA casualties in armed clashes and documenting individual FACA members wearing Wagner insignia, suggesting operational integration between the two forces."
     },
@@ -474,13 +475,14 @@
       "en": "Alghabass Ag Intallah led the FLA in coordinated attacks against Mali's military and Africa Corps forces, notably the April 2026 offensive from Bamako to Kidal and operations at In Afarak in July 2024. As FLA commander and son of the Ifoghas amenokal, he directly commanded ground operations against Russian-backed forces, with documented engagement involving his organization's vehicles and personnel losses in these engagements."
     },
     "minusca": {
-      "fr": "La MINUSCA apparaît dans les opérations de déstabilisation documentées en Centrafrique : elle est présentée comme cible de campagnes de propagande SVR visant à discréditer les présences occidentales et justifier le retrait de la mission, et elle fait l'objet de missions d'influence pour insérer des agents russes dans son leadership. Les réseaux d'influence AFRIC et GPCI, contrôlés par le SVR depuis la mort de Prigozhin, ont mené des campagnes contre la MINUSCA parallèlement aux opérations de retrait russe en Centrafrique.",
+      "fr": "La MINUSCA apparaît dans les opérations d'influence menées par Politology (contrôlée par le SVR après la mort de Prigozhin) en Centrafrique, où elle fait l'objet de campagnes de désinformation systématiques visant à justifier son retrait du pays. Des documents internes révèlent que le SVR a pour mission d'implanter un agent d'influence au sein de la direction de la MINUSCA pour faciliter son départ, tandis que des réseaux comme ANACOM conduisent des campagnes contre la mission aux côtés de campagnes pro-Touadéra et anti-France.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 4,
-        "input_tokens": 1810,
-        "output_tokens": 84
+        "generated": "2026-12-22",
+        "articles_count": 7,
+        "input_tokens": 2636,
+        "output_tokens": 162,
+        "articles_count_fr": 7
       },
       "en": "MINUSCA appears in investigations of Russian influence operations targeting its withdrawal from the Central African Republic. SVR operations documents detail plans to insert influence agents into MINUSCA leadership and facilitate its departure, while propaganda networks funded by Russian actors—including ANACOM and GPCI—conducted campaigns against the UN mission, portraying Western missionaries and NGOs as destabilizing forces supporting armed groups."
     },
@@ -3161,13 +3163,14 @@
       "en": "Artem Tolmachev served as the initial commercial director of Bois Rouge, a timber company operating in the Central African Republic and linked to Prigozhin's business network. He had previously worked for two Prigozhin-affiliated companies—Service K LLC and Ferrum Mining LLC—establishing his role within the broader ecosystem of commercial enterprises used to generate revenue for Wagner operations in Central Africa."
     },
     "francois bozize": {
-      "fr": "François Bozizé apparaît dans les enquêtes sur les opérations Wagner en République centrafricaine comme chef de la Coalition des Patriotes pour le Changement (CPC), coalition rebelle formée en 2020 et contrôlant plusieurs villes de la région de Lobaye, notamment Boda. Les enquêtes documentent les affrontements entre les forces de Wagner, soutenant le gouvernement central, et les groupes armés de la CPC opposés au président Touadéra.",
+      "fr": "François Bozizé apparaît dans les enquêtes comme chef de la Coalition des Patriotes pour le Changement (CPC), coalition rebelle formée en 2020 après la fusion de plusieurs groupes armés Séléka et anti-Balaka. Les investigations documentent son contrôle de zones du Lobaye en République centrafricaine, notamment la ville de Boda, dans un contexte d'opposition au président Touadéra et d'activités liées aux opérations de groupes mercenaires dans la région.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 2,
-        "input_tokens": 1068,
-        "output_tokens": 93
+        "generated": "2026-12-22",
+        "articles_count": 9,
+        "input_tokens": 1768,
+        "output_tokens": 129,
+        "articles_count_fr": 9
       },
       "en": "François Bozizé heads the CPC (Coalition des Patriotes pour le Changement), a rebel armed group created in 2020 from merged Séléka and anti-Balaka factions, documented in investigations tracking Wagner's timber operations in the Central African Republic. The CPC controlled cities in the Lobaye region, including Boda, areas where Wagner group supported the central government against rebel opposition."
     },
@@ -3626,13 +3629,14 @@
       "en": "Rosneft appears in investigations documenting Russian economic penetration in strategically important regions. In Kurdistan, the state oil company signed an agreement that strengthened Russian-Kurdish relations and provided Moscow leverage to distance the Kurdish government from Western alignment. In Madagascar, Rosneft was invited in February 2026 as part of a GRU-coordinated strategy to establish a regional economic hub outside international sanctions, with fuel storage capacity expansion and fuel import monopoly restructuring as initial joint projects."
     },
     "cour pénale internationale": {
-      "fr": "La Cour pénale internationale apparaît comme cible des opérations d'influence du réseau Politology en Europe, figurant aux côtés d'institutions comme l'Union européenne dans le registre des sujets de désinformation. Elle est également mentionnée dans les campagnes de propagande menées en Afrique centrale, notamment lors du « Projet Figueira » en Centrafrique, où Politology a alimenté un écosystème médiatique pour discréditer l'institution aux côtés des États-Unis et des ONG internationales.",
+      "fr": "La CPI figure parmi les cibles institutionnelles directes du réseau Politology, notamment lors de la campagne de discrédit lancée autour de l'affaire Figueira en Centrafrique à partir de mai 2024. Les enquêtes documentent une stratégie coordonnée de désinformation visant à discréditer la Cour par le biais d'un écosystème médiatique régional alimenté par des contenus extraits de communications personnelles.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 3,
-        "input_tokens": 1526,
-        "output_tokens": 79
+        "articles_count": 9,
+        "input_tokens": 2289,
+        "output_tokens": 117,
+        "articles_count_fr": 9
       },
       "en": "The International Criminal Court appears as a target of the Politology disinformation network's influence operations across Europe and Africa. In Central African Republic, it was specifically discredited through propaganda campaigns coordinated by Russian-backed media to delegitimize international institutions alongside Western states and NGOs. Wagner operations in Mali were also referenced in relation to potential ICC accountability for documented activities."
     },
@@ -4347,24 +4351,26 @@
       "en": "Melanie Zimmerman, US Ambassador and Chief of Mission at the US Embassy in CAR, was the target of a disinformation campaign allegedly funded by Politology between May 2024 and beyond. The campaign, promoted via Wagner-linked Radio Lengo Songo and other media, reached 1.2–1.3 million unique users across 21 publications and sought to undermine her diplomatic presence in the Central African Republic."
     },
     "joseph kony": {
-      "fr": "Joseph Kony est mentionné dans le contexte du travail humanitaire antérieur d'une personne dans la région du Haut-Mbomou en Centrafrique, où elle a travaillé pour des organisations comme African Parks et Invisible Children sur des questions liées à l'Armée de Résistance du Seigneur dirigée par Kony. Cette mention intervient dans le récit d'une enquête documentant les opérations d'influence du Groupe Wagner en Centrafrique, sans que Kony lui-même soit un sujet central de la cartographie.",
+      "fr": "Joseph Kony est mentionné dans les enquêtes sur la RCA uniquement en tant que référence historique à la LRA, dans le contexte de la région du Haut-Mbomou où des humanitaires ont travaillé antérieurement sur des questions liées à ce groupe armé. Cette mention illustre les antécédents de violence armée dans la zone frontalière centrafricaine, sans documenter d'activités directes de Kony ou de la LRA dans les opérations d'influence russe étudiées.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 2,
-        "input_tokens": 1178,
-        "output_tokens": 98
+        "articles_count": 5,
+        "input_tokens": 1693,
+        "output_tokens": 131,
+        "articles_count_fr": 5
       },
       "en": "Joseph Kony appears in investigations of CAR as the historical leader of the Lord's Resistance Army (LRA), an armed group that operated in the Haut-Mbomou region along the three-border zone. The investigations reference his group's decades-long violence in this area as contextual backdrop to understanding why international humanitarian organizations, including those documenting his insurgency, later became targets of Wagner-backed disinformation campaigns in the country."
     },
     "hassan bouba": {
-      "fr": "Hassan Bouba apparaît dans les enquêtes sur la RCA comme ministre de l'Agriculture et agent du groupe Wagner. Il entretient des relations établies avec des milices et groupes armés opposés au gouvernement de Bangui, notamment la 3R et l'UPC, dont il est un commandant. Son arrivée à Zemio le 24 mai 2024 coïncide avec celle de forces Wagner, suggérant une coordination d'opérations sur le terrain.",
+      "fr": "Hassan Bouba apparaît dans les enquêtes comme ministre de l'Agriculture centrafricain et ancien numéro deux de l'UPC, présenté comme agent du groupe Wagner. Il est documenté dans le contexte de l'affaire Figueira en mai 2024, où sa présence à Zemio aux côtés d'hommes de Wagner le même jour que l'arrivée du chercheur est rapportée, ainsi que ses contacts antérieurs avec ce dernier via les groupes armés d'opposition à Bangui.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 2,
-        "input_tokens": 1213,
-        "output_tokens": 74
+        "articles_count": 7,
+        "input_tokens": 1844,
+        "output_tokens": 130,
+        "articles_count_fr": 7
       },
       "en": "Hassan Bouba served as Minister of Agriculture in the Central African Republic and operated as a Wagner Group asset. He maintained connections with armed opposition groups including 3R and UPC, and was present in Zemio on May 24, 2024, coinciding with Wagner operatives' arrival in the city during a researcher's investigation visit."
     },

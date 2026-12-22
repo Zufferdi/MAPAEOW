@@ -18,13 +18,14 @@
       "en": "Russia figures in these investigations primarily as the origin point and strategic controller of hybrid operations spanning Africa, the Middle East, and Europe. Wagner Group, its successor entities (Africa Corps, SVR-controlled units), and affiliated private security companies operated from Russian territory, coordinating mercenary deployments, resource extraction networks, disinformation campaigns, and arms trafficking. Russian intelligence services, state agencies (GRU, SVR, Rossotrudnichestvo), and production facilities like Alabuga hub serve as the command and logistics backbone for these operations."
     },
     "ukraine": {
-      "fr": "L'Ukraine apparaît comme théâtre central de la guerre menée par la Russie, marquée par l'utilisation massive de drones d'attaque (Geran-2) et servant de référence opérationnelle pour les stratégies russes ailleurs. Le conflit ukrainien constitue aussi un laboratoire de recrutement pour Wagner, avec des milliers de combattants africains mobilisés, et un pivot stratégique : le Kremlin cherche à rediriger l'attention internationale vers l'Afrique pour affaiblir le soutien occidental à Kyiv.",
+      "fr": "L'Ukraine apparaît dans ces enquêtes comme terrain principal de la guerre menée par la Russie et champ de test des technologies militaires russes, notamment les drones Geran-2 employés quotidiennement contre les infrastructures civiles et militaires. Elle constitue aussi un centre de recrutement pour le groupe Wagner et ses succédanés, ainsi qu'un élément stratégique des opérations d'influence du Kremlin visant à rediriger l'attention internationale vers l'Afrique et affaiblir les partenariats occidentaux.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 59,
-        "input_tokens": 7634,
-        "output_tokens": 90
+        "generated": "2026-12-22",
+        "articles_count": 89,
+        "input_tokens": 10042,
+        "output_tokens": 135,
+        "articles_count_fr": 89
       },
       "en": "Ukraine is the primary theater of Russia's military conflict and the testing ground for weapons systems, particularly drone technology (Geran-2), that are subsequently deployed in Russian operations across Africa and the Middle East. The war in Ukraine also prompted Russian security services, particularly the SVR, to restructure Wagner's influence operations and redirect them toward the Global South, while simultaneously recruiting African nationals to fight as foreign soldiers in the Russian army."
     },
@@ -435,14 +436,14 @@
       "en": "Paris serves as a diplomatic and institutional hub for Russian state operations in Africa, with Russian officials stationed at UNESCO and UN missions conducting activities linked to wider intelligence and influence campaigns. Additionally, Russian cultural centres (Russian Houses) operate in Paris despite international sanctions, while disinformation narratives falsely attribute diamond trafficking and NATO operations to French officials, illustrating propaganda tactics targeting Western governments."
     },
     "tchad": {
-      "fr": "Le Tchad apparaît comme zone d'opérations du groupe Wagner et de ses structures d'influence, notamment Africa Politology qui y mène des études sociologiques et organise des manifestations. Le pays figure également sur les routes de transit des diamants contrebandés depuis la République centrafricaine et constitue une zone d'intérêt stratégique pour les initiatives russes d'influence auprès des populations frontalières, notamment les Toubous.",
+      "fr": "Le Tchad apparaît comme zone d'intérêt stratégique pour les opérations russes en Afrique du Sahel, notamment via Africa Politology qui y mène des études sociologiques et organise des manifestations. Le pays sert également de corridor de contrebande de diamants depuis la Centrafrique vers les pays voisins et d'espace de compétition géopolitique, notamment avec le ciblage des populations toubou frontalières par l'ambassade russe en Libye.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 13,
-        "input_tokens": 2852,
-        "output_tokens": 110,
-        "articles_count_fr": 13
+        "articles_count": 21,
+        "input_tokens": 3396,
+        "output_tokens": 124,
+        "articles_count_fr": 21
       },
       "en": "Chad appears in these investigations as a location within Wagner Group's operational sphere in Africa, particularly as part of Africa Politology's disinformation and influence networks active across the Sahel region. The country is also referenced regarding geopolitical competition for strategic resources and control, including gold mining interests and cross-border dynamics involving Libya, Niger, and ethnic groups relevant to Russian diplomatic engagement efforts."
     },
@@ -688,14 +689,14 @@
       "en": "Niamey appears as a hub for Russian military and hybrid operations in Niger. The city hosts a Russian airbase involved in counter-insurgency operations, a Russian House cultural center opened in April 2025 as part of Rossotrudnichestvo's network, and serves as a transit point for uranium convoys routed through terrorist-controlled territory toward Togo, possibly for Russian acquisition."
     },
     "republique-democratique-du-congo": {
-      "fr": "La RDC apparaît dans ces enquêtes comme terrain d'opérations d'influence russes coordonnées par le SVR après la mort de Prigozhin, notamment via des réseaux de désinformation ciblant les corridors commerciaux stratégiques comme le Lobito et les minerais. Des diplomates russes y déploient des stratégies multiples combinant contacts gouvernementaux, opérations religieuses et collecte de renseignements sur les présences française, américaine et chinoise, en collaboration avec les Émirats arabes unis.",
+      "fr": "La RDC apparaît comme un point focal des opérations d'influence russe post-Wagner, avec le SVR chargé de positionner Moscou sur les questions de sécurité, de faciliter les contacts diplomatiques et de surveiller les activités occidentales. Le pays est également visé par des campagnes de désinformation ciblant les infrastructures stratégiques comme le Corridor de Lobito, et constitue un territoire d'expansion pour les réseaux d'influence russes coordonnés par des diplomates de terrain.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 13,
-        "input_tokens": 2807,
-        "output_tokens": 136,
-        "articles_count_fr": 13
+        "articles_count": 21,
+        "input_tokens": 3351,
+        "output_tokens": 128,
+        "articles_count_fr": 21
       },
       "en": "The Democratic Republic of Congo appears in investigations documenting Wagner Group and Russian intelligence operations across Central Africa, including gold trafficking networks linking Russia to the region and the United Arab Emirates, disinformation campaigns targeting the Lobito Corridor railway infrastructure, and SVR efforts to position Russian security interests through diplomatic contacts with China and UN personnel. Russian influence structures including cultural centers conduct sociological studies and information gathering across the country to advance Russian interests."
     },
@@ -712,14 +713,14 @@
       "en": "Ethiopia appears in these investigations primarily as a venue for Russia's diplomatic engagement with African nations through the Russia-Africa Ministerial Partnership Forum held in Cairo. Additionally, Ethiopia is referenced in the context of Russian hybrid operations targeting religious groups on the continent, as part of broader Russian strategies to expand influence and counter Western presence in Africa."
     },
     "angola": {
-      "fr": "L'Angola accueille des opérations d'influence clandestines menées par Africa Politology, le réseau d'influence du groupe Wagner. Deux ressortissants russes y ont été arrêtés en 2026 pour financement du terrorisme et organisation d'opérations de déstabilisation, avec saisie de matériel électronique et numéraire. Le pays figure parmi les principaux théâtres des activités du réseau, incluant études sociologiques, recrutement d'informateurs et opérations de manipulation via intelligence artificielle occidentale détournée.",
+      "fr": "L'Angola figure dans les enquêtes comme terrain d'opérations du réseau Africa Politology, branche d'influence du Groupe Wagner. Deux ressortissants russes y ont été arrêtés en 2026 pour financement du terrorisme et opérations de déstabilisation, et des employés du réseau ont été identifiés suite à la fuite de documents internes. Le pays s'inscrit dans un déploiement géographique plus large couvrant l'Afrique subsaharienne et au-delà, avec recours à des outils d'intelligence artificielle pour la production de contenu de désinformation.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 12,
-        "input_tokens": 3122,
-        "output_tokens": 142,
-        "articles_count_fr": 12
+        "articles_count": 19,
+        "input_tokens": 3598,
+        "output_tokens": 153,
+        "articles_count_fr": 19
       },
       "en": "Angola served as an operational base for Africa Politology, a Russian influence network. Two Russian nationals were arrested in August for terrorism financing and destabilization operations; electronic equipment, SIM cards, and cash were seized from their residence. The country was included in Africa Politology's documented activities between 2024 and 2025, alongside Russian Houses' operations promoting Russian and Wagner interests through sociological studies, informant networks, and public events."
     },
@@ -987,13 +988,14 @@
       "en": "Gouni-Habé appears in investigations documenting a joint FAMA/Wagner counter-terrorism operation conducted on September 15-16, 2022, that resulted in civilian casualties. Official statements claimed 20 terrorists were neutralized, but village accounts indicate residents were targeted after refusing to cooperate with armed groups and join local militia forces, illustrating the pattern of civilian harm accompanying Wagner operations in Mali."
     },
     "guinee-equatoriale": {
-      "fr": "La Guinée équatoriale, via sa capitale Malabo, est le siège d'un Centre culturel russe créé par une entreprise privée locale. Ce centre s'inscrit dans une stratégie plus large de privatisation des Maisons russes sur le continent africain, où des organisations locales sont mobilisées pour assurer le déploiement du soft power culturel russe en contournant les canaux diplomatiques traditionnels.",
+      "fr": "La Guinée équatoriale, en particulier Malabo, accueille une Maison russe (Centre culturel russe) créée par une entreprise privée locale, s'inscrivant dans la stratégie d'expansion des centres culturels russes privatisés en Afrique. Ces structures, traditionnellement des instruments de soft power étatique, servent les intérêts de Moscou à travers des partenariats avec des organisations privées et locales.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 4,
-        "input_tokens": 1042,
-        "output_tokens": 63
+        "generated": "2026-12-22",
+        "articles_count": 7,
+        "input_tokens": 1398,
+        "output_tokens": 114,
+        "articles_count_fr": 7
       },
       "en": "Equatorial Guinea appears in investigations of Russian soft power expansion in Africa. A private local company established a Russian cultural centre in Malabo, part of a broader pattern where Russian Houses—traditionally state cultural instruments—are being privatised and franchised to Russian organisations across strategically important African nations."
     },
@@ -1201,13 +1203,14 @@
       "en": "Damascus appears in investigations documenting Russia's strategic retrenchment in Syria following the collapse of Bashar al-Assad's regime in December 2024. The investigations examine the subsequent shift of Russian security operations and commercial assets, particularly oil holdings previously controlled by Prigozhin's network, and how this territorial loss prompted Russia to redirect its influence operations toward Libya and other African positions."
     },
     "douala": {
-      "fr": "Douala constitue un nœud logistique majeur des opérations commerciales de Wagner et de la galaxie Prigozhin en Afrique centrale. La ville sert de plateforme de transit pour les diamants de la République centrafricaine en route vers les marchés internationaux, et accueille IGL, un transporteur basé à Douala gérant l'export de ressources exploitation forestière et minière vers les clients européens et internationaux.",
+      "fr": "Douala figure comme carrefour logistique majeur des activités économiques du groupe Wagner en Afrique centrale. La ville accueille IGL, plateforme de transport basée au Cameroun, qui gère les exportations de ressources extraites en République centrafricaine, notamment les diamants et le bois, vers les marchés internationaux via des liaisons aériennes vers Dubaï et le Liban.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 3,
-        "input_tokens": 1303,
-        "output_tokens": 75
+        "generated": "2026-12-22",
+        "articles_count": 8,
+        "input_tokens": 1766,
+        "output_tokens": 101,
+        "articles_count_fr": 8
       },
       "en": "Douala serves as a critical logistics hub in Wagner Group's supply chains across Central Africa. The port city functions as a transit point for smuggled diamonds from the Central African Republic destined for international markets via commercial air routes, and hosts IGL, a transportation company managing Wagner's export operations including timber from logging operations and equipment supplies to affiliated mining ventures."
     },
@@ -1302,13 +1305,14 @@
       "en": "Latvia appears in investigations as a transit route in recruitment networks targeting African migrants. A Gambian citizen documented in recruitment records arrived in Belarus on a student visa in summer 2023 and planned to cross illegally into Latvia en route to Germany or the Netherlands, before being redirected to Russia and subsequently enlisted in the military."
     },
     "lobaye": {
-      "fr": "La région de Lobaye apparaît comme un centre d'extraction de ressources naturelles contrôlé par le réseau Prigozhin/Wagner. Lobaye Invest, créée en 2017 et liée à Sewa Sécurité Services, a obtenu rapidement des licences d'exploitation de mines d'or et de diamants, tandis que des permis forestiers de 137 hectares ont également été attribués dans la région, illustrant la diversification des activités extractives du groupe dans le secteur.",
+      "fr": "La région de Lobaye en République centrafricaine apparaît comme un centre stratégique d'exploitation de ressources naturelles liées à la galaxie Prigozhin-Wagner. Lobaye Invest, créée en 2017 et directement liée à Sewa Sécurité Services, a obtenu des licences d'exploration et d'exploitation de mines d'or et de diamants, tandis que des permis forestiers dans la région ont été attribués à des entreprises affiliées comme Bois Rouge, intégrées aux chaînes d'exportation internationales.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 3,
-        "input_tokens": 1333,
-        "output_tokens": 87
+        "generated": "2026-12-22",
+        "articles_count": 6,
+        "input_tokens": 1900,
+        "output_tokens": 141,
+        "articles_count_fr": 6
       },
       "en": "Lobaye appears as a key region for Prigozhin-affiliated extraction operations in the Central African Republic. Multiple companies linked to the Wagner galaxy—including Lobaye Invest (gold and diamond mining), Midas Ressources (Ndissima gold concession), and forestry permits—operated extraction and resource exploitation activities in this region through private security covers and government-awarded concessions."
     },
@@ -2409,26 +2413,26 @@
       "en": "Lyon appears as the location where Artur Tevosyan, a key figure in Politology's disinformation operations in the Central African Republic, spent formative years between 2011 and 2015 studying at Jean Moulin University Lyon 3 and living with his mother. The city is documented as part of his biographical background before his later involvement in Wagner-linked propaganda and SVR-supported information warfare campaigns targeting civil society in CAR."
     },
     "bria": {
-      "fr": "Bria est un site de détention clandestin du Groupe Wagner en Centrafrique, utilisé pour retenir et interroger des personnes, notamment dans le cadre de campagnes contre les opposants politiques et la société civile. La ville figure également parmi les zones d'exploitation minière (diamants et or) contrôlées par Lobaye Invest, une société affiliée à la galaxie Prigojine, dans des zones classées par le Processus de Kimberley.",
+      "fr": "Bria figure dans les enquêtes comme centre opérationnel clandestin du Groupe Wagner en République centrafricaine, où le groupe aurait maintenu un site noir servant à la détention et à la torture de prisonniers, échappant au contrôle de l'État. La ville est également identifiée comme zone d'exploitation minière (diamants et or) sous contrôle de sociétés affiliées à Wagner, dans une région classée en \"zone rouge\" du Processus de Kimberley.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 6,
-        "input_tokens": 1713,
-        "output_tokens": 119,
-        "articles_count_fr": 6
+        "articles_count": 11,
+        "input_tokens": 2053,
+        "output_tokens": 122,
+        "articles_count_fr": 11
       },
       "en": "Bria served as a Wagner Group detention site where individuals were held in an off-grid house beyond state control, with reports of torture and disappearances. The city also hosted mining permits obtained by Lobaye Invest, a company affiliated with the Prigozhin/Wagner network, for diamond and gold extraction in areas flagged under the Kimberley Process as conflict-affected zones."
     },
     "congo": {
-      "fr": "La République du Congo apparaît dans les enquêtes en tant que site de reconnaissance diplomatique russe et de nominations officielles : en octobre 2025, quatre ressortissants russes ont été décorés de l'Ordre du Mérite congolais. Le pays figure aussi comme terrain d'implantation des réseaux d'influence du Kremlin, avec des diplomates russes travaillant à promouvoir l'offre Wagner auprès du gouvernement congolais et facilitant l'installation de structures ecclésiastiques orthodoxes.",
+      "fr": "La République du Congo figure dans les enquêtes en raison de nominations diplomatiques russes officielles décernées en octobre 2025, reconnaissance de services rendus à la nation congolaise. Le territoire apparaît aussi comme un point d'ancrage pour l'implantation de l'influence russe, notamment à travers le déploiement d'acteurs russes chargés de promouvoir les services du groupe Wagner auprès du gouvernement et de faciliter l'arrivée de structures religieuses orthodoxes.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 6,
-        "input_tokens": 1622,
-        "output_tokens": 129,
-        "articles_count_fr": 6
+        "articles_count": 10,
+        "input_tokens": 1894,
+        "output_tokens": 122,
+        "articles_count_fr": 10
       },
       "en": "Congo-Brazzaville appears as a site of Russian state recognition and diplomatic engagement. In October 2025, four Russian nationals received the Order of Merit from the Congolese presidency, signaling official bilateral relations. Additionally, Russian diplomats including Viktor Tokmakov operated from Congo to promote Wagner Group services and facilitate Russian Orthodox Church expansion across Central Africa."
     },
@@ -2456,14 +2460,14 @@
       "en": "Krasnodar appears as the birthplace of Artur Tevosyan, an influence coordinator for Politology involved in SVR operations in the Central African Republic. The region also hosted a chapel near the Molkino military training facility, associated with Wagner Group's operations and built under the blessing of the Russian Orthodox Church patriarch."
     },
     "ouganda": {
-      "fr": "L'Ouganda apparaît dans ces enquêtes selon trois angles distincts : comme zone de transit et d'opérations de la LRA impliquant des intermédiaires travaillant avec la justice internationale, comme site de projets de cartographie aérienne menés par Geoscan liés à l'exploration minière et pétrolière, et comme territoire d'expansion de l'Église orthodoxe autonome russe avec des cérémonies de baptême de masse organisées par le métropolite Constantin de Zaraïsk.",
+      "fr": "L'Ouganda apparaît dans ces enquêtes selon trois axes : d'abord comme zone de transit et d'opérations pour le Groupe Wagner en Afrique centrale et de l'Est, notamment en lien avec le suivi de personnalités impliquées dans les conflits régionaux ; ensuite comme site d'intérêt pour les projets de cartographie aérienne de Geoscan liés à l'exploration de ressources minérales et d'or ; enfin comme terrain d'expansion de l'Église orthodoxe autonome russe, qui y organise des baptêmes de masse et des constructions d'infrastructures religieuses.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 6,
-        "input_tokens": 1875,
-        "output_tokens": 129,
-        "articles_count_fr": 6
+        "articles_count": 9,
+        "input_tokens": 2079,
+        "output_tokens": 158,
+        "articles_count_fr": 9
       },
       "en": "Uganda appears in these investigations for two main reasons: as a geographical reference point in tracking the Lord's Resistance Army and regional armed group networks across Central Africa, and as a site of Russian resource extraction and strategic expansion activities. Geoscan, a Russian company, conducted mineral exploration and mapping projects in Uganda linked to critical minerals and gold extraction, while the Russian Orthodox Church expanded its presence through mass baptisms and religious infrastructure development across East African countries including Uganda."
     },
@@ -2545,13 +2549,14 @@
       "en": "Baltiysk served as the loading port for military vehicles shipped aboard the sanctioned cargo vessel Mikhail Britnev in June 2026, as part of Russian logistics operations supplying Mali via West Africa. The port was a crucial node in Russia's maritime supply chain to the Sahel region, with vehicles subsequently transported under military escort through Togo before reaching their final destination."
     },
     "bangassou": {
-      "fr": "Bangassou apparaît comme un centre stratégique d'exploitation minière en République centrafricaine, avec plusieurs permis d'extraction de diamants et d'or accordés à Lobaye Invest, une société affiliée à la galaxie Prigojine-Wagner. Le site figure également dans les itinéraires de déplacement entre acteurs de terrain, notamment lors d'une visite en mai 2024 suivie de l'arrivée concomitante d'éléments de Wagner, illustrant la présence opérationnelle du groupe dans les zones minières.",
+      "fr": "Bangassou figure dans les enquêtes comme zone d'exploitation minière de diamants et d'or par la structure Lobaye Invest, affiliée aux réseaux Prigojine-Wagner, avec des permis accordés en 2018 dans les zones rouges du Processus de Kimberley. La ville a également été le théâtre de déploiements de personnels Wagner et de campagnes de propagande contre la société civile, notamment orchestrées par le groupe Politology via des médias contrôlés comme Radio Lengo Songo.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 2,
-        "input_tokens": 1147,
-        "output_tokens": 78
+        "articles_count": 9,
+        "input_tokens": 1788,
+        "output_tokens": 136,
+        "articles_count_fr": 9
       },
       "en": "Bangassou appears in investigations of Wagner Group operations in Central African Republic. The city is cited as a location where Wagner operatives were present during civil society monitoring activities, and as a diamond mining site where Lobaye Invest, a company linked to Prigozhin's network, obtained exploitation permits in areas flagged under the Kimberley Process."
     },
@@ -2765,13 +2770,14 @@
       "en": "Indonesia figures in investigations of Chinese military supply chains circumventing international sanctions. The country serves as a transit hub for acquiring weapons, technologies, and sensitive components from Europe and the United States destined for Chinese defense conglomerates, as international attention focuses on Russia and Gaza."
     },
     "soudan-du-sud": {
-      "fr": "Le Soudan du Sud est mentionné dans le contexte d'opérations de la Cour internationale de Justice visant à tracer Joseph Kony, chef de la LRA, dans une région frontalière incluant la RCA, le Soudan du Sud et l'Ouganda. Cette zone géographique apparaît en relation avec des allégations de contacts entre des intermédiaires civils et des groupes armés, exploitées par Politology et relayées par Radio Lengo Songo, médium créé et financé par le Groupe Wagner.",
+      "fr": "Le Soudan du Sud apparaît comme zone de conflit régionale liée aux opérations de la Cour internationale de Justice visant à traquer Joseph Kony et la LRA, impliquant des intermédiaires travaillant avec les chefs de milices entre la RCA, le Soudan du Sud et l'Ouganda. Cette région s'inscrit dans le contexte des réseaux de renseignement alimentant les campagnes de désinformation du Groupe Wagner en Afrique centrale.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
-        "articles_count": 3,
-        "input_tokens": 981,
-        "output_tokens": 72
+        "articles_count": 11,
+        "input_tokens": 1695,
+        "output_tokens": 123,
+        "articles_count_fr": 11
       },
       "en": "South Sudan is mentioned in investigations into Wagner Group operations and Russian disinformation networks in Central Africa. The location appears in the context of armed group activities and international justice efforts, specifically regarding the pursuit of LRA leader Joseph Kony across the Central African Republic, South Sudan, and Uganda by intermediaries working with the International Court of Justice."
     },

@@ -1,0 +1,230 @@
+{
+ "book": {
+  "id": "onu-s-2026-481",
+  "type": "onu",
+  "symbol": "S/2026/481",
+  "title": "Rapport final du Groupe d'experts sur la République centrafricaine (S/2026/481)",
+  "title_en": "Final report of the Panel of Experts on the Central African Republic (S/2026/481)",
+  "authors": [
+   "Groupe d'experts sur la République centrafricaine, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2026-06-01",
+  "url": "https://docs.un.org/fr/S/2026/481",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2026/481&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Centrafrique"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2026-481",
+   "part": "Centrafrique",
+   "title": "Rapport final 2026 (S/2026/481)",
+   "summary": "Rapport final du Groupe d'experts sur la République centrafricaine, publié par le Conseil de sécurité (2026).",
+   "pages": [
+    1,
+    60
+   ],
+   "places": [
+    "Bamingui-Bangoran",
+    "Bangassou",
+    "Bangui",
+    "Cameroun",
+    "Congo",
+    "Douala",
+    "France",
+    "Gabon",
+    "Guinée équatoriale",
+    "Haute-Kotto",
+    "Moscou",
+    "Ndélé",
+    "Russie",
+    "Rwanda",
+    "République centrafricaine",
+    "République démocratique du Congo",
+    "Soudan",
+    "Soudan du Sud",
+    "Tchad",
+    "Vakaga",
+    "États-Unis"
+   ],
+   "core_places": [],
+   "entities": [
+    "faca",
+    "francois bozize",
+    "lra",
+    "touadera",
+    "upc",
+    "vladimir putin",
+    "wagner group"
+   ],
+   "place_pages": {
+    "Bamingui-Bangoran": [
+     19
+    ],
+    "Bangassou": [
+     15
+    ],
+    "Bangui": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13
+    ],
+    "Cameroun": [
+     24,
+     25,
+     26,
+     28
+    ],
+    "Congo": [
+     26
+    ],
+    "Douala": [
+     25
+    ],
+    "France": [
+     26
+    ],
+    "Gabon": [
+     26
+    ],
+    "Guinée équatoriale": [
+     26
+    ],
+    "Haute-Kotto": [
+     2,
+     18,
+     19,
+     20,
+     21,
+     23
+    ],
+    "Moscou": [
+     27
+    ],
+    "Ndélé": [
+     20,
+     21,
+     23
+    ],
+    "Russie": [
+     27,
+     28
+    ],
+    "Rwanda": [
+     27,
+     28
+    ],
+    "République centrafricaine": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11
+    ],
+    "République démocratique du Congo": [
+     2,
+     5,
+     13,
+     15,
+     18
+    ],
+    "Soudan": [
+     2,
+     3,
+     5,
+     18,
+     21,
+     22,
+     23,
+     24
+    ],
+    "Soudan du Sud": [
+     2,
+     5,
+     13,
+     15,
+     18
+    ],
+    "Tchad": [
+     2,
+     3,
+     5,
+     7,
+     22,
+     24,
+     25,
+     26
+    ],
+    "Vakaga": [
+     2,
+     3,
+     5,
+     10,
+     18,
+     19,
+     20,
+     21
+    ],
+    "États-Unis": [
+     27,
+     28
+    ]
+   },
+   "entity_pages": {
+    "faca": [
+     2,
+     7,
+     14,
+     16,
+     17,
+     19,
+     20,
+     22
+    ],
+    "francois bozize": [
+     29
+    ],
+    "lra": [
+     2,
+     3,
+     19,
+     20,
+     31,
+     54
+    ],
+    "touadera": [
+     27
+    ],
+    "upc": [
+     2,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "vladimir putin": [
+     27
+    ],
+    "wagner group": [
+     3,
+     19,
+     21
+    ]
+   }
+  }
+ ]
+}

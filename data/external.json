@@ -282,6 +282,26 @@
     "candidates": []
    }
   },
+  "touadera": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q57758",
+      "label": "Faustin-Archange Touadéra",
+      "description": "homme d’État centrafricain",
+      "description_en": "President of the Central African Republic since 2016",
+      "birth": "1957-04-21",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Faustin-Archange_Touadéra",
+      "wiki_en": "https://en.wikipedia.org/wiki/Faustin-Archange_Touadéra",
+      "url": "https://www.wikidata.org/wiki/Q57758",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "andrey averyanov": {
    "wikidata": {
     "status": "confirmed",
@@ -300,6 +320,50 @@
      }
     ],
     "candidates": []
+   }
+  },
+  "faca": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q2862862",
+      "label": "Armée centrafricaine",
+      "description": "forces militaires de la République centrafricaine",
+      "description_en": "combined military forces of the Central African Republic",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Forces_armées_centrafricaines",
+      "wiki_en": "https://en.wikipedia.org/wiki/Central_African_Armed_Forces",
+      "url": "https://www.wikidata.org/wiki/Q2862862",
+      "score": 100.0
+     },
+     {
+      "id": "Q17927056",
+      "label": "FANCA",
+      "description": "gène de l'espèce Homo sapiens",
+      "description_en": "protein-coding gene in the species Homo sapiens",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Fanconi_anemia_group_A_protein",
+      "url": "https://www.wikidata.org/wiki/Q17927056",
+      "score": 100.0
+     },
+     {
+      "id": "Q5448115",
+      "label": "Fiji Cycling Association",
+      "description": "national governing body of cycle racing in Fiji",
+      "description_en": "national governing body of cycle racing in Fiji",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Fiji_Cycling_Association",
+      "url": "https://www.wikidata.org/wiki/Q5448115",
+      "score": 100.0
+     }
+    ]
    }
   },
   "sergey lavrov": {
@@ -417,26 +481,6 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Khalifa_Haftar",
       "wiki_en": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
       "url": "https://www.wikidata.org/wiki/Q2298768",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "touadera": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q57758",
-      "label": "Faustin-Archange Touadéra",
-      "description": "homme d’État centrafricain",
-      "description_en": "President of the Central African Republic since 2016",
-      "birth": "1957-04-21",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Faustin-Archange_Touadéra",
-      "wiki_en": "https://en.wikipedia.org/wiki/Faustin-Archange_Touadéra",
-      "url": "https://www.wikidata.org/wiki/Q57758",
       "score": 100.0
      }
     ]
@@ -643,6 +687,26 @@
     ]
    }
   },
+  "ndassima": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q96395135",
+      "label": "Ndassima",
+      "description": "mine d'or en république centrafricaine",
+      "description_en": "gold mine in Ouaka preferecture, Central African Republic",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Ndassima",
+      "wiki_en": "https://en.wikipedia.org/wiki/Ndassima",
+      "url": "https://www.wikidata.org/wiki/Q96395135",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "task force rusich": {
    "wikidata": {
     "status": "candidate",
@@ -765,6 +829,26 @@
     ]
    }
   },
+  "afrique media": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q125725987",
+      "label": "Afrique média",
+      "description": "média privé camerounais pro-Kremlin",
+      "description_en": "",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q125725987",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "internet research agency": {
    "wikidata": {
     "status": "candidate",
@@ -785,68 +869,24 @@
     ]
    }
   },
-  "ndassima": {
+  "francois bozize": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
-      "id": "Q96395135",
-      "label": "Ndassima",
-      "description": "mine d'or en république centrafricaine",
-      "description_en": "gold mine in Ouaka preferecture, Central African Republic",
-      "birth": "",
+      "id": "Q57452",
+      "label": "François Bozizé",
+      "description": "homme d'État centrafricain",
+      "description_en": "6th President of the Central African Republic",
+      "birth": "1946-10-14",
       "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Ndassima",
-      "wiki_en": "https://en.wikipedia.org/wiki/Ndassima",
-      "url": "https://www.wikidata.org/wiki/Q96395135",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/François_Bozizé",
+      "wiki_en": "https://en.wikipedia.org/wiki/François_Bozizé",
+      "url": "https://www.wikidata.org/wiki/Q57452",
       "score": 100.0
      }
-    ]
-   }
-  },
-  "faca": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q2862862",
-      "label": "Armée centrafricaine",
-      "description": "forces militaires de la République centrafricaine",
-      "description_en": "combined military forces of the Central African Republic",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Forces_armées_centrafricaines",
-      "wiki_en": "https://en.wikipedia.org/wiki/Central_African_Armed_Forces",
-      "url": "https://www.wikidata.org/wiki/Q2862862",
-      "score": 100.0
-     },
-     {
-      "id": "Q17927056",
-      "label": "FANCA",
-      "description": "gène de l'espèce Homo sapiens",
-      "description_en": "protein-coding gene in the species Homo sapiens",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Fanconi_anemia_group_A_protein",
-      "url": "https://www.wikidata.org/wiki/Q17927056",
-      "score": 100.0
-     },
-     {
-      "id": "Q5448115",
-      "label": "Fiji Cycling Association",
-      "description": "national governing body of cycle racing in Fiji",
-      "description_en": "national governing body of cycle racing in Fiji",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Fiji_Cycling_Association",
-      "url": "https://www.wikidata.org/wiki/Q5448115",
-      "score": 100.0
-     }
-    ]
+    ],
+    "candidates": []
    }
   },
   "jnim": {
@@ -864,26 +904,6 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_de_soutien_à_l'islam_et_aux_musulmans",
       "wiki_en": "https://en.wikipedia.org/wiki/Jama'at_Nusrat_al-Islam_wal-Muslimin",
       "url": "https://www.wikidata.org/wiki/Q28877411",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "afrique media": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q125725987",
-      "label": "Afrique média",
-      "description": "média privé camerounais pro-Kremlin",
-      "description_en": "",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q125725987",
       "score": 100.0
      }
     ]
@@ -949,6 +969,115 @@
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q65172567",
       "score": 100.0
+     }
+    ]
+   }
+  },
+  "valery zakharov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q29865097",
+      "label": "Valery Zakharov",
+      "description": "Russian scientist",
+      "description_en": "Russian scientist",
+      "birth": "1955-03-21",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q29865097",
+      "score": 100.0
+     },
+     {
+      "id": "Q86662276",
+      "label": "Valery P Zakharov",
+      "description": "researcher",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q86662276",
+      "score": 100.0
+     }
+    ]
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "56025562",
+      "name": "VALERY ZAKHAROV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "United States",
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56025562",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "midas resources": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "10214442",
+      "name": "MIDAS RESOURCES LIMITED",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "United Arab Emirates"
+      ],
+      "jurisdiction": "Bahamas",
+      "incorporation": "24-AUG-2007",
+      "url": "https://offshoreleaks.icij.org/nodes/10214442",
+      "score": 100.0
+     },
+     {
+      "id": "20150083",
+      "name": "MIDAS RESOURCES LIMITED",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "24-AUG-2007",
+      "url": "https://offshoreleaks.icij.org/nodes/20150083",
+      "score": 100.0
+     },
+     {
+      "id": "20162392",
+      "name": "MINAS RESOURCES LTD.",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "24-JUN-2011",
+      "url": "https://offshoreleaks.icij.org/nodes/20162392",
+      "score": 93.3
+     },
+     {
+      "id": "223767",
+      "name": "Midway Resources Ltd.",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Latvia",
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "Undetermined",
+      "incorporation": "24-NOV-2004",
+      "url": "https://offshoreleaks.icij.org/nodes/223767",
+      "score": 90.3
      }
     ]
    }
@@ -1204,6 +1333,46 @@
     ]
    }
   },
+  "hassan bouba": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q112083123",
+      "label": "Hassan Bouba",
+      "description": "homme politique centrafricain",
+      "description_en": "Central African politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Hassan_Bouba",
+      "url": "https://www.wikidata.org/wiki/Q112083123",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "minusca": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q16664777",
+      "label": "mission multidimensionnelle intégrée des Nations unies pour la stabilisation en Centrafrique",
+      "description": "opération onusienne de maintien de la paix",
+      "description_en": "UN peacekeeping mission",
+      "birth": "",
+      "inception": "2014-04-10",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Mission_multidimensionnelle_intégrée_des_Nations_unies_pour_la_stabilisation_en_Centrafrique",
+      "wiki_en": "https://en.wikipedia.org/wiki/MINUSCA",
+      "url": "https://www.wikidata.org/wiki/Q16664777",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "barkhane": {
    "wikidata": {
     "status": "candidate",
@@ -1292,115 +1461,6 @@
       "incorporation": "09-SEP-2014",
       "url": "https://offshoreleaks.icij.org/nodes/240371052",
       "score": 94.7
-     }
-    ]
-   }
-  },
-  "valery zakharov": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q29865097",
-      "label": "Valery Zakharov",
-      "description": "Russian scientist",
-      "description_en": "Russian scientist",
-      "birth": "1955-03-21",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q29865097",
-      "score": 100.0
-     },
-     {
-      "id": "Q86662276",
-      "label": "Valery P Zakharov",
-      "description": "researcher",
-      "description_en": "researcher",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q86662276",
-      "score": 100.0
-     }
-    ]
-   },
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "56025562",
-      "name": "VALERY ZAKHAROV",
-      "role": "officers",
-      "leak": "Paradise Papers - Malta corporate registry",
-      "countries": [
-       "United States",
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/56025562",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "midas resources": {
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "10214442",
-      "name": "MIDAS RESOURCES LIMITED",
-      "role": "entities",
-      "leak": "Panama Papers",
-      "countries": [
-       "United Arab Emirates"
-      ],
-      "jurisdiction": "Bahamas",
-      "incorporation": "24-AUG-2007",
-      "url": "https://offshoreleaks.icij.org/nodes/10214442",
-      "score": 100.0
-     },
-     {
-      "id": "20150083",
-      "name": "MIDAS RESOURCES LIMITED",
-      "role": "entities",
-      "leak": "Bahamas Leaks",
-      "countries": [],
-      "jurisdiction": "Bahamas",
-      "incorporation": "24-AUG-2007",
-      "url": "https://offshoreleaks.icij.org/nodes/20150083",
-      "score": 100.0
-     },
-     {
-      "id": "20162392",
-      "name": "MINAS RESOURCES LTD.",
-      "role": "entities",
-      "leak": "Bahamas Leaks",
-      "countries": [],
-      "jurisdiction": "Bahamas",
-      "incorporation": "24-JUN-2011",
-      "url": "https://offshoreleaks.icij.org/nodes/20162392",
-      "score": 93.3
-     },
-     {
-      "id": "223767",
-      "name": "Midway Resources Ltd.",
-      "role": "entities",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Latvia",
-       "British Virgin Islands"
-      ],
-      "jurisdiction": "Undetermined",
-      "incorporation": "24-NOV-2004",
-      "url": "https://offshoreleaks.icij.org/nodes/223767",
-      "score": 90.3
      }
     ]
    }
@@ -1598,26 +1658,6 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Alabuga_Start",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q135413159",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "minusca": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q16664777",
-      "label": "mission multidimensionnelle intégrée des Nations unies pour la stabilisation en Centrafrique",
-      "description": "opération onusienne de maintien de la paix",
-      "description_en": "UN peacekeeping mission",
-      "birth": "",
-      "inception": "2014-04-10",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Mission_multidimensionnelle_intégrée_des_Nations_unies_pour_la_stabilisation_en_Centrafrique",
-      "wiki_en": "https://en.wikipedia.org/wiki/MINUSCA",
-      "url": "https://www.wikidata.org/wiki/Q16664777",
       "score": 100.0
      }
     ]
@@ -2514,26 +2554,6 @@
     ]
    }
   },
-  "hassan bouba": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q112083123",
-      "label": "Hassan Bouba",
-      "description": "homme politique centrafricain",
-      "description_en": "Central African politician",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Hassan_Bouba",
-      "url": "https://www.wikidata.org/wiki/Q112083123",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "abdourahamane tchiani": {
    "wikidata": {
     "status": "candidate",
@@ -2669,6 +2689,165 @@
       "incorporation": "23-JUL-2013",
       "url": "https://offshoreleaks.icij.org/nodes/200515327",
       "score": 91.4
+     }
+    ]
+   }
+  },
+  "alexander ivanov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q17198200",
+      "label": "Alexander Ivanov",
+      "description": "chanteur biélorusse (29 octobre 1994-)",
+      "description_en": "Belarusian-Russian singer",
+      "birth": "1994-10-29",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexander_Ivanov_(chanteur)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Ivanov_(singer)",
+      "url": "https://www.wikidata.org/wiki/Q17198200",
+      "score": 100.0
+     },
+     {
+      "id": "Q2118320",
+      "label": "Alexander Ivanov",
+      "description": "collectionneur d'art russe",
+      "description_en": "Russian art collector",
+      "birth": "1962-10-27",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Ivanov_(collectionneur)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Ivanov_(art_collector)",
+      "url": "https://www.wikidata.org/wiki/Q2118320",
+      "score": 100.0
+     },
+     {
+      "id": "Q21518120",
+      "label": "Alexander O. Ivanov",
+      "description": "paléontologue russe",
+      "description_en": "Russian paleontologist",
+      "birth": "1959-12-24",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q21518120",
+      "score": 100.0
+     },
+     {
+      "id": "Q2833146",
+      "label": "Alexander Ivanov",
+      "description": "joueur d'échecs américain",
+      "description_en": "Soviet-born American chess grandmaster",
+      "birth": "1956-05-01",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexander_Ivanov_(joueur_d'échecs)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Ivanov_(chess_player)",
+      "url": "https://www.wikidata.org/wiki/Q2833146",
+      "score": 100.0
+     },
+     {
+      "id": "Q76829",
+      "label": "Alexandre Ivanov",
+      "description": "peintre russe",
+      "description_en": "Russian artist (1806-1858)",
+      "birth": "1806-07-16",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Ivanov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Andreyevich_Ivanov",
+      "url": "https://www.wikidata.org/wiki/Q76829",
+      "score": 100.0
+     }
+    ]
+   },
+   "war": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "NK-nrEJ4HSXcCdvuur2wkKEef",
+      "name": "IVANOV Alexander Alexandrovich",
+      "birth_date": "1960-06-14",
+      "countries": [
+       "ru"
+      ],
+      "notes": [
+       "\"He actively supports the kremlin's propaganda and aggression against Ukraine, and is directly involved in the implementation of the kremlin's information warfare aimed at shaping a negative image of Ukraine and strengthening russia's influence on a global scale. - In October 2021, he received a commendation from the National Assembly of the CAR for \"\"assistance in the fight against armed gangs and terrorists.\"\" - He is the spokesman for the wagner group in the Central African Republic (CAR) and the founder and head of the russian \"\"Commonwealth of Officers for International Security\"\", which sent russian military instructors to the CAR. As the head of the COIS, he is the official representative of russian specialists working in the CAR. - He has repeatedly publicly accused Ukrainian advisers in the Sahel of working in the interests of France and thus opposing russia, and stated that \"\"the Kyiv regime acts in this case as a pawn subject to Paris' decisions.\"\"\"",
+       "\"He has repeatedly publicly accused Ukrainian advisers in the Sahel of working in the interests of France and thus opposing russia, and stated that \"\"the Kyiv regime acts in this case as a pawn subject to Paris' decisions.\"\" - In October 2021, he received a commendation from the National Assembly of the CAR for \"\"assistance in the fight against armed gangs and terrorists.\"\" - He actively supports the kremlin's propaganda and aggression against Ukraine, and is directly involved in the implementation of the kremlin's information warfare aimed at shaping a negative image of Ukraine and strengthening russia's influence on a global scale. - He is the spokesman for the wagner group in the Central African Republic (CAR) and the founder and head of the russian \"\"Commonwealth of Officers for International Security\"\", which sent russian military instructors to the CAR. As the head of the COIS, he is the official representative of russian specialists working in the CAR.\""
+      ],
+      "url": "https://www.opensanctions.org/entities/NK-nrEJ4HSXcCdvuur2wkKEef/",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "56058019",
+      "name": "ALEXANDER IVANOV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56058019",
+      "score": 100.0
+     },
+     {
+      "id": "240053545",
+      "name": "ALEKSANDR IVANOV",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [
+       "Russian Federation"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240053545",
+      "score": 100.0
+     },
+     {
+      "id": "240131836",
+      "name": "IVANOV ALEKSANDR",
+      "role": "officers",
+      "leak": "Pandora Papers - Alpha Consulting",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240131836",
+      "score": 100.0
+     },
+     {
+      "id": "240131277",
+      "name": "ALEKSANDR IVANOV",
+      "role": "officers",
+      "leak": "Pandora Papers - Alpha Consulting",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240131277",
+      "score": 100.0
+     },
+     {
+      "id": "12146434",
+      "name": "IVANOV ALEXANDR SEGEEVICH",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12146434",
+      "score": 97.1
      }
     ]
    }
@@ -3515,185 +3694,6 @@
       "score": 100.0
      }
     ]
-   }
-  },
-  "alexander ivanov": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q17198200",
-      "label": "Alexander Ivanov",
-      "description": "chanteur biélorusse (29 octobre 1994-)",
-      "description_en": "Belarusian-Russian singer",
-      "birth": "1994-10-29",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexander_Ivanov_(chanteur)",
-      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Ivanov_(singer)",
-      "url": "https://www.wikidata.org/wiki/Q17198200",
-      "score": 100.0
-     },
-     {
-      "id": "Q2118320",
-      "label": "Alexander Ivanov",
-      "description": "collectionneur d'art russe",
-      "description_en": "Russian art collector",
-      "birth": "1962-10-27",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Ivanov_(collectionneur)",
-      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Ivanov_(art_collector)",
-      "url": "https://www.wikidata.org/wiki/Q2118320",
-      "score": 100.0
-     },
-     {
-      "id": "Q21518120",
-      "label": "Alexander O. Ivanov",
-      "description": "paléontologue russe",
-      "description_en": "Russian paleontologist",
-      "birth": "1959-12-24",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q21518120",
-      "score": 100.0
-     },
-     {
-      "id": "Q2833146",
-      "label": "Alexander Ivanov",
-      "description": "joueur d'échecs américain",
-      "description_en": "Soviet-born American chess grandmaster",
-      "birth": "1956-05-01",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexander_Ivanov_(joueur_d'échecs)",
-      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Ivanov_(chess_player)",
-      "url": "https://www.wikidata.org/wiki/Q2833146",
-      "score": 100.0
-     },
-     {
-      "id": "Q76829",
-      "label": "Alexandre Ivanov",
-      "description": "peintre russe",
-      "description_en": "Russian artist (1806-1858)",
-      "birth": "1806-07-16",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Ivanov",
-      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Andreyevich_Ivanov",
-      "url": "https://www.wikidata.org/wiki/Q76829",
-      "score": 100.0
-     }
-    ]
-   },
-   "war": {
-    "status": "confirmed",
-    "matches": [
-     {
-      "id": "NK-nrEJ4HSXcCdvuur2wkKEef",
-      "name": "IVANOV Alexander Alexandrovich",
-      "birth_date": "1960-06-14",
-      "countries": [
-       "ru"
-      ],
-      "notes": [
-       "\"He actively supports the kremlin's propaganda and aggression against Ukraine, and is directly involved in the implementation of the kremlin's information warfare aimed at shaping a negative image of Ukraine and strengthening russia's influence on a global scale. - In October 2021, he received a commendation from the National Assembly of the CAR for \"\"assistance in the fight against armed gangs and terrorists.\"\" - He is the spokesman for the wagner group in the Central African Republic (CAR) and the founder and head of the russian \"\"Commonwealth of Officers for International Security\"\", which sent russian military instructors to the CAR. As the head of the COIS, he is the official representative of russian specialists working in the CAR. - He has repeatedly publicly accused Ukrainian advisers in the Sahel of working in the interests of France and thus opposing russia, and stated that \"\"the Kyiv regime acts in this case as a pawn subject to Paris' decisions.\"\"\"",
-       "\"He has repeatedly publicly accused Ukrainian advisers in the Sahel of working in the interests of France and thus opposing russia, and stated that \"\"the Kyiv regime acts in this case as a pawn subject to Paris' decisions.\"\" - In October 2021, he received a commendation from the National Assembly of the CAR for \"\"assistance in the fight against armed gangs and terrorists.\"\" - He actively supports the kremlin's propaganda and aggression against Ukraine, and is directly involved in the implementation of the kremlin's information warfare aimed at shaping a negative image of Ukraine and strengthening russia's influence on a global scale. - He is the spokesman for the wagner group in the Central African Republic (CAR) and the founder and head of the russian \"\"Commonwealth of Officers for International Security\"\", which sent russian military instructors to the CAR. As the head of the COIS, he is the official representative of russian specialists working in the CAR.\""
-      ],
-      "url": "https://www.opensanctions.org/entities/NK-nrEJ4HSXcCdvuur2wkKEef/",
-      "score": 100.0
-     }
-    ],
-    "candidates": []
-   },
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "56058019",
-      "name": "ALEXANDER IVANOV",
-      "role": "officers",
-      "leak": "Paradise Papers - Malta corporate registry",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/56058019",
-      "score": 100.0
-     },
-     {
-      "id": "240053545",
-      "name": "ALEKSANDR IVANOV",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [
-       "Russian Federation"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240053545",
-      "score": 100.0
-     },
-     {
-      "id": "240131836",
-      "name": "IVANOV ALEKSANDR",
-      "role": "officers",
-      "leak": "Pandora Papers - Alpha Consulting",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240131836",
-      "score": 100.0
-     },
-     {
-      "id": "240131277",
-      "name": "ALEKSANDR IVANOV",
-      "role": "officers",
-      "leak": "Pandora Papers - Alpha Consulting",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240131277",
-      "score": 100.0
-     },
-     {
-      "id": "12146434",
-      "name": "IVANOV ALEXANDR SEGEEVICH",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/12146434",
-      "score": 97.1
-     }
-    ]
-   }
-  },
-  "francois bozize": {
-   "wikidata": {
-    "status": "confirmed",
-    "matches": [
-     {
-      "id": "Q57452",
-      "label": "François Bozizé",
-      "description": "homme d'État centrafricain",
-      "description_en": "6th President of the Central African Republic",
-      "birth": "1946-10-14",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/François_Bozizé",
-      "wiki_en": "https://en.wikipedia.org/wiki/François_Bozizé",
-      "url": "https://www.wikidata.org/wiki/Q57452",
-      "score": 100.0
-     }
-    ],
-    "candidates": []
    }
   },
   "yana nikitina": {

@@ -1,0 +1,184 @@
+{
+ "book": {
+  "id": "onu-s-2022-527",
+  "type": "onu",
+  "symbol": "S/2022/527",
+  "title": "Rapport final du Groupe d'experts sur la République centrafricaine (S/2022/527)",
+  "title_en": "Final report of the Panel of Experts on the Central African Republic (S/2022/527)",
+  "authors": [
+   "Groupe d'experts sur la République centrafricaine, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2022-06-29",
+  "url": "https://docs.un.org/fr/S/2022/527",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2022/527&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Centrafrique"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2022-527",
+   "part": "Centrafrique",
+   "title": "Rapport final 2022 (S/2022/527)",
+   "summary": "Rapport final du Groupe d'experts sur la République centrafricaine, publié par le Conseil de sécurité (2022).",
+   "pages": [
+    1,
+    35
+   ],
+   "places": [
+    "Allemagne",
+    "Angola",
+    "Bambari",
+    "Bangassou",
+    "Bangui",
+    "Bria",
+    "Congo",
+    "France",
+    "Haute-Kotto",
+    "Khartoum",
+    "Mali",
+    "Moscou",
+    "Ouaka",
+    "Paoua",
+    "Qatar",
+    "Rwanda",
+    "République centrafricaine",
+    "République démocratique du Congo",
+    "Soudan",
+    "Soudan du Sud",
+    "Tchad",
+    "Vakaga"
+   ],
+   "core_places": [],
+   "entities": [
+    "faca",
+    "lra",
+    "touadera",
+    "upc",
+    "wagner group"
+   ],
+   "place_pages": {
+    "Allemagne": [
+     9
+    ],
+    "Angola": [
+     3,
+     8
+    ],
+    "Bambari": [
+     17
+    ],
+    "Bangassou": [
+     12
+    ],
+    "Bangui": [
+     3,
+     5,
+     7,
+     8,
+     10,
+     14,
+     16,
+     17
+    ],
+    "Bria": [
+     12,
+     13,
+     17
+    ],
+    "Congo": [
+     5,
+     21
+    ],
+    "France": [
+     5,
+     7
+    ],
+    "Haute-Kotto": [
+     19
+    ],
+    "Khartoum": [
+     10
+    ],
+    "Mali": [
+     11
+    ],
+    "Moscou": [
+     12
+    ],
+    "Ouaka": [
+     18
+    ],
+    "Paoua": [
+     17
+    ],
+    "Qatar": [
+     5
+    ],
+    "Rwanda": [
+     3
+    ],
+    "République centrafricaine": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "République démocratique du Congo": [
+     21
+    ],
+    "Soudan": [
+     4,
+     10,
+     13,
+     21
+    ],
+    "Soudan du Sud": [
+     21
+    ],
+    "Tchad": [
+     5,
+     11,
+     13,
+     14,
+     21
+    ],
+    "Vakaga": [
+     13
+    ]
+   },
+   "entity_pages": {
+    "faca": [
+     13
+    ],
+    "lra": [
+     19,
+     25
+    ],
+    "touadera": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "upc": [
+     3,
+     13,
+     15,
+     26
+    ],
+    "wagner group": [
+     5
+    ]
+   }
+  }
+ ]
+}

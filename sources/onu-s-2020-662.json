@@ -1,0 +1,274 @@
+{
+ "book": {
+  "id": "onu-s-2020-662",
+  "type": "onu",
+  "symbol": "S/2020/662",
+  "title": "Rapport final du Groupe d'experts sur la République centrafricaine (S/2020/662)",
+  "title_en": "Final report of the Panel of Experts on the Central African Republic (S/2020/662)",
+  "authors": [
+   "Groupe d'experts sur la République centrafricaine, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2020-07-08",
+  "url": "https://docs.un.org/fr/S/2020/662",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2020/662&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Centrafrique"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2020-662",
+   "part": "Centrafrique",
+   "title": "Rapport final 2020 (S/2020/662)",
+   "summary": "Rapport final du Groupe d'experts sur la République centrafricaine, publié par le Conseil de sécurité (2020).",
+   "pages": [
+    1,
+    152
+   ],
+   "places": [
+    "Angola",
+    "Arabie saoudite",
+    "Bamingui-Bangoran",
+    "Bangui",
+    "Bria",
+    "Burkina Faso",
+    "Cameroun",
+    "Douala",
+    "France",
+    "Gabon",
+    "Haute-Kotto",
+    "Khartoum",
+    "Libye",
+    "Lobaye",
+    "Maroc",
+    "Mbaïki",
+    "Ndélé",
+    "Ouaka",
+    "Paoua",
+    "Paris",
+    "Rwanda",
+    "République centrafricaine",
+    "République démocratique du Congo",
+    "Soudan",
+    "Soudan du Sud",
+    "Tchad",
+    "Vakaga",
+    "États-Unis"
+   ],
+   "core_places": [],
+   "entities": [
+    "cour pénale internationale",
+    "faca",
+    "francois bozize",
+    "gspr",
+    "harouna douamba",
+    "ministere de la defense russe",
+    "minusca",
+    "touadera",
+    "upc"
+   ],
+   "place_pages": {
+    "Angola": [
+     17
+    ],
+    "Arabie saoudite": [
+     22,
+     27,
+     150
+    ],
+    "Bamingui-Bangoran": [
+     9,
+     12,
+     16,
+     25,
+     84,
+     88,
+     89
+    ],
+    "Bangui": [
+     2,
+     12,
+     14,
+     16,
+     19,
+     20,
+     55,
+     57
+    ],
+    "Bria": [
+     9,
+     13,
+     14
+    ],
+    "Burkina Faso": [
+     110
+    ],
+    "Cameroun": [
+     9,
+     19,
+     20
+    ],
+    "Douala": [
+     9
+    ],
+    "France": [
+     112,
+     113
+    ],
+    "Gabon": [
+     112
+    ],
+    "Haute-Kotto": [
+     9,
+     11
+    ],
+    "Khartoum": [
+     10,
+     150
+    ],
+    "Libye": [
+     109
+    ],
+    "Lobaye": [
+     13
+    ],
+    "Maroc": [
+     21
+    ],
+    "Mbaïki": [
+     17
+    ],
+    "Ndélé": [
+     2,
+     9,
+     10,
+     12,
+     13,
+     16,
+     26,
+     85
+    ],
+    "Ouaka": [
+     10,
+     21
+    ],
+    "Paoua": [
+     16,
+     133
+    ],
+    "Paris": [
+     110
+    ],
+    "Rwanda": [
+     21
+    ],
+    "République centrafricaine": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "République démocratique du Congo": [
+     2,
+     5,
+     17,
+     18,
+     21,
+     55,
+     134
+    ],
+    "Soudan": [
+     2,
+     5,
+     9,
+     10,
+     11,
+     13,
+     19,
+     21
+    ],
+    "Soudan du Sud": [
+     5
+    ],
+    "Tchad": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     136
+    ],
+    "Vakaga": [
+     81
+    ],
+    "États-Unis": [
+     109
+    ]
+   },
+   "entity_pages": {
+    "cour pénale internationale": [
+     11
+    ],
+    "faca": [
+     7,
+     11,
+     12,
+     14,
+     15,
+     16,
+     17,
+     57
+    ],
+    "francois bozize": [
+     2,
+     6,
+     8,
+     24,
+     25,
+     55,
+     56,
+     57
+    ],
+    "gspr": [
+     17
+    ],
+    "harouna douamba": [
+     26,
+     109,
+     110,
+     111,
+     112,
+     113
+    ],
+    "ministere de la defense russe": [
+     16
+    ],
+    "minusca": [
+     84
+    ],
+    "touadera": [
+     7,
+     24,
+     41,
+     123
+    ],
+    "upc": [
+     2,
+     10,
+     13,
+     14,
+     18,
+     21,
+     26,
+     29
+    ]
+   }
+  }
+ ]
+}

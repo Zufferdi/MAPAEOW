@@ -16,6 +16,15 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 ### Nathalie Yamb (`nathalie yamb`, PERSON, 10 mentions)
 - `240552481` · Nathalie Yamb · score 100.0 · Pandora Papers - SFM Corporate Services · officers — https://offshoreleaks.icij.org/nodes/240552481
 
+### Valery Zakharov (`valery zakharov`, PERSON, 8 mentions)
+- `56025562` · VALERY ZAKHAROV · score 100.0 · Paradise Papers - Malta corporate registry · officers · United States, Russia — https://offshoreleaks.icij.org/nodes/56025562
+
+### Midas Resources (`midas resources`, ORG, 8 mentions)
+- `10214442` · MIDAS RESOURCES LIMITED · score 100.0 · Panama Papers · Bahamas · entities · United Arab Emirates — https://offshoreleaks.icij.org/nodes/10214442
+- `20150083` · MIDAS RESOURCES LIMITED · score 100.0 · Bahamas Leaks · Bahamas · entities — https://offshoreleaks.icij.org/nodes/20150083
+- `20162392` · MINAS RESOURCES LTD. · score 93.3 · Bahamas Leaks · Bahamas · entities — https://offshoreleaks.icij.org/nodes/20162392
+- `223767` · Midway Resources Ltd. · score 90.3 · Offshore Leaks · Undetermined · entities · Latvia, British Virgin Islands — https://offshoreleaks.icij.org/nodes/223767
+
 ### Bois Rouge (Wood International) (`bois rouge`, ORG, 8 mentions)
 - `200500875` · WOOD INTERNATIONAL LLC · score 100.0 · Paradise Papers - Nevis corporate registry · Saint Kitts and Nevis · entities — https://offshoreleaks.icij.org/nodes/200500875
 - `30013296` · INTERNATIONAL WOODS LIMITED · score 97.3 · Paradise Papers - Bahamas corporate registry · Bahamas · entities · Bahamas — https://offshoreleaks.icij.org/nodes/30013296
@@ -29,15 +38,6 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `232329` · OM FINANCE LTD. · score 94.7 · Offshore Leaks · Undetermined · entities · British Virgin Islands, United Kingdom — https://offshoreleaks.icij.org/nodes/232329
 - `200140104` · Md Finance SA · score 94.7 · Paradise Papers - Nevis corporate registry · Saint Kitts and Nevis · entities — https://offshoreleaks.icij.org/nodes/200140104
 - `240371052` · MB FINANCE LIMITED · score 94.7 · Pandora Papers - Fidelity Corporate Services · British Virgin Islands · entities · British Virgin Islands — https://offshoreleaks.icij.org/nodes/240371052
-
-### Valery Zakharov (`valery zakharov`, PERSON, 7 mentions)
-- `56025562` · VALERY ZAKHAROV · score 100.0 · Paradise Papers - Malta corporate registry · officers · United States, Russia — https://offshoreleaks.icij.org/nodes/56025562
-
-### Midas Resources (`midas resources`, ORG, 7 mentions)
-- `10214442` · MIDAS RESOURCES LIMITED · score 100.0 · Panama Papers · Bahamas · entities · United Arab Emirates — https://offshoreleaks.icij.org/nodes/10214442
-- `20150083` · MIDAS RESOURCES LIMITED · score 100.0 · Bahamas Leaks · Bahamas · entities — https://offshoreleaks.icij.org/nodes/20150083
-- `20162392` · MINAS RESOURCES LTD. · score 93.3 · Bahamas Leaks · Bahamas · entities — https://offshoreleaks.icij.org/nodes/20162392
-- `223767` · Midway Resources Ltd. · score 90.3 · Offshore Leaks · Undetermined · entities · Latvia, British Virgin Islands — https://offshoreleaks.icij.org/nodes/223767
 
 ### Service K (`service k llc`, ORG, 7 mentions)
 - `200139821` · "Service.OK" Ltd · score 94.7 · Paradise Papers - Nevis corporate registry · Saint Kitts and Nevis · entities — https://offshoreleaks.icij.org/nodes/200139821
@@ -70,6 +70,13 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `20080880` · ACCORD MANAGEMENT LTD · score 91.4 · Bahamas Leaks · Bahamas · entities — https://offshoreleaks.icij.org/nodes/20080880
 - `200515327` · CONDOR MANAGEMENT LLC · score 91.4 · Paradise Papers - Nevis corporate registry · Saint Kitts and Nevis · entities — https://offshoreleaks.icij.org/nodes/200515327
 
+### Alexander Ivanov (`alexander ivanov`, PERSON, 4 mentions)
+- `56058019` · ALEXANDER IVANOV · score 100.0 · Paradise Papers - Malta corporate registry · officers · Russia — https://offshoreleaks.icij.org/nodes/56058019
+- `240053545` · ALEKSANDR IVANOV · score 100.0 · Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal) · officers · Russian Federation — https://offshoreleaks.icij.org/nodes/240053545
+- `240131836` · IVANOV ALEKSANDR · score 100.0 · Pandora Papers - Alpha Consulting · officers · Russia — https://offshoreleaks.icij.org/nodes/240131836
+- `240131277` · ALEKSANDR IVANOV · score 100.0 · Pandora Papers - Alpha Consulting · officers · Russia — https://offshoreleaks.icij.org/nodes/240131277
+- `12146434` · IVANOV ALEXANDR SEGEEVICH · score 97.1 · Panama Papers · officers · Russia — https://offshoreleaks.icij.org/nodes/12146434
+
 ### United World International (`united world international`, ORG, 3 mentions)
 - `149435` · UNITED WORLD INTERNATIONAL CORP. · score 91.2 · Offshore Leaks · British Virgin Islands · entities · British Virgin Islands — https://offshoreleaks.icij.org/nodes/149435
 - `10062447` · WORLD UNION INTERNATIONAL LIMITED · score 90.2 · Panama Papers · British Virgin Islands · entities · Hong Kong — https://offshoreleaks.icij.org/nodes/10062447
@@ -96,13 +103,6 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 
 ### Barrick Gold (`barrick gold`, ORG, 3 mentions)
 - `10003157` · GOLD BRICK COMPANY LIMITED · score 90.9 · Panama Papers · Samoa · entities · Panama — https://offshoreleaks.icij.org/nodes/10003157
-
-### Alexander Ivanov (`alexander ivanov`, PERSON, 3 mentions)
-- `56058019` · ALEXANDER IVANOV · score 100.0 · Paradise Papers - Malta corporate registry · officers · Russia — https://offshoreleaks.icij.org/nodes/56058019
-- `240053545` · ALEKSANDR IVANOV · score 100.0 · Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal) · officers · Russian Federation — https://offshoreleaks.icij.org/nodes/240053545
-- `240131836` · IVANOV ALEKSANDR · score 100.0 · Pandora Papers - Alpha Consulting · officers · Russia — https://offshoreleaks.icij.org/nodes/240131836
-- `240131277` · ALEKSANDR IVANOV · score 100.0 · Pandora Papers - Alpha Consulting · officers · Russia — https://offshoreleaks.icij.org/nodes/240131277
-- `12146434` · IVANOV ALEXANDR SEGEEVICH · score 97.1 · Panama Papers · officers · Russia — https://offshoreleaks.icij.org/nodes/12146434
 
 ### Omar el-Béchir (`omar bashir`, PERSON, 3 mentions)
 - `56047342` · OMAR BASHIR SHIBANI · score 100.0 · Paradise Papers - Malta corporate registry · officers · Libya — https://offshoreleaks.icij.org/nodes/56047342
@@ -278,10 +278,10 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 
 ## Wikidata
 
-### Groupe Wagner (`wagner group`, ORG, 119 mentions)
+### Groupe Wagner (`wagner group`, ORG, 123 mentions)
 - `Q105582728` · Wagner Group GmbH · score 100.0 · company based in Langenhagen, Germany — https://www.wikidata.org/wiki/Q105582728
 
-### Vladimir Poutine (`vladimir putin`, PERSON, 57 mentions)
+### Vladimir Poutine (`vladimir putin`, PERSON, 58 mentions)
 - `Q19300851` · Vladimir Poutine · score 100.0 · père du président russe Vladimir Poutine · 1911-02-23 — https://www.wikidata.org/wiki/Q19300851
 - `Q130234762` · Vladimir Putin Jr. · score 100.0 · alleged son of Vladimir Putin and Alina Kabaeva · 2019 — https://www.wikidata.org/wiki/Q130234762
 
@@ -295,6 +295,14 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q1739284` · Kremlin · score 100.0 · jeu de société — https://www.wikidata.org/wiki/Q1739284
 - `Q135104` · Le Kremlin-Bicêtre · score 100.0 · commune française du département du Val-de-Marne — https://www.wikidata.org/wiki/Q135104
 
+### Faustin-Archange Touadéra (`touadera`, PERSON, 19 mentions)
+- `Q57758` · Faustin-Archange Touadéra · score 100.0 · homme d’État centrafricain · 1957-04-21 — https://www.wikidata.org/wiki/Q57758
+
+### FACA (`faca`, ORG, 17 mentions)
+- `Q2862862` · Armée centrafricaine · score 100.0 · forces militaires de la République centrafricaine — https://www.wikidata.org/wiki/Q2862862
+- `Q17927056` · FANCA · score 100.0 · gène de l'espèce Homo sapiens — https://www.wikidata.org/wiki/Q17927056
+- `Q5448115` · Fiji Cycling Association · score 100.0 · national governing body of cycle racing in Fiji — https://www.wikidata.org/wiki/Q5448115
+
 ### Sergueï Lavrov (`sergey lavrov`, PERSON, 14 mentions)
 - `Q136613105` · Serguei Lavrov · score 100.0 · Russian basketball player (born 1971) · 1971-04-01 — https://www.wikidata.org/wiki/Q136613105
 - `Q73336885` · Sergei Lavrov · score 100.0 · researcher — https://www.wikidata.org/wiki/Q73336885
@@ -304,9 +312,6 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 
 ### Khalifa Haftar (`haftar`, PERSON, 14 mentions)
 - `Q2298768` · Khalifa Belqasim Haftar · score 100.0 · militaire libyen · 1943-11-07 — https://www.wikidata.org/wiki/Q2298768
-
-### Faustin-Archange Touadéra (`touadera`, PERSON, 14 mentions)
-- `Q57758` · Faustin-Archange Touadéra · score 100.0 · homme d’État centrafricain · 1957-04-21 — https://www.wikidata.org/wiki/Q57758
 
 ### African Initiative (`africa initiative`, ORG, 13 mentions)
 - `Q141178820` · African Initiative · score 100.0 · Russian disinformation operation — https://www.wikidata.org/wiki/Q141178820
@@ -325,6 +330,9 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q133756385` · Russian House · score 100.0 · Russian cultural centre in Fitzroy, Victoria, Australia — https://www.wikidata.org/wiki/Q133756385
 - `Q29890450` · Russian House · score 100.0 · residential building in Wassen in the canton of Uri, Switzerland — https://www.wikidata.org/wiki/Q29890450
 
+### Ndassima (`ndassima`, ORG, 10 mentions)
+- `Q96395135` · Ndassima · score 100.0 · mine d'or en république centrafricaine — https://www.wikidata.org/wiki/Q96395135
+
 ### Task Force Rusich (`task force rusich`, ORG, 10 mentions)
 - `Q113391513` · Groupe Roussitch · score 100.0 · unité militaire russe d'extrême droite — https://www.wikidata.org/wiki/Q113391513
 
@@ -335,22 +343,14 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 ### Assimi Goïta (`assimi goita`, PERSON, 9 mentions)
 - `Q98497406` · Assimi Goïta · score 100.0 · militaire et homme d'État malien · 1983-11-09 — https://www.wikidata.org/wiki/Q98497406
 
+### Afrique Media (`afrique media`, ORG, 9 mentions)
+- `Q125725987` · Afrique média · score 100.0 · média privé camerounais pro-Kremlin — https://www.wikidata.org/wiki/Q125725987
+
 ### Internet Research Agency (`internet research agency`, ORG, 9 mentions)
 - `Q19842818` · Internet Research Agency · score 100.0 · organisation russe de diffusion de propagande et de manipulation sur Internet — https://www.wikidata.org/wiki/Q19842818
 
-### Ndassima (`ndassima`, ORG, 9 mentions)
-- `Q96395135` · Ndassima · score 100.0 · mine d'or en république centrafricaine — https://www.wikidata.org/wiki/Q96395135
-
-### FACA (`faca`, ORG, 9 mentions)
-- `Q2862862` · Armée centrafricaine · score 100.0 · forces militaires de la République centrafricaine — https://www.wikidata.org/wiki/Q2862862
-- `Q17927056` · FANCA · score 100.0 · gène de l'espèce Homo sapiens — https://www.wikidata.org/wiki/Q17927056
-- `Q5448115` · Fiji Cycling Association · score 100.0 · national governing body of cycle racing in Fiji — https://www.wikidata.org/wiki/Q5448115
-
 ### JNIM (`jnim`, ORG, 8 mentions)
 - `Q28877411` · Groupe de soutien à l'islam et aux musulmans · score 100.0 · organisation militaire et terroriste africaine, d'idéologie salafiste djihadiste — https://www.wikidata.org/wiki/Q28877411
-
-### Afrique Media (`afrique media`, ORG, 8 mentions)
-- `Q125725987` · Afrique média · score 100.0 · média privé camerounais pro-Kremlin — https://www.wikidata.org/wiki/Q125725987
 
 ### Yulia Afanasyeva Berg (`yulia afanasyeva berg`, PERSON, 8 mentions)
 - `Q111080021` · Yulia Afanasieva · score 100.0 · Russian lobbyist · 1988-02-24 — https://www.wikidata.org/wiki/Q111080021
@@ -359,6 +359,10 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q90754` · redoute · score 100.0 · fort ou un système de fortification consistant généralement en un emplacement fortifié défensif à l’extérieur d’un fort plus grand — https://www.wikidata.org/wiki/Q90754
 - `Q114038008` · Redut (SMP) · score 100.0 · Russian Private Military and Security Company — https://www.wikidata.org/wiki/Q114038008
 - `Q65172567` · Redut · score 100.0 · stream in Moscow Oblast, Russia — https://www.wikidata.org/wiki/Q65172567
+
+### Valery Zakharov (`valery zakharov`, PERSON, 8 mentions)
+- `Q29865097` · Valery Zakharov · score 100.0 · Russian scientist · 1955-03-21 — https://www.wikidata.org/wiki/Q29865097
+- `Q86662276` · Valery P Zakharov · score 100.0 · researcher — https://www.wikidata.org/wiki/Q86662276
 
 ### Diamville (`diamville`, ORG, 8 mentions)
 - `Q115917601` · Diamville · score 100.0 · Central African Republic diamond company — https://www.wikidata.org/wiki/Q115917601
@@ -376,12 +380,14 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q3191393` · KGB · score 100.0 · jeu vidéo de 1992 — https://www.wikidata.org/wiki/Q3191393
 - `Q1718628` · KGB · score 100.0 · groupe de musique américain — https://www.wikidata.org/wiki/Q1718628
 
+### Hassan Bouba (`hassan bouba`, PERSON, 7 mentions)
+- `Q112083123` · Hassan Bouba · score 100.0 · homme politique centrafricain — https://www.wikidata.org/wiki/Q112083123
+
+### MINUSCA (`minusca`, ORG, 7 mentions)
+- `Q16664777` · mission multidimensionnelle intégrée des Nations unies pour la stabilisation en Centrafrique · score 100.0 · opération onusienne de maintien de la paix — https://www.wikidata.org/wiki/Q16664777
+
 ### Opération Barkhane (`barkhane`, ORG, 7 mentions)
 - `Q17354007` · opération Barkhane · score 100.0 · opération militaire française au Sahel — https://www.wikidata.org/wiki/Q17354007
-
-### Valery Zakharov (`valery zakharov`, PERSON, 7 mentions)
-- `Q29865097` · Valery Zakharov · score 100.0 · Russian scientist · 1955-03-21 — https://www.wikidata.org/wiki/Q29865097
-- `Q86662276` · Valery P Zakharov · score 100.0 · researcher — https://www.wikidata.org/wiki/Q86662276
 
 ### Ivan Maslov (`ivan maslov`, PERSON, 7 mentions)
 - `Q4177517` · Pyotr Yefremov · score 100.0 · Russian literary historian (1830–1907) · 1830-11-02 — https://www.wikidata.org/wiki/Q4177517
@@ -395,9 +401,6 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 
 ### Alabuga Start (`alabuga start`, ORG, 6 mentions)
 - `Q135413159` · Alabuga Start · score 100.0 — https://www.wikidata.org/wiki/Q135413159
-
-### MINUSCA (`minusca`, ORG, 6 mentions)
-- `Q16664777` · mission multidimensionnelle intégrée des Nations unies pour la stabilisation en Centrafrique · score 100.0 · opération onusienne de maintien de la paix — https://www.wikidata.org/wiki/Q16664777
 
 ### Talibans (`taliban`, ORG, 6 mentions)
 - `Q42418` · taliban · score 100.0 · faction armée afghane fondamentaliste islamique majoritaire pashtoune — https://www.wikidata.org/wiki/Q42418
@@ -479,14 +482,18 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q1516899` · Bancroft · score 100.0 · ville américaine de l'État de l'Idaho — https://www.wikidata.org/wiki/Q1516899
 - `Q623473` · Bancroft · score 100.0 · cratère lunaire — https://www.wikidata.org/wiki/Q623473
 
-### Hassan Bouba (`hassan bouba`, PERSON, 4 mentions)
-- `Q112083123` · Hassan Bouba · score 100.0 · homme politique centrafricain — https://www.wikidata.org/wiki/Q112083123
-
 ### Abdourahamane Tchiani (`abdourahamane tchiani`, PERSON, 4 mentions)
 - `Q120965176` · Abdourahamane Tchiani · score 100.0 · militaire et homme d'État nigérien · 1961 — https://www.wikidata.org/wiki/Q120965176
 
 ### Alexandre Loukachenko (`alexander lukashenko`, PERSON, 4 mentions)
 - `Q117348276` · Alexander Lukashenko · score 100.0 · Date of Birth: 28 APR 1976, Gender: male, Country: Belarus · 1976-04-28 — https://www.wikidata.org/wiki/Q117348276
+
+### Alexander Ivanov (`alexander ivanov`, PERSON, 4 mentions)
+- `Q17198200` · Alexander Ivanov · score 100.0 · chanteur biélorusse (29 octobre 1994-) · 1994-10-29 — https://www.wikidata.org/wiki/Q17198200
+- `Q2118320` · Alexander Ivanov · score 100.0 · collectionneur d'art russe · 1962-10-27 — https://www.wikidata.org/wiki/Q2118320
+- `Q21518120` · Alexander O. Ivanov · score 100.0 · paléontologue russe · 1959-12-24 — https://www.wikidata.org/wiki/Q21518120
+- `Q2833146` · Alexander Ivanov · score 100.0 · joueur d'échecs américain · 1956-05-01 — https://www.wikidata.org/wiki/Q2833146
+- `Q76829` · Alexandre Ivanov · score 100.0 · peintre russe · 1806-07-16 — https://www.wikidata.org/wiki/Q76829
 
 ### GlobUS (`globus`, ORG, 4 mentions)
 - `Q71072288` · Globus · score 100.0 · magazine (1861–1910) — https://www.wikidata.org/wiki/Q71072288
@@ -555,13 +562,6 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 
 ### El Hadj Ag Gamou (`elhadj gamou`, PERSON, 3 mentions)
 - `Q16011279` · El Hadj Ag Gamou · score 100.0 · militaire touareg malien · 1964 — https://www.wikidata.org/wiki/Q16011279
-
-### Alexander Ivanov (`alexander ivanov`, PERSON, 3 mentions)
-- `Q17198200` · Alexander Ivanov · score 100.0 · chanteur biélorusse (29 octobre 1994-) · 1994-10-29 — https://www.wikidata.org/wiki/Q17198200
-- `Q2118320` · Alexander Ivanov · score 100.0 · collectionneur d'art russe · 1962-10-27 — https://www.wikidata.org/wiki/Q2118320
-- `Q21518120` · Alexander O. Ivanov · score 100.0 · paléontologue russe · 1959-12-24 — https://www.wikidata.org/wiki/Q21518120
-- `Q2833146` · Alexander Ivanov · score 100.0 · joueur d'échecs américain · 1956-05-01 — https://www.wikidata.org/wiki/Q2833146
-- `Q76829` · Alexandre Ivanov · score 100.0 · peintre russe · 1806-07-16 — https://www.wikidata.org/wiki/Q76829
 
 ### Yana Nikitina (`yana nikitina`, PERSON, 3 mentions)
 - `Q18405867` · Yana Vitalyevna Nikitina · score 100.0 · actrice azérie · 1975-08-15 — https://www.wikidata.org/wiki/Q18405867

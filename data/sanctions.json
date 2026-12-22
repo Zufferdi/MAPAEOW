@@ -533,6 +533,40 @@
     }
    ]
   },
+  "lengo songo": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-RaGmn2VSDYCdMZ4YxtdSut",
+     "name": "Radio Centrafricaine Lengo Sengo",
+     "schema": "Company",
+     "score": 100.0,
+     "countries": [
+      "cf",
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Monaco National Fund Freezing List",
+      "UK FCDO Sanctions List",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Radio Lengo Sengo est une station de radio centrafricaine qui mène des opérations d'influence en ligne pour le compte du groupe Wagner. Son objectif ultime est de manipuler l'opinion publique. Cette entreprise mène des campagnes de désinformation et promeut la présence du groupe Wagner en République centrafricaine (RCA). Radio Lengo Sengo est financée par Lobaye Invest, une société privée précédemment liée à Yevgeny Prigozhin et liée au groupe Wagner qui sert de couverture à ses activités en RCA. Le groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l'homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. Radio Lengo Sengo porte la responsabilité de soutenir et d'encourager les agissements du groupe Wagner en RCA",
+      "2023/430 (OJ L59I)",
+      "613/2025 - вчинення іноземною державою, іноземною юридичною особою, юридичною особою, яка знаходиться під контролем іноземної юридичної особи чи фізичної особи-нерезидента, іноземцем, особою без громадянства, а також суб’єктами, які здійснюють терористичну діяльність, дій, зазначених у пункті 1 частини першої цієї статті, стосовно іншої іноземної держави, громадян чи юридичних осіб останньої - active - 2025-08-23 - 2035-08-23",
+      "HR - 2024/2999 (OJ L03122024) - 2023-02-25",
+      "\"Radio Lengo Sengo est une station de radio centrafricaine qui mène des opérations d’influence en ligne pour le compte du groupe Wagner. Son objectif ultime est de manipuler l’opinion publique. Cette entreprise mène des campagnes de désinformation et promeut la présence du groupe Wagner en République centrafricaine (RCA). Radio Lengo Sengo est financée par Lobaye Invest, une société privée précédemment liée à Yevgeny Prigozhin et liée au groupe Wagner qui sert de couverture à ses activités en RCA.\r\nLe groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA.\r\nRadio Lengo Sengo porte la responsabilité de soutenir et d’encourager les agissements du groupe Wagner en RCA.\""
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-RaGmn2VSDYCdMZ4YxtdSut/"
+    }
+   ]
+  },
   "maxim shugaley": {
    "status": "confirmed",
    "matches": [
@@ -600,71 +634,6 @@
     }
    ]
   },
-  "lengo songo": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-RaGmn2VSDYCdMZ4YxtdSut",
-     "name": "Radio Centrafricaine Lengo Sengo",
-     "schema": "Company",
-     "score": 100.0,
-     "countries": [
-      "cf",
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "UK FCDO Sanctions List",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2024/2999 du 02/12/2024 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2025/2471 du 04/12/2025 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Radio Lengo Sengo est une station de radio centrafricaine qui mène des opérations d'influence en ligne pour le compte du groupe Wagner. Son objectif ultime est de manipuler l'opinion publique. Cette entreprise mène des campagnes de désinformation et promeut la présence du groupe Wagner en République centrafricaine (RCA). Radio Lengo Sengo est financée par Lobaye Invest, une société privée précédemment liée à Yevgeny Prigozhin et liée au groupe Wagner qui sert de couverture à ses activités en RCA. Le groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l'homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. Radio Lengo Sengo porte la responsabilité de soutenir et d'encourager les agissements du groupe Wagner en RCA",
-      "2023/430 (OJ L59I)",
-      "613/2025 - вчинення іноземною державою, іноземною юридичною особою, юридичною особою, яка знаходиться під контролем іноземної юридичної особи чи фізичної особи-нерезидента, іноземцем, особою без громадянства, а також суб’єктами, які здійснюють терористичну діяльність, дій, зазначених у пункті 1 частини першої цієї статті, стосовно іншої іноземної держави, громадян чи юридичних осіб останньої - active - 2025-08-23 - 2035-08-23",
-      "HR - 2024/2999 (OJ L03122024) - 2023-02-25",
-      "\"Radio Lengo Sengo est une station de radio centrafricaine qui mène des opérations d’influence en ligne pour le compte du groupe Wagner. Son objectif ultime est de manipuler l’opinion publique. Cette entreprise mène des campagnes de désinformation et promeut la présence du groupe Wagner en République centrafricaine (RCA). Radio Lengo Sengo est financée par Lobaye Invest, une société privée précédemment liée à Yevgeny Prigozhin et liée au groupe Wagner qui sert de couverture à ses activités en RCA.\r\nLe groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA.\r\nRadio Lengo Sengo porte la responsabilité de soutenir et d’encourager les agissements du groupe Wagner en RCA.\""
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-RaGmn2VSDYCdMZ4YxtdSut/"
-    }
-   ]
-  },
-  "nathalie yamb": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "Q79076564",
-     "name": "Nathalie YAMB",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ch",
-      "cm"
-     ],
-     "birth_date": "1969-07-22",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List"
-     ],
-     "sanctions": [
-      "(UE) 2025/1278 du 26/06/2025 (UE Russie - Activités déstabilisatrices - R (UE) 2024/2642) - Nathalie Yamb est une influençeuse sur les médias sociaux. Depuis le sommet de Sotchi auquel elle a assisté en 2019, Nathalie Yamb soutient ouvertement la Russie, adoptant le langage de Moscou et prenant notamment pour cible la France et l’Occident, dans le but de les évincer du continent africain. Elle entretient des liens spécifiques avec l’AFRIC, une organisation liée à des sociétés militaires privées russes. Par conséquent, Nathalie Yamb soutient des actions et des politiques imputables au gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité de l’Union ou de ses États membres en recourant à la manipulation de l’information.",
-      "2025/1278 (OJ L26062025)",
-      "\"Nathalie Yamb est une influenceuse sur les médias sociaux. Depuis le sommet de Sotchi auquel elle a assisté en 2019, Nathalie Yamb soutient ouvertement la Russie, adoptant le langage de Moscou et prenant notamment pour cible la France et l’Occident, dans le but de les évincer du continent africain. Elle entretient des liens spécifiques avec l’AFRIC, une organisation liée à des sociétés militaires privées russes.\r\nPar conséquent, Nathalie Yamb soutient des actions et des politiques imputables au gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité de l’Union ou de ses États membres en recourant à la manipulation de l’information.\"",
-      "Nathalie Yamb is a social media influencer. Since the Sochi summit she attended in 2019, Nathalie Yamb has been an outspoken supporter of Russia, adopting Moscow’s language and targeting France and the West in particular, with a view to ousting them from the African continent. She has specific ties with AFRIC, an organisation linked to Russian private military companies. Therefore, Nathalie Yamb is supporting actions or policies attributable to the Government of the Russian Federation which undermine or threaten democracy, the rule of law, stability or security in the Union or in its Member States by engaging in the use of information manipulation. - 2025-06-26",
-      "RUSDA - 2025/1278 (OJ L26062025) - 2025-06-26"
-     ],
-     "url": "https://www.opensanctions.org/entities/Q79076564/"
-    }
-   ]
-  },
   "evro polis": {
    "status": "confirmed",
    "matches": [
@@ -698,6 +667,37 @@
       "2021/2194 (OJ L445I)"
      ],
      "url": "https://www.opensanctions.org/entities/NK-NsGS9qdjwtNXVGp86jcbya/"
+    }
+   ]
+  },
+  "nathalie yamb": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "Q79076564",
+     "name": "Nathalie YAMB",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "ch",
+      "cm"
+     ],
+     "birth_date": "1969-07-22",
+     "datasets": [
+      "Belgian Financial Sanctions",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Monaco National Fund Freezing List"
+     ],
+     "sanctions": [
+      "(UE) 2025/1278 du 26/06/2025 (UE Russie - Activités déstabilisatrices - R (UE) 2024/2642) - Nathalie Yamb est une influençeuse sur les médias sociaux. Depuis le sommet de Sotchi auquel elle a assisté en 2019, Nathalie Yamb soutient ouvertement la Russie, adoptant le langage de Moscou et prenant notamment pour cible la France et l’Occident, dans le but de les évincer du continent africain. Elle entretient des liens spécifiques avec l’AFRIC, une organisation liée à des sociétés militaires privées russes. Par conséquent, Nathalie Yamb soutient des actions et des politiques imputables au gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité de l’Union ou de ses États membres en recourant à la manipulation de l’information.",
+      "2025/1278 (OJ L26062025)",
+      "\"Nathalie Yamb est une influenceuse sur les médias sociaux. Depuis le sommet de Sotchi auquel elle a assisté en 2019, Nathalie Yamb soutient ouvertement la Russie, adoptant le langage de Moscou et prenant notamment pour cible la France et l’Occident, dans le but de les évincer du continent africain. Elle entretient des liens spécifiques avec l’AFRIC, une organisation liée à des sociétés militaires privées russes.\r\nPar conséquent, Nathalie Yamb soutient des actions et des politiques imputables au gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité de l’Union ou de ses États membres en recourant à la manipulation de l’information.\"",
+      "Nathalie Yamb is a social media influencer. Since the Sochi summit she attended in 2019, Nathalie Yamb has been an outspoken supporter of Russia, adopting Moscow’s language and targeting France and the West in particular, with a view to ousting them from the African continent. She has specific ties with AFRIC, an organisation linked to Russian private military companies. Therefore, Nathalie Yamb is supporting actions or policies attributable to the Government of the Russian Federation which undermine or threaten democracy, the rule of law, stability or security in the Union or in its Member States by engaging in the use of information manipulation. - 2025-06-26",
+      "RUSDA - 2025/1278 (OJ L26062025) - 2025-06-26"
+     ],
+     "url": "https://www.opensanctions.org/entities/Q79076564/"
     }
    ]
   },
@@ -814,6 +814,29 @@
     }
    ]
   },
+  "cour pénale internationale": {
+   "status": "candidate",
+   "matches": [
+    {
+     "os_id": "NK-9Jzh8ePUVqcjLfLQNUHqbd",
+     "name": "International Criminal Court",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "nl"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)"
+     ],
+     "sanctions": [
+      "ICC-EO14203 - Executive Order 14203 (ICC) - 2026-10-09"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-9Jzh8ePUVqcjLfLQNUHqbd/"
+    }
+   ]
+  },
   "afric": {
    "status": "confirmed",
    "matches": [
@@ -905,6 +928,52 @@
       "Mercury LLC is a private company involved in the oil and gas sector in Syria. In December 2019, the Syrian parliament approved a contract granting Mercury LLC the right to develop oil and gas in Syria, including in oilfields in the regime-controlled areas in Northeast Syria and a gas field in the north of Damascus. Thus, it benefits from or supports the former al-Assad regime. - 2021-12-13"
      ],
      "url": "https://www.opensanctions.org/entities/NK-c2xd9dQMLRZtF5JHcaNnxC/"
+    }
+   ]
+  },
+  "francois bozize": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "Q57452",
+     "name": "FRANCOIS YANGOUVONDA BOZIZE",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "cf",
+      "ga",
+      "ss",
+      "ug"
+     ],
+     "birth_date": "1946-10-14;1948-12-16",
+     "datasets": [
+      "Argentina RePET Sanctions",
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "EU Consolidated Travel Bans",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Hong Kong Targeted Financial Sanctions (Cap. 537)",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "South Africa Targeted Financial Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "UN Security Council Consolidated Sanctions",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine SFMS Blacklist"
+     ],
+     "sanctions": [
+      "\"(UE) 2018/325 du 05/03/2018 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - (UE) 1276/2014 du 01/12/2014 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - (UE) 691/2014 du 23/06/2014 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - Décision du comité des sanctions des Nations Unies du 09/05/2014 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - (UE) 2017/906 du 29/05/2017 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - Fils de Martine Kofio - depuis le coup d'État du 24 mars 2013, Bozizé a apporté un appui matériel et financier à des miliciens qui s'emploient à faire dérailler la transition en cours et à le ramener au pouvoir. François Bozizé a, en liaison avec ses partisans, encouragé l'attaque du 05/12/2013 contre Bangui. La situation en République centrafricaine s'est rapidement détériorée après cette attaque des forces antibalaka qui a fait 700 morts. Depuis lors, il poursuit ses opérations de déstabilisation et s'efforce de fédérer les milices antibalaka pour entretenir les tensions dans la capitale de la République centrafricaine. Il a tenté de réorganiser de nombreux éléments des forces armées centrafricaines qui s'étaient dispersés dans la campagne après le coup d'État. Les forces qui lui sont loyales participent désormais aux représailles menées contre la population musulmane du pays - il a demandé à ses milices de poursuivre les atrocités contre le régime actuel et les islamistes\nLa date de naissance 16/12/1948 à Izo, Soudan du Sud, est associée uniquement à l'alias Samuel Peter Mudde\"",
+      "2014-05-09",
+      "2018/325 (OJ L63) - 2020/1171 (OJ L260)",
+      "2127 (Central African Republic)",
+      "Bozize was listed on 9 May 2014 pursuant to paragraph 36 of resolution 2134 (2014) as ‘engaging in or providing support for acts that undermine the peace, stability or security of CAR’ - In liaison with his supporters, Bozize encouraged the attack of 5 December 2013 on Bangui. Since then, he has continued trying to run destabilization operations in order to maintain tensions in the capital of CAR. Bozize reportedly created the anti-Balaka militia group before he fled the CAR on March 24, 2013. In a communique, Bozize called on his militia to pursue the atrocities against the current regime and the Islamists. Bozize reportedly provided financial and material support to militiamen who are working to destabilize the ongoing transition and to bring Bozize back to power. The bulk of the anti-Balaka are from the Central African Armed Forces who dispersed into the countryside after the coup d'état and were subsequently reorganized by Bozize. Bozize and his supporters control more than half the anti-Balaka units. Forces loyal to Bozize were armed with assault rifles, mortars and rocket-launchers and they have become increasingly involved in reprisal attacks against CAR's Muslim population. The situation in CAR deteriorated rapidly after the December 5, 2013, attack in Bangui by anti-Balaka forces that left over 700 people dead - 2014-06-24"
+     ],
+     "url": "https://www.opensanctions.org/entities/Q57452/"
     }
    ]
   },
@@ -1023,6 +1092,71 @@
       "Autonomous (Russia) - 2024-02-24"
      ],
      "url": "https://www.opensanctions.org/entities/NK-9iEp7sqxGYKEzvhd2qyeWC/"
+    }
+   ]
+  },
+  "valery zakharov": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "Q120851503",
+     "name": "Valery Nikolaevich ZAKHAROV",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "cf",
+      "ru"
+     ],
+     "birth_date": "1970-01-12",
+     "datasets": [
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Consolidated Travel Bans",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Latvia FIU Sanctions and Asset Freezes",
+      "Monaco National Fund Freezing List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2021/2195 du 13/12/2021 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Valery Zakharov, ancien membre du Service fédéral de sécurité de la Fédération de Russie (FSB), est l'ancien conseiller pour la sécurité auprès du président de la République centrafricaine (RCA). Il est un personnage clé de la structure de commandement du groupe Wagner et maintient des liens étroits avec les autorités russes. Compte tenu de la position influente qu'il a exercée en RCA et de son rôle de premier plan au sein du groupe Wagner, Valery Zakharov est responsable de graves atteintes aux droits de l'homme commises par le groupe Wagner en RCA, dont des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires. Cela inclut l'assassinat de trois journalistes russes en 2018, dont la sécurité relevait de la responsabilité de Valery Zakharov.",
+      "116/2023 - active - 2023-02-26 - 2033-02-26",
+      "2020/1998 - Persona iekļauta sankciju sarakstā - 2024-04-17",
+      "2023/2722 (OJ L05122023)",
+      "CAR - Executive Order 13667 (CAR) - 2023-01-26"
+     ],
+     "url": "https://www.opensanctions.org/entities/Q120851503/"
+    }
+   ]
+  },
+  "midas resources": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-cfkU2bTQAFc4aXLNS63gR4",
+     "name": "Midas Ressources SARLU",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "cf",
+      "ru"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Canadian Consolidated Autonomous Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "772/2023 - active - 2023-11-23 - 2033-11-23",
+      "RUSSIA-EO14024 - Executive Order 14024 (Russia) - 2023-06-27",
+      "Russia / Russie - 1, Part 2 - 2025-03-01"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-cfkU2bTQAFc4aXLNS63gR4/"
     }
    ]
   },
@@ -1327,71 +1461,6 @@
     }
    ]
   },
-  "valery zakharov": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "Q120851503",
-     "name": "Valery Nikolaevich ZAKHAROV",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "cf",
-      "ru"
-     ],
-     "birth_date": "1970-01-12",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Consolidated Travel Bans",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Latvia FIU Sanctions and Asset Freezes",
-      "Monaco National Fund Freezing List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2021/2195 du 13/12/2021 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Valery Zakharov, ancien membre du Service fédéral de sécurité de la Fédération de Russie (FSB), est l'ancien conseiller pour la sécurité auprès du président de la République centrafricaine (RCA). Il est un personnage clé de la structure de commandement du groupe Wagner et maintient des liens étroits avec les autorités russes. Compte tenu de la position influente qu'il a exercée en RCA et de son rôle de premier plan au sein du groupe Wagner, Valery Zakharov est responsable de graves atteintes aux droits de l'homme commises par le groupe Wagner en RCA, dont des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires. Cela inclut l'assassinat de trois journalistes russes en 2018, dont la sécurité relevait de la responsabilité de Valery Zakharov.",
-      "116/2023 - active - 2023-02-26 - 2033-02-26",
-      "2020/1998 - Persona iekļauta sankciju sarakstā - 2024-04-17",
-      "2023/2722 (OJ L05122023)",
-      "CAR - Executive Order 13667 (CAR) - 2023-01-26"
-     ],
-     "url": "https://www.opensanctions.org/entities/Q120851503/"
-    }
-   ]
-  },
-  "midas resources": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-cfkU2bTQAFc4aXLNS63gR4",
-     "name": "Midas Ressources SARLU",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "cf",
-      "ru"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Canadian Consolidated Autonomous Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "772/2023 - active - 2023-11-23 - 2033-11-23",
-      "RUSSIA-EO14024 - Executive Order 14024 (Russia) - 2023-06-27",
-      "Russia / Russie - 1, Part 2 - 2025-03-01"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-cfkU2bTQAFc4aXLNS63gR4/"
-    }
-   ]
-  },
   "ivan maslov": {
    "status": "confirmed",
    "matches": [
@@ -1425,6 +1494,50 @@
       "Ivan Maslov was the head of the Wagner Group in Mali, whose presence in the country has expanded since late 2021. Wagner’s presence in Mali has posed a threat to the peace, security and stability of the country. In particular, Wagner mercenaries have been involved in acts of violence and multiple human rights abuses in Mali, including extrajudicial killings, such as the “Moura massacre” at the end of March 2022. The Wagner Group withdrew from Mali in June 2025 to be replaced by Africa Corps, the latter reportedly reintegrating most of Wagner’s personnel. Africa Corps is referred to by Russia’s defence ministry as “the successor to the former Wagner mercenary group”. Between 2025 and 2026, Africa Corps continued to deploy armoured convoys and rotating troops in Mali. In 2026, Ivan Maslov is identified as being in charge of Africa Corps military operations in the north of Mali, where most former Wagner fighters are based. Recent reports confirm increasing incidents of Africa Corps-perpetrated rape, torture, beheadings, mutilation, and summary executions, especially across northern Mali. As the local head of the Africa Corps, Ivan Maslov is therefore responsible for actions that threaten the peace, security and stability of Mali. Ivan Maslov is also involved in planning and directing acts in Mali that constitute human rights abuses. - 2023-02-25"
      ],
      "url": "https://www.opensanctions.org/entities/Q120853457/"
+    }
+   ]
+  },
+  "lra": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-PvDQVbwc4rjUy9awbAdyAH",
+     "name": "Lord's Resistance Army",
+     "schema": "Organization",
+     "score": 100.0,
+     "countries": [
+      "cd",
+      "cf"
+     ],
+     "birth_date": "",
+     "datasets": [
+      "Argentina RePET Sanctions",
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Hong Kong Targeted Financial Sanctions (Cap. 537)",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "South Africa Targeted Financial Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "UN Security Council Consolidated Sanctions",
+      "US Department of State Terrorist Exclusion",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine SFMS Blacklist"
+     ],
+     "sanctions": [
+      "2016-03-07",
+      "2016/354 (OJ L67)",
+      "2127 (Central African Republic)",
+      "A émergé dans le nord de l'Ouganda dans les années 80. A enlevé, tué et mutilé des milliers de civils en Afrique centrale, dont des centaines en République centrafricaine. Son chef est Joseph Kony - Inscrite pour s'être livrée ou avoir apporté un appui à des actes qui compromettent la paix, la stabilité ou la sécurité en République centrafricaine  - Pour y avoir préparé, donné l'ordre de commettre ou commis des actes contraires au droit international des droits de l'homme ou au droit international humanitaire ou constituant des atteintes aux droits de l'homme ou des violations de ces droits, notamment des violences sexuelles, attaques dirigées contre des civils, attentats à motivation ethnique ou religieuse, attentats commis contre des écoles et des hôpitaux, enlèvements, déplacements forcés , pour avoir recruté ou utilisé des enfants dans le conflit armé du pays, en violation du droit international et pour avoir apporté un appui à des groupes armés ou à des réseaux criminels par l'exploitation illégale ou le trafic de ressources naturelles de la République centrafricaine telles que les diamants, l'or, les espèces sauvages ou les produits qui en sont tirés.",
+      "CAF - 2017/906 (OJ L139) - 2016-03-07"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-PvDQVbwc4rjUy9awbAdyAH/"
     }
    ]
   },
@@ -1534,6 +1647,38 @@
     }
    ]
   },
+  "harouna douamba": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-R7FCHb48NX4uiMyiQuq9X2",
+     "name": "Harouna DOUAMBA",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "ci"
+     ],
+     "birth_date": "1973-01-08",
+     "datasets": [
+      "Belgian Financial Sanctions",
+      "EU Consolidated Travel Bans",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Monaco National Fund Freezing List",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE) 2024/3188 du 16/12/2024 (UE Russie - Activités déstabilisatrices - R (UE) 2024/2642) - Harouna Douamba est un homme d'affaires ivoirien et le chef d'un réseau de désinformation pro-russe et anti-occidental en République centrafricaine (RCA) et au Burkina Faso. En 2011, M. Douamba a fondé en RCA une organisation non gouvernementale appelée “Aimons Notre Afrique” (ANACOM). Cette organisation a bénéficié d'un financement de Lobaye Invest, qui a été associée au groupe Wagner. En 2022, Harouna Douamba a créé le Groupe Panafricain pour le Commerce et l'Investissement (GPCI) au Burkina Faso. Le GPCI a été impliqué dans des opérations d'influence clandestines. Les réseaux de désinformation de Harouna Douamba ont été démantelés par Meta en mai 2021 et, plus tard, en mai 2023. Néanmoins, les groupes de désinformation liés au GPCI sont toujours actifs et mènent des campagnes de désinformation structurées et coordonnées, en recourant à un vaste réseau de chaînes d'information. Ces campagnes visent en particulier la France, y compris au moyen d'accusations de conspiration, de terrorisme, d'opérations de déstabilisation ou de préparation de coups d'État à l'encontre de l'Union ou de ses États membres. Par conséquent, Harouna Douamba soutient et met en œuvre des actions ou des politiques du gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l'état de droit, la stabilité ou la sécurité d'un État membre ou d'un pays tiers en organisant et en dirigeant l'utilisation de la manipulation coordonnée de l'information et de l'ingérence, et en participant, directement ou indirectement, à une telle utilisation, en la soutenant et en la facilitant de quelque autre manière.",
+      "2024/3188 (OJ L16122024)",
+      "471/2025 - рішення та регламенти Ради Європейського Союзу щодо забезпечення національних інтересів та національної безпеки України - active - 2025-07-08 - 2035-07-08",
+      "Council Decision concerning restrictive measures in view of Russia’s destabilising activities",
+      "\"Harouna Douamba est un homme d’affaires ivoirien et le chef d’un réseau de désinformation pro-russe et anti-occidental en République centrafricaine (RCA) et au Burkina Faso.\r\nEn 2011, M. Douamba a fondé en RCA une organisation non gouvernementale appelée “Aimons Notre Afrique” (ANACOM). Cette organisation a bénéficié d’un financement de Lobaye Invest, qui a été associée au groupe Wagner. En 2022, Harouna Douamba a créé le Groupe Panafricain pour le Commerce et l’Investissement (GPCI) au Burkina Faso. Le GPCI a été impliqué dans des opérations d’influence clandestines.\r\nLes réseaux de désinformation de Harouna Douamba ont été démantelés par Meta en mai 2021 et, plus tard, en mai 2023. Néanmoins, les groupes de désinformation liés au GPCI sont toujours actifs et mènent des campagnes de désinformation structurées et coordonnées, en recourant à un vaste réseau de chaînes d’information. Ces campagnes visent en particulier la France, y compris au moyen d’accusations de conspiration, de terrorisme, d’opérations de déstabilisation ou de préparation de coups d’État à l’encontre de l’Union ou de ses États membres.\r\nPar conséquent, Harouna Douamba soutient et met en œuvre des actions ou des politiques du gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité d’un État membre ou d’un pays tiers en organisant et en dirigeant l’utilisation de la manipulation coordonnée de l’information et de l’ingérence, et en participant, directement ou indirectement, à une telle utilisation, en la soutenant et en la facilitant de quelque autre manière.\""
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-R7FCHb48NX4uiMyiQuq9X2/"
+    }
+   ]
+  },
   "m-invest": {
    "status": "confirmed",
    "matches": [
@@ -1567,29 +1712,6 @@
       "HR - 2024/2999 (OJ L03122024) - 2023-02-25"
      ],
      "url": "https://www.opensanctions.org/entities/NK-e73udRQAFzxfRoqhqd3FRd/"
-    }
-   ]
-  },
-  "cour pénale internationale": {
-   "status": "candidate",
-   "matches": [
-    {
-     "os_id": "NK-9Jzh8ePUVqcjLfLQNUHqbd",
-     "name": "International Criminal Court",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "nl"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)"
-     ],
-     "sanctions": [
-      "ICC-EO14203 - Executive Order 14203 (ICC) - 2026-10-09"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-9Jzh8ePUVqcjLfLQNUHqbd/"
     }
    ]
   },
@@ -1682,6 +1804,52 @@
       "2002-05-30"
      ],
      "url": "https://www.opensanctions.org/entities/NK-ncB6saL459UrpWpopB8bsR/"
+    }
+   ]
+  },
+  "joseph kony": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "Q104419",
+     "name": "Joseph KONY",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "cd",
+      "cf",
+      "sd",
+      "ug"
+     ],
+     "birth_date": "1959;1960;1961-01-01;1961-07;1961-08;1963-04;1964-04;1964-09-18;1965",
+     "datasets": [
+      "Argentina RePET Sanctions",
+      "Australian Sanctions Consolidated List",
+      "Belgian Financial Sanctions",
+      "EU Consolidated Travel Bans",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Hong Kong Targeted Financial Sanctions (Cap. 537)",
+      "Japan MOF Economic Sanctions and List of Designated Persons",
+      "Monaco National Fund Freezing List",
+      "South Africa Targeted Financial Sanctions",
+      "Switzerland SECO Sanctions/Embargoes",
+      "Taiwan Strategic High-Tech Commodities Entity List",
+      "UK FCDO Sanctions List",
+      "UN Security Council Consolidated Sanctions",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine SFMS Blacklist"
+     ],
+     "sanctions": [
+      "2016-03-07",
+      "2016/354 (OJ L67)",
+      "2127 (Central African Republic)",
+      "CAF - 2017/906 (OJ L139) - 2016-03-07",
+      "CAR - 2016-03-07"
+     ],
+     "url": "https://www.opensanctions.org/entities/Q104419/"
     }
    ]
   },
@@ -1785,38 +1953,6 @@
       "2022-02-26"
      ],
      "url": "https://www.opensanctions.org/entities/NK-kNULoiM7XfTYeWLtTZ4UHg/"
-    }
-   ]
-  },
-  "harouna douamba": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-R7FCHb48NX4uiMyiQuq9X2",
-     "name": "Harouna DOUAMBA",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "ci"
-     ],
-     "birth_date": "1973-01-08",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "EU Consolidated Travel Bans",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2024/3188 du 16/12/2024 (UE Russie - Activités déstabilisatrices - R (UE) 2024/2642) - Harouna Douamba est un homme d'affaires ivoirien et le chef d'un réseau de désinformation pro-russe et anti-occidental en République centrafricaine (RCA) et au Burkina Faso. En 2011, M. Douamba a fondé en RCA une organisation non gouvernementale appelée “Aimons Notre Afrique” (ANACOM). Cette organisation a bénéficié d'un financement de Lobaye Invest, qui a été associée au groupe Wagner. En 2022, Harouna Douamba a créé le Groupe Panafricain pour le Commerce et l'Investissement (GPCI) au Burkina Faso. Le GPCI a été impliqué dans des opérations d'influence clandestines. Les réseaux de désinformation de Harouna Douamba ont été démantelés par Meta en mai 2021 et, plus tard, en mai 2023. Néanmoins, les groupes de désinformation liés au GPCI sont toujours actifs et mènent des campagnes de désinformation structurées et coordonnées, en recourant à un vaste réseau de chaînes d'information. Ces campagnes visent en particulier la France, y compris au moyen d'accusations de conspiration, de terrorisme, d'opérations de déstabilisation ou de préparation de coups d'État à l'encontre de l'Union ou de ses États membres. Par conséquent, Harouna Douamba soutient et met en œuvre des actions ou des politiques du gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l'état de droit, la stabilité ou la sécurité d'un État membre ou d'un pays tiers en organisant et en dirigeant l'utilisation de la manipulation coordonnée de l'information et de l'ingérence, et en participant, directement ou indirectement, à une telle utilisation, en la soutenant et en la facilitant de quelque autre manière.",
-      "2024/3188 (OJ L16122024)",
-      "471/2025 - рішення та регламенти Ради Європейського Союзу щодо забезпечення національних інтересів та національної безпеки України - active - 2025-07-08 - 2035-07-08",
-      "Council Decision concerning restrictive measures in view of Russia’s destabilising activities",
-      "\"Harouna Douamba est un homme d’affaires ivoirien et le chef d’un réseau de désinformation pro-russe et anti-occidental en République centrafricaine (RCA) et au Burkina Faso.\r\nEn 2011, M. Douamba a fondé en RCA une organisation non gouvernementale appelée “Aimons Notre Afrique” (ANACOM). Cette organisation a bénéficié d’un financement de Lobaye Invest, qui a été associée au groupe Wagner. En 2022, Harouna Douamba a créé le Groupe Panafricain pour le Commerce et l’Investissement (GPCI) au Burkina Faso. Le GPCI a été impliqué dans des opérations d’influence clandestines.\r\nLes réseaux de désinformation de Harouna Douamba ont été démantelés par Meta en mai 2021 et, plus tard, en mai 2023. Néanmoins, les groupes de désinformation liés au GPCI sont toujours actifs et mènent des campagnes de désinformation structurées et coordonnées, en recourant à un vaste réseau de chaînes d’information. Ces campagnes visent en particulier la France, y compris au moyen d’accusations de conspiration, de terrorisme, d’opérations de déstabilisation ou de préparation de coups d’État à l’encontre de l’Union ou de ses États membres.\r\nPar conséquent, Harouna Douamba soutient et met en œuvre des actions ou des politiques du gouvernement de la Fédération de Russie qui compromettent ou menacent la démocratie, l’état de droit, la stabilité ou la sécurité d’un État membre ou d’un pays tiers en organisant et en dirigeant l’utilisation de la manipulation coordonnée de l’information et de l’ingérence, et en participant, directement ou indirectement, à une telle utilisation, en la soutenant et en la facilitant de quelque autre manière.\""
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-R7FCHb48NX4uiMyiQuq9X2/"
     }
    ]
   },
@@ -2128,6 +2264,43 @@
       "資産凍結等の措置の対象となるロシア連邦の団体及び個人（団体（特定銀行を除く）） （注）資産凍結等の措置は、下記に掲げる団体（１及び160に掲げる団体を除く。）により株式の総数又は出資の総額に占める割合の50％以上を直接に所有されている団体（本邦内に主たる事務所を有する団体を除く。）に対しても適用されます。 - 2023-02-28"
      ],
      "url": "https://www.opensanctions.org/entities/NK-KntAMfvwSkRmyKTZeR5aZB/"
+    }
+   ]
+  },
+  "alexander ivanov": {
+   "status": "confirmed",
+   "matches": [
+    {
+     "os_id": "NK-nrEJ4HSXcCdvuur2wkKEef",
+     "name": "Aleksandr Alexandrovich IVANOV",
+     "schema": "Person",
+     "score": 100.0,
+     "countries": [
+      "cf",
+      "ru"
+     ],
+     "birth_date": "1960-06-14",
+     "datasets": [
+      "Belgian Financial Sanctions",
+      "Canadian Consolidated Autonomous Sanctions List",
+      "EU Consolidated Travel Bans",
+      "EU Council Official Journal Sanctioned Entities",
+      "EU Financial Sanctions Files (FSF)",
+      "French National Asset Freezing System",
+      "Monaco National Fund Freezing List",
+      "UK FCDO Sanctions List",
+      "US OFAC Specially Designated Nationals (SDN) List",
+      "US Trade Consolidated Screening List (CSL)",
+      "Ukraine NSDC State Register of Sanctions"
+     ],
+     "sanctions": [
+      "(UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Alexander Ivanov est le porte-parole du groupe Wagner en République centrafricaine (RCA). Il dirige également l'“Union des officiers pour la sécurité internationale” russe, également appelée communauté des officiers pour la sécurité internationale (COSI), une société écran du groupe Wagner qui envoie des instructeurs militaires russes en RCA. Ces instructeurs sont des mercenaires du groupe Wagner. Le groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l'homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. En sa qualité de représentant officiel des instructeurs militaires russes, Alexander Ivanov est impliqué dans les graves atteintes aux droits de l'homme commises par le groupe Wagner en RCA.",
+      "116/2023 - active - 2023-02-26 - 2033-02-26",
+      "2023/430 (OJ L59I) - 2023/2722 (OJ L05122023)",
+      "\"Alexander Ivanov est le porte-parole du groupe Wagner en République centrafricaine (RCA). Il dirige également l’“Union des officiers pour la sécurité internationale” russe, également appelée communauté des officiers pour la sécurité internationale (COSI), une société écran du groupe Wagner qui envoie des instructeurs militaires russes en RCA. Ces instructeurs sont des mercenaires du groupe Wagner.\r\nLe groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA.\r\nEn sa qualité de représentant officiel des instructeurs militaires russes, Alexander Ivanov est impliqué dans les graves atteintes aux droits de l’homme commises par le groupe Wagner en RCA.\"",
+      "Alexander Ivanov is the spokesperson for the Wagner Group in the Central African Republic (CAR). He is also the head of the Russian “Officers Union for International Security”, also called the Officers Community for International Security (COSI), a Wagner front company which sends Russian military instructors to CAR. Those instructors are Wagner Group mercenaries. The Wagner Group is listed for serious human rights abuses, including torture and extrajudicial, summary or arbitrary executions and killings, in several countries, including CAR. In his position as official representative of Russian military instructors, Alexander Ivanov is involved in the serious human rights abuses committed by the Wagner Group in CAR. - 2023-02-25"
+     ],
+     "url": "https://www.opensanctions.org/entities/NK-nrEJ4HSXcCdvuur2wkKEef/"
     }
    ]
   },
@@ -2471,89 +2644,6 @@
       "265/2021 - excluded - 2021-06-24 - 2024-06-24"
      ],
      "url": "https://www.opensanctions.org/entities/NK-LVyjEWp4GKdvHCQBysu8tQ/"
-    }
-   ]
-  },
-  "alexander ivanov": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-nrEJ4HSXcCdvuur2wkKEef",
-     "name": "Aleksandr Alexandrovich IVANOV",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "cf",
-      "ru"
-     ],
-     "birth_date": "1960-06-14",
-     "datasets": [
-      "Belgian Financial Sanctions",
-      "Canadian Consolidated Autonomous Sanctions List",
-      "EU Consolidated Travel Bans",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Monaco National Fund Freezing List",
-      "UK FCDO Sanctions List",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine NSDC State Register of Sanctions"
-     ],
-     "sanctions": [
-      "(UE) 2023/2722 du 04/12/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - (UE) 2023/430 du 25/02/2023 (UE Violation des droits de l'homme - R (UE) 2020/1998) - Alexander Ivanov est le porte-parole du groupe Wagner en République centrafricaine (RCA). Il dirige également l'“Union des officiers pour la sécurité internationale” russe, également appelée communauté des officiers pour la sécurité internationale (COSI), une société écran du groupe Wagner qui envoie des instructeurs militaires russes en RCA. Ces instructeurs sont des mercenaires du groupe Wagner. Le groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l'homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA. En sa qualité de représentant officiel des instructeurs militaires russes, Alexander Ivanov est impliqué dans les graves atteintes aux droits de l'homme commises par le groupe Wagner en RCA.",
-      "116/2023 - active - 2023-02-26 - 2033-02-26",
-      "2023/430 (OJ L59I) - 2023/2722 (OJ L05122023)",
-      "\"Alexander Ivanov est le porte-parole du groupe Wagner en République centrafricaine (RCA). Il dirige également l’“Union des officiers pour la sécurité internationale” russe, également appelée communauté des officiers pour la sécurité internationale (COSI), une société écran du groupe Wagner qui envoie des instructeurs militaires russes en RCA. Ces instructeurs sont des mercenaires du groupe Wagner.\r\nLe groupe Wagner est inscrit sur la liste pour de graves atteintes aux droits de l’homme, dont des actes de torture et des exécutions et assassinats extrajudiciaires, sommaires ou arbitraires, dans plusieurs pays, dont la RCA.\r\nEn sa qualité de représentant officiel des instructeurs militaires russes, Alexander Ivanov est impliqué dans les graves atteintes aux droits de l’homme commises par le groupe Wagner en RCA.\"",
-      "Alexander Ivanov is the spokesperson for the Wagner Group in the Central African Republic (CAR). He is also the head of the Russian “Officers Union for International Security”, also called the Officers Community for International Security (COSI), a Wagner front company which sends Russian military instructors to CAR. Those instructors are Wagner Group mercenaries. The Wagner Group is listed for serious human rights abuses, including torture and extrajudicial, summary or arbitrary executions and killings, in several countries, including CAR. In his position as official representative of Russian military instructors, Alexander Ivanov is involved in the serious human rights abuses committed by the Wagner Group in CAR. - 2023-02-25"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-nrEJ4HSXcCdvuur2wkKEef/"
-    }
-   ]
-  },
-  "francois bozize": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "Q57452",
-     "name": "FRANCOIS YANGOUVONDA BOZIZE",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "cf",
-      "ga",
-      "ss",
-      "ug"
-     ],
-     "birth_date": "1946-10-14;1948-12-16",
-     "datasets": [
-      "Argentina RePET Sanctions",
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "EU Consolidated Travel Bans",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Hong Kong Targeted Financial Sanctions (Cap. 537)",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Monaco National Fund Freezing List",
-      "South Africa Targeted Financial Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "UN Security Council Consolidated Sanctions",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine SFMS Blacklist"
-     ],
-     "sanctions": [
-      "\"(UE) 2018/325 du 05/03/2018 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - (UE) 1276/2014 du 01/12/2014 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - (UE) 691/2014 du 23/06/2014 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - Décision du comité des sanctions des Nations Unies du 09/05/2014 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - (UE) 2017/906 du 29/05/2017 (ONU République centrafricaine - RCSNU 2127 (2013) et R (UE) 224/2014) - Fils de Martine Kofio - depuis le coup d'État du 24 mars 2013, Bozizé a apporté un appui matériel et financier à des miliciens qui s'emploient à faire dérailler la transition en cours et à le ramener au pouvoir. François Bozizé a, en liaison avec ses partisans, encouragé l'attaque du 05/12/2013 contre Bangui. La situation en République centrafricaine s'est rapidement détériorée après cette attaque des forces antibalaka qui a fait 700 morts. Depuis lors, il poursuit ses opérations de déstabilisation et s'efforce de fédérer les milices antibalaka pour entretenir les tensions dans la capitale de la République centrafricaine. Il a tenté de réorganiser de nombreux éléments des forces armées centrafricaines qui s'étaient dispersés dans la campagne après le coup d'État. Les forces qui lui sont loyales participent désormais aux représailles menées contre la population musulmane du pays - il a demandé à ses milices de poursuivre les atrocités contre le régime actuel et les islamistes\nLa date de naissance 16/12/1948 à Izo, Soudan du Sud, est associée uniquement à l'alias Samuel Peter Mudde\"",
-      "2014-05-09",
-      "2018/325 (OJ L63) - 2020/1171 (OJ L260)",
-      "2127 (Central African Republic)",
-      "Bozize was listed on 9 May 2014 pursuant to paragraph 36 of resolution 2134 (2014) as ‘engaging in or providing support for acts that undermine the peace, stability or security of CAR’ - In liaison with his supporters, Bozize encouraged the attack of 5 December 2013 on Bangui. Since then, he has continued trying to run destabilization operations in order to maintain tensions in the capital of CAR. Bozize reportedly created the anti-Balaka militia group before he fled the CAR on March 24, 2013. In a communique, Bozize called on his militia to pursue the atrocities against the current regime and the Islamists. Bozize reportedly provided financial and material support to militiamen who are working to destabilize the ongoing transition and to bring Bozize back to power. The bulk of the anti-Balaka are from the Central African Armed Forces who dispersed into the countryside after the coup d'état and were subsequently reorganized by Bozize. Bozize and his supporters control more than half the anti-Balaka units. Forces loyal to Bozize were armed with assault rifles, mortars and rocket-launchers and they have become increasingly involved in reprisal attacks against CAR's Muslim population. The situation in CAR deteriorated rapidly after the December 5, 2013, attack in Bangui by anti-Balaka forces that left over 700 people dead - 2014-06-24"
-     ],
-     "url": "https://www.opensanctions.org/entities/Q57452/"
     }
    ]
   },
@@ -2938,96 +3028,6 @@
       "Al-Qaida - 2013-02-25"
      ],
      "url": "https://www.opensanctions.org/entities/Q25520/"
-    }
-   ]
-  },
-  "joseph kony": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "Q104419",
-     "name": "Joseph KONY",
-     "schema": "Person",
-     "score": 100.0,
-     "countries": [
-      "cd",
-      "cf",
-      "sd",
-      "ug"
-     ],
-     "birth_date": "1959;1960;1961-01-01;1961-07;1961-08;1963-04;1964-04;1964-09-18;1965",
-     "datasets": [
-      "Argentina RePET Sanctions",
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "EU Consolidated Travel Bans",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Hong Kong Targeted Financial Sanctions (Cap. 537)",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Monaco National Fund Freezing List",
-      "South Africa Targeted Financial Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "UN Security Council Consolidated Sanctions",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine SFMS Blacklist"
-     ],
-     "sanctions": [
-      "2016-03-07",
-      "2016/354 (OJ L67)",
-      "2127 (Central African Republic)",
-      "CAF - 2017/906 (OJ L139) - 2016-03-07",
-      "CAR - 2016-03-07"
-     ],
-     "url": "https://www.opensanctions.org/entities/Q104419/"
-    }
-   ]
-  },
-  "lra": {
-   "status": "confirmed",
-   "matches": [
-    {
-     "os_id": "NK-PvDQVbwc4rjUy9awbAdyAH",
-     "name": "Lord's Resistance Army",
-     "schema": "Organization",
-     "score": 100.0,
-     "countries": [
-      "cd",
-      "cf"
-     ],
-     "birth_date": "",
-     "datasets": [
-      "Argentina RePET Sanctions",
-      "Australian Sanctions Consolidated List",
-      "Belgian Financial Sanctions",
-      "EU Council Official Journal Sanctioned Entities",
-      "EU Financial Sanctions Files (FSF)",
-      "French National Asset Freezing System",
-      "Hong Kong Targeted Financial Sanctions (Cap. 537)",
-      "Japan MOF Economic Sanctions and List of Designated Persons",
-      "Monaco National Fund Freezing List",
-      "South Africa Targeted Financial Sanctions",
-      "Switzerland SECO Sanctions/Embargoes",
-      "Taiwan Strategic High-Tech Commodities Entity List",
-      "UK FCDO Sanctions List",
-      "UN Security Council Consolidated Sanctions",
-      "US Department of State Terrorist Exclusion",
-      "US OFAC Specially Designated Nationals (SDN) List",
-      "US Trade Consolidated Screening List (CSL)",
-      "Ukraine SFMS Blacklist"
-     ],
-     "sanctions": [
-      "2016-03-07",
-      "2016/354 (OJ L67)",
-      "2127 (Central African Republic)",
-      "A émergé dans le nord de l'Ouganda dans les années 80. A enlevé, tué et mutilé des milliers de civils en Afrique centrale, dont des centaines en République centrafricaine. Son chef est Joseph Kony - Inscrite pour s'être livrée ou avoir apporté un appui à des actes qui compromettent la paix, la stabilité ou la sécurité en République centrafricaine  - Pour y avoir préparé, donné l'ordre de commettre ou commis des actes contraires au droit international des droits de l'homme ou au droit international humanitaire ou constituant des atteintes aux droits de l'homme ou des violations de ces droits, notamment des violences sexuelles, attaques dirigées contre des civils, attentats à motivation ethnique ou religieuse, attentats commis contre des écoles et des hôpitaux, enlèvements, déplacements forcés , pour avoir recruté ou utilisé des enfants dans le conflit armé du pays, en violation du droit international et pour avoir apporté un appui à des groupes armés ou à des réseaux criminels par l'exploitation illégale ou le trafic de ressources naturelles de la République centrafricaine telles que les diamants, l'or, les espèces sauvages ou les produits qui en sont tirés.",
-      "CAF - 2017/906 (OJ L139) - 2016-03-07"
-     ],
-     "url": "https://www.opensanctions.org/entities/NK-PvDQVbwc4rjUy9awbAdyAH/"
     }
    ]
   },

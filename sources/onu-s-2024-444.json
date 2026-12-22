@@ -1,0 +1,233 @@
+{
+ "book": {
+  "id": "onu-s-2024-444",
+  "type": "onu",
+  "symbol": "S/2024/444",
+  "title": "Rapport final du Groupe d'experts sur la République centrafricaine (S/2024/444)",
+  "title_en": "Final report of the Panel of Experts on the Central African Republic (S/2024/444)",
+  "authors": [
+   "Groupe d'experts sur la République centrafricaine, Conseil de sécurité des Nations unies"
+  ],
+  "publisher": "Nations unies",
+  "date": "2024-06-10",
+  "url": "https://docs.un.org/fr/S/2024/444",
+  "pdf": "https://documents.un.org/api/symbol/access?s=S/2024/444&l=fr&t=pdf",
+  "lang": "fr",
+  "category": "ONU",
+  "pays": "Centrafrique"
+ },
+ "reviewed_places": [],
+ "chapters": [
+  {
+   "id": "onu-s-2024-444",
+   "part": "Centrafrique",
+   "title": "Rapport final 2024 (S/2024/444)",
+   "summary": "Rapport final du Groupe d'experts sur la République centrafricaine, publié par le Conseil de sécurité (2024).",
+   "pages": [
+    1,
+    58
+   ],
+   "places": [
+    "Angola",
+    "Bambari",
+    "Bamingui-Bangoran",
+    "Bangassou",
+    "Bangui",
+    "Haute-Kotto",
+    "Khartoum",
+    "Libye",
+    "Ndélé",
+    "Niger",
+    "Ouaka",
+    "Ouganda",
+    "Paoua",
+    "Royaume-Uni",
+    "République centrafricaine",
+    "République démocratique du Congo",
+    "Soudan",
+    "Soudan du Sud",
+    "Tchad",
+    "Vakaga",
+    "Yémen"
+   ],
+   "core_places": [],
+   "entities": [
+    "cour pénale internationale",
+    "faca",
+    "francois bozize",
+    "hassan bouba",
+    "joseph kony",
+    "lra",
+    "upc"
+   ],
+   "place_pages": {
+    "Angola": [
+     7
+    ],
+    "Bambari": [
+     26
+    ],
+    "Bamingui-Bangoran": [
+     12
+    ],
+    "Bangassou": [
+     19
+    ],
+    "Bangui": [
+     5,
+     14,
+     20,
+     25,
+     50
+    ],
+    "Haute-Kotto": [
+     4,
+     8,
+     9,
+     10,
+     11,
+     12,
+     19,
+     20
+    ],
+    "Khartoum": [
+     10,
+     12
+    ],
+    "Libye": [
+     5,
+     10,
+     15
+    ],
+    "Ndélé": [
+     25
+    ],
+    "Niger": [
+     21
+    ],
+    "Ouaka": [
+     26
+    ],
+    "Ouganda": [
+     23,
+     24,
+     27,
+     56
+    ],
+    "Paoua": [
+     11,
+     21
+    ],
+    "Royaume-Uni": [
+     13
+    ],
+    "République centrafricaine": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "République démocratique du Congo": [
+     12,
+     14,
+     23
+    ],
+    "Soudan": [
+     2,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "Soudan du Sud": [
+     2,
+     5,
+     12,
+     13,
+     14,
+     16,
+     17,
+     23
+    ],
+    "Tchad": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     14
+    ],
+    "Vakaga": [
+     2,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "Yémen": [
+     20
+    ]
+   },
+   "entity_pages": {
+    "cour pénale internationale": [
+     8,
+     24
+    ],
+    "faca": [
+     9,
+     10,
+     11,
+     15,
+     16,
+     18,
+     19,
+     20
+    ],
+    "francois bozize": [
+     7,
+     8
+    ],
+    "hassan bouba": [
+     8
+    ],
+    "joseph kony": [
+     2,
+     19,
+     20,
+     23,
+     27
+    ],
+    "lra": [
+     9,
+     19,
+     20,
+     23,
+     24,
+     27
+    ],
+    "upc": [
+     6,
+     7,
+     9,
+     10,
+     13,
+     14,
+     16,
+     17
+    ]
+   }
+  }
+ ]
+}
