@@ -1,6 +1,6 @@
 # Relations à valider
 
-_159 relation(s) proposée(s), 0 publiée(s)._
+_158 relation(s) proposée(s), 0 publiée(s)._
 
 **Le plus simple : la [page de validation](https://zufferdi.github.io/MAPAEOW/valider.html)** (boutons Valider / Écarter, type modifiable, enregistrement direct dans le dépôt avec la clé GitHub de la page Actualiser). Sinon, dans `relations.json`, mettre `"status": "validated"` ou `"rejected"`. Seules les relations validées apparaissent dans l'index.
 
@@ -185,7 +185,7 @@ _159 relation(s) proposée(s), 0 publiée(s)._
   > Radio Lengo Songo -created and managed by Politology and now under the de facto control of Russia’s Foreign Intelligence Service – promotes a campaign from Galaxy Panafricaine in 2026 about alleged corruption within the Catholic Church in CAR.
 - `add-027` **Léonide Gorbatchev (« Léonide de Kline »)** associé à **Groupe Wagner**
   > The figure of Leonid of Klin, Leonid Gorbachev, nicknamed “ the Prigozhin in a cassock ” because of his connections with the Wagner group , is the most revealing towards the Vatican.
-- `add-028` **Alexandre Malkevitch** membre de **Africa Politology** (à l'époque de Prigojine)
+- `add-028` **Alexandre Malkevitch** membre de **Africa Politology** (jusqu'en 2023 (époque Prigojine))
   > Going there to attend meetings and participate in events is an act of treason .” Leonid Gorbachev’s TG channel In June 2025, on the same theme, Alexander Malkevich, an ex member of Africa Politology during the era of the late Prigozhin and under international sanctions, produced a similar documentary : “ According to the archives, approximately 10,000 war criminals escaped justice by hiding in Canada, the United…
 
 ## [Beyond the Sahelian Illusion](https://alleyesonwagner.org/2026/03/27/beyond-the-sahelian-illusion/) (2026-03-27)
@@ -275,7 +275,7 @@ _159 relation(s) proposée(s), 0 publiée(s)._
   > Rybar works for the Russian Ministry of Defense and is financially supported by Rostec , a Russian state-owned defense company sanctioned by the United States since June 2022.
 - `pol-040` **Rostec** finance **Rybar**
   > Rybar works for the Russian Ministry of Defense and is financially supported by Rostec , a Russian state-owned defense company sanctioned by the United States since June 2022.
-- `pol-041` **Evgueni Prigojine** finance **Rybar** (à l'origine)
+- `pol-041` **Evgueni Prigojine** finance **Rybar** (à l'origine (2018))
   > Originally a simple Telegram channel launched in 2018 to cover international conflicts, Rybar has since grown into a highly influential pro-Kremlin platform with over 1.3 million subscribers on Telegram. The project was initially funded by Yevgeny Prigozhin (now deceased), the Russian oligarch in charge of the Wagner Group.
 - `pol-042` **Denis Shchukin** a créé **Rybar**
   > Bureau Legint’s brands Rybar: the military-media complex Rybar LLC (also known as Rybar, Rybar OOO, or Project Rybar) is a Russian media organization founded by Denis Shchukin and Mikhail Zvinchuk .
@@ -287,8 +287,6 @@ _159 relation(s) proposée(s), 0 publiée(s)._
   > But behind Gromov is someone well-known: Yulia Afanasyeva Berg, a former member of Evgeny Prigozhin’s African Back Office and the Wagner Group, and with whom Gromov co-founded the International Business Promotion Center (IBAC).
 - `pol-046` **Viktor Lukovenko** membre de **African Initiative**
   > In April 2023, Viktor Lukovenko, who had been a leading figure in the African Initiative, announced the launch of the Central Asian Initiative from Bishkek, Kyrgyzstan.
-- `pol-049` **Oleg Deripaska** finance **Redut** (présumé)
-  > The participation of Boyarkin, a former GRU officer who served oligarch Oleg Deripaska, in this meeting, alongside Mirzayants, one of the leading figures of the Redut PMC, is noteworthy: his employer, Deripaska, is cited as one of Redut’s alleged backers .
 - `add-030` **African Initiative** a créé **La Perspective Sahélienne**
   > The program has spawned local organizations with evocative names— African Initiative Burkina Faso , La Perspective Sahélienne , AFRIN Records , and Ensemble Main dans la Main Niger-Russie —all tasked with promoting a favorable vision of Moscow without undermining African sovereignty.
 - `add-032` **Yulia Afanasyeva Berg** a créé **IBAC (Centre international d'accélération des affaires)**
@@ -340,9 +338,9 @@ _159 relation(s) proposée(s), 0 publiée(s)._
 
 ## [Wagner peau de chagrin](https://alleyesonwagner.org/fr/2024/08/23/wagner-peau-de-chagrin/) (2024-08-23)
 
-- `mli-009` **Ivan Maslov** dirige **Groupe Wagner** (Mali)
+- `mli-009` **Ivan Maslov** dirige **Groupe Wagner**
   > AEOW avait initialement établi et documenté la chaîne de commandement du groupe dirigé par “Miron” alias Ivan Maslov pour les opérations militaires et le rôle de “Kep” alias Andrey Ivanov en charge de négocier l’accès aux mines d’or du temps de Wagner historique.
-- `mli-010` **Andrey Ivanov (« Kep »)** membre de **Groupe Wagner** (Mali)
+- `mli-010` **Andrey Ivanov (« Kep »)** membre de **Groupe Wagner**
   > AEOW avait initialement établi et documenté la chaîne de commandement du groupe dirigé par “Miron” alias Ivan Maslov pour les opérations militaires et le rôle de “Kep” alias Andrey Ivanov en charge de négocier l’accès aux mines d’or du temps de Wagner historique.
 - `mli-015` **Pavel Prigojine** actionnaire de **Concord Management & Consulting** (nov. 2023)
   > AEOW arrive à suivre le mouvement avec la prise de participation de Prigojine Junior le 30 novembre 2023 via une fiducie (trust) dans Concord Management & Consulting LLC et Concord Catering LLC, les deux sociétés phares de la holding Concord de Prigojine impliquées dans le secteur de la restauration mais aussi les autres opérations de la holding et du groupe Wagner.
