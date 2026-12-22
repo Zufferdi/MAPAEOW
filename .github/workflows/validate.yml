@@ -29,6 +29,11 @@ jobs:
               if ".git" in p.parts:
                   continue
               try:
+                  if p.name.endswith(".ftm.json"):  # export FollowTheMoney : un objet JSON par ligne
+                      for line in p.read_text("utf-8").splitlines():
+                          if line.strip():
+                              json.loads(line)
+                      continue
                   json.loads(p.read_text("utf-8"))
               except Exception as e:
                   bad.append(f"{p}: {e}")
