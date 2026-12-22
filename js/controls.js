@@ -35,7 +35,7 @@ function setupSearch() {
     // Entités : nom (FR ou EN) / notes match (depuis ENTITIES global)
     const entitiesMatched = ENTITIES && ENTITIES.entities
       ? ENTITIES.entities
-          .filter(e => has(e.name, q) || has(e.name_en, q) || has(e.notes, q) || has(e.notes_en, q))
+          .filter(e => has(e.name, q) || has(e.name_en, q) || has(CURRENT_LANG === 'en' ? e.notes_en : e.notes, q))
           .slice(0, 5)
       : [];
 

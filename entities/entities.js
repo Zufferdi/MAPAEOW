@@ -285,7 +285,7 @@ function applyFilters(entities) {
     }
     if (f.onlySanctioned && !sanctionsByKey[e.key]) return false;
     if (f.search) {
-      const haystack = (e.name + ' ' + (e.name_en || '') + ' ' + (e.notes || '') + ' ' + (e.notes_en || '')).toLowerCase();
+      const haystack = (e.name + ' ' + (e.name_en || '') + ' ' + ((LANG === 'en' ? e.notes_en : e.notes) || '')).toLowerCase();
       if (!haystack.includes(f.search)) return false;
     }
     return true;
@@ -420,11 +420,10 @@ function renderDetail() {
         </div>
       </div>
 
-      ${ent.notes ? `
+      ${(LANG === 'en' ? ent.notes_en : ent.notes) ? `
       <div class="detail-section">
-        <div class="detail-section-title">${LANG !== 'en' ? 'Note éditoriale'
-          : ent.notes_en ? 'Editorial note (machine-translated from French)' : 'Editorial note (in French)'}</div>
-        <div class="detail-notes">${escapeHtml((LANG === 'en' && ent.notes_en) || ent.notes)}</div>
+        <div class="detail-section-title"${LANG === 'en' ? ' title="Translated from the French editorial note"' : ''}>${LANG === 'en' ? 'Editorial note' : 'Note éditoriale'}</div>
+        <div class="detail-notes">${escapeHtml(LANG === 'en' ? ent.notes_en : ent.notes)}</div>
       </div>` : ''}
 
       ${(() => {
