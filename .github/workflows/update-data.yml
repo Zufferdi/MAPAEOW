@@ -4,11 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       regeocode:
-        description: "Ré-géocoder tout auprès de Nominatim (rarement utile ; l'ancien cache sert de secours)"
-        type: boolean
-        default: false
-      refresh:
-        description: "Re-télécharger les articles du site (fait automatiquement chaque lundi)"
+        description: "Avancé — ne pas cocher : ré-interroge Nominatim pour tous les lieux (inutile pour ajouter des articles)"
         type: boolean
         default: false
       allow_drop:
@@ -26,7 +22,7 @@ on:
           - "non"
           - "manquants_seulement"
           - "tous"
-        default: "non"
+        default: "manquants_seulement"
       summaries_lang:
         description: "Langue des résumés (si génération activée)"
         type: choice
@@ -42,7 +38,7 @@ on:
           - "non"
           - "manquants_seulement"
           - "tous"
-        default: "non"
+        default: "manquants_seulement"
       entity_summaries_min:
         description: "Min. mentions pour générer un résumé d'entité (défaut: 2)"
         type: string
@@ -53,10 +49,18 @@ on:
         default: true
   schedule:
     - cron: "0 4 * * 1"
-  # Articles déposés par actualiser_articles.py (le site refuse l'API depuis GitHub)
+  # Relance automatique quand on modifie le pipeline, la curation ou qu'on dépose
+  # des articles à la main (bouton favori / actualiser_articles.py)
   push:
     branches: [main]
-    paths: ["cache/articles.json"]
+    paths:
+      - "cache/articles.json"
+      - "pipeline.py"
+      - "translations.py"
+      - "translations.json"
+      - "place_aliases.json"
+      - "entities_curation.json"
+      - ".github/workflows/update-data.yml"
 
 permissions:
   contents: write
@@ -74,6 +78,8 @@ jobs:
     steps:
       - name: Checkout (avec history)
         uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
 
       - name: Setup Python
         uses: actions/setup-python@v6
@@ -103,8 +109,10 @@ jobs:
           if [ "${{ github.event.inputs.regeocode }}" = "true" ]; then
             ARGS="$ARGS --regeocode"
           fi
-          # Lundi (schedule) : on relit les articles du site (1 requête/s, ~8 requêtes).
-          if [ "${{ github.event.inputs.refresh }}" = "true" ] || [ "${{ github.event_name }}" = "schedule" ]; then
+          # À chaque run, on relit les articles du site (1 requête/s, ~8 requêtes).
+          # Si le site ne répond pas correctement, le pipeline garde les articles en cache.
+          # Exception : run déclenché par un dépôt manuel de cache/articles.json.
+          if [ "${{ github.event_name }}" != "push" ] || ! git diff --name-only HEAD~1 HEAD | grep -qx "cache/articles.json"; then
             ARGS="$ARGS --refresh"
           fi
           python -u pipeline.py $ARGS

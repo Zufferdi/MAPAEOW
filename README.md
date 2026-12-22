@@ -111,7 +111,6 @@ peut être déclenché manuellement via Actions → Update map data → Run work
 Trois inputs disponibles :
 
 - `regeocode` : ignorer le cache géocodage (utile après ajout d'un override)
-- `refresh` : ignorer le cache articles (utile si erreurs de scraping)
 - `min_mentions` : seuil minimum de mentions par lieu (défaut : 2)
 
 - `match_sanctions` : croiser les entités avec les listes de sanctions (défaut : oui)
@@ -121,7 +120,7 @@ Le commit automatique met à jour `data.json` et les fichiers du cache.
 ### Actualiser les articles
 
 Automatique chaque lundi (le workflow relit les articles, 1 requête/s). Pour
-lancer tout de suite : Actions → Update map data → Run workflow, cocher `refresh`.
+lancer tout de suite : Actions → Update map data → Run workflow (chaque run relit le site).
 Secours si le site refuse GitHub : bouton favori ([actualiser.html](https://zufferdi.github.io/MAPAEOW/actualiser.html)) ou `python actualiser_articles.py --envoyer`
 (voir [ACTUALISER.md](ACTUALISER.md)) ; l'envoi de `cache/articles.json` déclenche
 la mise à jour de la carte.
