@@ -896,3 +896,4 @@ main {
 .tl-rel-label { paint-order: stroke; }
 .action-report { text-decoration: none; border-style: dashed !important; }
 @media print { .action-report { display: none; } }
+.relation-date-src { font-size: 12px; color: var(--text-faint); margin: 4px 0; } .relation-date-src a { color: var(--accent); }

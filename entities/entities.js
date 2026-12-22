@@ -563,6 +563,7 @@ function renderDetail() {
               <details class="relation-source">
                 <summary>${u('source')} : ${escapeHtml(r.article_title || r.article)}${r.page ? `, p. ${escapeHtml(String(r.page))}` : r.from ? (LANG === 'en' ? ' (PDF report)' : ' (rapport PDF)') : ''}</summary>
                 <blockquote>${escapeHtml(r.evidence)}</blockquote>
+                ${r.period_url ? `<div class="relation-date-src">${LANG === 'en' ? 'Date' : 'Date'} : <a href="${escapeHtml(r.period_url)}" target="_blank" rel="noopener">${LANG === 'en' ? 'source of the period' : 'source de la période'}</a></div>` : ''}
                 ${r.book ? `<span class="relation-book">${LANG === 'en' ? 'Book (not published online)' : 'Livre (non publié en ligne)'}</span>` : r.article_url ? `<a href="${escapeHtml(r.article_url)}" target="_blank" rel="noopener">${LANG === 'en' ? 'Read the investigation' : 'Lire l\'enquête'} →</a>` : ''}
               </details>
             </li>`;
