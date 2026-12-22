@@ -125,6 +125,10 @@ Secours si le site refuse GitHub : bouton favori ([actualiser.html](https://zuff
 (voir [ACTUALISER.md](ACTUALISER.md)) ; l'envoi de `cache/articles.json` déclenche
 la mise à jour de la carte.
 
+**Détection forcée** : pour une entité que la reconnaissance automatique ne repère pas (marque en un
+mot comme OneClickVisa, nom rare), ajouter dans son entrée `"detect": ["OneClickVisa", "ReloCare"]` :
+ces noms exacts sont cherchés tels quels dans le titre et le texte des enquêtes.
+
 ### Relations entre entités (`relations.json`)
 
 Les relations (« dirige », « finance », « membre de », « cible »…) sont établies par les

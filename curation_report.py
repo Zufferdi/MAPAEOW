@@ -47,6 +47,9 @@ def main() -> int:
             if isinstance(v, dict) and v.get("status") == "candidate")
 
     unclassed = [a for a in data.get("articles", []) if a.get("category") in UNCATEGORIZED]
+    reports = load("cache/reports.json") or {}
+    empty_pdfs = sorted((v.get("article_slug", "?"), k) for k, v in reports.items()
+                        if isinstance(v, dict) and not (v.get("text") or "").strip())
     rel_doc = load("relations.json") or {}
     n_rel = sum(1 for r in rel_doc.get("relations", []) if r.get("status") == "proposed")
 
@@ -55,7 +58,7 @@ def main() -> int:
         old_ids = {p["id"] for p in previous.get("places", [])}
         new_places = [p for p in data.get("places", []) if p["id"] not in old_ids]
 
-    total = len(no_note) + n + len(unclassed) + n_rel   # les nouveaux lieux vont en commentaire
+    total = len(no_note) + n + len(unclassed) + n_rel + len(empty_pdfs)   # les nouveaux lieux vont en commentaire
     lines = [
         "Liste mise à jour automatiquement après chaque run de **Update map data**. "
         "Le ticket se ferme tout seul quand il n'y a plus rien à faire.",
@@ -93,6 +96,18 @@ def main() -> int:
     if n_rel:
         lines.append(f"À faire sur la [page de validation]({SITE_URL}/valider.html) (boutons Valider / Écarter). "
                      f"Liste complète, avec le passage de chaque enquête : [`relations_review.md`]({REPO_URL}/blob/main/relations_review.md).")
+    else:
+        lines.append("Rien à faire.")
+    lines.append("")
+
+    lines.append(f"## Rapports PDF sans texte ({len(empty_pdfs)})")
+    if empty_pdfs:
+        lines.append("Le texte n'a pas pu être extrait (téléchargement refusé, ou PDF scanné sans texte) : "
+                     "le rapport ne nourrit ni les lieux, ni les entités, ni les résumés. Le pipeline réessaie à chaque run ; "
+                     "si cela persiste, vérifier que le fichier Drive est public, ou fournir une version texte.")
+        lines.append("")
+        for slug, fid in empty_pdfs:
+            lines.append(f"- [{fid}](https://drive.google.com/file/d/{fid}/view) — enquête `{slug}`")
     else:
         lines.append("Rien à faire.")
     lines.append("")

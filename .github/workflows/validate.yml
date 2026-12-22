@@ -40,7 +40,7 @@ jobs:
           python - <<'PY'
           import json, sys
           errs = []
-          for name, allowed in [("entities_curation.json", {"keep", "aliases", "canonical_name", "name_en", "type", "notes", "_motif", "homonyms"}),
+          for name, allowed in [("entities_curation.json", {"keep", "aliases", "canonical_name", "name_en", "type", "notes", "_motif", "homonyms", "detect"}),
                                 ("sanctions_curation.json", {"confirm", "reject", "note"})]:
               data = json.load(open(name, encoding="utf-8"))
               for key, val in data.items():
