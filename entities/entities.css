@@ -813,3 +813,33 @@ main {
 .ext-links { font-size: 12px; margin-top: 4px; }
 .ext-links a { color: var(--accent); }
 @media print { .ext-card { border-color: #ccc; } .ext-name { color: black; } }
+
+/* Réseau de l'acteur */
+.ego-graph { width: 100%; height: auto; display: block; background: radial-gradient(circle at 50% 50%, rgba(255,138,61,.05), transparent 65%); border: 1px solid var(--border); border-radius: 8px; }
+.eg-edge { stroke-linecap: round; }
+.eg-rel { stroke: var(--accent, #ff8a3d); stroke-width: 1.6; opacity: .85; }
+.eg-lat { stroke: var(--accent, #ff8a3d); stroke-width: 1; opacity: .35; }
+.eg-co { stroke: var(--text-faint, #80848f); stroke-width: 1; stroke-dasharray: 3 4; opacity: .55; }
+#eg-arrow path { fill: var(--accent, #ff8a3d); }
+.eg-verb { font-family: var(--mono, monospace); font-size: 9px; fill: var(--text-dim, #a3a7b1); text-anchor: middle; paint-order: stroke; stroke: var(--bg, #0a0b0e); stroke-width: 3px; pointer-events: none; }
+.eg-node circle { stroke-width: 1.5; }
+.eg-person circle { fill: #1f3a2a; stroke: #7fd49a; }
+.eg-org circle { fill: #1c2740; stroke: #7fa8ff; }
+.eg-ring0 circle { fill: var(--accent, #ff8a3d); stroke: #fff; stroke-width: 2; }
+.eg-ring2 circle { opacity: .7; }
+.eg-sanctioned circle { stroke: var(--sanction, #ff5a5a); stroke-width: 2.5; }
+.eg-node text { font-size: 11px; fill: var(--text, #e6e7ea); paint-order: stroke; stroke: var(--bg, #0a0b0e); stroke-width: 3px; }
+.eg-ring0 text { font-size: 13px; font-weight: 600; }
+.eg-ring2 text { fill: var(--text-dim, #a3a7b1); font-size: 10px; }
+.eg-node[data-jump-key] { cursor: pointer; }
+.eg-node[data-jump-key]:hover circle, .eg-node[data-jump-key]:focus circle { stroke: #fff; stroke-width: 2.5; }
+.eg-node[data-jump-key]:hover text { fill: var(--accent, #ff8a3d); }
+.eg-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 11px; color: var(--text-faint, #80848f); margin-top: 8px; }
+.eg-legend i { display: inline-block; vertical-align: middle; margin-right: 5px; }
+.eg-l-rel { width: 16px; height: 2px; background: var(--accent, #ff8a3d); }
+.eg-l-co { width: 16px; border-top: 1px dashed var(--text-faint, #80848f); }
+.eg-l-p, .eg-l-o, .eg-l-s { width: 9px; height: 9px; border-radius: 50%; }
+.eg-l-p { background: #1f3a2a; border: 1.5px solid #7fd49a; }
+.eg-l-o { background: #1c2740; border: 1.5px solid #7fa8ff; }
+.eg-l-s { border: 2px solid var(--sanction, #ff5a5a); }
+@media print { .ego-graph { background: none; border-color: #ccc; } .eg-node text, .eg-verb { stroke: #fff; fill: #111; } }

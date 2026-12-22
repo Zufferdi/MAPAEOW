@@ -2316,3 +2316,33 @@ main {
 .legend-gold-text { font-size: 12px; color: var(--text); line-height: 1.5; }
 .legend-gold-note { font-size: 11px; color: var(--text-faint); margin-top: 4px; max-width: 240px; }
 [data-layer="gold"].active { color: #f2c14e; }
+
+/* Menu « Couches » */
+.layers-menu { position: relative; }
+.layers-btn {
+  font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase;
+  background: var(--bg-elev); color: var(--text-dim); border: 1px solid var(--border); padding: 8px 12px; cursor: pointer; white-space: nowrap;
+}
+.layers-btn:hover, .layers-menu.open .layers-btn { color: var(--accent); border-color: var(--accent); }
+.layers-count { color: var(--accent); }
+.layers-panel {
+  display: none; position: absolute; top: calc(100% + 6px); left: 0; z-index: 1300; min-width: 250px;
+  background: var(--bg-elev); border: 1px solid var(--border); box-shadow: var(--shadow-pop); padding: 6px;
+}
+.layers-menu.open .layers-panel { display: block; }
+.layers-panel-title { font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-faint); padding: 8px 8px 4px; }
+.layers-panel button {
+  display: flex; align-items: center; gap: 10px; width: 100%; background: none; border: 0; color: var(--text);
+  font: inherit; font-size: 13px; padding: 7px 8px; cursor: pointer; text-align: left;
+}
+.layers-panel button[hidden] { display: none; }
+.layers-panel button:hover { background: rgba(255,255,255,.05); }
+.layers-panel button small { margin-left: auto; color: var(--text-faint); font-size: 11px; }
+.layers-panel button kbd { margin-left: auto; font-family: var(--mono); font-size: 10px; color: var(--text-faint); border: 1px solid var(--border); padding: 0 4px; }
+.layers-panel .tick { width: 14px; height: 14px; border: 1px solid var(--text-faint); flex-shrink: 0; position: relative; }
+.layers-panel button.active .tick { border-color: var(--accent); background: var(--accent); }
+.layers-panel button.active .tick::after { content: ''; position: absolute; left: 4px; top: 1px; width: 4px; height: 8px; border: solid #111; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.layers-panel button[data-layer="gold"].active .tick { background: #f2c14e; border-color: #f2c14e; }
+.layers-panel button[data-layer="forest"].active .tick { background: #e0457b; border-color: #e0457b; }
+@media (max-width: 600px) { .layers-panel { position: fixed; left: 8px; right: 8px; top: 64px; } }
+.legend-forest-swatch { display: inline-block; width: 10px; height: 10px; background: #e0457b; margin-right: 6px; vertical-align: -1px; }

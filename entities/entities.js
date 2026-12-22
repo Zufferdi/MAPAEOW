@@ -538,6 +538,8 @@ function renderDetail() {
         ${langPills}
       </div>` : ''}
 
+      ${renderEgoGraph(ent)}
+
       ${(ent.relations || []).length ? `
       <div class="detail-section">
         <div class="detail-section-title" title="${escapeHtml(u('relHint'))}">${u('relations')}</div>
@@ -961,6 +963,116 @@ function renderExternal(ent) {
       <div class="sanction-source">${notes.map(escapeHtml).join(' ')}
         ${en ? 'Checked by hand. Sources' : 'Correspondances vérifiées à la main. Sources'} :
         ${x.wikidata ? 'Wikidata (CC0)' : ''}${eg.length ? `${x.wikidata ? ', ' : ''}EGRUL via OpenSanctions (CC BY-NC 4.0)` : ''}${x.war ? ', <a href="https://war-sanctions.gur.gov.ua/en" target="_blank" rel="noopener">War &amp; Sanctions</a> via OpenSanctions (CC BY-NC 4.0)' : ''}${x.offshore ? ', <a href="https://offshoreleaks.icij.org/" target="_blank" rel="noopener">ICIJ Offshore Leaks</a> (ODbL)' : ''}.
+      </div>
+    </div>`;
+}
+
+
+// ─── Réseau de l'acteur (graphe en étoile, généré pour chaque fiche) ────────────────────
+// Au centre l'acteur ; premier cercle : les relations validées (trait plein, flèche dans le
+// sens de la relation) ; second cercle, en retrait : les entités souvent citées avec lui
+// sans relation établie (pointillés). Les relations validées entre voisins sont aussi
+// tracées, pour voir les liens du réseau. Clic sur un nœud : sa fiche.
+let entByKeyCache = null;
+function entByKey(k) {
+  if (!entByKeyCache || entByKeyCache._n !== state.entities.length) {
+    entByKeyCache = Object.fromEntries(state.entities.map(e => [e.key, e]));
+    entByKeyCache._n = state.entities.length;
+  }
+  return entByKeyCache[k];
+}
+function relVerb(r) {
+  const T = (state.meta.relation_types || {})[r.type] || {};
+  return r.dir === 'out' ? (T[LANG] || T.fr || r.type) : (T[LANG + '_inv'] || T.fr_inv || r.type);
+}
+function renderEgoGraph(ent) {
+  const rels = ent.relations || [];
+  const co = (ent.co_entities || []);
+  if (rels.length + co.length < 2) return '';
+  const en = LANG === 'en';
+  const nm = e => (en && e && e.name_en) || (e && e.name) || '';
+  // Voisins : relations (par entité), puis co-mentions sans relation
+  const ring1 = new Map();
+  rels.forEach(r => {
+    const n = ring1.get(r.other) || { key: r.other, name: (en && r.other_name_en) || r.other_name, rels: [] };
+    n.rels.push(r);
+    ring1.set(r.other, n);
+  });
+  const MAX1 = 16, MAX2 = 10;
+  const r1 = [...ring1.values()].sort((a, b) => b.rels.length - a.rels.length).slice(0, MAX1);
+  const r2 = co.filter(c => !ring1.has(c.key) && c.key !== ent.key).slice(0, MAX2)
+    .map(c => ({ key: c.key, name: nm(entByKey(c.key)) || c.name, count: c.count }));
+  const W = 640, H = r2.length ? 500 : 420, cx = W / 2, cy = H / 2;
+  const R1 = r2.length ? 150 : 165, R2 = 228;
+  const pos = {};
+  pos[ent.key] = [cx, cy];
+  r1.forEach((n, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / r1.length; pos[n.key] = [cx + R1 * 1.25 * Math.cos(a), cy + R1 * 0.95 * Math.sin(a)]; });
+  r2.forEach((n, i) => { const a = -Math.PI / 2 + (i + 0.5) * 2 * Math.PI / r2.length; pos[n.key] = [cx + R2 * 1.22 * Math.cos(a), cy + R2 * 0.95 * Math.sin(a)]; });
+  const typeOf = k => (entByKey(k) || {}).type || 'ORG';
+  const esc = escapeHtml;
+  const short = s => (s || '').length > 24 ? s.slice(0, 22) + '…' : (s || '');
+  // Arêtes entre voisins du premier cercle (relations validées entre eux)
+  const inRing = new Set(r1.map(n => n.key));
+  const lateral = [];
+  r1.forEach(n => {
+    ((entByKey(n.key) || {}).relations || []).forEach(r => {
+      if (r.dir === 'out' && inRing.has(r.other) && r.other !== n.key) lateral.push([n.key, r.other, relVerb(r)]);
+    });
+  });
+  const edge = (a, b, cls, title, arrow) => {
+    const [x1, y1] = pos[a], [x2, y2] = pos[b];
+    // raccourcit pour ne pas recouvrir les nœuds
+    const dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy) || 1;
+    const s = 14 / L, e = 1 - 14 / L;
+    return `<line class="eg-edge ${cls}" x1="${(x1 + dx * s).toFixed(1)}" y1="${(y1 + dy * s).toFixed(1)}" x2="${(x1 + dx * e).toFixed(1)}" y2="${(y1 + dy * e).toFixed(1)}"${arrow ? ' marker-end="url(#eg-arrow)"' : ''}><title>${esc(title)}</title></line>`;
+  };
+  const edges = [];
+  r2.forEach(n => edges.push(edge(ent.key, n.key, 'eg-co', `${nm(ent)} — ${n.name} : ${en ? 'cited together in' : 'cités ensemble dans'} ${n.count} ${en ? 'investigations' : 'enquêtes'}`, false)));
+  lateral.forEach(([a, b, v]) => edges.push(edge(a, b, 'eg-lat', `${nm(entByKey(a))} ${v} ${nm(entByKey(b))}`, true)));
+  r1.forEach(n => {
+    const verbs = [...new Set(n.rels.map(relVerb))];
+    const out = n.rels.some(r => r.dir === 'out');
+    const title = n.rels.map(r => r.dir === 'out' ? `${nm(ent)} ${relVerb(r)} ${n.name}` : `${n.name} ${relVerb({ ...r, dir: 'out' })} ${nm(ent)}`).join('\n');
+    edges.push(out ? edge(ent.key, n.key, 'eg-rel', title, true) : edge(n.key, ent.key, 'eg-rel', title, true));
+    const [x1, y1] = pos[ent.key], [x2, y2] = pos[n.key];
+    // Verbe près du voisin (aux deux tiers du trait), pour que les libellés ne s'empilent pas au centre
+    edges.push(`<text class="eg-verb" x="${(x1 + (x2 - x1) * 0.64).toFixed(1)}" y="${(y1 + (y2 - y1) * 0.64 - 4).toFixed(1)}">${esc(short(verbs.join(' · ')))}</text>`);
+  });
+  const node = (k, name, ring, extra = '') => {
+    const [x, y] = pos[k];
+    const t = typeOf(k);
+    const sanc = sanctionsByKey[k] ? ' eg-sanctioned' : '';
+    const anchor = x < cx - 8 ? 'end' : x > cx + 8 ? 'start' : 'middle';
+    const lx = anchor === 'end' ? x - 12 : anchor === 'start' ? x + 12 : x;
+    const ly = anchor === 'middle' ? (y < cy ? y - 14 : y + 22) : y + 4;
+    const rad = ring === 0 ? 13 : ring === 1 ? 8 : 5.5;
+    return `<g class="eg-node eg-ring${ring} eg-${t === 'PERSON' ? 'person' : 'org'}${sanc}"${ring ? ` data-jump-key="${esc(k)}" tabindex="0" role="button"` : ''}>
+      <title>${esc(name)}${sanctionsByKey[k] ? (en ? ' · sanctioned' : ' · sanctionné(e)') : ''}${extra}</title>
+      <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad}"/>
+      <text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${ring === 0 ? 'middle' : anchor}"${ring === 0 ? ` dy="${-rad - 8}"` : ''}>${esc(short(name))}</text>
+    </g>`;
+  };
+  const nodes = [
+    ...r2.map(n => node(n.key, n.name, 2, ` · ${n.count} ${en ? 'shared investigations' : 'enquêtes communes'}`)),
+    ...r1.map(n => node(n.key, n.name, 1)),
+    node(ent.key, nm(ent), 0),
+  ];
+  const more = ring1.size - r1.length;
+  return `
+    <div class="detail-section">
+      <div class="detail-section-title">${en ? 'Network' : 'Réseau'}</div>
+      <svg class="ego-graph" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc((en ? 'Network of ' : 'Réseau de ') + nm(ent))}">
+        <defs><marker id="eg-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+        <g class="eg-edges">${edges.join('')}</g>
+        <g class="eg-nodes">${nodes.join('')}</g>
+      </svg>
+      <div class="eg-legend">
+        <span><i class="eg-l-rel"></i>${en ? 'relation established by an investigation' : 'relation établie par une enquête'}</span>
+        <span><i class="eg-l-co"></i>${en ? 'cited together' : 'cités ensemble'}</span>
+        <span><i class="eg-l-p"></i>${en ? 'person' : 'personne'}</span>
+        <span><i class="eg-l-o"></i>${en ? 'organisation' : 'organisation'}</span>
+        <span><i class="eg-l-s"></i>${en ? 'sanctioned' : 'sanctionné'}</span>
+        ${more > 0 ? `<span>+${more} ${en ? 'more relations below' : 'autres relations ci-dessous'}</span>` : ''}
       </div>
     </div>`;
 }

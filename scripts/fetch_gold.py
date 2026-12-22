@@ -77,7 +77,6 @@ def get(params: dict) -> list[dict]:
 
 def main() -> int:
     years = list(range(FIRST_YEAR, date.today().year))
-    periods = ",".join(map(str, years))
     origin_codes = ",".join(map(str, ORIGINS))
     flows: dict[tuple, dict] = {}
     countries = {}
@@ -90,23 +89,28 @@ def main() -> int:
         if cur is None or value > cur["usd"]:
             flows[key] = {"from": o, "to": d, "year": year, "usd": round(value), "kg": round(kg or 0), "reported_by": by}
 
-    # 1. Miroir : importations déclarées par les acheteurs, en provenance des pays d'origine
-    for code, info in BUYERS.items():
-        for row in get({"reporterCode": code, "partnerCode": origin_codes, "period": periods,
+    # L'API publique n'accepte qu'une année par requête, mais plusieurs déclarants à la fois :
+    # deux requêtes par année.
+    buyer_codes = ",".join(map(str, BUYERS))
+    buyer_by_code = dict(BUYERS)
+    for year in years:
+        # 1. Miroir : importations déclarées par les acheteurs, en provenance des pays d'origine
+        for row in get({"reporterCode": buyer_codes, "partnerCode": origin_codes, "period": year,
                         "cmdCode": HS, "flowCode": "M"}):
-            p = row.get("partnerCode")
-            if p in ORIGINS and row.get("partner2Code") in (0, None) and row.get("customsCode") in ("C00", None):
-                add(ORIGINS[p][0], info[0], int(row["period"]), row.get("primaryValue"), row.get("netWgt"), "importer")
+            r, p = row.get("reporterCode"), row.get("partnerCode")
+            if r in BUYERS and p in ORIGINS and row.get("partner2Code") in (0, None) \
+                    and row.get("customsCode") in ("C00", None) and row.get("motCode") in (0, None):
+                add(ORIGINS[p][0], BUYERS[r][0], int(row["period"]), row.get("primaryValue"), row.get("netWgt"), "importer")
                 countries[ORIGINS[p][0]] = ORIGINS[p]
-                countries[info[0]] = info
-    # 2. Déclarations des pays d'origine eux-mêmes (exportations vers chaque partenaire)
-    buyer_by_code = {c: i for c, i in BUYERS.items()}
-    for code, info in ORIGINS.items():
-        for row in get({"reporterCode": code, "period": periods, "cmdCode": HS, "flowCode": "X"}):
-            p = row.get("partnerCode")
-            if p in buyer_by_code and row.get("partner2Code") in (0, None) and row.get("customsCode") in ("C00", None):
-                add(info[0], buyer_by_code[p][0], int(row["period"]), row.get("primaryValue"), row.get("netWgt"), "exporter")
-                countries[info[0]] = info
+                countries[BUYERS[r][0]] = BUYERS[r]
+        # 2. Déclarations des pays d'origine eux-mêmes (exportations vers les acheteurs)
+        for row in get({"reporterCode": origin_codes, "partnerCode": buyer_codes, "period": year,
+                        "cmdCode": HS, "flowCode": "X"}):
+            r, p = row.get("reporterCode"), row.get("partnerCode")
+            if r in ORIGINS and p in buyer_by_code and row.get("partner2Code") in (0, None) \
+                    and row.get("customsCode") in ("C00", None) and row.get("motCode") in (0, None):
+                add(ORIGINS[r][0], buyer_by_code[p][0], int(row["period"]), row.get("primaryValue"), row.get("netWgt"), "exporter")
+                countries[ORIGINS[r][0]] = ORIGINS[r]
                 countries[buyer_by_code[p][0]] = buyer_by_code[p]
 
     if not flows:

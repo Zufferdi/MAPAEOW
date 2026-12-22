@@ -163,14 +163,42 @@ function setupSearch() {
 // ============================================================
 function setupToggles() {
   document.querySelectorAll('[data-layer]').forEach(btn => {
+    btn.classList.toggle('active', !!state.layers[btn.dataset.layer]);
     btn.addEventListener('click', () => {
       const layer = btn.dataset.layer;
       state.layers[layer] = !state.layers[layer];
       btn.classList.toggle('active', state.layers[layer]);
+      // Couche de contexte allumée : la légende s'ouvre pour expliquer ce qu'on voit
+      if ((layer === 'gold' || layer === 'forest') && state.layers[layer]) {
+        const lg = document.getElementById('legend');
+        if (lg && lg.classList.contains('collapsed')) document.getElementById('legend-header').click();
+      }
+      updateLayersCount();
       render();
       writeUrlState();
     });
   });
+  // Menu « Couches »
+  const menu = document.getElementById('layers-menu');
+  const btn = document.getElementById('layers-btn');
+  if (menu && btn) {
+    if (window.L && L.DomEvent) L.DomEvent.disableClickPropagation(menu);
+    btn.addEventListener('click', ev => {
+      ev.stopPropagation();
+      const open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+    document.addEventListener('click', ev => { if (!menu.contains(ev.target)) { menu.classList.remove('open'); btn.setAttribute('aria-expanded', false); } });
+    document.addEventListener('keydown', ev => { if (ev.key === 'Escape') { menu.classList.remove('open'); btn.setAttribute('aria-expanded', false); } });
+  }
+  updateLayersCount();
+}
+// Nombre de couches de contexte actives (or, déforestation), affiché sur le bouton
+function updateLayersCount() {
+  const el = document.getElementById('layers-count');
+  if (!el) return;
+  const n = ['gold', 'forest'].filter(k => state.layers[k]).length;
+  el.textContent = n ? `+${n}` : '';
 }
 
 // ============================================================
@@ -223,12 +251,16 @@ function setupCollapsibles() {
     if (tpToggle) tpToggle.textContent = collapsed ? '+' : '−';
   });
 
-  // Sur téléphone, la légende et le classement couvriraient la carte : repliés au départ
+  // Sur téléphone, la légende et le classement couvriraient la carte : repliés au départ.
+  // Sur un écran d'ordinateur peu haut (portable), la légende seule est repliée.
   if (window.matchMedia('(max-width: 600px)').matches) {
     legend.classList.add('collapsed');
     legendToggle.textContent = '+';
     tp.classList.add('collapsed');
     if (tpToggle) tpToggle.textContent = '+';
+  } else if (window.matchMedia('(max-height: 860px)').matches) {
+    legend.classList.add('collapsed');
+    legendToggle.textContent = '+';
   }
 }
 
