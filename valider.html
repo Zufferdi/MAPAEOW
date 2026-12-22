@@ -88,6 +88,7 @@
       </select>
       <select id="f-series"><option value="">Toutes les séries</option></select>
       <label class="hint" title="Relations validées sans période : à dater pour la chronologie des fiches"><input type="checkbox" id="f-nodate"> Sans date</label>
+      <label class="hint" title="Relations signalées par une relecture (doublon, sens, type, source…)"><input type="checkbox" id="f-doute"> À revoir</label>
       <input id="f-q" type="search" placeholder="Filtrer (nom, enquête…)">
       <span class="counts" id="counts"></span>
     </div>
@@ -173,8 +174,8 @@
   function render() {
     const fs = $('f-status').value, fp = $('f-series').value, q = $('f-q').value.trim().toLowerCase();
     const all = doc.relations.map(current);
-    const nd = $('f-nodate').checked;
-    const shown = all.filter(r => (!fs || r.status === fs) && (!fp || r.id.startsWith(fp + '-')) && (!nd || !(r.period || r.start || r.end)) &&
+    const nd = $('f-nodate').checked, dd = $('f-doute').checked;
+    const shown = all.filter(r => (!fs || r.status === fs) && (!fp || r.id.startsWith(fp + '-')) && (!nd || !(r.period || r.start || r.end)) && (!dd || r.doute) &&
       (!q || [name(r.source), name(r.target), r.evidence, (arts[r.article] || {}).title, r.id].join(' ').toLowerCase().includes(q)));
     const c = s => all.filter(r => r.status === s).length;
     const undated = all.filter(r => r.status === 'validated' && !(r.period || r.start || r.end)).length;
@@ -240,13 +241,14 @@
     const id = b.closest('.rel').dataset.id, r = current(doc.relations.find(x => x.id === id));
     if (b.dataset.a === 'swap') edit(id, { source: r.target, target: r.source });
     else if (b.dataset.a === 'period') edit(id, { period: b.dataset.v });
-    else edit(id, { status: b.dataset.a });
+    // Trancher une relation signalée retire l'avertissement « À revoir »
+    else edit(id, r.doute ? { status: b.dataset.a, doute: '' } : { status: b.dataset.a });
   });
   $('list').addEventListener('change', e => {
     const f = e.target.dataset.f; if (!f) return;
     edit(e.target.closest('.rel').dataset.id, { [f]: e.target.value.trim() });
   });
-  ['f-status', 'f-series', 'f-nodate'].forEach(id => $(id).addEventListener('change', render));
+  ['f-status', 'f-series', 'f-nodate', 'f-doute'].forEach(id => $(id).addEventListener('change', render));
   $('f-q').addEventListener('input', render);
 
   $('discard').addEventListener('click', () => { if (confirmDiscard()) { edits.clear(); render(); } });
