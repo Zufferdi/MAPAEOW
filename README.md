@@ -41,6 +41,9 @@ MAPAEOW/
 │   ├── archive_sources.py      # Copies Wayback Machine des sources
 │   ├── match_sanctions.py      # Croisement OpenSanctions
 │   ├── match_external.py       # Croisement Wikidata, War & Sanctions (Ukraine), ICIJ Offshore Leaks
+│   ├── match_egrul.py          # Registre russe des sociétés (EGRUL, API OpenSanctions, clé requise)
+│   ├── build_un_sources.py     # Rapports des groupes d'experts de l'ONU → sources/onu-*.json
+│   ├── fetch_gold.py           # Flux d'or UN Comtrade → data/or.json (couche « Or »)
 │   ├── curation_report.py      # Ticket GitHub « Curation à faire »
 │   ├── build_share_pages.py    # partage/<lieu>.html (aperçu « Lieu — N enquêtes »)
 │   ├── build_status.py         # data/etat.json pour etat.html
@@ -52,6 +55,8 @@ MAPAEOW/
 │   ├── relations.json          # Relations (proposées / validées / écartées) avec le passage source
 │   ├── sanctions_curation.json # Correspondances de sanctions confirmées / écartées
 │   ├── external_curation.json  # Correspondances Wikidata / War & Sanctions / Offshore Leaks validées
+│   ├── egrul_curation.json     # Fiches du registre russe validées
+│   ├── onu_rapports.json       # Rapports de l'ONU utilisés comme sources
 │   ├── translations.json       # Paires de traductions et republications imposées
 │   ├── article_categories.json # Catégorie des enquêtes restées « Non classé »
 │   ├── reports_skip.json       # Rapports PDF à ne pas lire (pas AEOW / INPACT)
@@ -345,6 +350,26 @@ confirmé comme sanction pour la même entité (souvent l'identifiant Wikidata Q
 d'office. Les fiches confirmées apparaissent dans l'index (« Autres bases ») et l'identifiant
 Wikidata passe dans l'export FollowTheMoney. Le lundi et sur lancement manuel, les trois bases
 sont relues ; après une modification de la curation, la validation est seulement réappliquée.
+
+### Rapports de l'ONU, flux d'or, registre russe
+
+- **Rapports des groupes d'experts de l'ONU** (Centrafrique, Libye, Mali, Soudan) :
+  liste dans `curation/onu_rapports.json`. `scripts/build_un_sources.py` télécharge la version
+  française, et n'écrit dans `sources/onu-<symbole>.json` que les lieux déjà sur la carte et les
+  acteurs de l'index, avec leurs pages (8 rapports par run). Dans la carte, ils apparaissent dans
+  la liste d'un lieu (catégorie « ONU »), avec un lien vers le PDF ouvert à la bonne page, mais
+  **ne comptent pas comme des enquêtes** (taille des points, classements, frise, « au cœur »).
+- **Flux d'or** (`scripts/fetch_gold.py` → `data/or.json`) : or non monétaire (SH 7108) au départ
+  de la Centrafrique, du Mali, du Soudan, du Burkina, du Niger, de la Libye et de Madagascar, selon
+  UN Comtrade (API publique). Pour chaque couple et chaque année, la plus forte des déclarations de
+  l'importateur et de l'exportateur. Couche « Or » de la carte ; l'année suit la fin de la période
+  choisie sur la frise.
+- **Registre russe des sociétés (EGRUL)** (`scripts/match_egrul.py`) : le fichier complet fait
+  29 Go, on passe donc par l'API d'OpenSanctions, qui demande une clé (secret GitHub
+  `OPENSANCTIONS_API_KEY` ; sans elle, l'étape ne fait rien). Les fiches trouvées sont à valider
+  dans `curation/egrul_curation.json` ; pour une société confirmée, seuls les dirigeants et
+  actionnaires **déjà dans l'index** sont repris (relations proposées dans
+  `revue/egrul_review.md`), jamais les particuliers qui n'y figurent pas.
 
 ### Curer les données
 

@@ -382,13 +382,21 @@ def load_book_sources() -> tuple[list, dict]:
         book = doc.get("book") or {}
         for ch in doc.get("chapters", []):
             a, b = ch["pages"]
+            kind = book.get("type", "livre")
+            src = {"type": kind, "book": book["id"], "book_title": book["title"],
+                   "authors": book.get("authors", []), "publisher": book.get("publisher", ""),
+                   "chapter": ch["title"], "part": ch.get("part", ""), "pages": f"{a}–{b}"}
+            if kind == "onu":
+                # Rapport de l'ONU : public ; pages où chaque lieu / acteur apparaît, pour y renvoyer
+                src.update({"symbol": book.get("symbol", ""), "pdf": book.get("pdf", ""),
+                            "title_en": book.get("title_en", ""),
+                            "place_pages": ch.get("place_pages", {}), "entity_pages": ch.get("entity_pages", {})})
             arts.append(Article(
-                id=ch["id"], title=f"{book['title']} — {ch['title']}", url=book.get("url", ""),
+                id=ch["id"], title=book["title"] if kind == "onu" else f"{book['title']} — {ch['title']}",
+                url=book.get("url", ""),
                 date=book["date"], category=book.get("category", "Livre"), lang=book.get("lang", "fr"),
                 excerpt=ch.get("summary", ""), group=ch["id"],
-                source={"type": "livre", "book": book["id"], "book_title": book["title"],
-                        "authors": book.get("authors", []), "publisher": book.get("publisher", ""),
-                        "chapter": ch["title"], "part": ch.get("part", ""), "pages": f"{a}–{b}"},
+                source=src,
             ))
             mentions[ch["id"]] = ch
         # Lieux relus à la main : gardés même s'ils ne sont cités que dans un chapitre

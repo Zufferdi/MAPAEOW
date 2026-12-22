@@ -2310,3 +2310,9 @@ main {
   /* Pendant une visite, le panneau du lieu s'ouvre en bas : le bandeau passe en haut de la carte */
   .tour-indicator { position: fixed; top: 112px; bottom: auto; left: 10px; right: 10px; max-width: none; z-index: 1100; }
 }
+
+/* Couche « Or » (UN Comtrade) */
+.gold-flow { stroke-linecap: round; filter: drop-shadow(0 0 3px rgba(242,193,78,.45)); }
+.legend-gold-text { font-size: 12px; color: var(--text); line-height: 1.5; }
+.legend-gold-note { font-size: 11px; color: var(--text-faint); margin-top: 4px; max-width: 240px; }
+[data-layer="gold"].active { color: #f2c14e; }

@@ -157,7 +157,7 @@ const state = {
     dateRange: null,        // primary range
     dateRange2: null,       // for compare mode
   },
-  layers: { heat: true, markers: true, links: false, cats: true },
+  layers: { heat: true, markers: true, links: false, cats: true, gold: false },
   focusGroup: null,       // vue d'une seule enquête (groupe de traductions)
   showCountries: false,   // pays atténués par défaut, toggle dans la filterbar
   selectedPlaceId: null,
@@ -181,6 +181,8 @@ let map;
 let heatLayer = null;
 let markerLayer;
 let linkLayer;
+let goldLayer;
+let GOLD = null;   // data/or.json (UN Comtrade), chargé par boot.js
 let placeMarkers = {};
 let cooccLinkRefs = [];   // pour highlight focus narrative
 
@@ -238,6 +240,7 @@ function readUrlState() {
     state.layers.markers = ls.includes('markers');
     state.layers.links = ls.includes('links');
     state.layers.cats = ls.includes('cats');
+    state.layers.gold = ls.includes('gold');
   }
   if (params.has('inv')) state.focusGroup = params.get('inv');
   if (params.has('countries')) state.showCountries = params.get('countries') === '1';
@@ -264,7 +267,8 @@ function writeUrlState() {
     if (state.layers.markers) layers.push('markers');
     if (state.layers.links) layers.push('links');
     if (state.layers.cats) layers.push('cats');
-    const defaultLayers = state.layers.heat && state.layers.markers && !state.layers.links && state.layers.cats;
+    if (state.layers.gold) layers.push('gold');
+    const defaultLayers = state.layers.heat && state.layers.markers && !state.layers.links && state.layers.cats && !state.layers.gold;
     if (!defaultLayers) params.set('layers', layers.join(','));
     if (state.showCountries) params.set('countries', '1');
     if (state.sidebarTab === 'stats') params.set('tab', 'stats');
@@ -376,6 +380,7 @@ function initMap() {
   syncLabels();
   markerLayer = L.layerGroup().addTo(map);
   linkLayer = L.layerGroup();
+  goldLayer = L.layerGroup();
   map.on('click', (e) => {
     if (!e.originalEvent.target.closest('.leaflet-marker-icon')) {
       clearSelection();
@@ -429,13 +434,19 @@ const CAT_COLORS = {
   'Russia & Partners': '#6f9dff',
   'Strategic arms and Disruptive Tech': '#f2d35b',
   'Livre': '#5fd3a0',
+  'ONU': '#8fd1ff',
 };
+// Rapports des groupes d'experts de l'ONU : affichés dans la liste d'un lieu, mais ils ne
+// comptent pas comme des enquêtes (taille des points, classements, frise)
+function isUN(a) { return !!(a && a.source && a.source.type === 'onu'); }
 const CAT_FALLBACK = '#c9ccd3';
 function catColor(cat) { return CAT_COLORS[cat] || CAT_FALLBACK; }
 // Catégorie principale d'un lieu : celle du plus grand nombre de ses enquêtes
 function mainCategory(place) {
   const counts = {};
-  place.articles.forEach(id => { const a = articlesById[id]; if (a) counts[a.category] = (counts[a.category] || 0) + 1; });
+  const arts = place.articles.map(id => articlesById[id]).filter(Boolean);
+  const own = arts.filter(a => !isUN(a));
+  (own.length ? own : arts).forEach(a => { counts[a.category] = (counts[a.category] || 0) + 1; });
   return Object.entries(counts).sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0]))[0]?.[0] || '';
 }
 function renderCategoryLegend() {
@@ -477,11 +488,24 @@ function nInv(p) {
   return p.nInv != null ? p.nInv : countInvestigations(dedupeIds(p.articles).map(id => articlesById[id]).filter(Boolean));
 }
 function countInvestigations(articles) {
-  return new Set(articles.map(a => (a.source && a.source.book) || groupOf(a))).size;
+  return new Set(articles.filter(a => !isUN(a)).map(a => (a.source && a.source.book) || groupOf(a))).size;
 }
 // « Livre · p. 176–184 » pour un chapitre de livre
-function bookPagesLabel(a) {
+function bookPagesLabel(a, placeName) {
+  if (isUN(a)) {
+    const pp = placeName && (a.source.place_pages || {})[placeName];
+    return `${a.source.symbol}${pp && pp.length ? ` · p. ${pp.join(', ')}` : ''}`;
+  }
   return `p. ${a.source.pages}`;
+}
+// Lien d'un rapport de l'ONU : le PDF, ouvert à la première page où le lieu apparaît
+function sourceUrl(a, placeName) {
+  if (!isUN(a)) return a.url;
+  const pp = placeName && (a.source.place_pages || {})[placeName];
+  return (a.source.pdf || a.url) + (pp && pp.length ? `#page=${pp[0]}` : '');
+}
+function sourceTitle(a) {
+  return isUN(a) && CURRENT_LANG === 'en' && a.source.title_en ? a.source.title_en : a.title;
 }
 
 function articleMatchesFilters(a, range) {
@@ -795,6 +819,71 @@ function renderMarkers(filteredPlaces) {
 // ============================================================
 // RENDER : LINKS (avec highlight focus narrative)
 // ============================================================
+// ─── Couche « Or » : flux d'or déclarés (UN Comtrade, data/or.json) ──────────────
+// Année affichée : la fin de la période choisie sur la frise, sinon la dernière disponible.
+function goldYear() {
+  const years = [...new Set(GOLD.flows.map(f => f.year))].sort();
+  if (!years.length) return null;
+  const want = state.filters.dateRange ? parseInt(state.filters.dateRange[1].slice(0, 4), 10) : years[years.length - 1];
+  return years.filter(y => y <= want).pop() || years[0];
+}
+function fmtUsd(v) {
+  const fr = CURRENT_LANG !== 'en';
+  if (v >= 1e9) return `${(v / 1e9).toLocaleString(fr ? 'fr-FR' : 'en-GB', { maximumFractionDigits: 2 })} ${fr ? 'Md$' : 'bn $'}`;
+  return `${(v / 1e6).toLocaleString(fr ? 'fr-FR' : 'en-GB', { maximumFractionDigits: 1 })} ${fr ? 'M$' : 'm $'}`;
+}
+function arcPoints(a, b, n = 32) {
+  // Courbe douce entre deux points (décalée vers le nord), pour distinguer aller et retour
+  const [la1, lo1] = a, [la2, lo2] = b;
+  const mx = (la1 + la2) / 2, my = (lo1 + lo2) / 2;
+  const dx = la2 - la1, dy = lo2 - lo1;
+  const c = [mx - dy * 0.18, my + dx * 0.18];
+  const pts = [];
+  for (let i = 0; i <= n; i++) {
+    const t = i / n;
+    pts.push([(1 - t) ** 2 * la1 + 2 * (1 - t) * t * c[0] + t ** 2 * la2,
+              (1 - t) ** 2 * lo1 + 2 * (1 - t) * t * c[1] + t ** 2 * lo2]);
+  }
+  return pts;
+}
+function renderGold() {
+  const btn = document.getElementById('gold-btn');
+  if (btn) btn.hidden = !GOLD;
+  const legend = document.getElementById('legend-gold');
+  if (!goldLayer) return;
+  goldLayer.clearLayers();
+  if (!GOLD || !state.layers.gold) {
+    if (map.hasLayer(goldLayer)) map.removeLayer(goldLayer);
+    if (legend) legend.style.display = 'none';
+    return;
+  }
+  if (!map.hasLayer(goldLayer)) goldLayer.addTo(map);
+  const year = goldYear();
+  const flows = GOLD.flows.filter(f => f.year === year).sort((a, b) => a.usd - b.usd);
+  const max = Math.max(1, ...flows.map(f => f.usd));
+  const C = GOLD.countries;
+  const name = iso => (C[iso] && (CURRENT_LANG === 'en' ? C[iso].en : C[iso].fr)) || iso;
+  for (const f of flows) {
+    const a = C[f.from], b = C[f.to];
+    if (!a || !b) continue;
+    const w = 1.2 + 9 * Math.sqrt(f.usd / max);
+    const line = L.polyline(arcPoints([a.lat, a.lng], [b.lat, b.lng]), {
+      color: '#f2c14e', weight: w, opacity: 0.75, className: 'gold-flow', interactive: true,
+    });
+    const tons = f.kg ? ` · ${(f.kg / 1000).toLocaleString(CURRENT_LANG === 'en' ? 'en-GB' : 'fr-FR', { maximumFractionDigits: 1 })} t` : '';
+    line.bindTooltip(`<strong>${escapeHtml(name(f.from))} → ${escapeHtml(name(f.to))}</strong>
+      <div class="meta">${f.year} : ${fmtUsd(f.usd)}${tons}</div>
+      <div class="meta">${t(f.reported_by === 'exporter' ? 'gold_by_exporter' : 'gold_by_importer')}</div>`, { sticky: true });
+    line.addTo(goldLayer);
+  }
+  if (legend) {
+    legend.style.display = '';
+    const total = flows.reduce((s, f) => s + f.usd, 0);
+    document.getElementById('legend-gold-text').innerHTML =
+      `${t('gold_year')} ${year} · ${fmtUsd(total)} ${t('gold_total')}<div class="legend-gold-note">${escapeHtml(t('gold_note'))}</div>`;
+  }
+}
+
 function renderLinks(filteredPlaces) {
   linkLayer.clearLayers();
   cooccLinkRefs = [];
@@ -1016,6 +1105,7 @@ function render() {
   renderMarkers(places);
   renderCompareLayers();
   renderLinks(places);
+  renderGold();
   renderStats(places, validArticleIds);
   renderFilterBar();
   renderTopPlaces(places);
@@ -1129,16 +1219,16 @@ function renderSidebar(place) {
   // Helper pour rendre une carte article
   const articleCard = a => `
     <li class="article-item">
-      <a class="article-card${a.image ? ' has-image' : ''}" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">
+      <a class="article-card${a.image ? ' has-image' : ''}${isUN(a) ? ' is-un' : ''}" href="${escapeHtml(sourceUrl(a, place.name))}" target="_blank" rel="noopener">
         ${a.image ? `<img class="article-thumb" src="${escapeHtml(thumbUrl(a.image, 640))}" alt="" loading="lazy">` : ''}
         <div class="meta-row">
           <span class="category">${escapeHtml(a.category)}</span>
           ${isCore(a) ? `<span class="core-tag" title="${escapeHtml(t('core_hint'))}">${t('core_tag')}</span>` : ''}
-          <span class="date">${a.source ? escapeHtml(bookPagesLabel(a)) : fmtDate(a.date)}</span>
+          <span class="date">${isUN(a) ? `${fmtDate(a.date)} · ` : ''}${a.source ? escapeHtml(bookPagesLabel(a, place.name)) : fmtDate(a.date)}</span>
         </div>
-        <h3>${escapeHtml(a.title)}</h3>
-        <p class="excerpt">${escapeHtml(a.excerpt || '')}</p>
-        <span class="arrow">${a.source ? t('book_read') : t('sidebar_read')}</span>
+        <h3>${escapeHtml(sourceTitle(a))}</h3>
+        <p class="excerpt">${isUN(a) ? escapeHtml(t('un_excerpt')) : escapeHtml(a.excerpt || '')}</p>
+        <span class="arrow">${isUN(a) ? t('un_read') : a.source ? t('book_read') : t('sidebar_read')}</span>
       </a>
       <div class="article-actions">
         <button class="show-on-map" data-group="${escapeHtml(groupOf(a))}">◎ ${t('inv_show_on_map')}</button>

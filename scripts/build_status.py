@@ -36,10 +36,13 @@ def main():
     psum = (load("data/place_summaries.json", {}) or {}).get("summaries", {})
     esum = (load("data/entity_summaries.json", {}) or {}).get("summaries", {})
     ext = load("data/external.json", {}) or {}
+    un_list = (load("curation/onu_rapports.json", {}) or {}).get("rapports", [])
+    un_done = len(list((ROOT / "sources").glob("onu-*.json")))
+    gold = load("data/or.json", {}) or {}
 
     arts = data["articles"]
     web = [a for a in arts if not (a.get("source") or {}).get("book")]
-    book = [a for a in arts if (a.get("source") or {}).get("book")]
+    book = [a for a in arts if (a.get("source") or {}).get("book") and (a.get("source") or {}).get("type") != "onu"]
     groups = {a.get("group") or a["id"] for a in web}
     names = {e["key"]: (e.get("name") or e["key"]) for e in ents["entities"]}
 
@@ -102,6 +105,8 @@ def main():
         },
         "archives": {"archived": archived, "known": len(archives)},
         "external": (ext.get("_meta") or {}).get("stats") or {},
+        "un_reports": {"listed": len(un_list), "read": un_done},
+        "gold": {"flows": len(gold.get("flows", [])), "updated": (gold.get("_meta") or {}).get("generated")},
         "lists": {
             "relations_to_review": [
                 {"id": r["id"], "source": names.get(r["source"], r["source"]), "type": r["type"],

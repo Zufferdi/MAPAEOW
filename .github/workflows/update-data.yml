@@ -107,6 +107,15 @@ jobs:
           python -m spacy download ru_core_news_lg
           python -m spacy download xx_ent_wiki_sm
 
+      - name: Rapports des groupes d'experts de l'ONU (sources/onu-*.json)
+        # Lit les rapports de curation/onu_rapports.json pas encore traités (8 par run au plus) :
+        # seuls les lieux, acteurs et pages sont gardés. Non bloquant.
+        continue-on-error: true
+        timeout-minutes: 30
+        run: |
+          command -v pdftotext >/dev/null || sudo apt-get install -y -qq poppler-utils
+          python -u scripts/build_un_sources.py --max 8
+
       - name: Garde une copie de la carte actuelle (pour repérer les nouveaux lieux)
         run: cp data/data.json /tmp/previous-data.json 2>/dev/null || true
 
@@ -262,6 +271,23 @@ jobs:
             python -u scripts/match_external.py
           fi
 
+      - name: Registre russe des sociétés (EGRUL via OpenSanctions)
+        # Ne fait rien sans le secret OPENSANCTIONS_API_KEY. Non bloquant.
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          OPENSANCTIONS_API_KEY: ${{ secrets.OPENSANCTIONS_API_KEY }}
+        run: python -u scripts/match_egrul.py --max 60
+
+      - name: Flux d'or (UN Comtrade → data/or.json)
+        # Le lundi, sur lancement manuel, ou si le fichier n'existe pas encore. Non bloquant.
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          if [ "${{ github.event_name }}" != "push" ] || [ ! -f data/or.json ]; then
+            python -u scripts/fetch_gold.py
+          fi
+
       - name: État de la base (data/etat.json, page etat.html)
         continue-on-error: true
         run: python -u scripts/build_status.py
@@ -302,7 +328,12 @@ jobs:
           [ -f revue/relations_review.md ] && git add revue/relations_review.md
           [ -d export ] && git add export/
           [ -d partage ] && git add -A partage/
+          [ -d sources ] && git add sources/
           [ -f data/etat.json ] && git add data/etat.json
+          [ -f data/or.json ] && git add data/or.json
+          [ -f data/egrul.json ] && git add data/egrul.json
+          [ -f cache/egrul.json ] && git add cache/egrul.json
+          [ -f revue/egrul_review.md ] && git add revue/egrul_review.md
           [ -f data/external.json ] && git add data/external.json
           [ -f revue/external_review.md ] && git add revue/external_review.md
           [ -f cache/wikidata.json ] && git add cache/wikidata.json
