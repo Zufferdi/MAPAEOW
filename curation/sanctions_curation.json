@@ -30,11 +30,12 @@
     "reject": []
   },
   "africa corps": {
-    "confirm": [],
-    "reject": [
+    "confirm": [
       "Q36597284"
     ],
-    "note": "À VÉRIFIER : OpenSanctions renvoie à l'entité « PMC Wagner ». Rattacher l'Africa Corps à Wagner est un choix éditorial."
+    "reject": [],
+    "note": "Africa Corps est sanctionné par le Royaume-Uni depuis le 7 novembre 2024 (premier pays du G7). OpenSanctions ne lui donne pas de fiche propre : il est rattaché à la fiche « PMC Wagner » (Q36597284), dont l'entrée UE cite aussi « Afrika Corps » comme entité associée. Ancienne note : rattachement jugé éditorial, à tort.",
+    "note_public": "Sanctionné par le Royaume-Uni depuis le 7 novembre 2024. OpenSanctions le rattache à la fiche du Groupe Wagner : les listes ci-dessus sont celles de cette fiche commune ; l'UE cite « Afrika Corps » comme entité associée à Wagner."
   },
   "gru": {
     "confirm": [

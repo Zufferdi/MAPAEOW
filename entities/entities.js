@@ -526,6 +526,7 @@ function renderDetail() {
                 <div class="sanction-card-lists">${(m.datasets || []).map(escapeHtml).join('<br>')}</div>
               </a>`).join('')}
           </div>
+          ${sanc.note_public ? `<div class="sanction-note">${escapeHtml(sanc.note_public)}</div>` : ''}
           <div class="sanction-source">
             ${en ? 'Source' : 'Source'} : <a href="https://www.opensanctions.org/" target="_blank" rel="noopener">OpenSanctions</a>
             (CC BY-NC 4.0)${sanctionsMeta.generated ? ` · ${en ? 'checked' : 'vérifié le'} ${escapeHtml(sanctionsMeta.generated)}` : ''}
