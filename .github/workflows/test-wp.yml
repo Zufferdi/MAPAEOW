@@ -1,0 +1,15 @@
+name: test-wp (temporaire)
+on:
+  push:
+    branches: [fix-wp-fields]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="MAPAEOW/1.0 (+https://github.com/Zufferdi/MAPAEOW)"
+          B="https://alleyesonwagner.org/wp-json/wp/v2"
+          for q in "posts?per_page=20&page=1" "posts?per_page=20&page=7" "categories?per_page=20&page=1" "posts?per_page=20&page=1&_fields=id,date,link,slug,title,categories,content,excerpt"; do
+            curl -s -o /tmp/r -w "%{http_code} %{content_type} %{size_download}" -A "$UA" -H "Accept: application/json" "$B/$q"; echo "  <- $q"
+            sleep 2
+          done
