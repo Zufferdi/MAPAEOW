@@ -363,6 +363,9 @@ def main() -> int:
 
         if confirmed:
             out[key] = {"status": "confirmed", "matches": confirmed}
+            # Précision éditoriale affichée sous la sanction (ex. fiche OpenSanctions partagée)
+            if c.get("note_public"):
+                out[key]["note_public"] = c["note_public"]
             stats["confirmed"] += 1
         elif missing:
             # Plus aucune sanction en vigueur : « anciennement sanctionné », avec les dernières listes connues

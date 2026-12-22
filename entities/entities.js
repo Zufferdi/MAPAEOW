@@ -526,6 +526,7 @@ function renderDetail() {
                 <div class="sanction-card-lists">${(m.datasets || []).map(escapeHtml).join('<br>')}</div>
               </a>`).join('')}
           </div>
+          ${sanc.note_public ? `<div class="sanction-note">${escapeHtml(sanc.note_public)}</div>` : ''}
           <div class="sanction-source">
             ${en ? 'Source' : 'Source'} : <a href="https://www.opensanctions.org/" target="_blank" rel="noopener">OpenSanctions</a>
             (CC BY-NC 4.0)${sanctionsMeta.generated ? ` · ${en ? 'checked' : 'vérifié le'} ${escapeHtml(sanctionsMeta.generated)}` : ''}
@@ -563,6 +564,7 @@ function renderDetail() {
               <details class="relation-source">
                 <summary>${u('source')} : ${escapeHtml(r.article_title || r.article)}${r.page ? `, p. ${escapeHtml(String(r.page))}` : r.from ? (LANG === 'en' ? ' (PDF report)' : ' (rapport PDF)') : ''}</summary>
                 <blockquote>${escapeHtml(r.evidence)}</blockquote>
+                ${r.period_url ? `<div class="relation-date-src">${LANG === 'en' ? 'Date' : 'Date'} : <a href="${escapeHtml(r.period_url)}" target="_blank" rel="noopener">${LANG === 'en' ? 'source of the period' : 'source de la période'}</a></div>` : ''}
                 ${r.book ? `<span class="relation-book">${LANG === 'en' ? 'Book (not published online)' : 'Livre (non publié en ligne)'}</span>` : r.article_url ? `<a href="${escapeHtml(r.article_url)}" target="_blank" rel="noopener">${LANG === 'en' ? 'Read the investigation' : 'Lire l\'enquête'} →</a>` : ''}
               </details>
             </li>`;

@@ -145,7 +145,9 @@
       "article": "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
       "evidence": "The Department of State sanctioned Africa Politology in January 2023 for acting for and on behalf of Prigozhin.” Three individuals appear at the head of the network: Sergey Vasilyevich Mashkevich, Sergei Sergeyevich Klyukin and Artem Vitalievich Gorniy.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2024",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : a-new-chef-in-the-kitchen… Gorniy paie le loyer des bureaux en janvier 2024. Les trois dirigeants ont « travaillé ensemble au Soudan » à l'époque Wagner. Mashkevitch prend la tête du projet soudanais en 2019, mais l'entrée de Gorniy lui-même n'est pas datée."
     },
     {
       "id": "pol-007",
@@ -167,18 +169,22 @@
       "article": "anatomy-of-deception-engineering-covert-influence-operations",
       "evidence": "Faddeev in a SVR “family photo” just behind Sergey Naryshkin, SVR Director But today Faddeev is leading the group of advisors to the SVR Director, Sergey Naryshkin, on African affairs.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "depuis 2016",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : anatomy-of-deception… Faddeev est directeur adjoint du SVR « as early as 2011 » et dirige aujourd'hui (2026) le groupe de conseillers de Narychkine pour l'Afrique. Narychkine dirige le SVR depuis 2016 (voir pol-009)."
     },
     {
       "id": "pol-009",
       "source": "sergey naryshkin",
       "type": "dirige",
       "target": "svr",
-      "period": "",
+      "period": "depuis 2016",
       "article": "anatomy-of-deception-engineering-covert-influence-operations",
       "evidence": "Faddeev in a SVR “family photo” just behind Sergey Naryshkin, SVR Director But today Faddeev is leading the group of advisors to the SVR Director, Sergey Naryshkin, on African affairs.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : https://www.rferl.org/a/russia-putin-naryshkin-svr/28007297.html. Poutine nomme Narychkine à la tête du SVR en septembre 2016 ; la prise de fonction formelle a lieu en octobre 2016.",
+      "period_url": "https://www.rferl.org/a/russia-putin-naryshkin-svr/28007297.html"
     },
     {
       "id": "pol-010",
@@ -218,22 +224,26 @@
       "source": "maxim shugaley",
       "type": "dirige",
       "target": "fondation pour la protection des valeurs nationales",
-      "period": "",
+      "period": "depuis 2019",
       "article": "anatomy-of-deception-engineering-covert-influence-operations",
       "evidence": "Mashkevich coordinates seven distinct operational desks: political sciences and public affairs, media and digital, analysis, sociology, legal, translation, and a separate entity hosting the Foundation for the Protection of National Values, which is directed by Maxim Shugaley.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://www.opensanctions.org/entities/ofac-31211/. Fondation immatriculée le 4 mars 2019 ; Chougaleï en est « Président » depuis le 26 février 2021 (registre russe). Meduza le présente comme le fondateur. AEOW (anatomy, 2026) indique qu'il la dirige toujours.",
+      "period_url": "https://www.opensanctions.org/entities/ofac-31211/",
+      "doute": "Relecture des dates : si l'on retient la présidence formelle, la période serait « depuis février 2021 »."
     },
     {
       "id": "pol-014",
       "source": "maxim shugaley",
       "type": "membre_de",
       "target": "africa politology",
-      "period": "",
+      "period": "depuis 2019",
       "article": "anatomy-of-deception-engineering-covert-influence-operations",
       "evidence": "The leaked documents mention 39 consultants working for Africa Politology, based on additional investigations, but our media consortium has been able to track and identify 60 consultants working for Africa Politology throughout the years. 17 of them are former operatives of the Prigozhin’s era like Maxim Shugaley or Yulia Afanasyeva Berg.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : anatomy-of-deception… Il fait partie des « former operatives of the Prigozhin's era ». Il a mené des campagnes en Libye, où il est arrêté (en 2019 selon la notice de l'entité). Il est actif au Tchad en 2024 pour Politology (arrêté en septembre 2024, libéré fin novembre 2024)."
     },
     {
       "id": "pol-015",
@@ -244,18 +254,21 @@
       "article": "anatomy-of-deception-engineering-covert-influence-operations",
       "evidence": "The leaked documents mention 39 consultants working for Africa Politology, based on additional investigations, but our media consortium has been able to track and identify 60 consultants working for Africa Politology throughout the years. 17 of them are former operatives of the Prigozhin’s era like Maxim Shugaley or Yulia Afanasyeva Berg.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "depuis 2018",
+      "period_note": "Proposé par recherche (confiance faible) : selon EPDE (lien ci-dessus), Afanasyeva est « originally responsible for setting up the AFRIC project » en 2018, et AFRIC est un projet du Back Office. AEOW (anatomy) la classe parmi les opératrices de l'ère Prigojine."
     },
     {
       "id": "pol-016",
       "source": "yulia afanasyeva berg",
       "type": "dirige",
       "target": "afric",
-      "period": "",
+      "period": "depuis 2018",
       "article": "anatomy-of-deception-engineering-covert-influence-operations",
       "evidence": "Afanasyeva ran AFRIC, a fake thinktank building the profile of Panafrican figures like Nathalie Yamb or Kemi Seba in Russia and abroad but also running political campaigns and fake elections observation missions in Africa.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : EPDE : elle « seems to be originally responsible for setting up the AFRIC project » (2018)."
     },
     {
       "id": "pol-017",
@@ -284,11 +297,12 @@
       "source": "mikhail potepkin",
       "type": "dirige",
       "target": "meroe gold",
-      "period": "",
+      "period": "depuis juin 2017",
       "article": "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
       "evidence": "Mikhail Potepkin a été le dirigeant de la société Meroe Gold au Soudan en charge de coordonner les activités minières du groupe Wagner dans le pays.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : livre ch. 17 (mw-027) : Meroe Gold créée en juin 2017 avec Potepkine, qui détient 99 % des parts. L'OFAC l'a sanctionné le 15 juillet 2020 pour ses liens avec Meroe Gold."
     },
     {
       "id": "pol-020",
@@ -328,11 +342,12 @@
       "source": "alexander molodiakov",
       "type": "membre_de",
       "target": "africa politology",
-      "period": "",
+      "period": "depuis 2025",
       "article": "breached",
       "evidence": "A memo pointed the finger at two employees whose devices could have been the source of the breach, Dmitry Filatov and Alexander Molodiakov. Both of them are senior figures at Politology.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : breached. Il est présenté comme « Project Director » dans les listes de 2025, et toujours en poste lors du mémo de sécurité qui suit les révélations de février 2026."
     },
     {
       "id": "pol-024",
@@ -354,7 +369,10 @@
       "article": "manufacturing-enemies-politologys-war-on-civil-society-in-car",
       "evidence": "Meet Artur, Not Rimbaud Exit Mikhail Prudnikov who would have left the country following the revelation of Forbidden Stories, and meet Artur “Mirzoian” Tevosyan, Media Manager for Politology in CAR.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2026",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : manufacturing-enemies… (mai 2026). Proudnikov « would have left the country following the revelation of Forbidden Stories ». Tevosyan est vu à Bangui le 9 mai.",
+      "doute": "Relecture des dates : la date des révélations de Forbidden Stories qui visent Proudnikov n'a pas été vérifiée ; la succession pourrait remonter à 2025."
     },
     {
       "id": "pol-026",
@@ -372,33 +390,39 @@
       "source": "denis pavlov",
       "type": "travaille_pour",
       "target": "svr",
-      "period": "",
+      "period": "depuis septembre 2023",
       "article": "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
       "evidence": "It is the case of Denis Pavlov , a SVR officer who used to work in Europe and who took over the security partnership with the General Directorate of the Central African National Police in September 2023, historically managed by Vitali Perfilev, a key operative of the Wagner Group.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : a-new-chef-in-the-kitchen… Officier du SVR, il reprend en septembre 2023 le partenariat avec la police centrafricaine.",
+      "doute": "Relecture des dates : septembre 2023 date sa mission à Bangui. Son appartenance au SVR est antérieure (il était en poste en Europe), mais elle n'est pas datée."
     },
     {
       "id": "pol-028",
       "source": "vitali perfilev",
       "type": "membre_de",
       "target": "wagner group",
-      "period": "",
+      "period": "jusqu'en 2023",
       "article": "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
       "evidence": "It is the case of Denis Pavlov , a SVR officer who used to work in Europe and who took over the security partnership with the General Directorate of the Central African National Police in September 2023, historically managed by Vitali Perfilev, a key operative of the Wagner Group.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : a-new-chef-in-the-kitchen… Le partenariat avec la police, « historically managed by Vitali Perfilev », est repris par le SVR en septembre 2023. Une photo de 2022 (article AEOW denis-pavlov-the-man-in-bangui) le montre avec Sytyi.",
+      "doute": "Relecture des dates : la date de début n'a pas été trouvée. D'après la notice de l'entité, il est resté en RCA sous Africa Corps."
     },
     {
       "id": "pol-029",
       "source": "africa politology",
       "type": "a_cree",
       "target": "lengo songo",
-      "period": "",
+      "period": "2017",
       "article": "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
       "evidence": "Radio Lengo Songo -created and managed by Politology and now under the de facto control of Russia’s Foreign Intelligence Service – promotes a campaign from Galaxy Panafricaine in 2026 about alleged corruption within the Catholic Church in CAR.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : manufacturing-enemies… « Radio Lengo Songo, a radio created and funded by the Wagner Group in 2017 ».",
+      "doute": "Relecture des dates : l'article AEOW svr-controlled… attribue la création à Politology, l'autre à « Wagner Group ». La relation pourrait aussi viser Groupe Wagner."
     },
     {
       "id": "pol-030",
@@ -416,11 +440,12 @@
       "source": "jeremie walanda",
       "type": "relaie",
       "target": "africa politology",
-      "period": "",
+      "period": "depuis 2024",
       "article": "manufacturing-enemies-politologys-war-on-civil-society-in-car",
       "evidence": "Jeremie Walanda – social media Politology has put in place media like radio Lengo Songo but also networks of people to propagate their campaigns inside the country.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : manufacturing-enemies… Il couvre l'affaire Figueira (à partir de mai 2024) depuis les locaux de Lengo Songo et travaille « hand in hand » avec Tevosyan en 2026."
     },
     {
       "id": "pol-032",
@@ -442,29 +467,35 @@
       "article": "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
       "evidence": "Franchised Russian Houses are part of Africa Politology’s strategy for the continent which is in charge of offensive and clandestine influence operations on behalf of the Russian State: the entity is financing their operation costs throughout the continent This franchised model enables the Russian state to go faster at expanding their influence network but also dilutes responsibilities and roles to non-state actors.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2025",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : from-dostoevsky-to-drone-strikes… (décembre 2025). Politology « is financing their operation costs throughout the continent ». Ce financement n'est attesté qu'à la date de l'article : aucun début n'est donné."
     },
     {
       "id": "pol-034",
       "source": "dimitri sytyi",
       "type": "dirige",
       "target": "russian house",
-      "period": "",
+      "period": "depuis 2022",
       "article": "the-svr-arms-politology-with-chatgpt-and-claude-in-the-central-african-republic",
       "evidence": "Artur Tevosyan during Victory Day celebrations in Bangui, Mali, with Dmitry Sytyi, head of the Russian House and Wagner Group’s veteran – social media Active in around thirty countries, Politology has become the Russian Foreign Intelligence Service’s (SVR) vehicle for influence across the Global South.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://www.aljazeera.com/news/2022/12/16/corrected-update-1-russian-culture-centre-head-wounded-in-central-african-republic-assassination-attempt-centre. Il est blessé en décembre 2022 alors qu'il dirige le centre culturel russe de Bangui. OpenSanctions (https://www.opensanctions.org/entities/ofac-",
+      "period_url": "https://www.opensanctions.org/entities/ofac-29899/"
     },
     {
       "id": "pol-035",
       "source": "dimitri sytyi",
       "type": "membre_de",
       "target": "wagner group",
-      "period": "",
+      "period": "2017–2023",
       "article": "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
       "evidence": "Screenshot from Telegram Photos are later released from the Central African Republic where Prigozhin appears with Dimitri Sytyi, a key influence operative of the Wagner Group and historical figure in CAR, in the Russian House in Bangui.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : OFAC, 23 septembre 2020 (sm1133) : impliqué dans les opérations de Prigojine en Centrafrique depuis 2017. AEOW (a-new-chef) le décrit comme « key influence operative of the Wagner Group » lors de la dernière visite de Prigojine, en août 2023.",
+      "doute": "Relecture des dates : la fin en 2023 correspond à la mort de Prigojine et à la reprise par le SVR. AEOW le qualifie ensuite de « Wagner Group's veteran »."
     },
     {
       "id": "pol-036",
@@ -482,11 +513,12 @@
       "source": "africa politology",
       "type": "finance",
       "target": "nathalie yamb",
-      "period": "",
+      "period": "depuis 2019",
       "article": "influence-as-a-service-lillustration-de-la-dame-de-sochi",
       "evidence": "Facebook – Nathalie Yamb Facebook – Nathalie Yamb D’ailleurs, les dépenses liées à Nathalie Yamb sont notées sous le code “RP/39” dans le budget du Back Office/Africa Politology et font référence à plusieurs interventions de l’influenceuse en Russie et en Europe.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : influence-as-a-service… Les dépenses sont codées « RP/39 » dans le budget du Back Office. Les faits cités datent de 2019 : sommet de Sotchi, puis départ de Côte d'Ivoire en décembre 2019."
     },
     {
       "id": "pol-038",
@@ -519,7 +551,10 @@
       "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
       "evidence": "Rybar works for the Russian Ministry of Defense and is financially supported by Rostec , a Russian state-owned defense company sanctioned by the United States since June 2022.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2023",
+      "period_note": "Proposé par recherche (confiance faible) : même article iStories. Les autorités américaines estiment que Rostec finance Rybar. Le seul paiement daté est de novembre 2023 (250 000 roubles via Market Emotion pour une conférence Rostec).",
+      "doute": "Relecture des dates : dans le passage, « depuis juin 2022 » date les sanctions américaines contre Rostec, pas le financement de Rybar."
     },
     {
       "id": "pol-041",
@@ -537,11 +572,12 @@
       "source": "denis shchukin",
       "type": "a_cree",
       "target": "rybar",
-      "period": "",
+      "period": "2018",
       "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
       "evidence": "Bureau Legint’s brands Rybar: the military-media complex Rybar LLC (also known as Rybar, Rybar OOO, or Project Rybar) is a Russian media organization founded by Denis Shchukin and Mikhail Zvinchuk .",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : after-wagner… La chaîne Telegram a été « launched in 2018 ». iStories ajoute que la société Rybar LLC a été immatriculée à Moscou en 2023."
     },
     {
       "id": "pol-043",
@@ -574,18 +610,23 @@
       "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
       "evidence": "But behind Gromov is someone well-known: Yulia Afanasyeva Berg, a former member of Evgeny Prigozhin’s African Back Office and the Wagner Group, and with whom Gromov co-founded the International Business Promotion Center (IBAC).",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : after-wagner… GR Group, fondé par Gromov en 2020, et Afanasyeva ont pris part ensemble à la reconnaissance des talibans en décembre 2023. Ils ont aussi cofondé l'IBAC, sans date."
     },
     {
       "id": "pol-046",
       "source": "viktor lukovenko",
       "type": "membre_de",
       "target": "africa initiative",
-      "period": "",
+      "period": "septembre 2023 – juillet 2024",
       "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
       "evidence": "In April 2023, Viktor Lukovenko, who had been a leading figure in the African Initiative, announced the launch of the Central Asian Initiative from Bishkek, Kyrgyzstan.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://statemediamonitor.com/2025/08/african-initiative/. L'agence est lancée en septembre 2023 (Initsiativa-23 immatriculée le 21 septembre 2023). Lukovenko annonce son départ le 11 juillet 2024.",
+      "period_url": "https://statemediamonitor.com/2025/08/african-initiative/",
+      "doute": "Relecture des dates : erreur probable dans l'article AEOW after-wagner, qui écrit « In April 2023 » (lancement de la Central Asian Initiative alors qu'il aurait déjà été une figure d'African Initiative). C'est impossible, puisque l'agence date de septembre 2023. L'article AEOW du-soudan… place d'aille"
     },
     {
       "id": "pol-047",
@@ -596,7 +637,10 @@
       "article": "the-lome-lock-from-influence-to-logistics",
       "evidence": "The mural was produced with the help of African Initiative, the influence network tied to the GRU that follows Africa Corps into countries where Russia is establishing itself.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "depuis 2023",
+      "period_note": "Proposé par recherche (confiance faible) : statemediamonitor (même lien) : l'agence est lancée en septembre 2023 et des gouvernements occidentaux la relient à Africa Corps (sans date). Forbidden Stories (https://forbiddenstories.org/propaganda-machine-russias-information-offensive-in-the-sahel) indique qu'elle a été la première à annoncer l'",
+      "period_url": "https://forbiddenstories.org/propaganda-machine-russias-information-offensive-in-the-sahel"
     },
     {
       "id": "pol-048",
@@ -607,7 +651,9 @@
       "article": "love-me-alone-russias-no-rivals-doctrine",
       "evidence": "But also, Russian organisations closely related to the Russian security services like African Initiative and its spin-off the Perspective Sahelienne , headed by Malian blogger Mahmadou Bah, are present.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "depuis 2024",
+      "period_note": "Proposé par recherche (confiance faible) : Forbidden Stories (même lien) : La Perspective Sahélienne publie la photo d'un événement parrainé par African Initiative le 24 août 2024. AEOW (love-me-alone, 2026) la présente comme une émanation d'African Initiative. Le rôle de Bah lui-même n'est pas daté."
     },
     {
       "id": "pol-049",
@@ -618,8 +664,7 @@
       "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
       "evidence": "The participation of Boyarkin, a former GRU officer who served oligarch Oleg Deripaska, in this meeting, alongside Mirzayants, one of the leading figures of the Redut PMC, is noteworthy: his employer, Deripaska, is cited as one of Redut’s alleged backers .",
       "status": "validated",
-      "by": "claude",
-      "doute": "l'enquête parle d'un financeur présumé (« alleged backers »)"
+      "by": "claude"
     },
     {
       "id": "pol-050",
@@ -648,11 +693,12 @@
       "source": "africa politology",
       "type": "cible",
       "target": "patricia mahoney",
-      "period": "",
+      "period": "2024",
       "article": "manufacturing-enemies-politologys-war-on-civil-society-in-car",
       "evidence": "The campaign has allegedly reached out 2.6-2.7 million unique users with 20 publications An interview of Patricia Mahoney, then US Ambassador in CAR, given to Radio Ndeke Luka is then framed by Politology as a direct confirmation of Bancroft’s presence in CAR and as an effort to influence rather than bring peace in local and regional media.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : manufacturing-enemies… La campagne exploite une interview de Mahoney, « then US Ambassador », comme preuve de la présence de Bancroft (arrivée en décembre 2023). Les documents de stratégie datent de février 2024."
     },
     {
       "id": "pol-053",
@@ -685,18 +731,24 @@
       "article": "manufacturing-enemies-politologys-war-on-civil-society-in-car",
       "evidence": "Hassan Bouba, the Ministry of Agriculture at the time and a strong asset of the Wagner group, knew Figueira well.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "depuis 2019",
+      "period_note": "Proposé par recherche (confiance faible) : https://www.justiceinfo.net/fr/84590-hassan-bouba-ministre-rebelle-devant-cps.html. Après novembre 2018, il sert d'intermédiaire avec les « instructeurs » russes ; il devient ministre en 2020 et est radié de l'UPC le 24 janvier 2021. AEOW le présente comme « strong asset » de Wagner en mai 2024.",
+      "period_url": "https://www.justiceinfo.net/fr/84590-hassan-bouba-ministre-rebelle-devant-cps.html",
+      "doute": "Relecture des dates : Justice Info n'affirme pas directement un lien avec Wagner."
     },
     {
       "id": "pol-056",
       "source": "valery zakharov",
       "type": "soutient",
       "target": "touadera",
-      "period": "",
+      "period": "2018",
       "article": "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
       "evidence": "Volkhonsky est alors en contact direct avec Valery Zakharov, conseiller sécurité du Président Touadéra et représentant des activités de Prigojine sur place.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://www.thedailybeast.com/putins-man-in-the-central-african-republic-is-valery-zakharov-at-the-heart-of-russian-skulduggery. L'article (17 décembre 2018) le décrit comme « Putin's man » en RCA, actif en 2018. Ni la date exacte de nomination ni la fin n'ont été trouvées.",
+      "period_url": "https://www.thedailybeast.com/putins-man-in-the-central-african-republic-is-valery-zakharov-at-the-heart-of-russian-skulduggery"
     },
     {
       "id": "pol-057",
@@ -707,29 +759,35 @@
       "article": "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
       "evidence": "Volkhonsky est alors en contact direct avec Valery Zakharov, conseiller sécurité du Président Touadéra et représentant des activités de Prigojine sur place.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2018",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : du-soudan-a-la-moldavie… Il est le « représentant des activités de Prigojine sur place » à l'époque où Volkhonsky dirige M-Finance (2018). L'article du Daily Beast ne mentionne pas Prigojine dans la partie consultée.",
+      "doute": "Relecture des dates : signalée dans le rapport « Dates des relations MAPAEOW »"
     },
     {
       "id": "pol-058",
       "source": "adama ben diarra",
       "type": "dirige",
       "target": "yerewolo",
-      "period": "",
+      "period": "2021",
       "article": "beyond-the-sahelian-illusion",
       "evidence": "Yerewolo was led by Adama Ben Diarra, alias Ben le Cerveau (Ben the Brain), who was the ex-leader of M5-RFP .",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : beyond-the-sahelian-illusion. Yerewolo, « led by Adama Ben Diarra », appelle en janvier 2021 au départ de Barkhane. Seule l'année 2021 est attestée ici ; il a été emprisonné en septembre 2023 (Africanews, https://www.africanews.com/2023/09/05/mali-ben-the-brain-in-police-custody-after",
+      "period_url": "https://www.africanews.com/2023/09/05/mali-ben-the-brain-in-police-custody-after-comments-about-the-junta/)"
     },
     {
       "id": "pol-059",
       "source": "alexander prokhorov",
       "type": "dirige",
       "target": "intertechtrade",
-      "period": "",
+      "period": "depuis 2023",
       "article": "anatomy-of-deception-engineering-covert-influence-operations",
       "evidence": "The company specialises in the wholesale trade of computing and telecommunications equipment as well as consulting activities in computer technology, data processing activities, consulting and market research.The director of Intertechtrade, Alexander Prokhorov, has no history in the Russian administration databases.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : anatomy-of-deception… Intertechtrade est créée le 15 juin 2023 et Prokhorov en est le directeur (numéro fiscal obtenu en juin 2023). Le contrat avec JSC Inter est signé le 20 décembre 2023."
     },
     {
       "id": "mdg-001",
@@ -748,36 +806,42 @@
       "source": "andrey averyanov",
       "type": "dirige",
       "target": "africa corps",
-      "period": "",
+      "period": "depuis 2023",
       "article": "madagascar-the-grus-all-out-push-for-the-western-indian-ocean-gateway",
       "evidence": "The first award, elevated to the grade of commander, went to General Andrey Averyanov, an officer in the GRU – Russia’s Military Intelligence service – who oversees Russia's Africa Corps project across the continent.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : https://www.ecoi.net/en/document/2110077.html : après la mort de Prigojine (août 2023), le GRU reprend les opérations de Wagner ; Averyanov fait la tournée des partenaires africains avec Ievkourov. Selon l'article AEOW madagascar-the-grus-all-out-push… : il « oversees Russia's Africa Corps ».",
+      "period_url": "https://www.ecoi.net/en/document/2110077.html"
     },
     {
       "id": "mdg-003",
       "source": "alexei orekhov",
       "type": "associe_a",
       "target": "andrey averyanov",
-      "period": "",
+      "period": "depuis 2023",
       "article": "madagascar-the-grus-all-out-push-for-the-western-indian-ocean-gateway",
       "evidence": "Next in the list was General Alexei Orekhov, appointed Officer of the Order, a longtime associate of Averyanov who accompanied early GRU delegations across Africa from 2023 onwards.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : madagascar-the-grus-all-out-push-for-the-western-indian-ocean-gateway : il a accompagné les délégations du GRU en Afrique « from 2023 onwards »."
     },
     {
       "id": "mdg-004",
       "source": "gru",
       "type": "controle",
       "target": "africa corps",
-      "period": "",
+      "period": "depuis 2023",
       "article": "madagascar-the-grus-all-out-push-for-the-western-indian-ocean-gateway",
       "evidence": "Figure: Equipment deliveries from December 2025 to April 2026, and RT coverage of military training provided by Africa Corps 5 The mission of Africa Corps, managed by the GRU, appears to extend beyond training and supporting local forces to facilitating the sale – or transfer – of Russian military equipment.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : https://www.ecoi.net/en/document/2110077.html : consolidation sous « GRU's direct control » après août 2023 ; Vedomosti (22/12/2023) mentionne les contrats Africa Corps.",
+      "period_url": "https://www.ecoi.net/en/document/2110077.html",
+      "doute": "Relecture des dates : signalée dans le rapport « Dates des relations MAPAEOW »"
     },
     {
       "id": "mdg-005",
@@ -789,19 +853,25 @@
       "evidence": "In Madagascar as elsewhere, Africa Corps military support comes hand-in- hand with political and public relations support, provided by the GRU/FSB entity African Initiative.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_suggestion": "depuis 2023",
+      "period_note": "Proposé par recherche (confiance faible) : https://theins.press/en/politics/268980 : agence lancée en octobre 2023. Cette source la relie au FSB, pas au GRU. Le lien avec le GRU repose sur AEOW.",
+      "period_url": "https://theins.press/en/politics/268980",
+      "doute": "Relecture des dates : signalée dans le rapport « Dates des relations MAPAEOW »"
     },
     {
       "id": "mdg-006",
       "source": "africa initiative",
       "type": "associe_a",
       "target": "fsb",
-      "period": "",
+      "period": "depuis octobre 2023",
       "article": "madagascar-the-grus-all-out-push-for-the-western-indian-ocean-gateway",
       "evidence": "In Madagascar as elsewhere, Africa Corps military support comes hand-in- hand with political and public relations support, provided by the GRU/FSB entity African Initiative.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance haute) : https://theins.press/en/politics/268980 : « In October 2023… Kureev launched the 'African Initiative' ». Kureev est un agent du FSB.",
+      "period_url": "https://theins.press/en/politics/268980"
     },
     {
       "id": "mdg-007",
@@ -832,24 +902,26 @@
       "source": "anton papshev",
       "type": "membre_de",
       "target": "africa corps",
-      "period": "",
+      "period": "depuis 2025",
       "article": "madagascar-the-grus-all-out-push-for-the-western-indian-ocean-gateway",
       "evidence": "Listed on the plane with him was Anton Papshev, the Africa Corps/GRU Captain who has been on the frontline of Africa Corps’ presence in Madagascar.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : madagascar-the-grus-all-out-push… : décoré au Congo en octobre 2025 avec Averyanov ; présent à Ivato le 20/01/2026."
     },
     {
       "id": "mdg-010",
       "source": "anton papshev",
       "type": "membre_de",
       "target": "gru",
-      "period": "",
+      "period": "depuis 2009",
       "article": "madagascar-the-grus-all-out-push-for-the-western-indian-ocean-gateway",
       "evidence": "Listed on the plane with him was Anton Papshev, the Africa Corps/GRU Captain who has been on the frontline of Africa Corps’ presence in Madagascar.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : madagascar-the-grus-all-out-push… : « in 2009, he worked » au 1237e Centre du GRU (unité 25137), selon des données officielles russes."
     },
     {
       "id": "mdg-011",
@@ -916,11 +988,13 @@
       "source": "evgeny primakov",
       "type": "dirige",
       "target": "rossotrudnichestvo",
-      "period": "",
+      "period": "juin 2020 – avril 2026",
       "article": "russias-renewed-charm-for-madagascar-weapons-drones-culture-and-financial-propositions-delivered-by-top-henchmen",
       "evidence": "Back in November, a delegation from Madagascar met with Evgeny Primakov, head of Rossotrudnichestvo.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : https://snob.ru/politics/novym-glavoj-rossotrudnichestva-stal-vnuk-byvshego-ministra-inostrannyh-del-evgeniya-primakova/ (nomination, juin 2020) ; https://www.themoscowtimes.com/2026/04/27/putin-fires-head-of-russias-cultural-diplomacy-agency-a92614 : Poutine le limoge le 27/04/2026, Igor Tchaïka lu",
+      "period_url": "https://snob.ru/politics/novym-glavoj-rossotrudnichestva-stal-vnuk-byvshego-ministra-inostrannyh-del-evgeniya-primakova/"
     },
     {
       "id": "mdg-017",
@@ -951,24 +1025,28 @@
       "source": "marius vizer",
       "type": "associe_a",
       "target": "vladimir putin",
-      "period": "",
+      "period": "2008–2022",
       "article": "madagascar-the-grus-all-out-push-for-the-western-indian-ocean-gateway",
       "evidence": "Close to Marius Vizer, a man of Vladimir Putin through Judo networks, Siteny has a joint company with his son incorporated in Madagascar, Liberty Madagascar since 2012.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : https://en.wikipedia.org/wiki/Marius_Vizer : Poutine est président d'honneur de l'IJF en 2008, suspendu puis déchu en février-mars 2022. Selon un titre roumain de 2016, Vizer le connaît depuis plus de vingt ans.",
+      "period_url": "https://en.wikipedia.org/wiki/Marius_Vizer"
     },
     {
       "id": "mdg-020",
       "source": "siteny randrianasoloniaiko",
       "type": "associe_a",
       "target": "marius vizer",
-      "period": "",
+      "period": "depuis 2012",
       "article": "madagascar-the-grus-all-out-push-for-the-western-indian-ocean-gateway",
       "evidence": "Close to Marius Vizer, a man of Vladimir Putin through Judo networks, Siteny has a joint company with his son incorporated in Madagascar, Liberty Madagascar since 2012.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : madagascar-the-grus-all-out-push… : société commune « Liberty Madagascar since 2012 ».",
+      "doute": "Relecture des dates : la société commune est avec le fils de Vizer, pas avec Vizer lui-même."
     },
     {
       "id": "mdg-021",
@@ -987,12 +1065,13 @@
       "source": "hasina andriamanjato",
       "type": "associe_a",
       "target": "rajoelina",
-      "period": "",
+      "period": "depuis 2009",
       "article": "madagascar-the-grus-all-out-push-for-the-western-indian-ocean-gateway",
       "evidence": "Figure: Malagasy team in Moscow for International Security Forum (Source: Russian Embassy) 31 Another figure, Ny Hasina Andriamanjato, is widely seen as part of former President Rajoelina’s circle, helping bring him to power in 2009 and serving as Foreign Minister in his first government.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : madagascar-the-grus-all-out-push… : il a aidé Rajoelina à prendre le pouvoir en 2009 et a été ministre des Affaires étrangères."
     },
     {
       "id": "mdg-023",
@@ -1004,7 +1083,10 @@
       "evidence": "A year before, in August 2024, Andry Rajoelina, the then President of Madagascar, had paid a visit to Bison Agro Machinery in Zimbabwe, a subsidiary of Zingman’s Aftrade company operating maintenance and training centres for Aftrade-supplied agricultural equipment. 35 Figure: Andry Rajoelina shaking hands with Bison Agro Machinery’s CEO (Source: Instagram) An email in February 2025, seen by INPACT/AEOW, shows…",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_suggestion": "2024",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : madagascar-the-grus-all-out-push… : visite de Rajoelina chez Bison, « a subsidiary of Zingman's Aftrade », en août 2024.",
+      "doute": "Relecture des dates : le contrôle passe par Aftrade (Aftrade actionnaire de Bison). La date de création de Bison n'a pas été trouvée."
     },
     {
       "id": "mdg-024",
@@ -1135,11 +1217,13 @@
       "source": "jnim",
       "type": "associe_a",
       "target": "al-qaeda",
-      "period": "",
+      "period": "depuis mars 2017",
       "article": "la-bataille-danefis-au-mali",
       "evidence": "Téléchargez notre rapport: ici BLUF Le 4 juillet 2026, la coalition formée par les indépendantistes du Front de libération de l’Azawad (FLA) et les jihadistes du JNIM (affilié à Al-Qaïda) a lancé une offensive coordonnée contre Anéfis et, simultanément, contre Gao, Sévaré, Aguelhok et Kéniéroba.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : voir auto-166 (doublon).",
+      "doute": "Relecture des dates : signalée dans le rapport « Dates des relations MAPAEOW »"
     },
     {
       "id": "mli-004",
@@ -1190,33 +1274,38 @@
       "source": "ministere de la defense russe",
       "type": "controle",
       "target": "africa corps",
-      "period": "",
+      "period": "depuis décembre 2023",
       "article": "africa-flop",
       "evidence": "Quel parallèle avec la situation au Mali, pays ayant fait le choix souverain de recourir à la société militaire privée russe Wagner pour lutter contre le terrorisme, remplacée par une opaque unité militaire rattachée au ministère de la Défense russe ?",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : https://www.ecoi.net/en/document/2110077.html : Africa Corps sous la responsabilité du vice-ministre Ievkourov ; contrats du ministère selon Vedomosti du 22/12/2023.",
+      "period_url": "https://www.ecoi.net/en/document/2110077.html"
     },
     {
       "id": "mli-009",
       "source": "ivan maslov",
       "type": "dirige",
       "target": "wagner group",
-      "period": "",
+      "period": "depuis 2021",
       "article": "wagner-peau-de-chagrin",
       "evidence": "AEOW avait initialement établi et documenté la chaîne de commandement du groupe dirigé par “Miron” alias Ivan Maslov pour les opérations militaires et le rôle de “Kep” alias Andrey Ivanov en charge de négocier l’accès aux mines d’or du temps de Wagner historique.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : un-an-de-wagner-au-mali (2022) : Maslov est chargé par Prigojine et Outkine « to head the units » au Mali. Wagner entre au Mali fin 2021.",
+      "doute": "Relecture des dates : il dirige Wagner au Mali, pas le groupe entier. Fin inconnue : Kep commande ensuite, et Wagner quitte le Mali en juin 2025."
     },
     {
       "id": "mli-010",
       "source": "andrey ivanov",
       "type": "membre_de",
       "target": "wagner group",
-      "period": "",
+      "period": "2021–2024",
       "article": "wagner-peau-de-chagrin",
       "evidence": "AEOW avait initialement établi et documenté la chaîne de commandement du groupe dirigé par “Miron” alias Ivan Maslov pour les opérations militaires et le rôle de “Kep” alias Andrey Ivanov en charge de négocier l’accès aux mines d’or du temps de Wagner historique.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : wagner-legion-istra-the-return-of-veterans-in-concert (25/11/2024) : il est entré au Mali avec Wagner en 2021 et prend en 2024 la tête d'un bataillon de Wagner Legion Istra (ministère de la Défense). africa-flop le montre commandant pour l'Africa Corps en 2025."
     },
     {
       "id": "mli-011",
@@ -1240,7 +1329,9 @@
       "evidence": "Another Wagner/Evgeny Prigozhin affiliated entity13, The Foundation for the Protection of National Values14 has conducted and published surveys in Mali since the May 2nd military coup, showcasing opinions in favour of Russian intervention and a very negative perception of the French military’s Operation Barkhane.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_suggestion": "2021–2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : one-year-of-wagner-in-mali : sondages au Mali « since the May 2nd » (2021). Article AEOW love-me-alone-russias-no-rivals-doctrine : la FPNV est désormais intégrée à Africa Politology (SVR)."
     },
     {
       "id": "mli-013",
@@ -1259,12 +1350,13 @@
       "source": "hamadoun kouffa",
       "type": "membre_de",
       "target": "jnim",
-      "period": "",
+      "period": "depuis mars 2017",
       "article": "one-year-of-wagner-in-mali",
       "evidence": "In a video released on June 24th, the JNIM emir of the Macina region, Hamadoun Kouffa, accused Wagner mercenaries and the FAMa to be responsible for the Moura massacre.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance haute) : chef de la Katiba Macina et membre fondateur du JNIM en mars 2017 (sources ECFR/CSIS, voir auto-166) ; l'article AEOW one-year-of-wagner-in-mali le décrit comme émir du JNIM en 2022."
     },
     {
       "id": "mli-015",
@@ -1348,11 +1440,12 @@
       "source": "pitanya plant llc",
       "type": "travaille_pour",
       "target": "ministere de la defense russe",
-      "period": "",
+      "period": "jusqu'en mai 2024",
       "article": "wagner-peau-de-chagrin",
       "evidence": "Une usine de Yanino filiale de Pitanya Plant LLC, qui produisait 100 000 rations par jour pour le Ministère de la Défense, a été vendu en mai 2024 au groupe RBE d’Andrey Shokin qui a repris les contrats de restauration de Concord.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : wagner-peau-de-chagrin : l'usine de Yanino (100 000 rations/jour) est « vendu en mai 2024 au groupe RBE »."
     },
     {
       "id": "mli-023",
@@ -1374,18 +1467,22 @@
       "article": "wagner-peau-de-chagrin",
       "evidence": "Anna Sergeyeva reprend en juillet 2024 l’actionnariat de Mercury LLC (pétrole en Syrie et contrat de restauration avec le Ministère de la Défense russe).",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2024",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : wagner-peau-de-chagrin : Mercury LLC a un « contrat de restauration avec le Ministère », mentionné lors du changement d'actionnaire de juillet 2024. Début inconnu."
     },
     {
       "id": "mli-025",
       "source": "wagner group",
       "type": "associe_a",
       "target": "ndassima",
-      "period": "",
+      "period": "depuis 2019",
       "article": "wagner-peau-de-chagrin",
       "evidence": "D’après nos contacts et des informations indépendantes , Dimitry Sytyi jouerait donc un rôle plus important dans la réorganisation du groupe Wagner en conservant le Wagner historique en Centrafrique mais dédié aux affaires (notamment via la mine Ndassima) et une force combattante, principalement située en province.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : rca-les-diamants-de-sang-de-prigojine : concession de 25 ans pour Midas sur Ndassima, apparue en 2019. L'article wagner-peau-de-chagrin (août 2024) indique que le Wagner historique reste dédié aux affaires « via la mine Ndassima ».",
+      "doute": "Relecture des dates : signalée dans le rapport « Dates des relations MAPAEOW »"
     },
     {
       "id": "mli-026",
@@ -1414,11 +1511,12 @@
       "source": "nikita fedyanin",
       "type": "associe_a",
       "target": "wagner group",
-      "period": "",
+      "period": "jusqu'en juillet 2024",
       "article": "disarray-in-azawad",
       "evidence": "The most famous of them, Nikita Fedyanin , is the administrator of the Telegram group Grey Zone, created years ago to support Wagner’s communication and document the campaigns of these new mercenaries.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : disarray-in-azawad : retrouvé mort à Tin Zaouatine ; Grey Zone n'est plus mis à jour depuis le 23/07/2024. Début inconnu : la chaîne a été créée « years ago »."
     },
     {
       "id": "add-001",
@@ -1579,7 +1677,9 @@
       "evidence": "Figure: Prime Minister Rajaonarison in Moscow with Sber team, April 2026 (Source: Moov.mg) It is highly likely that the agreement was brokered by Sberbank fintech lead, Roman Medvedev, who oversees Sber’s business development in Africa.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_suggestion": "2026",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : madagascar-the-grus-all-out-push-for-the-western-indian-ocean-gateway. La légende date d'avril 2026 la visite à Moscou avec l'équipe Sber ; Medvedev y est présenté comme « fintech lead ». Aucune date d'embauche trouvée."
     },
     {
       "id": "add-015",
@@ -1591,7 +1691,9 @@
       "evidence": "A year before, in August 2024, Andry Rajoelina, the then President of Madagascar, had paid a visit to Bison Agro Machinery in Zimbabwe, a subsidiary of Zingman’s Aftrade company operating maintenance and training centres for Aftrade-supplied agricultural equipment. 35 Figure: Andry Rajoelina shaking hands with Bison Agro Machinery’s CEO (Source: Instagram) An email in February 2025, seen by INPACT/AEOW, shows…",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_suggestion": "2024",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : madagascar-the-grus-all-out-push… Bison Agro y est une « filiale d'Aftrade » lors de la visite de Rajoelina en août 2024. 2024 est une date d'attestation, pas de création ; aucune date de création trouvée."
     },
     {
       "id": "add-016",
@@ -1615,7 +1717,8 @@
       "evidence": "Dorofeev is number two of Promsvyazbank, a sanctioned Russian bank serving the military-industrial complex, and Igor Khimich, a close associate of Ilan Shor, represents A7 LLC, the company behind Russia’s alternative financial architecture.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "Relecture des dates : « dirige » ou « travaille_pour » serait plus exact que « membre_de » pour un vice-président de banque."
     },
     {
       "id": "add-018",
@@ -1639,7 +1742,11 @@
       "evidence": "Dorofeev is number two of Promsvyazbank, a sanctioned Russian bank serving the military-industrial complex, and Igor Khimich, a close associate of Ilan Shor, represents A7 LLC, the company behind Russia’s alternative financial architecture.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_suggestion": "2025",
+      "period_note": "Proposé par recherche (confiance faible) : Info-Res A7 Africa : il apparaît dans les vidéos d'ouverture du bureau A7 Nigeria publiées les 26/11 et 08/12/2025.",
+      "period_url": "https://www.info-res.org/app/uploads/2026/04/A7-Africa-Final.pdf",
+      "doute": "Relecture des dates : Info-Res écrit qu'il est « unclear what if any role Khimich is currently playing in A7 ». « Représente » ou « associe_a » serait plus prudent que « travaille_pour »."
     },
     {
       "id": "add-020",
@@ -1690,11 +1797,13 @@
       "source": "socrate gutenberg taramboye",
       "type": "dirige",
       "target": "mpal",
-      "period": "",
+      "period": "depuis 2025",
       "article": "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
       "evidence": "Despite what Taramboye may claim, the facts remain: The SVR funds Politology, and based on internal Politology documents, the organisation disbursed at least $210,000 over a three-month period, a portion of which was allocated to CICAUSAC, now replaced by the MPAL (Mouvement Panafricain pour une Afrique Libre / Pan-African Movement for a Free Africa), still led by Taramboye.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : Connection Ivoirienne, 10/02/2025 : orateur à la conférence du MPAL du 7 février 2025. Burkina24, 25/05/2025 : présenté comme président du mouvement. AEOW (avril 2026) : « still led by Taramboye ».",
+      "period_url": "https://connectionivoirienne.net/2025/02/10/centrafrique-les-panafricanistes-determines-a-defendre-touadera-contre-les-opposants-et-ong-au-service-de-la-destabilisation/"
     },
     {
       "id": "add-025",
@@ -1705,7 +1814,10 @@
       "article": "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
       "evidence": "Despite what Taramboye may claim, the facts remain: The SVR funds Politology, and based on internal Politology documents, the organisation disbursed at least $210,000 over a three-month period, a portion of which was allocated to CICAUSAC, now replaced by the MPAL (Mouvement Panafricain pour une Afrique Libre / Pan-African Movement for a Free Africa), still led by Taramboye.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2025",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : svr-controlled-politology… : le CICAUSAC apparaît début 2024 et reste actif tout 2024. Le MPAL est attesté pour la première fois en février 2025 (Connection Ivoirienne). Le remplacement a donc eu lieu fin 2024 ou en 2025, sans date exacte.",
+      "period_url": "https://connectionivoirienne.net/2025/02/10/centrafrique-les-panafricanistes-determines-a-defendre-touadera-contre-les-opposants-et-ong-au-service-de-la-destabilisation/"
     },
     {
       "id": "add-026",
@@ -1727,7 +1839,11 @@
       "article": "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
       "evidence": "The figure of Leonid of Klin, Leonid Gorbachev, nicknamed “ the Prigozhin in a cassock ” because of his connections with the Wagner group , is the most revealing towards the Vatican.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2021–2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : svr-controlled-politology… : « Exarch in Africa (2021-2023) », surnommé « Prigozhin in a cassock ». ECFR, septembre 2023 : sa chaîne Telegram diffuse des vidéos de soldats Wagner.",
+      "period_url": "https://ecfr.eu/article/propaganda-in-holy-orders-africa-ukraine-and-the-russian-orthodox-church/",
+      "doute": "Relecture des dates : ces bornes sont celles de l'exarchat, pas celles du lien avec Wagner, qui n'est daté nulle part. La page Wikipedia (en.wikipedia.org/wiki/Leonid_Gorbachov) n'a pas pu être consultée : accès bloqué."
     },
     {
       "id": "add-028",
@@ -1771,7 +1887,8 @@
       "article": "anatomy-of-deception-engineering-covert-influence-operations",
       "evidence": "Afanasyeva kept working on Africa through GlobUS, a new platform recycling the old AFRIC team, missions in South Africa.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "doute": "Relecture des dates : LIGA la présente comme fondatrice ; « a_cree » pourrait remplacer « associe_a »."
     },
     {
       "id": "add-032",
@@ -1804,18 +1921,22 @@
       "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
       "evidence": "Based on an analysis of the agency’s Telegram posts, GR Group appears to be pushing economic interests in Africa in the construction sector, with Yulia Afanasyeva Berg acting as an advisor to the president of NOSTROY , an organization representing the interests of the construction sector, and in the energy sector and Rosatom, with specific organizations in which the agency is directly involved: IBAC…",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "doute": "Relecture des dates : le passage cité parle de son rôle de conseillère du président de NOSTROY, pas d'une direction de l'IBAC. La relation « dirige » n'est pas étayée par l'evidence."
     },
     {
       "id": "add-035",
       "source": "alexander volkhonsky",
       "type": "associe_a",
       "target": "wagner group",
-      "period": "",
+      "period": "depuis 2018",
       "article": "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
       "evidence": "Des vétérans des opérations d’influence africaines aux manettes de la guerre hybride européenne Parmi les personnes impliquées dans les camps d’entraînement, on retrouve deux figures phares de la sphère Prigojine, groupe Wagner: Mikhail Potepkin et Alexandre Volkhonsky.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : Current Time / Centre Dossier, 10/01/2019 : Sotov figure sur la paie de M-Finance comme « instructeur », avec une feuille de temps d'août 2018 en RCA. L'article AEOW du-soudan-a-la-moldavie… le situe encore dans la « sphère Prigojine » lors des camps d'entraînement de 2024-2025.",
+      "period_url": "https://www.currenttime.tv/a/car-russian-journalist-prigozhin-vagner/29701757.html",
+      "doute": "Relecture des dates : l'AEOW écrit qu'il était « à la tête de M-Finance » ; le Centre Dossier en fait un employé ou instructeur. À vérifier."
     },
     {
       "id": "add-036",
@@ -1833,34 +1954,42 @@
       "source": "evgeny prigozhin",
       "type": "associe_a",
       "target": "bois rouge",
-      "period": "",
+      "period": "2019–2023",
       "article": "wood-for-mercenaries-on-the-road-to-international-markets",
       "evidence": "Bois Rouge/WIG is therefore fully affiliated to Prigozhin.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : African Arguments, octobre 2026 : Bois Rouge est enregistrée à Bangui en mars 2019 et liée à Prigojine par des sociétés apparentées. La fin correspond à la mort de Prigojine le 23/08/2023 (NPR).",
+      "period_url": "https://africanarguments.org/2026/10/wood-for-war-how-wagner-was-paid-in-central-african-forest/",
+      "doute": "Relecture des dates : signalée dans le rapport « Dates des relations MAPAEOW »"
     },
     {
       "id": "add-038",
       "source": "wagner group",
       "type": "associe_a",
       "target": "bois rouge",
-      "period": "",
+      "period": "2019–2023",
       "article": "car-prigozhins-blood-diamonds",
       "evidence": "In an investigation published in July 202216, Mediapart, EIC, and All Eyes On Wagner project demonstrated that another Central African company, Bois Rouge, active in logging, was linked to the activities of the Wagner group in the Central African Republic, and had received surprisingly favorable treatment from the authorities of that country.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : African Arguments : création en mars 2019 ; concession du 9 février 2021 accordée « en échange des services de Wagner » selon le Trésor américain ; dernière cargaison WIG en octobre 2023, scierie abandonnée en septembre 2024.",
+      "period_url": "https://africanarguments.org/2026/10/wood-for-war-how-wagner-was-paid-in-central-african-forest/",
+      "doute": "Relecture des dates : signalée dans le rapport « Dates des relations MAPAEOW »"
     },
     {
       "id": "add-039",
       "source": "artem tolmachev",
       "type": "travaille_pour",
       "target": "bois rouge",
-      "period": "",
+      "period": "2019",
       "article": "come-follow-the-redwood-trees-tracking-wagners-forestry-business-in-car",
       "evidence": "Photo from the conference At this time, Bois Rouge is presented as a Russian company selling wood from Central Africa with two representatives: Artem Tolmachev as the Commercial director and “Mike” Vdovin with a personal email address.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : article AEOW : come-follow-the-redwood-trees… : directeur commercial au salon de Shanghai d'octobre 2019. Confirmé par African Arguments. L'article AEOW de mai 2023 le qualifie de directeur commercial « initial ».",
+      "period_url": "https://africanarguments.org/2026/10/wood-for-war-how-wagner-was-paid-in-central-african-forest/"
     },
     {
       "id": "add-040",
@@ -1879,72 +2008,79 @@
       "source": "africa politology",
       "type": "associe_a",
       "target": "svr",
-      "period": "",
+      "period": "depuis décembre 2023",
       "article": "not-yet-uhuru-russias-campaign-against-the-uk-in-kenya",
       "evidence": "When compared with spending across other campaigns in other countries, the anti-British campaign in Kenya ranks consistently high, underscoring the importance placed on it by Politology and Russia’s SVR.",
       "status": "validated",
       "by": "claude",
-      "doute": "le passage (dépenses de la campagne au Kenya) n'établit pas le lien"
+      "period_note": "Daté par recherche (confiance haute) : article AEOW : manufacturing-enemies-politologys-war-on-civil-society-in-car : le SVR a pris le contrôle du réseau Politology en décembre 2023. L'article a-new-chef-in-the-kitchen… dit « at the end of 2023 »."
     },
     {
       "id": "auto-002",
       "source": "fsb",
       "type": "a_succede_a",
       "target": "kgb",
-      "period": "",
+      "period": "1995",
       "article": "france-names-fsb-16th-center-for-cyber-intrusion",
       "evidence": "Description of French Cyber Watchdog ANSSI The FSB 16th Center (Unit 71330) is Russia’s premier signals intelligence (SIGINT) and cryptanalysis organization, tracing its origins to the Soviet KGB’s 16th Directorate established in 1973 and inheriting decades of communications interception and codebreaking expertise.",
       "status": "validated",
       "by": "claude",
-      "doute": "le passage ne le dit pas (connaissance extérieure)"
+      "period_note": "Daté par recherche (confiance moyenne) : aucune URL consultée dans ce lot. Le FSB a été créé en avril 1995, à la suite d'une succession indirecte (KGB, puis MB et FSK, après la dissolution du KGB en décembre 1991). À vérifier."
     },
     {
       "id": "auto-003",
       "source": "mehrabi",
       "type": "membre_de",
       "target": "irgc",
-      "period": "",
+      "period": "jusqu'en 2025",
       "article": "alabuga-the-central-hub-of-the-russian-hybrid-threat",
       "evidence": "In January 2023, Tehran reportedly sent a high-level delegation to the SEZ headed by Abdullah Mehrabi, head of the Research and Jihad Organization on Self-Reliance of the Aerospace Force of the Islamic Revolutionary Guard Corps (IRGC), and Ghassem Damavandian, the Managing Director of Qods Aviation Industries.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : Iran Watch : général de brigade du CGRI, tué lors des frappes israéliennes de juin 2025 selon le gouvernement israélien. Date d'entrée inconnue.",
+      "period_url": "https://www.iranwatch.org/iranian-entities/abdollah-mehrabi"
     },
     {
       "id": "auto-004",
       "source": "ghassem damavandian",
       "type": "dirige",
       "target": "qods aviation industries",
-      "period": "",
+      "period": "2023",
       "article": "alabuga-the-central-hub-of-the-russian-hybrid-threat",
       "evidence": "In January 2023, Tehran reportedly sent a high-level delegation to the SEZ headed by Abdullah Mehrabi, head of the Research and Jihad Organization on Self-Reliance of the Aerospace Force of the Islamic Revolutionary Guard Corps (IRGC), and Ghassem Damavandian, the Managing Director of Qods Aviation Industries.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : Trésor américain, 06/01/2023 : « Managing Director of Qods Aviation Industries ». Il s'agit d'une date d'attestation, pas de nomination.",
+      "period_url": "https://home.treasury.gov/news/press-releases/jy1182"
     },
     {
       "id": "auto-005",
       "source": "mehrabi",
       "type": "actionnaire_de",
       "target": "oje parvaz mado nafar company",
-      "period": "",
+      "period": "2021",
       "article": "alabuga-the-central-hub-of-the-russian-hybrid-threat",
       "evidence": "Mehrabi is also a minority shareholder in Oje Parvaz Mado Nafar Company, a private Iranian company that supplies engines for the Shahed series of one-way attack drones.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : Iran Watch : il « held shares » dans Mado ; désigné par l'OFAC le 29/10/2021.",
+      "period_url": "https://www.iranwatch.org/iranian-entities/abdollah-mehrabi"
     },
     {
       "id": "auto-006",
       "source": "wagner group",
       "type": "soutient",
       "target": "africa politology",
-      "period": "",
+      "period": "jusqu'en 2023",
       "article": "the-legacy-of-influence-the-south-african-chapter",
       "evidence": "But this meeting, along with more than 1,400 pages of leaked data received by The Continent and shared with our media consortium, reveal the clandestine maneuvers of Africa Politology, the ex-influence branch of the Wagner Group, now controlled by the SVR, Russia’s Foreign Intelligence Service ( E1 , E2 and E3 ).",
       "status": "validated",
       "by": "claude",
-      "doute": "le passage n'établit pas cette succession"
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : manufacturing-enemies… : contrôle par le SVR à partir de décembre 2023. Le Trésor américain indique que Politology a été sanctionnée en janvier 2023 comme agissant « for and on behalf of Prigozhin ». Date de début inconnue.",
+      "period_url": "https://home.treasury.gov/news/press-releases/jy1581"
     },
     {
       "id": "auto-007",
@@ -1962,11 +2098,13 @@
       "source": "evgeny prigozhin",
       "type": "dirige",
       "target": "wagner group",
-      "period": "",
+      "period": "mai 2014 – août 2023",
       "article": "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
       "evidence": "Ses modalités d’expansion en Afrique sont passées par l’appui très opérationnel d’entrepreneurs d’influence, notamment Evgeny Prigojine à la tête du groupe Wagner.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : Meduza, 26/09/2022 : Prigojine date la naissance du groupe au 1er mai 2014. Mort le 23/08/2023 (NPR).",
+      "period_url": "https://meduza.io/en/news/2022/09/26/prigozhin-admits-to-creating-pmc-wagner-in-2014"
     },
     {
       "id": "auto-009",
@@ -1978,7 +2116,8 @@
       "evidence": "Proche du Kremlin et figure de l’oligarchie russe contemporaine, Konstantin Malofeev s’est imposé comme l’un des soutiens assumés de l’agression 6 Janvier 2026 de l’Ukraine par la Russie.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "Relecture des dates : relation trop vague pour être datée."
     },
     {
       "id": "auto-010",
@@ -1990,7 +2129,10 @@
       "evidence": "Un média relatant la vie de l’Eglise orthodoxe indique que les prêtres de l’EOR en Afrique auraient reçu à l’époque une carte bancaire au nom de ‘Leonid Gorbachov.’ pour retirer de l’argent. 13 Janvier 2026 Capture d’écran du site internet de la station de Radio Lengo Songo, historiquement financée par Evgeny Prigojine en RCA - Source Ce qui était auparavant une alliance opportuniste et parfois artisanale entre…",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_suggestion": "jusqu'en août 2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : une-influence-pas-si-orthodoxe… : radio « historiquement financée » par Prigojine, sans date ; fin à sa mort (NPR). La date de création de la radio (souvent donnée pour 2018) n'a pas été confirmée : Medium/ACIR, 2022 dit seulement que la Russie la finance.",
+      "period_url": "https://www.npr.org/2023/08/27/1196219007/russia-confirmed-yevgeny-prigozhin-died-in-plane-crash"
     },
     {
       "id": "auto-011",
@@ -2010,12 +2152,14 @@
       "source": "evgeny prigozhin",
       "type": "associe_a",
       "target": "wagner group",
-      "period": "",
+      "period": "mai 2014 – août 2023",
       "article": "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
       "evidence": "Pour Wagner, Evgueni Prigojine avait construit une chapelle dans la région de Krasnodar en Russie, à proximité du terrain d’entraînement militaire de Mol’kino, site choisi car il se trouve juste à côté du camp d'entraînement militaire où le groupe Wagner a été fondé et s'entraînait.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance haute) : mêmes sources que auto-008.",
+      "doute": "Relecture des dates : doublon de auto-008 (dirige) et auto-039 (finance)."
     },
     {
       "id": "auto-013",
@@ -2027,7 +2171,8 @@
       "evidence": "Après avoir terminé la formation tactique proposée, les combattants signent des contrats avec le ministère russe de la défense ou le groupe Wagner.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "doute": "Relecture des dates : le passage dit que les combattants signent avec le ministère OU avec Wagner. Il n'indique pas que le ministère recrute pour Wagner : relation douteuse."
     },
     {
       "id": "auto-014",
@@ -2071,7 +2216,8 @@
       "article": "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
       "evidence": "An active cooperation between China Poly Group and Rostec The China Poly Group, which includes Poly Technologies, has long-standing ties with Russia.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "doute": "Relecture des dates : orientation inversée. C'est Poly Technologies qui fait partie du China Poly Group, pas l'inverse."
     },
     {
       "id": "auto-018",
@@ -2089,11 +2235,13 @@
       "source": "orano",
       "type": "actionnaire_de",
       "target": "somair",
-      "period": "",
+      "period": "jusqu'en juin 2025",
       "article": "the-madmax-uranium-express-the-convoy-of-all-dangers",
       "evidence": "A recurring point of tension in Niger and a symbol of the past the junta seeks to erase, the junta announced on June 19, 2025, its intention to nationalize SOMAIR (Société des Mines de l’Aïr), a subsidiary 63.4% owned by ORANO (formerly AREVA).",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : Al Jazeera, 20/06/2025 : nationalisation annoncée le 19/06/2025 ; Orano détenait 63 % ; mine lancée en 1971. Date d'entrée au capital (Cogema/Areva) non confirmée.",
+      "period_url": "https://www.aljazeera.com/news/2025/6/20/niger-nationalises-uranium-mine-as-spat-with-french-nuclear-giant-worsens"
     },
     {
       "id": "auto-020",
@@ -2104,29 +2252,32 @@
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "Photo of Cavina Vinoteca in Barcelona (source: Instagram) Irina Muraviev Oleinikova, a young bubbly woman, learnt the ropes at Glovo, a Spanish version of the most famous food delivery brands while her brother, Vyacheslav Muraviev Oleinikova, has studied architecture.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "doute": "Relecture des dates : lien frère-sœur, sans période pertinente."
     },
     {
       "id": "auto-021",
       "source": "maria oleinikova",
       "type": "associe_a",
       "target": "pavel grinin",
-      "period": "",
+      "period": "depuis novembre 2006",
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "They have succeeded in exporting their business to Russia with their mother, Maria Oleinikova, an ex-chemist, and a Russian business partner, Pavel Grinin.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : the-catrosa-network… : Catrosa Reactiv fondée en novembre 2006 « with a partner, Pavel Grinin »."
     },
     {
       "id": "auto-022",
       "source": "catrosa reactiv",
       "type": "associe_a",
       "target": "lavarsan llc",
-      "period": "",
+      "period": "depuis septembre 2012",
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "The pair set up later on two companies in Russia: Catrosa Reactiv LLC and Lavarsan LLC in, respectively, November 2006 and September 2012 with a partner, Pavel Grinin, another chemist.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : the-catrosa-network… : Lavarsan créée en septembre 2012 par les mêmes associés."
     },
     {
       "id": "auto-023",
@@ -2203,73 +2354,81 @@
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "“They send the substance or product to countries like Turkey, Kyrgyzstan, Georgia, Kazakhstan. … And from there, our work begins trying to trace the goods and determine whether the final destination is actually these countries or whether the final destination is Russia.” NK Muras website The logistics was arranged on the “order” of NK Muras by Vlate Logistics, a Belarussian company close to President Lukashenko.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : the-catrosa-network… : le transport a été organisé « on the order of NK Muras » par Vlate, dans le récit des envois de 2023."
     },
     {
       "id": "auto-030",
       "source": "oleg gerasim",
       "type": "actionnaire_de",
       "target": "vlate logistik",
-      "period": "",
+      "period": "depuis 2020",
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "They were sanctioned in 2021, however, one year before that, they changed the ownership structure of Vlate Logistics, and a group of individuals (Oleg Gerasim, Oleg Petrov, Evegeniy Krahotin, Oleg Barabanov, Dmitry Zamulevich and Vladimir Arkadyev) became the company’s owners.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : the-catrosa-network… : les propriétaires de Bremino ont été sanctionnés en 2021, « one year before that » ces six personnes sont devenues propriétaires."
     },
     {
       "id": "auto-031",
       "source": "oleg petrov",
       "type": "actionnaire_de",
       "target": "vlate logistik",
-      "period": "",
+      "period": "depuis 2020",
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "They were sanctioned in 2021, however, one year before that, they changed the ownership structure of Vlate Logistics, and a group of individuals (Oleg Gerasim, Oleg Petrov, Evegeniy Krahotin, Oleg Barabanov, Dmitry Zamulevich and Vladimir Arkadyev) became the company’s owners.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : the-catrosa-network… : les propriétaires de Bremino ont été sanctionnés en 2021, « one year before that » ces six personnes sont devenues propriétaires."
     },
     {
       "id": "auto-032",
       "source": "evegeniy krahotin",
       "type": "actionnaire_de",
       "target": "vlate logistik",
-      "period": "",
+      "period": "depuis 2020",
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "They were sanctioned in 2021, however, one year before that, they changed the ownership structure of Vlate Logistics, and a group of individuals (Oleg Gerasim, Oleg Petrov, Evegeniy Krahotin, Oleg Barabanov, Dmitry Zamulevich and Vladimir Arkadyev) became the company’s owners.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : the-catrosa-network… : les propriétaires de Bremino ont été sanctionnés en 2021, « one year before that » ces six personnes sont devenues propriétaires."
     },
     {
       "id": "auto-033",
       "source": "oleg barabanov",
       "type": "actionnaire_de",
       "target": "vlate logistik",
-      "period": "",
+      "period": "depuis 2020",
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "They were sanctioned in 2021, however, one year before that, they changed the ownership structure of Vlate Logistics, and a group of individuals (Oleg Gerasim, Oleg Petrov, Evegeniy Krahotin, Oleg Barabanov, Dmitry Zamulevich and Vladimir Arkadyev) became the company’s owners.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : the-catrosa-network… : les propriétaires de Bremino ont été sanctionnés en 2021, « one year before that » ces six personnes sont devenues propriétaires."
     },
     {
       "id": "auto-034",
       "source": "dmitry zamulevich",
       "type": "actionnaire_de",
       "target": "vlate logistik",
-      "period": "",
+      "period": "depuis 2020",
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "They were sanctioned in 2021, however, one year before that, they changed the ownership structure of Vlate Logistics, and a group of individuals (Oleg Gerasim, Oleg Petrov, Evegeniy Krahotin, Oleg Barabanov, Dmitry Zamulevich and Vladimir Arkadyev) became the company’s owners.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : the-catrosa-network… : les propriétaires de Bremino ont été sanctionnés en 2021, « one year before that » ces six personnes sont devenues propriétaires."
     },
     {
       "id": "auto-035",
       "source": "vladimir arkadyev",
       "type": "actionnaire_de",
       "target": "vlate logistik",
-      "period": "",
+      "period": "depuis 2020",
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "They were sanctioned in 2021, however, one year before that, they changed the ownership structure of Vlate Logistics, and a group of individuals (Oleg Gerasim, Oleg Petrov, Evegeniy Krahotin, Oleg Barabanov, Dmitry Zamulevich and Vladimir Arkadyev) became the company’s owners.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : the-catrosa-network… : les propriétaires de Bremino ont été sanctionnés en 2021, « one year before that » ces six personnes sont devenues propriétaires."
     },
     {
       "id": "auto-036",
@@ -2280,19 +2439,20 @@
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "In 2024, Catrosa Reactiv received approximately $6,300 across nine payments for unspecified goods from the 18th Central Research Institute, known as Military Unit 11135, which is part of Russia’s GRU military intelligence service.",
       "status": "validated",
-      "by": "claude",
-      "doute": "paiements d'un institut du ministère de la Défense, pas du GRU"
+      "by": "claude"
     },
     {
       "id": "auto-037",
       "source": "ministere de la defense russe",
       "type": "associe_a",
       "target": "catrosa reactiv",
-      "period": "",
+      "period": "2021–2023",
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "Finally, suppliers of the Ministry of Defense in Russia have been purchasing chemicals to Catrosa Reactiv.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : the-catrosa-network… : SBS, fournisseur du 48e centre militaire, a fait trois transactions de 2021 à 2023 ; SKTB achète à Catrosa depuis 2021.",
+      "doute": "Relecture des dates : le lien passe par des fournisseurs du ministère, pas par le ministère lui-même."
     },
     {
       "id": "auto-038",
@@ -2310,33 +2470,39 @@
       "source": "evgeny prigozhin",
       "type": "finance",
       "target": "wagner group",
-      "period": "",
+      "period": "mai 2014 – août 2023",
       "article": "africa-politology-loffensive-feutree-de-moscou",
       "evidence": "Le back office Afrique de Prigojine aurait évolué après la mort du financier du groupe Wagner et serait soutenu par les services de renseignement russe.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : Meduza ; NPR.",
+      "period_url": "https://meduza.io/en/news/2022/09/26/prigozhin-admits-to-creating-pmc-wagner-in-2014"
     },
     {
       "id": "auto-040",
       "source": "ministere de la defense russe",
       "type": "dirige",
       "target": "africa corps",
-      "period": "",
+      "period": "depuis 2023",
       "article": "lazawad-caillou-dans-la-botte-russe",
       "evidence": "A l’heure où le Ministère de la Défense tente de reprendre la main via Africa Corps sur les affaires maliennes, la question de l’Azawad pose encore problème pour le partenaire russe du gouvernement d’Assimi Goita.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://en.wikipedia.org/wiki/Andrey_Averyanov — Africa Corps « créé fin 2023 » pour prendre la suite de Wagner ; recrutement par le ministère rapporté en janvier 2024 (https://www.bloomberg.com/news/articles/2024-01-30/russia-recruiting-africa-army-to-replace-wagner-group).",
+      "period_url": "https://www.bloomberg.com/news/articles/2024-01-30/russia-recruiting-africa-army-to-replace-wagner-group"
     },
     {
       "id": "auto-041",
       "source": "wagner group",
       "type": "controle",
       "target": "ndassima",
-      "period": "",
+      "period": "depuis 2017",
       "article": "al-khadim-airbase-an-essential-russian-outpost-in-libya-2",
       "evidence": "Identifying Russian activities on al Khadim airbase All Eyes on Wagner were able to identify and follow the path of an employee of a Russian entity specialised in the extraction of natural resources from the Libyan airbase of al Khadim to the Wagner-controlled Ndassima mine in the Central African Republic.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://en.wikipedia.org/wiki/Ndassima — « Wagner Group took over the mine around 2017 » ; licence de Midas Ressources accordée après l'annulation du permis d'Axmin en 2019. Toujours « Wagner-controlled » selon l'article AEOW al-khadim-airbase-an-essential-russian-outpost-in-libya-2 (juillet 2025).",
+      "period_url": "https://en.wikipedia.org/wiki/Ndassima"
     },
     {
       "id": "auto-042",
@@ -2347,29 +2513,35 @@
       "article": "spaghetti-de-lampedusa",
       "evidence": "Ce défilé militaire aura permis de voir une forte augmentation capacitaire des troupes affiliées au maréchal Haftar et pour partie commandée par son fils Saddam Haftar.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "doute": "Relecture des dates : lien filial, une période n'a pas de sens. Il vaut mieux dater auto-081 (Saddam nommé commandant en chef adjoint de l'ANL en août 2025)."
     },
     {
       "id": "auto-043",
       "source": "yunus bek yevkurov",
       "type": "travaille_pour",
       "target": "ministere de la defense russe",
-      "period": "",
+      "period": "depuis 2019",
       "article": "spaghetti-de-lampedusa",
       "evidence": "Il aura permis de voir aussi qu’il se déroule sous l’œil bienveillant du partenaire russe qui aura dépêché pour l’occasion son vice-ministre de la Défense Yunus-Bek Yevkurov.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : https://en.wikipedia.org/wiki/Yunus-bek_Yevkurov — nommé vice-ministre de la Défense par décret du 8 juillet 2019, toujours en poste. Nomination annoncée le 27 juin 2019 : https://meduza.io/en/news/2019/06/27/ingush-government-head-who-resigned-after-mass-protests-receives-federal-deputy-defense-min",
+      "period_url": "https://en.wikipedia.org/wiki/Yunus-bek_Yevkurov",
+      "doute": "Relecture des dates : attention, sa nomination date de 2019 et non de 2022."
     },
     {
       "id": "auto-044",
       "source": "haftar",
       "type": "dirige",
       "target": "lna",
-      "period": "",
+      "period": "depuis mars 2015",
       "article": "spaghetti-de-lampedusa",
       "evidence": "Capture d’écran de groupe lors de la visite officielle des délégations russe et biélorusse en Libye avec le maréchal Haftar – Source image: communication Armée Nationale Libyenne; Analyse : INPACT Une précédente rencontre avait lieu en mars 2025 en Biélorussie entre Haftar et Tertel.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : https://www.aljazeera.com/news/2015/3/2/libyan-parliament-confirms-haftar-as-army-chief — le Parlement le confirme chef de l'armée le 2 mars 2015 (l'opération « Dignité » avait été lancée en 2014).",
+      "period_url": "https://www.aljazeera.com/news/2015/3/2/libyan-parliament-confirms-haftar-as-army-chief"
     },
     {
       "id": "auto-045",
@@ -2392,8 +2564,7 @@
       "evidence": "Source Number of articles TASS 4620 RIA Novosti 3880 Lenta 3630 Komsomolskaya Pravda 2790 Russia Today 2700 11 Russia Today (Arabic) 1710 Telegram “Llord of War” 1700 Tsargrad TV 1660 Telegram “Lovmokaa” 1470 Ren TV 1390 Telegram “Gek_genoeg” 1260 Telegram “Russia Today French” 1150 Telegram “Leblokrizov” 1090 Telegram “Denazi_UA” 1070 Telegram “SolovievLive” 1040 News-Front.su 988 Telegram “MGzpravy” 974…",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF",
-      "doute": "tableau de sources lu comme une relation"
+      "from": "rapport PDF"
     },
     {
       "id": "auto-047",
@@ -2405,8 +2576,7 @@
       "evidence": "Source Number of articles TASS 4620 RIA Novosti 3880 Lenta 3630 Komsomolskaya Pravda 2790 Russia Today 2700 11 Russia Today (Arabic) 1710 Telegram “Llord of War” 1700 Tsargrad TV 1660 Telegram “Lovmokaa” 1470 Ren TV 1390 Telegram “Gek_genoeg” 1260 Telegram “Russia Today French” 1150 Telegram “Leblokrizov” 1090 Telegram “Denazi_UA” 1070 Telegram “SolovievLive” 1040 News-Front.su 988 Telegram “MGzpravy” 974…",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF",
-      "doute": "tableau de sources lu comme une relation"
+      "from": "rapport PDF"
     },
     {
       "id": "auto-048",
@@ -2461,18 +2631,21 @@
       "article": "faces-of-the-gpci-network",
       "evidence": "The NGO Aimons Notre Afrique was most likely financed by Lobaye Invest , a company directly affiliated with the Wagner group in the Central African Republic.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "doute": "Relecture des dates : financement présenté comme probable (« most likely »), pas comme établi."
     },
     {
       "id": "auto-053",
       "source": "lobaye invest",
       "type": "associe_a",
       "target": "wagner group",
-      "period": "",
+      "period": "depuis octobre 2017",
       "article": "faces-of-the-gpci-network",
       "evidence": "The NGO Aimons Notre Afrique was most likely financed by Lobaye Invest , a company directly affiliated with the Wagner group in the Central African Republic.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://home.treasury.gov/news/press-releases/sm1133 — « founded in CAR in October 2017 », « linked to PMC Wagner's operations in CAR » (OFAC, 23 septembre 2020). Aucune fin documentée.",
+      "period_url": "https://home.treasury.gov/news/press-releases/sm1133"
     },
     {
       "id": "auto-054",
@@ -2501,22 +2674,24 @@
       "source": "groupe panafricain",
       "type": "a_cree",
       "target": "sahel liberty news",
-      "period": "",
+      "period": "2023",
       "article": "faces-of-the-gpci-network",
       "evidence": "These details were used to register the following websites, for most associated with the GPCI network: LOGO Website/URL IP Date Le Sahelien 162.240.96.82 20/09/2023 Ouest Actu 162.240.96.82 26/06/2023 Afrique Evenementiel 162.240.96.82 18/04/2022 Afrique Libre 162.240.96.82 18/04/2022 La Fraternité 162.240.96.82 26/06/2023 La Voix du Sahel 162.240.96.82 20/09/2023 Le Gourma 162.240.96.82 20/09/2023 L’Info du…",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : article AEOW : faces-of-the-gpci-network — tableau WhoIs : Sahel Liberty News enregistré le 21/09/2023."
     },
     {
       "id": "auto-057",
       "source": "groupe panafricain",
       "type": "a_cree",
       "target": "afrik times",
-      "period": "",
+      "period": "2022",
       "article": "faces-of-the-gpci-network",
       "evidence": "These details were used to register the following websites, for most associated with the GPCI network: LOGO Website/URL IP Date Le Sahelien 162.240.96.82 20/09/2023 Ouest Actu 162.240.96.82 26/06/2023 Afrique Evenementiel 162.240.96.82 18/04/2022 Afrique Libre 162.240.96.82 18/04/2022 La Fraternité 162.240.96.82 26/06/2023 La Voix du Sahel 162.240.96.82 20/09/2023 Le Gourma 162.240.96.82 20/09/2023 L’Info du…",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : article AEOW : faces-of-the-gpci-network — « Afrik Times Info » enregistré le 07/11/2022."
     },
     {
       "id": "auto-058",
@@ -2538,8 +2713,7 @@
       "article": "3-years-beyond-ukraine",
       "evidence": "INPACT/AEOW has now spent three years researching and documenting a key instrument of Putin’s aggressive policy: the Wagner group and its multiple iteration on the African continent, in the Middle East, in Ukraine and back in Russia.",
       "status": "validated",
-      "by": "claude",
-      "doute": "formulation interprétative (« instrument de la politique de Poutine »)"
+      "by": "claude"
     },
     {
       "id": "auto-060",
@@ -2616,22 +2790,25 @@
       "source": "mohamed abdulsalam",
       "type": "associe_a",
       "target": "mikhail bogdanov",
-      "period": "",
+      "period": "2024",
       "article": "moscow-double-dealing-in-yemen",
       "evidence": "The delegation led by Houthi spokesman Mohamed Abdulsalam meets with Deputy Foreign Minister Mikhail Bogdanov in charge of the Middle East and Africa to discuss the situation in Gaza, the role of the Houthis in the attacks on ships and the evolution of the relationship with Saudi Arabia. source Abdelmalek al-Ejri source Mohamed Abdulsalam Then, in early July 2024, the delegation led by Mohamed Abdulsalam met…",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : moscow-double-dealing-in-yemen — rencontres en janvier 2024 puis « early July 2024 ». Fin possible : Bogdanov démis de ses fonctions de vice-ministre en juillet 2025 (https://www.thenationalnews.com/news/2025/07/10/putin-removes-russian-deputy-foreign-minister-and-middle-east-envoy-mi",
+      "period_url": "https://www.thenationalnews.com/news/2025/07/10/putin-removes-russian-deputy-foreign-minister-and-middle-east-envoy-mikhail-bogdanov"
     },
     {
       "id": "auto-067",
       "source": "al jabri general trading investment",
       "type": "associe_a",
       "target": "houthis",
-      "period": "",
+      "period": "depuis 2022",
       "article": "moscow-double-dealing-in-yemen",
       "evidence": "This human trafficking network is managed by the company Al Jabri General Trading & Investment, whose owner is Abed Al Wali Abdu Hassan Al-Jabri, former commander of the 115th Houthi Brigade until 2019 and member of parliament.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : moscow-double-dealing-in-yemen — société « Created since 2022 », propriété d'un ancien commandant houthi ; licence de tour-opérateur depuis le 19 août 2024."
     },
     {
       "id": "auto-068",
@@ -2642,7 +2819,8 @@
       "article": "hit-and-sunk",
       "evidence": "Leading it, the most powerful man of the Houthi movement: Ahmed Hamed The HOCC , A Humanitarian Deception In response to American decisions, on February 17, 2024, Mahdi Al-Mashat, President of the Houthi Supreme Political Council, signed two decrees.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "doute": "Relecture des dates : relation fausse en l'état. Le chef du mouvement est Abdelmalek al-Houthi ; Hamed est directeur de cabinet de Mahdi al-Mashat et dirige le HOCC et le SCMCHA. Mieux vaut le relier au HOCC, avec la période « depuis 2024 »."
     },
     {
       "id": "auto-069",
@@ -2682,22 +2860,25 @@
       "source": "yunus bek yevkurov",
       "type": "associe_a",
       "target": "gru",
-      "period": "",
+      "period": "depuis août 2023",
       "article": "wagner-legion-istra-the-return-of-veterans-in-concert",
       "evidence": "The death of Evgeny Prigozhin had signed the express takeover of the group’s affairs by the GRU and Vice Minister Yunus Bek Yevkurov.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : wagner-legion-istra-the-return-of-veterans-in-concert — reprise par le GRU et Ievkourov après la mort de Prigojine (août 2023). Tournée africaine conjointe avec Averianov en août-septembre 2023 (https://en.wikipedia.org/wiki/Andrey_Averyanov).",
+      "period_url": "https://en.wikipedia.org/wiki/Andrey_Averyanov"
     },
     {
       "id": "auto-073",
       "source": "ministere de la defense russe",
       "type": "controle",
       "target": "wagner group",
-      "period": "",
+      "period": "depuis août 2023",
       "article": "wagner-legion-istra-the-return-of-veterans-in-concert",
       "evidence": "Moving forward the Ministry of Defense seems now to be taking over the historical symbols of the Wagner group.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : wagner-legion-istra-the-return-of-veterans-in-concert — la mort de Prigojine a signé « the express takeover » des affaires du groupe."
     },
     {
       "id": "auto-074",
@@ -2708,30 +2889,34 @@
       "article": "wagner-legion-istra-the-return-of-veterans-in-concert",
       "evidence": "AEOW had investigated the takeover of Libyan operations by the Russian Ministry of Defense and the massive arrival of GRU troops under the banner of “PMC” in the country.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "doute": "Relecture des dates : lien institutionnel permanent (le GRU est une direction de l'état-major du ministère), donc une période n'a pas de sens. Le passage cité parle en fait de la reprise des opérations libyennes en 2024."
     },
     {
       "id": "auto-075",
       "source": "ministere de la defense russe",
       "type": "recrute_pour",
       "target": "africa corps",
-      "period": "",
+      "period": "depuis 2023",
       "article": "wagner-legion-istra-the-return-of-veterans-in-concert",
       "evidence": "By emphasizing the quality of the contract and publicizing the former stars of Wagner, it seems that the Russian Ministry of Defense is attempting to remobilize Russian men for recruitment, in a way acknowledging the failure of the Africa Corps project and the power of the Wagner brand created by Prigozhin.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://www.bloomberg.com/news/articles/2024-01-30/russia-recruiting-africa-army-to-replace-wagner-group — recrutement en cours fin janvier 2024 ; corps créé fin 2023 (Wikipedia Averyanov).",
+      "period_url": "https://www.bloomberg.com/news/articles/2024-01-30/russia-recruiting-africa-army-to-replace-wagner-group"
     },
     {
       "id": "auto-076",
       "source": "evgeny prigozhin",
       "type": "a_cree",
       "target": "wagner group",
-      "period": "",
+      "period": "2014",
       "article": "wagner-legion-istra-the-return-of-veterans-in-concert",
       "evidence": "By emphasizing the quality of the contract and publicizing the former stars of Wagner, it seems that the Russian Ministry of Defense is attempting to remobilize Russian men for recruitment, in a way acknowledging the failure of the Africa Corps project and the power of the Wagner brand created by Prigozhin.",
       "status": "validated",
       "by": "claude",
-      "doute": "le passage ne parle pas de la création de Wagner"
+      "period_note": "Daté par recherche (confiance haute) : https://en.wikipedia.org/wiki/Wagner_Group — Prigojine a reconnu en septembre 2022 avoir fondé le groupe en 2014. Ce lien n'a pas été ouvert dans cette session ; à revérifier si besoin.",
+      "period_url": "https://en.wikipedia.org/wiki/Wagner_Group"
     },
     {
       "id": "auto-077",
@@ -2753,41 +2938,47 @@
       "article": "mediterranean-sea-objective-for-the-african-corps",
       "evidence": "Libya, which had been quite neglected by Russia delegating its affairs to Evgeny Prigozhin and some GRU operators, seems to once again become a strategic country for Moscow serving as a link between its expansion in the Sahel and the installation of a Russian naval military base in the Mediterranean.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "doute": "Relecture des dates : relation fausse. Les sources présentent Prigojine et des agents du GRU comme des acteurs parallèles en Libye, et non Prigojine comme contrôlant le GRU. Je propose de la remplacer par « associé à », avec la période « jusqu'en 2023 » (mort de Prigojine en août 2023)."
     },
     {
       "id": "auto-079",
       "source": "ministere de la defense russe",
       "type": "associe_a",
       "target": "africa corps",
-      "period": "",
+      "period": "depuis 2023",
       "article": "mediterranean-sea-objective-for-the-african-corps",
       "evidence": "He thinks “great chaos is brewing.” With Verstka , an independent media, and the support of Radio Svoboda , the Russian service of RFE/RL, we discovered that thousands of Russian Defense Ministry personnel as well as “Wagner” recruits were transferred to Libya since the beginning of the year under the cover of a paramilitary organisation, probably African Corps.",
       "status": "validated",
       "by": "claude",
-      "doute": "le passage est hors sujet"
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : mediterranean-sea-objective-for-the-african-corps — transferts de personnel du ministère vers la Libye « since the beginning of the year » (2024)."
     },
     {
       "id": "auto-080",
       "source": "andrey averyanov",
       "type": "dirige",
       "target": "the gru special actions service",
-      "period": "",
+      "period": "depuis 2022",
       "article": "mediterranean-sea-objective-for-the-african-corps",
       "evidence": "AEOW believes that it could be the new African Corp brand carried by the GRU Special Actions Service outside Ukraine commanded by General Andrey Averyanov.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://en.wikipedia.org/wiki/Andrey_Averyanov — l'unité 29155 (qu'il commande depuis 2013) est devenue le Service des actions spéciales après l'invasion de 2022 ; il est chef adjoint du GRU depuis 2022.",
+      "period_url": "https://en.wikipedia.org/wiki/Andrey_Averyanov"
     },
     {
       "id": "auto-081",
       "source": "saddam haftar",
       "type": "dirige",
       "target": "lna",
-      "period": "",
+      "period": "depuis août 2025",
       "article": "mediterranean-sea-objective-for-the-african-corps",
       "evidence": "The Tiger APCs featured in Milinfo Live’s video were delivered to the LNA’s 106th “Syrte” Brigade, commanded by the son of Marshall Haftar, Saddam Haftar.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : https://www.thenationalnews.com/news/mena/2025/08/12/libyan-military-leader-khalifa-haftar-appoints-son-as-second-in-command — nommé commandant en chef adjoint en août 2025.",
+      "period_url": "https://www.thenationalnews.com/news/mena/2025/08/12/libyan-military-leader-khalifa-haftar-appoints-son-as-second-in-command",
+      "doute": "Relecture des dates : le passage cité (mai 2024) ne le montre qu'à la tête de la 106e brigade. « Dirige l'ANL » est inexact tant que son père reste commandant en chef ; « membre de » ou « commandant adjoint » serait plus juste."
     },
     {
       "id": "auto-082",
@@ -2809,18 +3000,21 @@
       "article": "mediterranean-sea-objective-for-the-african-corps",
       "evidence": "On May 9 from Moscow while the Haftar clan visited the Russian government, Belqacem Haftar , one of Marshal’s sons, declared having met with a Russian diplomat to discuss the unification of the Libyan political factions and resolve the political and military crisis .",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "doute": "Relecture des dates : lien filial, une période n'a pas de sens."
     },
     {
       "id": "auto-084",
       "source": "evgeny prigozhin",
       "type": "controle",
       "target": "evro polis",
-      "period": "",
+      "period": "jusqu'en 2023",
       "article": "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
       "evidence": "The beneficiary company has been Evropolis controlled at the time by a Concord group’s front company, the holding company of Evgeny Prigojine, whose shareholder was Valery Chekalov who will be in the fatal crash of the plane in August 2023.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://home.treasury.gov/news/press-releases/sm0266 — Evro Polis désignée en janvier 2018 comme « owned or controlled by Yevgeniy Prigozhin ». L'article AEOW gru-inc-hunting-for-prigozhins-oil-assets-in-syria indique que la société a changé de mains en octobre 2023.",
+      "period_url": "https://home.treasury.gov/news/press-releases/sm0266"
     },
     {
       "id": "auto-085",
@@ -2831,7 +3025,10 @@
       "article": "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
       "evidence": "The beneficiary company has been Evropolis controlled at the time by a Concord group’s front company, the holding company of Evgeny Prigojine, whose shareholder was Valery Chekalov who will be in the fatal crash of the plane in August 2023.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "jusqu'en 2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : gru-inc-hunting-for-prigozhins-oil-assets-in-syria — Chekalov meurt dans le crash d'août 2023 ; l'actionnaire change en octobre 2023.",
+      "doute": "Relecture des dates : selon le passage, Chekalov était actionnaire de la société écran de Concord qui contrôlait Evro Polis, et pas forcément actionnaire direct d'Evro Polis."
     },
     {
       "id": "auto-086",
@@ -2882,11 +3079,13 @@
       "source": "the gru special actions service",
       "type": "controle",
       "target": "africa corps",
-      "period": "",
+      "period": "depuis 2023",
       "article": "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
       "evidence": "African Corps, the new brand of fighters, run by the GRU Special Actions Service under the command of General Andrei Averyanov, would have regained control of security activities in Syria.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://en.wikipedia.org/wiki/Andrey_Averyanov — Averianov serait commandant d'Africa Corps « since it was created in 2023 ».",
+      "period_url": "https://en.wikipedia.org/wiki/Andrey_Averyanov"
     },
     {
       "id": "auto-091",
@@ -2897,18 +3096,20 @@
       "article": "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
       "evidence": "One of them, according to The Insider, was an employee of the GRU, head of the Aeroflot representative office in Hong Kong, Maxim Grekhov.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "doute": "Relecture des dates : signalée dans le rapport « Dates des relations MAPAEOW »"
     },
     {
       "id": "auto-092",
       "source": "maxim yurevich grekhov",
       "type": "travaille_pour",
       "target": "aeroflot",
-      "period": "",
+      "period": "2016–2019",
       "article": "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
       "evidence": "One of them, according to The Insider, was an employee of the GRU, head of the Aeroflot representative office in Hong Kong, Maxim Grekhov.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : gru-inc-hunting-for-prigozhins-oil-assets-in-syria — prend le poste en 2016 et quitte Hong Kong au 2e trimestre 2019 (rapports trimestriels d'Aeroflot) ; mis « en réserve » vers 2020."
     },
     {
       "id": "auto-093",
@@ -2919,41 +3120,48 @@
       "article": "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
       "evidence": "According to the quarterly reports of Aeroflot PJSC, it can be seen that Grekhov took this position in 2016, replacing Denis Kazarin – The Insider also calls him a GRU agent.",
       "status": "validated",
-      "by": "claude",
-      "doute": "passage tronqué, lien avec le GRU à vérifier"
+      "by": "claude"
     },
     {
       "id": "auto-094",
       "source": "timur ivanov",
       "type": "travaille_pour",
       "target": "ministere de la defense russe",
-      "period": "",
+      "period": "mai 2016 – avril 2024",
       "article": "gru-inc-hunting-for-prigozhins-oil-assets-in-syria",
       "evidence": "Timur Ivanov (second from right) during the visit of the Russian Defense Ministry delegation to Mali, December 3, 2023.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : https://en.wikipedia.org/wiki/Timur_Ivanov — vice-ministre nommé le 23 mai 2016, arrêté le 23 avril 2024 et démis le 24 avril 2024 (concorde avec l'article AEOW).",
+      "period_url": "https://en.wikipedia.org/wiki/Timur_Ivanov"
     },
     {
       "id": "auto-095",
       "source": "kremlin",
       "type": "a_cree",
       "target": "africa corps",
-      "period": "",
+      "period": "2023",
       "article": "wagner-group-reorganisation-in-the-post-prigozhin-era",
       "evidence": "The Kremlin has understood the power of story-telling and marketing and does not hesitate to create new brands like African Corps or African Initiative for a powerful speech.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://en.wikipedia.org/wiki/Andrey_Averyanov — Africa Corps créé fin 2023.",
+      "period_url": "https://en.wikipedia.org/wiki/Andrey_Averyanov",
+      "doute": "Relecture des dates : formellement, c'est une structure du ministère de la Défense ; « Kremlin » est une formule de l'article."
     },
     {
       "id": "auto-096",
       "source": "kremlin",
       "type": "dirige",
       "target": "africa initiative",
-      "period": "",
+      "period": "depuis septembre 2023",
       "article": "wagner-group-reorganisation-in-the-post-prigozhin-era",
       "evidence": "The Kremlin has understood the power of story-telling and marketing and does not hesitate to create new brands like African Corps or African Initiative for a powerful speech.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://www.euronews.com/2025/06/18/the-african-initiative-russian-backed-outlet-peddles-propaganda-to-buy-influence-in-africa — lancé en septembre 2023, certains dirigeants liés aux services de renseignement russes.",
+      "period_url": "https://www.euronews.com/2025/06/18/the-african-initiative-russian-backed-outlet-peddles-propaganda-to-buy-influence-in-africa",
+      "doute": "Relecture des dates : « dirige » est une interprétation ; les sources parlent de liens avec les services de renseignement, pas d'une direction par le Kremlin."
     },
     {
       "id": "auto-097",
@@ -2964,18 +3172,23 @@
       "article": "denis-pavlov-the-man-in-bangui",
       "evidence": "In Bangui, we knew until now the former legionnaire Vitali Perfilev , responsible for the operations of the Wagner group and security adviser to President Touadéra.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2021–2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : denis-pavlov-the-man-in-bangui — photos d'août 2021 à octobre 2023, puis « on the way out » en décembre 2023. Il s'agit d'une fenêtre d'attestation ; le début réel est probablement antérieur.",
+      "doute": "Relecture des dates : signalée dans le rapport « Dates des relations MAPAEOW »"
     },
     {
       "id": "auto-098",
       "source": "vitali perfilev",
       "type": "associe_a",
       "target": "touadera",
-      "period": "",
+      "period": "jusqu'en novembre 2023",
       "article": "denis-pavlov-the-man-in-bangui",
       "evidence": "In Bangui, we knew until now the former legionnaire Vitali Perfilev , responsible for the operations of the Wagner group and security adviser to President Touadéra.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://opensanctions.org/entities/Q120852959 — « former security advisor to the President of the CAR (until November 2023) ».",
+      "period_url": "https://opensanctions.org/entities/Q120852959"
     },
     {
       "id": "auto-099",
@@ -2986,7 +3199,8 @@
       "article": "denis-pavlov-the-man-in-bangui",
       "evidence": "However, according to diplomatic and security sources from different European countries, Denis Pavlov is in reality an intelligence officer belonging to the SVR , the Foreign Intelligence Service of the Russian Federation (Служба внешней разведки Российской Феде рации) under diplomatic cover.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "doute": "Relecture des dates : l'article se contredit. Des sources européennes le disent du SVR, mais une source proche de l'UE le dit du renseignement militaire (GRU). L'appartenance au SVR n'est donc pas établie."
     },
     {
       "id": "auto-100",
@@ -2997,20 +3211,19 @@
       "article": "denis-pavlov-the-man-in-bangui",
       "evidence": "Yunus Bek Yevkurov and President Touadéra but also Andrei Averyanov, from the GRU, Valery Golubsov, military attaché of the Russian embassy in Sudan and Konstantin Myrzoyants, linked to the paramilitary organisation REDUT can be spotted on the photos released in the media on this occasion.",
       "status": "validated",
-      "by": "claude",
-      "doute": "le passage est une liste de noms"
+      "by": "claude"
     },
     {
       "id": "auto-101",
       "source": "evgenya pavlova",
       "type": "travaille_pour",
       "target": "denis pavlov",
-      "period": "",
+      "period": "2011–2012",
       "article": "denis-pavlov-the-man-in-bangui",
       "evidence": "Mr and Mrs Pavlov: Family of Intelligence Agents Pavlov’s wife, Evgenya Pavlova, maiden name Merinova, worked with her husband during their stay in Geneva.",
       "status": "validated",
       "by": "claude",
-      "doute": "relation familiale (épouse) : à écarter sauf rôle établi"
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : denis-pavlov-the-man-in-bangui — Pavlov était à la mission de l'ONU à Genève « in 2011 and 2012 with his wife who assisted him »."
     },
     {
       "id": "auto-102",
@@ -3021,7 +3234,8 @@
       "article": "opa-russe-sur-le-burkina",
       "evidence": "L’activité sur le Burkina Faso du groupe GPCI, financé par Lobaye Invest sarlu par le passé, société historique du groupe Wagner en RCA, avait suscité des doutes quant à la présence du groupe paramilitaire sur place.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "doute": "Relecture des dates : selon les-visages-du-reseau-gpci (2025), Lobaye Invest a financé l'ONG Aimons notre Afrique, qui a précédé le GPCI. Le financement direct du GPCI reste à vérifier."
     },
     {
       "id": "auto-103",
@@ -3033,101 +3247,113 @@
       "evidence": "Depuis, les rencontres n’ont cessé avec notamment trois délégations russes du Ministère de la Défense les 31 août, 16 Septembre et 5 Octobre au Burkina Faso avec de droite à gauche sur la photo ci-dessous: Yunus-Bek Yevkurov , vice-ministre de la Défense russe, le général Andrei Averyanov , commandant de l’unité 29155 de la GRU, Konstantin Myrzayants , lié à l’organisation paramilitaire REDUT – un front du GRU –…",
       "status": "validated",
       "by": "claude",
-      "doute": "le passage parle de délégations du ministère de la Défense au Burkina"
+      "period_suggestion": "depuis 2021",
+      "period_note": "Proposé par recherche (confiance faible) : https://meduza.io/en/feature/2023/10/13/why-does-gru-need-a-pmc — la SMP Redut « first established in the fall of 2021 » (août 2021 selon The Insider). Elle est rattachée au GRU via le régiment « DRO GRU Volki ».",
+      "period_url": "https://meduza.io/en/feature/2023/10/13/why-does-gru-need-a-pmc"
     },
     {
       "id": "auto-104",
       "source": "africa corps",
       "type": "associe_a",
       "target": "ministere de la defense russe",
-      "period": "",
+      "period": "depuis 2023",
       "article": "opa-russe-sur-le-burkina",
       "evidence": "Africa Corps serait directement lié au Ministère de la Défense russe d’après plusieurs médias russes et le compte lui-même.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : opa-russe-sur-le-burkina (déc. 2023) — corps lancé après la mort de Prigojine. https://memri.org/reports/russian-ministry-defense-forms-african-corps-composed-wagner-pmc-operatives — formé par le ministère « to replace the Wagner PMC structures ».",
+      "period_url": "https://memri.org/reports/russian-ministry-defense-forms-african-corps-composed-wagner-pmc-operatives",
+      "doute": "Relecture des dates : MEMRI date une première annonce de recrutement au 23 juin 2023, ce qui semble douteux (c'est le jour de la mutinerie). La fin 2023 est plus sûre."
     },
     {
       "id": "auto-105",
       "source": "africa initiative",
       "type": "relaie",
       "target": "africa corps",
-      "period": "",
+      "period": "depuis 2023",
       "article": "opa-russe-sur-le-burkina",
       "evidence": "Les réseaux d’influence russe à la manoeuvre L’existence de l’Africa Corps a été notamment relayée par l’ African Initiative , un média russe spécialisé sur les relations Afrique Russie et qui publie en français, russe et anglais.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : opa-russe-sur-le-burkina — le site d'African Initiative a été « lancé en septembre 2023 », avec des accréditations en octobre 2023."
     },
     {
       "id": "auto-106",
       "source": "evgeny prigozhin",
       "type": "controle",
       "target": "wagner group",
-      "period": "",
+      "period": "mai 2014 – août 2023",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "Similaires aux réseaux de prolifération créés par des pays comme l’Iran, le groupe Wagner utilise la galaxie de sociétés appartenant au groupe Concord de Evgeny Prigojine afin d’acquérir des armes et technologies.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : https://meduza.io/en/news/2022/09/26/prigozhin-admits-to-creating-pmc-wagner-in-2014 — Prigojine reconnaît avoir créé Wagner en 2014. Il meurt en août 2023 (article AEOW les-filieres-dacquisition…).",
+      "period_url": "https://meduza.io/en/news/2022/09/26/prigozhin-admits-to-creating-pmc-wagner-in-2014"
     },
     {
       "id": "auto-107",
       "source": "valery chekalov",
       "type": "membre_de",
       "target": "wagner group",
-      "period": "",
+      "period": "jusqu'en août 2023",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "Figure 01 - Munitions nord coréennes (source - Twitter) Le 20 juillet 2023, l'OFAC a mis sous sanction deux individus pour avoir faciliter la fourniture de munitions vers la Fédération de Russie: Yong Hyok Rim, un citoyen nord-coréen et Valery Chekalov, citoyen russe et haut cadre de Wagner faisant partie des passagers dans le crash d’avion qui a tué Prigojine en août 2023.",
       "status": "validated",
       "by": "claude",
       "from": "rapport PDF",
-      "doute": "le passage parle de sanctions OFAC, pas d'appartenance à Wagner"
+      "period_note": "Daté par recherche (confiance haute) : article AEOW : les-filieres-dacquisition-asiatiques-du-groupe-wagner (rapport PDF) — Chekalov figure parmi les morts du crash de l'avion de Prigojine en août 2023. Le début n'est pas daté."
     },
     {
       "id": "auto-108",
       "source": "valery chekalov",
       "type": "dirige",
       "target": "evro polis",
-      "period": "",
+      "period": "janvier 2017 – octobre 2022",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "Evro Polis LLC: l’empreinte de Wagner en Syrie Evro Polis LLC dirigée par Valery Chekalov Le lien entre Rim et Chekalov semble avoir été établi en Syrie à travers l’entité affiliée au conglomérat Concord de Evgeni Prigojine appelée Evro Polis LLC.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : les-filieres-dacquisition… (PDF) — « De janvier 2017 à octobre 2022 », seul actionnaire : la société Neva, dirigée par Chekalov."
     },
     {
       "id": "auto-109",
       "source": "evro polis",
       "type": "associe_a",
       "target": "evgeny prigozhin",
-      "period": "",
+      "period": "juillet 2016 – août 2023",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "Evro Polis LLC: l’empreinte de Wagner en Syrie Evro Polis LLC dirigée par Valery Chekalov Le lien entre Rim et Chekalov semble avoir été établi en Syrie à travers l’entité affiliée au conglomérat Concord de Evgeni Prigojine appelée Evro Polis LLC.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : les-filieres-dacquisition… (PDF) — Evro Polis a été « enregistrée en juillet 2016 ». La fin correspond à la mort de Prigojine."
     },
     {
       "id": "auto-110",
       "source": "evro polis",
       "type": "associe_a",
       "target": "wagner group",
-      "period": "",
+      "period": "depuis 2017",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "Evro Polis LLC: l’empreinte de Wagner en Syrie Evro Polis LLC dirigée par Valery Chekalov Le lien entre Rim et Chekalov semble avoir été établi en Syrie à travers l’entité affiliée au conglomérat Concord de Evgeni Prigojine appelée Evro Polis LLC.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : les-filieres-dacquisition… (PDF) — Evro Polis paie les combattants et rédige leurs contrats. La structure de contrôle par Neva/Chekalov date de janvier 2017."
     },
     {
       "id": "auto-111",
       "source": "valery chekalov",
       "type": "associe_a",
       "target": "evgeny prigozhin",
-      "period": "",
+      "period": "jusqu'en août 2023",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "Né en 1976, Valery Chekalov est un cadre historique du conglomérat de Prigojine où il a occupé plusieurs postes de 8 Les Soutiens Asiatiques de Wagner AEOW - Octobre 2023 direction.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance haute) : article AEOW : les-filieres-dacquisition… — « cadre historique du conglomérat de Prigojine ». Les deux hommes meurent dans le crash d'août 2023."
     },
     {
       "id": "auto-112",
@@ -3139,47 +3365,46 @@
       "evidence": "L'entreprise fournissait autrefois des services de restauration à Voentorg, une filiale du ministère russe de la Défense, gros client des services de restauration fournis par Prigojine.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF",
-      "doute": "Prigojine était fournisseur du ministère, pas employé"
+      "from": "rapport PDF"
     },
     {
       "id": "auto-113",
       "source": "valery chekalov",
       "type": "associe_a",
       "target": "evro polis",
-      "period": "",
+      "period": "janvier 2017 – octobre 2022",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "Les deux filières identifiées présentent des caractéristiques différentes: - l’utilisation d’un intermédiaire étatique russe du secteur pour l’acquisition d’imagerie - l’utilisation d’une des sociétés de la galaxie Prigojine liée à Valery Chekalov pour contourner les sanctions mises en place sur Evro Polis et le groupe Wagner afin de procéder à l’acquisition de deux satellites pour 30 millions de dollars dans un…",
       "status": "validated",
       "by": "claude",
       "from": "rapport PDF",
-      "doute": "le passage est hors sujet"
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : les-filieres-dacquisition… (PDF) — même base que auto-108 (Neva seul actionnaire de 2017 à 2022)."
     },
     {
       "id": "auto-114",
       "source": "valery chekalov",
       "type": "associe_a",
       "target": "wagner group",
-      "period": "",
+      "period": "jusqu'en août 2023",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "Les deux filières identifiées présentent des caractéristiques différentes: - l’utilisation d’un intermédiaire étatique russe du secteur pour l’acquisition d’imagerie - l’utilisation d’une des sociétés de la galaxie Prigojine liée à Valery Chekalov pour contourner les sanctions mises en place sur Evro Polis et le groupe Wagner afin de procéder à l’acquisition de deux satellites pour 30 millions de dollars dans un…",
       "status": "validated",
       "by": "claude",
       "from": "rapport PDF",
-      "doute": "le passage est hors sujet"
+      "period_note": "Daté par recherche (confiance haute) : article AEOW : les-filieres-dacquisition… — logisticien de Wagner, mort en août 2023."
     },
     {
       "id": "auto-115",
       "source": "evgeny prigozhin",
       "type": "associe_a",
       "target": "nika fruit llc",
-      "period": "",
+      "period": "jusqu'en août 2023",
       "article": "les-filieres-dacquisition-asiatiques-du-groupe-wagner",
       "evidence": "Figure 05: Filière d’acquisition d’imagerie satellite Prigojine fait l’acquisition en direct de deux satellites chinois Figure 06: Filière d’acquisition de satellites 12 Les Soutiens Asiatiques de Wagner AEOW - Octobre 2023 Nika Frut LLC: des crèmes glacées aux images satellites Nika Fruit LLC est une société créée le 26 Janvier 2015 (numéro NIF: 5027223645) et dont l’adresse est à Domodedovo près de Moscou.",
       "status": "validated",
       "by": "claude",
       "from": "rapport PDF",
-      "doute": "légende de figure, lien non établi"
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : les-filieres-dacquisition… (PDF) — exportations vers Lobaye Invest en décembre 2019. Activités satellites ajoutées le 23 décembre 2022."
     },
     {
       "id": "auto-116",
@@ -3191,7 +3416,8 @@
       "evidence": "Evgeny Prigojine, propriétaire des lieux, vêtu d’un polo blanc et d’un jean sans chic, se fait photographier avec Freddy Mapouka, le chef du protocole du président centrafricain Faustin-Archange Touadéra et Justin Tagouh , le président du groupe de presse International Afrique Média, qui détient Afrique Média TV, une chaîne de télévision qui relaie abondamment les récits pro-russes.",
       "status": "validated",
       "by": "claude",
-      "doute": "le passage décrit une photo, pas un relais"
+      "period_suggestion": "jusqu'en août 2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : la-chasse-continue — Prigojine photographié avec Justin Tagouh lors du sommet Russie-Afrique de juillet 2023. Article AEOW : smile-and-wave… — conférence AFRIC organisée « in partnership with Afrique Media » en septembre 2018."
     },
     {
       "id": "auto-117",
@@ -3213,8 +3439,7 @@
       "article": "la-chasse-continue",
       "evidence": "Dans un message du 24 juin, Prigojine arrête la progression de sa “marche pour la Justice” après un accord négocié avec Alexander Lukashenko le président de Biélorussie et Vladimir Poutine.",
       "status": "validated",
-      "by": "claude",
-      "doute": "le passage parle de l'accord avec Loukachenko"
+      "by": "claude"
     },
     {
       "id": "auto-119",
@@ -3238,18 +3463,20 @@
       "evidence": "C’est un outil du Kremlin pour atteindre ses objectifs d’influence géopolitique avec à sa tête Evgeny Prigojine membre des cercles du pouvoir qui s’est nourri grâce au système Poutine.",
       "status": "validated",
       "by": "claude",
-      "doute": "formulation interprétative, et sujet de la phrase = Wagner"
+      "period_suggestion": "jusqu'en août 2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : la-chasse-continue — « outil du Kremlin » (formule d'analyse, non datée)."
     },
     {
       "id": "auto-121",
       "source": "yulia afanasyeva berg",
       "type": "travaille_pour",
       "target": "evgeny prigozhin",
-      "period": "",
+      "period": "2018–2023",
       "article": "la-chasse-continue",
       "evidence": "On retrouve ainsi ces derniers jours Yulia Afanasyeva Berg , cadre du bureau Afrique de Prigojine et de l’organisation AFRIC qui a donné sa première tribune à Nathalie Yamb, sur Afrique Media TV mais aussi au sein d’une nouvelle structure Globus.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : the-legacy-of-influence-the-south-african-chapter — photo de Berg « in Sandton in 2018 » pour l'opération sud-africaine. Article AEOW : influence-as-a-service-lillustration-de-la-dame-de-sochi — Berg avec le « Back Office de Prigojine » à Sotchi en octobre 2019. La fin correspond à la"
     },
     {
       "id": "auto-122",
@@ -3260,52 +3487,62 @@
       "article": "la-chasse-continue",
       "evidence": "On retrouve ainsi ces derniers jours Yulia Afanasyeva Berg , cadre du bureau Afrique de Prigojine et de l’organisation AFRIC qui a donné sa première tribune à Nathalie Yamb, sur Afrique Media TV mais aussi au sein d’une nouvelle structure Globus.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2018–2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : smile-and-wave… — « AFRIC appeared in Madagascar in August 2018 ». Article AEOW : anatomy-of-deception… — Berg « ran AFRIC », puis est passée à GlobUS, qui recycle l'équipe d'AFRIC (évoqué en 2023 dans la-chasse-continue)."
     },
     {
       "id": "auto-123",
       "source": "evgeny prigozhin",
       "type": "relaie",
       "target": "afrique media",
-      "period": "",
+      "period": "2023",
       "article": "la-chasse-continue",
       "evidence": "Les recrutements sous le radar s’organisent discrètement en Russie tandis que la comm africaine est sous stéréoide: Prigojine s’exprime sur Afrique Média, Dmitri Sytyi donne des interviews sur les actions humanitaires du groupe et la loyauté de Prigojine envers ses partenaires.",
       "status": "validated",
       "by": "claude",
-      "doute": "sens inversé : c'est Afrique Média qui relaie Prigojine"
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : la-chasse-continue — « Prigojine s'exprime sur Afrique Média » (juillet-août 2023)."
     },
     {
       "id": "auto-124",
       "source": "wagner group",
       "type": "a_cree",
       "target": "meroe gold",
-      "period": "",
+      "period": "depuis 2017",
       "article": "libya-wagner-groups-logistics-platform",
       "evidence": "Presen t in Sudan since 2017, the Wagner Group has developed security activities there initially in support of Omar Bashir but also influence campaigns , economic activities by operating gold mines through its subsidiary Meroe Gold led by Mikhail Potepkin, and in connection with the Sudanese military forces .",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : libya-wagner-groups-logistics-platform — « Present in Sudan since 2017 ». https://home.treasury.gov/news/press-releases/sm1058 — concessions d'or obtenues par M Invest en 2017, Meroe Gold étant sa filiale.",
+      "period_url": "https://home.treasury.gov/news/press-releases/sm1058",
+      "doute": "Relecture des dates : selon l'OFAC, Meroe Gold est une filiale de M Invest. « a_cree » par Wagner est approximatif."
     },
     {
       "id": "auto-125",
       "source": "wagner group",
       "type": "soutient",
       "target": "omar bashir",
-      "period": "",
+      "period": "2017 – avril 2019",
       "article": "libya-wagner-groups-logistics-platform",
       "evidence": "Presen t in Sudan since 2017, the Wagner Group has developed security activities there initially in support of Omar Bashir but also influence campaigns , economic activities by operating gold mines through its subsidiary Meroe Gold led by Mikhail Potepkin, and in connection with the Sudanese military forces .",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : article AEOW : libya-wagner-groups-logistics-platform — Wagner au Soudan « since 2017 », « initially in support of Omar Bashir ». https://home.treasury.gov/news/press-releases/sm1058 — Béchir est renversé en avril 2019.",
+      "period_url": "https://home.treasury.gov/news/press-releases/sm1058"
     },
     {
       "id": "auto-126",
       "source": "evgeny prigozhin",
       "type": "controle",
       "target": "internet research agency",
-      "period": "",
+      "period": "2013–2023",
       "article": "libya-wagner-groups-logistics-platform",
       "evidence": "In 2021 Facebook had also already removed account networks linked to Prigozhin’s Internet Research Agency supporting the FSRs and Hemetti.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://www.rferl.org/a/russia-progozhin-troll-factory/32271276.html — le 14 février 2023, Prigojine écrit « I planned it, I created it ». Acte d'accusation du DOJ américain (février 2018, https://www.justice.gov/file/1035477/download) : IRA enregistrée en juillet 2013.",
+      "period_url": "https://www.rferl.org/a/russia-progozhin-troll-factory/32271276.html",
+      "doute": "Relecture des dates : l'article AEOW dimitri-sytyi… indique « créée dès 2014 », ce qui contredit 2013. Fin : mort de Prigojine en 2023."
     },
     {
       "id": "auto-127",
@@ -3334,33 +3571,38 @@
       "source": "maxim shugaley",
       "type": "travaille_pour",
       "target": "fondation pour la protection des valeurs nationales",
-      "period": "",
+      "period": "depuis 2019",
       "article": "libya-wagner-groups-logistics-platform",
       "evidence": "Two consultants from the Foundation for the Protection of National Values, Maxim Shugaley and Samer Sueyfan, in charge of leading Gaddafi’s political campaign, were arrested and imprisoned for espionage .",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://www.opensanctions.org/entities/ofac-31211/ — FZNC immatriculée le 4 mars 2019, Chougaleï président depuis le 26 février 2021. Article AEOW libya… : il était consultant de la fondation en Libye, où il a été arrêté en 2019.",
+      "period_url": "https://www.opensanctions.org/entities/ofac-31211/"
     },
     {
       "id": "auto-130",
       "source": "samer sueifan",
       "type": "travaille_pour",
       "target": "fondation pour la protection des valeurs nationales",
-      "period": "",
+      "period": "2019",
       "article": "libya-wagner-groups-logistics-platform",
       "evidence": "Two consultants from the Foundation for the Protection of National Values, Maxim Shugaley and Samer Sueyfan, in charge of leading Gaddafi’s political campaign, were arrested and imprisoned for espionage .",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : libya-wagner-groups-logistics-platform — consultant de la fondation pendant la campagne Kadhafi, arrêté avec Chougaleï (en 2019, la même année que l'immatriculation de la FZNC selon OpenSanctions)."
     },
     {
       "id": "auto-131",
       "source": "alexander ivanov",
       "type": "dirige",
       "target": "communauté des officiers pour la sécurité internationale",
-      "period": "",
+      "period": "depuis février 2021",
       "article": "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert",
       "evidence": "Among these channels is the notorious “ Officers Union for International Security ” led by Alexander Ivanov and Gazavat Azavada both affiliated with Evegny Prigozhin and is listed as a top awarded channel.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://www.opensanctions.org/entities/NK-nrEJ4HSXcCdvuur2wkKEef — directeur général et propriétaire à 100 % de la COSI depuis le 3 février 2021 (registre). Sanctionné en 2023 comme chef de la COSI.",
+      "period_url": "https://www.opensanctions.org/entities/NK-nrEJ4HSXcCdvuur2wkKEef"
     },
     {
       "id": "auto-132",
@@ -3371,7 +3613,9 @@
       "article": "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert",
       "evidence": "Among these channels is the notorious “ Officers Union for International Security ” led by Alexander Ivanov and Gazavat Azavada both affiliated with Evegny Prigozhin and is listed as a top awarded channel.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2021 – août 2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : la-chasse-continue — Prigojine agit « via l'entremise d'Ivanov, le chef du COSI ». Le début repose sur la direction d'Ivanov depuis février 2021 (OpenSanctions, ci-dessus)."
     },
     {
       "id": "auto-133",
@@ -3383,30 +3627,33 @@
       "evidence": "The channel supports Russian interest by amplifying content designed for Russian influence on the African continent: relaying Prigozhin CAR affiliated radio, Lengo Songo , or promoting Prigozhin produced films like the Tourist .",
       "status": "validated",
       "by": "claude",
-      "doute": "sens inversé : c'est Lengo Songo qui relaie"
+      "period_suggestion": "jusqu'en août 2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : smile-and-wave… — « Prigozhin CAR affiliated radio, Lengo Songo ». Aucune date de début n'a été vérifiée."
     },
     {
       "id": "auto-134",
       "source": "evgeny prigozhin",
       "type": "finance",
       "target": "kemi seba",
-      "period": "",
+      "period": "2018–2019",
       "article": "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert",
       "evidence": "Viktor appears in Madagascar in september 2018 at a conference organised by Prigozhin-affiliated think tank AFRIC , which is listed by the US Treasury , in the company of Kemi Seba, a Franco-Beninese who has been financially supported by Evgeny Prigozhin .",
       "status": "validated",
       "by": "claude",
-      "doute": "le passage parle d'autre chose (conférence d'AFRIC)"
+      "period_note": "Daté par recherche (confiance moyenne) : https://conspiracywatch.info/en/russia-how-yevgeny-prigozhin-funded-kemi-seba-to-serve-his-own-african-ambitions — Prigojine a financé et orienté Kemi Seba « from 2018 to 2019 » (documents internes ; The Africa Report, AEOW, Dossier Center).",
+      "period_url": "https://conspiracywatch.info/en/russia-how-yevgeny-prigozhin-funded-kemi-seba-to-serve-his-own-african-ambitions"
     },
     {
       "id": "auto-135",
       "source": "afric",
       "type": "associe_a",
       "target": "evgeny prigozhin",
-      "period": "",
+      "period": "2018 – août 2023",
       "article": "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert",
       "evidence": "Viktor appears in Madagascar in september 2018 at a conference organised by Prigozhin-affiliated think tank AFRIC , which is listed by the US Treasury , in the company of Kemi Seba, a Franco-Beninese who has been financially supported by Evgeny Prigozhin .",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : smile-and-wave… — « AFRIC appeared in Madagascar in August 2018 ». La fin correspond à la mort de Prigojine (l'équipe est ensuite recyclée dans GlobUS)."
     },
     {
       "id": "auto-136",
@@ -3417,45 +3664,46 @@
       "article": "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert",
       "evidence": "AFRIC appeared in Madagascar in August 2018 to support candidates endorsed by the Kremlin at the 2018 Madagascar Presidential Elections.",
       "status": "validated",
-      "by": "claude",
-      "doute": "le passage parle de candidats soutenus par le Kremlin"
+      "by": "claude"
     },
     {
       "id": "auto-137",
       "source": "harouna douamba",
       "type": "dirige",
       "target": "aimons notre afrique",
-      "period": "",
+      "period": "depuis 2011",
       "article": "burkina-faso-under-influence",
       "evidence": "Par ailleurs, des actions coordonnées à partir de comptes non authentiques ont pu être détectées manuellement et font ressurgir un réseau bien connu des actions d’influence pro-russe démantelé en 2021 par Facebook: le réseau d’actifs numériques de l’ONG Aimons Notre Afrique dirigée par Harouna Douamba, une organisation financée par la Lobaye Invest – la société historique du groupe Wagner en Centrafrique –…",
       "status": "validated",
       "by": "claude",
-      "doute": "passage hors sujet (doublon d'auto-048)"
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : les-visages-du-reseau-gpci — Douamba « a fondé en 2011 » l'ONG Aimons notre Afrique en Côte d'Ivoire."
     },
     {
       "id": "auto-138",
       "source": "internet research agency",
       "type": "associe_a",
       "target": "evgeny prigozhin",
-      "period": "",
+      "period": "2013–2023",
       "article": "burkina-faso-under-influence",
       "evidence": "This persistent and insidious campaign aims to grow pro-Russian sentiment and influence the perception amongst the Burkinabe people. 1 All Eyes On Wagner Burkina Faso under influence - February 2023 Prigozhin’s Internet Research Agency’s influence campaigns throughout the US election cycle highlight that no country is immune to the Kremlin’s information warfare.",
       "status": "validated",
       "by": "claude",
       "from": "rapport PDF",
-      "doute": "le passage est hors sujet"
+      "period_note": "Daté par recherche (confiance moyenne) : même base que auto-126 (RFE/RL, 14 février 2023 ; acte d'accusation du DOJ de 2018)."
     },
     {
       "id": "auto-139",
       "source": "dimitri sytyi",
       "type": "travaille_pour",
       "target": "wagner group",
-      "period": "",
+      "period": "depuis septembre 2017",
       "article": "burkina-faso-under-influence",
       "evidence": "We also found one the recent post targeting the Central African Republic regarding the incident involving Dimitri Sytyi, a Wagner executive in the CAR. 6 All Eyes On Wagner Burkina Faso under influence - February 2023 Taking Online Information Campaigns Offline Some media pages such as “Info Du Burkina” are of particular interest.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : dimitri-sytyi-cadre-de-wagner-en-centrafrique — Sytyi « arrive en Centrafrique fin septembre 2017 » pour l'étude de M-Invest. https://www.afrik.com/afrique-huit-nouvelles-maisons-russes-le-precedent-de-bangui-revele-l-envers-du-reseau — toujours actif dans les réseaux russes de Bangui",
+      "period_url": "https://www.afrik.com/afrique-huit-nouvelles-maisons-russes-le-precedent-de-bangui-revele-l-envers-du-reseau"
     },
     {
       "id": "auto-140",
@@ -3467,8 +3715,7 @@
       "evidence": "Facebook states that “Several people can manage these Pages and see all the followers and content of the group.”: Other techniques are used to spread calls to demonstrate, such as reporsting propaganda and relaying info through political influencers. 10 All Eyes On Wagner Burkina Faso under influence - February 2023 Here, Malian influencer Le Patriote Politologue amplified identical propoganda on Burkina Faso by…",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF",
-      "doute": "le passage est hors sujet"
+      "from": "rapport PDF"
     },
     {
       "id": "auto-141",
@@ -3492,7 +3739,10 @@
       "evidence": "While Douamba worked for the Information and Communication Office in the Central African Republic, a center of influence established by the Wagner group within the Central African Presidency.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_suggestion": "2020",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : dimitri-sytyi… — « Programme du Bureau d'information et de communication pour la semaine du 21-25 décembre 2020 » (rapport du Groupe d'experts de l'ONU S/2021/569, https://digitallibrary.un.org/record/3930373/files/S_2021_569-FR.pdf).",
+      "period_url": "https://digitallibrary.un.org/record/3930373/files/S_2021_569-FR.pdf)"
     },
     {
       "id": "auto-143",
@@ -3503,18 +3753,23 @@
       "article": "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
       "evidence": "Le 15 Décembre 2022, la chaîne Télégram de la Communauté des Officiers pour la Sécurité Internationale (COSI), une société écran de la galaxie Prigozhin dirigée par Alexandre Ivanov en charge des mercenaires du groupe Wagner déployés en Centrafrique, rapporte que Dimitri Sytyi, directeur du centre culturel la Maison Russe à Bangui aurait reçu un coli piégé et qu’il serait blessé et traité à l’hôpital.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "depuis 2021",
+      "period_note": "Proposé par recherche (confiance faible) : https://www.opensanctions.org/entities/NK-nrEJ4HSXcCdvuur2wkKEef — la COSI est décrite comme une société écran de Wagner qui envoie des instructeurs en RCA. Ivanov la dirige depuis février 2021.",
+      "period_url": "https://www.opensanctions.org/entities/NK-nrEJ4HSXcCdvuur2wkKEef"
     },
     {
       "id": "auto-144",
       "source": "dimitri sytyi",
       "type": "associe_a",
       "target": "wagner group",
-      "period": "",
+      "period": "depuis septembre 2017",
       "article": "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
       "evidence": "Retour sur le portrait de Dimitri Sytyi, un des piliers du système Wagner en Centrafrique.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : dimitri-sytyi… — arrivée en RCA fin septembre 2017.",
+      "doute": "Relecture des dates : doublon de auto-139."
     },
     {
       "id": "auto-145",
@@ -3525,19 +3780,20 @@
       "article": "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
       "evidence": "Il développe à cette occasion un savoir-faire sur les stratégies marketing produits et digitales CV obtenu et analysé par le Dossier Center D’après des éléments collectés par le Dossier Center, Sytyi aurait travaillé à l’ Internet Research Agency , au service de traduction en tant que spécialiste de la manipulation des opinions publiques.",
       "status": "validated",
-      "by": "claude",
-      "doute": "conditionnel (« aurait travaillé »)"
+      "by": "claude"
     },
     {
       "id": "auto-146",
       "source": "m-invest",
       "type": "associe_a",
       "target": "evgeny prigozhin",
-      "period": "",
+      "period": "2017 – août 2023",
       "article": "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
       "evidence": "L’étude est portée par la société M-Invest affiliée à Evgeni Prigojine en réponse à l’invitation du Président centrafricain Faustin Archange Touadera la société M-Invest Sur place, Sytyi va être vu publiquement au côté de Valery Zakharov, le conseiller du Président Touadéra en sécurité intérieure, et Evgeny Kopot, un expert en communication et politique, en tant qu’assistant et traducteur.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : https://home.treasury.gov/news/press-releases/sm1058 — M Invest, détenue ou contrôlée par Prigojine, obtient des concessions d'or au Soudan en 2017. Article AEOW dimitri-sytyi… : l'étude de M-Invest en RCA date de septembre 2017.",
+      "period_url": "https://home.treasury.gov/news/press-releases/sm1058"
     },
     {
       "id": "auto-147",
@@ -3555,11 +3811,12 @@
       "source": "lobaye invest",
       "type": "associe_a",
       "target": "evgeny prigozhin",
-      "period": "",
+      "period": "octobre 2017 – août 2023",
       "article": "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
       "evidence": "Mikhail Metzel / Kremlin Pool, CC BY 4.0 En plus de son rôle d’adjoint, Sytyi est nommé actionnaire de la société centrafricaine Lobaye Invest SARL, affiliée au groupe Prigojine dès le 10 août 2018 d’après des documents obtenus et analysés par le Dossier Center.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : rca-les-diamants-de-sang-de-prigojine (PDF) — « Créée le 25 octobre 2017, Lobaye Invest… ». La fin correspond à la mort de Prigojine."
     },
     {
       "id": "auto-149",
@@ -3570,8 +3827,7 @@
       "article": "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
       "evidence": "Photo obtenue par le Dossier Center: Dimitri Sytyi est à l’extrême gauche à un événement officiel avec la gemmologue de Diamville Svetlana Troistkaia Mais, elle gère également les actions d’influence du groupe Wagner en Centrafrique en finançant la radio Lengo Songo mais aussi l’ONG panafricaine Aimons Notre Afrique ou encore une galaxie de sites internet d’information comme Le Monde En Vrai , vague copie du…",
       "status": "validated",
-      "by": "claude",
-      "doute": "le passage décrit une photo"
+      "by": "claude"
     },
     {
       "id": "auto-150",
@@ -3582,29 +3838,33 @@
       "article": "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
       "evidence": "La Maison Russe organise des conférences , soirées ou événements en lien avec la promotion des intérêts russes mais aussi directement de Evgeni Prigojine comme les projections de ses films .",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_suggestion": "2021 – août 2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : dimitri-sytyi… — « Le 3 Juin 2021, Dimitri Sytyi apparait aussi comme Directeur Général de la Maison Russe ». La fin correspond à la mort de Prigojine."
     },
     {
       "id": "auto-151",
       "source": "diamville",
       "type": "associe_a",
       "target": "evgeny prigozhin",
-      "period": "",
+      "period": "mars 2019 – août 2023",
       "article": "rca-les-diamants-de-sang-de-prigojine",
       "evidence": "Ce rapport explore la société Diamville, un bureau centrafricain d’export de diamant affilié avec la galaxie Prigojine/Wagner: ses liens avec la Russie, l’origine probable des diamants que la société vend et ses clients potentiels.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : rca-les-diamants-de-sang-de-prigojine (PDF) — Diamville « immatriculée depuis le 28 mars 2019 », devenue bureau d'export agréé en octobre 2019."
     },
     {
       "id": "auto-152",
       "source": "diamville",
       "type": "associe_a",
       "target": "wagner group",
-      "period": "",
+      "period": "depuis mars 2019",
       "article": "rca-les-diamants-de-sang-de-prigojine",
       "evidence": "Ce rapport explore la société Diamville, un bureau centrafricain d’export de diamant affilié avec la galaxie Prigojine/Wagner: ses liens avec la Russie, l’origine probable des diamants que la société vend et ses clients potentiels.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : rca-les-diamants-de-sang-de-prigojine (PDF) — immatriculation le 28 mars 2019, rapport intitulé « Diamville, nouveau nom de Wagner en RCA »."
     },
     {
       "id": "auto-153",
@@ -3616,7 +3876,9 @@
       "evidence": "Selon les Nations Unies3, la société Sewa Sécurité Services est directement liée à une autre société : Lobaye Invest.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_suggestion": "depuis 2018",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : rca-les-diamants-de-sang-de-prigojine (PDF) — des Russes arrivent en RCA fin décembre 2017 sous couvert de Sewa. Le lien avec Lobaye Invest (créée en octobre 2017) est établi par l'ONU."
     },
     {
       "id": "auto-154",
@@ -3628,7 +3890,9 @@
       "evidence": "Lobaye Invest pour la recherche minière dans la Lobaye et la nouvelle société dénommée Diamville qui détient une licence d'achat de diamants pour l'import-export.” Une société dénommée Diamville est immatriculée depuis le 28 mars 2019 au registre du commerce de la République Centrafricaine.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_suggestion": "depuis 2019",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : rca-les-diamants-de-sang-de-prigojine (PDF) — Diamville immatriculée en mars 2019. Le ministre des Mines cite les deux sociétés ensemble en juin 2020 (Sputnik)."
     },
     {
       "id": "auto-155",
@@ -3640,56 +3904,62 @@
       "evidence": "C'est la seule entreprise pour laquelle elle a travaillé dont elle ne cite pas le nom et/ou le site internet sur son CV Figure 8: Gros plan sur le compte Linkedin de Svetlana Troitskaia Diamville, nouveau nom de Wagner en RCA Comme d'autres sociétés liées à Wagner13, son dirigeant est officiellement un ressortissant centrafricain : Bienvenu Patrick Setem Bonguende, selon le registre du commerce centrafricain.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF",
-      "doute": "passage sur un CV, lien à vérifier"
+      "from": "rapport PDF"
     },
     {
       "id": "auto-156",
       "source": "bois rouge",
       "type": "associe_a",
       "target": "wagner group",
-      "period": "",
+      "period": "2019–2024",
       "article": "rca-les-diamants-de-sang-de-prigojine",
       "evidence": "Dans une enquête publiée en juillet 202216, Mediapart, EIC et le projet All Eyes On Wagner ont démontré qu'une autre société centrafricaine, Bois Rouge, active dans l'exploitation forestière, était liée aux activités du groupe Wagner en République centrafricaine, et avait reçu un traitement étonnamment favorable de la part des autorités de ce pays.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : rapport AEOW « Wood for Mercenaries » (mai 2023) — « 22/03/2019: Incorporation », début des opérations en juillet 2021, nouveau nom Wood International Group en décembre 2022. Article AEOW : wagner-peau-de-chagrin (août 2024) — Wood International / Bois Rouge est remplacée par Ripperwood sarlu.",
+      "doute": "Relecture des dates : deux dates d'immatriculation se contredisent : 22 mars 2019 (rapport Bois Rouge) et 28 mars 2019 (rapport Diamville)."
     },
     {
       "id": "auto-157",
       "source": "svetlana troitskaia",
       "type": "travaille_pour",
       "target": "diamville",
-      "period": "",
+      "period": "août 2018 – août 2021",
       "article": "rca-les-diamants-de-sang-de-prigojine",
       "evidence": "Elle montre la gemmologue de Diamville Svetlana Troitskaia assistant à une cérémonie officielle avec deux figures clés de Wagner en Centrafrique : le chef « civil » de Wagner Dimitry Sytyi et le conseiller politique Evgeny Kopot18.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : rca-les-diamants-de-sang-de-prigojine (PDF) — sur son CV : « D'août 2018 à août 2021 », un « projet d'entreprise » Russie–Afrique dont l'entreprise n'est pas nommée.",
+      "doute": "Relecture des dates : le rapport déduit que cette entreprise est Diamville. Or le projet commence avant l'immatriculation de Diamville (mars 2019)."
     },
     {
       "id": "auto-158",
       "source": "bois rouge",
       "type": "associe_a",
       "target": "evgeny prigozhin",
-      "period": "",
+      "period": "mars 2019 – août 2023",
       "article": "rca-les-diamants-de-sang-de-prigojine",
       "evidence": "La Lobaye est une région de l'ouest de la RCA où plusieurs entreprises de la galaxie Prigojine sont déjà implantées, dont Lobaye Invest et Bois Rouge.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : rapport AEOW « Wood for Mercenaries » — immatriculation le 22 mars 2019 ; « Bois Rouge/WIG is therefore fully affiliated to Prigozhin ». La fin correspond à la mort de Prigojine."
     },
     {
       "id": "auto-159",
       "source": "m-finance",
       "type": "associe_a",
       "target": "evgeny prigozhin",
-      "period": "",
+      "period": "jusqu'en août 2023",
       "article": "rca-les-diamants-de-sang-de-prigojine",
       "evidence": "M-Finance, une société sanctionnée et affiliée à Prigojine basée en Russie, joue un rôle central dans cet aperçu de la galaxie: ● M-Finance est un actionnaire de Lobaye Invest sarlu ● M-Finance a exporté20 des équipements à la société Kraoma, un actionnaire de Midas Resources, avec la société Lobaye Invest comme récipiendaire final. ● Svetlana Troitskaia travaille pour Diamville mais apparaît sur les feuilles de…",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Daté par recherche (confiance moyenne) : https://home.treasury.gov/news/press-releases/sm1133 : M Finans désignée le 23/09/2020 comme « owned or controlled by Prigozhin ». La fin correspond à la mort de Prigojine (août 2023). La date de début n'est pas trouvée.",
+      "period_url": "https://home.treasury.gov/news/press-releases/sm1133"
     },
     {
       "id": "auto-160",
@@ -3714,7 +3984,8 @@
       "status": "validated",
       "by": "claude",
       "from": "rapport PDF",
-      "doute": "faux, et personnes privées"
+      "period_suggestion": "2018",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : rca-les-diamants-de-sang-de-prigojine : Troitskaia « a signé un contrat de travail en août 2018 » avec Service K LLC, dirigée par Nikitina."
     },
     {
       "id": "auto-162",
@@ -3726,7 +3997,9 @@
       "evidence": "Elle semble également être une employée de Mercury LLC22, une société dédiée aux actifs pétroliers de Prigojine en Syrie23.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_suggestion": "jusqu'en août 2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : rca-les-diamants-de-sang-de-prigojine : Mercury LLC est « une société dédiée aux actifs pétroliers de Prigojine en Syrie ». La note 23 renvoie à Sana sur l'attribution de blocs pétroliers, sans date dans le texte local. Selon wagner-peau-de-chagrin, Anna Sergeyeva reprend l'actionnari"
     },
     {
       "id": "auto-163",
@@ -3738,8 +4011,7 @@
       "evidence": "Selon les données partagées et analysées par le Dossier Center, Yana Nikitina pourrait avoir un rôle plus de ressources humaines lié à d'autres entités bien connues et affiliées à Prigojine : EvroPolis, M -Invest, M-Finance et Broker Expert.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF",
-      "doute": "spéculatif (« pourrait avoir un rôle »)"
+      "from": "rapport PDF"
     },
     {
       "id": "auto-164",
@@ -3751,31 +4023,32 @@
       "evidence": "Selon les données partagées et analysées par le Dossier Center, Yana Nikitina pourrait avoir un rôle plus de ressources humaines lié à d'autres entités bien connues et affiliées à Prigojine : EvroPolis, M -Invest, M-Finance et Broker Expert.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF",
-      "doute": "spéculatif (« pourrait avoir un rôle »)"
+      "from": "rapport PDF"
     },
     {
       "id": "auto-165",
       "source": "evgeny prigozhin",
       "type": "dirige",
       "target": "concord management consulting llc",
-      "period": "",
+      "period": "jusqu'en août 2023",
       "article": "following-the-syrian-money-and-circling-back-to-torture",
       "evidence": "Today is an important day as Evgeny Prigozhin released a statement on his official company’s Telegram account Concord Management he is the founder of Wagner mercenaries group.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Daté par recherche (confiance haute) : article AEOW : following-the-syrian-money-and-circling-back-to-torture (sept. 2022) : déclaration publiée via « his official company's Telegram account Concord ». La relation prend fin avec sa mort en août 2023. Le début (années 1990) n'a pas été vérifié ici."
     },
     {
       "id": "auto-166",
       "source": "jnim",
       "type": "membre_de",
       "target": "al-qaeda",
-      "period": "",
+      "period": "depuis mars 2017",
       "article": "the-serma-yirma-killings-why-documenting-is-important",
       "evidence": "The elements visible in the photos (clothing, outfit, vehicles of the dead) and the information gathered suggest that the two men killed were fighters from the JNIM (“Jama’a Nusrat ul-Islam wa al-Muslimi”, a jihadist coalition affiliated with al-Qaeda), who were travelling on two motorcycles at the time of the confrontation.",
       "status": "validated",
       "by": "claude",
-      "doute": "le passage est hors sujet"
+      "period_note": "Daté par recherche (confiance haute) : https://ecfr.eu/mena/sahel_mapping/jnim et https://www.csis.org/blogs/examining-extremism/examining-extremism-jamaat-nasr-al-islam-wal-muslimin (relevés dans les résultats de recherche, pages non relues ici) : JNIM est né en mars 2017 de la fusion de plusieurs groupes affiliés à AQMI. La date est co",
+      "period_url": "https://ecfr.eu/mena/sahel_mapping/jnim"
     },
     {
       "id": "lec-001",
@@ -3815,11 +4088,13 @@
       "source": "elhadj gamou",
       "type": "a_cree",
       "target": "gatia",
-      "period": "",
+      "period": "août 2014",
       "article": "gold-thirst",
       "evidence": "After the capture of Kidal in November, management of the mine fell to GATIA, Imghad Tuareg Self-Defense Group and Allies, the loyalist Tuareg armed group. General Elhadj Gamou, founding figure of GATIA and governor of Kidal, did not oppose this change of supervision.",
       "status": "validated",
-      "by": "claude (lecture)"
+      "by": "claude (lecture)",
+      "period_note": "Daté par recherche (confiance haute) : https://ecfr.eu/special/sahel_mapping/gatia : « formed in August 2014 by El Hajj Gamou ».",
+      "period_url": "https://ecfr.eu/special/sahel_mapping/gatia"
     },
     {
       "id": "lec-005",
@@ -3837,22 +4112,26 @@
       "source": "wagner group",
       "type": "controle",
       "target": "lobaye invest",
-      "period": "",
+      "period": "depuis octobre 2017",
       "article": "dig-dig-baby-russian-gold-tales-in-central-africa",
       "evidence": "Since arriving in CAR, the Wagner group has acted like a predatory state within a state – seizing power and plundering resources. INPACT/AEOW has repeatedly exposed their network of front companies running gold and diamond operations, with companies like Lobaye Invest, Midas Resources (N’dassima mine) or Diamville.",
       "status": "validated",
-      "by": "claude (lecture)"
+      "by": "claude (lecture)",
+      "period_note": "Daté par recherche (confiance haute) : https://home.treasury.gov/news/press-releases/sm1133 : Lobaye Invest « was founded in CAR in October 2017 » par Dmitry Sytyi. Liée aux opérations de Wagner en RCA.",
+      "period_url": "https://home.treasury.gov/news/press-releases/sm1133"
     },
     {
       "id": "lec-007",
       "source": "wagner group",
       "type": "controle",
       "target": "midas resources",
-      "period": "",
+      "period": "depuis 2019",
       "article": "dig-dig-baby-russian-gold-tales-in-central-africa",
       "evidence": "Since arriving in CAR, the Wagner group has acted like a predatory state within a state – seizing power and plundering resources. INPACT/AEOW has repeatedly exposed their network of front companies running gold and diamond operations, with companies like Lobaye Invest, Midas Resources (N’dassima mine) or Diamville.",
       "status": "validated",
-      "by": "claude (lecture)"
+      "by": "claude (lecture)",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : rca-les-diamants-de-sang-de-prigojine : Midas « apparaît en 2019 », avec une concession de 25 ans à Ndassima. https://home.treasury.gov/news/press-releases/jy1581 (27/06/2023) : Midas a travaillé avec Wagner en RCA ; l'ONU confirme ses liens avec l'UPC en 2021.",
+      "period_url": "https://home.treasury.gov/news/press-releases/jy1581"
     },
     {
       "id": "lec-008",
@@ -3863,51 +4142,62 @@
       "article": "dig-dig-baby-russian-gold-tales-in-central-africa",
       "evidence": "Since arriving in CAR, the Wagner group has acted like a predatory state within a state – seizing power and plundering resources. INPACT/AEOW has repeatedly exposed their network of front companies running gold and diamond operations, with companies like Lobaye Invest, Midas Resources (N’dassima mine) or Diamville.",
       "status": "validated",
-      "by": "claude (lecture)"
+      "by": "claude (lecture)",
+      "period_suggestion": "2022",
+      "period_note": "Proposé par recherche (confiance faible) : https://home.treasury.gov/news/press-releases/jy1581 : « In 2022, Diamville participated in a gold selling scheme ». La société est contrôlée par Prigojine.",
+      "period_url": "https://home.treasury.gov/news/press-releases/jy1581",
+      "doute": "Relecture des dates : 2022 est seulement l'année attestée. La date de création de Diamville n'a pas été trouvée et devrait figurer dans le rapport AEOW de décembre 2022."
     },
     {
       "id": "lec-009",
       "source": "sistema",
       "type": "actionnaire_de",
       "target": "sitronics",
-      "period": "",
+      "period": "depuis 2012",
       "article": "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran",
       "evidence": "La société est détenue, au travers d’un montage financier plutôt simple, par le groupe sitronics spécialisé dans les micro-composants et par la maison mère des deux sociétés Sistema, qui a eu jusqu’en 2021, une filière aérospatiale.",
       "status": "validated",
-      "by": "claude (lecture)"
+      "by": "claude (lecture)",
+      "period_note": "Daté par recherche (confiance moyenne) : https://themoscowtimes.com/articles/sistema-gets-full-control-of-sitronics-17240 (titre de 2012 relevé en recherche) : « Sistema gets full control of Sitronics ».",
+      "period_url": "https://themoscowtimes.com/articles/sistema-gets-full-control-of-sitronics-17240"
     },
     {
       "id": "lec-010",
       "source": "sitronics",
       "type": "actionnaire_de",
       "target": "satellite innovative space systems",
-      "period": "",
+      "period": "depuis août 2021",
       "article": "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran",
       "evidence": "Une parution sur le canal Telegram de la société Satellite Innovative Space Systems LLC, aussi nommée Sputnik, met en avant ses capacités dans la fourniture sans restriction des images satellite en haute définition. […] La société est détenue, au travers d’un montage financier plutôt simple, par le groupe sitronics spécialisé dans les micro-composants et par la maison mère des deux sociétés Sistema.",
       "status": "validated",
-      "by": "claude (lecture)"
+      "by": "claude (lecture)",
+      "period_note": "Daté par recherche (confiance haute) : https://interfax.ru/business/786390 : Sitronics entre au capital de Sputnix (71,06 %) le 23/08/2021.",
+      "period_url": "https://interfax.ru/business/786390"
     },
     {
       "id": "lec-011",
       "source": "sistema",
       "type": "actionnaire_de",
       "target": "satellite innovative space systems",
-      "period": "",
+      "period": "depuis août 2021",
       "article": "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran",
       "evidence": "Une parution sur le canal Telegram de la société Satellite Innovative Space Systems LLC, aussi nommée Sputnik, met en avant ses capacités dans la fourniture sans restriction des images satellite en haute définition. […] La société est détenue, au travers d’un montage financier plutôt simple, par le groupe sitronics spécialisé dans les micro-composants et par la maison mère des deux sociétés Sistema.",
       "status": "validated",
-      "by": "claude (lecture)"
+      "by": "claude (lecture)",
+      "period_note": "Daté par recherche (confiance moyenne) : https://interfax.ru/business/786390 : rachat par Sitronics, « filiale de l'AFK Sistema » (détention indirecte).",
+      "period_url": "https://interfax.ru/business/786390"
     },
     {
       "id": "lec-012",
       "source": "suzhou etron technologies",
       "type": "actionnaire_de",
       "target": "elb international",
-      "period": "",
+      "period": "depuis 2019",
       "article": "china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia",
       "evidence": "According to a press article, Elb International Ltd is actually a subsidiary of Suzhou Etron Technologies Co Ltd, listed on the Shanghai Stock Exchange (code: 603380 SH) and was set up to do procurement of electronics and expand overseas markets.",
       "status": "validated",
-      "by": "claude (lecture)"
+      "by": "claude (lecture)",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia : « incorporated in Hong Kong in 2019 », filiale créée par Etron."
     },
     {
       "id": "lec-013",
@@ -3918,7 +4208,8 @@
       "article": "goni-habe-civilian-massacre-and-influence-operation",
       "evidence": "In the press release n°57 published on September 22nd by DIRPA, the Malian Armed Forces Communication Department, the FAMA launched an anti-terror offensive operation in the village of Gouni Habé on September 15th and 16th.",
       "status": "validated",
-      "by": "claude (lecture)"
+      "by": "claude (lecture)",
+      "doute": "Relecture des dates : signalée dans le rapport « Dates des relations MAPAEOW »"
     },
     {
       "id": "lec-014",
@@ -3940,7 +4231,9 @@
       "article": "russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine",
       "evidence": "The latter have called for the classification of the RSF as a terrorist group, overlooking the role played by Russia in training and arming the group a few years earlier under the direction of Evgeny Prigozhin.",
       "status": "validated",
-      "by": "claude (lecture)"
+      "by": "claude (lecture)",
+      "period_suggestion": "jusqu'en août 2023",
+      "period_note": "Proposé par recherche (confiance faible) : article AEOW : russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine : formation et armement « a few years earlier », sous la direction de Prigojine. La fin correspond à sa mort."
     },
     {
       "id": "lec-016",
@@ -3963,19 +4256,24 @@
       "page": 42,
       "evidence": "En 2010, dans une interview accordée à l’édition russe de Forbes, Sergueï Epichkin, son directeur, admet qu’Antiterror ne compte que 24 employés permanents et 300 réservistes actifs.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_suggestion": "2010",
+      "period_note": "Proposé par recherche (confiance faible) : La Méthode Wagner, p. 42 : interview à Forbes Russie en 2010, où il est présenté comme directeur."
     },
     {
       "id": "mw-002",
       "source": "moran security group",
       "type": "actionnaire_de",
       "target": "slavonic corps",
-      "period": "",
+      "period": "2013–2015",
       "article": "la-methode-wagner-ch03",
       "page": 47,
       "evidence": "La dernière activité de la société Moran date du 15 avril 2015 […] – Slavonic, une de ses filiales, présente quant à elle des rapports d’activité financière dès 2013 et 2014.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_note": "Daté par recherche (confiance moyenne) : https://jamestown.org/program/war-business-and-hybrid-warfare-the-case-of-the-wagner-private-military-company-part-one/ : Slavonic Corps est enregistrée à Hong Kong en 2013 par des membres de Moran (Gusev, Sidorov). Selon le livre, la dernière activité de Moran date du 15/04/2015.",
+      "period_url": "https://jamestown.org/program/war-business-and-hybrid-warfare-the-case-of-the-wagner-private-military-company-part-one/",
+      "doute": "Relecture des dates : « actionnaire » n'est pas démontré. Les sources parlent de fondateurs communs ou de « filiale »."
     },
     {
       "id": "mw-003",
@@ -4011,7 +4309,9 @@
       "page": 74,
       "evidence": "[Dmitri Outkine quitte son poste] en tant que lieutenant-colonel à la Direction des renseignements militaires (GRU) pour rejoindre les rangs de la société militaire privée Moran.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_suggestion": "2013",
+      "period_note": "Proposé par recherche (confiance faible) : La Méthode Wagner, p. 74 : il quitte le GRU pour rejoindre Moran. L'année 2013 (mission Slavonic Corps en Syrie) vient de rapports publics non revérifiés ici. Jamestown ne donne pas d'année."
     },
     {
       "id": "mw-006",
@@ -4083,7 +4383,8 @@
       "page": 78,
       "evidence": "Le vrai chef de Redut est Anatoli Karazi, placé à sa tête par la GRU, les financements viennent du milliardaire Guennadi Timtchenko, et de Gazprom.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "doute": "Relecture des dates : la seule source est le livre. Meduza désigne Vladimir Alexeïev (GRU) comme instigateur de Redut."
     },
     {
       "id": "mw-012",
@@ -4095,31 +4396,36 @@
       "page": 78,
       "evidence": "Le vrai chef de Redut est Anatoli Karazi, placé à sa tête par la GRU, les financements viennent du milliardaire Guennadi Timtchenko, et de Gazprom.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "doute": "Relecture des dates : le lien est contesté. Les sources confondent peut-être Redut-Security (Sidorov) et le Redut du GRU."
     },
     {
       "id": "mw-013",
       "source": "gru",
       "type": "controle",
       "target": "redut",
-      "period": "",
+      "period": "depuis 2021",
       "article": "la-methode-wagner-ch10",
       "page": 159,
       "evidence": "Wagner a été écarté de Syrie au profit de Redut puis de l’Africa Corps, des groupes armés sous le contrôle de la GRU.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_note": "Daté par recherche (confiance moyenne) : https://meduza.io/en/feature/2023/10/13/why-does-gru-need-a-pmc : Redut est mis en place à l'automne 2021 (août 2021 selon The Insider) ; RFE/RL le décrit comme coordonné et financé par le GRU.",
+      "period_url": "https://meduza.io/en/feature/2023/10/13/why-does-gru-need-a-pmc"
     },
     {
       "id": "mw-014",
       "source": "gru",
       "type": "controle",
       "target": "africa corps",
-      "period": "",
+      "period": "depuis 2023",
       "article": "la-methode-wagner-ch10",
       "page": 159,
       "evidence": "Wagner a été écarté de Syrie au profit de Redut puis de l’Africa Corps, des groupes armés sous le contrôle de la GRU.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : after-wagner-russias-spin-doctors-take-over-in-africa. On y lit qu'en septembre 2023, au Mali, la délégation russe était menée par Ievkourov et par le chef des opérations spéciales du GRU, Averianov.",
+      "doute": "Relecture des dates : la date précise de création d'Africa Corps (fin 2023) vient des notes de l'entité, pas d'une source vérifiée ici."
     },
     {
       "id": "mw-015",
@@ -4174,24 +4480,27 @@
       "source": "alexey milchakov",
       "type": "a_cree",
       "target": "task force rusich",
-      "period": "",
+      "period": "2014",
       "article": "la-methode-wagner-ch07",
       "page": 104,
       "evidence": "[Alexeï Miltchakov] et Yan Petrovsky, deux néonazis russes qui fondent la TaskForce Rusich après leur séjour.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_note": "Daté par recherche (confiance moyenne) : https://www.opensanctions.org/entities/Q114267696. Miltchakov y figure comme « Commander of Task Force Rusich », avec une désignation datée du 16 février 2015 dans la liste belge, ce qui montre que l'unité existait déjà à cette date. La date de 2014 (Donbass) vient de la notice de l'entité.",
+      "period_url": "https://www.opensanctions.org/entities/Q114267696"
     },
     {
       "id": "mw-020",
       "source": "yan petrovsky",
       "type": "a_cree",
       "target": "task force rusich",
-      "period": "",
+      "period": "2014",
       "article": "la-methode-wagner-ch07",
       "page": 104,
       "evidence": "[Alexeï Miltchakov] et Yan Petrovsky, deux néonazis russes qui fondent la TaskForce Rusich après leur séjour.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_note": "Daté par recherche (confiance moyenne) : même base que mw-019 (OpenSanctions pour Miltchakov) et la notice de l'entité. Pas de source propre à Petrovsky consultée."
     },
     {
       "id": "mw-021",
@@ -4215,31 +4524,38 @@
       "page": 128,
       "evidence": "Cette fameuse fondation [la Fondation pour la protection des valeurs nationales] est justement la structure dirigée par Malkevitch, qui attire l’attention de la presse après son expulsion de Washington, en juin.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_suggestion": "2019",
+      "period_note": "Proposé par recherche (confiance faible) : https://www.opensanctions.org/entities/ofac-31211/. La fondation a été immatriculée le 4 mars 2019. Le registre russe indique Maxime Chougaleï comme « Président » depuis le 26 février 2021, et ne cite Malkevitch que comme personne qui « possède ou contrôle » la fondation.",
+      "period_url": "https://www.opensanctions.org/entities/ofac-31211/",
+      "doute": "Relecture des dates : Meduza (2021) présente Chougaleï comme le fondateur de la FZNC (https://meduza.io/amp/en/news/2021/06/15/prigozhin-linked-foundation-calls-for-mediazona-to-be-designated-as-a-foreign-agent). Le fait que Malkevitch la « dirige » n'est attesté que par le livre. La période irait au "
     },
     {
       "id": "mw-023",
       "source": "jose matemulane",
       "type": "dirige",
       "target": "afric",
-      "period": "",
+      "period": "depuis 2018",
       "article": "la-methode-wagner-ch09",
       "page": 136,
       "evidence": "Yamb apparaît dans la galaxie Prigojine comme experte du think tank AFRIC, dirigé depuis Maputo par le psychologue José Matemulane.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_note": "Daté par recherche (confiance moyenne) : https://epde.org/wp-content/uploads/2024/10/EPDE_Fake_Observation_AFRIC_EN.pdf. AFRIC a été créée en 2018 (site enregistré le 13 avril 2018). Matemulane est « currently president of AFRIC ». Les activités sont attestées jusqu'en janvier 2020.",
+      "period_url": "https://epde.org/wp-content/uploads/2024/10/EPDE_Fake_Observation_AFRIC_EN.pdf"
     },
     {
       "id": "mw-024",
       "source": "nathalie yamb",
       "type": "membre_de",
       "target": "afric",
-      "period": "",
+      "period": "2019–2020",
       "article": "la-methode-wagner-ch09",
       "page": 136,
       "evidence": "Yamb apparaît dans la galaxie Prigojine comme experte du think tank AFRIC, dirigé depuis Maputo par le psychologue José Matemulane.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_note": "Daté par recherche (confiance moyenne) : même rapport EPDE. Première apparition avec AFRIC à la conférence « Africa 2040 » de Berlin (29-30 juillet 2019). Elle est « AFRIC-affiliated expert » au 20 janvier 2020. Ce sont des bornes d'attestation : aucune fin n'est documentée."
     },
     {
       "id": "mw-025",
@@ -4270,12 +4586,14 @@
       "source": "mikhail potepkin",
       "type": "dirige",
       "target": "m-invest",
-      "period": "",
+      "period": "depuis 2017",
       "article": "la-methode-wagner-ch17",
       "page": 215,
       "evidence": "Certains cas sont emblématiques, comme celui de la Meroe Gold Mining Company, créée en juin 2017 entre le patron de M-Invest, Mikhaïl Potepkine (qui possède 99% des parts), et un partenaire local.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_note": "Daté par recherche (confiance moyenne) : livre ch. 17 (evidence) : Meroe Gold est créée en juin 2017 par « le patron de M-Invest », Potepkine. Le numéro d'immatriculation 1177847044066 (sur la page OFAC https://ofac.treasury.gov/recent-actions/20200715_33) correspond à une immatriculation en 2017. L'OFAC a sanctionné Potepkin le 15 juillet",
+      "period_url": "https://ofac.treasury.gov/recent-actions/20200715_33)"
     },
     {
       "id": "mw-028",
@@ -4299,7 +4617,8 @@
       "page": 219,
       "evidence": "La société appartient à Evgueni Khodotov, un ancien policier qui dirige aussi M-Finance.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "doute": "Relecture des dates : contradiction à signaler. L'article AEOW du-soudan-a-la-moldavie… affirme qu'en 2018, Alexandre Volkhonsky « est à la tête de la société M-Finance ». À vérifier avant de dater, voire avant de garder la relation telle quelle."
     },
     {
       "id": "mw-030",
@@ -4323,19 +4642,21 @@
       "page": 260,
       "evidence": "[…] la société General Petroleum Corporation, propriété de Damas, et Stroytransgaz, une société d’ingénierie des hydrocarbures gérée par l’État russe et dirigée par Guennadi Timtchenko, un proche de Poutine.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "doute": "Relecture des dates : l'orientation et le type de relation sont douteux. Timtchenko est actionnaire (« actionnaire_de »), pas dirigeant. De plus, Stroytransgaz n'est pas « gérée par l'État russe » : c'est une ancienne filiale de Gazprom passée sous contrôle privé. Le contrôle par Timtchenko est attest"
     },
     {
       "id": "mw-032",
       "source": "dimitri sytyi",
       "type": "travaille_pour",
       "target": "evgeny prigozhin",
-      "period": "",
+      "period": "2017 – août 2023",
       "article": "la-methode-wagner-ch22",
       "page": 285,
       "evidence": "Un acteur historique semble tirer son épingle du jeu : Dmitri Syty, le jeune bras droit de Prigojine en Centrafrique.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_note": "Daté par recherche (confiance haute) : le communiqué OFAC du 23 septembre 2020 (lien sm1133 ci-dessus) présente Sytii comme « Prigozhin's employee », impliqué dans ses opérations en Centrafrique depuis 2017. La fin correspond à la mort de Prigojine, le 23 août 2023."
     }
   ]
 }
