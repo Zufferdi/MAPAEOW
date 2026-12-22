@@ -1,6 +1,6 @@
 # Relations à valider
 
-_158 relation(s) proposée(s), 0 publiée(s)._
+_324 relation(s) proposée(s), 0 publiée(s)._
 
 **Le plus simple : la [page de validation](https://zufferdi.github.io/MAPAEOW/valider.html)** (boutons Valider / Écarter, type modifiable, enregistrement direct dans le dépôt avec la clé GitHub de la page Actualiser). Sinon, dans `relations.json`, mettre `"status": "validated"` ou `"rejected"`. Seules les relations validées apparaissent dans l'index.
 
@@ -28,6 +28,11 @@ _158 relation(s) proposée(s), 0 publiée(s)._
   > In May, three media websites, all registered within 48 hours, were added to the infrastructure: Afri Beat, ZW Today and Zim Daily. […] The websites are also used to promote OneClickVisa.
 - `add-007` **DOSAAF** finance **Ramsar LLC** (2025)
   > Ramsar’s recruitment website to enlist domestic candidates into the Russian Army https://поступитьнаслужбу.рф/ Ramsar’s dedicated Telegram channel to recruit candidates into the Russian Army and Africa Corps ( source ) Translation A job advert posted by Ramsar LLC to recruit candidates into the Africa Corps for various positions Translation According to 2025 financial transaction records we obtained, Ramsar’s…
+
+## [Not yet uhuru: Russia’s campaign against the UK in Kenya](https://alleyesonwagner.org/2026/12/12/not-yet-uhuru-russias-campaign-against-the-uk-in-kenya/) (2026-12-12)
+
+- `auto-001` **Africa Politology** associé à **SVR (Service des renseignements extérieurs)**
+  > When compared with spending across other campaigns in other countries, the anti-British campaign in Kenya ranks consistently high, underscoring the importance placed on it by Politology and Russia’s SVR.
 
 ## [Down With Trump](https://alleyesonwagner.org/2026/12/04/down-with-trump/) (2026-12-04)
 
@@ -128,6 +133,11 @@ _158 relation(s) proposée(s), 0 publiée(s)._
 - `mli-003` **JNIM** associé à **Al-Qaïda**
   > Téléchargez notre rapport: ici BLUF Le 4 juillet 2026, la coalition formée par les indépendantistes du Front de libération de l’Azawad (FLA) et les jihadistes du JNIM (affilié à Al-Qaïda) a lancé une offensive coordonnée contre Anéfis et, simultanément, contre Gao, Sévaré, Aguelhok et Kéniéroba.
 
+## [France names FSB 16th Center for cyber intrusion](https://alleyesonwagner.org/2026/07/13/france-names-fsb-16th-center-for-cyber-intrusion/) (2026-07-13)
+
+- `auto-002` **FSB (Service fédéral de sécurité)** a succédé à **KGB**
+  > Description of French Cyber Watchdog ANSSI The FSB 16th Center (Unit 71330) is Russia’s premier signals intelligence (SIGINT) and cryptanalysis organization, tracing its origins to the Soviet KGB’s 16th Directorate established in 1973 and inheriting decades of communications interception and codebreaking expertise.
+
 ## [The SVR Arms Politology with ChatGPT and Claude in the Central African Republic](https://alleyesonwagner.org/2026/07/07/the-svr-arms-politology-with-chatgpt-and-claude-in-the-central-african-republic/) (2026-07-07)
 
 - `pol-024` **Artur « Mirzoian » Tevosyan** travaille pour **Africa Politology** (2026)
@@ -188,10 +198,26 @@ _158 relation(s) proposée(s), 0 publiée(s)._
 - `add-028` **Alexandre Malkevitch** membre de **Africa Politology** (jusqu'en 2023 (époque Prigojine))
   > Going there to attend meetings and participate in events is an act of treason .” Leonid Gorbachev’s TG channel In June 2025, on the same theme, Alexander Malkevich, an ex member of Africa Politology during the era of the late Prigozhin and under international sanctions, produced a similar documentary : “ According to the archives, approximately 10,000 war criminals escaped justice by hiding in Canada, the United…
 
+## [Alabuga, the central hub of the Russian hybrid threat](https://alleyesonwagner.org/2026/04/19/alabuga-the-central-hub-of-the-russian-hybrid-threat/) (2026-04-19)
+
+- `auto-003` **Abdollah Mehrabi** membre de **Corps des gardiens de la révolution islamique (CGRI)**
+  > In January 2023, Tehran reportedly sent a high-level delegation to the SEZ headed by Abdullah Mehrabi, head of the Research and Jihad Organization on Self-Reliance of the Aerospace Force of the Islamic Revolutionary Guard Corps (IRGC), and Ghassem Damavandian, the Managing Director of Qods Aviation Industries. _(rapport PDF)_
+- `auto-004` **Ghassem Damavandian** dirige **Qods Aviation Industries**
+  > In January 2023, Tehran reportedly sent a high-level delegation to the SEZ headed by Abdullah Mehrabi, head of the Research and Jihad Organization on Self-Reliance of the Aerospace Force of the Islamic Revolutionary Guard Corps (IRGC), and Ghassem Damavandian, the Managing Director of Qods Aviation Industries. _(rapport PDF)_
+- `auto-005` **Abdollah Mehrabi** actionnaire de **Oje Parvaz Mado Nafar Company**
+  > Mehrabi is also a minority shareholder in Oje Parvaz Mado Nafar Company, a private Iranian company that supplies engines for the Shahed series of one-way attack drones. _(rapport PDF)_
+
 ## [Beyond the Sahelian Illusion](https://alleyesonwagner.org/2026/03/27/beyond-the-sahelian-illusion/) (2026-03-27)
 
 - `pol-058` **Adama Ben Diarra** dirige **Yerewolo Debout sur les remparts**
   > Yerewolo was led by Adama Ben Diarra, alias Ben le Cerveau (Ben the Brain), who was the ex-leader of M5-RFP .
+
+## [The Legacy of Influence: the South African Chapter](https://alleyesonwagner.org/2026/03/14/the-legacy-of-influence-the-south-african-chapter/) (2026-03-14)
+
+- `auto-006` **Africa Politology** a succédé à **Groupe Wagner**
+  > But this meeting, along with more than 1,400 pages of leaked data received by The Continent and shared with our media consortium, reveal the clandestine maneuvers of Africa Politology, the ex-influence branch of the Wagner Group, now controlled by the SVR, Russia’s Foreign Intelligence Service ( E1 , E2 and E3 ).
+- `auto-007` **Yulia Afanasyeva Berg** travaille pour **Africa Politology** (2019)
+  > Leaked plane ticket bookings for Yulia Afanasyeva Berg Berg, who has been sanctioned by the US Treasury in 2021, is no stranger to South Africa and organised Africa Politology strategy to support the ANC and the AFRIC operation in the country during the 2019 elections.
 
 ## [Love Me Alone: Russia’s No-Rivals Doctrine](https://alleyesonwagner.org/2026/02/27/love-me-alone-russias-no-rivals-doctrine/) (2026-02-27)
 
@@ -264,10 +290,89 @@ _158 relation(s) proposée(s), 0 publiée(s)._
 - `mdg-024` **Les Amis de la Russie à Madagascar (ARM)** recrute pour **Alabuga Start** (2025)
   > The program offers training, accommodation, a salary, and support, with the stated objective of promoting women’s empowerment and supporting Russian industry” , adding “ However, recent investigations have raised concerns about the true nature of this program, linking it to the recruitment of labor for the Alabuga drone manufacturing plant.” Despite this warning, ARM say they “ facilitated the participation of…
 
+## [Une influence pas si orthodoxe: la religion comme arme du Kremlin](https://alleyesonwagner.org/fr/2026/01/07/une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin/) (2026-01-07)
+
+- `auto-008` **Evgueni Prigojine** dirige **Groupe Wagner**
+  > Ses modalités d’expansion en Afrique sont passées par l’appui très opérationnel d’entrepreneurs d’influence, notamment Evgeny Prigojine à la tête du groupe Wagner.
+- `auto-009` **Konstantin Malofeïev** associé à **Kremlin**
+  > Proche du Kremlin et figure de l’oligarchie russe contemporaine, Konstantin Malofeev s’est imposé comme l’un des soutiens assumés de l’agression 6 Janvier 2026 de l’Ukraine par la Russie. _(rapport PDF)_
+- `auto-010` **Evgueni Prigojine** finance **Lengo Songo**
+  > Un média relatant la vie de l’Eglise orthodoxe indique que les prêtres de l’EOR en Afrique auraient reçu à l’époque une carte bancaire au nom de ‘Leonid Gorbachov.’ pour retirer de l’argent. 13 Janvier 2026 Capture d’écran du site internet de la station de Radio Lengo Songo, historiquement financée par Evgeny Prigojine en RCA - Source Ce qui était auparavant une alliance opportuniste et parfois artisanale entre… _(rapport PDF)_
+- `auto-011` **Africa Corps** contrôle **Maison russe**
+  > Il est notable de relever qu’une cérémonie religieuse s’est tenue à la maison russe de Brazzaville - Source 15 Janvier 2026 L'EOR utilise fréquemment les infrastructures de transport contrôlées ou facilitées par Africa Corps pour acheminer du matériel liturgique, de l'aide humanitaire et du personnel. _(rapport PDF)_
+- `auto-012` **Evgueni Prigojine** associé à **Groupe Wagner**
+  > Pour Wagner, Evgueni Prigojine avait construit une chapelle dans la région de Krasnodar en Russie, à proximité du terrain d’entraînement militaire de Mol’kino, site choisi car il se trouve juste à côté du camp d'entraînement militaire où le groupe Wagner a été fondé et s'entraînait. _(rapport PDF)_
+- `auto-013` **Ministère de la Défense (Russie)** recrute pour **Groupe Wagner**
+  > Après avoir terminé la formation tactique proposée, les combattants signent des contrats avec le ministère russe de la défense ou le groupe Wagner. _(rapport PDF)_
+
 ## [From Dostoevsky to Drone Strikes: The Double Life of Russian Houses](https://alleyesonwagner.org/2025/12/12/from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses/) (2025-12-12)
 
 - `pol-033` **Africa Politology** finance **Maison russe**
   > Franchised Russian Houses are part of Africa Politology’s strategy for the continent which is in charge of offensive and clandestine influence operations on behalf of the Russian State: the entity is financing their operation costs throughout the continent This franchised model enables the Russian state to go faster at expanding their influence network but also dilutes responsibilities and roles to non-state actors.
+
+## [Poly Technologies INC, Africa’s arms dealer, hand in hand with Russia’s ROSTEC: dress rehearsal before Taiwan?](https://alleyesonwagner.org/2025/12/05/poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan/) (2025-12-05)
+
+- `auto-014` **Poly Technologies** associé à **NORINCO** (1984)
+  > The arms company Poly Technologies Inc. (保利科技有限公司) was created in 1984 by the People’s Liberation Army to export weapons abroad and create a competitor to NORINCO.
+- `auto-015` **Poly International Holding** contrôle **Poly Technologies**
+  > Poly Technologies INC is under the authority of Poly International Holding Co Ltd.
+- `auto-016` **Wang Xingye** dirige **Poly Technologies**
+  > Wang Xingye, Poly Technologies INC President, at high level meetings in Cameroon, Botswana, Benin, Bahrain et Monténégro Poly Technologies also provides critical support to Russia in Ukraine, supplying gunpowder and equipment to the Russian military.
+- `auto-017` **China Poly Group** membre de **Poly Technologies**
+  > An active cooperation between China Poly Group and Rostec The China Poly Group, which includes Poly Technologies, has long-standing ties with Russia.
+- `auto-018` **Igor Dudukin** travaille pour **Rostec** (depuis 2017)
+  > Igor Dudukin has been the Rostec representative and chargé d’affaires for Rosoboronexport in Beijing since at least 2017.
+
+## [The MadMax Uranium Express – the convoy of all dangers](https://alleyesonwagner.org/2025/12/01/the-madmax-uranium-express-the-convoy-of-all-dangers/) (2025-12-01)
+
+- `auto-019` **Orano** actionnaire de **SOMAIR**
+  > A recurring point of tension in Niger and a symbol of the past the junta seeks to erase, the junta announced on June 19, 2025, its intention to nationalize SOMAIR (Société des Mines de l’Aïr), a subsidiary 63.4% owned by ORANO (formerly AREVA).
+
+## [The Catrosa Network: EU companies linked to Russian chemical weapons developers](https://alleyesonwagner.org/2025/09/30/the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers/) (2025-09-30)
+
+- `auto-020` **Irina Muraviev Oleinikova** associé à **Vyacheslav Muraviev Oleinikova**
+  > Photo of Cavina Vinoteca in Barcelona (source: Instagram) Irina Muraviev Oleinikova, a young bubbly woman, learnt the ropes at Glovo, a Spanish version of the most famous food delivery brands while her brother, Vyacheslav Muraviev Oleinikova, has studied architecture.
+- `auto-021` **Maria Oleinikova** associé à **Pavel Grinin**
+  > They have succeeded in exporting their business to Russia with their mother, Maria Oleinikova, an ex-chemist, and a Russian business partner, Pavel Grinin.
+- `auto-022` **Catrosa Reactiv** associé à **Lavarsan LLC**
+  > The pair set up later on two companies in Russia: Catrosa Reactiv LLC and Lavarsan LLC in, respectively, November 2006 and September 2012 with a partner, Pavel Grinin, another chemist.
+- `auto-023` **Pavel Grinin** associé à **Catrosa Reactiv** (2006)
+  > The pair set up later on two companies in Russia: Catrosa Reactiv LLC and Lavarsan LLC in, respectively, November 2006 and September 2012 with a partner, Pavel Grinin, another chemist.
+- `auto-024` **Pavel Grinin** associé à **Lavarsan LLC** (2012)
+  > The pair set up later on two companies in Russia: Catrosa Reactiv LLC and Lavarsan LLC in, respectively, November 2006 and September 2012 with a partner, Pavel Grinin, another chemist.
+- `auto-025` **Complexe Sancu SL** associé à **Catrosa Reactiv** (2024)
+  > The logistics company STS Logistics LLC appears on some import trade data for shipments from Complexe Sancu SL to Catrosa Reactiv LLC in Russia in April 2024.This company, with an office in Moscow, has been identified by NAKO, a Ukrainian civil society organisation working to tackle corruption in Ukraine’s defence sector and counter global strategic corruption that fuels Russia’s war machine, as one of the…
+- `auto-026` **STS Logistics** associé à **Complexe Sancu SL** (2024)
+  > The logistics company STS Logistics LLC appears on some import trade data for shipments from Complexe Sancu SL to Catrosa Reactiv LLC in Russia in April 2024.This company, with an office in Moscow, has been identified by NAKO, a Ukrainian civil society organisation working to tackle corruption in Ukraine’s defence sector and counter global strategic corruption that fuels Russia’s war machine, as one of the…
+- `auto-027` **Catrosa Reactiv** associé à **NK Muras** (2023)
+  > According to import records, Catrosa Reactiv received one shipment of the sanctioned chemical NMP in 2023 that originated in Spain, but was routed via a Kyrgyz company, NK Muras LLC.
+- `auto-028` **Catrosa Reactiv** finance **NK Muras** (2023)
+  > Separate transaction data obtained by reporters indicate that Catrosa Reactiv paid NK Muras more than $240,000 in 2023 for three shipments of unspecified pharmaceutical ingredients.
+- `auto-029` **NK Muras** associé à **Vlate Logistik**
+  > “They send the substance or product to countries like Turkey, Kyrgyzstan, Georgia, Kazakhstan. … And from there, our work begins trying to trace the goods and determine whether the final destination is actually these countries or whether the final destination is Russia.” NK Muras website The logistics was arranged on the “order” of NK Muras by Vlate Logistics, a Belarussian company close to President Lukashenko.
+- `auto-030` **Oleg Gerasim** actionnaire de **Vlate Logistik**
+  > They were sanctioned in 2021, however, one year before that, they changed the ownership structure of Vlate Logistics, and a group of individuals (Oleg Gerasim, Oleg Petrov, Evegeniy Krahotin, Oleg Barabanov, Dmitry Zamulevich and Vladimir Arkadyev) became the company’s owners.
+- `auto-031` **Oleg Petrov** actionnaire de **Vlate Logistik**
+  > They were sanctioned in 2021, however, one year before that, they changed the ownership structure of Vlate Logistics, and a group of individuals (Oleg Gerasim, Oleg Petrov, Evegeniy Krahotin, Oleg Barabanov, Dmitry Zamulevich and Vladimir Arkadyev) became the company’s owners.
+- `auto-032` **Evgueni Krakhotine** actionnaire de **Vlate Logistik**
+  > They were sanctioned in 2021, however, one year before that, they changed the ownership structure of Vlate Logistics, and a group of individuals (Oleg Gerasim, Oleg Petrov, Evegeniy Krahotin, Oleg Barabanov, Dmitry Zamulevich and Vladimir Arkadyev) became the company’s owners.
+- `auto-033` **Oleg Barabanov** actionnaire de **Vlate Logistik**
+  > They were sanctioned in 2021, however, one year before that, they changed the ownership structure of Vlate Logistics, and a group of individuals (Oleg Gerasim, Oleg Petrov, Evegeniy Krahotin, Oleg Barabanov, Dmitry Zamulevich and Vladimir Arkadyev) became the company’s owners.
+- `auto-034` **Dmitry Zamulevich** actionnaire de **Vlate Logistik**
+  > They were sanctioned in 2021, however, one year before that, they changed the ownership structure of Vlate Logistics, and a group of individuals (Oleg Gerasim, Oleg Petrov, Evegeniy Krahotin, Oleg Barabanov, Dmitry Zamulevich and Vladimir Arkadyev) became the company’s owners.
+- `auto-035` **Vladimir Arkadyev** actionnaire de **Vlate Logistik**
+  > They were sanctioned in 2021, however, one year before that, they changed the ownership structure of Vlate Logistics, and a group of individuals (Oleg Gerasim, Oleg Petrov, Evegeniy Krahotin, Oleg Barabanov, Dmitry Zamulevich and Vladimir Arkadyev) became the company’s owners.
+- `auto-036` **Catrosa Reactiv** associé à **GRU (renseignement militaire russe)** (2024)
+  > In 2024, Catrosa Reactiv received approximately $6,300 across nine payments for unspecified goods from the 18th Central Research Institute, known as Military Unit 11135, which is part of Russia’s GRU military intelligence service.
+- `auto-037` **Ministère de la Défense (Russie)** associé à **Catrosa Reactiv**
+  > Finally, suppliers of the Ministry of Defense in Russia have been purchasing chemicals to Catrosa Reactiv.
+
+## [Africa Politology: l’offensive feutrée de Moscou](https://alleyesonwagner.org/fr/2025/08/19/africa-politology-loffensive-feutree-de-moscou/) (2025-08-19)
+
+- `auto-038` **Africa Politology** associé à **Groupe Wagner** (2023)
+  > Le terme Africa Politology apparaît via le Trésor Américain en plein effort pour lutter contre le groupe Wagner en Janvier 2023.
+- `auto-039` **Evgueni Prigojine** finance **Groupe Wagner**
+  > Le back office Afrique de Prigojine aurait évolué après la mort du financier du groupe Wagner et serait soutenu par les services de renseignement russe.
 
 ## [After Wagner: Russia’s Spin Doctors Take Over in Africa](https://alleyesonwagner.org/2025/08/10/after-wagner-russias-spin-doctors-take-over-in-africa/) (2025-08-10)
 
@@ -295,6 +400,16 @@ _158 relation(s) proposée(s), 0 publiée(s)._
   > But behind Gromov is someone well-known: Yulia Afanasyeva Berg, a former member of Evgeny Prigozhin’s African Back Office and the Wagner Group, and with whom Gromov co-founded the International Business Promotion Center (IBAC).
 - `add-034` **Yulia Afanasyeva Berg** dirige **IBAC (Centre international d'accélération des affaires)**
   > Based on an analysis of the agency’s Telegram posts, GR Group appears to be pushing economic interests in Africa in the construction sector, with Yulia Afanasyeva Berg acting as an advisor to the president of NOSTROY , an organization representing the interests of the construction sector, and in the energy sector and Rosatom, with specific organizations in which the agency is directly involved: IBAC…
+
+## [L’Azawad, caillou dans la botte russe](https://alleyesonwagner.org/fr/2025/07/27/lazawad-caillou-dans-la-botte-russe/) (2025-07-27)
+
+- `auto-040` **Ministère de la Défense (Russie)** dirige **Africa Corps**
+  > A l’heure où le Ministère de la Défense tente de reprendre la main via Africa Corps sur les affaires maliennes, la question de l’Azawad pose encore problème pour le partenaire russe du gouvernement d’Assimi Goita.
+
+## [Al Khadim airbase, an essential Russian outpost in Libya](https://alleyesonwagner.org/2025/07/19/al-khadim-airbase-an-essential-russian-outpost-in-libya-2/) (2025-07-19)
+
+- `auto-041` **Groupe Wagner** contrôle **Ndassima**
+  > Identifying Russian activities on al Khadim airbase All Eyes on Wagner were able to identify and follow the path of an employee of a Russian entity specialised in the extraction of natural resources from the Libyan airbase of al Khadim to the Wagner-controlled Ndassima mine in the Central African Republic.
 
 ## [Du Soudan à la Moldavie : l’exportation du savoir-faire Wagner pour la guerre hybride en Europe](https://alleyesonwagner.org/fr/2025/07/16/du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe/) (2025-07-16)
 
@@ -330,6 +445,100 @@ _158 relation(s) proposée(s), 0 publiée(s)._
   > Quel parallèle avec la situation au Mali, pays ayant fait le choix souverain de recourir à la société militaire privée russe Wagner pour lutter contre le terrorisme, remplacée par une opaque unité militaire rattachée au ministère de la Défense russe ?
 - `mli-008` **Ministère de la Défense (Russie)** contrôle **Africa Corps**
   > Quel parallèle avec la situation au Mali, pays ayant fait le choix souverain de recourir à la société militaire privée russe Wagner pour lutter contre le terrorisme, remplacée par une opaque unité militaire rattachée au ministère de la Défense russe ?
+
+## [Spaghetti de lampedusa](https://alleyesonwagner.org/fr/2025/06/03/spaghetti-de-lampedusa/) (2025-06-03)
+
+- `auto-042` **Saddam Haftar** associé à **Khalifa Haftar**
+  > Ce défilé militaire aura permis de voir une forte augmentation capacitaire des troupes affiliées au maréchal Haftar et pour partie commandée par son fils Saddam Haftar.
+- `auto-043` **Iounous-Bek Ievkourov** travaille pour **Ministère de la Défense (Russie)**
+  > Il aura permis de voir aussi qu’il se déroule sous l’œil bienveillant du partenaire russe qui aura dépêché pour l’occasion son vice-ministre de la Défense Yunus-Bek Yevkurov.
+- `auto-044` **Khalifa Haftar** dirige **Armée nationale libyenne (ANL)**
+  > Capture d’écran de groupe lors de la visite officielle des délégations russe et biélorusse en Libye avec le maréchal Haftar – Source image: communication Armée Nationale Libyenne; Analyse : INPACT Une précédente rencontre avait lieu en mars 2025 en Biélorussie entre Haftar et Tertel.
+
+## [Global Kombat](https://alleyesonwagner.org/2025/03/25/global-kombat/) (2025-03-25)
+
+- `auto-045` **Réseau Pravda** relaie **African Initiative**
+  > Previously identified disinformation and influence networks, such as African Initiative or InfoDefense, are regularly used as news sources by the Pravda Network.
+- `auto-046` **Réseau Pravda** relaie **Konstantin Malofeïev**
+  > Source Number of articles TASS 4620 RIA Novosti 3880 Lenta 3630 Komsomolskaya Pravda 2790 Russia Today 2700 11 Russia Today (Arabic) 1710 Telegram “Llord of War” 1700 Tsargrad TV 1660 Telegram “Lovmokaa” 1470 Ren TV 1390 Telegram “Gek_genoeg” 1260 Telegram “Russia Today French” 1150 Telegram “Leblokrizov” 1090 Telegram “Denazi_UA” 1070 Telegram “SolovievLive” 1040 News-Front.su 988 Telegram “MGzpravy” 974… _(rapport PDF)_
+- `auto-047` **Réseau Pravda** relaie **FSB (Service fédéral de sécurité)**
+  > Source Number of articles TASS 4620 RIA Novosti 3880 Lenta 3630 Komsomolskaya Pravda 2790 Russia Today 2700 11 Russia Today (Arabic) 1710 Telegram “Llord of War” 1700 Tsargrad TV 1660 Telegram “Lovmokaa” 1470 Ren TV 1390 Telegram “Gek_genoeg” 1260 Telegram “Russia Today French” 1150 Telegram “Leblokrizov” 1090 Telegram “Denazi_UA” 1070 Telegram “SolovievLive” 1040 News-Front.su 988 Telegram “MGzpravy” 974… _(rapport PDF)_
+
+## [Faces of the GPCI Network](https://alleyesonwagner.org/2025/02/24/faces-of-the-gpci-network/) (2025-02-24)
+
+- `auto-048` **Harouna Douamba** a créé **Aimons notre Afrique** (2011)
+  > The GPCI historical network has been managed by Harouna Douamba who founded in 2011 a pan-African NGO called “Aimons notre Afrique” in Ivory Coast and other organisations such as Coalition Afrique Engagée (CAE) and the Fédération Nationale des Ivoiriens d’Origine Étrangères.
+- `auto-049` **Harouna Douamba** a créé **Coalition Afrique engagée (CAE)**
+  > The GPCI historical network has been managed by Harouna Douamba who founded in 2011 a pan-African NGO called “Aimons notre Afrique” in Ivory Coast and other organisations such as Coalition Afrique Engagée (CAE) and the Fédération Nationale des Ivoiriens d’Origine Étrangères.
+- `auto-050` **Harouna Douamba** a créé **Fédération nationale des Ivoiriens d'origine étrangère**
+  > The GPCI historical network has been managed by Harouna Douamba who founded in 2011 a pan-African NGO called “Aimons notre Afrique” in Ivory Coast and other organisations such as Coalition Afrique Engagée (CAE) and the Fédération Nationale des Ivoiriens d’Origine Étrangères.
+- `auto-051` **Harouna Douamba** dirige **GPCI (Groupe panafricain pour le commerce et l'investissement)**
+  > The GPCI historical network has been managed by Harouna Douamba who founded in 2011 a pan-African NGO called “Aimons notre Afrique” in Ivory Coast and other organisations such as Coalition Afrique Engagée (CAE) and the Fédération Nationale des Ivoiriens d’Origine Étrangères.
+- `auto-052` **Lobaye Invest** finance **Aimons notre Afrique**
+  > The NGO Aimons Notre Afrique was most likely financed by Lobaye Invest , a company directly affiliated with the Wagner group in the Central African Republic.
+- `auto-053` **Lobaye Invest** associé à **Groupe Wagner**
+  > The NGO Aimons Notre Afrique was most likely financed by Lobaye Invest , a company directly affiliated with the Wagner group in the Central African Republic.
+- `auto-054` **Harouna Douamba** travaille pour **Bureau d'information et de communication (BIC, RCA)**
+  > While Douamba worked for the Information and Communication Office (BIC) in the Central African Republic, a center of influence established by the Wagner group within the Central African Presidency.
+- `auto-055` **Groupe Wagner** a créé **Bureau d'information et de communication (BIC, RCA)**
+  > While Douamba worked for the Information and Communication Office (BIC) in the Central African Republic, a center of influence established by the Wagner group within the Central African Presidency.
+- `auto-056` **GPCI (Groupe panafricain pour le commerce et l'investissement)** a créé **Sahel Liberty News**
+  > These details were used to register the following websites, for most associated with the GPCI network: LOGO Website/URL IP Date Le Sahelien 162.240.96.82 20/09/2023 Ouest Actu 162.240.96.82 26/06/2023 Afrique Evenementiel 162.240.96.82 18/04/2022 Afrique Libre 162.240.96.82 18/04/2022 La Fraternité 162.240.96.82 26/06/2023 La Voix du Sahel 162.240.96.82 20/09/2023 Le Gourma 162.240.96.82 20/09/2023 L’Info du…
+- `auto-057` **GPCI (Groupe panafricain pour le commerce et l'investissement)** a créé **Afrik Times**
+  > These details were used to register the following websites, for most associated with the GPCI network: LOGO Website/URL IP Date Le Sahelien 162.240.96.82 20/09/2023 Ouest Actu 162.240.96.82 26/06/2023 Afrique Evenementiel 162.240.96.82 18/04/2022 Afrique Libre 162.240.96.82 18/04/2022 La Fraternité 162.240.96.82 26/06/2023 La Voix du Sahel 162.240.96.82 20/09/2023 Le Gourma 162.240.96.82 20/09/2023 L’Info du…
+- `auto-058` **GPCI (Groupe panafricain pour le commerce et l'investissement)** cible **MINUSCA**
+  > What is less publicised is the fact that GPCI has runned campaigns against international organisations like the MINUSCA or international aid organisations like Amnesty International.
+
+## [3 years beyond Ukraine](https://alleyesonwagner.org/2025/02/24/3-years-beyond-ukraine/) (2025-02-24)
+
+- `auto-059` **Vladimir Poutine** contrôle **Groupe Wagner**
+  > INPACT/AEOW has now spent three years researching and documenting a key instrument of Putin’s aggressive policy: the Wagner group and its multiple iteration on the African continent, in the Middle East, in Ukraine and back in Russia.
+
+## [La Libye de la deuxième chance pour la Russie](https://alleyesonwagner.org/fr/2025/02/03/la-libye-de-la-deuxieme-chance-pour-la-russie/) (2025-02-03)
+
+- `auto-060` **Africa Corps** cible **Khalifa Haftar**
+  > Alors que des rencontres ont lieu entre la Russie et l’Algérie, autre partenaire clef de la Russie dans la région, c’est bien la Libye de Haftar que la Russie réinvestit dans un mouvement commencé il y a quelques mois déjà avec la négociation d’une base navale et l’arrivée de troupes de l’Africa Corps.
+- `auto-061` **Khalifa Haftar** associé à **Kremlin** (2023)
+  > Reçu à Moscou en Septembre 2023, le maréchal Haftar est redevenu aux yeux du Kremlin un atout clef dans la région. _(rapport PDF)_
+- `auto-062` **Alliance des États du Sahel (AES)** travaille pour **Africa Corps**
+  > Se sachant en difficulté à la fois sur le bilan sécuritaire ou économique, les juntes de l’Alliance des Etats du Sahel ont la volonté de se maintenir en employant les services de l’Africa Corps. _(rapport PDF)_
+
+## [Moscow double-dealing in Yemen](https://alleyesonwagner.org/2024/11/26/moscow-double-dealing-in-yemen/) (2024-11-26)
+
+- `auto-063` **Abdelmalek al-Ejri** membre de **Houthis (Ansar Allah)**
+  > Since 2022, Abdelmalek al-Ejri, deputy spokesman for the Houthis Mohamed Abdulsalam, has been making numerous trips to Moscow to meet with the Kremlin.
+- `auto-064` **Abdelmalek al-Ejri** associé à **Kremlin** (2022)
+  > Since 2022, Abdelmalek al-Ejri, deputy spokesman for the Houthis Mohamed Abdulsalam, has been making numerous trips to Moscow to meet with the Kremlin.
+- `auto-065` **Mohamed Abdulsalam (porte-parole des Houthis)** membre de **Houthis (Ansar Allah)**
+  > The delegation led by Houthi spokesman Mohamed Abdulsalam meets with Deputy Foreign Minister Mikhail Bogdanov in charge of the Middle East and Africa to discuss the situation in Gaza, the role of the Houthis in the attacks on ships and the evolution of the relationship with Saudi Arabia. source Abdelmalek al-Ejri source Mohamed Abdulsalam Then, in early July 2024, the delegation led by Mohamed Abdulsalam met…
+- `auto-066` **Mohamed Abdulsalam (porte-parole des Houthis)** associé à **Mikhaïl Bogdanov**
+  > The delegation led by Houthi spokesman Mohamed Abdulsalam meets with Deputy Foreign Minister Mikhail Bogdanov in charge of the Middle East and Africa to discuss the situation in Gaza, the role of the Houthis in the attacks on ships and the evolution of the relationship with Saudi Arabia. source Abdelmalek al-Ejri source Mohamed Abdulsalam Then, in early July 2024, the delegation led by Mohamed Abdulsalam met…
+- `auto-067` **Al Jabri General Trading & Investment** associé à **Houthis (Ansar Allah)**
+  > This human trafficking network is managed by the company Al Jabri General Trading & Investment, whose owner is Abed Al Wali Abdu Hassan Al-Jabri, former commander of the 115th Houthi Brigade until 2019 and member of parliament.
+
+## [Hit and Sunk](https://alleyesonwagner.org/2024/11/25/hit-and-sunk/) (2024-11-25)
+
+- `auto-068` **Ahmed Mohamed Yahya Hamed (« Abu Mahfouz »)** dirige **Houthis (Ansar Allah)**
+  > Leading it, the most powerful man of the Houthi movement: Ahmed Hamed The HOCC , A Humanitarian Deception In response to American decisions, on February 17, 2024, Mahdi Al-Mashat, President of the Houthi Supreme Political Council, signed two decrees.
+- `auto-069` **Ahmed Mohamed Yahya Hamed (« Abu Mahfouz »)** membre de **Houthis (Ansar Allah)**
+  > Letter from the Yemeni Embassy in the United Kingdom Regarding the Legitimacy of the HOCC Behind the HOCC: Ahmed Hamed, the Strongman of the Houthi Movement According to several open sources and human sources of INPACTwe consulted, the HOCC is headed by Ahmed Mohamed Yahya Hamed, better known as Abu Mahfouz or Ahmed Hamed.
+- `auto-070` **Ahmed Mohamed Yahya Hamed (« Abu Mahfouz »)** dirige **SCMCHA** (2019)
+  > Ahmed Mohamed Yahya Hamed — Left Photo / Right Photo Ahmed Mohamed Yahya Hamed — photo The Supreme Council for Coordination and Management of Humanitarian Affairs and International Cooperation (SCMCHA), of which he is president, was created in 2019 to replace the National Authority for Management and Coordination of Humanitarian Affairs and Disaster Recovery that he already headed.
+- `auto-071` **Ahmed Mohamed Yahya Hamed (« Abu Mahfouz »)** a créé **SCMCHA** (2019)
+  > Ahmed Mohamed Yahya Hamed — Left Photo / Right Photo Ahmed Mohamed Yahya Hamed — photo The Supreme Council for Coordination and Management of Humanitarian Affairs and International Cooperation (SCMCHA), of which he is president, was created in 2019 to replace the National Authority for Management and Coordination of Humanitarian Affairs and Disaster Recovery that he already headed.
+
+## [Wagner Legion Istra, the return of veterans in concert](https://alleyesonwagner.org/2024/11/25/wagner-legion-istra-the-return-of-veterans-in-concert/) (2024-11-25)
+
+- `auto-072` **Iounous-Bek Ievkourov** associé à **GRU (renseignement militaire russe)**
+  > The death of Evgeny Prigozhin had signed the express takeover of the group’s affairs by the GRU and Vice Minister Yunus Bek Yevkurov.
+- `auto-073` **Ministère de la Défense (Russie)** contrôle **Groupe Wagner**
+  > Moving forward the Ministry of Defense seems now to be taking over the historical symbols of the Wagner group.
+- `auto-074` **Ministère de la Défense (Russie)** contrôle **GRU (renseignement militaire russe)**
+  > AEOW had investigated the takeover of Libyan operations by the Russian Ministry of Defense and the massive arrival of GRU troops under the banner of “PMC” in the country.
+- `auto-075` **Ministère de la Défense (Russie)** recrute pour **Africa Corps**
+  > By emphasizing the quality of the contract and publicizing the former stars of Wagner, it seems that the Russian Ministry of Defense is attempting to remobilize Russian men for recruitment, in a way acknowledging the failure of the Africa Corps project and the power of the Wagner brand created by Prigozhin.
+- `auto-076` **Evgueni Prigojine** a créé **Groupe Wagner**
+  > By emphasizing the quality of the contract and publicizing the former stars of Wagner, it seems that the Russian Ministry of Defense is attempting to remobilize Russian men for recruitment, in a way acknowledging the failure of the Africa Corps project and the power of the Wagner brand created by Prigozhin.
 
 ## [Wagner, like nobody’s business](https://alleyesonwagner.org/2024/09/02/wagner-like-nobodys-business/) (2024-09-02)
 
@@ -374,12 +583,224 @@ _158 relation(s) proposée(s), 0 publiée(s)._
 - `mli-028` **Nikita Fedyanin** associé à **Groupe Wagner**
   > The most famous of them, Nikita Fedyanin , is the administrator of the Telegram group Grey Zone, created years ago to support Wagner’s communication and document the campaigns of these new mercenaries.
 
+## [Mediterranean Sea Objective for the African Corps](https://alleyesonwagner.org/2024/05/10/mediterranean-sea-objective-for-the-african-corps/) (2024-05-10)
+
+- `auto-077` **Iounous-Bek Ievkourov** associé à **Khalifa Haftar** (2023)
+  > Even before the death of Prigozhin in a plane crash in Russia on August 23, 2023, Russian Deputy Defense Minister Yunus Bek Yevkurov went to Libya the day before to meet Marshal Haftar, commander of the Libyan National Army which controls part of Libyan territory.
+- `auto-078` **Evgueni Prigojine** contrôle **GRU (renseignement militaire russe)**
+  > Libya, which had been quite neglected by Russia delegating its affairs to Evgeny Prigozhin and some GRU operators, seems to once again become a strategic country for Moscow serving as a link between its expansion in the Sahel and the installation of a Russian naval military base in the Mediterranean.
+- `auto-079` **Ministère de la Défense (Russie)** associé à **Africa Corps**
+  > He thinks “great chaos is brewing.” With Verstka , an independent media, and the support of Radio Svoboda , the Russian service of RFE/RL, we discovered that thousands of Russian Defense Ministry personnel as well as “Wagner” recruits were transferred to Libya since the beginning of the year under the cover of a paramilitary organisation, probably African Corps.
+- `auto-080` **Andreï Averianov** dirige **Service des actions spéciales du GRU**
+  > AEOW believes that it could be the new African Corp brand carried by the GRU Special Actions Service outside Ukraine commanded by General Andrey Averyanov.
+- `auto-081` **Saddam Haftar** dirige **Armée nationale libyenne (ANL)**
+  > The Tiger APCs featured in Milinfo Live’s video were delivered to the LNA’s 106th “Syrte” Brigade, commanded by the son of Marshall Haftar, Saddam Haftar.
+- `auto-082` **Ministère de la Défense (Russie)** associé à **Khalifa Haftar** (2023)
+  > Kremlin interests in Libya and North Africa Since the death of Prigozhin in August 2023, the Russian Ministry of Defense has relaunched discussions with Libya and Marshal Haftar.
+- `auto-083` **Belqacem Haftar** associé à **Khalifa Haftar**
+  > On May 9 from Moscow while the Haftar clan visited the Russian government, Belqacem Haftar , one of Marshal’s sons, declared having met with a Russian diplomat to discuss the unification of the Libyan political factions and resolve the political and military crisis .
+
+## [GRU Inc hunting for Prigozhin’s oil assets in Syria](https://alleyesonwagner.org/2024/04/25/gru-inc-hunting-for-prigozhins-oil-assets-in-syria/) (2024-04-25)
+
+- `auto-084` **Evgueni Prigojine** contrôle **Evro Polis**
+  > The beneficiary company has been Evropolis controlled at the time by a Concord group’s front company, the holding company of Evgeny Prigojine, whose shareholder was Valery Chekalov who will be in the fatal crash of the plane in August 2023.
+- `auto-085` **Valery Chekalov** actionnaire de **Evro Polis**
+  > The beneficiary company has been Evropolis controlled at the time by a Concord group’s front company, the holding company of Evgeny Prigojine, whose shareholder was Valery Chekalov who will be in the fatal crash of the plane in August 2023.
+- `auto-086` **General Petroleum Corp** finance **Evro Polis**
+  > According to its contractual commitment with the Syrian company General Petroleum Corp, Evropolis was paid 25% of oil revenues against its security services to repel ISIS.
+- `auto-087` **Evro Polis** finance **Groupe Wagner**
+  > But Evropolis was also used to pay the fighters of the Wagner group and to acquire weapons .
+- `auto-088` **Pavel Prigojine** a succédé à **Evgueni Prigojine** (2023)
+  > After Prigozhin’s death , the Concord holding company was taken over by his son, Pavel Prigozhin at the end of 2023.
+- `auto-089` **Dmitry Zelenkovsky** dirige **Evro Polis** (2023)
+  > According to the Russian commercial register, Evropolis LLC changed hands in October 2023: a new director has been appointed, Dmitry Zelenkovsky, coming from Samotlorneftepromkhim, a company specializing in oil drilling.
+- `auto-090` **Service des actions spéciales du GRU** contrôle **Africa Corps**
+  > African Corps, the new brand of fighters, run by the GRU Special Actions Service under the command of General Andrei Averyanov, would have regained control of security activities in Syria.
+- `auto-091` **Maxim Yurevich Grekhov** travaille pour **GRU (renseignement militaire russe)**
+  > One of them, according to The Insider, was an employee of the GRU, head of the Aeroflot representative office in Hong Kong, Maxim Grekhov.
+- `auto-092` **Maxim Yurevich Grekhov** travaille pour **Aeroflot**
+  > One of them, according to The Insider, was an employee of the GRU, head of the Aeroflot representative office in Hong Kong, Maxim Grekhov.
+- `auto-093` **Denis Kazarin** associé à **GRU (renseignement militaire russe)**
+  > According to the quarterly reports of Aeroflot PJSC, it can be seen that Grekhov took this position in 2016, replacing Denis Kazarin – The Insider also calls him a GRU agent.
+- `auto-094` **Timour Ivanov** travaille pour **Ministère de la Défense (Russie)**
+  > Timur Ivanov (second from right) during the visit of the Russian Defense Ministry delegation to Mali, December 3, 2023.
+
+## [Wagner Group reorganisation in the post Prigozhin era](https://alleyesonwagner.org/2024/04/05/wagner-group-reorganisation-in-the-post-prigozhin-era/) (2024-04-05)
+
+- `auto-095` **Kremlin** a créé **Africa Corps**
+  > The Kremlin has understood the power of story-telling and marketing and does not hesitate to create new brands like African Corps or African Initiative for a powerful speech.
+- `auto-096` **Kremlin** a créé **African Initiative**
+  > The Kremlin has understood the power of story-telling and marketing and does not hesitate to create new brands like African Corps or African Initiative for a powerful speech.
+
+## [Denis Pavlov, the man in Bangui](https://alleyesonwagner.org/2023/12/07/denis-pavlov-the-man-in-bangui/) (2023-12-07)
+
+- `auto-097` **Vitali Perfilev** travaille pour **Groupe Wagner**
+  > In Bangui, we knew until now the former legionnaire Vitali Perfilev , responsible for the operations of the Wagner group and security adviser to President Touadéra.
+- `auto-098` **Vitali Perfilev** associé à **Faustin-Archange Touadéra**
+  > In Bangui, we knew until now the former legionnaire Vitali Perfilev , responsible for the operations of the Wagner group and security adviser to President Touadéra.
+- `auto-099` **Denis Pavlov** membre de **SVR (Service des renseignements extérieurs)**
+  > However, according to diplomatic and security sources from different European countries, Denis Pavlov is in reality an intelligence officer belonging to the SVR , the Foreign Intelligence Service of the Russian Federation (Служба внешней разведки Российской Феде рации) under diplomatic cover.
+- `auto-100` **Konstantin Myrzoyants** associé à **Redut**
+  > Yunus Bek Yevkurov and President Touadéra but also Andrei Averyanov, from the GRU, Valery Golubsov, military attaché of the Russian embassy in Sudan and Konstantin Myrzoyants, linked to the paramilitary organisation REDUT can be spotted on the photos released in the media on this occasion.
+- `auto-101` **Evgenya Pavlova** travaille pour **Denis Pavlov**
+  > Mr and Mrs Pavlov: Family of Intelligence Agents Pavlov’s wife, Evgenya Pavlova, maiden name Merinova, worked with her husband during their stay in Geneva.
+
+## [OPA russe sur le Burkina](https://alleyesonwagner.org/fr/2023/12/04/opa-russe-sur-le-burkina/) (2023-12-04)
+
+- `auto-102` **Lobaye Invest** finance **GPCI (Groupe panafricain pour le commerce et l'investissement)**
+  > L’activité sur le Burkina Faso du groupe GPCI, financé par Lobaye Invest sarlu par le passé, société historique du groupe Wagner en RCA, avait suscité des doutes quant à la présence du groupe paramilitaire sur place.
+- `auto-103` **Redut** associé à **GRU (renseignement militaire russe)**
+  > Depuis, les rencontres n’ont cessé avec notamment trois délégations russes du Ministère de la Défense les 31 août, 16 Septembre et 5 Octobre au Burkina Faso avec de droite à gauche sur la photo ci-dessous: Yunus-Bek Yevkurov , vice-ministre de la Défense russe, le général Andrei Averyanov , commandant de l’unité 29155 de la GRU, Konstantin Myrzayants , lié à l’organisation paramilitaire REDUT – un front du GRU –…
+- `auto-104` **Africa Corps** associé à **Ministère de la Défense (Russie)**
+  > Africa Corps serait directement lié au Ministère de la Défense russe d’après plusieurs médias russes et le compte lui-même.
+- `auto-105` **African Initiative** relaie **Africa Corps**
+  > Les réseaux d’influence russe à la manoeuvre L’existence de l’Africa Corps a été notamment relayée par l’ African Initiative , un média russe spécialisé sur les relations Afrique Russie et qui publie en français, russe et anglais.
+
+## [Les Filières d’Acquisition Asiatiques du Groupe Wagner](https://alleyesonwagner.org/fr/2023/10/06/les-filieres-dacquisition-asiatiques-du-groupe-wagner/) (2023-10-06)
+
+- `auto-106` **Evgueni Prigojine** contrôle **Groupe Wagner**
+  > Similaires aux réseaux de prolifération créés par des pays comme l’Iran, le groupe Wagner utilise la galaxie de sociétés appartenant au groupe Concord de Evgeny Prigojine afin d’acquérir des armes et technologies.
+- `auto-107` **Valery Chekalov** membre de **Groupe Wagner**
+  > Figure 01 - Munitions nord coréennes (source - Twitter) Le 20 juillet 2023, l'OFAC a mis sous sanction deux individus pour avoir faciliter la fourniture de munitions vers la Fédération de Russie: Yong Hyok Rim, un citoyen nord-coréen et Valery Chekalov, citoyen russe et haut cadre de Wagner faisant partie des passagers dans le crash d’avion qui a tué Prigojine en août 2023. _(rapport PDF)_
+- `auto-108` **Valery Chekalov** dirige **Evro Polis**
+  > Evro Polis LLC: l’empreinte de Wagner en Syrie Evro Polis LLC dirigée par Valery Chekalov Le lien entre Rim et Chekalov semble avoir été établi en Syrie à travers l’entité affiliée au conglomérat Concord de Evgeni Prigojine appelée Evro Polis LLC. _(rapport PDF)_
+- `auto-109` **Evro Polis** associé à **Evgueni Prigojine**
+  > Evro Polis LLC: l’empreinte de Wagner en Syrie Evro Polis LLC dirigée par Valery Chekalov Le lien entre Rim et Chekalov semble avoir été établi en Syrie à travers l’entité affiliée au conglomérat Concord de Evgeni Prigojine appelée Evro Polis LLC. _(rapport PDF)_
+- `auto-110` **Evro Polis** associé à **Groupe Wagner**
+  > Evro Polis LLC: l’empreinte de Wagner en Syrie Evro Polis LLC dirigée par Valery Chekalov Le lien entre Rim et Chekalov semble avoir été établi en Syrie à travers l’entité affiliée au conglomérat Concord de Evgeni Prigojine appelée Evro Polis LLC. _(rapport PDF)_
+- `auto-111` **Valery Chekalov** associé à **Evgueni Prigojine**
+  > Né en 1976, Valery Chekalov est un cadre historique du conglomérat de Prigojine où il a occupé plusieurs postes de 8 Les Soutiens Asiatiques de Wagner AEOW - Octobre 2023 direction. _(rapport PDF)_
+- `auto-112` **Evgueni Prigojine** travaille pour **Ministère de la Défense (Russie)**
+  > L'entreprise fournissait autrefois des services de restauration à Voentorg, une filiale du ministère russe de la Défense, gros client des services de restauration fournis par Prigojine. _(rapport PDF)_
+- `auto-113` **Valery Chekalov** associé à **Evro Polis**
+  > Les deux filières identifiées présentent des caractéristiques différentes: - l’utilisation d’un intermédiaire étatique russe du secteur pour l’acquisition d’imagerie - l’utilisation d’une des sociétés de la galaxie Prigojine liée à Valery Chekalov pour contourner les sanctions mises en place sur Evro Polis et le groupe Wagner afin de procéder à l’acquisition de deux satellites pour 30 millions de dollars dans un… _(rapport PDF)_
+- `auto-114` **Valery Chekalov** associé à **Groupe Wagner**
+  > Les deux filières identifiées présentent des caractéristiques différentes: - l’utilisation d’un intermédiaire étatique russe du secteur pour l’acquisition d’imagerie - l’utilisation d’une des sociétés de la galaxie Prigojine liée à Valery Chekalov pour contourner les sanctions mises en place sur Evro Polis et le groupe Wagner afin de procéder à l’acquisition de deux satellites pour 30 millions de dollars dans un… _(rapport PDF)_
+- `auto-115` **Evgueni Prigojine** associé à **Nika Fruit LLC**
+  > Figure 05: Filière d’acquisition d’imagerie satellite Prigojine fait l’acquisition en direct de deux satellites chinois Figure 06: Filière d’acquisition de satellites 12 Les Soutiens Asiatiques de Wagner AEOW - Octobre 2023 Nika Frut LLC: des crèmes glacées aux images satellites Nika Fruit LLC est une société créée le 26 Janvier 2015 (numéro NIF: 5027223645) et dont l’adresse est à Domodedovo près de Moscou. _(rapport PDF)_
+
+## [La chasse continue](https://alleyesonwagner.org/fr/2023/08/03/la-chasse-continue/) (2023-08-03)
+
+- `auto-116` **Afrique Media** relaie **Evgueni Prigojine**
+  > Evgeny Prigojine, propriétaire des lieux, vêtu d’un polo blanc et d’un jean sans chic, se fait photographier avec Freddy Mapouka, le chef du protocole du président centrafricain Faustin-Archange Touadéra et Justin Tagouh , le président du groupe de presse International Afrique Média, qui détient Afrique Média TV, une chaîne de télévision qui relaie abondamment les récits pro-russes.
+- `auto-117` **Alexandre Loukachenko** associé à **Evgueni Prigojine** (2023)
+  > Dans un message du 24 juin, Prigojine arrête la progression de sa “marche pour la Justice” après un accord négocié avec Alexander Lukashenko le président de Biélorussie et Vladimir Poutine.
+- `auto-118` **Vladimir Poutine** associé à **Evgueni Prigojine** (2023)
+  > Dans un message du 24 juin, Prigojine arrête la progression de sa “marche pour la Justice” après un accord négocié avec Alexander Lukashenko le président de Biélorussie et Vladimir Poutine.
+- `auto-119` **Kremlin** contrôle **Evgueni Prigojine**
+  > C’est un outil du Kremlin pour atteindre ses objectifs d’influence géopolitique avec à sa tête Evgeny Prigojine membre des cercles du pouvoir qui s’est nourri grâce au système Poutine.
+- `auto-120` **Evgueni Prigojine** membre de **Kremlin**
+  > C’est un outil du Kremlin pour atteindre ses objectifs d’influence géopolitique avec à sa tête Evgeny Prigojine membre des cercles du pouvoir qui s’est nourri grâce au système Poutine.
+- `auto-121` **Yulia Afanasyeva Berg** travaille pour **Evgueni Prigojine**
+  > On retrouve ainsi ces derniers jours Yulia Afanasyeva Berg , cadre du bureau Afrique de Prigojine et de l’organisation AFRIC qui a donné sa première tribune à Nathalie Yamb, sur Afrique Media TV mais aussi au sein d’une nouvelle structure Globus.
+- `auto-122` **Yulia Afanasyeva Berg** membre de **AFRIC**
+  > On retrouve ainsi ces derniers jours Yulia Afanasyeva Berg , cadre du bureau Afrique de Prigojine et de l’organisation AFRIC qui a donné sa première tribune à Nathalie Yamb, sur Afrique Media TV mais aussi au sein d’une nouvelle structure Globus.
+- `auto-123` **Evgueni Prigojine** relaie **Afrique Media**
+  > Les recrutements sous le radar s’organisent discrètement en Russie tandis que la comm africaine est sous stéréoide: Prigojine s’exprime sur Afrique Média, Dmitri Sytyi donne des interviews sur les actions humanitaires du groupe et la loyauté de Prigojine envers ses partenaires.
+
 ## [Wood for Mercenaries: on the road to international markets](https://alleyesonwagner.org/2023/05/16/wood-for-mercenaries-on-the-road-to-international-markets/) (2023-05-16)
 
 - `add-037` **Evgueni Prigojine** associé à **Bois Rouge (Wood International)**
   > Bois Rouge/WIG is therefore fully affiliated to Prigozhin.
 - `add-040` **Artem Tolmachev** travaille pour **Ferrum Mining**
   > Employee of Ferrum Mining LLC and Service K LLC Artem Tolmachev had previously been identified as the commercial director of Bois Rouge in our first investigation with the EIC network in July 2022. _(rapport PDF)_
+
+## [Libya: Wagner Group’s logistics platform](https://alleyesonwagner.org/2023/04/20/libya-wagner-groups-logistics-platform/) (2023-04-20)
+
+- `auto-124` **Groupe Wagner** a créé **Meroe Gold**
+  > Presen t in Sudan since 2017, the Wagner Group has developed security activities there initially in support of Omar Bashir but also influence campaigns , economic activities by operating gold mines through its subsidiary Meroe Gold led by Mikhail Potepkin, and in connection with the Sudanese military forces .
+- `auto-125` **Groupe Wagner** soutient **Omar el-Béchir**
+  > Presen t in Sudan since 2017, the Wagner Group has developed security activities there initially in support of Omar Bashir but also influence campaigns , economic activities by operating gold mines through its subsidiary Meroe Gold led by Mikhail Potepkin, and in connection with the Sudanese military forces .
+- `auto-126` **Evgueni Prigojine** contrôle **Internet Research Agency**
+  > In 2021 Facebook had also already removed account networks linked to Prigozhin’s Internet Research Agency supporting the FSRs and Hemetti.
+- `auto-127` **Groupe Wagner** soutient **Armée nationale libyenne (ANL)** (2018)
+  > The Libyan ambitions of Evgeny Prigozhin Under the guise of expanding its diplomatic influence through Lev Dengov , the Wagner Group deployed to Libya in October 2018 to provide technical assistance to the Libyan National Army along with the supply of Russian weapons to the LNA.
+- `auto-128` **Groupe Wagner** associé à **Armée nationale libyenne (ANL)** (2019)
+  > The Wagner Group took part in the LNA offensive on Tripoli in April 2019 and suffered casualties and injuries.
+- `auto-129` **Maxime Chougaleï** travaille pour **Fondation pour la protection des valeurs nationales**
+  > Two consultants from the Foundation for the Protection of National Values, Maxim Shugaley and Samer Sueyfan, in charge of leading Gaddafi’s political campaign, were arrested and imprisoned for espionage .
+- `auto-130` **Samer Sueifan** travaille pour **Fondation pour la protection des valeurs nationales**
+  > Two consultants from the Foundation for the Protection of National Values, Maxim Shugaley and Samer Sueyfan, in charge of leading Gaddafi’s political campaign, were arrested and imprisoned for espionage .
+
+## [Smile and Wave at Viktor Lukovenko – from convict to African political strategist and expert](https://alleyesonwagner.org/2023/02/06/smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert/) (2023-02-06)
+
+- `auto-131` **Alexander Ivanov** dirige **Communauté des officiers pour la sécurité internationale (COSI)**
+  > Among these channels is the notorious “ Officers Union for International Security ” led by Alexander Ivanov and Gazavat Azavada both affiliated with Evegny Prigozhin and is listed as a top awarded channel.
+- `auto-132` **Communauté des officiers pour la sécurité internationale (COSI)** associé à **Evgueni Prigojine**
+  > Among these channels is the notorious “ Officers Union for International Security ” led by Alexander Ivanov and Gazavat Azavada both affiliated with Evegny Prigozhin and is listed as a top awarded channel.
+- `auto-133` **Evgueni Prigojine** associé à **Lengo Songo**
+  > The channel supports Russian interest by amplifying content designed for Russian influence on the African continent: relaying Prigozhin CAR affiliated radio, Lengo Songo , or promoting Prigozhin produced films like the Tourist .
+- `auto-134` **Evgueni Prigojine** finance **Kemi Seba**
+  > Viktor appears in Madagascar in september 2018 at a conference organised by Prigozhin-affiliated think tank AFRIC , which is listed by the US Treasury , in the company of Kemi Seba, a Franco-Beninese who has been financially supported by Evgeny Prigozhin .
+- `auto-135` **AFRIC** associé à **Evgueni Prigojine**
+  > Viktor appears in Madagascar in september 2018 at a conference organised by Prigozhin-affiliated think tank AFRIC , which is listed by the US Treasury , in the company of Kemi Seba, a Franco-Beninese who has been financially supported by Evgeny Prigozhin .
+- `auto-136` **AFRIC** soutient **Kremlin** (2018)
+  > AFRIC appeared in Madagascar in August 2018 to support candidates endorsed by the Kremlin at the 2018 Madagascar Presidential Elections.
+
+## [Burkina Faso Under Influence](https://alleyesonwagner.org/2023/02/05/burkina-faso-under-influence/) (2023-02-05)
+
+- `auto-137` **Harouna Douamba** dirige **Aimons notre Afrique**
+  > Par ailleurs, des actions coordonnées à partir de comptes non authentiques ont pu être détectées manuellement et font ressurgir un réseau bien connu des actions d’influence pro-russe démantelé en 2021 par Facebook: le réseau d’actifs numériques de l’ONG Aimons Notre Afrique dirigée par Harouna Douamba, une organisation financée par la Lobaye Invest – la société historique du groupe Wagner en Centrafrique –…
+- `auto-138` **Internet Research Agency** associé à **Evgueni Prigojine**
+  > This persistent and insidious campaign aims to grow pro-Russian sentiment and influence the perception amongst the Burkinabe people. 1 All Eyes On Wagner Burkina Faso under influence - February 2023 Prigozhin’s Internet Research Agency’s influence campaigns throughout the US election cycle highlight that no country is immune to the Kremlin’s information warfare. _(rapport PDF)_
+- `auto-139` **Dimitri Sytyi** travaille pour **Groupe Wagner**
+  > We also found one the recent post targeting the Central African Republic regarding the incident involving Dimitri Sytyi, a Wagner executive in the CAR. 6 All Eyes On Wagner Burkina Faso under influence - February 2023 Taking Online Information Campaigns Offline Some media pages such as “Info Du Burkina” are of particular interest. _(rapport PDF)_
+- `auto-140` **Le Patriote Politologue** relaie **Groupe Wagner**
+  > Facebook states that “Several people can manage these Pages and see all the followers and content of the group.”: Other techniques are used to spread calls to demonstrate, such as reporsting propaganda and relaying info through political influencers. 10 All Eyes On Wagner Burkina Faso under influence - February 2023 Here, Malian influencer Le Patriote Politologue amplified identical propoganda on Burkina Faso by… _(rapport PDF)_
+- `auto-141` **Faustin-Archange Touadéra** associé à **Mouvement Cœurs unis (MCU)** (2021)
+  > Advisor to the Ministry of Foreign Affairs, he became involved in the digital campaign of President Touadéra's party, the United Hearts Movement (Mouvement Coeurs Unis) in 2021. _(rapport PDF)_
+- `auto-142` **Groupe Wagner** contrôle **Bureau d'information et de communication (BIC, RCA)**
+  > While Douamba worked for the Information and Communication Office in the Central African Republic, a center of influence established by the Wagner group within the Central African Presidency. _(rapport PDF)_
+
+## [Dimitri Sytyi, cadre de Wagner en Centrafrique](https://alleyesonwagner.org/fr/2022/12/20/dimitri-sytyi-cadre-de-wagner-en-centrafrique/) (2022-12-20)
+
+- `auto-143` **Communauté des officiers pour la sécurité internationale (COSI)** associé à **Groupe Wagner**
+  > Le 15 Décembre 2022, la chaîne Télégram de la Communauté des Officiers pour la Sécurité Internationale (COSI), une société écran de la galaxie Prigozhin dirigée par Alexandre Ivanov en charge des mercenaires du groupe Wagner déployés en Centrafrique, rapporte que Dimitri Sytyi, directeur du centre culturel la Maison Russe à Bangui aurait reçu un coli piégé et qu’il serait blessé et traité à l’hôpital.
+- `auto-144` **Dimitri Sytyi** associé à **Groupe Wagner**
+  > Retour sur le portrait de Dimitri Sytyi, un des piliers du système Wagner en Centrafrique.
+- `auto-145` **Dimitri Sytyi** travaille pour **Internet Research Agency**
+  > Il développe à cette occasion un savoir-faire sur les stratégies marketing produits et digitales CV obtenu et analysé par le Dossier Center D’après des éléments collectés par le Dossier Center, Sytyi aurait travaillé à l’ Internet Research Agency , au service de traduction en tant que spécialiste de la manipulation des opinions publiques.
+- `auto-146` **M-Invest** associé à **Evgueni Prigojine**
+  > L’étude est portée par la société M-Invest affiliée à Evgeni Prigojine en réponse à l’invitation du Président centrafricain Faustin Archange Touadera la société M-Invest Sur place, Sytyi va être vu publiquement au côté de Valery Zakharov, le conseiller du Président Touadéra en sécurité intérieure, et Evgeny Kopot, un expert en communication et politique, en tant qu’assistant et traducteur.
+- `auto-147` **Dimitri Sytyi** actionnaire de **Lobaye Invest** (2018)
+  > Mikhail Metzel / Kremlin Pool, CC BY 4.0 En plus de son rôle d’adjoint, Sytyi est nommé actionnaire de la société centrafricaine Lobaye Invest SARL, affiliée au groupe Prigojine dès le 10 août 2018 d’après des documents obtenus et analysés par le Dossier Center.
+- `auto-148` **Lobaye Invest** associé à **Evgueni Prigojine**
+  > Mikhail Metzel / Kremlin Pool, CC BY 4.0 En plus de son rôle d’adjoint, Sytyi est nommé actionnaire de la société centrafricaine Lobaye Invest SARL, affiliée au groupe Prigojine dès le 10 août 2018 d’après des documents obtenus et analysés par le Dossier Center.
+- `auto-149` **Groupe Wagner** finance **Aimons notre Afrique**
+  > Photo obtenue par le Dossier Center: Dimitri Sytyi est à l’extrême gauche à un événement officiel avec la gemmologue de Diamville Svetlana Troistkaia Mais, elle gère également les actions d’influence du groupe Wagner en Centrafrique en finançant la radio Lengo Songo mais aussi l’ONG panafricaine Aimons Notre Afrique ou encore une galaxie de sites internet d’information comme Le Monde En Vrai , vague copie du…
+- `auto-150` **Maison russe** relaie **Evgueni Prigojine**
+  > La Maison Russe organise des conférences , soirées ou événements en lien avec la promotion des intérêts russes mais aussi directement de Evgeni Prigojine comme les projections de ses films .
+
+## [RCA: Les Diamants de Sang de Prigojine](https://alleyesonwagner.org/fr/2022/12/06/rca-les-diamants-de-sang-de-prigojine/) (2022-12-06)
+
+- `auto-151` **Diamville** associé à **Evgueni Prigojine**
+  > Ce rapport explore la société Diamville, un bureau centrafricain d’export de diamant affilié avec la galaxie Prigojine/Wagner: ses liens avec la Russie, l’origine probable des diamants que la société vend et ses clients potentiels.
+- `auto-152` **Diamville** associé à **Groupe Wagner**
+  > Ce rapport explore la société Diamville, un bureau centrafricain d’export de diamant affilié avec la galaxie Prigojine/Wagner: ses liens avec la Russie, l’origine probable des diamants que la société vend et ses clients potentiels.
+- `auto-153` **Sewa Sécurité Services** associé à **Lobaye Invest**
+  > Selon les Nations Unies3, la société Sewa Sécurité Services est directement liée à une autre société : Lobaye Invest. _(rapport PDF)_
+- `auto-154` **Diamville** associé à **Lobaye Invest**
+  > Lobaye Invest pour la recherche minière dans la Lobaye et la nouvelle société dénommée Diamville qui détient une licence d'achat de diamants pour l'import-export.” Une société dénommée Diamville est immatriculée depuis le 28 mars 2019 au registre du commerce de la République Centrafricaine. _(rapport PDF)_
+- `auto-155` **Bienvenu Patrick Setem Bonguende** dirige **Diamville**
+  > C'est la seule entreprise pour laquelle elle a travaillé dont elle ne cite pas le nom et/ou le site internet sur son CV Figure 8: Gros plan sur le compte Linkedin de Svetlana Troitskaia Diamville, nouveau nom de Wagner en RCA Comme d'autres sociétés liées à Wagner13, son dirigeant est officiellement un ressortissant centrafricain : Bienvenu Patrick Setem Bonguende, selon le registre du commerce centrafricain. _(rapport PDF)_
+- `auto-156` **Bois Rouge (Wood International)** associé à **Groupe Wagner**
+  > Dans une enquête publiée en juillet 202216, Mediapart, EIC et le projet All Eyes On Wagner ont démontré qu'une autre société centrafricaine, Bois Rouge, active dans l'exploitation forestière, était liée aux activités du groupe Wagner en République centrafricaine, et avait reçu un traitement étonnamment favorable de la part des autorités de ce pays. _(rapport PDF)_
+- `auto-157` **Svetlana Troitskaia** travaille pour **Diamville**
+  > Elle montre la gemmologue de Diamville Svetlana Troitskaia assistant à une cérémonie officielle avec deux figures clés de Wagner en Centrafrique : le chef « civil » de Wagner Dimitry Sytyi et le conseiller politique Evgeny Kopot18. _(rapport PDF)_
+- `auto-158` **Bois Rouge (Wood International)** associé à **Evgueni Prigojine**
+  > La Lobaye est une région de l'ouest de la RCA où plusieurs entreprises de la galaxie Prigojine sont déjà implantées, dont Lobaye Invest et Bois Rouge. _(rapport PDF)_
+- `auto-159` **M-Finance** associé à **Evgueni Prigojine**
+  > M-Finance, une société sanctionnée et affiliée à Prigojine basée en Russie, joue un rôle central dans cet aperçu de la galaxie: ● M-Finance est un actionnaire de Lobaye Invest sarlu ● M-Finance a exporté20 des équipements à la société Kraoma, un actionnaire de Midas Resources, avec la société Lobaye Invest comme récipiendaire final. ● Svetlana Troitskaia travaille pour Diamville mais apparaît sur les feuilles de… _(rapport PDF)_
+- `auto-160` **M-Finance** actionnaire de **Lobaye Invest**
+  > M-Finance, une société sanctionnée et affiliée à Prigojine basée en Russie, joue un rôle central dans cet aperçu de la galaxie: ● M-Finance est un actionnaire de Lobaye Invest sarlu ● M-Finance a exporté20 des équipements à la société Kraoma, un actionnaire de Midas Resources, avec la société Lobaye Invest comme récipiendaire final. ● Svetlana Troitskaia travaille pour Diamville mais apparaît sur les feuilles de… _(rapport PDF)_
+- `auto-161` **Yana Nikitina** contrôle **Svetlana Troitskaia**
+  > Service K LLC, une société pivot De plus, l'enquête révèle que Svetlana Troitskaia a signé un contrat avec Service K LLC, une société basée en Russie, détenue21 par Yana Nikitina. _(rapport PDF)_
+- `auto-162` **Mercury LLC** associé à **Evgueni Prigojine**
+  > Elle semble également être une employée de Mercury LLC22, une société dédiée aux actifs pétroliers de Prigojine en Syrie23. _(rapport PDF)_
+- `auto-163` **Yana Nikitina** associé à **Evro Polis**
+  > Selon les données partagées et analysées par le Dossier Center, Yana Nikitina pourrait avoir un rôle plus de ressources humaines lié à d'autres entités bien connues et affiliées à Prigojine : EvroPolis, M -Invest, M-Finance et Broker Expert. _(rapport PDF)_
+- `auto-164` **Yana Nikitina** associé à **M-Finance**
+  > Selon les données partagées et analysées par le Dossier Center, Yana Nikitina pourrait avoir un rôle plus de ressources humaines lié à d'autres entités bien connues et affiliées à Prigojine : EvroPolis, M -Invest, M-Finance et Broker Expert. _(rapport PDF)_
 
 ## [CAR: Prigozhin’s blood diamonds](https://alleyesonwagner.org/2022/12/02/car-prigozhins-blood-diamonds/) (2022-12-02)
 
@@ -396,6 +817,16 @@ _158 relation(s) proposée(s), 0 publiée(s)._
   > Camara, Hari Moussa Maïga, “Retrait des forces françaises du Mali: Le collectif » Yèrèwolo Débout sur les remparts » appelle à un rassemblement demain à la Place de L’Indépendance”, in Abamako.com, January 19 2021, [URL, archive]. 8 [Wikipedia], “Mouvement du 5 Juin - Rassemblement des forces patriotiques”, in Wikipedia.org, [URL, archive]. 9 M.A.D., “Conférence de presse: Yerewolo debout sur les remparts avec… _(rapport PDF)_
 - `mli-014` **Hamadoun Kouffa** membre de **JNIM**
   > In a video released on June 24th, the JNIM emir of the Macina region, Hamadoun Kouffa, accused Wagner mercenaries and the FAMa to be responsible for the Moura massacre. _(rapport PDF)_
+
+## [Following the Syrian Money and circling back to torture](https://alleyesonwagner.org/2022/09/26/following-the-syrian-money-and-circling-back-to-torture/) (2022-09-26)
+
+- `auto-165` **Evgueni Prigojine** dirige **Concord Management & Consulting**
+  > Today is an important day as Evgeny Prigozhin released a statement on his official company’s Telegram account Concord Management he is the founder of Wagner mercenaries group.
+
+## [The Serma – Yirma killings – Why documenting is important](https://alleyesonwagner.org/2022/09/25/the-serma-yirma-killings-why-documenting-is-important/) (2022-09-25)
+
+- `auto-166` **JNIM** membre de **Al-Qaïda**
+  > The elements visible in the photos (clothing, outfit, vehicles of the dead) and the information gathered suggest that the two men killed were fighters from the JNIM (“Jama’a Nusrat ul-Islam wa al-Muslimi”, a jihadist coalition affiliated with al-Qaeda), who were travelling on two motorcycles at the time of the confrontation.
 
 ## [Come follow the redwood trees – tracking Wagner’s forestry business in CAR](https://alleyesonwagner.org/2022/07/26/come-follow-the-redwood-trees-tracking-wagners-forestry-business-in-car/) (2022-07-26)
 
