@@ -3,7 +3,7 @@ Outils partagés sur le texte du corpus (articles + rapports PDF en cache).
 ===========================================================================
 
 - clean_report_text : prépare le texte d'un PDF avant extraction (utilisé par
-  pipeline.py) : ignore les rapports en allemand et retire les listes
+  scripts/pipeline.py) : ignore les rapports en allemand et retire les listes
   nominatives (nom + date de naissance + âge), comme la liste des recrues
   africaines du rapport « Le business du désespoir ».
 - load_corpus / find_passages : retrouvent, dans le texte intégral, les passages

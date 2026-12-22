@@ -1,5 +1,5 @@
 {
-  "_doc": "Curation manuelle des entités. Clé = nom normalisé. Champs : keep (false = exclure, avec _motif), aliases (variantes fusionnées sous cette clé), canonical_name (nom affiché en français), name_en (nom affiché en anglais), type (PERSON|ORG), notes (note éditoriale, en français). « _blacklist » : bruit d'extraction écarté sans motif détaillé. Les listes nominatives des rapports (nom + date de naissance) sont retirées automatiquement par pipeline.py.",
+  "_doc": "Curation manuelle des entités. Clé = nom normalisé. Champs : keep (false = exclure, avec _motif), aliases (variantes fusionnées sous cette clé), canonical_name (nom affiché en français), name_en (nom affiché en anglais), type (PERSON|ORG), notes (note éditoriale, en français). « _blacklist » : bruit d'extraction écarté sans motif détaillé. Les listes nominatives des rapports (nom + date de naissance) sont retirées automatiquement par scripts/pipeline.py.",
   "_blacklist": [
     "abamakocom",
     "abba",
@@ -313,7 +313,16 @@
     "in afarak",
     "camp roux",
     "niampourma",
-    "the central african republic"
+    "the central african republic",
+    "красного текстильщика",
+    "пол",
+    "нежилым недвижимым",
+    "егрюл",
+    "изменений в",
+    "петербургу сведения",
+    "допущенными регистрирующим",
+    "jsc",
+    "chemical"
   ],
   "wagner group": {
     "keep": true,
@@ -5046,7 +5055,8 @@
     "notes": "Banque publique russe sanctionnée ; a signé au printemps 2026 un partenariat avec Madagascar, négocié notamment par Roman Medvedev.",
     "aliases": [
       "Sber",
-      "Sberbank"
+      "Sberbank",
+      "Sberbank of Russia"
     ],
     "detect": [
       "Sber",

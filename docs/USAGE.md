@@ -196,7 +196,7 @@ Le tout est entièrement reproductible et maintenu sur
   le repo.
 - **Lieux non-géocodables** : certaines bases ou sites mentionnés dans les
   rapports ne sont pas dans OpenStreetMap et n'apparaissent donc pas. La
-  curation manuelle (`place_aliases.json`) en force certains, mais pas
+  curation manuelle (`curation/place_aliases.json`) en force certains, mais pas
   tous.
 - **Régions vagues** : "le Sahel", "la Méditerranée", "l'Afrique de
   l'Ouest" sont volontairement filtrés pour ne pas encombrer la carte.

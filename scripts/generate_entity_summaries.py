@@ -3,20 +3,20 @@
 Génération de résumés contextuels par entité (personne / organisation) via Claude API.
 ====================================================================
 
-Pour chaque entité de entities.json, génère 2-3 phrases qui décrivent comment
+Pour chaque entité de data/entities.json, génère 2-3 phrases qui décrivent comment
 l'entité apparaît dans les enquêtes AEOW (pas qui elle est en général — ça
 c'est le rôle des notes éditoriales du curation.json).
 
-Stocké dans entity_summaries.json (consommé par /entities/index.html).
+Stocké dans data/entity_summaries.json (consommé par /entities/index.html).
 
 Usage :
     export ANTHROPIC_API_KEY=sk-ant-...
-    python generate_entity_summaries.py
-    python generate_entity_summaries.py --only-missing  # ne régénère que ceux sans résumé
-    python generate_entity_summaries.py --entity prigozhin  # une seule (debug)
-    python generate_entity_summaries.py --min-mentions 3  # seulement les entités ≥ 3×
-    python generate_entity_summaries.py --model haiku
-    python generate_entity_summaries.py --dry-run
+    python scripts/generate_entity_summaries.py
+    python scripts/generate_entity_summaries.py --only-missing  # ne régénère que ceux sans résumé
+    python scripts/generate_entity_summaries.py --entity prigozhin  # une seule (debug)
+    python scripts/generate_entity_summaries.py --min-mentions 3  # seulement les entités ≥ 3×
+    python scripts/generate_entity_summaries.py --model haiku
+    python scripts/generate_entity_summaries.py --dry-run
 
 Coût indicatif : 0.50 - 1.50 USD pour 750 entités avec Haiku.
 """
@@ -32,11 +32,12 @@ from pathlib import Path
 
 import requests
 
+from summary_guard import is_meta_answer
 from passages import find_passages, load_corpus
 
-DATA_FILE = Path("data.json")
-ENTITIES_FILE = Path("entities.json")
-SUMMARIES_FILE = Path("entity_summaries.json")
+DATA_FILE = Path("data/data.json")
+ENTITIES_FILE = Path("data/entities.json")
+SUMMARIES_FILE = Path("data/entity_summaries.json")
 
 API_URL = "https://api.anthropic.com/v1/messages"
 API_VERSION = "2023-06-01"
@@ -185,6 +186,14 @@ def save_summaries(summaries: dict) -> None:
     )
 
 
+def is_stale(entry: dict, lang: str, current: int) -> bool:
+    """Le résumé a été écrit quand l'entrée comptait beaucoup moins d'enquêtes."""
+    meta = entry.get("meta") or {}
+    old = meta.get(f"articles_count_{lang}", meta.get("articles_count"))
+    if not old:
+        return False
+    return current - old >= 3 and current >= old * 1.5
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__,
         formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -207,9 +216,9 @@ def main() -> None:
         sys.exit("⚠  Variable d'environnement ANTHROPIC_API_KEY manquante.")
 
     if not DATA_FILE.exists():
-        sys.exit(f"⚠  {DATA_FILE} introuvable. Lance d'abord pipeline.py.")
+        sys.exit(f"⚠  {DATA_FILE} introuvable. Lance d'abord scripts/pipeline.py.")
     if not ENTITIES_FILE.exists():
-        sys.exit(f"⚠  {ENTITIES_FILE} introuvable. Lance d'abord pipeline.py.")
+        sys.exit(f"⚠  {ENTITIES_FILE} introuvable. Lance d'abord scripts/pipeline.py.")
 
     data = json.loads(DATA_FILE.read_text("utf-8"))
     entities_data = json.loads(ENTITIES_FILE.read_text("utf-8"))
@@ -217,9 +226,29 @@ def main() -> None:
 
     summaries_data = load_existing_summaries()
     summaries = summaries_data.get("summaries", {})
+    # Retire les « résumés » qui sont en fait des commentaires sur la consigne : régénérés ci-dessous
+    purged = 0
+    for entry in summaries.values():
+        for lg in ("fr", "en"):
+            if entry.get(lg) and is_meta_answer(entry[lg]):
+                entry.pop(lg)
+                purged += 1
+    if purged:
+        print(f"  {purged} résumé(s) non conforme(s) retiré(s)")
+
+    # Entités citées seulement par le livre (texte non publié) : pas de résumé IA, faute de
+    # passages à citer ; la note éditoriale suffit.
+    book_only = {e["key"] for e in entities_data["entities"]
+                 if e.get("articles") and all((articles_by_id.get(a) or {}).get("source") for a in e["articles"])}
+    dropped = [k for k in book_only if k in summaries]
+    for k in dropped:
+        summaries.pop(k)
+    if dropped:
+        print(f"  {len(dropped)} résumé(s) retiré(s) : entités citées seulement par le livre")
+        save_summaries(summaries_data)
 
     # Sélection des entités à traiter
-    entities = entities_data["entities"]
+    entities = [e for e in entities_data["entities"] if e["key"] not in book_only]
     if args.entity:
         target = args.entity.lower()
         entities = [e for e in entities if e["key"].lower() == target or e["name"].lower() == target]
@@ -229,7 +258,10 @@ def main() -> None:
         # Les entités curées (gardées à la main) ont un résumé même citées une seule fois
         entities = [e for e in entities if e["count"] >= args.min_mentions or e.get("curated")]
     if args.only_missing:
-        entities = [e for e in entities if not summaries.get(e["key"], {}).get(args.lang)]
+        # Résumé absent, ou devenu trop ancien : l'entrée est citée dans nettement plus
+        # d'enquêtes qu'au moment où son résumé a été écrit (au moins +3 et +50 %)
+        entities = [e for e in entities if not summaries.get(e["key"], {}).get(args.lang)
+                 or is_stale(summaries.get(e["key"], {}), args.lang, e["count"])]
     if args.limit:
         entities = entities[:args.limit]
 
@@ -253,8 +285,8 @@ def main() -> None:
 
     corpus = load_corpus()
     curation = {}
-    if Path("entities_curation.json").exists():
-        curation = json.loads(Path("entities_curation.json").read_text("utf-8"))
+    if Path("curation/entities_curation.json").exists():
+        curation = json.loads(Path("curation/entities_curation.json").read_text("utf-8"))
 
     for i, entity in enumerate(entities, 1):
         article_ids = entity.get("articles", [])
@@ -265,6 +297,10 @@ def main() -> None:
         cur = curation.get(entity["key"]) if isinstance(curation.get(entity["key"]), dict) else {}
         names = [entity["name"], entity.get("name_en", ""), *(cur.get("aliases") or [])]
         passages = find_passages(corpus, article_ids, names)
+        if not passages:
+            # Aucun passage du texte ne cite l'entrée : le modèle n'aurait que des titres et
+            # inventerait ou commenterait la consigne. Pas de résumé.
+            continue
         prompt = build_user_prompt(entity, articles, passages)
         type_letter = "P" if entity['type'] == 'PERSON' else "O"
         print(f"[{i}/{len(entities)}] [{type_letter}] {entity['name']} ({len(articles)} enquêtes)…",
@@ -280,6 +316,10 @@ def main() -> None:
 
         try:
             summary_text, usage = call_claude(api_key, model, system_prompt, prompt)
+            if is_meta_answer(summary_text):
+                print(f"     ⚠ réponse écartée (commentaire sur la consigne, pas un résumé) : {summary_text[:80]!r}")
+                fails += 1
+                continue
             in_t = usage.get("input_tokens", 0)
             out_t = usage.get("output_tokens", 0)
             total_input += in_t
@@ -288,9 +328,11 @@ def main() -> None:
             entry = summaries.get(entity["key"], {})
             entry[args.lang] = summary_text
             entry["meta"] = {
+                **entry.get("meta", {}),
                 "model": model,
                 "generated": time.strftime("%Y-%m-%d"),
                 "articles_count": len(articles),
+                f"articles_count_{args.lang}": len(articles),
                 "input_tokens": in_t,
                 "output_tokens": out_t,
             }

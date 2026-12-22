@@ -1,14 +1,14 @@
 """Version anglaise de la carte : noms de lieux, noms de pays et notes éditoriales.
 
-Après le pipeline, ajoute à data.json (name_en, country_en des lieux) et à
-entities.json (notes_en des entités, place_en des lieux co-mentionnés) les
+Après le pipeline, ajoute à data/data.json (name_en, country_en des lieux) et à
+data/entities.json (notes_en des entités, place_en des lieux co-mentionnés) les
 traductions anglaises. Ce qui manque est traduit par Claude Haiku puis gardé dans
 cache/translations_en.json : chaque texte n'est traduit qu'une fois, et une note
 modifiée en français est retraduite.
 
 Sans clé API (ANTHROPIC_API_KEY), le script applique seulement le cache.
 
-    python translate_en.py [--dry-run]
+    python scripts/translate_en.py [--dry-run]
 """
 from __future__ import annotations
 
@@ -81,8 +81,8 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="n'appelle pas l'API, applique le cache")
     args = ap.parse_args()
 
-    data = json.loads(Path("data.json").read_text("utf-8"))
-    ents_doc = json.loads(Path("entities.json").read_text("utf-8"))
+    data = json.loads(Path("data/data.json").read_text("utf-8"))
+    ents_doc = json.loads(Path("data/entities.json").read_text("utf-8"))
     entities = ents_doc.get("entities", [])
     cache = json.loads(CACHE.read_text("utf-8")) if CACHE.exists() else {}
     names = cache.setdefault("names", {})   # nom FR (lieu ou pays) -> nom EN
@@ -137,8 +137,8 @@ def main() -> int:
             e.pop("notes_en", None)
         for cp in e.get("co_places", []):
             cp["place_en"] = names.get(cp["place"], cp["place"])
-    Path("data.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), "utf-8")
-    Path("entities.json").write_text(json.dumps(ents_doc, ensure_ascii=False, indent=2), "utf-8")
+    Path("data/data.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), "utf-8")
+    Path("data/entities.json").write_text(json.dumps(ents_doc, ensure_ascii=False, indent=2), "utf-8")
     left_names = sum(1 for n in wanted_names if n not in names)
     print(f"[en] appliqué : {len(wanted_names) - left_names}/{len(wanted_names)} noms, "
           f"{n_notes}/{sum(1 for e in entities if e.get('notes'))} notes")

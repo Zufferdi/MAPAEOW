@@ -1,8 +1,8 @@
 # Revue des correspondances sanctions
 
-_Généré le 2026-12-22 par `match_sanctions.py`._
+_Généré le 2026-12-22 par `scripts/match_sanctions.py`._
 
-Correspondances de **nom** trouvées automatiquement : à vérifier (date de naissance, pays, fonctions) avant de les ajouter à `sanctions_curation.json` → `confirm` (ou `reject` pour un homonyme).
+Correspondances de **nom** trouvées automatiquement : à vérifier (date de naissance, pays, fonctions) avant de les ajouter à `curation/sanctions_curation.json` → `confirm` (ou `reject` pour un homonyme).
 
 ## Task Force Rusich (`task force rusich`, ORG, 10 mentions)
 > Unité paramilitaire néonazie russe fondée par Alexeï Miltchakov et Yan Petrovsky, engagée dans le Donbass en 2014-2015 puis sous commandement de Wagner en Syrie et en Libye ; sous sanctions.

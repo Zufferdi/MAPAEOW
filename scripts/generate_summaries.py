@@ -3,18 +3,18 @@
 Génération de résumés thématiques par lieu via Claude API.
 ====================================================================
 
-Pour chaque lieu de data.json, génère une phrase synthétique de 2-3 phrases
+Pour chaque lieu de data/data.json, génère une phrase synthétique de 2-3 phrases
 qui décrit factuellement les sujets des enquêtes qui le mentionnent.
-Les résumés sont stockés dans place_summaries.json (consommé par index.html).
+Les résumés sont stockés dans data/place_summaries.json (consommé par index.html).
 
 Usage :
     export ANTHROPIC_API_KEY=sk-ant-...
-    python generate_summaries.py
-    python generate_summaries.py --only-missing      # ne régénère que les lieux sans résumé
-    python generate_summaries.py --place molkino     # un seul lieu (debug)
-    python generate_summaries.py --min-articles 2    # ignore les lieux à 1 article
-    python generate_summaries.py --model haiku       # haiku (par défaut) | sonnet
-    python generate_summaries.py --dry-run           # affiche prompts sans appeler
+    python scripts/generate_summaries.py
+    python scripts/generate_summaries.py --only-missing      # ne régénère que les lieux sans résumé
+    python scripts/generate_summaries.py --place molkino     # un seul lieu (debug)
+    python scripts/generate_summaries.py --min-articles 2    # ignore les lieux à 1 article
+    python scripts/generate_summaries.py --model haiku       # haiku (par défaut) | sonnet
+    python scripts/generate_summaries.py --dry-run           # affiche prompts sans appeler
 
 Coût indicatif (189 lieux × ~750 input tokens × ~80 output tokens) :
   - Claude Haiku 4.5 : ~0.20 USD
@@ -32,10 +32,11 @@ from pathlib import Path
 
 import requests
 
+from summary_guard import is_meta_answer
 from passages import find_passages, load_corpus
 
-DATA_FILE = Path("data.json")
-SUMMARIES_FILE = Path("place_summaries.json")
+DATA_FILE = Path("data/data.json")
+SUMMARIES_FILE = Path("data/place_summaries.json")
 
 API_URL = "https://api.anthropic.com/v1/messages"
 API_VERSION = "2023-06-01"
@@ -164,6 +165,14 @@ def save_summaries(summaries: dict) -> None:
     )
 
 
+def is_stale(entry: dict, lang: str, current: int) -> bool:
+    """Le résumé a été écrit quand l'entrée comptait beaucoup moins d'enquêtes."""
+    meta = entry.get("meta") or {}
+    old = meta.get(f"articles_count_{lang}", meta.get("articles_count"))
+    if not old:
+        return False
+    return current - old >= 3 and current >= old * 1.5
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__,
         formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -189,15 +198,35 @@ def main() -> None:
                  "    export ANTHROPIC_API_KEY=sk-ant-...")
 
     if not DATA_FILE.exists():
-        sys.exit(f"⚠  {DATA_FILE} introuvable. Lance d'abord pipeline.py.")
+        sys.exit(f"⚠  {DATA_FILE} introuvable. Lance d'abord scripts/pipeline.py.")
     data = json.loads(DATA_FILE.read_text("utf-8"))
     articles_by_id = {a["id"]: a for a in data["articles"]}
 
     summaries_data = load_existing_summaries()
     summaries = summaries_data.get("summaries", {})
+    # Retire les « résumés » qui sont en fait des commentaires sur la consigne : régénérés ci-dessous
+    purged = 0
+    for entry in summaries.values():
+        for lg in ("fr", "en"):
+            if entry.get(lg) and is_meta_answer(entry[lg]):
+                entry.pop(lg)
+                purged += 1
+    if purged:
+        print(f"  {purged} résumé(s) non conforme(s) retiré(s)")
+
+    # Lieux cités seulement par le livre (texte non publié) : pas de résumé, faute de
+    # passages à citer ; un résumé écrit à partir des seuls titres de chapitres serait inventé.
+    book_only = {p["id"] for p in data["places"]
+                 if p["articles"] and all((articles_by_id.get(a) or {}).get("source") for a in p["articles"])}
+    dropped = [pid for pid in book_only if pid in summaries]
+    for pid in dropped:
+        summaries.pop(pid)
+    if dropped:
+        print(f"  {len(dropped)} résumé(s) retiré(s) : lieux cités seulement par le livre")
+        save_summaries(summaries_data)
 
     # Sélection des lieux à traiter
-    places = data["places"]
+    places = [p for p in data["places"] if p["id"] not in book_only]
     if args.place:
         target = args.place.lower()
         places = [p for p in places if p["name"].lower() == target or p["id"] == target]
@@ -207,7 +236,10 @@ def main() -> None:
         places = [p for p in places if len(p["articles"]) >= args.min_articles]
     if args.only_missing:
         # Skip les lieux pour lesquels on a déjà un résumé dans la même langue
-        places = [p for p in places if not summaries.get(p["id"], {}).get(args.lang)]
+        # Résumé absent, ou devenu trop ancien : l'entrée est citée dans nettement plus
+        # d'enquêtes qu'au moment où son résumé a été écrit (au moins +3 et +50 %)
+        places = [p for p in places if not summaries.get(p["id"], {}).get(args.lang)
+                 or is_stale(summaries.get(p["id"], {}), args.lang, len(p["articles"]))]
     if args.limit:
         places = places[:args.limit]
 
@@ -238,6 +270,10 @@ def main() -> None:
             continue
 
         passages = find_passages(corpus, article_ids, [place["name"]])
+        if not passages:
+            # Aucun passage du texte ne cite l'entrée : le modèle n'aurait que des titres et
+            # inventerait ou commenterait la consigne. Pas de résumé.
+            continue
         prompt = build_user_prompt(place, articles, passages)
         print(f"[{i}/{len(places)}] {place['name']} ({len(articles)} enquêtes)…",
               flush=True)
@@ -252,6 +288,10 @@ def main() -> None:
 
         try:
             summary_text, usage = call_claude(api_key, model, system_prompt, prompt)
+            if is_meta_answer(summary_text):
+                print(f"     ⚠ réponse écartée (commentaire sur la consigne, pas un résumé) : {summary_text[:80]!r}")
+                fails += 1
+                continue
             in_t = usage.get("input_tokens", 0)
             out_t = usage.get("output_tokens", 0)
             total_input += in_t
@@ -260,9 +300,11 @@ def main() -> None:
             entry = summaries.get(place["id"], {})
             entry[args.lang] = summary_text
             entry["meta"] = {
+                **entry.get("meta", {}),
                 "model": model,
                 "generated": time.strftime("%Y-%m-%d"),
                 "articles_count": len(articles),
+                f"articles_count_{args.lang}": len(articles),
                 "input_tokens": in_t,
                 "output_tokens": out_t,
             }

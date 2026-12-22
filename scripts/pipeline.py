@@ -6,15 +6,15 @@ INPACT Investigation Mapper — Pipeline d'extraction
 Récupère les articles via l'API REST WordPress.com,
 extrait les lieux mentionnés (NER multilingue FR/EN/RU/AR),
 les géocode via Nominatim, applique 3 filtres automatiques anti-bruit,
-et produit `data.json`.
+et produit `data/data.json`.
 
 Usage :
-    python pipeline.py
-    python pipeline.py --refresh           # ignore le cache d'articles
-    python pipeline.py --regeocode         # ré-interroge Nominatim
-    python pipeline.py --min-mentions 1    # garder même les lieux mentionnés 1× (par défaut 2)
-    python pipeline.py --no-prefix-filter  # désactive le filtre rues/bâtiments
-    python pipeline.py --no-type-filter    # désactive le filtre par type Nominatim
+    python scripts/pipeline.py
+    python scripts/pipeline.py --refresh           # ignore le cache d'articles
+    python scripts/pipeline.py --regeocode         # ré-interroge Nominatim
+    python scripts/pipeline.py --min-mentions 1    # garder même les lieux mentionnés 1× (par défaut 2)
+    python scripts/pipeline.py --no-prefix-filter  # désactive le filtre rues/bâtiments
+    python scripts/pipeline.py --no-type-filter    # désactive le filtre par type Nominatim
 """
 
 from __future__ import annotations
@@ -65,8 +65,8 @@ ARTICLES_CACHE = CACHE_DIR / "articles.json"
 GEOCODE_CACHE = CACHE_DIR / "geocode.json"
 CATEGORIES_CACHE = CACHE_DIR / "categories.json"
 REPORTS_CACHE = CACHE_DIR / "reports.json"  # texte extrait des PDFs Google Drive
-ALIASES_FILE = Path("place_aliases.json")
-OUTPUT_FILE = Path("data.json")
+ALIASES_FILE = Path("curation/place_aliases.json")
+OUTPUT_FILE = Path("data/data.json")
 
 # Regex pour détecter les liens Google Drive dans le HTML des articles
 # Match : /file/d/{ID}/view, /file/d/{ID}/edit, /open?id={ID}, /uc?id={ID}
@@ -160,7 +160,7 @@ class Article:
     category: str
     lang: str
     excerpt: str
-    group: str = ""   # id commun aux traductions d'une même enquête (translations.py)
+    group: str = ""   # id commun aux traductions d'une même enquête (scripts/translations.py)
     image: str = ""   # image principale de l'article (fournie par le site)
     text: str = ""
     # Source hors site (livre) : métadonnées publiques ; vide pour les articles du site
@@ -227,7 +227,7 @@ def wp_get(path: str, params: dict) -> requests.Response:
             )
         except requests.RequestException as e:
             if attempt == WP_MAX_RETRIES:
-                raise
+                raise WPUnavailable(f"site injoignable ({e})")
             print(f"  [wp] erreur réseau ({e}), nouvelle tentative dans {delay:.0f} s")
             time.sleep(delay)
             delay *= 2
@@ -252,7 +252,9 @@ def fetch_categories() -> dict[int, str]:
         r = wp_get("categories", {"per_page": 20, "page": page})
         if r.status_code == 400:
             break
-        r.raise_for_status()
+        if r.status_code != 200:
+            # 403 (filtre de sécurité du site), 429, 5xx : on garde les articles en cache
+            raise WPUnavailable(f"le site a répondu HTTP {r.status_code}")
         batch = wp_json(r)
         if not batch:
             break
@@ -267,7 +269,7 @@ def fetch_categories() -> dict[int, str]:
 
 
 def categories_fallback(raw_posts: list[dict]) -> dict[int, str]:
-    """Catégories sans appeler le site : cache, sinon reconstruites depuis data.json."""
+    """Catégories sans appeler le site : cache, sinon reconstruites depuis data/data.json."""
     if CATEGORIES_CACHE.exists():
         return {int(k): v for k, v in json.loads(CATEGORIES_CACHE.read_text("utf-8")).items()}
     cats: dict[int, str] = {}
@@ -297,7 +299,9 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
         r = wp_get("posts", {"per_page": 20, "page": page})
         if r.status_code == 400:
             break
-        r.raise_for_status()
+        if r.status_code != 200:
+            # 403 (filtre de sécurité du site), 429, 5xx : on garde les articles en cache
+            raise WPUnavailable(f"le site a répondu HTTP {r.status_code}")
         batch = wp_json(r)
         if not batch:
             break
@@ -318,12 +322,12 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
     
 
 UNCATEGORIZED = {"Non classé", "Uncategorized", "Без рубрики", "—"}
-ARTICLE_CATEGORIES_FILE = Path(__file__).with_name("article_categories.json")
+ARTICLE_CATEGORIES_FILE = Path(__file__).resolve().parent.parent / "curation" / "article_categories.json"
 
 
 def fill_missing_categories(articles: list) -> int:
     """Article « Non classé » : catégorie d'une de ses traductions, sinon celle de
-    article_categories.json (slug → catégorie). Retourne le nombre encore non classés."""
+    curation/article_categories.json (slug → catégorie). Retourne le nombre encore non classés."""
     by_group: dict[str, list] = {}
     for a in articles:
         by_group.setdefault(a.group or a.id, []).append(a)
@@ -366,12 +370,12 @@ CORE_MIN_MENTIONS = 5
 # ----------------------------------------------------------------------
 # Sources hors site : le livre « La Méthode Wagner » (sources/*.json)
 # ----------------------------------------------------------------------
-SOURCES_DIR = Path(__file__).with_name("sources")
+SOURCES_DIR = Path(__file__).resolve().parent.parent / "sources"
 
 
 def load_book_sources() -> tuple[list, dict]:
     """Chapitres de livre, sous forme d'articles sans texte, et leurs mentions déjà
-    extraites (sources/build_book_source.py). Le texte du livre n'est pas dans le dépôt."""
+    extraites (scripts/build_book_source.py). Le texte du livre n'est pas dans le dépôt."""
     arts, mentions = [], {}
     for f in sorted(SOURCES_DIR.glob("*.json")):
         doc = json.loads(f.read_text("utf-8"))
@@ -578,6 +582,11 @@ def fetch_drive_pdf_text(file_id: str) -> str:
 
 # Rapports PDF publiés par AEOW sur son propre site (wp-content/uploads). Les PDF d'autres
 # sites (ONU, ONG, journaux officiels) sont des sources citées : on ne les lit pas.
+# PDF du site qui ne sont pas des rapports d'enquête (programme d'un forum russe, listes) :
+# leur texte ne ferait qu'ajouter des noms sans contexte à l'index.
+SITE_PDF_SKIP = {
+    "https://alleyesonwagner.org/wp-content/uploads/2026/04/program.pdf",
+}
 SITE_PDF_RE = re.compile(r'href="(https://alleyesonwagner\.org/wp-content/uploads/[^"]+?\.pdf)"', re.I)
 
 
@@ -649,7 +658,8 @@ def enrich_articles_with_drive_reports(articles: list, raw_posts: list[dict],
     for art in articles:
         raw_html = raw_html_by_slug.get(art.id, "")
         drive_ids = extract_drive_links(raw_html)
-        drive_ids += [html_module.unescape(u) for u in dict.fromkeys(SITE_PDF_RE.findall(raw_html or ""))]
+        drive_ids += [u for u in (html_module.unescape(x) for x in dict.fromkeys(SITE_PDF_RE.findall(raw_html or "")))
+                      if u not in SITE_PDF_SKIP]
         if not drive_ids:
             continue
 
@@ -928,11 +938,11 @@ def load_aliases_and_blacklist() -> tuple[dict[str, str], set[str], dict[str, di
 # ----------------------------------------------------------------------
 # Entities (PERSON / ORG) - extraction et curation
 # ----------------------------------------------------------------------
-ENTITIES_FILE = Path("entities.json")
-ENTITIES_CURATION = Path("entities_curation.json")  # JSON plutôt que YAML pour rester sans dep
+ENTITIES_FILE = Path("data/entities.json")
+ENTITIES_CURATION = Path("curation/entities_curation.json")  # JSON plutôt que YAML pour rester sans dep
 
 # Blacklist par défaut : médias, journalistes connus, partenaires AEOW.
-# Extensible via entities_curation.json (key = nom normalisé, value: {keep: false}).
+# Extensible via curation/entities_curation.json (key = nom normalisé, value: {keep: false}).
 DEFAULT_ENTITY_BLACKLIST = {
     # Médias / agences
     "afp", "reuters", "ap", "bbc", "cnn", "rfi", "tass", "ria novosti",
@@ -970,7 +980,7 @@ def normalize_entity_key(name: str) -> str:
 
 
 def load_entities_curation() -> dict:
-    """Lit entities_curation.json. Le fichier ne contient QUE les entités où
+    """Lit curation/entities_curation.json. Le fichier ne contient QUE les entités où
     l'utilisateur a fait une intervention manuelle (γ-light) :
       {
         "key": {
@@ -989,7 +999,7 @@ def load_entities_curation() -> dict:
     try:
         return json.loads(ENTITIES_CURATION.read_text("utf-8"))
     except Exception as e:
-        print(f"⚠  entities_curation.json illisible : {e}")
+        print(f"⚠  curation/entities_curation.json illisible : {e}")
         return {}
 
 
@@ -1103,7 +1113,7 @@ def _restore_display_name(key: str, hits: list[tuple[str, str]]) -> str:
 
 
 def write_entities_outputs(entities: dict, articles_count: int) -> None:
-    """Écrit entities.json (consommé par UI) et un template entities_curation.json
+    """Écrit data/entities.json (consommé par UI) et un template curation/entities_curation.json
     si pas encore présent."""
     out = {
         "_meta": {
@@ -1206,7 +1216,7 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
     left = fill_missing_categories(articles)
     if left:
         print(f"::warning title=Articles non classés::{left} article(s) sans catégorie : "
-              f"ajouter leur slug dans article_categories.json")
+              f"ajouter leur slug dans curation/article_categories.json")
 
     lang_counts: dict[str, int] = {}
     for a in articles:
@@ -1508,7 +1518,7 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
             {"key": k, "name": n, "count": c} for k, n, c in cooc_e[:10]
         ]
 
-    # Écriture entities.json
+    # Écriture data/entities.json
     entities_out = {
         "_meta": {
             "generated": time.strftime("%Y-%m-%d"),

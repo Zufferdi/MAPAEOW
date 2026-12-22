@@ -2,10 +2,10 @@
 
 Repère dans les enquêtes d'une série les phrases où apparaissent au moins deux
 entités de l'index, puis demande à Claude quelles relations ces phrases établissent,
-parmi les types définis dans relations.json. Les propositions sont ajoutées à
-relations.json avec le statut « proposed » : rien n'est publié avant validation.
+parmi les types définis dans curation/relations.json. Les propositions sont ajoutées à
+curation/relations.json avec le statut « proposed » : rien n'est publié avant validation.
 
-    python extract_relations.py --series "Madagascar" [--prefix mdg] [--dry-run]
+    python scripts/extract_relations.py --series "Madagascar" [--prefix mdg] [--dry-run]
 
 --series : mot ou expression qui sélectionne les enquêtes (titre ou texte),
 ou « toutes » : toutes les enquêtes qui n'ont encore aucune relation.
@@ -73,9 +73,9 @@ def series_sentences(series: str, covered_groups: set | None = None) -> list[dic
     toutes les enquêtes qui n'ont encore aucune relation. Rapports PDF liés compris."""
     posts = json.loads(Path("cache/articles.json").read_text("utf-8"))
     reports = json.loads(Path("cache/reports.json").read_text("utf-8")) if Path("cache/reports.json").exists() else {}
-    arts = {a["id"]: a for a in json.loads(Path("data.json").read_text("utf-8"))["articles"]}
-    entities = json.loads(Path("entities.json").read_text("utf-8"))["entities"]
-    curation = json.loads(Path("entities_curation.json").read_text("utf-8"))
+    arts = {a["id"]: a for a in json.loads(Path("data/data.json").read_text("utf-8"))["articles"]}
+    entities = json.loads(Path("data/entities.json").read_text("utf-8"))["entities"]
+    curation = json.loads(Path("curation/entities_curation.json").read_text("utf-8"))
     names, rx = entity_matcher(entities, curation)
     q = series.lower()
     groups: dict[str, list] = {}
@@ -145,11 +145,11 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="liste les phrases sans appeler Claude")
     args = ap.parse_args()
 
-    doc = json.loads(Path("relations.json").read_text("utf-8"))
+    doc = json.loads(Path("curation/relations.json").read_text("utf-8"))
     types, rels = doc["types"], doc["relations"]
     covered = None
     if args.series.lower() in ALL:
-        arts = {a["id"]: a for a in json.loads(Path("data.json").read_text("utf-8"))["articles"]}
+        arts = {a["id"]: a for a in json.loads(Path("data/data.json").read_text("utf-8"))["articles"]}
         covered = {(arts[r["article"]].get("group") or r["article"]) for r in rels if r.get("article") in arts}
     sentences = series_sentences(args.series.lower() if args.series.lower() in ALL else args.series, covered)
     print(f"[relations] {len(sentences)} phrases relient au moins deux entités")
@@ -183,8 +183,8 @@ def main() -> int:
             if s.get("kind") == "pdf":
                 rel["from"] = "rapport PDF"
             rels.append(rel)
-    Path("relations.json").write_text(json.dumps(doc, ensure_ascii=False, indent=2), "utf-8")
-    print(f"[relations] {added} relation(s) proposée(s) ajoutée(s) à relations.json")
+    Path("curation/relations.json").write_text(json.dumps(doc, ensure_ascii=False, indent=2), "utf-8")
+    print(f"[relations] {added} relation(s) proposée(s) ajoutée(s) à curation/relations.json")
     return 0
 
 

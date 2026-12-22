@@ -9,7 +9,7 @@
   CURRENT_LANG = detectInitialLang();
   applyI18n();
 
-  // 2. Charge les données (data.json + entities.json + summaries.json en parallèle)
+  // 2. Charge les données (data/data.json + data/entities.json + summaries.json en parallèle)
   const [dataResult, entitiesResult, summariesResult] = await Promise.all([
     loadData(),
     loadEntities(),

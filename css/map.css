@@ -2068,7 +2068,7 @@ main {
   .landing-tutorial-list li { font-size: 13px; gap: 10px; }
 }
 
-/* Message affiché si data.json ne peut pas être chargé */
+/* Message affiché si data/data.json ne peut pas être chargé */
 .load-error {
   position: fixed;
   inset: 0;
@@ -2247,3 +2247,13 @@ main {
   outline: 2px solid var(--accent-bright); outline-offset: 2px;
 }
 .search-item:focus { background: var(--bg-elev-2); }
+
+/* Écrans moyens (≈ 900–1200 px) : le titre laisse la place aux commandes, qui défilent
+   au lieu de se chevaucher. */
+@media (max-width: 1200px) and (min-width: 901px) {
+  .brand h1 { display: none; }
+  header { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .controls { min-width: 0; overflow-x: auto; scrollbar-width: none; justify-content: flex-start; }
+  .controls > * { flex-shrink: 0; }
+  input[type="search"] { width: 160px; }
+}

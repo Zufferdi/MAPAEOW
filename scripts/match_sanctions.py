@@ -3,32 +3,32 @@
 Croisement des entités AEOW avec les listes de sanctions (OpenSanctions).
 =========================================================================
 
-Pour chaque entité de entities.json (personne ou organisation), cherche les
+Pour chaque entité de data/entities.json (personne ou organisation), cherche les
 cibles de sanctions dont le nom ou un alias correspond, dans la collection
 « sanctions » d'OpenSanctions (UE, OFAC, Royaume-Uni, SECO, ONU, Canada…).
 
 Principe de prudence : une correspondance de NOM n'est jamais une preuve
 d'identité (homonymes !). Le script produit donc deux niveaux :
 
-  - "confirmed" : correspondance validée à la main dans sanctions_curation.json.
+  - "confirmed" : correspondance validée à la main dans curation/sanctions_curation.json.
                   SEUL ce niveau est affiché publiquement (badge « Sanctionné »).
   - "candidate" : correspondance trouvée automatiquement, à vérifier.
-                  Listée dans sanctions_review.md pour l'équipe, jamais affichée.
+                  Listée dans revue/sanctions_review.md pour l'équipe, jamais affichée.
 
 Fichiers :
-  entrée  : entities.json, entities_curation.json (alias), sanctions_curation.json
-  sortie  : sanctions.json (consommé par /entities/index.html)
-            sanctions_review.md (liste des candidats à valider)
+  entrée  : data/entities.json, curation/entities_curation.json (alias), curation/sanctions_curation.json
+  sortie  : data/sanctions.json (consommé par /entities/index.html)
+            revue/sanctions_review.md (liste des candidats à valider)
   cache   : cache/opensanctions_targets.csv (NON commité, cf. .gitignore)
 
 Usage :
-    python match_sanctions.py                       # télécharge + apparie
-    python match_sanctions.py --no-download         # réutilise le CSV en cache
-    python match_sanctions.py --csv chemin.csv      # CSV local (tests)
-    python match_sanctions.py --entity prigozhin    # debug sur une entité
-    python match_sanctions.py --threshold 88        # seuil de score (défaut 90)
+    python scripts/match_sanctions.py                       # télécharge + apparie
+    python scripts/match_sanctions.py --no-download         # réutilise le CSV en cache
+    python scripts/match_sanctions.py --csv chemin.csv      # CSV local (tests)
+    python scripts/match_sanctions.py --entity prigozhin    # debug sur une entité
+    python scripts/match_sanctions.py --threshold 88        # seuil de score (défaut 90)
 
-Validation (sanctions_curation.json) :
+Validation (curation/sanctions_curation.json) :
     {
       "evgeny prigozhin": { "confirm": ["NK-abc123"], "reject": [] },
       "ivan maslov":      { "confirm": [], "reject": ["Q12345"] }
@@ -55,12 +55,12 @@ from pathlib import Path
 import requests
 from rapidfuzz import fuzz
 
-ENTITIES_FILE = Path("entities.json")
-ENTITY_CURATION_FILE = Path("entities_curation.json")
-CURATION_FILE = Path("sanctions_curation.json")
-OUTPUT_FILE = Path("sanctions.json")
-REVIEW_FILE = Path("sanctions_review.md")
-HISTORY_FILE = Path("sanctions_history.json")   # évolutions constatées, run après run
+ENTITIES_FILE = Path("data/entities.json")
+ENTITY_CURATION_FILE = Path("curation/entities_curation.json")
+CURATION_FILE = Path("curation/sanctions_curation.json")
+OUTPUT_FILE = Path("data/sanctions.json")
+REVIEW_FILE = Path("revue/sanctions_review.md")
+HISTORY_FILE = Path("data/sanctions_history.json")   # évolutions constatées, run après run
 CACHE_CSV = Path("cache/opensanctions_targets.csv")
 
 SOURCE_URL = "https://data.opensanctions.org/datasets/latest/sanctions/targets.simple.csv"
@@ -395,7 +395,7 @@ def main() -> int:
             **stats,
             "to_review": len(review),
             "changes": changes,
-            "_doc": "status=confirmed : validé dans sanctions_curation.json (affiché). "
+            "_doc": "status=confirmed : validé dans curation/sanctions_curation.json (affiché). "
                     "status=candidate : correspondance de nom NON vérifiée (jamais affichée).",
         },
         "entities": out,
@@ -419,11 +419,11 @@ def write_review(review) -> None:
     lines = [
         "# Revue des correspondances sanctions",
         "",
-        f"_Généré le {date.today().isoformat()} par `match_sanctions.py`._",
+        f"_Généré le {date.today().isoformat()} par `scripts/match_sanctions.py`._",
         "",
         "Correspondances de **nom** trouvées automatiquement : à vérifier "
         "(date de naissance, pays, fonctions) avant de les ajouter à "
-        "`sanctions_curation.json` → `confirm` (ou `reject` pour un homonyme).",
+        "`curation/sanctions_curation.json` → `confirm` (ou `reject` pour un homonyme).",
         "",
     ]
     for ent, cands in review:

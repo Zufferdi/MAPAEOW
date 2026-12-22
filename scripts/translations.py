@@ -10,7 +10,7 @@ sûrs, dans l'ordre :
 4. le même jour (ou à un jour près), un nom propre rare commun aux deux titres.
 
 Un oubli ne fait qu'afficher les deux versions ; un faux lien cacherait une
-enquête. Les règles restent donc prudentes, et translations.json permet de
+enquête. Les règles restent donc prudentes, et curation/translations.json permet de
 corriger à la main :
 
     {"pairs": [["slug-fr", "slug-en"]], "separate": [["slug-a", "slug-b"]],
@@ -24,7 +24,7 @@ import re
 import unicodedata
 from pathlib import Path
 
-OVERRIDES_FILE = Path(__file__).with_name("translations.json")
+OVERRIDES_FILE = Path(__file__).resolve().parent.parent / "curation" / "translations.json"
 MAX_DAYS = 3
 
 # Mots trop courants dans les titres pour servir d'indice

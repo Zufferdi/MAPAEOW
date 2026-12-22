@@ -6,9 +6,9 @@ de l'équipe et n'écrit dans le dépôt que des données dérivées, chapitre p
 - les personnes et organisations citées qui figurent dans l'index ou dans la curation ;
 - le nombre de mentions de chaque lieu (pour « Au cœur »).
 Aucune phrase du livre n'est écrite ici. Les relations tirées du livre, avec leur page,
-vont dans relations.json comme les autres (préfixe mw).
+vont dans curation/relations.json comme les autres (préfixe mw).
 
-    python sources/build_book_source.py chemin/vers/La_Methode_Wagner.pdf
+    python scripts/build_book_source.py chemin/vers/La_Methode_Wagner.pdf
 
 Le PDF n'est jamais déposé dans le dépôt. Relancer ce script après une modification de la
 curation (nouvelle entité, alias) pour mettre à jour sources/la-methode-wagner.json.
@@ -23,7 +23,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
 
 OUT = ROOT / "sources" / "la-methode-wagner.json"
 
@@ -129,9 +129,9 @@ def main() -> int:
     import pipeline as P  # modèles spaCy et règles de la carte
 
     pages = page_texts(sys.argv[1])
-    data = json.loads(Path("data.json").read_text("utf-8"))
+    data = json.loads(Path("data/data.json").read_text("utf-8"))
     map_names = {p["name"] for p in data["places"]}
-    index_keys = {e["key"] for e in json.loads(Path("entities.json").read_text("utf-8"))["entities"]}
+    index_keys = {e["key"] for e in json.loads(Path("data/entities.json").read_text("utf-8"))["entities"]}
     curation = P.load_entities_curation()
     alias_to_key = {}
     for key, info in curation.items():

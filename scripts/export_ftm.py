@@ -5,15 +5,15 @@ tel quel dans Aleph (`alephclient write-entities`), dans un outil `ftm`, ou part
 avec une autre rédaction.
 
 Ce qui est exporté :
-- les personnes et organisations de l'index (entities.json), avec nom, nom anglais,
+- les personnes et organisations de l'index (data/entities.json), avec nom, nom anglais,
   alias de curation, note éditoriale, et le sujet « sanction » si une sanction est
-  confirmée (sanctions.json) ;
+  confirmée (data/sanctions.json) ;
 - les enquêtes (Article : titre, date, langue, adresse, copie archivée) ;
 - les mentions (Documentation : enquête → entité) ;
-- les relations VALIDÉES de relations.json, avec dates de début / fin, passage
+- les relations VALIDÉES de curation/relations.json, avec dates de début / fin, passage
   source et enquête. Les relations proposées ou écartées ne sortent jamais.
 
-    python export_ftm.py
+    python scripts/export_ftm.py
 """
 from __future__ import annotations
 
@@ -71,14 +71,14 @@ def clean_aliases(name: str, raw: list[str]) -> list[str]:
 
 
 def main() -> int:
-    ents = json.loads(Path("entities.json").read_text("utf-8"))["entities"]
-    arts = json.loads(Path("data.json").read_text("utf-8"))["articles"]
-    rel_doc = json.loads(Path("relations.json").read_text("utf-8"))
+    ents = json.loads(Path("data/entities.json").read_text("utf-8"))["entities"]
+    arts = json.loads(Path("data/data.json").read_text("utf-8"))["articles"]
+    rel_doc = json.loads(Path("curation/relations.json").read_text("utf-8"))
     types = rel_doc.get("types", {})
-    curation = json.loads(Path("entities_curation.json").read_text("utf-8"))
+    curation = json.loads(Path("curation/entities_curation.json").read_text("utf-8"))
     sanc = {}
-    if Path("sanctions.json").exists():
-        sanc = json.loads(Path("sanctions.json").read_text("utf-8")).get("entities", {})
+    if Path("data/sanctions.json").exists():
+        sanc = json.loads(Path("data/sanctions.json").read_text("utf-8")).get("entities", {})
     by_key = {e["key"]: e for e in ents}
     art_by_id = {a["id"]: a for a in arts}
 
