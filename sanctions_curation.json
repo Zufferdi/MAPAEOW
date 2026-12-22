@@ -31,7 +31,9 @@
   },
   "africa corps": {
     "confirm": [],
-    "reject": [],
+    "reject": [
+      "Q36597284"
+    ],
     "note": "À VÉRIFIER : OpenSanctions renvoie à l'entité « PMC Wagner ». Rattacher l'Africa Corps à Wagner est un choix éditorial."
   },
   "gru": {
@@ -78,7 +80,8 @@
       "Q100742758"
     ],
     "reject": [
-      "NK-TNYvDpTbVGcWriCrncQkUC"
+      "NK-TNYvDpTbVGcWriCrncQkUC",
+      "be-fod-4f8f3a755ebad3f0517f2ddff21e68922093d70c"
     ],
     "note": "Retenu : le général du GRU (né en 1967). Écarté : homonyme né en 1951."
   },
@@ -137,7 +140,9 @@
     "reject": []
   },
   "mercury": {
-    "confirm": [],
+    "confirm": [
+      "NK-c2xd9dQMLRZtF5JHcaNnxC"
+    ],
     "reject": [],
     "note": "À VÉRIFIER : Nom générique ; vérifier sur la fiche OpenSanctions qu'il s'agit bien de la société de l'écosystème Prigojine."
   },
@@ -244,7 +249,11 @@
     "confirm": [
       "Q120854390"
     ],
-    "reject": [],
+    "reject": [
+      "NK-QhjnWfQavuSu9MySCaRvhv",
+      "ua-nsdc-36702-ivanov-andrij-oleksijovic",
+      "NK-9xeBhqoitBu38LUuYuxUeb"
+    ],
     "note": "L'enquête « Gold Thirst » précise qu'Andrei Ivanov « Kep » a été sanctionné par le Trésor américain en juin 2023 comme responsable de Wagner négociant l'accès aux mines avec la junte malienne : c'est l'entrée OFAC Q120854390 (désignation du 27/06/2023). Les autres homonymes restent à rejeter s'ils réapparaissent."
   },
   "valery chekalov": {
@@ -567,7 +576,9 @@
   },
   "mikhail bogdanov": {
     "confirm": [],
-    "reject": [],
+    "reject": [
+      "NK-9YrJy8BZLvMzibd3UFk2pG"
+    ],
     "note": "À VÉRIFIER : Date de naissance 1954, alors que le vice-ministre est né en 1952 : probablement un homonyme."
   },
   "viktor bout": {
@@ -600,7 +611,12 @@
       "NK-Xc9yUNZ3HnUfVV2ivHZnD2",
       "iq-aml-f8b1d4c9d61aeb77a0449fba519bea950f4b7fda",
       "iq-aml-487f368d34e51e7c5bd4e4309c6a15203b9277ab",
-      "NK-G4DsvsNKuZqK7XXTTjHb86"
+      "NK-G4DsvsNKuZqK7XXTTjHb86",
+      "NK-9h4jM3AFgPy3fyfNro9MRH",
+      "NK-WdDoC5cMsYomamFJVxwupn",
+      "NK-DbY9gqAiqRKSZ4qWmbkaio",
+      "ofac-58630",
+      "NK-Ht9xcFYnDgXzLBTJ72QB5T"
     ],
     "note": "Cinq homonymes partiels, aucun ne correspond (pas yéménite, autres dates)."
   },
@@ -706,6 +722,98 @@
   "dmitri utkin": {
     "confirm": [
       "Q45666735"
+    ],
+    "reject": []
+  },
+  "lengo songo": {
+    "confirm": [
+      "NK-RaGmn2VSDYCdMZ4YxtdSut"
+    ],
+    "reject": []
+  },
+  "al-qaeda": {
+    "confirm": [
+      "NK-ncB6saL459UrpWpopB8bsR"
+    ],
+    "reject": [
+      "NK-jcmkhF6K5ermMMotyGDboL",
+      "NK-igizhcetme47dU7yQ6a427"
+    ]
+  },
+  "rosneft": {
+    "confirm": [
+      "NK-nq68oAyhLJDTxPnYfQq8Vg"
+    ],
+    "reject": []
+  },
+  "united world international": {
+    "confirm": [
+      "NK-km5B2qqsWY5bfNw28k7B7F"
+    ],
+    "reject": []
+  },
+  "irgc": {
+    "confirm": [
+      "NK-ipVrFZf7o3drYzB3jPB6tu"
+    ],
+    "reject": [
+      "NK-jF6xZDZzsiGDtJtGcBqoLi",
+      "NK-dqAaENTGtNQ4anQuKLWc5u"
+    ]
+  },
+  "alexander novak": {
+    "confirm": [
+      "Q4321847"
+    ],
+    "reject": []
+  },
+  "ilan shor": {
+    "confirm": [
+      "Q4526147"
+    ],
+    "reject": []
+  },
+  "iyad ag ghali": {
+    "confirm": [
+      "Q25520"
+    ],
+    "reject": []
+  },
+  "mikhaïl prudnikov": {
+    "confirm": [
+      "NK-YpGMRQbufHKWchSN5L3zWQ"
+    ],
+    "reject": []
+  },
+  "joseph kony": {
+    "confirm": [
+      "Q104419"
+    ],
+    "reject": []
+  },
+  "upc": {
+    "confirm": [],
+    "reject": [
+      "NK-Tm5PDJ3USL4wAmkD2Ljmja"
+    ]
+  },
+  "lra": {
+    "confirm": [
+      "NK-PvDQVbwc4rjUy9awbAdyAH"
+    ],
+    "reject": []
+  },
+  "konstantin malofeev": {
+    "confirm": [
+      "Q4278463"
+    ],
+    "reject": [
+      "Q39082679"
+    ]
+  },
+  "hamadoun kouffa": {
+    "confirm": [
+      "Q24951097"
     ],
     "reject": []
   }

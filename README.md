@@ -125,6 +125,13 @@ Secours si le site refuse GitHub : bouton favori ([actualiser.html](https://zuff
 (voir [ACTUALISER.md](ACTUALISER.md)) ; l'envoi de `cache/articles.json` déclenche
 la mise à jour de la carte.
 
+### Ticket « Curation à faire »
+
+Après chaque run, `curation_report.py` met à jour un ticket GitHub (étiquette `curation`) qui liste
+ce qui attend une décision : entités affichées sans note, correspondances de sanctions non vérifiées,
+articles sans catégorie. Les lieux apparus pendant le run sont ajoutés en commentaire, pour repérer
+vite une erreur de géolocalisation. Le ticket se ferme tout seul quand la liste est vide.
+
 ### Curer les entités (`entities_curation.json`)
 
 Chaque entrée est indexée par le nom normalisé (minuscules, sans ponctuation) :
