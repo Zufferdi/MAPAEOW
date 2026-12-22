@@ -239,7 +239,9 @@ def fetch_categories() -> dict[int, str]:
     cats = {}
     page = 1
     while True:
-        r = wp_get("categories", {"per_page": 20, "page": page, "_fields": "id,name"})
+        # Pas de _fields : le proxy du site renvoie sa page d'accueil (HTML)
+        # pour certaines listes de champs. On filtre les champs ici.
+        r = wp_get("categories", {"per_page": 20, "page": page})
         if r.status_code == 400:
             break
         r.raise_for_status()
@@ -270,6 +272,9 @@ def categories_fallback(raw_posts: list[dict]) -> dict[int, str]:
     return cats
 
 
+POST_FIELDS = ("id", "date", "modified", "link", "slug", "title", "categories", "content", "excerpt")
+
+
 def fetch_all_posts(cache_articles: bool) -> list[dict]:
     if cache_articles and ARTICLES_CACHE.exists():
         print(f"[cache] {ARTICLES_CACHE} chargé")
@@ -279,22 +284,25 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
     page = 1
     print(f"[wp] récupération des articles depuis {WP_API_BASE}/posts")
     while True:
-        r = wp_get("posts", {
-            "per_page": 20, "page": page,
-            "_fields": "id,date,link,slug,title,categories,content,excerpt",
-        })
+        # Pas de _fields (voir fetch_categories) : on garde les champs utiles ici.
+        r = wp_get("posts", {"per_page": 20, "page": page})
         if r.status_code == 400:
             break
         r.raise_for_status()
         batch = wp_json(r)
         if not batch:
             break
-        posts.extend(batch)
+        posts.extend({k: b[k] for k in POST_FIELDS if k in b} for b in batch)
         print(f"  page {page} : {len(batch)} articles (cumul {len(posts)})")
         if len(batch) < 20:
             break
         page += 1
 
+    # Garde-fou : une liste plus courte que le cache = réponse partielle du site
+    if ARTICLES_CACHE.exists():
+        n_old = len(json.loads(ARTICLES_CACHE.read_text("utf-8")))
+        if len(posts) < n_old:
+            raise WPUnavailable(f"{len(posts)} articles reçus contre {n_old} en cache")
     CACHE_DIR.mkdir(exist_ok=True)
     ARTICLES_CACHE.write_text(json.dumps(posts, ensure_ascii=False), "utf-8")
     return posts
@@ -1003,7 +1011,8 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
     print("\n[drive] recherche de liens Google Drive dans les articles…")
     reports_cache = load_reports_cache()
     n_enriched, n_new_pdfs = enrich_articles_with_drive_reports(
-        articles, raw_posts, reports_cache, refresh=refresh_articles
+        # Les PDF déjà extraits ne sont pas re-téléchargés, même avec --refresh
+        articles, raw_posts, reports_cache, refresh=False
     )
     save_reports_cache(reports_cache)
     cached_count = sum(1 for v in reports_cache.values() if v.get("text"))

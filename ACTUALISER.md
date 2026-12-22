@@ -1,13 +1,16 @@
 # Actualiser les articles de la carte
 
-Le site alleyesonwagner.org refuse son API aux serveurs de GitHub (filtre de
-sécurité de l'hébergeur). Les nouveaux articles doivent donc être récupérés
-**depuis un ordinateur de l'équipe**. GitHub fait ensuite tout le reste :
-lieux, entités, résumés, sanctions, publication de la carte.
+**C'est automatique** : chaque lundi à 04:00 UTC, GitHub relit les articles du
+site (une requête par seconde, environ 8 requêtes) puis met à jour lieux,
+entités, résumés, sanctions et carte. Pour ne pas attendre lundi : onglet
+**Actions → Update map data → Run workflow**, cocher **refresh**.
 
-À faire après chaque nouvel article, ou de temps en temps. Rien n'est perdu si
-on attend : le script récupère à chaque fois **tous** les articles, y compris
-ceux publiés entre-temps et ceux modifiés depuis.
+Note technique : le site renvoyait sa page d'accueil au lieu des données dès
+qu'on lui demandait une liste de champs (`_fields=…`). On ne le fait plus ; les
+champs sont filtrés après lecture. Ce n'était pas un blocage des serveurs de GitHub.
+
+Les deux méthodes ci-dessous restent des solutions de secours si le site
+refuse un jour à nouveau GitHub.
 
 ## Méthode la plus simple : le bouton dans les favoris
 

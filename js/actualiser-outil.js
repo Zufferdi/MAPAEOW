@@ -16,7 +16,9 @@
   const SITE_OK = window.__MAPAEOW_ANY_SITE || /(^|\.)alleyesonwagner\.org$/.test(location.hostname);
   const WP = `${location.origin}/wp-json/wp/v2`;
   const REPO = 'Zufferdi/MAPAEOW', BRANCH = 'main';
-  const FIELDS = 'id,date,modified,link,slug,title,categories,content,excerpt';
+  // Champs gardés. Ne pas les demander via _fields : le proxy du site renvoie alors sa page d'accueil.
+  const FIELDS = ['id', 'date', 'modified', 'link', 'slug', 'title', 'categories', 'content', 'excerpt'];
+  const pick = (o, keys) => Object.fromEntries(keys.filter(k => k in o).map(k => [k, o[k]]));
   const PER_PAGE = 20, MIN_INTERVAL = 1100;
 
   if (document.getElementById('mapaeow-outil')) return;   // déjà ouvert
@@ -145,8 +147,8 @@
       const oldBySlug = new Map(old.map(p => [p.slug, p]));
 
       status('Lecture des articles du site (une requête par seconde)…');
-      cats = await wpAll('categories', { _fields: 'id,name' });
-      posts = await wpAll('posts', { _fields: FIELDS }, (pg, n) => status(`Lecture des articles du site… page ${pg} (${n} articles)`));
+      cats = (await wpAll('categories', {})).map(c => pick(c, ['id', 'name']));
+      posts = (await wpAll('posts', {}, (pg, n) => status(`Lecture des articles du site… page ${pg} (${n} articles)`))).map(p => pick(p, FIELDS));
 
       if (old.length && posts.length < old.length) {
         status(`✗ Le site renvoie ${posts.length} articles, contre ${old.length} sur la carte. Rien ne sera envoyé : réessayez plus tard.`, 'err'); return;
