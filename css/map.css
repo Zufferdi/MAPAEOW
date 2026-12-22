@@ -2346,3 +2346,25 @@ main {
 .layers-panel button[data-layer="forest"].active .tick { background: #e0457b; border-color: #e0457b; }
 @media (max-width: 600px) { .layers-panel { position: fixed; left: 8px; right: 8px; top: 64px; } }
 .legend-forest-swatch { display: inline-block; width: 10px; height: 10px; background: #e0457b; margin-right: 6px; vertical-align: -1px; }
+
+/* Carte intégrée (?embed=1) : la carte seule, avec un lien vers la carte complète */
+.embed-bar { display: none; }
+html.embed #landing, html.embed #splash, html.embed header, html.embed .filterbar, html.embed #sidebar,
+html.embed .top-places, html.embed #timeline-hint { display: none !important; }
+html.embed #app { grid-template-rows: 1fr var(--timeline-h); }
+html.embed.embed-nofrise #app { grid-template-rows: 1fr; }
+html.embed.embed-nofrise #timeline-wrap { display: none; }
+html.embed main { grid-template-columns: 1fr !important; position: relative; }
+html.embed .embed-bar {
+  display: block; position: absolute; top: 10px; right: 10px; z-index: 900; text-decoration: none;
+  background: rgba(10,11,14,.9); color: var(--text); border: 1px solid var(--border); padding: 6px 10px;
+  font-family: var(--mono); font-size: 11px; letter-spacing: .06em;
+}
+html.embed .embed-bar:hover { border-color: var(--accent); color: var(--accent); }
+.embed-popup .leaflet-popup-content { margin: 10px 12px; font-family: var(--sans); }
+.embed-popup strong { font-size: 14px; }
+.embed-popup a { color: var(--accent); }
+.share-row { flex-wrap: wrap; }
+a.share-btn { text-decoration: none; }
+.share-btn.report-link { border-style: dashed; }
+.country-page { color: var(--accent); text-decoration: none; text-transform: none; letter-spacing: 0; } .country-page:hover { text-decoration: underline; }

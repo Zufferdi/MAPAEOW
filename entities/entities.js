@@ -20,6 +20,7 @@ const state = {
 let sanctionsByKey = {};       // ../data/sanctions.json, uniquement status=confirmed
 let delistedByKey = {};        // status=delisted : plus sur aucune liste (sanction levée)
 let sanctionsMeta = {};
+let reperes = [];             // ../curation/reperes.json : repères communs à la carte
 let egrulByKey = {};           // ../data/egrul.json : fiches du registre russe confirmées
 let externalByKey = {};        // ../data/external.json : fiches Wikidata, War & Sanctions, Offshore Leaks confirmées
 let articlesById = {};         // chargé depuis ../data/data.json pour avoir les titres/dates
@@ -69,13 +70,14 @@ function displayName(e) {
 async function loadAll() {
   try {
     // Charge en parallèle : data/entities.json, data/data.json (titres articles + lieux), data/entity_summaries.json (résumés Claude API)
-    const [entitiesResp, dataResp, summariesResp, sanctionsResp, externalResp, egrulResp] = await Promise.all([
+    const [entitiesResp, dataResp, summariesResp, sanctionsResp, externalResp, egrulResp, reperesResp] = await Promise.all([
       fetch('../data/entities.json').catch(() => null),
       fetch('../data/data.json').catch(() => null),
       fetch('../data/entity_summaries.json').catch(() => null),
       fetch('../data/sanctions.json').catch(() => null),
       fetch('../data/external.json').catch(() => null),
       fetch('../data/egrul.json').catch(() => null),
+      fetch('../curation/reperes.json').catch(() => null),
     ]);
     if (!entitiesResp || !entitiesResp.ok) {
       throw new Error("data/entities.json introuvable. Lance d'abord scripts/pipeline.py.");
@@ -119,6 +121,7 @@ async function loadAll() {
     }
 
     if (egrulResp && egrulResp.ok) egrulByKey = (await egrulResp.json()).entities || {};
+    if (reperesResp && reperesResp.ok) reperes = (await reperesResp.json()).reperes || [];
 
     initFilters();
     render();
@@ -538,6 +541,8 @@ function renderDetail() {
         ${langPills}
       </div>` : ''}
 
+      ${renderTimeline(ent)}
+
       ${renderEgoGraph(ent)}
 
       ${(ent.relations || []).length ? `
@@ -619,6 +624,7 @@ function renderDetail() {
         <button class="action-btn primary" id="action-print">${u('print')}</button>
         <button class="action-btn" id="action-ftm" title="${escapeHtml(u('ftmHint'))}">${u('ftm')}</button>
         <button class="action-btn" id="action-copy">${u('copy')}</button>
+        <a class="action-btn action-report" target="_blank" rel="noopener" href="${escapeHtml(`https://github.com/Zufferdi/MAPAEOW/issues/new?title=${encodeURIComponent('[Signalement] fiche : ' + ent.name)}&body=${encodeURIComponent(`Page : ${location.origin}${location.pathname}#entity=${encodeURIComponent(ent.key)}\n\nCe qui est faux ou manque :\n\n\nSource qui permet de corriger (lien, document) :\n`)}&labels=signalement`)}" title="${LANG === 'en' ? 'Something wrong or missing? Opens a report form' : 'Une erreur, un oubli ? Ouvre un formulaire de signalement'}">⚑ ${LANG === 'en' ? 'Report an error' : 'Signaler une erreur'}</a>
       </div>
     </div>
   `;
@@ -805,6 +811,8 @@ function applyLanguageSwitch() {
   if (mapLabel) mapLabel.textContent = LANG === 'en' ? 'Map' : 'Carte';
   const dataLabel = document.getElementById('header-link-data-label');
   if (dataLabel) dataLabel.textContent = LANG === 'en' ? 'Data' : 'Données';
+  const cLabel = document.getElementById('header-link-countries-label');
+  if (cLabel) cLabel.textContent = LANG === 'en' ? 'Countries' : 'Pays';
   const pathLabel = document.getElementById('header-link-path-label');
   if (pathLabel) pathLabel.textContent = LANG === 'en' ? 'Path' : 'Chemin';
   const statusLabel = document.getElementById('header-link-status-label');
@@ -1246,4 +1254,86 @@ function egPanel() {
     render();
     document.getElementById('detail-pane').scrollTo({ top: 0, behavior: 'smooth' });
   }));
+}
+
+
+// ─── Chronologie de l'acteur ────────────────────────────────────────────────────────────
+// Trois lignes sur une même frise : les enquêtes qui le citent (par mois), ses relations
+// (barre quand la période est connue, cercle creux à la date de l'enquête qui l'établit
+// sinon), et ses sanctions (date de désignation lue dans la décision). Repères communs en fond.
+function sanctionDates(k) {
+  const out = [];
+  ((sanctionsByKey[k] || {}).matches || []).forEach(m => {
+    const txt = (m.sanctions || []).join(' ');
+    const ds = [];
+    for (const x of txt.matchAll(/\b(\d{2})\/(\d{2})\/((?:19|20)\d\d)\b/g)) ds.push(`${x[3]}-${x[2]}`);
+    for (const x of txt.matchAll(/\b((?:19|20)\d\d)-(\d{2})-\d{2}\b/g)) ds.push(`${x[1]}-${x[2]}`);
+    if (ds.length) out.push({ date: ds.sort()[0], label: m.name, lists: m.datasets || [] });
+  });
+  return out;
+}
+function renderTimeline(ent) {
+  const en = LANG === 'en';
+  const ym = d => { const [y, m] = (d || '').split('-'); return y ? +y + ((+m || 6) - 1) / 12 : null; };
+  const arts = (ent.articles || []).map(id => articlesById[id]).filter(Boolean);
+  const invs = arts.filter(a => !(a.source && a.source.type === 'onu'));
+  const byMonth = {};
+  invs.forEach(a => { const k = a.date.slice(0, 7); (byMonth[k] = byMonth[k] || []).push(a); });
+  const rels = (ent.relations || []).map(r => ({ r, s: ym(r.start), e: ym(r.end), a: ym(r.attested) }));
+  const sancs = sanctionDates(ent.key).map(s => ({ ...s, t: ym(s.date) }));
+  const times = [...Object.keys(byMonth).map(ym), ...rels.flatMap(x => [x.s, x.e, x.a]), ...sancs.map(s => s.t)].filter(x => x != null);
+  if (times.length < 2) return '';
+  const now = new Date().getFullYear() + new Date().getMonth() / 12;
+  const t0 = Math.floor(Math.min(...times)), t1 = Math.min(Math.ceil(Math.max(...times) + 0.01), Math.ceil(now));
+  if (t1 - t0 < 1) return '';
+  const W = 640, L = 92, R = 12, X = t => L + (t - t0) / (t1 - t0) * (W - L - R);
+  const lanes = [[en ? 'Investigations' : 'Enquêtes', 24], [en ? 'Relations' : 'Relations', 0], [en ? 'Sanctions' : 'Sanctions', 0]];
+  // Relations : une ligne par relation datée (barres), les autres groupées sur une ligne
+  const dated = rels.filter(x => x.s != null || x.e != null);
+  const undated = rels.filter(x => x.s == null && x.e == null && x.a != null);
+  const rowH = 13, relRows = dated.length + (undated.length ? 1 : 0);
+  const yInv = 28, yRel = 58, ySanc = yRel + Math.max(1, relRows) * rowH + 18, H = ySanc + 28;
+  const esc = escapeHtml, nmo = x => (en && x.r.other_name_en) || x.r.other_name;
+  const parts = [];
+  for (let y = t0; y <= t1; y++) {
+    parts.push(`<line class="tl-grid" x1="${X(y)}" x2="${X(y)}" y1="14" y2="${H - 14}"/><text class="tl-year" x="${X(y)}" y="10">${y}</text>`);
+  }
+  reperes.forEach(p => { const t = ym(p.date.slice(0, 7)); if (t >= t0 && t <= t1) parts.push(`<line class="tl-rep" x1="${X(t)}" x2="${X(t)}" y1="14" y2="${H - 14}"><title>${esc(p.date)} — ${esc((en && p.en) || p.fr)}</title></line>`); });
+  parts.push(`<text class="tl-lane" x="4" y="${yInv + 4}">${lanes[0][0]}</text>`);
+  Object.entries(byMonth).forEach(([k, list]) => {
+    const r = Math.min(9, 2.5 + Math.sqrt(list.length) * 2);
+    parts.push(`<circle class="tl-inv" cx="${X(ym(k))}" cy="${yInv}" r="${r}"><title>${esc(k)} : ${list.map(a => a.title).slice(0, 4).map(esc).join(' · ')}</title></circle>`);
+  });
+  parts.push(`<text class="tl-lane" x="4" y="${yRel + 4}">${lanes[1][0]}</text>`);
+  dated.sort((a, b) => (a.s ?? a.e) - (b.s ?? b.e)).forEach((x, i) => {
+    const y = yRel + i * rowH;
+    const s = x.s ?? x.e, e = x.e ?? (x.r.ongoing ? Math.min(now, t1) : (x.s != null ? x.s : x.e));
+    const title = `${relVerb(x.r)} ${nmo(x)} · ${x.r.period || [x.r.start, x.r.end].filter(Boolean).join(' → ')}`;
+    parts.push(`<line class="tl-rel${x.r.ongoing ? ' tl-ongoing' : ''}" x1="${X(s)}" x2="${Math.max(X(e), X(s) + 4)}" y1="${y}" y2="${y}"><title>${esc(title)}</title></line>`);
+    if (dated.length <= 10) {
+      const xe = Math.max(X(e), X(s) + 4) + 4, room = W - R - xe;
+      const lbl = esc((nmo(x) || '').slice(0, 26));
+      parts.push(room > 110 ? `<text class="tl-rel-label" x="${xe}" y="${y + 3}">${lbl}</text>`
+        : X(s) - L > 110 ? `<text class="tl-rel-label" x="${X(s) - 4}" y="${y + 3}" text-anchor="end">${lbl}</text>`
+        : `<text class="tl-rel-label tl-in" x="${X(s) + 6}" y="${y + 3}">${lbl}</text>`);
+    }
+  });
+  if (undated.length) {
+    const y = yRel + dated.length * rowH;
+    undated.forEach(x => parts.push(`<circle class="tl-att" cx="${X(x.a)}" cy="${y}" r="4"><title>${esc(`${relVerb(x.r)} ${nmo(x)} · ${en ? 'reported' : 'attestée'} ${x.r.attested}`)}</title></circle>`));
+  }
+  parts.push(`<text class="tl-lane" x="4" y="${ySanc + 4}">${lanes[2][0]}</text>`);
+  sancs.filter(s => s.t != null).forEach(s => parts.push(`<path class="tl-sanc" d="M${X(s.t)} ${ySanc - 6} l6 6 l-6 6 l-6 -6 z"><title>${esc(s.date)} · ${esc(s.label)}</title></path>`));
+  if (!sancs.length) parts.push(`<text class="tl-none" x="${L}" y="${ySanc + 4}">—</text>`);
+  return `
+    <div class="detail-section">
+      <div class="detail-section-title">${en ? 'Timeline' : 'Chronologie'}</div>
+      <svg class="actor-timeline" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(en ? 'Timeline' : 'Chronologie')}">${parts.join('')}</svg>
+      <div class="eg-legend">
+        <span><i class="tl-l-inv"></i>${en ? 'investigations citing the actor (per month)' : 'enquêtes qui le citent (par mois)'}</span>
+        <span><i class="tl-l-rel"></i>${en ? 'relation, known period' : 'relation, période connue'}</span>
+        <span><i class="tl-l-att"></i>${en ? 'relation, date of the investigation establishing it' : 'relation, date de l’enquête qui l’établit'}</span>
+        <span><i class="tl-l-sanc"></i>${en ? 'sanction (designation date)' : 'sanction (date de désignation)'}</span>
+      </div>
+    </div>`;
 }

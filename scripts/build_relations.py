@@ -43,7 +43,9 @@ def main() -> int:
                   "start": d["start"] or "", "end": d["end"] or "", "ongoing": d["ongoing"],
                   "article_title": art.get("title", ""), "article_url": art.get("url", ""),
                   "evidence": r.get("evidence", ""), "id": r["id"], "from": r.get("from", ""),
-                  "page": r.get("page", ""), "book": (art.get("source") or {}).get("book_title", "")}
+                  "page": r.get("page", ""), "book": (art.get("source") or {}).get("book_title", ""),
+                  # Date à laquelle la relation est attestée : celle de l'enquête (ou du livre) qui l'établit
+                  "attested": (art.get("date") or "")[:7]}
         a.setdefault("relations", []).append({**common, "dir": "out", "other": b["key"],
                                               "other_name": b["name"], "other_name_en": b.get("name_en", "")})
         b.setdefault("relations", []).append({**common, "dir": "in", "other": a["key"],

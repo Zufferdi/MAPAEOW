@@ -873,3 +873,26 @@ main {
 .eg-panel-rels a { color: var(--accent); }
 @media print { .eg-tools, .eg-panel, .eg-hint { display: none; } }
 @media (max-width: 700px) { .header-link-path { display: none; } }
+
+/* Chronologie de l'acteur */
+.actor-timeline { width: 100%; height: auto; display: block; }
+.tl-grid { stroke: var(--border); stroke-width: 1; }
+.tl-year { font-family: var(--mono); font-size: 9px; fill: var(--text-faint); text-anchor: middle; }
+.tl-rep { stroke: var(--text-faint); stroke-dasharray: 2 3; opacity: .6; }
+.tl-lane { font-family: var(--mono); font-size: 9px; fill: var(--text-faint); text-transform: uppercase; letter-spacing: .08em; }
+.tl-inv { fill: var(--accent); opacity: .75; }
+.tl-rel { stroke: #7fa8ff; stroke-width: 6; stroke-linecap: round; opacity: .85; }
+.tl-ongoing { stroke-dasharray: 10 3; }
+.tl-rel-label { font-size: 9px; fill: var(--text-dim); }
+.tl-att { fill: none; stroke: #7fa8ff; stroke-width: 1.5; }
+.tl-sanc { fill: var(--sanction, #ff5a5a); }
+.tl-none { fill: var(--text-faint); font-size: 10px; }
+.tl-l-inv, .tl-l-att { width: 9px; height: 9px; border-radius: 50%; }
+.tl-l-inv { background: var(--accent); }
+.tl-l-att { border: 1.5px solid #7fa8ff; }
+.tl-l-rel { width: 16px; height: 5px; border-radius: 3px; background: #7fa8ff; }
+.tl-l-sanc { width: 8px; height: 8px; background: var(--sanction, #ff5a5a); transform: rotate(45deg); }
+.tl-in { fill: #0a0b0e; font-weight: 600; }
+.tl-rel-label { paint-order: stroke; }
+.action-report { text-decoration: none; border-style: dashed !important; }
+@media print { .action-report { display: none; } }
