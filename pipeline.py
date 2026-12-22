@@ -239,7 +239,9 @@ def fetch_categories() -> dict[int, str]:
     cats = {}
     page = 1
     while True:
-        r = wp_get("categories", {"per_page": 20, "page": page, "_fields": "id,name"})
+        # Pas de _fields : le proxy du site renvoie sa page d'accueil (HTML)
+        # pour certaines listes de champs. On filtre les champs ici.
+        r = wp_get("categories", {"per_page": 20, "page": page})
         if r.status_code == 400:
             break
         r.raise_for_status()
@@ -270,6 +272,9 @@ def categories_fallback(raw_posts: list[dict]) -> dict[int, str]:
     return cats
 
 
+POST_FIELDS = ("id", "date", "modified", "link", "slug", "title", "categories", "content", "excerpt")
+
+
 def fetch_all_posts(cache_articles: bool) -> list[dict]:
     if cache_articles and ARTICLES_CACHE.exists():
         print(f"[cache] {ARTICLES_CACHE} chargé")
@@ -279,17 +284,15 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
     page = 1
     print(f"[wp] récupération des articles depuis {WP_API_BASE}/posts")
     while True:
-        r = wp_get("posts", {
-            "per_page": 20, "page": page,
-            "_fields": "id,date,link,slug,title,categories,content,excerpt",
-        })
+        # Pas de _fields (voir fetch_categories) : on garde les champs utiles ici.
+        r = wp_get("posts", {"per_page": 20, "page": page})
         if r.status_code == 400:
             break
         r.raise_for_status()
         batch = wp_json(r)
         if not batch:
             break
-        posts.extend(batch)
+        posts.extend({k: b[k] for k in POST_FIELDS if k in b} for b in batch)
         print(f"  page {page} : {len(batch)} articles (cumul {len(posts)})")
         if len(batch) < 20:
             break

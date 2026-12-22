@@ -33,7 +33,9 @@ import urllib.request
 from pathlib import Path
 
 SITE = "https://alleyesonwagner.org/wp-json/wp/v2"
-FIELDS = "id,date,modified,link,slug,title,categories,content,excerpt"
+# Champs gardés. On ne les demande PAS au site via _fields : son proxy renvoie
+# alors sa page d'accueil (HTML) au lieu des données. On filtre ici.
+FIELDS = ("id", "date", "modified", "link", "slug", "title", "categories", "content", "excerpt")
 PER_PAGE = 20
 MIN_INTERVAL = 1.1          # secondes entre deux requêtes (limite hébergeur : < 2 req/s)
 MAX_RETRIES = 4
@@ -131,8 +133,8 @@ def main() -> int:
 
     print(f"Récupération des articles depuis {args.site} (1 requête par seconde)…")
     try:
-        cats = fetch_all(args.site, "categories", {"_fields": "id,name"})
-        posts = fetch_all(args.site, "posts", {"_fields": FIELDS})
+        cats = [{"id": c["id"], "name": c["name"]} for c in fetch_all(args.site, "categories", {})]
+        posts = [{k: p[k] for k in FIELDS if k in p} for p in fetch_all(args.site, "posts", {})]
     except SiteRefuse as e:
         print(f"\n✗ {e}\n  Vérifiez que vous lancez le script depuis un ordinateur de l'équipe, pas depuis GitHub.")
         return 1
