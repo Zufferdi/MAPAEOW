@@ -2,7 +2,7 @@
   "_meta": {
     "generated": "2026-12-22",
     "model": "claude-haiku-4-5-20251001",
-    "total_places": 251
+    "total_places": 309
   },
   "summaries": {
     "russie": {
@@ -2765,6 +2765,644 @@
         "output_tokens": 67
       },
       "en": "Seria appears in investigations mapping Yevgeny Prigozhin's Concord holding company structure. The passages cite Russian administrative documents (EGRUL registry extracts) listing business licenses and registrations linked to entities within the Concord Group, illustrating the corporate infrastructure underlying Wagner's operations."
+    },
+    "louhansk": {
+      "fr": "Louhansk apparaît comme zone de déploiement opérationnel de Wagner, notamment lors de la phase d'essai du groupe dans le Donbass en 2014 avec la Task Force Rusich, et lors des combats ultérieurs incluant le recrutement de prisonniers. Le lieu est également mentionné comme destination finale de recrues africaines acheminées via des agences de voyage, qui intègrent des écoles militaires russes avant d'être déployées dans les opérations de terrain.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 5,
+        "input_tokens": 1043,
+        "output_tokens": 53
+      },
+      "en": "Louhansk serves as a deployment location for foreign recruits integrated into Russian military forces during the Ukraine conflict. African nationals, facilitated through travel agencies, were directed to military training in the region as part of broader recruitment operations targeting the continent."
+    },
+    "donetsk": {
+      "fr": "Donetsk constitue un terrain d'essai majeur pour Wagner lors de l'intervention russe en Ukraine à partir de 2014, notamment dans le Donbass où les troupes de choc testent tactiques et doctrines. La région, incluant des zones comme Debaltseve, permet l'expérimentation de modèles opérationnels ultérieurement déployés à plus grande échelle, notamment avec le recrutement de combattants et les opérations de Bakhmout.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 4,
+        "input_tokens": 706,
+        "output_tokens": 86
+      },
+      "en": "Donetsk served as the primary testing ground for Wagner Group's operational methods during the 2014 conflict in eastern Ukraine, particularly around Debaltseve where shock troops and specialized units like Task Force Rusich conducted combat operations. The region's strategic importance in the Donbass made it instrumental in developing tactics and organizational structures that Wagner would later deploy across multiple conflict zones and international operations."
+    },
+    "debaltseve": {
+      "fr": "Debaltseve est mentionné comme l'un des principaux foyers de déploiement de Wagner et de ses structures précurseurs dans le Donbass à partir de 2014, où le groupe teste ses tactiques et son organisation militaire. Cette localité constitue un terrain d'essai décisif pour affiner le modèle de mercenariat russe avant son exportation dans d'autres régions du monde.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 637,
+        "output_tokens": 76
+      },
+      "en": "Debaltseve served as a testing ground for Russian private military forces during the 2014 Donbass conflict, where Task Force Rusich and shock troops conducted operations that would later inform Wagner Group's international deployments. The city's military engagement represented a formative phase in developing tactics and organizational structures subsequently exported to conflict zones beyond Ukraine."
+    },
+    "deir-ez-zor": {
+      "fr": "Deir ez-Zor apparaît comme un site clé des opérations de Wagner en Syrie, le premier marché d'exportation du modèle militaire privé russe. La zone illustre la présence opérationnelle du groupe et l'incarnation de sa méthode d'intervention, ultérieurement déployée en Ukraine et ailleurs.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 600,
+        "output_tokens": 70
+      },
+      "en": "Deir ez-Zor appears as part of Wagner's operational footprint in Syria, the group's initial theater of deployment where its organizational model and tactics were first developed and tested. The location figures in analyses of Wagner's strategic presence and operational methods that would subsequently be adapted and exported to other conflict zones, including Ukraine."
+    },
+    "khartoum": {
+      "fr": "Khartoum apparaît dans ces enquêtes comme centre d'extraction et de commercialisation d'or exploité par Wagner Group au Soudan, notamment via la société Meroe Gold. La capitale soudanaise constitue un maillon clé du réseau de prédation économique de Wagner en Afrique, fonctionnant comme hub logistique et financier pour la monétisation des ressources minières prélevées dans les zones d'influence du groupe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 600,
+        "output_tokens": 80
+      },
+      "en": "Khartoum appears in investigations documenting Wagner Group's gold extraction operations in Sudan, particularly through the Meroe Gold entity, and financial flows linked to successive Sudanese governments. The city serves as a nexus point for understanding Wagner's resource predation strategy across the Sahel-Central Africa region, where gold revenues financed broader operations and political influence campaigns."
+    },
+    "lattaquie": {
+      "fr": "Lattaquié, base aérienne côtière syrienne, constitue un nœud logistique clé du dispositif russe pour les opérations en Afrique. Suite au changement de régime en Syrie en 2024, la Russie a réorienté ses flux logistiques depuis cette base vers la Libye, transférant équipements et rotations aériennes selon une chaîne d'approvisionnement restructurée en direction du continent africain.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 941,
+        "output_tokens": 80
+      },
+      "en": "Lattaquié served as a key Russian military logistics hub in Syria, with equipment and personnel movements documented between late December 2024 as Russia repositioned its operations following political changes. The port and airbase functioned as a transit point for Russian military assets being either returned to Russia or redirected to Libya, reflecting shifts in Russia's strategic deployment across the Mediterranean and Africa."
+    },
+    "serbie": {
+      "fr": "La Serbie a accueilli des camps paramilitaires découverts par les services de renseignement, utilisés pour former des citoyens moldaves à des tactiques de guerre hybride, notamment les opérations urbaines, l'usage de drones incendiaires et la fabrication d'engins explosifs. Plus de 300 jeunes moldaves ont suivi cet entraînement, coordonné par des personnels impliqués dans la gestion de structures similaires en Bosnie, s'inscrivant dans l'exportation du savoir-faire Wagner vers l'Europe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 889,
+        "output_tokens": 80
+      },
+      "en": "Serbia hosted paramilitary training camps discovered by intelligence services, where over 300 Moldovan citizens were trained in urban disorder tactics, drone operations, and explosive device manufacturing. These camps represented Wagner's expansion of hybrid warfare methods from conflict zones like the Donbass to Eastern European civilian populations, coordinating destabilization efforts ahead of Moldova's 2024 elections."
+    },
+    "tchetchenie": {
+      "fr": "La Tchétchénie a été ciblée lors de tests russes de déconnexion Internet à grande échelle en décembre 2024, aux côtés du Daghestan et de l'Ingouchétie. Ces trois républiques du Caucase du Nord à majorité musulmane ont été isolées de l'Internet international pendant environ 24 heures, tandis que les services locaux restaient partiellement opérationnels, dans le cadre d'une capacité de contrôle des réseaux de télécommunications testée périodiquement par la Russie.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 879,
+        "output_tokens": 66
+      },
+      "en": "Chechnya appears in investigations examining Russia's internet infrastructure and censorship capabilities. In December 2024, the region was included in large-scale disconnection tests targeting North Caucasus republics, demonstrating Russia's technical capacity to isolate entire regions from global internet connectivity while maintaining partial local services."
+    },
+    "agadez": {
+      "fr": "Agadez est mentionné comme site d'exploitation uranifère au Niger, où le général Tiani s'est rendu en novembre pour visiter la SOMAIR et affirmer la souveraineté du Niger sur la vente de ses ressources naturelles. La ville apparaît dans le contexte d'une coopération potentielle entre Rosatom et le Niger, ainsi que dans le transport d'uranium vers le Togo à travers des zones contrôlées par des groupes armés, illustrant les enjeux de ressources minières et d'influence russe au Sahel.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 817,
+        "output_tokens": 78
+      },
+      "en": "Agadez appears in investigations concerning uranium exploitation and export from Niger. General Tiani visited uranium mining sites in Agadez in November, asserting Niger's autonomy in selling its uranium resources. The location features in discussions of Russian interest in Niger's uranium sector through Rosatom and in reports of uranium transport convoys crossing conflict-affected areas."
+    },
+    "bakhmout": {
+      "fr": "Bakhmout est mentionnée comme le lieu de mort d'un combattant tanzanien de Wagner le 24 octobre 2022, illustrant l'implication de soldats africains dans les opérations du groupe Wagner en Ukraine. Ce décès, honoré sur les réseaux sociaux par les compagnons d'armes, représente un cas documenté du recrutement et de l'engagement de ressortissants africains aux côtés de Wagner dans le conflit ukrainien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 818,
+        "output_tokens": 59
+      },
+      "en": "Bakhmout features in investigations documenting Wagner Group's combat operations in Ukraine and its recruitment of foreign fighters from Africa. The city is cited as the location where African nationals, including a Tanzanian fighter, died while serving as soldiers in Wagner's ranks during the conflict."
+    },
+    "bambari": {
+      "fr": "Bambari, ville centrafricaine, est un centre de concentration des activités de prédation économique menées par Wagner, notamment l'exploitation des ressources minières et forestières locales. La ville apparaît également comme un site documenté de violations graves, incluant des exactions contre les civils et des crimes commis par les forces du groupe dans le contexte de son engagement militaire et économique en République centrafricaine.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 559,
+        "output_tokens": 52
+      },
+      "en": "Bambari appears as a site of Wagner Group economic extraction activities in Central African Republic, particularly involving resource predation through mines and forest operations. The location also features in documentation of alleged crimes and violence attributed to Wagner personnel operating in the country."
+    },
+    "bobo-dioulasso": {
+      "fr": "Bobo-Dioulasso accueille en novembre 2023 une équipe médicale militaire de l'Africa Corps, qui visite officiellement le Centre Muraz et son laboratoire de référence des fièvres hémorragiques virales, présentée comme une action de lutte contre la dengue. Cette visite s'inscrit dans le contexte plus large de la présence croissante russe au Burkina Faso, où Wagner et l'Africa Corps cherchent à renforcer leur positionnement auprès de la junte militaire.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 817,
+        "output_tokens": 83
+      },
+      "en": "Bobo-Dioulasso hosted an Africa Corps medical military delegation in November 2023, visiting the national reference laboratory for viral hemorrhagic fevers at Centre Muraz under the official pretext of combating dengue. This deployment reflects Russia's broader military and institutional presence in Burkina Faso following Wagner Group negotiations with the military junta to provide security services."
+    },
+    "diabali": {
+      "fr": "Diabali est mentionné comme un site de massacre au Mali en lien avec les opérations de Wagner Group. Le lieu illustre la série d'exactions documentées dans les zones d'intervention du groupe en Afrique de l'Ouest, dans le contexte de son arrivée et de son déploiement militaire au Mali.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 540,
+        "output_tokens": 59
+      },
+      "en": "Diabali appears in investigations documenting Wagner Group operations and violence in Mali. The location is cited in accounts of massacres and atrocities committed during Wagner's military involvement in the country, alongside broader documentation of the group's abuses across multiple African and Middle Eastern locations."
+    },
+    "hama": {
+      "fr": "Hama apparaît dans les enquêtes comme zone de combats en Syrie durant l'offensive du HTS en fin 2024, avec engagement de l'aviation russe aux côtés des forces armées syriennes. Ces événements illustrent le réajustement de la présence militaire russe en Syrie suite à la chute du régime d'Assad, avec des répercussions directes sur les chaînes logistiques russes destinées aux opérations en Afrique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 833,
+        "output_tokens": 63
+      },
+      "en": "Hama appears in investigations documenting the collapse of Russian military operations in Syria following the fall of the Assad regime in December 2024. Rebel forces advanced toward the city while Russian aviation conducted strikes in the region, disrupting logistics networks that had supplied Wagner and Africa Corps operations across Africa."
+    },
+    "kharkiv": {
+      "fr": "Kharkiv apparaît comme zone de conflit majeure en Ukraine où les opérations du groupe Wagner et ses précurseurs se sont déployées. La ville est mentionnée dans le contexte des activités militaires de Wagner et du recrutement de combattants parmi les prisonniers ukrainiens, illustrant l'implication du groupe dans les opérations terrestres du conflit russo-ukrainien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 554,
+        "output_tokens": 68
+      },
+      "en": "Kharkiv appears as a regional backdrop in the history of Russian military contracting and Wagner's operational context in Ukraine. The investigations trace the ideological and organizational precursors to Wagner through earlier security organizations, then document Wagner's direct involvement in Ukraine including recruitment operations and combat roles, particularly around Bakhmut."
+    },
+    "maputo": {
+      "fr": "Wagner a mené des opérations d'influence en Afrique incluant le Mozambique, dans le cadre de campagnes électorales et d'initiatives panafricaines. L'intervention du groupe au Mozambique s'est soldée par un échec face à l'insurrection du Cabo Delgado, illustrant les limites de son déploiement militaire et opérationnel dans la région.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 560,
+        "output_tokens": 76
+      },
+      "en": "Maputo appears in investigations documenting Wagner Group's operations and influence campaigns across Africa, particularly its strategic positioning in the region. The capital is central to the account of Wagner's failed intervention in Mozambique, where the group attempted to counter the Cabo Delgado insurgency but ultimately withdrew, marking a significant setback in its African expansion strategy."
+    },
+    "rwanda": {
+      "fr": "Le Rwanda est mentionné dans le contexte des figures clés de Wagner et de son organisation interne. Il apparaît également en relation avec les opérations de Wagner en Afrique centrale, notamment en Centrafrique où le groupe teste et déploie ses méthodes auprès du pouvoir en place.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 535,
+        "output_tokens": 70
+      },
+      "en": "Rwanda is cited in investigations of Wagner's operational methods and leadership structure, with references to key figures embodying the group's command hierarchy. The location appears as contextual reference to Wagner's broader regional operations in Central Africa, particularly in relation to the organization's activities under President Touadéra's government in the Central African Republic."
+    },
+    "soledar": {
+      "fr": "Soledar apparaît comme un théâtre majeur des opérations de Wagner en Ukraine, aux côtés de Bakhmout, illustrant l'engagement du groupe dans les combats terrestres. Les enquêtes documentent la participation de Wagner dans les offensives menées sur ce secteur et les méthodes de mobilisation des combattants, notamment le recrutement dans les établissements pénitentiaires, qui caractérisent l'approche opérationnelle du groupe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 542,
+        "output_tokens": 61
+      },
+      "en": "Soledar appears as a key site of Wagner Group operations during the conflict in Ukraine, situated within the broader theater of fighting that included Bakhmut and surrounding areas. The city is referenced in the context of Wagner's military activities and personnel deployment across Ukrainian territories under Russian influence."
+    },
+    "syrte": {
+      "fr": "Syrte est le siège d'une brigade de l'Armée Nationale Libyenne commandée par Saddam Haftar, fils du maréchal Haftar. Des véhicules blindés russes de type Tiger ont été livrés à cette unité, illustrant le soutien militaire direct de Wagner et de la Russie aux forces du maréchal Haftar contrôlant l'est libyen. Cette présence russe s'inscrit dans la stratégie d'influence de Moscou en Libye, notamment pour sécuriser des positions en Méditerranée.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 871,
+        "output_tokens": 81
+      },
+      "en": "Syrte appears as the operational base of a Libyan National Army brigade commanded by Saddam Haftar, son of Marshal Khalifa Haftar. Russian-supplied Tiger armored personnel carriers were delivered to the 106th Syrte Brigade, demonstrating Wagner and African Corps military support to Haftar-aligned forces in Libya's eastern territories."
+    },
+    "tin-zaouatine": {
+      "fr": "Tin Zaouatine est le site d'une opération militaire impliquant Wagner et Africa Corps au Mali, où une unité complète a été détruite et capturée par les forces indépendantistes du Nord Mali, marquant un tournant symbolique dans les opérations russes. Cet engagement s'inscrit dans le cadre du partenariat de défense entre la junte malienne et le Kremlin, révélant les limites du mythe de l'invincibilité de Wagner en Afrique de l'Ouest.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 851,
+        "output_tokens": 81
+      },
+      "en": "Tin Zaouatine became the site of a significant military engagement where Wagner Group and Africa Corps personnel were killed and captured by Tuareg separatists in northern Mali. The location symbolizes the operational collapse of Russia's security partnership with the Malian junta and marks a turning point in Wagner's presence in Mali, contradicting its reputation as an elite force."
+    },
+    "vakaga": {
+      "fr": "Vakaga, région minière de Centrafrique, apparaît dans les enquêtes sur Wagner comme zone d'exploitation aurifère et de consolidation du contrôle russe. La région est documentée en tant que territoire où le groupe Wagner et ses structures associées ont établi des opérations d'extraction de ressources et d'influence politique aux côtés des autorités centrafricaines.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 548,
+        "output_tokens": 85
+      },
+      "en": "Vakaga, a northeastern prefecture of the Central African Republic bordering Chad and Mali, appears in investigations documenting Wagner Group's operational expansion across the Sahel region. The location figures in accounts of violence and security deterioration linked to Russian military presence in Central Africa, as part of broader patterns of Wagner's influence across Sahel states including Burkina Faso, Chad, and Niger."
+    },
+    "x73096": {
+      "fr": "Les passages fournis ne contiennent que des extraits administratifs russes (numéros de licences, registres commerciaux) sans contexte explicite reliant Серия à l'enquête sur Wagner ou Concord. Les documents semblent référencer des archives légales relatives à des entités russes, mais le lieu n'est pas clairement positionné dans le récit des opérations ou réseaux étudiés.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 931,
+        "output_tokens": 67
+      },
+      "en": "Seria appears in investigations examining the corporate structure and licensing records of entities connected to Wagner Group and the Concord holding company. The location is cited in administrative documentation showing business registration and licensing details related to Prigozhin's commercial operations, particularly regarding industrial and hazardous materials handling permits issued in Belarus."
+    },
+    "bamingui-bangoran": {
+      "fr": "La région de Bamingui-Bangoran en République centrafricaine constitue une zone de présence et d'influence de Wagner Group, inscrite dans la stratégie plus large de progression russe au Sahel aux côtés du Burkina Faso, du Tchad et du Niger. Cette présence s'inscrit dans le contexte du recul de l'influence française en Afrique de l'Ouest et centrale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 493,
+        "output_tokens": 67
+      },
+      "en": "Bamingui-Bangoran appears in investigations of Russian expansion across the Sahel as part of Wagner Group's territorial progression through Central Africa and neighboring regions. The prefecture is cited within broader mapping of Russian influence corridors extending from Central African Republic toward Burkina Faso, Chad, and Niger."
+    },
+    "bataisk": {
+      "fr": "Bataïsk est mentionné en tant que lieu d'origine de Dmitri Outkine, fondateur du groupe Wagner. La ville, située en Russie méridionale, apparaît dans le contexte de l'étude biographique des figures clés incarnant l'organisation et son esthétique opérationnelle.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 492,
+        "output_tokens": 66
+      },
+      "en": "Bataïsk appears as the hometown of Dmitri Utkin, a key Wagner Group leader who embodies the organization's ideology and aesthetic. The city is mentioned in the context of profiling Wagner's core figures and understanding the personal backgrounds of those shaping the group's operations and public image."
+    },
+    "belgrade": {
+      "fr": "Belgrade apparaît dans le contexte des opérations de Wagner au Donbass en 2014, où des mercenaires russes testaient des tactiques et des formations militaires. La ville constitue un point de passage ou un centre logistique pour le déploiement et l'entraînement des troupes de choc engagées dans ce qui s'est avéré être une répétition générale pour les futures interventions du groupe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 509,
+        "output_tokens": 60
+      },
+      "en": "Belgrade appears in this investigation as a geographic reference point for Wagner's operational networks and coordination structures during the early phases of Russian military intervention in Ukraine. The city is cited in the context of mapping Wagner Group's organizational patterns and logistics during the 2014 Donbass conflict."
+    },
+    "boutcha": {
+      "fr": "Boutcha est mentionnée dans le contexte des opérations du groupe Wagner en Ukraine lors de l'invasion russe. La ville, théâtre de combats et d'atrocités documentées, illustre l'implication directe des forces Wagner aux côtés des troupes russes dans les opérations terrestres en territoire ukrainien, notamment dans la région de Kyiv.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 487,
+        "output_tokens": 49
+      },
+      "en": "Bucha is mentioned in investigations documenting Wagner Group operations and tactics during the Russian invasion of Ukraine. The location appears as part of the broader analysis of Wagner's military engagement across Ukrainian territory, including combat zones and recruitment activities."
+    },
+    "cabo-delgado": {
+      "fr": "La province du Cabo Delgado au Mozambique constitue le théâtre d'une insurrection armée contre laquelle le Wagner Group a été engagé, illustrant l'un des cas de déploiement opérationnel du groupe en Afrique australe. Le fiasco de Wagner dans cette région démontre les limites de son modèle d'intervention face aux conflits asymétriques localisés.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 495,
+        "output_tokens": 67
+      },
+      "en": "Cabo Delgado is examined as the site of Wagner Group's failed military intervention in Mozambique against an armed insurgency. The investigation documents the operational collapse of Wagner's deployment in the province, illustrating the limits of the private military company's effectiveness in counterinsurgency operations across the African continent."
+    },
+    "caracas": {
+      "fr": "Caracas est mentionnée comme point de présence des armées privées russes en Amérique latine, illustrant l'expansion géographique du modèle Wagner au-delà des théâtres africains et européens. Cette présence s'inscrit dans une stratégie plus large de déploiement international des structures militaires privées russes vers diverses régions du globe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 494,
+        "output_tokens": 59
+      },
+      "en": "Caracas appears in an investigation examining the Wagner Group's export model of private military operations beyond its primary theaters. The city is cited as part of a broader analysis of Russian private military expansion into Latin America, though specific operational details regarding Venezuela are not detailed in the extracted passages."
+    },
+    "comores": {
+      "fr": "Les Comores figurent dans le contexte des opérations d'influence de Wagner en Afrique, notamment au travers des stratégies de déploiement du groupe dans la région et des enjeux géopolitiques liés aux interventions russes. Le lieu est mentionné en relation avec les activités de Wagner dans le cadre de sa présence panafricaine et de ses opérations d'influence politique et militaire sur le continent.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 504,
+        "output_tokens": 67
+      },
+      "en": "The Comoros archipelago appears in investigations of Wagner Group's influence operations across Africa as part of broader mapping of the group's electoral interference campaigns and pan-African political strategies. The location is cited in the context of Wagner's coordinated influence efforts on the continent, though specific operational details remain limited in available reporting."
+    },
+    "gabon": {
+      "fr": "Le Gabon est mentionné dans le contexte des opérations d'influence de Wagner en Afrique, notamment à travers des campagnes électorales et des stratégies de désinformation liées aux réseaux panafricains. L'enquête documente comment les structures de Wagner, en particulier via AFRIC, ont déployé des activités de manipulation politique sur le continent africain, incluant des interventions dans les processus électoraux gabonais.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 504,
+        "output_tokens": 70
+      },
+      "en": "Gabon is cited in the context of Wagner Group's broader influence operations across Africa, particularly regarding electoral campaigns and pan-African influence strategies. The country appears as part of the mapping of Russian hybrid operations on the continent, alongside analysis of Libya, the AFRIC network, and electoral interference tactics employed by Wagner-linked entities."
+    },
+    "grimari": {
+      "fr": "Grimari apparaît dans l'enquête sur les opérations de Wagner en République centrafricaine en tant que site d'exactions et de crimes documentés. Le lieu illustre le pattern de violences attribuées au groupe Wagner lors de ses interventions dans la région, dans un contexte d'opérations militaires et de contrôle territorial en Centrafrique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 498,
+        "output_tokens": 57
+      },
+      "en": "Grimari served as a location where Wagner Group and affiliated forces were documented as committing abuses and crimes against the civilian population in the Central African Republic. The site appears in investigations documenting systematic exactions carried out by these armed actors across Central Africa and beyond."
+    },
+    "guelendjik": {
+      "fr": "Guelendjik est mentionné comme port russe en mer Noire impliqué dans les opérations logistiques et financières de Wagner. La ville apparaît dans le contexte des circuits de prédation économique et de blanchiment des ressources extraites en Afrique centrale, notamment les minerais et autres matières premières prélevées en République centrafricaine.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 500,
+        "output_tokens": 59
+      },
+      "en": "Guelendjik is cited as a Russian port location in the context of Wagner Group's economic operations. The reference appears in documentation of the group's predatory economic practices involving resource extraction and payments across its African operations, particularly regarding Central African mining and forestry assets."
+    },
+    "haute-kotto": {
+      "fr": "La Haute-Kotta en République centrafricaine est mentionnée dans le contexte de la progression de l'influence russe au Sahel, aux côtés du Burkina Faso, du Tchad et du Niger. Cette région illustre les dynamiques géopolitiques d'expansion de la présence russe dans l'Afrique de l'Ouest et centrale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 491,
+        "output_tokens": 62
+      },
+      "en": "Haute-Kotto appears in investigations documenting Russian military expansion across the Sahel region. The location is cited as part of Wagner Group's operational footprint in Central African Republic, illustrating Moscow's broader strategic repositioning in West and Central Africa where France's influence has declined."
+    },
+    "kaboul": {
+      "fr": "Kaboul est mentionnée dans le contexte des opérations de Wagner en Asie centrale et de ses connexions régionales avant le redéploiement stratégique du groupe en Afrique. La ville illustre l'étendue géographique des activités de Wagner, qui s'étendent au-delà de l'Afrique vers les zones d'influence russe en Asie du Sud.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 502,
+        "output_tokens": 61
+      },
+      "en": "Kabul appears in the investigation as a geographical reference point within Wagner Group's operational context in Central Asia, though the primary focus of this section concerns the group's influence operations and electoral campaigns across Africa. The mention underscores Wagner's broader geographic footprint beyond its main African operations."
+    },
+    "kherson": {
+      "fr": "Kherson est mentionnée dans le contexte des opérations de Wagner en Ukraine, où le groupe a établi des positions territoriales avant son retrait en 2022. Cette présence militaire s'inscrit dans la stratégie plus large de Wagner, qui a consolidé son expérience opérationnelle en conflit direct avant de redéployer ses effectifs et son expertise vers les interventions en Afrique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 502,
+        "output_tokens": 65
+      },
+      "en": "Kherson appears in the context of Wagner Group's operational geography and strategic interests during the examination of hybrid warfare methods. The location is mentioned alongside analysis of Wagner's influence operations structure, though it serves primarily as a geographical reference point rather than a central focus of the investigation into African operations and electoral interference campaigns."
+    },
+    "kosovo": {
+      "fr": "Le Kosovo est mentionné en tant que zone d'opération potentielle des armées privées russes dans le contexte d'exportation du modèle Wagner au-delà des théâtres africains et ukrainiens. Cette référence illustre la portée géographique étendue des structures militaires privées russes et leur déploiement stratégique en Europe de l'Est.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 492,
+        "output_tokens": 61
+      },
+      "en": "Kosovo is cited in the context of examining Russian private military expansion models beyond Africa. The investigation references Kosovo alongside other regions to illustrate how Russian private military structures, including Wagner Group operations, have been replicated or adapted across different geographical and geopolitical contexts from Eastern Europe to Latin America."
+    },
+    "koulikoro": {
+      "fr": "Koulikoro, région du Mali proche de Bamako, est mentionnée comme zone d'implantation des opérations du groupe Wagner au Mali. La région représente un élément clé du déploiement logistique et militaire de Wagner dans le pays, illustrant la stratégie d'expansion du groupe mercenaire en Afrique de l'Ouest et son établissement territorial auprès des autorités maliennes.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 481,
+        "output_tokens": 58
+      },
+      "en": "Koulikoro, a region in Mali, became a focal point for Wagner Group's military operations and strategic positioning in the country. The location figures in investigations documenting Wagner's arrival in Mali and the financial and operational costs of establishing its presence within Malian territory."
+    },
+    "kramatorsk": {
+      "fr": "Kramatorsk est mentionnée comme zone de conflit direct impliquant les forces du groupe Wagner en Ukraine. La ville figure dans le contexte des opérations terrestres de Wagner durant la campagne militaire en Ukraine, notamment autour des fronts actifs et des stratégies de déploiement du groupe dans les régions orientales du pays.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 488,
+        "output_tokens": 47
+      },
+      "en": "Kramatorsk appears as a Ukrainian city affected by Wagner Group operations during the conflict. The investigation documents Wagner's military activities and involvement in the broader fighting in Ukraine, including recruitment and operational strategies deployed across contested territories."
+    },
+    "lagos": {
+      "fr": "Lagos est mentionnée comme point d'ancrage des activités de Slavonic Corps, une structure précurseure de Wagner Group opérant dans les années 2000. Ce détail illustre comment les organisations paramilitaires russes ont établi leurs premiers réseaux d'influence en Afrique de l'Ouest avant l'émergence formelle de Wagner, s'inscrivant dans la continuité idéologique et opérationnelle de ces précurseurs.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 501,
+        "output_tokens": 74
+      },
+      "en": "Lagos appears in the investigation as a location where Russian military contractors operated during the early 2000s. The city is cited in the context of tracing Wagner Group's predecessors, including security firms like Antiterror and Moran Security Group that preceded formal Wagner operations and contributed to the ideological and operational framework later adopted by the group."
+    },
+    "mbaiki": {
+      "fr": "Mbaïki est mentionnée dans le contexte des activités économiques de Wagner en République centrafricaine, où le groupe s'approprie les ressources naturelles du pays. La ville s'inscrit dans le système de prédation mis en place par Wagner, impliquant l'extraction minière, l'exploitation forestière et le détournement des revenus industriels centrafricains vers le financement du groupe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 501,
+        "output_tokens": 61
+      },
+      "en": "Mbaïki appears in investigations documenting Wagner Group's economic predation in the Central African Republic through resource extraction. The location is cited as part of Wagner's systematic control over mines, forests, and industrial assets, compensated through direct payments in natural resources rather than conventional contracts."
+    },
+    "minsk": {
+      "fr": "Minsk apparaît en tant que destination de négociations lors de la mutinerie de Prigojine en juin 2023, où des pourparlers ont été menés pour résoudre la crise interne au sein du groupe Wagner. La ville représente un point de transit géopolitique dans le contexte du conflit entre Prigojine et le commandement militaire russe, impliquant la médiation biélorusse dans les tensions au sein de l'organisation.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 486,
+        "output_tokens": 77
+      },
+      "en": "Minsk appears in investigations as the location where Yevgeny Prigozhin and Wagner forces retreated during the June 2023 mutiny against Russian military leadership. Belarus, under President Lukashenko, provided a transit point and safe haven during this critical political and military crisis that ultimately led to Prigozhin's death."
+    },
+    "nacala": {
+      "fr": "Nacala, port stratégique du nord du Mozambique, constitue un enjeu logistique et économique dans le contexte de l'insurrection du Cabo Delgado. L'enquête documente les opérations de Wagner dans la région et les difficultés rencontrées par le groupe face aux insurgés, illustrant l'échec tactique et stratégique de la présence militaire privée russe au Mozambique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 492,
+        "output_tokens": 75
+      },
+      "en": "Nacala, a port city in northern Mozambique, appears in investigations documenting Wagner Group's operations and military involvement during the Cabo Delgado insurgency. The location is referenced within analysis of Wagner's failed intervention against the armed uprising in the region, illustrating the tactical and strategic challenges the private military company encountered in Mozambique."
+    },
+    "ndele": {
+      "fr": "Ndélé apparaît dans le contexte des exactions documentées en République centrafricaine attribuées aux forces de Wagner. Le lieu illustre le volet des crimes et massacres commis par le groupe dans la région, intégré à l'enquête plus large sur les opérations violentes de Wagner en Afrique de l'Ouest et centrale, notamment au Mali et en Centrafrique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 499,
+        "output_tokens": 65
+      },
+      "en": "Ndélé appears in investigations documenting Wagner Group activities and alleged abuses in Central African Republic. The location is cited within broader accounts of violence and extrajudicial actions attributed to Wagner operatives across Central Africa and other regions, as part of documented patterns of civilian harm during the group's deployment."
+    },
+    "novorossiisk": {
+      "fr": "Novorossiisk est mentionné comme point de transit logistique dans les opérations économiques de Wagner en Afrique centrale. Le port russe de la mer Noire intervient dans le circuit d'exportation des ressources prélevées par le groupe, notamment les minerais et matières premières centrafricaines, intégrés à un système de prédation économique où Wagner capture les revenus des secteurs extractifs.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 500,
+        "output_tokens": 60
+      },
+      "en": "Novorossiisk appears as a Russian port city involved in Wagner Group's economic networks. The investigation documents how resources extracted from Central Africa—including minerals and forest products—flowed through Russian logistics and financial systems as part of Wagner's predatory economic model in the region."
+    },
+    "odessa": {
+      "fr": "Odessa apparaît comme un centre de recrutement et de formation pour les précurseurs de Wagner, notamment via des structures comme Slavonic Corps et Moran Security Group. Ces organisations ont constitué le vivier initial d'une idéologie et de pratiques mercenaires qui ont structuré ultérieurement la fabrique du groupe Wagner russe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 500,
+        "output_tokens": 56
+      },
+      "en": "Odessa is cited in historical context regarding the precursors to Wagner Group, documenting the ideological and organizational origins of Russian private military contracting. The investigation traces the evolution of security entities and their underlying ideology that preceded Wagner's formation and operational model."
+    },
+    "omdurman": {
+      "fr": "Omdurman est mentionnée comme localité clé dans le contexte des opérations de Wagner au Soudan liées à l'extraction et au commerce de l'or. La ville, située près de Khartoum, apparaît dans le cadre des activités de Meroe Gold, l'entreprise minière impliquée dans le soutien financier aux régimes soudanais successifs par le biais de ressources aurifères.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 490,
+        "output_tokens": 59
+      },
+      "en": "Omdurman appears in investigations documenting Sudan's gold sector and Wagner Group's involvement in its exploitation. The city is cited as part of the broader Sudanese gold mining operations linked to Meroe Gold and successive Sudanese power structures that received Wagner support."
+    },
+    "orel": {
+      "fr": "Orel est mentionnée comme région d'origine de certains précurseurs de Wagner, notamment en relation avec les organisations de sécurité privée et les structures paramilitaires qui ont précédé la formation du groupe Wagner. La ville illustre les racines géographiques des réseaux d'enrôlement et de formation des mercenaires russes avant leur consolidation sous la bannière de Wagner.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 502,
+        "output_tokens": 80
+      },
+      "en": "Orel appears as the location where Dmitry Utkin, a key Wagner founder, underwent military training in a Russian airborne unit during the 1990s. The city is cited in the investigation's historical reconstruction of Wagner's ideological and operational origins, tracing the military backgrounds and far-right nationalist influences that shaped the organization's early leadership and recruitment networks."
+    },
+    "ossetie-du-sud": {
+      "fr": "L'Ossétie du Sud est mentionnée comme territoire où le modèle des armées privées russes s'est développé et exporté. Elle illustre le fonctionnement et l'expansion des structures militaires privées russes avant leur déploiement dans d'autres régions du monde, de l'Ukraine à l'Amérique latine.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 502,
+        "output_tokens": 62
+      },
+      "en": "South Ossetia appears in investigations examining Russian private military models as an example of Russia's use of armed forces beyond its borders. The region is cited in the context of analyzing how Russian military strategies and private military structures have been deployed and adapted across different territories from Eastern Europe to Latin America."
+    },
+    "ouaka": {
+      "fr": "Ouaka est mentionnée comme zone minière de la République centrafricaine intégrée aux activités de prédation économique menées par le groupe Wagner. L'enquête documente comment les opérations du groupe en Centrafrique impliquent l'extraction de ressources minières et le détournement des revenus générés, s'inscrivant dans un modèle de financement par la capture d'actifs économiques locaux.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 499,
+        "output_tokens": 68
+      },
+      "en": "Ouaka appears in investigations of Wagner's economic predation in the Central African Republic, where the group extracted resources through control of mining and forestry operations. The province is cited as part of Wagner's systematic pattern of converting military presence into direct financial gain through resource exploitation and payment-in-kind arrangements with local authorities."
+    },
+    "palma": {
+      "fr": "Wagner a été déployé au Mozambique pour intervenir contre l'insurrection du Cabo Delgado, région incluant Palma. L'enquête documente l'échec opérationnel de la compagnie militaire privée russe face aux combattants locaux et analyse les causes de ce fiasco stratégique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 492,
+        "output_tokens": 57
+      },
+      "en": "Palma, capital of Cabo Delgado province, features in investigations documenting Wagner Group's operational failures in Mozambique. The city exemplifies the group's inability to effectively counter the regional insurgency despite being contracted for counterinsurgency operations."
+    },
+    "paoua": {
+      "fr": "Paoua, ville de République centrafrique, est mentionnée dans le contexte des opérations de Wagner Group en Afrique centrale. L'enquête documente les exactions et crimes associés aux activités du groupe militaire privé russe dans la région, où Wagner a renforcé sa présence aux côtés des forces gouvernementales centrafricaines, notamment à travers des opérations de contrôle territorial et des violences envers les populations civiles.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 499,
+        "output_tokens": 54
+      },
+      "en": "Paoua appears in investigations documenting Wagner Group operations and alleged abuses in the Central African Republic. The location is mentioned in connection with documented crimes and extortions attributed to Wagner operatives during the group's military engagement in Central African territory."
+    },
+    "popasna": {
+      "fr": "Popasna est mentionnée comme un site de combat clé en Ukraine où les forces Wagner ont mené des opérations militaires dans le cadre de leur implication dans le conflit. La ville représente un exemple des zones de bataille où le groupe a déployé ses combattants, notamment dans la stratégie plus large de Wagner en Ukraine allant de Bakhmout au recrutement de prisonniers pour les combats.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 488,
+        "output_tokens": 52
+      },
+      "en": "Popasna appears as a location where Wagner Group operations unfolded during the conflict in Ukraine. The town is cited within the broader context of Wagner's military engagement across Ukrainian territory, including combat activities and personnel deployment strategies during the invasion."
+    },
+    "port-soudan": {
+      "fr": "Port-Soudan figure dans l'enquête sur les opérations de Wagner au Soudan en tant que point d'accès logistique aux ressources aurifères du pays. La ville portuaire joue un rôle dans le réseau d'extraction et d'exportation d'or contrôlé par le groupe Wagner, en partenariat avec les autorités soudanaises successives, notamment via la société Meroe Gold.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 490,
+        "output_tokens": 52
+      },
+      "en": "Port-Soudan appears in investigations documenting Wagner's gold extraction operations in Sudan. The location served as a transit and logistics hub for moving gold extracted through Meroe Gold, a company linked to Wagner's financial networks in the country."
+    },
+    "pretoria": {
+      "fr": "Pretoria apparaît comme siège des opérations d'influence de Wagner en Afrique du Sud, où le groupe a déployé des stratégies de lobbying et de relations publiques auprès des autorités gouvernementales. La capitale sud-africaine est un point d'ancrage pour les activités de coordination régionale du groupe, notamment dans ses efforts de pénétration politique et diplomatique sur le continent africain.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 506,
+        "output_tokens": 65
+      },
+      "en": "Pretoria appears in investigations of Wagner Group's influence operations across Africa. The capital serves as a reference point for examining the group's broader strategies in electoral campaigns, panafricanism promotion, and involvement in regional conflicts, including Libya-related activities and the AFRIC network's operations on the continent."
+    },
+    "pskov": {
+      "fr": "Pskov est identifiée comme ville d'origine de Dmitri Outkine, fondateur du groupe Wagner, et comme point d'ancrage géographique pour comprendre les figures centrales du mouvement wagnérien. L'enquête établit un lien entre cette région russe et l'émergence des personnalités clés qui ont structuré l'organisation militaire privée et son identité collective.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 490,
+        "output_tokens": 63
+      },
+      "en": "Pskov appears as the hometown and regional base of Dmitri Utkin, a central Wagner Group commander who embodies the organization's leadership and aesthetic identity. The city represents a key geographical anchor for understanding Wagner's command structure and the individuals shaping the group's operational identity and methods."
+    },
+    "sebha": {
+      "fr": "Sebha, située dans le sud libyen, est mentionnée comme zone d'opération de Wagner en soutien au maréchal Haftar lors du conflit libyen. La ville représente un point stratégique dans la présence militaire russe en Libye, dans le cadre des interventions de Wagner aux côtés des forces de Haftar contre le gouvernement de Tripoli.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 490,
+        "output_tokens": 71
+      },
+      "en": "Sebha served as a key operational hub for Wagner Group deployments supporting Khalifa Haftar's forces in eastern Libya. The city's strategic location facilitated Russian military coordination and logistics networks backing the Libyan National Army during the conflict between Haftar's forces and the internationally-recognized government based in Tripoli."
+    },
+    "sikasso": {
+      "fr": "Sikasso, région du sud du Mali, apparaît en tant que zone d'implantation stratégique de Wagner Group dans le pays. La ville et sa région constituent un élément du dispositif d'établissement de la société militaire privée russe au Mali, participant à la structuration de son emprise territoriale et logistique dans le Sahel.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 480,
+        "output_tokens": 54
+      },
+      "en": "Sikasso appears in investigations documenting Wagner Group's operational expansion into Mali's southern regions. The location represents a territorial foothold as the private military company consolidated control over key areas of the country following its arrival, establishing influence across Mali's strategic zones."
+    },
+    "tibesti": {
+      "fr": "Le Tibesti est mentionné comme zone de progression de l'influence russe au Sahel, dans le contexte de la présence de Wagner et de l'Africa Corps au Tchad. Cette région montagneux du nord tchadien figure dans l'analyse de la réorganisation géopolitique du Sahel face au retrait français et à l'avancée des acteurs russes dans les trois pays clés que sont le Burkina Faso, le Tchad et le Niger.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 1,
+        "input_tokens": 486,
+        "output_tokens": 66
+      },
+      "en": "The Tibesti region in Chad appears in investigations as part of the broader Russian military expansion across the Sahel. The area is cited in the context of Wagner Group and Africa Corps operations advancing French military influence withdrawal from Chad, Niger, and Burkina Faso during 2023-2024."
     }
   }
 }

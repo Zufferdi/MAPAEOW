@@ -6,6 +6,7 @@
   "Aden": "Aden",
   "Afghanistan": "Afghanistan",
   "Afrique du Sud": "South Africa",
+  "Agadez": "Agadez",
   "Aguelhok": "Aguelhok",
   "Alabuga": "Alabuga",
   "Alep": "Aleppo",
@@ -26,21 +27,28 @@
   "Asie": "Asia",
   "Autriche": "Austria",
   "Bahreïn": "Bahrain",
+  "Bakhmout": "Bakhmut",
   "Bali": "Bali",
   "Baltiysk": "Baltiysk",
   "Bamako": "Bamako",
+  "Bambari": "Bambari",
+  "Bamingui-Bangoran": "Bamingui-Bangoran",
   "Bangassou": "Bangassou",
   "Bangkok": "Bangkok",
   "Bangladesh": "Bangladesh",
   "Bangui": "Bangui",
   "Barcelone": "Barcelona",
+  "Bataïsk": "Bataysk",
   "Belgique": "Belgium",
+  "Belgrade": "Belgrade",
   "Benghazi": "Benghazi",
   "Berlin": "Berlin",
   "Bishkek": "Bishkek",
   "Biélorussie": "Belarus",
+  "Bobo-Dioulasso": "Bobo-Dioulasso",
   "Bolivie": "Bolivia",
   "Botswana": "Botswana",
+  "Boutcha": "Bucha",
   "Bratislava": "Bratislava",
   "Bria": "Bria",
   "Bruxelles": "Brussels",
@@ -49,14 +57,17 @@
   "Burkina Faso": "Burkina Faso",
   "Bélarus": "Belarus",
   "Bénin": "Benin",
+  "Cabo Delgado": "Cabo Delgado",
   "Cameroun": "Cameroon",
   "Canada": "Canada",
+  "Caracas": "Caracas",
   "Casablanca": "Casablanca",
   "Chine": "China",
   "Chișinău": "Chișinău",
   "Chypre": "Cyprus",
   "Cité du Vatican": "Vatican City",
   "Cocody": "Cocody",
+  "Comores": "Comoros",
   "Conakry": "Conakry",
   "Congo": "Congo",
   "Congo-Brazzaville": "Congo-Brazzaville",
@@ -66,7 +77,11 @@
   "Dakar": "Dakar",
   "Damas": "Damascus",
   "Danemark": "Denmark",
+  "Debaltseve": "Debaltseve",
+  "Deir ez-Zor": "Deir ez-Zor",
+  "Diabali": "Diabali",
   "Donbass": "Donbas",
+  "Donetsk": "Donetsk",
   "Douala": "Douala",
   "Douentza": "Douentza",
   "Dubaï": "Dubai",
@@ -75,6 +90,7 @@
   "Farcha": "Farcha",
   "France": "France",
   "Français": "French",
+  "Gabon": "Gabon",
   "Gambie": "Gambia",
   "Gao": "Gao",
   "Gaza": "Gaza",
@@ -83,9 +99,13 @@
   "Golfe": "Gulf",
   "Gouni-Habé": "Gouni-Habé",
   "Gourma": "Gourma",
+  "Grimari": "Grimari",
+  "Guelendjik": "Gelendzhik",
   "Guinée": "Guinea",
   "Guinée équatoriale": "Equatorial Guinea",
   "Géorgie": "Georgia",
+  "Hama": "Hama",
+  "Haute-Kotto": "Haute-Kotto",
   "Hombori": "Hombori",
   "Homs": "Homs",
   "Hong Kong": "Hong Kong",
@@ -104,19 +124,28 @@
   "Johannesburg": "Johannesburg",
   "Jordanie": "Jordan",
   "Jufra": "Jufra",
+  "Kaboul": "Kabul",
   "Kaliningrad": "Kaliningrad",
   "Kassai": "Kasai",
   "Kati": "Kati",
   "Kazakhstan": "Kazakhstan",
   "Kazan": "Kazan",
+  "Kharkiv": "Kharkiv",
+  "Khartoum": "Khartoum",
+  "Kherson": "Kherson",
   "Kidal": "Kidal",
   "Kiev": "Kyiv",
   "Kirghizistan": "Kyrgyzstan",
   "Klishchiivka": "Klishchiivka",
+  "Kosovo": "Kosovo",
+  "Koulikoro": "Koulikoro",
   "Koupéla": "Koupéla",
+  "Kramatorsk": "Kramatorsk",
   "Krasnodar": "Krasnodar",
   "Krasnokamensk": "Krasnokamensk",
   "Kumasi": "Kumasi",
+  "Lagos": "Lagos",
+  "Lattaquié": "Latakia",
   "Le Caire": "Cairo",
   "Le Monde": "Le Monde",
   "Lettonie": "Latvia",
@@ -125,6 +154,7 @@
   "Lobaye": "Lobaye",
   "Lomé": "Lomé",
   "Londres": "London",
+  "Louhansk": "Luhansk",
   "Luxembourg": "Luxembourg",
   "Lyon": "Lyon",
   "Macina": "Macina",
@@ -132,11 +162,14 @@
   "Madrid": "Madrid",
   "Malabo": "Malabo",
   "Mali": "Mali",
+  "Maputo": "Maputo",
   "Maroc": "Morocco",
   "Maurice": "Mauritius",
   "Mauritanie": "Mauritania",
+  "Mbaïki": "Mbaïki",
   "Mersin": "Mersin",
   "Mexique": "Mexico",
+  "Minsk": "Minsk",
   "Moldavie": "Moldova",
   "Molkino": "Molkino",
   "Mopti": "Mopti",
@@ -148,11 +181,13 @@
   "Mumbai": "Mumbai",
   "Muscat": "Muscat",
   "Ménaka": "Ménaka",
+  "Nacala": "Nacala",
   "Naltchik": "Nalchik",
   "Namibie": "Namibia",
   "Nampala": "Nampala",
   "Nasiriyah": "Nasiriyah",
   "Ndanga": "Ndanga",
+  "Ndélé": "Ndélé",
   "Nia-Ouro": "Nia-Ouro",
   "Niamey": "Niamey",
   "Niger": "Niger",
@@ -160,19 +195,31 @@
   "Nigéria": "Nigeria",
   "Niono": "Niono",
   "Nord du Mali": "Northern Mali",
+  "Novorossiisk": "Novorossiysk",
+  "Odessa": "Odesa",
   "Oman": "Oman",
+  "Omdurman": "Omdurman",
+  "Orel": "Orel",
+  "Ossétie du Sud": "South Ossetia",
   "Ouagadougou": "Ouagadougou",
+  "Ouaka": "Ouaka",
   "Ouganda": "Uganda",
   "Ouzbékistan": "Uzbekistan",
   "Pakistan": "Pakistan",
   "Palestine": "Palestine",
+  "Palma": "Palma",
+  "Paoua": "Paoua",
   "Paris": "Paris",
   "Pays-Bas": "Netherlands",
   "Petropavlovsk-Kamchatsky": "Petropavlovsk-Kamchatsky",
   "Philippines": "Philippines",
   "Pologne": "Poland",
+  "Popasna": "Popasna",
   "Port Harcourt": "Port Harcourt",
+  "Port-Soudan": "Port Sudan",
   "Prague": "Prague",
+  "Pretoria": "Pretoria",
+  "Pskov": "Pskov",
   "Pyongyang": "Pyongyang",
   "Pékin": "Beijing",
   "Qardabiyah": "Qardabiyah",
@@ -182,25 +229,31 @@
   "Royaume-Uni": "United Kingdom",
   "Russian": "Russian",
   "Russie": "Russia",
+  "Rwanda": "Rwanda",
   "République centrafricaine": "Central African Republic",
   "République démocratique du Congo": "Democratic Republic of the Congo",
   "Saint-Pétersbourg": "Saint Petersburg",
   "Salisbury": "Salisbury",
   "Sanaa": "Sana'a",
+  "Sebha": "Sebha",
+  "Serbie": "Serbia",
   "Serma": "Serma",
   "Seychelles": "Seychelles",
   "Shanghai": "Shanghai",
   "Sierra Leone": "Sierra Leone",
+  "Sikasso": "Sikasso",
   "Slovaquie": "Slovakia",
   "Sloviansk": "Sloviansk",
   "Sochi": "Sochi",
   "Sofara": "Sofara",
+  "Soledar": "Soledar",
   "Somalie": "Somalia",
   "Soudan": "Sudan",
   "Soudan du Sud": "South Sudan",
   "Sri Lanka": "Sri Lanka",
   "Suisse": "Switzerland",
   "Syrie": "Syria",
+  "Syrte": "Sirte",
   "Ségou": "Segou",
   "Sénégal": "Senegal",
   "Sévaré": "Sevare",
@@ -213,10 +266,13 @@
   "Taïwan": "Taiwan",
   "Tchad": "Chad",
   "Tchéquie": "Czechia",
+  "Tchétchénie": "Chechnya",
   "Tenenkou": "Tenenkou",
   "Tenkodogo": "Tenkodogo",
   "Tessalit": "Tessalit",
   "Thaïlande": "Thailand",
+  "Tibesti": "Tibesti",
+  "Tin Zaouatine": "Tin Zaouatine",
   "Tobrouk": "Tobruk",
   "Togo": "Togo",
   "Tombouctou": "Timbuktu",
@@ -227,6 +283,7 @@
   "Ukraine": "Ukraine",
   "Urumqi": "Urumqi",
   "Uzbekistan": "Uzbekistan",
+  "Vakaga": "Vakaga",
   "Vatican": "Vatican",
   "Venezuela": "Venezuela",
   "Vienne": "Vienna",
@@ -427,6 +484,10 @@
    "en": "Russian general, close to Andrei Averianov, director of the Main Directorate for International Military Cooperation (GUMVS).",
    "fr": "Général russe, proche d'Andreï Averianov, directeur de la Direction principale de la coopération militaire internationale (GUMVS)."
   },
+  "alexey milchakov": {
+   "en": "Russian neo-Nazi, co-founder and commander of Task Force Rusich, a unit engaged in the Donbas from 2014 then alongside Wagner; under sanctions.",
+   "fr": "Néonazi russe, cofondateur et commandant de la Task Force Rusich, unité engagée dans le Donbass dès 2014 puis aux côtés de Wagner ; sous sanctions."
+  },
   "alexey oleksin": {
    "en": "Belarusian businessman in Lukashenko's circle, former co-owner of the Bremino group; sanctioned in 2021.",
    "fr": "Homme d'affaires biélorusse du cercle de Loukachenko, ancien copropriétaire du groupe Bremino ; sanctionné en 2021."
@@ -459,6 +520,10 @@
    "en": "Director of a company registered the same day as Diamville in the Central African register (March 2019).",
    "fr": "Directrice d'une société enregistrée le même jour que Diamville au registre centrafricain (mars 2019)."
   },
+  "anatoly karazi": {
+   "en": "Placed by the GRU at the head of the private military company Redut, according to \"The Wagner Method\".",
+   "fr": "Placé par le GRU à la tête de la société militaire privée Redut, selon « La Méthode Wagner »."
+  },
   "andrey andreev": {
    "en": "Russian Ambassador to Madagascar, who organized in October 2025 a meeting with new president Randrianirina.",
    "fr": "Ambassadeur de Russie à Madagascar, qui organise en octobre 2025 une rencontre avec le nouveau président Randrianirina."
@@ -482,6 +547,10 @@
   "anna sergeyeva": {
    "en": "Takes over shareholding of Mercury LLC in July 2024 (oil in Syria, catering for the army).",
    "fr": "Reprend en juillet 2024 l'actionnariat de Mercury LLC (pétrole en Syrie, restauration pour l'armée)."
+  },
+  "antiterror": {
+   "en": "Network of veterans of intelligence and special forces founded in Oryol; the roots of the Wagner group trace back to its security activities abroad in the 2000s.",
+   "fr": "Réseau de vétérans du renseignement et des forces spéciales fondé à Orel ; les racines du groupe Wagner remontent à ses activités de sécurité à l'étranger dans les années 2000."
   },
   "anton papshev": {
    "en": "Russian navy captain presented as one of the Africa Corps leaders in Madagascar.",
@@ -831,6 +900,10 @@
    "en": "Directs the Russian House integrated into the Center for Public Diplomacy in Burkina Faso.",
    "fr": "Dirige la Maison russe intégrée au Centre de diplomatie publique au Burkina Faso."
   },
+  "evgeny khodotov": {
+   "en": "Former police officer, head of M-Finance and owner of companies in the Prigozhin galaxy in Central Africa; under sanctions.",
+   "fr": "Ancien policier, dirigeant de M-Finance et propriétaire de sociétés de la galaxie Prigojine en Centrafrique ; sous sanctions."
+  },
   "evgeny kopot": {
    "en": "Political communication expert, assistant and translator to Dmitri Sytyi in Central Africa; sanctioned by the United Kingdom (CAR regime).",
    "fr": "Expert en communication politique, assistant et traducteur de Dimitri Sytyi en Centrafrique ; sanctionné par le Royaume-Uni (régime RCA)."
@@ -842,6 +915,14 @@
   "evgeny primakov": {
    "en": "Grandson of former Russian Prime Minister Yevgeny Primakov; headed Rossotrudnichestvo from 2020 onwards (presented as former agency chief by the EU in September 2026).",
    "fr": "Petit-fils de l'ancien Premier ministre russe Evgueni Primakov ; a dirigé Rossotrudnichestvo à partir de 2020 (présenté comme ancien chef de l'agence par l'UE en septembre 2026)."
+  },
+  "evgeny sidorov": {
+   "en": "Former Moran employee, head of Slavonic Corps from 2012.",
+   "fr": "Ancien employé de Moran, dirigeant de Slavonic Corps à partir de 2012."
+  },
+  "evgeny zubarev": {
+   "en": "Director of Patriot Media, Prigozhin's media holding; confirmed in 2023 the existence of troll farms since 2009.",
+   "fr": "Directeur de Patriot Media, la holding médiatique de Prigojine ; a confirmé en 2023 l'existence de fermes à trolls depuis 2009."
   },
   "evgenya pavlova": {
    "en": "Wife of Denis Pavlov (née Merinova), worked with him in Geneva and held administrative positions within FSB unit 35690 according to Russian databases.",
@@ -878,6 +959,10 @@
   "festus omambia": {
    "en": "Director of Kenyan agency Global Face HR, involved in recruitment for the Russian army; arrested for fraud in March 2025.",
    "fr": "Directeur de l'agence kényane Global Face HR, impliquée dans le recrutement pour l'armée russe ; arrêté pour fraude en mars 2025."
+  },
+  "filipe nyusi": {
+   "en": "President of Mozambique (2015-2025), who called on Wagner in 2019 against the insurgency in Cabo Delgado.",
+   "fr": "Président du Mozambique (2015-2025), qui a fait appel à Wagner en 2019 contre l'insurrection du Cabo Delgado."
   },
   "fla": {
    "en": "Separatist Tuareg coalition from northern Mali, led by Alghabass Ag Intallah, in open conflict with the junta and its Russian partners; it inflicted on Wagner the defeat of Tin Zaouatine (July 2024) and leads with JNIM the attacks of April 2026.",
@@ -926,6 +1011,10 @@
   "general petroleum corp": {
    "en": "Syrian state oil company, contractor to Evro Polis (25% of oil revenues in exchange for field security).",
    "fr": "Société pétrolière publique syrienne, contractante d'Evro Polis (25 % des revenus pétroliers contre la sécurisation des champs)."
+  },
+  "gennady timchenko": {
+   "en": "Russian billionaire close to Vladimir Putin, under sanctions; presented in \"The Wagner Method\" as financier of SMP Redut, and head of Stroytransgaz.",
+   "fr": "Milliardaire russe proche de Vladimir Poutine, sous sanctions ; présenté dans « La Méthode Wagner » comme financeur de la SMP Redut, et à la tête de Stroytransgaz."
   },
   "georgy maximov": {
    "en": "Russian Orthodox priest, head of the missionary department of the Patriarchal Exarchate of Africa; on mission in Madagascar in May 2026.",
@@ -1099,6 +1188,10 @@
    "en": "Jamaat Nusrat al-Islam wal-Muslimin (Group in Support of Islam and Muslims), jihadist coalition affiliated with Al-Qaeda active in the Sahel since 2017.",
    "fr": "Jamaat Nusrat al-Islam wal-Muslimin (Groupe de soutien à l'islam et aux musulmans), coalition djihadiste affiliée à Al-Qaïda active au Sahel depuis 2017."
   },
+  "jose matemulane": {
+   "en": "Mozambican psychologist who has directed the think tank AFRIC from Maputo, linked to the Prigozhin galaxy.",
+   "fr": "Psychologue mozambicain qui dirige depuis Maputo le think tank AFRIC, lié à la galaxie Prigojine."
+  },
   "joseph kony": {
    "en": "Head of the Lord's Resistance Army (LRA), sought by the International Criminal Court.",
    "fr": "Chef de l'Armée de résistance du Seigneur (LRA), recherché par la Cour pénale internationale."
@@ -1130,6 +1223,10 @@
   "konsul group llc": {
    "en": "Moscow-based company created in June 2025 (consulting, trading, recruitment), headed by Arina Blishchenko.",
    "fr": "Société moscovite créée en juin 2025 (conseil, négoce, recrutement), dirigée par Arina Blishchenko."
+  },
+  "kraoma": {
+   "en": "Malagasy public company exploiting chromite, which entered in 2018 into a joint venture with Ferrum Mining, a company linked to Prigozhin.",
+   "fr": "Société publique malgache d'exploitation de chromite, entrée en 2018 dans une coentreprise avec Ferrum Mining, société liée à Prigojine."
   },
   "kremlin": {
    "en": "Russian presidency.",
@@ -1283,6 +1380,10 @@
    "en": "GRU officer under cover, former head of Aeroflot representation in Hong Kong; created RPOST-M in 2023, involved in the takeover of Prigozhin's oil assets in Syria.",
    "fr": "Officier du GRU sous couverture, ancien chef de la représentation d'Aeroflot à Hong Kong ; crée en 2023 RPOST-M, impliquée dans la reprise des actifs pétroliers de Prigojine en Syrie."
   },
+  "megaline": {
+   "en": "Subsidiary of Concord (Prigozhin) which won maintenance contracts for the GRU base at Molkino starting in 2015.",
+   "fr": "Filiale de Concord (Prigojine) qui remporte dès 2015 des marchés d'entretien de la base du GRU à Molkino."
+  },
   "mehrabi": {
    "en": "Head of the Organization for Research and Jihad for Self-Sufficiency of the Aerospace Force of the Islamic Revolutionary Guard Corps, leading an Iranian delegation to Alabuga in 2023.",
    "fr": "Chef de l'Organisation de recherche et de djihad pour l'autosuffisance de la force aérospatiale des Gardiens de la révolution, à la tête d'une délégation iranienne à Alabuga en 2023."
@@ -1386,6 +1487,10 @@
   "monolit llc": {
    "en": "Company headed by Lyubov Prigozhin, linked to Wagner's logistics network.",
    "fr": "Société dirigée par Lioubov Prigojina, reliée au réseau logistique de Wagner."
+  },
+  "moran security group": {
+   "en": "Russian private military company led by a former FSB officer, pioneer in anti-piracy operations; Slavonic Corps is a subsidiary and several Wagner founders worked there.",
+   "fr": "Société militaire privée russe dirigée par un ancien gradé du FSB, pionnière de la lutte anti-piraterie ; Slavonic Corps en est une filiale et plusieurs fondateurs de Wagner y sont passés."
   },
   "mouvement pour le salut de lazawad": {
    "en": "Armed group in northern Mali led by Moussa Ag Acharatoumane, allied with the junta and Africa Corps.",
@@ -1667,9 +1772,17 @@
    "en": "One of three leaders of the Africa Politology network, former Wagner operative in Sudan.",
    "fr": "L'un des trois dirigeants du réseau Africa Politology, ancien de Wagner au Soudan."
   },
+  "sergei shoigu": {
+   "en": "Russian Defense Minister from 2012 to May 2024, then Secretary of the Security Council; target of public attacks by Prigozhin during the Battle of Bakhmut and the June 2023 mutiny.",
+   "fr": "Ministre russe de la Défense de 2012 à mai 2024, puis secrétaire du Conseil de sécurité ; cible des attaques publiques de Prigojine pendant la bataille de Bakhmout et la mutinerie de juin 2023."
+  },
   "sergey chubko": {
    "en": "Wagner Group veteran (callsign 'Pioneer'), joined in 2017; head of operations in Central African Republic from July 2021, then commander of the Asipovichy base in Belarus after the June 2023 mutiny.",
    "fr": "Vétéran du groupe Wagner (indicatif « Pioneer »), entré en 2017 ; chef des opérations en Centrafrique à partir de juillet 2021, puis commandant de la base d'Asipovichy en Biélorussie après la mutinerie de juin 2023."
+  },
+  "sergey epishkin": {
+   "en": "Director of Antiterror-Oryol, security network of veterans at the origin of modern Russian mercenary activity.",
+   "fr": "Directeur d'Antiterror-Orel, réseau de sécurité de vétérans à l'origine du mercenariat russe moderne."
   },
   "sergey habibi travel": {
    "en": "Agency (Telegram channel) organizing trips for Africans to Belarus and Russia, with military contract offers.",
@@ -1690,6 +1803,10 @@
   "serguey nechaev": {
    "en": "Former SOBR special forces officer, identified by AEOW as 'Prud', leader of 13th assault detachment groups in Mali (Anefis, Kidal, Aguelhok).",
    "fr": "Ancien des forces spéciales SOBR, identifié par AEOW comme « Prud », chef de groupes du 13e détachement d'assaut au Mali (Anefis, Kidal, Aguelhok)."
+  },
+  "service k llc": {
+   "en": "Saint Petersburg company in the Prigozhin galaxy, responsible according to \"The Wagner Method\" for human resources for operational companies linked to Wagner, including diamond activity in Central Africa.",
+   "fr": "Société de Saint-Pétersbourg de la galaxie Prigojine, chargée selon « La Méthode Wagner » des ressources humaines des sociétés opérationnelles liées à Wagner, dont l'activité diamants en Centrafrique."
   },
   "sewa sécurité services": {
    "en": "Private company under the cover of which Wagner Russian instructors presented themselves in Central Africa, according to the United Nations; sanctioned by the EU.",
@@ -1714,6 +1831,10 @@
   "skala technologies llc": {
    "en": "Moscow-based company behind the OneClickVisa brand. According to the investigation, installs spyware on the phones of African candidates for the Russian army.",
    "fr": "Société moscovite derrière la marque OneClickVisa. Selon l'enquête, installe un logiciel espion sur les téléphones des candidats africains à l'armée russe."
+  },
+  "slavonic corps": {
+   "en": "Company registered in Hong Kong, subsidiary of Moran, which recruits in 2013 former Russian military personnel for Syria; direct precursor of the Wagner group.",
+   "fr": "Société enregistrée à Hong Kong, filiale de Moran, qui recrute en 2013 d'anciens militaires russes pour la Syrie ; préfiguration directe du groupe Wagner."
   },
   "socrate gutenberg taramboye": {
    "en": "Head of Central African Catholic youth, leader of CICAUSAC then of MPAL; relays campaigns designed by Politology (against American NGOs, for Alabuga).",
@@ -1742,6 +1863,10 @@
   "stella kougue ibanga": {
    "en": "Director of Mining Industries sarlu, Wagner company in Central African Republic sanctioned by OFAC.",
    "fr": "Directrice de Mining Industries sarlu, société de Wagner en Centrafrique sanctionnée par l'OFAC."
+  },
+  "stroytransgaz": {
+   "en": "Russian hydrocarbon engineering company led by Gennady Timchenko, partner in oil and gas agreements with Damascus.",
+   "fr": "Société russe d'ingénierie des hydrocarbures dirigée par Guennadi Timtchenko, partenaire d'accords pétroliers et gaziers avec Damas."
   },
   "sts logistics llc": {
    "en": "Logistics company appearing in the Catrosa network supply chain.",
@@ -1779,6 +1904,10 @@
    "en": "Movement in power in Afghanistan; cadres of Africa Politology (Shugaley, Afanasyeva) prepared the ground for their recognition by Russia.",
    "fr": "Mouvement au pouvoir en Afghanistan ; des cadres d'Africa Politology (Shugaley, Afanasyeva) ont préparé le terrain à leur reconnaissance par la Russie."
   },
+  "task force rusich": {
+   "en": "Russian neo-Nazi paramilitary unit founded by Alexei Milchakov and Yan Petrovsky, engaged in the Donbas in 2014-2015 then under Wagner command in Syria and Libya; under sanctions.",
+   "fr": "Unité paramilitaire néonazie russe fondée par Alexeï Miltchakov et Yan Petrovsky, engagée dans le Donbass en 2014-2015 puis sous commandement de Wagner en Syrie et en Libye ; sous sanctions."
+  },
   "tatiana mandrykina": {
    "en": "Head of the World Youth Festival and SHUM center; signatory of certificates from the 'strategic communication academy' of African Initiative in Madagascar.",
    "fr": "Responsable du Festival mondial de la jeunesse et du centre SHUM ; signataire des certificats de l'« académie de communication stratégique » d'African Initiative à Madagascar."
@@ -1790,6 +1919,10 @@
   "tatiana vitusheva": {
    "en": "Administrator cited in the investigation into Wagner Legion Istra, revealing the takeover of the Wagner brand by the Ministry of Defense.",
    "fr": "Administratrice citée dans l'enquête sur Wagner Legion Istra, révélatrice de la reprise de la marque Wagner par le ministère de la Défense."
+  },
+  "teplosintez": {
+   "en": "Subsidiary of Concord (Prigozhin) awarded maintenance contracts for the GRU base at Molkino.",
+   "fr": "Filiale de Concord (Prigojine) attributaire de marchés d'entretien de la base du GRU à Molkino."
   },
   "the gru special actions service": {
    "en": "GRU service which AEOW believes carries the new Africa Corps brand, unofficially presented as a private military company.",
@@ -1830,6 +1963,10 @@
   "urpanaf-ci": {
    "en": "Ivorian branch of a pro-Russian pan-Africanist network, directed by Aka Kossougro.",
    "fr": "Branche ivoirienne d'un réseau panafricaniste pro-russe, dirigée par Aka Kossougro."
+  },
+  "vadim gusev": {
+   "en": "Former Moran employee, head of Slavonic Corps from 2012.",
+   "fr": "Ancien employé de Moran, dirigeant de Slavonic Corps à partir de 2012."
   },
   "valentina ivanovna rybnikova": {
    "en": "Shareholder and director of Skala Technologies LLC according to the investigation. The company did not respond to questions from INPACT/AEOW.",
@@ -1926,6 +2063,10 @@
   "xu peng xu peng": {
    "en": "Poly Technologies official identified in photos from Sino-Russian meetings.",
    "fr": "Responsable de Poly Technologies identifié sur des photos de rencontres sino-russes."
+  },
+  "yan petrovsky": {
+   "en": "Russian neo-Nazi, co-founder of Task Force Rusich with Alexei Milchakov; under sanctions.",
+   "fr": "Néonazi russe, cofondateur de la Task Force Rusich avec Alexeï Miltchakov ; sous sanctions."
   },
   "yana nikitina": {
    "en": "Heads a company in the Prigozhin network while employed by Mercury LLC, a typical Wagner payment structure arrangement (Bois Rouge).",

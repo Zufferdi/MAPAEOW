@@ -2031,5 +2031,526 @@
     "display": "Серыя, Засінцаўскі сельскі Савет, Yelsk District, Voblast de Homiel, Bélarus",
     "type": "administrative",
     "class": "boundary"
+  },
+  "agadez": {
+    "lat": 16.972556,
+    "lng": 7.990739,
+    "country": "Niger",
+    "display": "Agadez, Tchirozerine, Agadez, Niger",
+    "type": "city",
+    "class": "place"
+  },
+  "atbara": {
+    "lat": 14.8542713,
+    "lng": 35.8961749,
+    "country": "Soudan",
+    "display": "Atbara, Soudan",
+    "type": "river",
+    "class": "waterway"
+  },
+  "bakhmout": {
+    "lat": 48.5894123,
+    "lng": 38.0020994,
+    "country": "Ukraine",
+    "display": "Bakhmout, Bakhmut urban hromada, Le raion de Bakhmout, Oblast de Donetsk, 84500-84510, Ukraine",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "bambari": {
+    "lat": 5.7680014,
+    "lng": 20.6755705,
+    "country": "République centrafricaine",
+    "display": "Bambari, Ouaka, République centrafricaine",
+    "type": "city",
+    "class": "place"
+  },
+  "bamingui-bangoran": {
+    "lat": 8.698547,
+    "lng": 20.5281149,
+    "country": "République centrafricaine",
+    "display": "Bamingui-Bangoran, République centrafricaine",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "bataïsk": {
+    "lat": 47.138527,
+    "lng": 39.742348,
+    "country": "Russie",
+    "display": "Bataïsk, Oblast de Rostov, District fédéral du Sud, Russie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "belgrade": {
+    "lat": 44.8153318,
+    "lng": 20.4456588,
+    "country": "Serbie",
+    "display": "Belgrade, Ville de Belgrade, Serbie centrale, Serbie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "bobo-dioulasso": {
+    "lat": 11.1765796,
+    "lng": -4.2961436,
+    "country": "Burkina Faso",
+    "display": "Bobo-Dioulasso, Houet, Hauts-Bassins, Burkina Faso",
+    "type": "city",
+    "class": "place"
+  },
+  "boutcha": {
+    "lat": 50.5503127,
+    "lng": 30.2106925,
+    "country": "Ukraine",
+    "display": "Boutcha, Bucha Urban Hromada, Bucha district, Oblast de Kiev, Ukraine",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "cabo delgado": {
+    "lat": -12.4254942,
+    "lng": 39.4168743,
+    "country": "Mozambique",
+    "display": "Province de Cabo Delgado, Zona Norte, Mozambique",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "caracas": {
+    "lat": 10.4146418,
+    "lng": -66.9216889,
+    "country": "Venezuela",
+    "display": "Caracas, Parroquia Coche, Municipio Libertador, Caracas Metropolitan District, Capital District, Venezuela",
+    "type": "city",
+    "class": "place"
+  },
+  "comores": {
+    "lat": -12.2045176,
+    "lng": 44.2832964,
+    "country": "Comores",
+    "display": "Comores",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "crimée": {
+    "lat": 45.2835044,
+    "lng": 34.2008188,
+    "country": "Ukraine",
+    "display": "Crimée, Ukraine",
+    "type": "peninsula",
+    "class": "natural"
+  },
+  "cyrénaïque": {
+    "lat": 32.9012344,
+    "lng": 21.9654357,
+    "country": "Libye",
+    "display": "Apollonie de Cyrénaïque / Sosouza, الديكومانوس, Susah, Al Jabal al Akhdar, Libye",
+    "type": "alpine_hut",
+    "class": "tourism"
+  },
+  "darfour": {
+    "lat": 24.7775773,
+    "lng": 46.8145515,
+    "country": "Arabie saoudite",
+    "display": "Darfour, Al Khalij District, Al Khalij, Al Rawda Muncipality, Riyadh governorate, Riyad, 13224, Arabie saoudite",
+    "type": "residential",
+    "class": "highway"
+  },
+  "debaltseve": {
+    "lat": 48.3396839,
+    "lng": 38.3999096,
+    "country": "Ukraine",
+    "display": "Debaltseve, Дебальцівська міська громада, Горлівський район, Oblast de Donetsk, 84700-84790, Ukraine",
+    "type": "town",
+    "class": "place"
+  },
+  "deir ez-zor": {
+    "lat": 35.3333335,
+    "lng": 40.1499999,
+    "country": "Syrie",
+    "display": "Deïr ez-Zôr, Sous-district de Deir ez-Zor, District de Deir ez-Zor, Gouvernorat de Deir ez-Zor, Syrie",
+    "type": "city",
+    "class": "place"
+  },
+  "diabali": {
+    "lat": 14.685659,
+    "lng": -6.022434,
+    "country": "Mali",
+    "display": "Diabali, Cercle de Niono, Ségou, Mali",
+    "type": "town",
+    "class": "place"
+  },
+  "donetsk": {
+    "lat": 47.9212914,
+    "lng": 37.7809825,
+    "country": "Ukraine",
+    "display": "Oblast de Donetsk, 83000-87999, Ukraine",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "fezzan": {
+    "lat": 25.8637925,
+    "lng": 14.4065583,
+    "country": "Libye",
+    "display": "Fezzan, Libye",
+    "type": "civil",
+    "class": "boundary"
+  },
+  "gabon": {
+    "lat": -0.8999695,
+    "lng": 11.6899699,
+    "country": "Gabon",
+    "display": "Gabon",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "gossi": {
+    "lat": 43.8234897,
+    "lng": 10.6599995,
+    "country": "Italie",
+    "display": "Gossi, Montecarlo, Lucques, Toscane, 55015, Italie",
+    "type": "hamlet",
+    "class": "place"
+  },
+  "grimari": {
+    "lat": 5.740166,
+    "lng": 20.0580918,
+    "country": "République centrafricaine",
+    "display": "Grimari, Ouaka, République centrafricaine",
+    "type": "town",
+    "class": "place"
+  },
+  "guelendjik": {
+    "lat": 44.5609447,
+    "lng": 38.0766832,
+    "country": "Russie",
+    "display": "Guelendjik, городской округ Геленджик, Kraï de Krasnodar, District fédéral du Sud, Russie",
+    "type": "town",
+    "class": "place"
+  },
+  "hama": {
+    "lat": 35.1343368,
+    "lng": 36.7496276,
+    "country": "Syrie",
+    "display": "Hama, Sous-district de Hama, District de Hama, Gouvernorat de Hama, Syrie",
+    "type": "city",
+    "class": "place"
+  },
+  "haute-kotto": {
+    "lat": 7.3625645,
+    "lng": 22.9271411,
+    "country": "République centrafricaine",
+    "display": "Haute-Kotto, République centrafricaine",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "hmeimim": {
+    "lat": 35.4119739,
+    "lng": 35.954477,
+    "country": "Syrie",
+    "display": "Base aérienne de Hmeimim, 1, Ach-Charachîr, Sous-district de Djablé, District de Djablé, Gouvernorat de Lattaquié, Syrie",
+    "type": "aerodrome",
+    "class": "aeroway"
+  },
+  "intahaka": {
+    "lat": 16.2015595,
+    "lng": -0.4745056,
+    "country": "Mali",
+    "display": "INTAHAKA, Sévaré - Konna - Douentza - Gossi - Gao, In Tahaka, Wabaria, Cercle de Gao, Gao, Mali",
+    "type": "school",
+    "class": "amenity"
+  },
+  "kaboul": {
+    "lat": 34.5269503,
+    "lng": 69.1850584,
+    "country": "Afghanistan",
+    "display": "Kaboul, District de Kaboul, Province de Kaboul, 1001, Afghanistan",
+    "type": "city",
+    "class": "place"
+  },
+  "kharkiv": {
+    "lat": 49.9923181,
+    "lng": 36.2310146,
+    "country": "Ukraine",
+    "display": "Kharkiv, Kharkiv Urban Hromada, Kharkiv Raion, Oblast de Kharkiv, Ukraine",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "khartoum": {
+    "lat": 15.5635972,
+    "lng": 32.5349123,
+    "country": "Soudan",
+    "display": "Khartoum, Soudan",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "kherson": {
+    "lat": 46.5421715,
+    "lng": 33.4079326,
+    "country": "Ukraine",
+    "display": "Oblast de Kherson, Ukraine",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "kosovo": {
+    "lat": 42.5869578,
+    "lng": 20.9021231,
+    "country": "Kosovo",
+    "display": "Kosovo",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "koulikoro": {
+    "lat": 12.9436198,
+    "lng": -7.9288796,
+    "country": "Mali",
+    "display": "Koulikoro, Mali",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "kramatorsk": {
+    "lat": 48.7389415,
+    "lng": 37.5843812,
+    "country": "Ukraine",
+    "display": "Kramatorsk, Kramatorsk urban hromada, Kramatorsk Raion, Oblast de Donetsk, 84300-84390, Ukraine",
+    "type": "city",
+    "class": "place"
+  },
+  "lagos": {
+    "lat": 6.4550575,
+    "lng": 3.3941795,
+    "country": "Nigéria",
+    "display": "Lagos, Lagos Island, État de Lagos, 100242, Nigéria",
+    "type": "city",
+    "class": "place"
+  },
+  "lattaquié": {
+    "lat": 35.579874,
+    "lng": 35.9772699,
+    "country": "Syrie",
+    "display": "Gouvernorat de Lattaquié, Syrie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "louhansk": {
+    "lat": 48.5717084,
+    "lng": 39.2973153,
+    "country": "Ukraine",
+    "display": "Louhansk, Ленінський район, Луганська міська громада, Луганський район, Oblast de Louhansk, Ukraine",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "maputo": {
+    "lat": -25.966213,
+    "lng": 32.56745,
+    "country": "Mozambique",
+    "display": "Maputo, Zona Sul, Mozambique",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "mbaïki": {
+    "lat": 3.8728278,
+    "lng": 17.9860847,
+    "country": "République centrafricaine",
+    "display": "Mbaïki, Lobaye, République centrafricaine",
+    "type": "city",
+    "class": "place"
+  },
+  "minsk": {
+    "lat": 53.9024716,
+    "lng": 27.5618225,
+    "country": "Bélarus",
+    "display": "Minsk, Bélarus",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "nacala": {
+    "lat": -14.5583059,
+    "lng": 40.6863816,
+    "country": "Mozambique",
+    "display": "Nacala, Province de Nampula, Zona Norte, 3112, Mozambique",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "ndélé": {
+    "lat": 8.4111477,
+    "lng": 20.648473,
+    "country": "République centrafricaine",
+    "display": "Ndélé, Bamingui-Bangoran, République centrafricaine",
+    "type": "city",
+    "class": "place"
+  },
+  "novorossiisk": {
+    "lat": 44.7239578,
+    "lng": 37.7690711,
+    "country": "Russie",
+    "display": "Novorossiisk, городской округ Новороссийск, Kraï de Krasnodar, District fédéral du Sud, 353900, Russie",
+    "type": "city",
+    "class": "place"
+  },
+  "odessa": {
+    "lat": 46.4843023,
+    "lng": 30.7322878,
+    "country": "Ukraine",
+    "display": "Odessa, Odesa Urban Hromada, Odesa Raion, Oblast d'Odessa, Ukraine",
+    "type": "city",
+    "class": "place"
+  },
+  "olgino": {
+    "lat": 60.0008462,
+    "lng": 30.1397969,
+    "country": "Russie",
+    "display": "Olgino, округ Лахта-Ольгино, Saint-Pétersbourg, District fédéral du Nord-Ouest, 197229, Russie",
+    "type": "suburb",
+    "class": "place"
+  },
+  "omdurman": {
+    "lat": 15.6445536,
+    "lng": 32.4777311,
+    "country": "Soudan",
+    "display": "Omdourman, Khartoum, 14417, Soudan",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "orel": {
+    "lat": 52.9709262,
+    "lng": 36.0642127,
+    "country": "Russie",
+    "display": "Orjol, Oblast d'Orel, District fédéral central, Russie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "ossétie du sud": {
+    "lat": 42.3476344,
+    "lng": 44.0979465,
+    "country": "Ossétie du Sud",
+    "display": "Ossétie du Sud, Géorgie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "ouaka": {
+    "lat": 6.3110548,
+    "lng": 20.5447525,
+    "country": "République centrafricaine",
+    "display": "Ouaka, République centrafricaine",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "paoua": {
+    "lat": 7.2407,
+    "lng": 16.432496,
+    "country": "République centrafricaine",
+    "display": "Paoua, Ouham-Pendé, République centrafricaine",
+    "type": "city",
+    "class": "place"
+  },
+  "popasna": {
+    "lat": 48.6322687,
+    "lng": 38.3777033,
+    "country": "Ukraine",
+    "display": "Popasna, Popasnyanska urban hromada, Siverskodonetsk Raion, Oblast de Louhansk, 93309, Ukraine",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "port-soudan": {
+    "lat": 19.619217,
+    "lng": 37.211709,
+    "country": "Soudan",
+    "display": "Port-Soudan, Port Sudan, Mer Rouge, 79800, Soudan",
+    "type": "city",
+    "class": "place"
+  },
+  "pretoria": {
+    "lat": -25.7459277,
+    "lng": 28.1879101,
+    "country": "Afrique du Sud",
+    "display": "Pretoria, City of Tshwane Metropolitan Municipality, Gauteng, 0142, Afrique du Sud",
+    "type": "city",
+    "class": "place"
+  },
+  "pskov": {
+    "lat": 57.8173923,
+    "lng": 28.3343465,
+    "country": "Russie",
+    "display": "Pskov, Oblast de Pskov, District fédéral du Nord-Ouest, Russie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "rwanda": {
+    "lat": -2.0002051,
+    "lng": 30.0003963,
+    "country": "Rwanda",
+    "display": "Rwanda",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "sebha": {
+    "lat": 26.9956212,
+    "lng": 15.1065417,
+    "country": "Libye",
+    "display": "Sabha, Libye",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "serbie": {
+    "lat": 44.1534121,
+    "lng": 20.55144,
+    "country": "Serbie",
+    "display": "Serbie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "sikasso": {
+    "lat": 11.529684,
+    "lng": -6.8663259,
+    "country": "Mali",
+    "display": "Sikasso, Mali",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "soledar": {
+    "lat": 48.6956698,
+    "lng": 38.0671791,
+    "country": "Ukraine",
+    "display": "Soledar, Soledar urban hromada, Le raion de Bakhmout, Oblast de Donetsk, 84545-84548, Ukraine",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "syrte": {
+    "lat": 31.2059625,
+    "lng": 16.5836206,
+    "country": "Libye",
+    "display": "Syrte, Libye",
+    "type": "city",
+    "class": "place"
+  },
+  "tchétchénie": {
+    "lat": 43.4,
+    "lng": 45.7,
+    "country": "Russie",
+    "display": "Tchétchénie, District fédéral du Caucase du Nord, Russie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "tibesti": {
+    "lat": 21.2438074,
+    "lng": 17.7531767,
+    "country": "Tchad",
+    "display": "Tibesti, Tchad",
+    "type": "region",
+    "class": "place"
+  },
+  "tin zaouatine": {
+    "lat": 19.9583647,
+    "lng": 2.9208947,
+    "country": "Tin Zaouatine",
+    "display": "Tin Zaouatine, Mali",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "transnistrie": null,
+  "vakaga": {
+    "lat": 9.8250502,
+    "lng": 22.376363,
+    "country": "République centrafricaine",
+    "display": "Vakaga, République centrafricaine",
+    "type": "administrative",
+    "class": "boundary"
   }
 }
