@@ -2,7 +2,7 @@
   "_meta": {
     "generated": "2026-12-22",
     "model": "claude-haiku-4-5-20251001",
-    "total_places": 241
+    "total_places": 248
   },
   "summaries": {
     "russie": {
@@ -2655,6 +2655,83 @@
         "output_tokens": 87
       },
       "en": "Zemio appears in investigations documenting Wagner Group's operational presence and propaganda activities in the Central African Republic. A photograph taken by Wagner operatives at Zemio aerodrome was published by Radio Lengo Songo, a Wagner-funded media outlet, as part of a disinformation campaign targeting Western actors and civil society organizations, illustrating the group's integration of military infrastructure with information warfare operations."
+    },
+    "addis-abeba": {
+      "fr": "Addis-Abeba est mentionnée comme lieu d'un forum économique Russie-Éthiopie en novembre 2024, auquel a participé un responsable russe impliqué dans les opérations du GRU en Afrique. Cette présence s'inscrit dans une stratégie plus large de la Russie de développer ses réseaux d'influence sur le continent africain, notamment pour accéder aux ressources de l'océan Indien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 979,
+        "output_tokens": 80
+      },
+      "en": "Addis-Ababa appears in investigations of Russian intelligence operations targeting the Indian Ocean region and African recruitment networks. A Russian official with prior diplomatic experience attended a Russia-Ethiopia economic forum in the city in November 2024, coinciding with broader GRU activities across multiple African countries and evidence of Russian state engagement in Congo and Madagascar during 2025-2026."
+    },
+    "arctique": {
+      "fr": "Un employé ayant travaillé pour Gazprom dans l'Arctique a été identifié en transit par la Libye vers la République centrafricaine, documentant son parcours sur les réseaux sociaux. Ce déplacement illustre les connexions logistiques entre la base aérienne libyenne d'Al Khadim et les opérations d'extraction de ressources contrôlées par Wagner en Afrique centrale, notamment la mine de Ndassima.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 982,
+        "output_tokens": 70
+      },
+      "en": "A former Gazprom Arctic worker employed by a Russian natural resources extraction entity transited through Libya's al Khadim airbase en route to Wagner-controlled operations in the Central African Republic. The passage traces personnel movement linking Russian resource extraction networks across Arctic origins, Libyan logistics hubs, and African mining operations."
+    },
+    "hongrie": {
+      "fr": "La Hongrie est mentionnée comme terrain d'opérations d'influence du réseau Politology, la branche historique du Wagner Group, avec des cadres de l'organisation impliqués dans la coordination d'opérations ciblées. Les documents piratés révèlent l'implication de responsables du réseau Politology dans la préparation de matériel d'influence destiné à des candidats spécifiques en Hongrie, illustrant les mécanismes de contrôle et de sécurité mis en place par la Russie pour ses opérations d'influence en Europe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 900,
+        "output_tokens": 77
+      },
+      "en": "Hungary served as a target for Politology network operations, the influence branch of the Wagner Group, with leaked documents revealing coordination efforts by Russian operatives including Dmitry Filatov and Alexander Molodiakov who worked on influence campaigns there. The country also features in investigations of the Pravda Network's expanding disinformation activities targeting European audiences."
+    },
+    "indonesie": {
+      "fr": "L'Indonésie figure dans les enquêtes comme un maillon des chaînes d'approvisionnement militaires chinoises contournant les sanctions internationales. Avec le Bangladesh, elle sert de point de transit pour l'acquisition d'armements et de composants technologiques sensibles en provenance d'Europe et des États-Unis, dans un contexte de préparation militaire chinoise parallèle à l'engagement de Pékin auprès de la Russie en Ukraine.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 993,
+        "output_tokens": 59
+      },
+      "en": "Indonesia figures in investigations of Chinese military supply chains circumventing international sanctions. The country serves as a transit hub for acquiring weapons, technologies, and sensitive components from Europe and the United States destined for Chinese defense conglomerates, as international attention focuses on Russia and Gaza."
+    },
+    "soudan-du-sud": {
+      "fr": "Le Soudan du Sud est mentionné dans le contexte d'opérations de la Cour internationale de Justice visant à tracer Joseph Kony, chef de la LRA, dans une région frontalière incluant la RCA, le Soudan du Sud et l'Ouganda. Cette zone géographique apparaît en relation avec des allégations de contacts entre des intermédiaires civils et des groupes armés, exploitées par Politology et relayées par Radio Lengo Songo, médium créé et financé par le Groupe Wagner.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 981,
+        "output_tokens": 72
+      },
+      "en": "South Sudan is mentioned in investigations into Wagner Group operations and Russian disinformation networks in Central Africa. The location appears in the context of armed group activities and international justice efforts, specifically regarding the pursuit of LRA leader Joseph Kony across the Central African Republic, South Sudan, and Uganda by intermediaries working with the International Court of Justice."
+    },
+    "tadjikistan": {
+      "fr": "Le Tadjikistan apparaît comme l'un des pays d'Asie centrale historiquement liés à la Russie, exploité pour le recrutement de soldats étrangers destinés à l'armée russe engagée en Ukraine. Face aux pertes continues liées à la guerre d'usure, la Russie mobilise ses connexions diplomatiques et historiques avec des États comme le Tadjikistan, parallèlement à ses efforts de recrutement en Afrique, au Népal et au Sri Lanka.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 926,
+        "output_tokens": 68
+      },
+      "en": "Tajikistan appears in these investigations as one of Russia's historically linked neighbours exploited for foreign military recruitment. Russia leveraged its historical ties with Tajikistan alongside other Central Asian states and southern countries to source soldiers for its armed forces facing sustained losses in Ukraine, as part of broader recruitment networks targeting foreign nationals."
+    },
+    "maurice": {
+      "fr": "Maurice apparaît comme un point d'ancrage stratégique dans les opérations russes en océan Indien occidental, notamment en lien avec les activités d'influence du GRU en Madagascar et dans la région. Le lieu est également mentionné dans le contexte des réseaux de recrutement russes en Afrique, illustrant comment les tactiques d'engagement militaire s'étendent au-delà du continent africain vers les zones côtières de l'océan Indien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 610,
+        "output_tokens": 50
+      },
+      "en": "Mauritius appears in investigations on Russian recruitment networks and GRU operations targeting the Western Indian Ocean region. The location figures in reports documenting Russian military recruitment tactics in Africa and strategic Russian influence activities in the Indian Ocean gateway zone."
     }
   }
 }

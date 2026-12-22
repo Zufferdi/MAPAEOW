@@ -1,0 +1,1709 @@
+{
+ "names": {
+  "Abidjan": "Abidjan",
+  "Accra": "Accra",
+  "Addis-Abeba": "Addis Ababa",
+  "Aden": "Aden",
+  "Afghanistan": "Afghanistan",
+  "Afrique du Sud": "South Africa",
+  "Aguelhok": "Aguelhok",
+  "Alabuga": "Alabuga",
+  "Alep": "Aleppo",
+  "Alger": "Algiers",
+  "Algérie": "Algeria",
+  "Allemagne": "Germany",
+  "Amachach": "Amachach",
+  "Amman": "Amman",
+  "Anefis": "Anefis",
+  "Angola": "Angola",
+  "Antananarivo": "Antananarivo",
+  "Anéfis": "Anefis",
+  "Arabie saoudite": "Saudi Arabia",
+  "Arctique": "Arctic",
+  "Argentine": "Argentina",
+  "Ariana": "Ariana",
+  "Arlit": "Arlit",
+  "Asie": "Asia",
+  "Autriche": "Austria",
+  "Bahreïn": "Bahrain",
+  "Bali": "Bali",
+  "Baltiysk": "Baltiysk",
+  "Bamako": "Bamako",
+  "Bangassou": "Bangassou",
+  "Bangkok": "Bangkok",
+  "Bangladesh": "Bangladesh",
+  "Bangui": "Bangui",
+  "Barcelone": "Barcelona",
+  "Belgique": "Belgium",
+  "Benghazi": "Benghazi",
+  "Berlin": "Berlin",
+  "Bishkek": "Bishkek",
+  "Biélorussie": "Belarus",
+  "Bolivie": "Bolivia",
+  "Botswana": "Botswana",
+  "Bratislava": "Bratislava",
+  "Bria": "Bria",
+  "Bruxelles": "Brussels",
+  "Budapest": "Budapest",
+  "Bulgarie": "Bulgaria",
+  "Burkina Faso": "Burkina Faso",
+  "Bélarus": "Belarus",
+  "Bénin": "Benin",
+  "Cameroun": "Cameroon",
+  "Canada": "Canada",
+  "Casablanca": "Casablanca",
+  "Chine": "China",
+  "Chișinău": "Chișinău",
+  "Chypre": "Cyprus",
+  "Cité du Vatican": "Vatican City",
+  "Cocody": "Cocody",
+  "Conakry": "Conakry",
+  "Congo": "Congo",
+  "Congo-Brazzaville": "Congo-Brazzaville",
+  "Corée du Nord": "North Korea",
+  "Cuba": "Cuba",
+  "Côte d'Ivoire": "Ivory Coast",
+  "Dakar": "Dakar",
+  "Damas": "Damascus",
+  "Danemark": "Denmark",
+  "Donbass": "Donbas",
+  "Douala": "Douala",
+  "Douentza": "Douentza",
+  "Dubaï": "Dubai",
+  "Espagne": "Spain",
+  "Estonie": "Estonia",
+  "Farcha": "Farcha",
+  "France": "France",
+  "Français": "French",
+  "Gambie": "Gambia",
+  "Gao": "Gao",
+  "Gaza": "Gaza",
+  "Genève": "Geneva",
+  "Ghana": "Ghana",
+  "Golfe": "Gulf",
+  "Gouni-Habé": "Gouni-Habé",
+  "Gourma": "Gourma",
+  "Guinée": "Guinea",
+  "Guinée équatoriale": "Equatorial Guinea",
+  "Géorgie": "Georgia",
+  "Hombori": "Hombori",
+  "Homs": "Homs",
+  "Hong Kong": "Hong Kong",
+  "Hongrie": "Hungary",
+  "Ihosy": "Ihosy",
+  "Inde": "India",
+  "Indonésie": "Indonesia",
+  "Irak": "Iraq",
+  "Iran": "Iran",
+  "Israël": "Israel",
+  "Istanbul": "Istanbul",
+  "Italie": "Italy",
+  "Ivato": "Ivato",
+  "Izhevsk": "Izhevsk",
+  "Japon": "Japan",
+  "Johannesburg": "Johannesburg",
+  "Jordanie": "Jordan",
+  "Jufra": "Jufra",
+  "Kaliningrad": "Kaliningrad",
+  "Kassai": "Kasai",
+  "Kati": "Kati",
+  "Kazakhstan": "Kazakhstan",
+  "Kazan": "Kazan",
+  "Kidal": "Kidal",
+  "Kiev": "Kyiv",
+  "Kirghizistan": "Kyrgyzstan",
+  "Klishchiivka": "Klishchiivka",
+  "Koupéla": "Koupéla",
+  "Krasnodar": "Krasnodar",
+  "Krasnokamensk": "Krasnokamensk",
+  "Kumasi": "Kumasi",
+  "Le Caire": "Cairo",
+  "Le Monde": "Le Monde",
+  "Lettonie": "Latvia",
+  "Liban": "Lebanon",
+  "Libye": "Libya",
+  "Lobaye": "Lobaye",
+  "Lomé": "Lomé",
+  "Londres": "London",
+  "Luxembourg": "Luxembourg",
+  "Lyon": "Lyon",
+  "Macina": "Macina",
+  "Madagascar": "Madagascar",
+  "Madrid": "Madrid",
+  "Malabo": "Malabo",
+  "Mali": "Mali",
+  "Maroc": "Morocco",
+  "Maurice": "Mauritius",
+  "Mauritanie": "Mauritania",
+  "Mersin": "Mersin",
+  "Mexique": "Mexico",
+  "Moldavie": "Moldova",
+  "Molkino": "Molkino",
+  "Mopti": "Mopti",
+  "Moscou": "Moscow",
+  "Moura": "Moura",
+  "Mourmansk": "Murmansk",
+  "Moyen-Orient": "Middle East",
+  "Mozambique": "Mozambique",
+  "Mumbai": "Mumbai",
+  "Muscat": "Muscat",
+  "Ménaka": "Ménaka",
+  "Naltchik": "Nalchik",
+  "Namibie": "Namibia",
+  "Nampala": "Nampala",
+  "Nasiriyah": "Nasiriyah",
+  "Ndanga": "Ndanga",
+  "Nia-Ouro": "Nia-Ouro",
+  "Niamey": "Niamey",
+  "Niger": "Niger",
+  "Nigeria": "Nigeria",
+  "Nigéria": "Nigeria",
+  "Niono": "Niono",
+  "Nord du Mali": "Northern Mali",
+  "Oman": "Oman",
+  "Ouagadougou": "Ouagadougou",
+  "Ouganda": "Uganda",
+  "Ouzbékistan": "Uzbekistan",
+  "Pakistan": "Pakistan",
+  "Palestine": "Palestine",
+  "Paris": "Paris",
+  "Pays-Bas": "Netherlands",
+  "Petropavlovsk-Kamchatsky": "Petropavlovsk-Kamchatsky",
+  "Philippines": "Philippines",
+  "Pologne": "Poland",
+  "Port Harcourt": "Port Harcourt",
+  "Prague": "Prague",
+  "Pyongyang": "Pyongyang",
+  "Pékin": "Beijing",
+  "Qardabiyah": "Qardabiyah",
+  "Qatar": "Qatar",
+  "Rome": "Rome",
+  "Rostov": "Rostov",
+  "Royaume-Uni": "United Kingdom",
+  "Russie": "Russia",
+  "République centrafricaine": "Central African Republic",
+  "République démocratique du Congo": "Democratic Republic of the Congo",
+  "Saint-Pétersbourg": "Saint Petersburg",
+  "Salisbury": "Salisbury",
+  "Sanaa": "Sana'a",
+  "Serma": "Serma",
+  "Seychelles": "Seychelles",
+  "Shanghai": "Shanghai",
+  "Sierra Leone": "Sierra Leone",
+  "Slovaquie": "Slovakia",
+  "Sloviansk": "Sloviansk",
+  "Sochi": "Sochi",
+  "Sofara": "Sofara",
+  "Somalie": "Somalia",
+  "Soudan": "Sudan",
+  "Soudan du Sud": "South Sudan",
+  "Sri Lanka": "Sri Lanka",
+  "Suisse": "Switzerland",
+  "Syrie": "Syria",
+  "Ségou": "Segou",
+  "Sénégal": "Senegal",
+  "Sévaré": "Sevare",
+  "Tadjikistan": "Tajikistan",
+  "Taiwan": "Taiwan",
+  "Tanzanie": "Tanzania",
+  "Taraz": "Taraz",
+  "Tartous": "Tartus",
+  "Tatarstan": "Tatarstan",
+  "Taïwan": "Taiwan",
+  "Tchad": "Chad",
+  "Tchéquie": "Czechia",
+  "Tenenkou": "Tenenkou",
+  "Tenkodogo": "Tenkodogo",
+  "Tessalit": "Tessalit",
+  "Thaïlande": "Thailand",
+  "Tobrouk": "Tobruk",
+  "Togo": "Togo",
+  "Tombouctou": "Timbuktu",
+  "Tripoli": "Tripoli",
+  "Tunisie": "Tunisia",
+  "Turquie": "Turkey",
+  "Téhéran": "Tehran",
+  "Ukraine": "Ukraine",
+  "Urumqi": "Urumqi",
+  "Uzbekistan": "Uzbekistan",
+  "Vatican": "Vatican",
+  "Venezuela": "Venezuela",
+  "Vienne": "Vienna",
+  "Washington": "Washington",
+  "Yémen": "Yemen",
+  "Zambie": "Zambia",
+  "Zemio": "Zemio",
+  "Zimbabwe": "Zimbabwe",
+  "Égypte": "Egypt",
+  "Émirats arabes unis": "United Arab Emirates",
+  "États-Unis": "United States",
+  "États-Unis d'Amérique": "United States of America",
+  "Éthiopie": "Ethiopia"
+ },
+ "notes": {
+  "a7 llc": {
+   "en": "Russian company at the origin of alternative financial architecture to circumvent sanctions; linked to Ilan Shor.",
+   "fr": "Société russe à l'origine d'une architecture financière alternative pour contourner les sanctions ; liée à Ilan Shor."
+  },
+  "abbas djuma": {
+   "en": "Russian journalist active on Telegram (61,000 subscribers in August 2024), remunerated by Africa Politology according to internal archives; sanctioned by the United States.",
+   "fr": "Journaliste russe active sur Telegram (61 000 abonnés en août 2024), rémunérée par Africa Politology selon les archives internes ; sanctionnée par les États-Unis."
+  },
+  "abdoulaye maiga": {
+   "en": "Prime Minister of Mali since 2024 under Assimi Goïta's junta, former spokesperson minister known for his anti-Western rhetoric.",
+   "fr": "Premier ministre du Mali depuis 2024 sous la junte d'Assimi Goïta, ancien ministre porte-parole connu pour ses discours anti-occidentaux."
+  },
+  "abdourahamane tchiani": {
+   "en": "Nigerien general, head of the military junta from the coup d'État of July 26, 2023, president of the National Council for the Safeguard of the Homeland (CNSP).",
+   "fr": "Général nigérien, chef de la junte militaire issue du coup d'État du 26 juillet 2023, président du Conseil National pour la Sauvegarde de la Patrie (CNSP)."
+  },
+  "académie militaire du ministère de la défense": {
+   "en": "School training Russian military intelligence officers (unit 22177), nicknamed the 'Conservatory'.",
+   "fr": "École formant les officiers du renseignement militaire russe (unité 22177), surnommée le « Conservatoire »."
+  },
+  "adama ben diarra": {
+   "en": "Malian pan-Africanist activist pro-junta ('Ben the Brain'), figure in the pro-Russian ecosystem in Bamako.",
+   "fr": "Activiste panafricaniste malien pro-junte ('Ben le Cerveau'), figure de l'écosystème pro-russe à Bamako."
+  },
+  "aeroflot": {
+   "en": "Russian airline whose offices abroad were used as cover for GRU officers (The Insider).",
+   "fr": "Compagnie aérienne russe dont des bureaux à l'étranger ont servi de couverture à des officiers du GRU (The Insider)."
+  },
+  "afri beat": {
+   "en": "News synthesis site created in May 2026 with ZW Today and Zim Daily, attached to the OneClickVisa recruitment infrastructure.",
+   "fr": "Site d'information synthétique créé en mai 2026 avec ZW Today et Zim Daily, rattaché à l'infrastructure de recrutement OneClickVisa."
+  },
+  "afric": {
+   "en": "Association of Free Research and International Cooperation: pro-Russia think tank based in Brussels, linked to the Prigozhin ecosystem, active in producing pseudo-academic pro-Wagner discourse in Africa.",
+   "fr": "Association of Free Research and International Cooperation : think tank pro-russe basé à Bruxelles, lié à l'écosystème Prigojine, actif dans la production de discours pseudo-académiques pro-Wagner en Afrique."
+  },
+  "africa corps": {
+   "en": "Russian paramilitary force created in late 2023 under the supervision of the Ministry of Defense and GRU to take over Wagner's African operations (Mali, Burkina Faso, Niger, Central African Republic, Libya).",
+   "fr": "Force paramilitaire russe créée fin 2023 sous la tutelle du ministère de la Défense et du GRU pour reprendre les opérations africaines de Wagner (Mali, Burkina Faso, Niger, Centrafrique, Libye)."
+  },
+  "africa initiative": {
+   "en": "Russian news agency launched in 2023, post-Wagner influence front, based in Moscow with correspondents in Africa.",
+   "fr": "Agence de presse russe lancée en 2023, vitrine d'influence post-Wagner, basée à Moscou avec correspondants en Afrique."
+  },
+  "africa politology": {
+   "en": "Front company linked to the Prigozhin / Concord ecosystem, active in Central African Republic and Mali for influence operations.",
+   "fr": "Société écran liée à l'écosystème Prigojine / Concord, active en Centrafrique et au Mali pour des opérations d'influence."
+  },
+  "afrik times": {
+   "en": "Site and page of the GPCI network, created in a coordinated manner with other media on the same IP addresses.",
+   "fr": "Site et page du réseau GPCI, créés de façon coordonnée avec d'autres médias sur les mêmes adresses IP."
+  },
+  "afrin records": {
+   "en": "Local organization emerging from the African Initiative program, tasked with promoting a favorable image of Moscow.",
+   "fr": "Organisation locale née du programme d'African Initiative, chargée de promouvoir une image favorable de Moscou."
+  },
+  "afrique media": {
+   "en": "Pan-African TV channel based in Yaoundé (Cameroon), recognized for pro-Russian and anti-Western positions. Main audiovisual relay of pro-Wagner discourse in francophone Africa.",
+   "fr": "Chaîne TV pan-africaine basée à Yaoundé (Cameroun), reconnue pour ses positions pro-russes et anti-occidentales. Principal relais audiovisuel du discours pro-Wagner en Afrique francophone."
+  },
+  "agat llc": {
+   "en": "Company headed by Lyubov Prigozhin (Prigozhin's mother), linked by the same phone number to Wagner's logistics company network.",
+   "fr": "Société dirigée par Lioubov Prigojina (mère de Prigojine), reliée par un même numéro de téléphone au réseau de sociétés logistiques de Wagner."
+  },
+  "agence malagasy de presse": {
+   "en": "Malagasy press agency, mentioned in investigations into Russian influence operations during the 2018 elections in Madagascar.",
+   "fr": "Agence de presse malgache, mentionnée dans les enquêtes sur les opérations d'influence russes lors des élections 2018 à Madagascar."
+  },
+  "ahoua don mello": {
+   "en": "Ivorian political figure close to Laurent Gbagbo, presented as vice-president of the BRICS, supporter of pro-Russian networks in Côte d'Ivoire.",
+   "fr": "Personnalité politique ivoirienne proche de Laurent Gbagbo, présentée comme vice-président des BRICS, soutien de réseaux pro-russes en Côte d'Ivoire."
+  },
+  "aimons notre afrique": {
+   "en": "NGO founded in 2011 by Harouna Douamba in Côte d'Ivoire, very likely financed by Lobaye Invest (Wagner); propaganda channel of the GPCI network.",
+   "fr": "ONG fondée en 2011 par Harouna Douamba en Côte d'Ivoire, très probablement financée par Lobaye Invest (Wagner) ; canal de propagande du réseau GPCI."
+  },
+  "aka kossougro": {
+   "en": "Directs URPANAF-CI, Ivorian branch of a pro-Russian pan-Africanist network.",
+   "fr": "Dirige l'URPANAF-CI, branche ivoirienne d'un réseau panafricaniste pro-russe."
+  },
+  "al jabri general trading investment": {
+   "en": "Yemeni company managing a human trafficking network of men sent to fight for Russia, owned by a former Houthi commander; sanctioned by the United States.",
+   "fr": "Société yéménite gérant un réseau de trafic d'hommes envoyés combattre pour la Russie, propriété d'un ancien commandant houthi ; sanctionnée par les États-Unis."
+  },
+  "al-ejri": {
+   "en": "Deputy spokesperson of the Houthis, has made multiple trips to Moscow since 2022.",
+   "fr": "Porte-parole adjoint des Houthis, multiplie depuis 2022 les déplacements à Moscou."
+  },
+  "al-qaeda": {
+   "en": "International jihadist network to which JNIM is affiliated in the Sahel.",
+   "fr": "Réseau djihadiste international auquel est affilié le JNIM au Sahel."
+  },
+  "alabuga polytech": {
+   "en": "Training facility in the Alabuga special economic zone; dating applications were used to attract African students, who were also sent to train in Iran.",
+   "fr": "Établissement de formation de la ZES d'Alabuga ; des applications de rencontre ont servi à y attirer des étudiants africains, envoyés aussi se former en Iran."
+  },
+  "alabuga start": {
+   "en": "Recruitment campaign for the Alabuga special economic zone, presented as a professional mobility offer but supplying military drone production.",
+   "fr": "Campagne de recrutement de la zone économique spéciale d'Alabuga, présentée comme une offre de mobilité professionnelle mais alimentant la production de drones militaires."
+  },
+  "aleksandr shabalin": {
+   "en": "Russian warship that escorted the Mikhail Britnev cargo to Lomé in 2026.",
+   "fr": "Navire de guerre russe qui a escorté le cargo Mikhail Britnev jusqu'à Lomé en 2026."
+  },
+  "alexander dugin": {
+   "en": "Russian ideologue of Eurasianism, intellectual figure close to the Kremlin, claimed mentor of several figures in pro-Russian discourse in Africa and Europe.",
+   "fr": "Idéologue russe de l'eurasisme, figure intellectuelle proche du Kremlin, mentor revendiqué de plusieurs cadres du discours pro-russe en Afrique et en Europe."
+  },
+  "alexander ivanov": {
+   "en": "Director of the Community of Officers for International Security (COSI), a front for Russian 'instructors' training Central African forces.",
+   "fr": "Directeur de la Communauté des officiers pour la sécurité internationale (COSI), vitrine des « instructeurs » russes formant les forces centrafricaines."
+  },
+  "alexander kinshak": {
+   "en": "Director of Middle East and Africa Affairs, member of the Russian delegation to Yemen in October 2024.",
+   "fr": "Directeur des affaires du Moyen-Orient et de l'Afrique, membre de la délégation russe au Yémen en octobre 2024."
+  },
+  "alexander lukashenko": {
+   "en": "President of Belarus since 1994, Vladimir Putin's principal ally in Eastern Europe. Mediated the end of the Wagner mutiny in June 2023.",
+   "fr": "Président de Biélorussie depuis 1994, principal allié de Vladimir Poutine en Europe orientale. A médié l'arrêt de la mutinerie Wagner en juin 2023."
+  },
+  "alexander molodiakov": {
+   "en": "Project director at Politology, suspected internally of being behind the document leak.",
+   "fr": "Directeur de projet chez Politology, soupçonné en interne d'être à l'origine de la fuite de documents."
+  },
+  "alexander novak": {
+   "en": "Russian Deputy Prime Minister, present at meetings with Malagasy and Congolese leaders in 2026.",
+   "fr": "Vice-Premier ministre russe, présent aux rencontres avec les dirigeants malgaches et congolais en 2026."
+  },
+  "alexander prokhorov": {
+   "en": "Director of Intertechtrade, with no trace in Russian administrative databases (passport never used): typical profile of a front man.",
+   "fr": "Directeur d'Intertechtrade, sans aucune trace dans les bases de l'administration russe (passeport jamais utilisé) : profil typique de prête-nom."
+  },
+  "alexander zalichev": {
+   "en": "Russian shooting champion and sniper, listed as Wagner mercenary in Central Africa; photographed alongside Dmitri Sytyi and Evgeny Kopot.",
+   "fr": "Champion de tir et tireur d'élite russe, listé comme mercenaire de Wagner en Centrafrique ; photographié aux côtés de Dimitri Sytyi et d'Evgeny Kopot."
+  },
+  "alexander zaytsev": {
+   "en": "Belarusian businessman in Lukashenko's circle, former co-owner of the Bremino group; sanctioned in 2021.",
+   "fr": "Homme d'affaires biélorusse du cercle de Loukachenko, ancien copropriétaire du groupe Bremino ; sanctionné en 2021."
+  },
+  "alexander zingman": {
+   "en": "Belarusian businessman active in Africa (Aftrade). Presented as decisive in the Togo-Russia rapprochement and in Russian financial arrangements in Madagascar.",
+   "fr": "Homme d'affaires biélorusse actif en Afrique (Aftrade). Présenté comme décisif dans le rapprochement Togo-Russie et dans les montages financiers russes à Madagascar."
+  },
+  "alexei orekhov": {
+   "en": "Russian general, close to Andrei Averianov, director of the Main Directorate for International Military Cooperation (GUMVS).",
+   "fr": "Général russe, proche d'Andreï Averianov, directeur de la Direction principale de la coopération militaire internationale (GUMVS)."
+  },
+  "alexey oleksin": {
+   "en": "Belarusian businessman in Lukashenko's circle, former co-owner of the Bremino group; sanctioned in 2021.",
+   "fr": "Homme d'affaires biélorusse du cercle de Loukachenko, ancien copropriétaire du groupe Bremino ; sanctionné en 2021."
+  },
+  "alghabass ag intallah": {
+   "en": "Tuareg leader, heads the Azawad Liberation Front (FLA), whose coalition with JNIM leads the attacks of April 2026 against the Malian army and Africa Corps.",
+   "fr": "Chef touareg, dirige le Front de libération de l'Azawad (FLA), dont la coalition avec le JNIM mène les attaques d'avril 2026 contre l'armée malienne et Africa Corps."
+  },
+  "alice ndiaye": {
+   "en": "Malagasy Foreign Minister; led in April 2026 a tour of the SECREN shipyard with Russian embassy officials.",
+   "fr": "Ministre malgache des Affaires étrangères ; a conduit en avril 2026 une visite du chantier naval SECREN avec des responsables de l'ambassade de Russie."
+  },
+  "aliou tounkara": {
+   "en": "Member of the Malian National Transitional Council, director of the Russian House of Bamako, which he transformed into a public affairs venue.",
+   "fr": "Membre du Conseil national de transition malien, directeur de la Maison russe de Bamako, qu'il transforme en lieu d'affaires publiques."
+  },
+  "alliance des etats du sahel": {
+   "en": "Confederation of Mali, Burkina Faso and Niger, allied with Moscow.",
+   "fr": "Confédération du Mali, du Burkina Faso et du Niger, alliée de Moscou."
+  },
+  "amitié burkina russie": {
+   "en": "Activist group member of the SOTOVPOA coalition.",
+   "fr": "Groupe militant membre de la coalition SOTOVPOA."
+  },
+  "anastasia samarkina": {
+   "en": "Chief Executive Officer of Bureau Legint, appointed by Viktor Boyarkin (distant relative of his wife) to ensure its public and diplomatic facade.",
+   "fr": "Directrice générale du Bureau Legint, nommée par Viktor Boyarkin (parente éloignée de son épouse) pour en assurer la façade publique et diplomatique."
+  },
+  "anastasie naneth yakoïma": {
+   "en": "Director of a company registered the same day as Diamville in the Central African register (March 2019).",
+   "fr": "Directrice d'une société enregistrée le même jour que Diamville au registre centrafricain (mars 2019)."
+  },
+  "andrey andreev": {
+   "en": "Russian Ambassador to Madagascar, who organized in October 2025 a meeting with new president Randrianirina.",
+   "fr": "Ambassadeur de Russie à Madagascar, qui organise en octobre 2025 une rencontre avec le nouveau président Randrianirina."
+  },
+  "andrey averyanov": {
+   "en": "Russian general from the GRU, presumed head of unit 29155 and coordinator of Africa Corps since 2023.",
+   "fr": "Général russe du GRU, dirigeant présumé de l'unité 29155 et coordinateur de l'Africa Corps depuis 2023."
+  },
+  "andrey gromov": {
+   "en": "Founder in 2020 of GR Group, international public relations and lobbying agency serving Russian interests in Africa.",
+   "fr": "Fondateur en 2020 de GR Group, agence de relations publiques et de lobbying international au service d'intérêts russes en Afrique."
+  },
+  "andrey ivanov": {
+   "en": "Member of the Wagner team that entered Mali in 2021, tasked with negotiating access to gold mines; he took command of the battalion in Mali after the defeat at Tin Zaouatine (2024). Sanctioned by the U.S. Treasury in June 2023 for this role with the junta.",
+   "fr": "Membre de l'équipe Wagner entrée au Mali en 2021, chargé de négocier l'accès aux mines d'or ; il prend la tête du bataillon au Mali après la défaite de Tin Zaouatine (2024). Sanctionné par le Trésor américain en juin 2023 pour ce rôle auprès de la junte."
+  },
+  "anton papshev": {
+   "en": "Russian navy captain presented as one of the Africa Corps leaders in Madagascar.",
+   "fr": "Capitaine de vaisseau russe présenté comme l'un des responsables de l'Africa Corps à Madagascar."
+  },
+  "arina evgenyevna blishchenko": {
+   "en": "Linked to OneClickVisa on employment sites; director and shareholder of Konsul Group LLC.",
+   "fr": "Liée à OneClickVisa sur des sites d'emploi ; directrice et actionnaire de Konsul Group LLC."
+  },
+  "armée populaire de libération": {
+   "en": "Chinese military, founder of Poly Technologies, which purchases military technology transfer from Russia.",
+   "fr": "Armée chinoise, fondatrice de Poly Technologies, qui achète du transfert de technologie militaire en Russie."
+  },
+  "arouna nikiéma": {
+   "en": "Burkinabè businessman heading BSS Holding.",
+   "fr": "Homme d'affaires burkinabè à la tête de BSS Holding."
+  },
+  "artem kureev": {
+   "en": "Russian executive in the Prigozhin ecosystem (Africa Politology) in Central Africa; presented by the EU, which sanctioned him in December 2024, as an FSB agent involved in disinformation campaigns.",
+   "fr": "Cadre russe de l'écosystème Prigojine (Africa Politology) en Centrafrique ; présenté par l'UE, qui l'a sanctionné en décembre 2024, comme agent du FSB impliqué dans des campagnes de désinformation."
+  },
+  "artem tolmachev": {
+   "en": "First commercial director of Bois Rouge, formerly employed by two of Prigozhin's companies (Service K, M-Finance).",
+   "fr": "Premier directeur commercial de Bois Rouge, passé par deux sociétés de Prigojine (Service K, M-Finance)."
+  },
+  "artem vitalievich gorniy": {
+   "en": "One of the three leaders of the Africa Politology network, who served in Sudan with Wagner; notably manages the relocation of the organization's offices to Saint Petersburg in 2024.",
+   "fr": "L'un des trois dirigeants du réseau Africa Politology, passé par le Soudan avec Wagner ; il gère notamment le déménagement des bureaux de l'organisation à Saint-Pétersbourg en 2024."
+  },
+  "artur tevosyan": {
+   "en": "Politology coordinator in Central African Republic, in charge of media. Born in 1998, lived in France; uses several identities (Arthur Mirzoian, Arthur Miroy, 'Arthur Nerimbaud').",
+   "fr": "Coordinateur de Politology en Centrafrique, chargé des médias. Né en 1998, a vécu en France ; utilise plusieurs identités (Arthur Mirzoian, Arthur Miroy, « Arthur Nerimbaud »)."
+  },
+  "artur zhitsov": {
+   "en": "Member of the Africa Corps training team in Madagascar in 2026, identified by INPACT under his pseudonyms Artemi Polochenkov and Artemi Georgiev.",
+   "fr": "Membre de l'équipe de formation de l'Africa Corps à Madagascar en 2026, identifié par INPACT sous ses pseudonymes Artemi Polochenkov et Artemi Georgiev."
+  },
+  "arus": {
+   "en": "Russian engineering company active in Madagascar since November 2025.",
+   "fr": "Entreprise russe d'ingénierie active à Madagascar depuis novembre 2025."
+  },
+  "assimi goita": {
+   "en": "Head of the Malian military junta resulting from the 2020 coup, president of the transition.",
+   "fr": "Chef de la junte militaire malienne issue du coup d'État de 2020, président de la transition."
+  },
+  "axian group": {
+   "en": "Private group member of Madagascar's historic oil consortium, sidelined by the creation of the SPM.",
+   "fr": "Groupe privé membre du consortium pétrolier historique de Madagascar, écarté par la création de la SPM."
+  },
+  "bancroft": {
+   "en": "American private military company present in Central Africa since a security agreement; priority target of Politology campaigns.",
+   "fr": "Société militaire privée américaine présente en Centrafrique depuis un accord de sécurité ; cible prioritaire des campagnes de Politology."
+  },
+  "barkhane": {
+   "en": "French military operation in the Sahel (2014-2022) whose departure from Mali preceded Wagner's arrival.",
+   "fr": "Opération militaire française au Sahel (2014-2022) dont le départ du Mali précède l'arrivée de Wagner."
+  },
+  "barrick gold": {
+   "en": "Canadian mining group targeted in Mali by a crackdown against foreign companies (arrest of executives).",
+   "fr": "Groupe minier canadien visé au Mali par une répression contre les compagnies étrangères (arrestation de cadres)."
+  },
+  "bashar al-assad": {
+   "en": "President of the Syrian Arab Republic from 2000 to December 2024, major Russian ally with whom Russia intervened militarily from 2015 onwards (with Wagner engagement).",
+   "fr": "Président de la République arabe syrienne de 2000 à décembre 2024, allié majeur de la Russie qui est intervenue militairement à ses côtés à partir de 2015 (avec engagement de Wagner)."
+  },
+  "bienvenu patrick setem bonguende": {
+   "en": "Official Central African director of Diamville according to the commercial register, presented as Wagner's front man.",
+   "fr": "Directeur officiel centrafricain de Diamville selon le registre du commerce, présenté comme prête-nom de Wagner."
+  },
+  "bienvenu zokoué": {
+   "en": "Director General of the Central African police, regular interlocutor of Vitali Perfilev according to Jeune Afrique.",
+   "fr": "Directeur général de la police centrafricaine, interlocuteur régulier de Vitali Perfilev selon Jeune Afrique."
+  },
+  "bison agro machinery": {
+   "en": "Zimbabwean subsidiary of Aftrade (Alexandre Zingman), visited by Andry Rajoelina in 2024.",
+   "fr": "Filiale zimbabwéenne d'Aftrade (Alexandre Zingman), visitée par Andry Rajoelina en 2024."
+  },
+  "boris alexandrovich malikov": {
+   "en": "Russian national publishing recruitment offers for the Russian army on Kenyan WhatsApp groups; claims to be linked to the FSB, which INPACT denies.",
+   "fr": "Ressortissant russe publiant des offres d'engagement dans l'armée russe sur des groupes WhatsApp kényans ; se dit lié au FSB, ce qu'INPACT dément."
+  },
+  "boris titov": {
+   "en": "Ombudsman for Russian entrepreneurs with the Kremlin, link between Russian business circles and economic cooperation with African juntas.",
+   "fr": "Ombudsman des entrepreneurs russes auprès du Kremlin, lien entre milieux d'affaires russes et coopération économique avec les juntes africaines."
+  },
+  "brace kakpayen": {
+   "en": "Central African deputy, chairman of the legislation commission; wrote to the U.S. Congress following the campaign against Joseph Figueira.",
+   "fr": "Député centrafricain, président de la commission de législation ; a écrit au Congrès américain dans le sillage de la campagne contre Joseph Figueira."
+  },
+  "bss holding": {
+   "en": "Burkinabè conglomerate of security services directed by Arouna Nikiéma, suspected of serving as a support office for GPCI.",
+   "fr": "Conglomérat burkinabè de services de sécurité dirigé par Harouna Nikiéma, soupçonné d'avoir servi de bureau de soutien au GPCI."
+  },
+  "bureau legint": {
+   "en": "Commercial front of the GRU according to INPACT, led by Viktor Boyarkin and publicly presented by Anastasia Samarkina.",
+   "fr": "Façade commerciale du GRU selon INPACT, pilotée par Viktor Boyarkin et présentée publiquement par Anastasia Samarkina."
+  },
+  "burval se": {
+   "en": "Company of the BSS Holding consortium linked to GPCI network content.",
+   "fr": "Société du consortium BSS Holding liée à des contenus du réseau GPCI."
+  },
+  "capsat": {
+   "en": "Malayan elite military unit, led by Michaël Randrianirina, which seized power in October 2025 after Rajoelina's departure.",
+   "fr": "Unité militaire d'élite malgache, dirigée par Michaël Randrianirina, qui a pris le pouvoir en octobre 2025 après le départ de Rajoelina."
+  },
+  "catrosa reactiv": {
+   "en": "Russian chemical company of the Oleinikova family, recipient of at least 36 shipments of sanctioned chemical products from Spain (2022-2024).",
+   "fr": "Société chimique russe de la famille Oleinikova, destinataire d'au moins 36 expéditions de produits chimiques sanctionnés depuis l'Espagne (2022-2024)."
+  },
+  "cedeao": {
+   "en": "Economic Community of West African States, from which AES countries withdrew.",
+   "fr": "Communauté économique des États de l'Afrique de l'Ouest, dont se sont retirés les pays de l'AES."
+  },
+  "cetc international": {
+   "en": "Chinese defense electronics company associated with technology transfers coordinated by Rosoboronexport.",
+   "fr": "Société chinoise d'électronique de défense associée aux transferts de technologie coordonnés par Rosoboronexport."
+  },
+  "china poly group": {
+   "en": "Chinese state conglomerate (over 2,600 subsidiaries) of which Poly Technologies is a dependent.",
+   "fr": "Conglomérat d'État chinois (plus de 2 600 filiales) dont dépend Poly Technologies."
+  },
+  "cicausac": {
+   "en": "Central African committee for oversight of American activities, mobilized by Politology against Bancroft and in the Figueira affair.",
+   "fr": "Comité centrafricain de surveillance des activités américaines, mobilisé par Politology contre Bancroft et dans l'affaire Figueira."
+  },
+  "citizens alliance for north korean human rights": {
+   "en": "South Korean NGO, author of the 'Sailing Sanctions' report on North Korean mineral trade.",
+   "fr": "ONG sud-coréenne, autrice du rapport « Sailing Sanctions » sur le commerce des minerais nord-coréens."
+  },
+  "cma": {
+   "en": "Coalition of armed groups in northern Mali, signatory to the Algiers agreement of 2015; its circulation axes are found in contact with Wagner positions after Barkhane's departure.",
+   "fr": "Coalition de groupes armés du nord du Mali, signataire de l'accord d'Alger de 2015 ; ses axes de circulation se retrouvent au contact des positions de Wagner après le départ de Barkhane."
+  },
+  "coalition afrique engagée": {
+   "en": "Organization created by Harouna Douamba, attached to the GPCI network.",
+   "fr": "Organisation créée par Harouna Douamba, rattachée au réseau GPCI."
+  },
+  "collectif des leaders panafricains": {
+   "en": "Burkinabe organization that called for the arrival of the Wagner group as early as August 2023.",
+   "fr": "Organisation burkinabè qui appelle dès août 2023 à l'arrivée du groupe Wagner."
+  },
+  "commission nationale des droits de lhomme du mali": {
+   "en": "Malian institution whose statements on civilian killings in 2022 (including Gouni-Habé) are analyzed by AEOW: it praises the army for opening an investigation, in a chronology deemed confusing.",
+   "fr": "Institution malienne dont les communiqués sur les tueries de civils de 2022 (dont Gouni-Habé) sont analysés par AEOW : elle y félicite l'armée d'avoir ouvert une enquête, dans une chronologie jugée confuse."
+  },
+  "communauté des officiers pour la sécurité internationale": {
+   "en": "Structure headed by Alexander Ivanov serving as a front for Wagner 'instructors' in Central Africa; sanctioned (OFAC, United Kingdom).",
+   "fr": "Structure dirigée par Alexander Ivanov servant de façade aux « instructeurs » russes de Wagner en Centrafrique ; sanctionnée (OFAC, Royaume-Uni)."
+  },
+  "complexe sancu sl": {
+   "en": "Spanish company of the Oleinikova family, used to ship chemical products to Russia.",
+   "fr": "Société espagnole de la famille Oleinikova, utilisée pour expédier des produits chimiques vers la Russie."
+  },
+  "concord llc": {
+   "en": "Company of which Yevgeny Prigozhin is the ultimate beneficial owner, linked to Wagner's logistics network by the same phone number.",
+   "fr": "Société dont Evgueni Prigojine est le bénéficiaire ultime, reliée au réseau logistique de Wagner par un même numéro de téléphone."
+  },
+  "concord management consulting llc": {
+   "en": "Flagship company of Prigozhin's Concord holding; Pavel Prigozhin transfers a stake there via a trust in November 2023.",
+   "fr": "Société phare de la holding Concord de Prigojine ; Pavel Prigojine y transfère une participation via un trust en novembre 2023."
+  },
+  "cour pénale internationale": {
+   "en": "International court of justice in The Hague, recurring target of Politology campaigns, notably around the Figueira case in Central African Republic.",
+   "fr": "Juridiction internationale de La Haye, cible récurrente des campagnes de Politology, notamment autour de l'affaire Figueira en Centrafrique."
+  },
+  "cpc": {
+   "en": "Central African rebel coalition formed in late 2020 around François Bozizé, fought by FACA and Wagner.",
+   "fr": "Coalition rebelle centrafricaine formée fin 2020 autour de François Bozizé, combattue par les FACA et Wagner."
+  },
+  "da i tochka": {
+   "en": "Moscow-based company designated as operator of data from a recruitment form linked to OneClickVisa (personaindex.ru).",
+   "fr": "Société moscovite désignée comme opérateur des données d'un formulaire de recrutement lié à OneClickVisa (personaindex.ru)."
+  },
+  "danon eric": {
+   "en": "Directs SOPA-CI and the JEPA-CI group, pro-Russian pan-Africanist networks in Côte d'Ivoire.",
+   "fr": "Dirige la SOPA-CI et le groupe JEPA-CI, réseaux panafricanistes pro-russes en Côte d'Ivoire."
+  },
+  "denis gennadevitch suprunov": {
+   "en": "Former legionnaire, head of Wagner group operations in Central African Republic according to the investigation.",
+   "fr": "Ancien légionnaire, chef des opérations du groupe Wagner en Centrafrique selon l'enquête."
+  },
+  "denis pavlov": {
+   "en": "SVR agent, previously stationed in Europe (Geneva). Arrived in Bangui in September 2023, he resumes the security partnership with the Central African police and embodies the SVR's takeover of Wagner's influence apparatus.",
+   "fr": "Agent du SVR, auparavant en poste en Europe (Genève). Arrivé à Bangui en septembre 2023, il reprend le partenariat de sécurité avec la police centrafricaine et incarne la prise de contrôle par le SVR de l'appareil d'influence de Wagner."
+  },
+  "denis sassou nguesso": {
+   "en": "President of the Republic of the Congo; the Africa Corps has provided his security since at least January 2025.",
+   "fr": "Président de la République du Congo ; l'Africa Corps assure sa sécurité depuis au moins janvier 2025."
+  },
+  "denis shchukin": {
+   "en": "Co-founder with Mikhail Zvintchouk of Rybar, Telegram channel turned Russian military media organization.",
+   "fr": "Cofondateur avec Mikhaïl Zvintchouk de Rybar, chaîne Telegram devenue organisation médiatique militaire russe."
+  },
+  "denis vladimirovich alexandrov": {
+   "en": "Presented as instructor at the training center, contact listed on recruitment letters for African recruits.",
+   "fr": "Présenté comme instructeur du centre de formation, contact indiqué sur les lettres d'enrôlement des recrues africaines."
+  },
+  "dennis volkoff": {
+   "en": "Russian purchasing manager recruited by Catrosa, based in Thailand.",
+   "fr": "Responsable des achats russe recruté par Catrosa, basé en Thaïlande."
+  },
+  "diamville": {
+   "en": "Diamond exporting company linked to Wagner / Prigozhin in Central African Republic.",
+   "fr": "Société exportatrice de diamants liée à Wagner / Prigojine en Centrafrique."
+  },
+  "dimitri sytyi": {
+   "en": "Executive in the Prigozhin ecosystem in Central African Republic, head of Africa Politology and the Russian House in Bangui.",
+   "fr": "Cadre de l'écosystème Prigojine en Centrafrique, responsable d'Africa Politology et de la Russian House à Bangui."
+  },
+  "dimtri muraviev": {
+   "en": "Chemist, former professor at Autonomous University of Barcelona, co-founder of Catrosa with his spouse.",
+   "fr": "Chimiste, ancien professeur à l'Université autonome de Barcelone, cofondateur de Catrosa avec son épouse."
+  },
+  "dina trumm": {
+   "en": "Cited as making payments to pro-Russian Telegram accounts on behalf of Africa Politology.",
+   "fr": "Citée comme effectuant, pour Africa Politology, des paiements à des comptes Telegram pro-russes."
+  },
+  "direction générale de la police nationale centrafricaine": {
+   "en": "Partner in the Russian security apparatus in the Central African Republic, management transferred to Denis Pavlov (SVR) after 2023.",
+   "fr": "Partenaire du dispositif sécuritaire russe en RCA, dont la gestion passe à Denis Pavlov (SVR) après 2023."
+  },
+  "dirpa": {
+   "en": "Information and Public Relations Directorate of the Malian Army, main official communication channel of the junta on military operations.",
+   "fr": "Direction de l'Information et des Relations Publiques de l'Armée malienne, principal canal de communication officielle de la junte sur les opérations militaires."
+  },
+  "dmitri utkin": {
+   "en": "Former GRU officer, co-founder and military commander of Wagner; died with Prigozhin in the plane crash of August 23, 2023.",
+   "fr": "Ancien officier du GRU, cofondateur et commandant militaire de Wagner ; mort avec Prigojine dans le crash d'avion du 23 août 2023."
+  },
+  "dmitry faddeev": {
+   "en": "SVR officer identified in the investigation into the takeover of Africa Politology by Russian foreign intelligence.",
+   "fr": "Officier du SVR identifié dans l'enquête sur la prise de contrôle d'Africa Politology par le renseignement extérieur russe."
+  },
+  "dmitry filatov": {
+   "en": "Politology executive (special projects analyst in 2025), suspected internally of being behind the document leak.",
+   "fr": "Cadre de Politology (analyste de projets spéciaux en 2025), soupçonné en interne d'être à l'origine de la fuite de documents."
+  },
+  "dmitry savelyev": {
+   "en": "Deputy to the Duma, present at the signing of the agreement with Rossotrudnichestvo to open partner Russian Houses (April 2024).",
+   "fr": "Député à la Douma, présent à la signature de l'accord avec Rossotrudnichestvo pour ouvrir des Maisons russes partenaires (avril 2024)."
+  },
+  "dmitry zamulevich": {
+   "en": "Co-owner of Vlate Logistik; sanctioned by the EU.",
+   "fr": "Copropriétaire de Vlate Logistik ; sanctionné par l'UE."
+  },
+  "donald trump": {
+   "en": "47th President of the United States, inaugurated in January 2025; cited in the context of relations between Washington and Moscow.",
+   "fr": "47e président des États-Unis, investi en janvier 2025 ; cité dans le contexte des relations entre Washington et Moscou."
+  },
+  "duduzile zuma-sambudla": {
+   "en": "Daughter of former South African president Jacob Zuma, resigned from Parliament following accusations of facilitating recruitment for the Russian army.",
+   "fr": "Fille de l'ex-président sud-africain Jacob Zuma, démissionnaire du Parlement après des accusations d'avoir facilité des recrutements pour l'armée russe."
+  },
+  "edward kamau gituku": {
+   "en": "Manager of the partnership between two Kenyan fake employment agencies recruiting for the Russian army; arrested by Kenyan police.",
+   "fr": "Gérant du partenariat entre deux agences kényanes de faux emplois recrutant pour l'armée russe ; arrêté par la police kényane."
+  },
+  "eigs": {
+   "en": "Sahel branch of the Islamic State group (former Islamic State in the Greater Sahara), active in Niger, Mali and Burkina Faso since 2015, rival of JNIM.",
+   "fr": "Branche sahélienne du groupe État islamique (ancien État islamique au Grand Sahara), active au Niger, au Mali et au Burkina Faso depuis 2015, rivale du JNIM."
+  },
+  "elena boychuk": {
+   "en": "Professor at Yaroslavl State University, main resource person for Russian university cooperation in Côte d'Ivoire.",
+   "fr": "Professeure de l'Université d'État de Iaroslavl, principale personne-ressource de la coopération universitaire russe en Côte d'Ivoire."
+  },
+  "elena branson": {
+   "en": "Russian-American, founder of the compatriots network whose American branch closed in 2021; accused by the FBI in 2022 of working for the GRU.",
+   "fr": "Russo-Américaine, fondatrice du réseau de compatriotes dont la branche américaine a fermé en 2021 ; accusée par le FBI en 2022 de travailler pour le GRU."
+  },
+  "emile parfait simb": {
+   "en": "Cameroonian businessman (media, cryptocurrency) whose structures relay Russian communications.",
+   "fr": "Homme d'affaires camerounais (médias, cryptomonnaie) dont les structures relaient la communication russe."
+  },
+  "enangue holding": {
+   "en": "Cameroonian structure led by Michel Ateba, key actor in promoting departures to Russia; sanctioned by the United Kingdom.",
+   "fr": "Structure camerounaise dirigée par Michel Ateba, acteur clé de la promotion des départs vers la Russie ; sanctionnée par le Royaume-Uni."
+  },
+  "eulalie yvette bodosoa": {
+   "en": "Malagasy political figure, co-founder of the pro-Russian party RPMU.",
+   "fr": "Personnalité politique malgache, cofondatrice du parti pro-russe RPMU."
+  },
+  "evegeniy krahotin": {
+   "en": "Co-owner of Vlate Logistik after 2020.",
+   "fr": "Copropriétaire de Vlate Logistik après 2020."
+  },
+  "eveguenya tikhonova": {
+   "en": "Directs the Russian House integrated into the Center for Public Diplomacy in Burkina Faso.",
+   "fr": "Dirige la Maison russe intégrée au Centre de diplomatie publique au Burkina Faso."
+  },
+  "evgeny kopot": {
+   "en": "Political communication expert, assistant and translator to Dmitri Sytyi in Central Africa; sanctioned by the United Kingdom (CAR regime).",
+   "fr": "Expert en communication politique, assistant et traducteur de Dimitri Sytyi en Centrafrique ; sanctionné par le Royaume-Uni (régime RCA)."
+  },
+  "evgeny prigozhin": {
+   "en": "Founder of Wagner Group and Concord Catering. Architect of the Internet Research Agency (Olgino). Died in a plane crash on August 23, 2023, two months after his mutiny against Russian military command.",
+   "fr": "Fondateur de Wagner Group et de Concord Catering. Architecte de l'Internet Research Agency (Olgino). Mort dans un crash d'avion le 23 août 2023, deux mois après sa mutinerie contre le commandement militaire russe."
+  },
+  "evgeny primakov": {
+   "en": "Grandson of former Russian Prime Minister Yevgeny Primakov; headed Rossotrudnichestvo from 2020 onwards (presented as former agency chief by the EU in September 2026).",
+   "fr": "Petit-fils de l'ancien Premier ministre russe Evgueni Primakov ; a dirigé Rossotrudnichestvo à partir de 2020 (présenté comme ancien chef de l'agence par l'UE en septembre 2026)."
+  },
+  "evgenya pavlova": {
+   "en": "Wife of Denis Pavlov (née Merinova), worked with him in Geneva and held administrative positions within FSB unit 35690 according to Russian databases.",
+   "fr": "Épouse de Denis Pavlov (née Merinova), a travaillé avec lui à Genève et occupé des fonctions administratives au sein de l'unité 35690 du FSB selon des bases de données russes."
+  },
+  "evro polis": {
+   "en": "Shell company linked to Prigozhin, identified in oil and gas contracts in Syria (Wagner cash payments recovered from recaptured fields).",
+   "fr": "Société écran liée à Prigojine, identifiée dans les contrats pétroliers et gaziers en Syrie (paiement Wagner en cash récupéré sur les champs reconquis)."
+  },
+  "faca": {
+   "en": "Central African Armed Forces, trained and supervised by Wagner instructors since 2018.",
+   "fr": "Forces armées centrafricaines, formées et encadrées par les instructeurs Wagner depuis 2018."
+  },
+  "fama": {
+   "en": "Malian army, partner of Wagner since late 2021 and then of Africa Corps.",
+   "fr": "Armée malienne, partenaire de Wagner depuis fin 2021 puis d'Africa Corps."
+  },
+  "faure gnassingbé": {
+   "en": "President of Togo since 2005; state visit to Moscow in November 2025, turning point in rapprochement with Russia.",
+   "fr": "Président du Togo depuis 2005 ; visite d'État à Moscou en novembre 2025, tournant du rapprochement avec la Russie."
+  },
+  "fekola": {
+   "en": "Malian gold mine operated by B2Gold, one of three permits coveted by Wagner according to AEOW.",
+   "fr": "Mine d'or malienne exploitée par B2Gold, l'un des trois permis convoités par Wagner selon AEOW."
+  },
+  "ferrum mining": {
+   "en": "Mining company created in Madagascar with the help of Prigozhin's structure.",
+   "fr": "Société minière créée à Madagascar avec l'aide de la structure de Prigojine."
+  },
+  "festus omambia": {
+   "en": "Director of Kenyan agency Global Face HR, involved in recruitment for the Russian army; arrested for fraud in March 2025.",
+   "fr": "Directeur de l'agence kényane Global Face HR, impliquée dans le recrutement pour l'armée russe ; arrêté pour fraude en mars 2025."
+  },
+  "fla": {
+   "en": "Separatist Tuareg coalition from northern Mali, led by Alghabass Ag Intallah, in open conflict with the junta and its Russian partners; it inflicted on Wagner the defeat of Tin Zaouatine (July 2024) and leads with JNIM the attacks of April 2026.",
+   "fr": "Coalition séparatiste touarègue du nord du Mali, dirigée par Alghabass Ag Intallah, en conflit ouvert avec la junte et ses partenaires russes ; elle inflige à Wagner la défaite de Tin Zaouatine (juillet 2024) et mène avec le JNIM les attaques d'avril 2026."
+  },
+  "fondation pour la protection des valeurs nationales": {
+   "en": "Structure of Maxim Shugaley attached to the Prigozhin ecosystem, used as a 'sociological' front for electoral and influence campaigns (Libya, Chad, Mali).",
+   "fr": "Structure de Maxim Shugaley rattachée à l'écosystème Prigojine, utilisée comme vitrine « sociologique » pour des campagnes électorales et d'influence (Libye, Tchad, Mali)."
+  },
+  "francois bozize": {
+   "en": "President of the Central African Republic from 2003 to 2013, overthrown by the Séléka. Leader of the rebel coalition CPC since 2020, he lives in exile.",
+   "fr": "Président de la République centrafricaine de 2003 à 2013, renversé par la Séléka. Chef de la coalition rebelle CPC depuis 2020, il vit en exil."
+  },
+  "fsb": {
+   "en": "Federal Security Service of the Russian Federation (Федеральная служба безопасности), successor to the KGB, responsible for internal security.",
+   "fr": "Service fédéral de sécurité russe (Федеральная служба безопасности), héritier du KGB, en charge de la sécurité intérieure."
+  },
+  "fédération nationale des ivoiriens": {
+   "en": "Organization created by Harouna Douamba, attached to the GPCI network.",
+   "fr": "Organisation créée par Harouna Douamba, rattachée au réseau GPCI."
+  },
+  "gafi": {
+   "en": "Financial Action Task Force, international anti-money-laundering body; cited for its grey list.",
+   "fr": "Groupe d'action financière, organisme international de lutte contre le blanchiment ; cité pour sa liste grise."
+  },
+  "galina guerasimova": {
+   "en": "Co-directs the Center for Public Diplomacy at the origin of the Russian House of Burkina Faso.",
+   "fr": "Codirige le Centre de diplomatie publique à l'origine de la Maison russe du Burkina Faso."
+  },
+  "gatia": {
+   "en": "Tuareg Self-Defense Group Imghad and Allies: pro-government Malian militia founded in 2014 by General Gamou.",
+   "fr": "Groupe d'Auto-Défense Touareg Imghad et Alliés : milice malienne pro-gouvernementale fondée en 2014 par le général Gamou."
+  },
+  "gemcorp capital llp": {
+   "en": "Investment company signatory in 2019, with Sber, VEB.RF and the Russian Export Center, to a trade financing mechanism with Africa.",
+   "fr": "Société d'investissement signataire en 2019, avec Sber, VEB.RF et le Centre russe des exportations, d'un mécanisme de financement du commerce avec l'Afrique."
+  },
+  "georgy maximov": {
+   "en": "Russian Orthodox priest, head of the missionary department of the Patriarchal Exarchate of Africa; on mission in Madagascar in May 2026.",
+   "fr": "Prêtre orthodoxe russe, chef du département missionnaire de l'Exarchat patriarcal d'Afrique ; en mission à Madagascar en mai 2026."
+  },
+  "ghassem damavandian": {
+   "en": "Chief Executive Officer of Qods Aviation Industries, member of the Iranian delegation to Alabuga.",
+   "fr": "Directeur général de Qods Aviation Industries, membre de la délégation iranienne à Alabuga."
+  },
+  "gr group": {
+   "en": "Commercial lobbying and political consulting agency founded in Moscow in 2020 by Andrey Gromov; one of the new Russian influence structures in Africa after Wagner.",
+   "fr": "Agence de lobbying commercial et de conseil politique fondée à Moscou en 2020 par Andrey Gromov ; l'une des nouvelles structures d'influence russe en Afrique après Wagner."
+  },
+  "groupe panafricain": {
+   "en": "Pan-African group: Important Russian media influence network in Africa identified by AEOW in February 2023 (coordinated sites, same IP addresses).",
+   "fr": "Important réseau d'influence médiatique russe en Afrique identifié par AEOW en février 2023 (sites coordonnés, mêmes adresses IP)."
+  },
+  "gru": {
+   "en": "Main Directorate of Russian Military Intelligence (Главное управление). Coordinator of Africa Corps operations since 2023.",
+   "fr": "Direction principale du renseignement militaire russe (Главное управление). Coordonnateur des opérations Africa Corps depuis 2023."
+  },
+  "gspr": {
+   "en": "Special unit of FACA responsible for security of the Central African presidency.",
+   "fr": "Unité spéciale des FACA chargée de la sécurité de la présidence centrafricaine."
+  },
+  "guilot ramilison": {
+   "en": "Director of the State Procurement of Madagascar (SPM), new public entity in charge of fuel imports.",
+   "fr": "Directeur de la State Procurement of Madagascar (SPM), nouvelle entité publique chargée des importations de carburant."
+  },
+  "guy marius sagna": {
+   "en": "Pan-Africanist and Senegalese deputy, subject of an analytical memo written by Africa Politology in October 2024: cited as a subject of study, not as a network member.",
+   "fr": "Panafricaniste et député sénégalais, sujet d'un mémo d'analyse rédigé par Africa Politology en octobre 2024 : il est cité comme cible d'étude, pas comme membre du réseau."
+  },
+  "haftar": {
+   "en": "Libyan marshal, commander of the Libyan National Army (LNA) based in Cyrenaica, ally of Russian forces in Libya.",
+   "fr": "Maréchal libyen, commandant de l'Armée nationale libyenne (LNA) basée en Cyrénaïque, allié des forces russes en Libye."
+  },
+  "hamadoun kouffa": {
+   "en": "Fulani preacher from Mali, founder of the Macina Liberation Front (integrated into JNIM), major jihadist leader in central Mali.",
+   "fr": "Prédicateur peul malien, fondateur du Front de Libération du Macina (intégré au JNIM), chef djihadiste majeur dans le centre du Mali."
+  },
+  "hamas": {
+   "en": "Palestinian Islamist movement; its attacks on October 7, 2023 triggered the mobilization of the Houthis in the Red Sea.",
+   "fr": "Mouvement islamiste palestinien ; ses attaques du 7 octobre 2023 déclenchent la mobilisation des Houthis en mer Rouge."
+  },
+  "harouna douamba": {
+   "en": "Ivorian businessman, historical leader of the GPCI network; organizes anti-French campaigns in Central Africa from 2018 and the digital campaign of Touadéra's party in 2021.",
+   "fr": "Homme d'affaires ivoirien, dirigeant historique du réseau GPCI ; organise des campagnes anti-françaises en Centrafrique dès 2018 et la campagne numérique du parti de Touadéra en 2021."
+  },
+  "hashim ismail ali": {
+   "en": "Governor of the Central Bank of Sanaa (Houthis), photographed in Moscow in 2022.",
+   "fr": "Gouverneur de la Banque centrale de Sanaa (Houthis), photographié à Moscou en 2022."
+  },
+  "hasina andriamanjato": {
+   "en": "Former Malagasy foreign minister, close to former president Rajoelina, favorable to rapprochement with Russia.",
+   "fr": "Ancien ministre malgache des Affaires étrangères, proche de l'ex-président Rajoelina, favorable au rapprochement avec la Russie."
+  },
+  "hassan bouba": {
+   "en": "Former number two of UPC turned Central African minister, presented as a Wagner group agent in the Figueira affair.",
+   "fr": "Ancien numéro deux de l'UPC devenu ministre centrafricain, présenté comme agent du groupe Wagner dans l'affaire Figueira."
+  },
+  "heavy industrial": {
+   "en": "Company linked to the Wagner ecosystem, identified in several operations in Central Africa.",
+   "fr": "Société liée à l'écosystème Wagner, identifiée dans plusieurs montages en Afrique centrale."
+  },
+  "hemetti": {
+   "en": "Leader of the Sudanese Rapid Support Forces, former janjawid leader close to Russia, supplied with weapons from Libya by Wagner in 2023.",
+   "fr": "Chef des Forces de soutien rapide soudanaises, ancien chef janjawid proche de la Russie, livré en armes depuis la Libye par Wagner en 2023."
+  },
+  "henri wanzet-linguissara": {
+   "en": "Head of intelligence at the Central African presidency, cited among Wagner's relays in Bangui.",
+   "fr": "Chef du renseignement à la présidence centrafricaine, cité parmi les relais de Wagner à Bangui."
+  },
+  "hezbollah": {
+   "en": "Lebanese Shiite movement allied with Iran, whose weakening accompanies the fall of the Assad regime in December 2024.",
+   "fr": "Mouvement chiite libanais allié de l'Iran, dont l'affaiblissement accompagne la chute du régime Assad en décembre 2024."
+  },
+  "hope travel sarl": {
+   "en": "Travel agency run by Mukadi, facilitating the departure of Congolese enlisted as soldiers for Russia.",
+   "fr": "Agence de voyages dirigée par Mukadi, facilitant le départ de Congolais engagés comme soldats pour la Russie."
+  },
+  "houthis": {
+   "en": "Ansar Allah movement ('Partisans of God'): Zaidi Shiite armed group controlling northwestern Yemen since 2014. Supported by Iran, its maritime operations in the Red Sea since 2023 have attracted Russian operational interest.",
+   "fr": "Mouvement Ansar Allah ('partisans de Dieu') : groupe armé chiite zaïdite contrôlant le nord-ouest du Yémen depuis 2014. Soutenu par l'Iran, ses opérations maritimes en mer Rouge depuis 2023 ont attiré l'intérêt opérationnel russe."
+  },
+  "ibrahim boubacar keïta": {
+   "en": "President of Mali from 2013 to 2020, overthrown by the military coup of August 2020.",
+   "fr": "Président du Mali de 2013 à 2020, renversé par le coup d'État militaire d'août 2020."
+  },
+  "ibrahim traoré": {
+   "en": "Captain, leader of the Burkina Faso junta since the September 2022 coup, Moscow partner.",
+   "fr": "Capitaine, chef de la junte du Burkina Faso depuis le coup d'État de septembre 2022, partenaire de Moscou."
+  },
+  "ibrahim zolfaghari": {
+   "en": "Iranian officer, spokesperson for the Khatam al-Anbiya central headquarters.",
+   "fr": "Officier iranien, porte-parole du quartier général central Khatam al-Anbiya."
+  },
+  "igor dudukin": {
+   "en": "Representative of Rostec and chargé d'affaires of Rosoboronexport, presented as the key man in Russia-China military transfers.",
+   "fr": "Représentant de Rostec et chargé d'affaires de Rosoboronexport, présenté comme l'homme clé des transferts militaires Russie-Chine."
+  },
+  "igor ratchin": {
+   "en": "Russian national arrested in Angola in August 2025 with Lev Lakshtanov, in the context of Africa Politology activities.",
+   "fr": "Ressortissant russe arrêté en Angola en août 2025 avec Lev Lakshtanov, dans le cadre des activités d'Africa Politology."
+  },
+  "ilan shor": {
+   "en": "Sanctioned Moldovan businessman and politician, associated with A7 and Russia's alternative financial architecture.",
+   "fr": "Homme d'affaires et homme politique moldave sanctionné, associé à A7 et à l'architecture financière alternative de la Russie."
+  },
+  "ilya savelyev": {
+   "en": "Officer serving as liaison between Africa Politology and the SVR, in regular contact with the organization's leadership; previously worked in the Currency and Finance department of a ministry.",
+   "fr": "Officier assurant la liaison entre Africa Politology et le SVR, en contact régulier avec la direction de l'organisation ; passé par le département Monnaies et finances d'un ministère."
+  },
+  "incomad": {
+   "en": "Investment Corporation Madagascar, company created in 2019 whose shareholder was the Russian ambassador.",
+   "fr": "Investment Corporation Madagascar, société créée en 2019 dont l'actionnaire était l'ambassadeur russe."
+  },
+  "independent patriots for change": {
+   "en": "Zambian opposition party, targeted by an allegation of British funding disseminated as part of the influence operations studied: cited as a target.",
+   "fr": "Parti d'opposition zambien, visé par une allégation de financement britannique diffusée dans le cadre des opérations d'influence étudiées : cité comme cible."
+  },
+  "internet research agency": {
+   "en": "Prigozhin's 'troll factory' in Saint Petersburg; its networks of accounts supporting the Sudanese Rapid Support Forces were removed by Facebook in 2021.",
+   "fr": "« Usine à trolls » de Prigojine à Saint-Pétersbourg ; ses réseaux de comptes soutenant les Forces de soutien rapide soudanaises ont été supprimés par Facebook en 2021."
+  },
+  "intertechtrade": {
+   "en": "Company that signed a contract with Inter SAS in December 2024, revealed by Forbidden Stories, in the Africa Politology operation.",
+   "fr": "Société signataire en décembre 2024 d'un contrat avec Inter SAS, révélé par Forbidden Stories, dans le dispositif d'Africa Politology."
+  },
+  "irgc": {
+   "en": "Iranian ideological army, cited for its activities in Syria and ties to the Alabuga drone program.",
+   "fr": "Armée idéologique iranienne, citée pour ses activités en Syrie et ses liens avec le programme de drones d'Alabuga."
+  },
+  "irina muraviev oleinikova": {
+   "en": "Member of the Catrosa family, majority holder in Catrosa Reactiv.",
+   "fr": "Membre de la famille Catrosa, majoritaire dans Catrosa Reactiv."
+  },
+  "irina yakovenko": {
+   "en": "Representative of Politology designated by Argentine authorities, with her husband Lev Andriashvili.",
+   "fr": "Représentante de Politology désignée par les autorités argentines, avec son époux Lev Andriashvili."
+  },
+  "ivan maslov": {
+   "en": "Wagner commander in Mali from 2021 onwards; sanctioned by the EU (February 2023) and by the U.S. Treasury (2023).",
+   "fr": "Commandant de Wagner au Mali à partir de 2021 ; sanctionné par l'UE (février 2023) et par le Trésor américain (2023)."
+  },
+  "iyad ag ghali": {
+   "en": "Head of JNIM (GSIM), allied with FLA during the April 2026 offensive in Mali.",
+   "fr": "Chef du JNIM (GSIM), coalisé avec le FLA lors de l'offensive d'avril 2026 au Mali."
+  },
+  "jeremie walanda": {
+   "en": "Head of Eclipse d'Afrique media, very active in the campaign against Joseph Figueira; works with the Politology coordinator in Central African Republic.",
+   "fr": "Responsable du média Eclipse d'Afrique, très actif dans la campagne contre Joseph Figueira ; travaille avec le coordinateur de Politology en Centrafrique."
+  },
+  "jnim": {
+   "en": "Jamaat Nusrat al-Islam wal-Muslimin (Group in Support of Islam and Muslims), jihadist coalition affiliated with Al-Qaeda active in the Sahel since 2017.",
+   "fr": "Jamaat Nusrat al-Islam wal-Muslimin (Groupe de soutien à l'islam et aux musulmans), coalition djihadiste affiliée à Al-Qaïda active au Sahel depuis 2017."
+  },
+  "joseph kony": {
+   "en": "Head of the Lord's Resistance Army (LRA), sought by the International Criminal Court.",
+   "fr": "Chef de l'Armée de résistance du Seigneur (LRA), recherché par la Cour pénale internationale."
+  },
+  "juhang aviation technology": {
+   "en": "Chinese company providing logistics services to the Russian defense industry (Alabuga).",
+   "fr": "Société chinoise fournissant des services logistiques à l'industrie de défense russe (Alabuga)."
+  },
+  "kemi seba": {
+   "en": "Pan-Africanist activist pro-Russia, adviser to several West African juntas, based in Moscow since 2024.",
+   "fr": "Activiste panafricaniste pro-russe, conseiller de plusieurs juntes ouest-africaines, basé à Moscou depuis 2024."
+  },
+  "kgb": {
+   "en": "Committee for the Security of the State of the Soviet Union (1954-1991), predecessor of the FSB and SVR.",
+   "fr": "Comité pour la sécurité de l'État de l'Union soviétique (1954-1991), ancêtre du FSB et du SVR."
+  },
+  "konstantin malofeev": {
+   "en": "Russian oligarch close to the Kremlin, avowed supporter of conservative Orthodoxy; presented with Prigozhin as one of two influence entrepreneurs who exported the Russian Orthodox Church to Africa.",
+   "fr": "Oligarque russe proche du Kremlin, soutien affiché de l'orthodoxie conservatrice ; présenté avec Prigojine comme l'un des deux entrepreneurs d'influence qui ont exporté l'Église orthodoxe russe en Afrique."
+  },
+  "konstantin myrzoyants": {
+   "en": "Connected to the military company Redut, photographed at official Russian-Central African meetings.",
+   "fr": "Lié à la société militaire Redut, photographié lors de rencontres officielles russo-centrafricaines."
+  },
+  "konsul group llc": {
+   "en": "Moscow-based company created in June 2025 (consulting, trading, recruitment), headed by Arina Blishchenko.",
+   "fr": "Société moscovite créée en juin 2025 (conseil, négoce, recrutement), dirigée par Arina Blishchenko."
+  },
+  "kremlin": {
+   "en": "Russian presidency.",
+   "fr": "Présidence russe."
+  },
+  "ksenia valeryevna soboleva": {
+   "en": "Employee of Africa Politology: in August 2024, commissioned the creation of fake Facebook accounts and paid pro-Russian Telegram channels to amplify the organization's narratives.",
+   "fr": "Employée d'Africa Politology : en août 2024, elle commande la création de faux comptes Facebook et paie des chaînes Telegram pro-russes pour amplifier les récits de l'organisation."
+  },
+  "lakhta park premium llc": {
+   "en": "Real estate company of the Concord group retained by Pavel Prigozhin.",
+   "fr": "Société immobilière du groupe Concord conservée par Pavel Prigojine."
+  },
+  "landry ulrich dépôt": {
+   "en": "General, Director General of the Central African gendarmerie, photographed alongside Russian instructors in 2023.",
+   "fr": "Général, directeur général de la gendarmerie centrafricaine, photographié aux côtés des instructeurs russes en 2023."
+  },
+  "larissa kryukova": {
+   "en": "Official director of the Russian cultural center Kalinka in Dakar, wife of former ambassador Sergei Kriukov.",
+   "fr": "Directrice officielle du centre culturel russe Kalinka à Dakar, épouse de l'ancien ambassadeur Sergueï Krioukov."
+  },
+  "lavarsan llc": {
+   "en": "Russian company created by the founding couple of Catrosa.",
+   "fr": "Société russe créée par le couple fondateur de Catrosa."
+  },
+  "le groupe des patriotes du mali": {
+   "en": "Malian activist group aligned with Moscow (also called Groupement des patriotes), which launched as early as 2016-2017 a petition demanding Russian intervention against terrorism; partner of the Russian House in Mali.",
+   "fr": "Groupe militant malien aligné sur Moscou (aussi appelé Groupement des patriotes), qui lance dès 2016-2017 une pétition réclamant une intervention russe contre le terrorisme ; partenaire de la Maison russe au Mali."
+  },
+  "le patriote politologue": {
+   "en": "Malian influencer relaying pro-Russian propaganda in Burkina Faso (2023).",
+   "fr": "Influenceur malien relayant la propagande pro-russe au Burkina Faso (2023)."
+  },
+  "lengo songo": {
+   "en": "Central African media (radio) part of Africa Politology's broadcasting apparatus, taken over under SVR control.",
+   "fr": "Média centrafricain (radio) faisant partie de l'appareil de diffusion d'Africa Politology, repris sous contrôle du SVR."
+  },
+  "leonid isaev": {
+   "en": "Academic (Higher School of Economics), co-directs the Center for Public Diplomacy and the Russian House of Burkina Faso.",
+   "fr": "Universitaire (Haute École d'économie), codirige le Centre de diplomatie publique et la Maison russe du Burkina Faso."
+  },
+  "les amis de la russie": {
+   "en": "Main Russo-Malagasy friendship association, founded by Richard Rakotonirina; partner of Alabuga in recruiting young women.",
+   "fr": "Principale association d'amitié russo-malgache, fondée par Richard Rakotonirina ; partenaire d'Alabuga pour le recrutement de jeunes femmes."
+  },
+  "lev dengov": {
+   "en": "Chechen businessman, diplomatic front for Wagner's presence in Libya from 2018 onwards.",
+   "fr": "Homme d'affaires tchétchène, vitrine diplomatique de la présence de Wagner en Libye à partir de 2018."
+  },
+  "lev konstantinovich andriashvili": {
+   "en": "Representative of Politology designated by Argentine authorities as head of a Russian influence network, with his wife Irina Yakovenko.",
+   "fr": "Représentant de Politology désigné par les autorités argentines comme chef d'un réseau d'influence russe, avec son épouse Irina Yakovenko."
+  },
+  "lev lakshtanov": {
+   "en": "Russian national arrested in Angola in August 2025 with Igor Ratchin for 'financing of terrorism' and destabilization operations, in the context of Africa Politology activities.",
+   "fr": "Ressortissant russe arrêté en Angola en août 2025 avec Igor Ratchin pour « financement du terrorisme » et opération de déstabilisation, dans le cadre des activités d'Africa Politology."
+  },
+  "liva velondrazana": {
+   "en": "Malagasy political figure, co-founder of the pro-Russian party RPMU.",
+   "fr": "Personnalité politique malgache, cofondatrice du parti pro-russe RPMU."
+  },
+  "lna": {
+   "en": "Libyan National Army headed by Marshal Khalifa Haftar, based in Cyrenaica. Supported by Russia via Wagner since 2018.",
+   "fr": "Armée nationale libyenne dirigée par le maréchal Khalifa Haftar, basée en Cyrénaïque. Soutenue par la Russie via Wagner depuis 2018."
+  },
+  "lobaye invest": {
+   "en": "Gold and diamond extraction company in Central African Republic, economic front for the Prigozhin / Wagner apparatus in CAR.",
+   "fr": "Société d'extraction d'or et de diamants en Centrafrique, vitrine économique du dispositif Prigojine / Wagner en RCA."
+  },
+  "lra": {
+   "en": "Ugandan armed group of Joseph Kony, active between Central African Republic, South Sudan and Uganda.",
+   "fr": "Groupe armé ougandais de Joseph Kony, actif entre la Centrafrique, le Soudan du Sud et l'Ouganda."
+  },
+  "léopold mboli-fatran": {
+   "en": "Central African Minister of Mines who announced in 2020 the arrival of a new Russian company in precious stones.",
+   "fr": "Ministre centrafricain des Mines qui annonce en 2020 l'arrivée d'une nouvelle société russe dans les pierres précieuses."
+  },
+  "m-finance": {
+   "en": "Financial company linked to the Wagner / Prigozhin apparatus.",
+   "fr": "Société financière liée au dispositif Wagner / Prigojine."
+  },
+  "magazin kupsov": {
+   "en": "Company headed by Lyubov Prigozhin, linked by the same phone number to Wagner's logistics network.",
+   "fr": "Société dirigée par Lioubov Prigojina, reliée par un même numéro de téléphone au réseau logistique de Wagner."
+  },
+  "mahamat issa ali": {
+   "en": "Directs the Chadian branch of the PARADE movement.",
+   "fr": "Dirige la branche tchadienne du mouvement PARADE."
+  },
+  "mahazaka solofonantenaina": {
+   "en": "Leader of Madagascar-Russia Brotherhood and founder of the pro-Russian party Madagascar United.",
+   "fr": "Dirigeant de la Fraternité Madagascar-Russie et fondateur du parti pro-russe Madagascar Uni."
+  },
+  "mahmadou bah": {
+   "en": "Malian blogger, runs La Perspective sahélienne, an offshoot of African Initiative.",
+   "fr": "Blogueur malien, dirige La Perspective sahélienne, émanation d'African Initiative."
+  },
+  "mali kibarou tv": {
+   "en": "Malian pro-junta television channel created in 2022, main media relay of military power and cooperation with Russia.",
+   "fr": "Chaîne de télévision malienne pro-junte créée en 2022, principal relais médiatique du pouvoir militaire et de la coopération avec la Russie."
+  },
+  "mamitiana rajaonarison": {
+   "en": "Prime Minister of Madagascar since late 2025, former director of SAMIFIN; negotiated with Sber and led the delegation to the Moscow Security Forum.",
+   "fr": "Premier ministre de Madagascar depuis fin 2025, ancien directeur de la SAMIFIN ; a négocié avec Sber et conduit la délégation au Forum de sécurité de Moscou."
+  },
+  "manuel adorni": {
+   "en": "Spokesperson for the Argentine presidency; announced in June 2025 the dismantling of a network linked to Politology.",
+   "fr": "Porte-parole de la présidence argentine ; a annoncé en juin 2025 le démantèlement d'un réseau lié à Politology."
+  },
+  "maria oleinikova": {
+   "en": "Former chemist, mother of the Russian-Spanish family heading the Catrosa network.",
+   "fr": "Ancienne chimiste, mère de la famille russo-espagnole à la tête du réseau Catrosa."
+  },
+  "maria tikhonova": {
+   "en": "Secretary general of a Russian association in Abidjan active in academic circles.",
+   "fr": "Secrétaire générale d'une association russe d'Abidjan active dans le milieu universitaire."
+  },
+  "mariam diarra savané": {
+   "en": "Vice-chair of the Mali Parliament's Foreign Affairs Commission, cited among officials present at the Russian House.",
+   "fr": "Vice-présidente de la commission des affaires étrangères du Parlement malien, citée parmi les officiels présents à la Maison russe."
+  },
+  "marius vizer": {
+   "en": "International judo leader, close to Vladimir Putin; close to Siteny Randrianasoloniaiko.",
+   "fr": "Dirigeant du judo international, proche de Vladimir Poutine ; proche de Siteny Randrianasoloniaiko."
+  },
+  "maryam feudjio": {
+   "en": "RT journalist and member of the Simb group, presented as a relay for Russian communications in Africa.",
+   "fr": "Journaliste de RT et du groupe Simb, présentée comme relais de la communication russe en Afrique."
+  },
+  "maxim shugaley": {
+   "en": "Russian sociologist linked to the Prigozhin ecosystem, arrested in Libya in 2019 for electoral interference, released in 2020. Executive of Russian influence operations in Africa.",
+   "fr": "Sociologue russe lié à l'écosystème Prigojine, arrêté en Libye en 2019 pour ingérence électorale, libéré en 2020. Cadre des opérations d'influence russes en Afrique."
+  },
+  "mehrabi": {
+   "en": "Head of the Organization for Research and Jihad for Self-Sufficiency of the Aerospace Force of the Islamic Revolutionary Guard Corps, leading an Iranian delegation to Alabuga in 2023.",
+   "fr": "Chef de l'Organisation de recherche et de djihad pour l'autosuffisance de la force aérospatiale des Gardiens de la révolution, à la tête d'une délégation iranienne à Alabuga en 2023."
+  },
+  "melanie zimmerman": {
+   "en": "Head of mission at the U.S. embassy in Central African Republic.",
+   "fr": "Cheffe de mission à l'ambassade des États-Unis en Centrafrique."
+  },
+  "mercury": {
+   "en": "Company from the Prigozhin ecosystem active in oil in Syria and catering for the Russian military; its ownership changed hands in 2024.",
+   "fr": "Société de l'écosystème Prigojine active dans le pétrole en Syrie et la restauration pour l'armée russe ; son actionnariat change de mains en 2024."
+  },
+  "meroe gold": {
+   "en": "Gold mining company in Sudan linked to the Prigozhin ecosystem / M-Invest, sanctioned by OFAC.",
+   "fr": "Société d'exploitation aurifère au Soudan liée à l'écosystème Prigojine / M-Invest, sanctionnée par l'OFAC."
+  },
+  "methe media": {
+   "en": "Media outlet identified in the pro-Russian influence ecosystem in Africa.",
+   "fr": "Média identifié dans l'écosystème d'influence pro-russe en Afrique."
+  },
+  "michael randrianirina": {
+   "en": "Colonel heading the CAPSAT unit, became President of Madagascar in October 2025; met with the Russian ambassador four days after his inauguration.",
+   "fr": "Colonel à la tête de l'unité CAPSAT, devenu président de Madagascar en octobre 2025 ; rencontre l'ambassadeur russe quatre jours après sa prestation de serment."
+  },
+  "michaël randrianirina": {
+   "en": "Colonel, head of CAPSAT, President of Madagascar since October 2025; received in Moscow in February 2026.",
+   "fr": "Colonel, chef du CAPSAT, président de Madagascar depuis octobre 2025 ; reçu à Moscou en février 2026."
+  },
+  "michel ateba": {
+   "en": "Cameroonian leader of Enangue Holding, promoter of bilateral relations with Russia and departures of young Africans.",
+   "fr": "Dirigeant camerounais d'Enangue Holding, promoteur des relations bilatérales avec la Russie et des départs de jeunes Africains."
+  },
+  "midas resources": {
+   "en": "Mining company linked to the Wagner apparatus / Prigozhin, active in Central African Republic.",
+   "fr": "Société minière liée au dispositif Wagner / Prigojine, active en Centrafrique."
+  },
+  "mikhail bogdanov": {
+   "en": "Russian Deputy Foreign Minister and Special Representative of the President for the Middle East and Africa. 'Mr. Africa' of Russian diplomacy.",
+   "fr": "Vice-ministre russe des Affaires étrangères et représentant spécial du président pour le Moyen-Orient et l'Afrique. 'Monsieur Afrique' de la diplomatie russe."
+  },
+  "mikhail britnev": {
+   "en": "Russian cargo ship sanctioned by the United States, arrived in Lomé in July 2026 with military vehicles destined for Mali.",
+   "fr": "Cargo russe sanctionné par les États-Unis, arrivé à Lomé en juillet 2026 avec des véhicules militaires destinés au Mali."
+  },
+  "mikhail dorofeev": {
+   "en": "Deputy Director of PSB, Russian defense bank, present according to African Intelligence at a secret meeting in Antananarivo.",
+   "fr": "Directeur adjoint de PSB, banque russe de la défense, présent selon African Intelligence lors d'une réunion secrète à Antananarivo."
+  },
+  "mikhail khodorkovsky": {
+   "en": "Former CEO of Yukos, former Russian oligarch in exile since 2013, principal financier of opposition to Vladimir Putin. The Dossier Center he finances has published several investigations on Wagner.",
+   "fr": "Ex-PDG de Yukos, ex-oligarque russe en exil depuis 2013, principal financier de l'opposition à Vladimir Poutine. Le Dossier Center qu'il finance a publié plusieurs enquêtes sur Wagner."
+  },
+  "mikhail lyapin": {
+   "en": "Russian businessman based in Nairobi, arrested and then expelled from Kenya following the dismantling of a recruitment network for the Russian army; sanctioned by the United Kingdom.",
+   "fr": "Homme d'affaires russe installé à Nairobi, arrêté puis expulsé du Kenya après le démantèlement d'un réseau de recrutement pour l'armée russe ; sanctionné par le Royaume-Uni."
+  },
+  "mikhail potepkin": {
+   "en": "Wagner / Prigozhin executive in Sudan, managed M-Invest for gold operations.",
+   "fr": "Cadre Wagner / Prigojine au Soudan, géré M-Invest pour les opérations aurifères."
+  },
+  "mikhail vyacheslavovich gasanov": {
+   "en": "Director and shareholder of Da i Tochka, Financial Services LLC since 2023.",
+   "fr": "Directeur et actionnaire de Da i Tochka, Financial Services LLC depuis 2023."
+  },
+  "mikhaïl prudnikov": {
+   "en": "Head of Russian communications operations in Central Africa, sanctioned by the EU; reportedly left the country after Forbidden Stories revelations.",
+   "fr": "Responsable des opérations de communication russes en Centrafrique, sanctionné par l'UE ; aurait quitté le pays après les révélations de Forbidden Stories."
+  },
+  "ministere de la defense russe": {
+   "en": "Ministry of Defense of the Russian Federation. Absorbed part of Wagner operations after 2023 through the creation of Africa Corps.",
+   "fr": "Ministère de la Défense de la Fédération de Russie. A absorbé une partie des opérations Wagner après 2023 via la création de l'Africa Corps."
+  },
+  "minusca": {
+   "en": "Multidimensional Integrated Stabilization Mission of the United Nations in Central African Republic.",
+   "fr": "Mission multidimensionnelle intégrée des Nations unies pour la stabilisation en Centrafrique."
+  },
+  "minusma": {
+   "en": "Multidimensional Integrated Stabilization Mission of the United Nations in Mali, withdrawn in late 2023 under pressure from the Malian junta.",
+   "fr": "Mission multidimensionnelle intégrée des Nations unies pour la stabilisation au Mali, retirée fin 2023 sous pression de la junte malienne."
+  },
+  "mohamed abdou moussa": {
+   "en": "Egyptian based in Russia, creator of the Tasaheel website, which attracts African students who end up at the front.",
+   "fr": "Égyptien installé en Russie, créateur du site Tasaheel, qui attire des étudiants africains finissant au front."
+  },
+  "mohamed abdulsalam": {
+   "en": "Spokesperson and chief negotiator of the Houthis, based in Oman; he led a delegation to Moscow in January 2024 received by Deputy Minister Mikhail Bogdanov. Sanctioned by the United States.",
+   "fr": "Porte-parole et négociateur en chef des Houthis, basé à Oman ; il conduit en janvier 2024 une délégation à Moscou reçue par le vice-ministre Mikhaïl Bogdanov. Sanctionné par les États-Unis."
+  },
+  "mohamed abdulsalam ash-shukri": {
+   "en": "Governor of the Central Bank of Libya, subject of an analysis memo written by Africa Politology in October 2024: cited as a subject of study, not as a network member.",
+   "fr": "Gouverneur de la Banque centrale de Libye, sujet d'un mémo d'analyse rédigé par Africa Politology en octobre 2024 : cité comme cible d'étude, pas comme membre du réseau."
+  },
+  "mohamed dicko": {
+   "en": "Directs 'Together Hand in Hand', an offshoot of African Initiative in Niger.",
+   "fr": "Dirige « Ensemble main dans la main », émanation d'African Initiative au Niger."
+  },
+  "monolit llc": {
+   "en": "Company headed by Lyubov Prigozhin, linked to Wagner's logistics network.",
+   "fr": "Société dirigée par Lioubov Prigojina, reliée au réseau logistique de Wagner."
+  },
+  "mouvement pour le salut de lazawad": {
+   "en": "Armed group in northern Mali led by Moussa Ag Acharatoumane, allied with the junta and Africa Corps.",
+   "fr": "Groupe armé du nord du Mali dirigé par Moussa Ag Acharatoumane, allié de la junte et de l'Africa Corps."
+  },
+  "muzey chocolad llc": {
+   "en": "Company headed by Lyubov Prigozhin, linked by the same phone number to Wagner's logistics network.",
+   "fr": "Société dirigée par Lioubov Prigojina, reliée par un même numéro de téléphone au réseau logistique de Wagner."
+  },
+  "nana adjei acheampong": {
+   "en": "Ghanaian businessman linked to a travel and recruitment agency involved in sending fighters to Russia.",
+   "fr": "Homme d'affaires ghanéen lié à une agence de voyages et de recrutement impliquée dans l'envoi de combattants vers la Russie."
+  },
+  "natalia krasovskaya": {
+   "en": "Doctor of psychology at the Duma, co-heads the Center for Public Diplomacy which opened a Russian House in Burkina Faso (2024).",
+   "fr": "Docteure en psychologie à la Douma, codirige le Centre de diplomatie publique qui ouvre une Maison russe au Burkina Faso (2024)."
+  },
+  "nathalia zhagladovna tiam": {
+   "en": "Directs the KCOPC of Dakar (compatriots organization), which promotes the PARADE movement.",
+   "fr": "Dirige le KCOPC de Dakar (organisation des compatriotes), qui promeut le mouvement PARADE."
+  },
+  "nathalie yamb": {
+   "en": "Swiss-Cameroonian pro-Russia activist, present at the Sochi summit in 2019; sanctioned by the EU in June 2025 for destabilization activities on behalf of Russia in Africa.",
+   "fr": "Activiste suisso-camerounaise pro-russe, présente au sommet de Sotchi en 2019 ; sanctionnée par l'UE en juin 2025 pour des activités de déstabilisation au profit de la Russie en Afrique."
+  },
+  "ndassima": {
+   "en": "Gold mine in Central African Republic, main extraction site of Lobaye Invest / Wagner ecosystem.",
+   "fr": "Mine d'or en Centrafrique, principal site d'extraction de Lobaye Invest / écosystème Wagner."
+  },
+  "nika fruit llc": {
+   "en": "Historical company in the Prigozhin network, linked to Chinese satellite leasing.",
+   "fr": "Société historique de la galaxie Prigojine, liée à la location de satellites chinois."
+  },
+  "nikita fedyanin": {
+   "en": "Pro-war influencer linked to a Telegram channel in the Wagner galaxy, killed in the Tin Zaouatine ambush (July 2024).",
+   "fr": "Influenceur pro-guerre lié à une chaîne Telegram de la galaxie Wagner, tué lors de l'embuscade de Tin Zaouatine (juillet 2024)."
+  },
+  "nikolay vorobey": {
+   "en": "Belarusian businessman in Lukashenko's circle, former co-owner of the Bremino group; sanctioned in 2021.",
+   "fr": "Homme d'affaires biélorusse du cercle de Loukachenko, ancien copropriétaire du groupe Bremino ; sanctionné en 2021."
+  },
+  "nk muras llc": {
+   "en": "Kyrgyz company through which a sanctioned NMP cargo destined for Catrosa Reactiv transited in 2023.",
+   "fr": "Société kirghize par laquelle a transité en 2023 une cargaison de NMP sanctionné destinée à Catrosa Reactiv."
+  },
+  "norinco": {
+   "en": "Chinese state armaments group, associated with Russian-Chinese military technology transfers.",
+   "fr": "Groupe chinois d'armement d'État, associé aux transferts de technologie militaire russo-chinois."
+  },
+  "oje parvaz mado nafar company": {
+   "en": "Iranian company supplying engines for Shahed drones; Abdollah Mehrabi is a minority shareholder.",
+   "fr": "Société iranienne fournissant des moteurs pour les drones Shahed ; Abdollah Mehrabi en est actionnaire minoritaire."
+  },
+  "oleg barabanov": {
+   "en": "Director and co-owner of Vlate Logistik, Belarusian citizen; sanctioned (EU, OFAC).",
+   "fr": "Directeur et copropriétaire de Vlate Logistik, citoyen biélorusse ; sanctionné (UE, OFAC)."
+  },
+  "oleg deripaska": {
+   "en": "Russian oligarch, owner of Rusal and En+. Sanctioned by OFAC in 2018, identified in several schemes related to Wagner and Russian influence operations.",
+   "fr": "Oligarque russe, propriétaire de Rusal et En+. Sanctionné par l'OFAC en 2018, identifié dans plusieurs montages liés à Wagner et aux opérations d'influence russes."
+  },
+  "oleg gerasim": {
+   "en": "Co-owner of Vlate Logistik following the 2020 shareholder change; sanctioned by the EU.",
+   "fr": "Copropriétaire de Vlate Logistik après le changement d'actionnariat de 2020 ; sanctionné par l'UE."
+  },
+  "oleg petrov": {
+   "en": "Co-owner of Vlate Logistik; sanctioned by the EU.",
+   "fr": "Copropriétaire de Vlate Logistik ; sanctionné par l'UE."
+  },
+  "omar bashir": {
+   "en": "President of Sudan from 1989 to 2019, subject to an ICC arrest warrant for genocide in Darfur. Overthrown by a coup d'État. His period saw the arrival of Wagner's gold mining operations in Sudan.",
+   "fr": "Président du Soudan de 1989 à 2019, sous mandat d'arrêt de la CPI pour génocide au Darfour. Renversé par un coup d'État. Sa période a vu l'arrivée des opérations Wagner aurifères au Soudan."
+  },
+  "orano": {
+   "en": "French nuclear group (formerly Areva), historical operator of Niger uranium. The junta stripped it of the Imouraren permit in 2024 and announced in June 2025 the nationalization of SOMAIR.",
+   "fr": "Groupe nucléaire français (ex-Areva), exploitant historique de l'uranium nigérien. La junte lui retire le permis d'Imouraren en 2024 et annonce en juin 2025 la nationalisation de SOMAIR."
+  },
+  "oumar diallo": {
+   "en": "Chief of staff to the Malian Prime Minister, cited among officials attending events at the Russian House.",
+   "fr": "Chef de cabinet du Premier ministre malien, cité parmi les officiels assistant aux événements de la Maison russe."
+  },
+  "oumy sene": {
+   "en": "Assistant and actual manager of the Kalinka cultural center in Dakar, featured by Russian propaganda media.",
+   "fr": "Adjointe et véritable animatrice du centre culturel Kalinka à Dakar, relayée par les médias de propagande russes."
+  },
+  "parade international": {
+   "en": "Global movement linked to Russian Houses and the GPCI network, possibly supported by Russian embassies.",
+   "fr": "Mouvement mondial lié aux Maisons russes et au réseau GPCI, possiblement soutenu par les ambassades russes."
+  },
+  "patricia mahoney": {
+   "en": "Former U.S. ambassador to Central African Republic, targeted by a Politology campaign.",
+   "fr": "Ancienne ambassadrice des États-Unis en Centrafrique, ciblée par une campagne de Politology."
+  },
+  "patriot media": {
+   "en": "Media holding of Yevgeny Prigozhin, grouping RIA FAN ('Federal News Agency') and several disinformation sites. Closed after Prigozhin's death in 2023.",
+   "fr": "Holding média de Yevgeny Prigojine, regroupant RIA FAN ('Federal News Agency') et plusieurs sites de désinformation. Fermé après la mort de Prigojine en 2023."
+  },
+  "pavel grinin": {
+   "en": "Russian business partner of the Oleinikova family in the Catrosa network.",
+   "fr": "Partenaire commercial russe de la famille Oleinikova dans le réseau Catrosa."
+  },
+  "pavel korolev": {
+   "en": "Third Secretary of the Russian Embassy in Yemen, member of the October 2024 delegation.",
+   "fr": "Troisième secrétaire de l'ambassade de Russie au Yémen, membre de la délégation d'octobre 2024."
+  },
+  "pavel prigozhin": {
+   "en": "Son of Yevgeny Prigozhin, presumed heir to the Concord empire after his father's death.",
+   "fr": "Fils de Yevgeny Prigojine, héritier présumé de l'empire Concord après la mort de son père."
+  },
+  "polina alexandrovna azarnykh": {
+   "en": "Former teacher who runs the Sadiq Rossia channel and recruits men, mostly from the Middle East, for the Russian army (BBC); sanctioned by the United Kingdom.",
+   "fr": "Ancienne enseignante qui anime la chaîne Sadiq Rossia et recrute des hommes, surtout du Moyen-Orient, pour l'armée russe (BBC) ; sanctionnée par le Royaume-Uni."
+  },
+  "poly international holding co ltd": {
+   "en": "Holding of China Poly Group of which Poly Technologies is a dependent.",
+   "fr": "Holding de China Poly Group dont dépend Poly Technologies."
+  },
+  "poly technologies inc": {
+   "en": "Chinese arms dealer created in 1984 by the People's Liberation Army, active in Africa and involved in military technology transfers with Russia (Rostec).",
+   "fr": "Marchand d'armes chinois créé en 1984 par l'Armée populaire de libération, actif en Afrique et impliqué dans des transferts de technologie militaire avec la Russie (Rostec)."
+  },
+  "pravda": {
+   "en": "Russian propaganda site network identified by Viginum, in rapid expansion; relays Politology content.",
+   "fr": "Réseau russe de sites de propagande identifié par Viginum, en forte expansion ; relaie des contenus de Politology."
+  },
+  "qods aviation industries": {
+   "en": "Iranian military drone manufacturer, involved in technology transfer to Alabuga.",
+   "fr": "Industriel iranien de drones militaires, impliqué dans le transfert de technologie vers Alabuga."
+  },
+  "rajaonarimampianina": {
+   "en": "President of Madagascar from 2014 to 2018, predecessor of Andry Rajoelina.",
+   "fr": "Président de Madagascar de 2014 à 2018, prédécesseur d'Andry Rajoelina."
+  },
+  "rajoelina": {
+   "en": "President of Madagascar (2009-2014, then 2019 to October 2025), ousted after weeks of protests by Michael Randrianirina's CAPSAT military unit. The 2018 election was marked by interference from the Prigozhin ecosystem.",
+   "fr": "Président de Madagascar (2009-2014, puis de 2019 à octobre 2025), renversé après des semaines de manifestations par l'unité militaire CAPSAT de Michael Randrianirina. L'élection de 2018 a été marquée par l'ingérence de l'écosystème Prigojine."
+  },
+  "ramsar llc": {
+   "en": "Recruitment firm based in Kazan (Tatarstan) that recruits for the Russian army and Africa Corps; financed largely by the Tatarstan branch of DOSAAF.",
+   "fr": "Cabinet de recrutement de Kazan (Tatarstan) qui recrute pour l'armée russe et l'Africa Corps ; financé en grande partie par la branche tatare du DOSAAF."
+  },
+  "recep tayyip erdoğan": {
+   "en": "Turkish president, subject of a strategic memo from October 2024 ('Strategic Workplan on Turkey') found in Africa Politology archives.",
+   "fr": "Président turc, sujet d'un mémo stratégique d'octobre 2024 (« Strategic Workplan on Turkey ») retrouvé dans les archives d'Africa Politology."
+  },
+  "redut": {
+   "en": "Russian private military company rival to Wagner, linked to the GRU, operational in Ukraine.",
+   "fr": "Société militaire privée russe rivale de Wagner, liée au GRU, opérationnelle en Ukraine."
+  },
+  "rhema group": {
+   "en": "Cameroonian company sending men to fight in the Russian army in Ukraine.",
+   "fr": "Société camerounaise envoyant des hommes combattre dans l'armée russe en Ukraine."
+  },
+  "richard rakotonirina": {
+   "en": "Founder of Friends of Russia in Madagascar, then of the pro-Russian party RPMU.",
+   "fr": "Fondateur des Amis de la Russie à Madagascar, puis du parti pro-russe RPMU."
+  },
+  "ripperwood": {
+   "en": "Forestry company that replaces Wood International / Bois Rouge in the reorganization of Wagner activities in Central African Republic.",
+   "fr": "Société forestière qui remplace Wood International / Bois Rouge dans la réorganisation des activités de Wagner en Centrafrique."
+  },
+  "robert dussey": {
+   "en": "Togolese foreign minister; described Togo's potential AES membership as 'not impossible.'",
+   "fr": "Ministre togolais des Affaires étrangères ; a jugé « pas impossible » une adhésion du Togo à l'AES."
+  },
+  "roman medvedev": {
+   "en": "Sber fintech manager, responsible for African development; present in Madagascar before the government agreement.",
+   "fr": "Responsable fintech de Sber, chargé du développement en Afrique ; présent à Madagascar avant l'accord avec le gouvernement."
+  },
+  "rosneft": {
+   "en": "Russian state oil company. Cited for an agreement in Iraqi Kurdistan and for the announced opening of Madagascar to Gazprom and Rosneft.",
+   "fr": "Compagnie pétrolière publique russe. Citée pour un accord au Kurdistan irakien et pour l'ouverture annoncée de Madagascar à Gazprom et Rosneft."
+  },
+  "rossotrudnichestvo": {
+   "en": "Russian Federal Agency for International Cooperation (equivalent to Alliance Française), but used as a front for soft power influence operations.",
+   "fr": "Agence fédérale russe de coopération internationale (homologue d'Alliance française), mais utilisée comme façade pour des opérations d'influence soft power."
+  },
+  "rostec": {
+   "en": "Russian state industrial conglomerate, headed by Sergei Chemezov, central to weapons exports.",
+   "fr": "Conglomérat industriel russe d'État, dirigé par Sergei Chemezov, central dans les exportations d'armement."
+  },
+  "russian house": {
+   "en": "Network of Russian cultural centers used as vectors for influence and propaganda, particularly active in francophone Africa (Bangui, Bamako, etc.).",
+   "fr": "Réseau de centres culturels russes utilisés comme vecteurs d'influence et de propagande, particulièrement actifs en Afrique francophone (Bangui, Bamako, etc.)."
+  },
+  "rybar": {
+   "en": "Pro-Russian Telegram channel of military analysis (700,000+ subscribers). Reflects and amplifies positions of the Defense Ministry and Wagner forces.",
+   "fr": "Chaîne Telegram pro-russe d'analyses militaires (700 000+ abonnés). Reflète et amplifie les positions du ministère de la Défense et des forces Wagner."
+  },
+  "rybar africa": {
+   "en": "African branch of Rybar, which relays and justifies Russian operations in the Sahel (Africa Corps).",
+   "fr": "Déclinaison africaine de Rybar, qui relaie et justifie les opérations russes au Sahel (Africa Corps)."
+  },
+  "saddam haftar": {
+   "en": "Son of Marshal Khalifa Haftar, commander of a portion of the Libyan National Army forces, partner in Russian presence.",
+   "fr": "Fils du maréchal Khalifa Haftar, commandant d'une partie des forces de l'Armée nationale libyenne, partenaire de la présence russe."
+  },
+  "sadio camara": {
+   "en": "Malian Minister of Defense, key interlocutor with Moscow. Killed during the FLA/JNIM offensive of April 25, 2026.",
+   "fr": "Ministre malien de la Défense, interlocuteur clé de Moscou. Tué lors de l'offensive FLA/JNIM du 25 avril 2026."
+  },
+  "sagam international": {
+   "en": "Senegalese private security company listed among the local partners of the Kalinka cultural center.",
+   "fr": "Société sénégalaise de sécurité privée citée parmi les partenaires locaux du centre culturel Kalinka."
+  },
+  "sahel liberty news": {
+   "en": "Pan-Sahelian pro-junta media, media platform of the Alliance of Sahel States (Mali, Burkina, Niger).",
+   "fr": "Média pan-sahélien pro-junte, vitrine médiatique de l'Alliance des États du Sahel (Mali, Burkina, Niger)."
+  },
+  "sahel maghreb tv": {
+   "en": "TV channel pro-Sahel junta, relay of pro-Russian positions in the region.",
+   "fr": "Chaîne TV pro-junte sahélienne, relais des positions pro-russes dans la région."
+  },
+  "samer sueifan": {
+   "en": "Translator and 'sociologist' of the Foundation for the Protection of National Values, alongside Maxim Shugaley: arrested in Libya in 2019 (campaign for Saif al-Islam Gaddafi) then in Chad in September 2024.",
+   "fr": "Traducteur et « sociologue » de la Fondation pour la protection des valeurs nationales, aux côtés de Maxim Shugaley : arrêté en Libye en 2019 (campagne pour Saif al-Islam Kadhafi) puis au Tchad en septembre 2024."
+  },
+  "samifin": {
+   "en": "Madagascar's financial intelligence cell, headed from 2021 to 2025 by Mamitiana Rajaonarison.",
+   "fr": "Cellule de renseignement financier de Madagascar, dirigée de 2021 à 2025 par Mamitiana Rajaonarison."
+  },
+  "sana news": {
+   "en": "Official Syrian news agency (Syrian Arab News Agency), state-owned, primary communication channel of the Assad regime.",
+   "fr": "Agence de presse officielle syrienne (Syrian Arab News Agency), propriété de l'État, principal canal de communication du régime Assad."
+  },
+  "scharlab sl": {
+   "en": "Spanish company whose logistics network was used to ship chemical products to Russia according to the investigation.",
+   "fr": "Société espagnole dont le réseau logistique a été utilisé pour expédier des produits chimiques vers la Russie selon l'enquête."
+  },
+  "scmcha": {
+   "en": "Supreme Houthi Council for the Coordination of Humanitarian Affairs and International Cooperation, chaired by Ahmed Hamed.",
+   "fr": "Conseil suprême houthi pour la coordination des affaires humanitaires et de la coopération internationale, présidé par Ahmed Hamed."
+  },
+  "sergei sergeyevich klyukin": {
+   "en": "One of three leaders of the Africa Politology network, former Wagner operative in Sudan.",
+   "fr": "L'un des trois dirigeants du réseau Africa Politology, ancien de Wagner au Soudan."
+  },
+  "sergey habibi travel": {
+   "en": "Agency (Telegram channel) organizing trips for Africans to Belarus and Russia, with military contract offers.",
+   "fr": "Agence (chaîne Telegram) organisant des voyages d'Africains vers la Biélorussie et la Russie, avec offres de contrats militaires."
+  },
+  "sergey lavrov": {
+   "en": "Russian Minister of Foreign Affairs since 2004. Architect of Russia's official diplomacy in post-Wagner Africa.",
+   "fr": "Ministre russe des Affaires étrangères depuis 2004. Architecte officiel de la diplomatie russe en Afrique post-Wagner."
+  },
+  "sergey naryshkin": {
+   "en": "Director of the Russian Foreign Intelligence Service (SVR) since 2016.",
+   "fr": "Directeur du Service de renseignement extérieur russe (SVR) depuis 2016."
+  },
+  "sergey vasilyevich mashkevich": {
+   "en": "Presented as the head of Africa Politology after Prigozhin's death, interlocutor with the SVR; former Wagner operative in Sudan.",
+   "fr": "Présenté comme le chef d'Africa Politology après la mort de Prigojine, interlocuteur du SVR ; ancien de Wagner au Soudan."
+  },
+  "sewa sécurité services": {
+   "en": "Private company under the cover of which Wagner Russian instructors presented themselves in Central Africa, according to the United Nations; sanctioned by the EU.",
+   "fr": "Société privée sous couvert de laquelle des instructeurs russes de Wagner se sont présentés en Centrafrique, selon les Nations unies ; sanctionnée par l'UE."
+  },
+  "shahid kaveh": {
+   "en": "Iranian cyber group to which France attributes attacks against refrigeration systems in 700 supermarkets.",
+   "fr": "Groupe cyber iranien auquel la France attribue des attaques contre des systèmes de réfrigération de 700 supermarchés."
+  },
+  "siteny randrianasoloniaiko": {
+   "en": "President of the Malagasy National Assembly, cited in the investigation on the renewal of Russian influence in Madagascar.",
+   "fr": "Président de l'Assemblée nationale malgache, cité dans l'enquête sur la relance de l'influence russe à Madagascar."
+  },
+  "skala technologies llc": {
+   "en": "Moscow-based company behind the OneClickVisa brand. According to the investigation, installs spyware on the phones of African candidates for the Russian army.",
+   "fr": "Société moscovite derrière la marque OneClickVisa. Selon l'enquête, installe un logiciel espion sur les téléphones des candidats africains à l'armée russe."
+  },
+  "soinvest llc": {
+   "en": "Company headed by Lyubov Prigozhin, linked by the same phone number to Wagner's logistics network.",
+   "fr": "Société dirigée par Lioubov Prigojina, reliée par un même numéro de téléphone au réseau logistique de Wagner."
+  },
+  "somair": {
+   "en": "Society of Mines of the Air, uranium exploitation in Niger that the junta announced it would nationalize in June 2025.",
+   "fr": "Société des mines de l'Aïr, exploitation d'uranium au Niger que la junte annonce nationaliser en juin 2025."
+  },
+  "sopa-ci": {
+   "en": "Platform of pro-Russian organizations launched on February 24, 2024 in Abidjan and directed by Eric Danon; SOTOVPOA is a member.",
+   "fr": "Plateforme d'organisations pro-russes lancée le 24 février 2024 à Abidjan et dirigée par Eric Danon ; la SOTOVPOA en est membre."
+  },
+  "souleymane dembelé": {
+   "en": "Colonel, director of information and public relations of the Malian armed forces (DIRPA).",
+   "fr": "Colonel, directeur de l'information et des relations publiques des armées maliennes (DIRPA)."
+  },
+  "spetsagregat llc": {
+   "en": "Russian supplier of forestry trucks imported by Bois Rouge (commercial data 2021-2022).",
+   "fr": "Fournisseur russe des camions forestiers importés par Bois Rouge (données commerciales 2021-2022)."
+  },
+  "sts logistics llc": {
+   "en": "Logistics company appearing in the Catrosa network supply chain.",
+   "fr": "Société logistique apparaissant dans la chaîne d'approvisionnement du réseau Catrosa."
+  },
+  "suprunov llc": {
+   "en": "Agricultural company formerly headed by Denis Suprunov.",
+   "fr": "Société agricole autrefois dirigée par Denis Suprunov."
+  },
+  "svetlana petrova": {
+   "en": "Leader of a shell company used in Africa Politology's contractual arrangement.",
+   "fr": "Dirigeante d'une société écran utilisée dans le montage contractuel d'Africa Politology."
+  },
+  "svetlana troitskaia": {
+   "en": "Russian gemmologist active in Central Africa in diamond trading linked to Wagner (Diamville), formerly with the Russian University of Geological Prospecting.",
+   "fr": "Gemmologue russe active en Centrafrique dans le négoce de diamants lié à Wagner (Diamville), passée par l'Université russe de prospection géologique."
+  },
+  "svr": {
+   "en": "Foreign Intelligence Service of the Russian Federation (Служба внешней разведки), headed by Sergei Naryshkin. It took control of Wagner's influence apparatus (Africa Politology) following Prigozhin's death in 2023.",
+   "fr": "Service des renseignements extérieurs de la Fédération de Russie (Служба внешней разведки), dirigé par Sergueï Narychkine. Il prend le contrôle de l'appareil d'influence de Wagner (Africa Politology) après la mort de Prigojine en 2023."
+  },
+  "sylvain takoué": {
+   "en": "Ivorian, founder of SOTOVPOA ('Total Support for Vladimir Putin in Africa'), supported by the embassy and the Russian House.",
+   "fr": "Ivoirien, fondateur de SOTOVPOA (« Soutien total à Vladimir Poutine en Afrique »), soutenu par l'ambassade et la Maison russe."
+  },
+  "synthesia": {
+   "en": "British company producing AI-generated videos, whose services were used to produce pro-Wagner propaganda video in Burkina Faso.",
+   "fr": "Société britannique de vidéos générées par IA, dont les services ont été utilisés pour produire une vidéo de propagande pro-Wagner au Burkina Faso."
+  },
+  "taliban": {
+   "en": "Movement in power in Afghanistan; cadres of Africa Politology (Shugaley, Afanasyeva) prepared the ground for their recognition by Russia.",
+   "fr": "Mouvement au pouvoir en Afghanistan ; des cadres d'Africa Politology (Shugaley, Afanasyeva) ont préparé le terrain à leur reconnaissance par la Russie."
+  },
+  "tatiana mandrykina": {
+   "en": "Head of the World Youth Festival and SHUM center; signatory of certificates from the 'strategic communication academy' of African Initiative in Madagascar.",
+   "fr": "Responsable du Festival mondial de la jeunesse et du centre SHUM ; signataire des certificats de l'« académie de communication stratégique » d'African Initiative à Madagascar."
+  },
+  "tatiana rakitina": {
+   "en": "President of a Russian association in Abidjan active in academic circles.",
+   "fr": "Présidente d'une association russe d'Abidjan active dans le milieu universitaire."
+  },
+  "the information and communication office": {
+   "en": "Influence center established by Wagner within the Central African presidency, where Arouna Douamba worked.",
+   "fr": "Centre d'influence installé par Wagner au sein de la présidence centrafricaine, où a travaillé Harouna Douamba."
+  },
+  "the rapid support forces": {
+   "en": "Sudanese paramilitary force of Mohamed Hamdan Dagalo ('Hemetti'), supplied with weapons via Libya according to information relayed in 2023.",
+   "fr": "Force paramilitaire soudanaise de Mohamed Hamdan Dagalo (« Hemetti »), approvisionnée en armes via la Libye selon des informations relayées en 2023."
+  },
+  "the united hearts movement": {
+   "en": "Party of Central African President Touadéra, whose digital campaign was directed by Arouna Douamba in 2021.",
+   "fr": "Parti du président centrafricain Touadéra, dont Harouna Douamba a dirigé la campagne numérique en 2021."
+  },
+  "timur ivanov": {
+   "en": "Russian Vice-Minister of Defense (2016-2024), close to Sergey Shoygu; arrested in April 2024 and convicted in 2025 for corruption.",
+   "fr": "Vice-ministre russe de la Défense (2016-2024), proche de Sergueï Choïgou ; arrêté en avril 2024 et condamné en 2025 pour corruption."
+  },
+  "timur shagivaleev": {
+   "en": "General director of the Alabuga special economic zone, which claims 90% of drone production is located there.",
+   "fr": "Directeur général de la zone économique spéciale d'Alabuga, qui revendique la localisation de 90 % de la production de drones."
+  },
+  "touadera": {
+   "en": "President of the Central African Republic since 2016, major ally of Wagner / Africa Corps.",
+   "fr": "Président de la République centrafricaine depuis 2016, allié majeur de Wagner / Africa Corps."
+  },
+  "united world international": {
+   "en": "Structure based in Istanbul, stemming from the Prigozhin network and under sanctions, reused by Politology to distribute its content.",
+   "fr": "Structure basée à Istanbul, issue de la galaxie Prigojine et sous sanctions, réutilisée par Politology pour diffuser ses contenus."
+  },
+  "upc": {
+   "en": "Central African armed group of which Hassan Bouba was number two.",
+   "fr": "Groupe armé centrafricain dont Hassan Bouba a été le numéro deux."
+  },
+  "urpanaf-ci": {
+   "en": "Ivorian branch of a pro-Russian pan-Africanist network, directed by Aka Kossougro.",
+   "fr": "Branche ivoirienne d'un réseau panafricaniste pro-russe, dirigée par Aka Kossougro."
+  },
+  "valentina ivanovna rybnikova": {
+   "en": "Shareholder and director of Skala Technologies LLC according to the investigation. The company did not respond to questions from INPACT/AEOW.",
+   "fr": "Actionnaire et directrice de Skala Technologies LLC selon l'enquête. La société n'a pas répondu aux questions d'INPACT/AEOW."
+  },
+  "valery chekalov": {
+   "en": "Wagner logistics executive, died in the plane crash of August 23, 2023 with Yevgeny Prigozhin and Dmitri Utkin.",
+   "fr": "Cadre logistique de Wagner, mort dans le crash d'avion du 23 août 2023 avec Yevgeny Prigojine et Dmitri Utkin."
+  },
+  "valery golubsov": {
+   "en": "Military attaché at Russia's embassy in Sudan, present at Russian-Central African defense meetings.",
+   "fr": "Attaché militaire de l'ambassade de Russie au Soudan, présent lors des rencontres de défense russo-centrafricaines."
+  },
+  "valery zakharov": {
+   "en": "Former Russian officer, security advisor to President Touadéra, in direct contact with Wagner's financial structures in Central African Republic; sanctioned by the EU.",
+   "fr": "Ancien officier russe, conseiller du président Touadéra pour la sécurité intérieure, en contact direct avec les structures financières de Wagner en Centrafrique ; sanctionné par l'UE."
+  },
+  "viktor bout": {
+   "en": "Russian arms trafficker nicknamed the 'merchant of death', convicted in the United States in 2011, released in a prisoner exchange in 2022. Back in Russia, he has grown closer to pro-Kremlin political circles.",
+   "fr": "Trafiquant d'armes russe surnommé le 'marchand de mort', condamné aux États-Unis en 2011, libéré dans un échange de prisonniers en 2022. De retour en Russie il s'est rapproché de la sphère politique pro-Kremlin."
+  },
+  "viktor boyarkin": {
+   "en": "GRU officer, former right-hand man of Oleg Deripaska, involved in interference in Montenegro; present in Mali from September 2023, he heads Bureau Legint.",
+   "fr": "Officier du GRU, ancien bras droit d'Oleg Deripaska, impliqué dans l'ingérence au Monténégro ; présent au Mali dès septembre 2023, il pilote le Bureau Legint."
+  },
+  "viktor lukovenko": {
+   "en": "Propagandist from the Prigozhin ecosystem, executive of Africa Politology. Former detainee (Butyrka prison, IK-8 colony) who operated under the name Viktor Vasilev; leading figure of African Initiative, he launched the Central Asian Initiative from Bishkek in April 2023 and was arrested there for espionage in 2025.",
+   "fr": "Propagandiste de l'écosystème Prigojine, cadre d'Africa Politology. Ancien détenu (prison de Butyrka, colonie IK-8) ayant opéré sous le nom de Viktor Vasilev ; figure de proue d'African Initiative, il lance en avril 2023 la Central Asian Initiative depuis Bichkek et y est arrêté pour espionnage en 2025."
+  },
+  "viktor popov": {
+   "en": "Russian geologist tasked by Wagner to prospect gold mines in Mali since 2021 (targeted permits: Fekola, Loulo-Gounkoto).",
+   "fr": "Géologue russe chargé par Wagner de prospecter des mines d'or au Mali depuis 2021 (permis visés : Fekola, Loulo-Gounkoto)."
+  },
+  "vitali perfilev": {
+   "en": "Security adviser to Central African president Touadéra, Wagner / Africa Corps executive in CAR.",
+   "fr": "Conseiller à la sécurité du président centrafricain Touadéra, cadre Wagner / Africa Corps en RCA."
+  },
+  "vladimir alekseev": {
+   "en": "General, first deputy chief of the GRU, cited in the military intelligence takeover of Prigozhin's assets in Syria.",
+   "fr": "Général, premier chef adjoint du GRU, cité dans la reprise par le renseignement militaire des actifs de Prigojine en Syrie."
+  },
+  "vladimir arkadyev": {
+   "en": "Co-owner of Vlate Logistik; sanctioned by the EU.",
+   "fr": "Copropriétaire de Vlate Logistik ; sanctionné par l'UE."
+  },
+  "vladimir putin": {
+   "en": "President of the Russian Federation since 2000 (with the exception of Medvedev's term 2008-2012).",
+   "fr": "Président de la Fédération de Russie depuis 2000 (à l'exception du mandat de Medvedev 2008-2012)."
+  },
+  "vlate logistik": {
+   "en": "Belarusian logistics company close to Lukashenko, originating from the Bremino group; organizes shipments for NK Muras; sanctioned (EU, OFAC).",
+   "fr": "Société logistique biélorusse proche de Loukachenko, issue du groupe Bremino ; organise les expéditions pour NK Muras ; sanctionnée (UE, OFAC)."
+  },
+  "vtb": {
+   "en": "VTB Bank: Russia's second-largest bank, state-owned, sanctioned by the EU and United States since 2022.",
+   "fr": "VTB Bank : deuxième plus grande banque russe, propriété de l'État, sanctionnée par l'UE et les États-Unis depuis 2022."
+  },
+  "vyacheslav muraviev oleinikova": {
+   "en": "Family member heading the Catrosa network.",
+   "fr": "Membre de la famille à la tête du réseau Catrosa."
+  },
+  "wagner group": {
+   "en": "Russian paramilitary group founded by Yevgeny Prigozhin, active in Syria, Libya, Mali, Central African Republic, Sudan, Ukraine. Officially dissolved following Prigozhin's death in 2023, its elements were reorganized under Africa Corps.",
+   "fr": "Groupe paramilitaire russe fondé par Yevgeny Prigojine, actif en Syrie, Libye, Mali, Centrafrique, Soudan, Ukraine. Officiellement dissous après la mort de Prigojine en 2023, ses éléments ont été réorganisés sous l'Africa Corps."
+  },
+  "wang xingye": {
+   "en": "President of Poly Technologies, present at high-level meetings in Cameroon, Botswana, Benin, Bahrain and Montenegro.",
+   "fr": "Président de Poly Technologies, présent dans des rencontres de haut niveau au Cameroun, au Botswana, au Bénin, à Bahreïn et au Monténégro."
+  },
+  "wings recruitment agency limited": {
+   "en": "Kenyan agency publishing job offers presented for Kazakhstan but intended for the Russian army.",
+   "fr": "Agence kényane publiant des offres d'emploi présentées pour le Kazakhstan mais destinées à l'armée russe."
+  },
+  "xiu niansha": {
+   "en": "Chairman of the board of China Poly Group, received in Beijing by Boris Titov in 2015.",
+   "fr": "Président du conseil d'administration de China Poly Group, reçu à Pékin par Boris Titov en 2015."
+  },
+  "xu peng xu peng": {
+   "en": "Poly Technologies official identified in photos from Sino-Russian meetings.",
+   "fr": "Responsable de Poly Technologies identifié sur des photos de rencontres sino-russes."
+  },
+  "yana nikitina": {
+   "en": "Heads a company in the Prigozhin network while employed by Mercury LLC, a typical Wagner payment structure arrangement (Bois Rouge).",
+   "fr": "Dirige une société de la galaxie Prigojine tout en étant employée de Mercury LLC, montage typique des structures de paiement de Wagner (Bois Rouge)."
+  },
+  "yerewolo": {
+   "en": "Malian pan-African NGO that called from January 2021 for the departure of French troops, then relayed Wagner's presence.",
+   "fr": "ONG panafricaine malienne qui réclame dès janvier 2021 le départ des troupes françaises, puis relaie la présence de Wagner."
+  },
+  "yevgeny sosonkin": {
+   "en": "Officer, executive director of a business council for Libya created within the ecosystem of new Russian influence structures.",
+   "fr": "Officier, directeur exécutif d'un conseil d'affaires pour la Libye créé dans l'écosystème des nouvelles structures d'influence russes."
+  },
+  "yulia afanasyeva berg": {
+   "en": "Executive of Russian influence operations in Africa linked to the Prigozhin ecosystem.",
+   "fr": "Cadre des opérations d'influence russes en Afrique liée à l'écosystème Prigojine."
+  },
+  "yumna investment": {
+   "en": "Kenyan seasonal recruitment agency involved in disguised job offers for Russia.",
+   "fr": "Agence kényane de recrutement saisonnier impliquée dans des offres d'emploi déguisées pour la Russie."
+  },
+  "yunus bek yevkurov": {
+   "en": "Russian Deputy Minister of Defense, principal negotiator of post-Prigozhin African operations.",
+   "fr": "Vice-ministre russe de la Défense, principal négociateur des opérations africaines post-Prigojine."
+  },
+  "yuri mikheev": {
+   "en": "Russian colonel presented as one of the Africa Corps leaders in Madagascar.",
+   "fr": "Colonel russe présenté comme l'un des responsables de l'Africa Corps à Madagascar."
+  },
+  "zafer air": {
+   "en": "Airline whose aircraft (TC-ALG) transported Alexandre Zingman from Seychelles to Madagascar in July 2026.",
+   "fr": "Compagnie aérienne dont un appareil (TC-ALG) a transporté Alexandre Zingman des Seychelles à Madagascar en juillet 2026."
+  },
+  "zim daily": {
+   "en": "News synthesis site created in May 2026, attached to the OneClickVisa recruitment infrastructure.",
+   "fr": "Site d'information synthétique créé en mai 2026, rattaché à l'infrastructure de recrutement OneClickVisa."
+  },
+  "zmei prigozhin": {
+   "en": "Previously unknown group of hackers ('Prigozhin's Serpent') that transmitted hundreds of internal Politology documents to INPACT/AEOW in October 2026.",
+   "fr": "Groupe de hackers jusque-là inconnu (« Serpent Prigojine ») qui a transmis à INPACT/AEOW des centaines de documents internes de Politology en octobre 2026."
+  }
+ }
+}
