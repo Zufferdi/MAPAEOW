@@ -740,7 +740,8 @@ function renderMarkers(filteredPlaces) {
       iconSize: [size, size],
       iconAnchor: [size/2, size/2],
     });
-    const marker = L.marker([place.lat, place.lng], { icon, riseOnHover: true });
+    const label = `${pName(place)} — ${count} ${count > 1 ? t('tooltip_many') : t('tooltip_one')}`;
+    const marker = L.marker([place.lat, place.lng], { icon, riseOnHover: true, title: label, alt: label, keyboard: true });
     marker.bindTooltip(buildTooltipHtml(place), { direction: 'top', offset: [0, -size/2] });
     marker.on('click', () => {
       if (state.tour.active) stopTour();
@@ -1054,7 +1055,13 @@ function renderSidebar(place) {
   // Une carte par enquête, dans la langue de l'interface quand elle existe
   // (place.articles est déjà dédoublonné : une version par enquête)
   const allArticles = dedupeIds(place.articles).map(aid => articlesById[aid]).filter(Boolean);
-  const articlesInLang = allArticles.slice().sort((a, b) => b.date.localeCompare(a.date));
+  // Enquêtes centrées sur ce lieu (titre, chapeau ou mentions répétées) en premier
+  const coreGroups = new Set(((DATA.places.find(p => p.id === place.id) || {}).core || [])
+    .map(id => articlesById[id]).filter(Boolean).map(groupOf));
+  const isCore = a => coreGroups.has(groupOf(a));
+  const articlesInLang = allArticles.slice()
+    .sort((a, b) => (isCore(b) - isCore(a)) || b.date.localeCompare(a.date));
+  const nCore = articlesInLang.filter(isCore).length;
   // Les autres versions (traductions) des mêmes enquêtes, repliées en bas
   const shown = new Set(articlesInLang.map(a => a.id));
   const articlesOtherLang = articlesInLang
@@ -1085,13 +1092,17 @@ function renderSidebar(place) {
         ${a.image ? `<img class="article-thumb" src="${escapeHtml(thumbUrl(a.image, 640))}" alt="" loading="lazy">` : ''}
         <div class="meta-row">
           <span class="category">${escapeHtml(a.category)}</span>
+          ${isCore(a) ? `<span class="core-tag" title="${escapeHtml(t('core_hint'))}">${t('core_tag')}</span>` : ''}
           <span class="date">${fmtDate(a.date)}</span>
         </div>
         <h3>${escapeHtml(a.title)}</h3>
         <p class="excerpt">${escapeHtml(a.excerpt || '')}</p>
         <span class="arrow">${t('sidebar_read')}</span>
       </a>
-      <button class="show-on-map" data-group="${escapeHtml(groupOf(a))}">◎ ${t('inv_show_on_map')}</button>
+      <div class="article-actions">
+        <button class="show-on-map" data-group="${escapeHtml(groupOf(a))}">◎ ${t('inv_show_on_map')}</button>
+        ${a.archive ? `<a class="archive-link" href="${escapeHtml(a.archive)}" target="_blank" rel="noopener" title="${escapeHtml(t('archive_hint'))}">⧉ ${t('archive_link')}</a>` : ''}
+      </div>
     </li>`;
 
   // Section "autre langue" si fallback
@@ -1167,6 +1178,7 @@ function renderSidebar(place) {
         <span>${countWord}</span>
         ${totalLine}
       </div>
+      ${nCore ? `<div class="core-line" title="${escapeHtml(t('core_hint'))}"><span class="core-dot"></span>${nCore} ${t(nCore > 1 ? 'core_many' : 'core_one')}</div>` : ''}
       <div class="share-row">
         <button class="share-btn" id="copy-link-btn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>

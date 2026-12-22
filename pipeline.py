@@ -178,6 +178,7 @@ class Place:
     lat: float
     lng: float
     articles: list[str] = field(default_factory=list)
+    core: list[str] = field(default_factory=list)   # enquêtes centrées sur ce lieu (voir mark_core_articles)
 
 
 # ----------------------------------------------------------------------
@@ -353,6 +354,34 @@ def article_image(post: dict, content_html: str) -> str:
         if "emoji" not in src and "gravatar" not in src:
             return src
     return ""
+
+
+CORE_MIN_MENTIONS = 5
+
+
+def mark_core_articles(places: list, articles: list, aliases: dict[str, str]) -> int:
+    """Pour chaque lieu, les enquêtes qui portent vraiment sur lui : lieu cité dans le
+    titre ou le chapeau, ou au moins CORE_MIN_MENTIONS fois dans le texte (rapports
+    compris). Les autres le citent en passant."""
+    variants: dict[str, set[str]] = {}
+    for variant, canon in aliases.items():
+        variants.setdefault(canon, set()).add(variant)
+    by_id = {a.id: a for a in articles}
+    n = 0
+    for place in places:
+        names = {place.name} | variants.get(place.name, set())
+        pats = [re.compile(r"(?<!\w)" + re.escape(v) + r"(?!\w)", re.I) for v in names if len(v) >= 3]
+        place.core = []
+        for aid in place.articles:
+            a = by_id.get(aid)
+            if not a:
+                continue
+            head = f"{a.title} {a.excerpt}"
+            if any(pt.search(head) for pt in pats) or \
+               sum(len(pt.findall(a.text)) for pt in pats) >= CORE_MIN_MENTIONS:
+                place.core.append(aid)
+        n += len(place.core)
+    return n
 
 
 def post_to_article(post: dict, categories: dict[int, str]) -> Article:
@@ -1221,6 +1250,8 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
             else geocode_cache)
 
     print(f"\n[geo] {len(geocoded)} lieux géocodés et retenus")
+    n_core = mark_core_articles(geocoded, articles, aliases)
+    print(f"[geo] {n_core} liens lieu-enquête marqués comme centraux (titre, chapeau ou ≥ {CORE_MIN_MENTIONS} mentions)")
     if rejected_by_type:
         print(f"[filtre type] {len(rejected_by_type)} lieux écartés (mauvais type Nominatim)")
         # Échantillon des 10 premiers pour info

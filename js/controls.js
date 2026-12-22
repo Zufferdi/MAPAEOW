@@ -121,7 +121,20 @@ function setupSearch() {
   input.addEventListener('focus', e => {
     if (e.target.value.length >= 2) renderDropdown(e.target.value);
   });
+  // Clavier : flèches pour parcourir les résultats, Entrée pour ouvrir
+  dropdown.addEventListener('keydown', e => {
+    const items = [...dropdown.querySelectorAll('.search-item')];
+    const i = items.indexOf(document.activeElement);
+    if (e.key === 'ArrowDown') { e.preventDefault(); (items[i + 1] || items[0])?.focus(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); i <= 0 ? input.focus() : items[i - 1].focus(); }
+    else if (e.key === 'Escape') { dropdown.classList.remove('open'); input.focus(); }
+  });
   input.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown') {
+      const first = dropdown.querySelector('.search-item');
+      if (first && dropdown.classList.contains('open')) { e.preventDefault(); first.focus(); }
+      return;
+    }
     if (e.key === 'Enter') {
       const q = fold(e.target.value);
       if (q.length < 2) return;  // champ vide : ne sélectionne rien

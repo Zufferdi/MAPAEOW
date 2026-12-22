@@ -2214,3 +2214,36 @@ main {
 
 /* Transitions plus douces quand les filtres changent */
 .leaflet-marker-icon .place-marker { transition: transform 0.15s, opacity 0.3s, background 0.3s, box-shadow 0.3s; }
+
+/* Enquêtes centrées sur le lieu */
+.core-line {
+  margin-top: 6px; font-family: var(--mono); font-size: 11px; color: var(--text-dim);
+  display: flex; align-items: center; gap: 6px; cursor: help;
+}
+.core-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-bright); box-shadow: 0 0 6px var(--accent); }
+.article-card .meta-row .core-tag {
+  margin-right: auto;
+  font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--bg); background: var(--accent-bright); padding: 2px 6px; cursor: help;
+}
+
+/* Actions sous chaque enquête : voir sur la carte, copie archivée */
+.article-actions { display: flex; gap: 8px; align-items: center; margin: 0 24px 14px; flex-wrap: wrap; }
+.article-actions .show-on-map { margin: 0; }
+.archive-link {
+  padding: 3px 8px; border: 1px solid var(--border); color: var(--text-dim); text-decoration: none;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase;
+  transition: all 0.15s;
+}
+.archive-link:hover { border-color: var(--text-dim); color: var(--text); }
+
+/* Accessibilité : focus clavier visible */
+.leaflet-marker-icon:focus-visible { outline: none; }
+.leaflet-marker-icon:focus-visible .place-marker {
+  outline: 2px solid var(--text); outline-offset: 3px; transform: scale(1.3);
+}
+.search-item:focus-visible, .show-on-map:focus-visible, .archive-link:focus-visible,
+.export-btn:focus-visible, .focus-close:focus-visible, .timeline-mode-btn:focus-visible {
+  outline: 2px solid var(--accent-bright); outline-offset: 2px;
+}
+.search-item:focus { background: var(--bg-elev-2); }
