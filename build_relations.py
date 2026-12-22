@@ -1,0 +1,84 @@
+"""Publie les relations validées et prépare la revue des relations proposées.
+
+- Ajoute à chaque entité de entities.json la liste « relations » (seulement les
+  relations au statut « validated » de relations.json), dans les deux sens.
+- Écrit relations_review.md : les relations proposées, groupées par enquête, avec
+  le passage qui les établit, pour validation.
+
+    python build_relations.py
+"""
+from __future__ import annotations
+
+import json
+from collections import defaultdict
+from pathlib import Path
+
+SITE = "https://zufferdi.github.io/MAPAEOW"
+
+
+def main() -> int:
+    rel_doc = json.loads(Path("relations.json").read_text("utf-8"))
+    types = rel_doc.get("types", {})
+    rels = rel_doc.get("relations", [])
+    ents_doc = json.loads(Path("entities.json").read_text("utf-8"))
+    entities = ents_doc.get("entities", [])
+    by_key = {e["key"]: e for e in entities}
+    articles = {a["id"]: a for a in json.loads(Path("data.json").read_text("utf-8")).get("articles", [])}
+
+    for e in entities:
+        e.pop("relations", None)
+    published = skipped = 0
+    for r in rels:
+        if r.get("status") != "validated":
+            continue
+        a, b = by_key.get(r["source"]), by_key.get(r["target"])
+        art = articles.get(r.get("article"), {})
+        if not a or not b or r.get("type") not in types:
+            skipped += 1
+            continue
+        common = {"type": r["type"], "period": r.get("period", ""), "article": r.get("article", ""),
+                  "article_title": art.get("title", ""), "article_url": art.get("url", ""),
+                  "evidence": r.get("evidence", ""), "id": r["id"]}
+        a.setdefault("relations", []).append({**common, "dir": "out", "other": b["key"],
+                                              "other_name": b["name"], "other_name_en": b.get("name_en", "")})
+        b.setdefault("relations", []).append({**common, "dir": "in", "other": a["key"],
+                                              "other_name": a["name"], "other_name_en": a.get("name_en", "")})
+        published += 1
+    ents_doc.setdefault("_meta", {})["relation_types"] = types
+    Path("entities.json").write_text(json.dumps(ents_doc, ensure_ascii=False, indent=2), "utf-8")
+
+    # Revue des relations proposées
+    proposed = [r for r in rels if r.get("status") == "proposed"]
+    lines = [
+        "# Relations à valider",
+        "",
+        f"_{len(proposed)} relation(s) proposée(s), {published} publiée(s)._",
+        "",
+        "Chaque relation est proposée à partir d'un passage d'enquête. Pour la publier, mettre "
+        "`\"status\": \"validated\"` dans `relations.json` ; pour l'écarter, `\"rejected\"`. "
+        "Seules les relations validées apparaissent dans l'index.",
+        "",
+    ]
+    by_article = defaultdict(list)
+    for r in proposed:
+        by_article[r.get("article", "")].append(r)
+    for slug in sorted(by_article, key=lambda s: articles.get(s, {}).get("date", ""), reverse=True):
+        art = articles.get(slug, {})
+        lines.append(f"## [{art.get('title', slug)}]({art.get('url', '')}) ({art.get('date', '')})")
+        lines.append("")
+        for r in by_article[slug]:
+            a = by_key.get(r["source"], {}).get("name", r["source"])
+            b = by_key.get(r["target"], {}).get("name", r["target"])
+            label = types.get(r["type"], {}).get("fr", r["type"])
+            period = f" ({r['period']})" if r.get("period") else ""
+            lines.append(f"- `{r['id']}` **{a}** {label} **{b}**{period}")
+            lines.append(f"  > {r.get('evidence', '')}")
+        lines.append("")
+    Path("relations_review.md").write_text("\n".join(lines), "utf-8")
+    print(f"[relations] {published} publiée(s), {len(proposed)} à valider"
+          + (f", {skipped} ignorée(s) (entité ou type inconnu)" if skipped else ""))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

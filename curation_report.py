@@ -47,13 +47,15 @@ def main() -> int:
             if isinstance(v, dict) and v.get("status") == "candidate")
 
     unclassed = [a for a in data.get("articles", []) if a.get("category") in UNCATEGORIZED]
+    rel_doc = load("relations.json") or {}
+    n_rel = sum(1 for r in rel_doc.get("relations", []) if r.get("status") == "proposed")
 
     new_places = []
     if previous:
         old_ids = {p["id"] for p in previous.get("places", [])}
         new_places = [p for p in data.get("places", []) if p["id"] not in old_ids]
 
-    total = len(no_note) + n + len(unclassed)   # les nouveaux lieux vont en commentaire
+    total = len(no_note) + n + len(unclassed) + n_rel   # les nouveaux lieux vont en commentaire
     lines = [
         "Liste mise à jour automatiquement après chaque run de **Update map data**. "
         "Le ticket se ferme tout seul quand il n'y a plus rien à faire.",
@@ -87,6 +89,14 @@ def main() -> int:
         lines.append("Rien à faire.")
     lines.append("")
 
+    lines.append(f"## Relations à valider ({n_rel})")
+    if n_rel:
+        lines.append(f"Détail, avec le passage de chaque enquête, dans [`relations_review.md`]({REPO_URL}/blob/main/relations_review.md). "
+                     "Dans `relations.json`, passer `status` à `validated` (publiée dans l'index) ou `rejected`.")
+    else:
+        lines.append("Rien à faire.")
+    lines.append("")
+
     lines.append(f"## Articles sans catégorie ({len(unclassed)})")
     if unclassed:
         lines.append("Ajouter `\"slug\": \"Catégorie\"` dans `article_categories.json`.")
@@ -110,7 +120,7 @@ def main() -> int:
 
     Path(args.out).write_text("\n".join(lines), "utf-8")
     print(f"{total} point(s) à traiter : {len(no_note)} entités sans note, {n} sanctions à vérifier, "
-          f"{len(unclassed)} articles non classés ; {len(new_places)} nouveaux lieux")
+          f"{len(unclassed)} articles non classés, {n_rel} relations à valider ; {len(new_places)} nouveaux lieux")
     # Sortie pour GitHub Actions
     print(f"::notice title=Curation::{total} point(s) à traiter")
     if os.environ.get("GITHUB_OUTPUT"):

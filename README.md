@@ -125,6 +125,21 @@ Secours si le site refuse GitHub : bouton favori ([actualiser.html](https://zuff
 (voir [ACTUALISER.md](ACTUALISER.md)) ; l'envoi de `cache/articles.json` déclenche
 la mise à jour de la carte.
 
+### Relations entre entités (`relations.json`)
+
+Les relations (« dirige », « finance », « membre de », « cible »…) sont établies par les
+enquêtes publiées : chacune cite l'enquête et le passage qui la fonde. Claude les **propose**,
+l'équipe les **valide** ; seules les relations validées apparaissent dans l'index.
+
+- Revue : `relations_review.md` (régénéré à chaque run) liste les propositions, groupées par
+  enquête, avec le passage. Dans `relations.json`, passer `status` à `validated` ou `rejected`
+  (garder les écartées : elles ne seront pas reproposées).
+- Nouvelle série : Actions → Update map data → Run workflow, champ « Proposer des relations »
+  (mot-clé, ex. `Madagascar`) et un préfixe (ex. `mdg`). Ou en local :
+  `python extract_relations.py --series Madagascar --prefix mdg`.
+- Règles : jamais de relation déduite ni de connaissance extérieure ; pas de lien vers des
+  victimes, témoins, recrues ou sources ; une co-mention n'est pas une relation.
+
 ### Ticket « Curation à faire »
 
 Après chaque run, `curation_report.py` met à jour un ticket GitHub (étiquette `curation`) qui liste

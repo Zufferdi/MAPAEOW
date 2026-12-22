@@ -43,6 +43,14 @@ on:
         description: "Min. mentions pour générer un résumé d'entité (défaut: 2)"
         type: string
         default: "2"
+      relations_series:
+        description: "Proposer des relations pour une série d'enquêtes (mot-clé, ex. Madagascar ; vide = non). Claude API, à valider ensuite"
+        type: string
+        default: ""
+      relations_prefix:
+        description: "Préfixe des identifiants des nouvelles relations (ex. mdg)"
+        type: string
+        default: "rel"
       match_sanctions:
         description: "Croiser les entités avec les listes de sanctions (OpenSanctions)"
         type: boolean
@@ -60,6 +68,7 @@ on:
       - "translations.json"
       - "place_aliases.json"
       - "entities_curation.json"
+      - "relations.json"
       - "article_categories.json"
       - ".github/workflows/update-data.yml"
 
@@ -199,6 +208,19 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -u translate_en.py
 
+      - name: Proposer des relations (Claude API, sur demande)
+        if: github.event.inputs.relations_series != ''
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SERIES: ${{ github.event.inputs.relations_series }}
+          PREFIX: ${{ github.event.inputs.relations_prefix }}
+        run: python -u extract_relations.py --series "$SERIES" --prefix "${PREFIX:-rel}"
+
+      - name: Relations validées → index ; revue des propositions
+        continue-on-error: true
+        run: python -u build_relations.py
+
       - name: Archivage des sources (Wayback Machine)
         # Copie des enquêtes et des rapports PDF sur l'Internet Archive ; quelques
         # demandes par run, le reste au run suivant. Non bloquant.
@@ -246,6 +268,8 @@ jobs:
           [ -f entity_summaries.json ] && git add entity_summaries.json
           [ -f sanctions.json ] && git add sanctions.json
           [ -f sanctions_review.md ] && git add sanctions_review.md
+          [ -f relations.json ] && git add relations.json
+          [ -f relations_review.md ] && git add relations_review.md
           [ -d cache ] && git ls-files --others --exclude-standard cache/ | xargs -r git add
           [ -d cache ] && git add -u cache/
           [ -f place_aliases.json ] && git add place_aliases.json

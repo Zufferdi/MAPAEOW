@@ -1,0 +1,716 @@
+{
+  "_doc": "Relations entre entités, établies par une enquête publiée. Chaque relation cite l'enquête (slug) et le passage. status : proposed (proposée, non affichée), validated (validée, affichée dans l'index), rejected (écartée). Seules les relations validées sont publiées. Pour valider : passer status à \"validated\" ; pour écarter : \"rejected\" (garder l'entrée pour qu'elle ne soit pas reproposée). Ne jamais ajouter de relation déduite : uniquement ce qu'une enquête établit.",
+  "types": {
+    "controle": {
+      "fr": "contrôle",
+      "en": "controls",
+      "fr_inv": "contrôlé par",
+      "en_inv": "controlled by"
+    },
+    "dirige": {
+      "fr": "dirige",
+      "en": "heads",
+      "fr_inv": "dirigé par",
+      "en_inv": "headed by"
+    },
+    "membre_de": {
+      "fr": "membre de",
+      "en": "member of",
+      "fr_inv": "compte parmi ses membres",
+      "en_inv": "has as member"
+    },
+    "travaille_pour": {
+      "fr": "travaille pour",
+      "en": "works for",
+      "fr_inv": "emploie",
+      "en_inv": "employs"
+    },
+    "finance": {
+      "fr": "finance",
+      "en": "funds",
+      "fr_inv": "financé par",
+      "en_inv": "funded by"
+    },
+    "a_cree": {
+      "fr": "a créé",
+      "en": "created",
+      "fr_inv": "créé par",
+      "en_inv": "created by"
+    },
+    "relaie": {
+      "fr": "relaie",
+      "en": "relays",
+      "fr_inv": "relayé par",
+      "en_inv": "relayed by"
+    },
+    "cible": {
+      "fr": "cible",
+      "en": "targets",
+      "fr_inv": "ciblé par",
+      "en_inv": "targeted by"
+    },
+    "a_succede_a": {
+      "fr": "a succédé à",
+      "en": "succeeded",
+      "fr_inv": "a pour successeur",
+      "en_inv": "succeeded by"
+    },
+    "associe_a": {
+      "fr": "associé à",
+      "en": "associated with",
+      "fr_inv": "associé à",
+      "en_inv": "associated with"
+    }
+  },
+  "relations": [
+    {
+      "id": "pol-001",
+      "source": "svr",
+      "type": "controle",
+      "target": "africa politology",
+      "period": "depuis déc. 2023",
+      "article": "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+      "evidence": "Now directly controlled by Russia’s Foreign Intelligence Service (SVR), Africa Politology, the ex- influence branch of the Wagner group comprised of strategic communication specialists, country experts, political campaigners and social media professionals, is being reorganised and more tightly integrated into a state-led strategy of influence and power projection.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-002",
+      "source": "evgeny prigozhin",
+      "type": "controle",
+      "target": "africa politology",
+      "period": "jusqu'en 2023",
+      "article": "influence-as-a-service-lillustration-de-la-dame-de-sochi",
+      "evidence": "INPACT/AEOW a pu obtenir au cours des trois derniers années des documents provenant des bureaux de la holding Concord appartenant à Evgeny Prigojine et gérant les activités du groupe Wagner dont la partie influence avec un bureau Afrique très actif nommé “back office” ou “Africa Politology”.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-003",
+      "source": "africa politology",
+      "type": "membre_de",
+      "target": "wagner group",
+      "period": "jusqu'en 2023",
+      "article": "anatomy-of-deception-engineering-covert-influence-operations",
+      "evidence": "Our investigative consortium comprised of Forbidden Stories, Dossier Center, iStories and openDemocracy and a network of Russian-speaking independent journalists identified Africa Politology, the Wagner Group’s influence arm.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-004",
+      "source": "sergey vasilyevich mashkevich",
+      "type": "dirige",
+      "target": "africa politology",
+      "period": "2024",
+      "article": "anatomy-of-deception-engineering-covert-influence-operations",
+      "evidence": "The answers provided seem to be satisfactory as the meeting takes place on December 15th 2023 between Africa Politology’s head, Sergey Mashkevich and SVR agents.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-005",
+      "source": "sergei sergeyevich klyukin",
+      "type": "membre_de",
+      "target": "africa politology",
+      "period": "2024",
+      "article": "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+      "evidence": "In 2024, Mashkevich is the head of Africa Politology, Klyukin has become Head of the Analytical Department, manages 34 experts and since January 2024 ensures the monitoring of 15 countries.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-006",
+      "source": "artem vitalievich gorniy",
+      "type": "membre_de",
+      "target": "africa politology",
+      "period": "",
+      "article": "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+      "evidence": "The Department of State sanctioned Africa Politology in January 2023 for acting for and on behalf of Prigozhin.” Three individuals appear at the head of the network: Sergey Vasilyevich Mashkevich, Sergei Sergeyevich Klyukin and Artem Vitalievich Gorniy.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-007",
+      "source": "dmitry faddeev",
+      "type": "associe_a",
+      "target": "africa politology",
+      "period": "2023",
+      "article": "anatomy-of-deception-engineering-covert-influence-operations",
+      "evidence": "According to a reliable source consulted by Forbidden Stories, Dmitry Faddeev has been directly involved in the takeover of the Africa Politology network.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-008",
+      "source": "dmitry faddeev",
+      "type": "travaille_pour",
+      "target": "sergey naryshkin",
+      "period": "",
+      "article": "anatomy-of-deception-engineering-covert-influence-operations",
+      "evidence": "Faddeev in a SVR “family photo” just behind Sergey Naryshkin, SVR Director But today Faddeev is leading the group of advisors to the SVR Director, Sergey Naryshkin, on African affairs.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-009",
+      "source": "sergey naryshkin",
+      "type": "dirige",
+      "target": "svr",
+      "period": "",
+      "article": "anatomy-of-deception-engineering-covert-influence-operations",
+      "evidence": "Faddeev in a SVR “family photo” just behind Sergey Naryshkin, SVR Director But today Faddeev is leading the group of advisors to the SVR Director, Sergey Naryshkin, on African affairs.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-010",
+      "source": "ksenia valeryevna soboleva",
+      "type": "membre_de",
+      "target": "africa politology",
+      "period": "2024",
+      "article": "anatomy-of-deception-engineering-covert-influence-operations",
+      "evidence": "In August 2024, Ksenia Valeryevna Soboleva, working for Africa Politology as head of Media Department, placed an order on Telegram to buy Facebook accounts.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-011",
+      "source": "ksenia valeryevna soboleva",
+      "type": "finance",
+      "target": "abbas djuma",
+      "period": "2024",
+      "article": "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+      "evidence": "The leaked documents credit one staffer, Ksenia Valeryevna Soboleva, with purchasing clusters of Facebook accounts and managing the promotion funds for Telegram channels like “Sovereign”, “Arab Africa,” “Galloping Across Africa,” “Algeria Today,” SHARQ, and Abbas Djuma.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-012",
+      "source": "dina trumm",
+      "type": "finance",
+      "target": "abbas djuma",
+      "period": "2024",
+      "article": "anatomy-of-deception-engineering-covert-influence-operations",
+      "evidence": "Soboleva, like a woman named Dina Trumm, also makes payments to pro-Russian Telegram accounts, including Russian journalist Abbas Djuma, who had 61,175 followers in August 2024 and was sanctioned by the United States.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-013",
+      "source": "maxim shugaley",
+      "type": "dirige",
+      "target": "fondation pour la protection des valeurs nationales",
+      "period": "",
+      "article": "anatomy-of-deception-engineering-covert-influence-operations",
+      "evidence": "Mashkevich coordinates seven distinct operational desks: political sciences and public affairs, media and digital, analysis, sociology, legal, translation, and a separate entity hosting the Foundation for the Protection of National Values, which is directed by Maxim Shugaley.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-014",
+      "source": "maxim shugaley",
+      "type": "membre_de",
+      "target": "africa politology",
+      "period": "",
+      "article": "anatomy-of-deception-engineering-covert-influence-operations",
+      "evidence": "The leaked documents mention 39 consultants working for Africa Politology, based on additional investigations, but our media consortium has been able to track and identify 60 consultants working for Africa Politology throughout the years. 17 of them are former operatives of the Prigozhin’s era like Maxim Shugaley or Yulia Afanasyeva Berg.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-015",
+      "source": "yulia afanasyeva berg",
+      "type": "membre_de",
+      "target": "africa politology",
+      "period": "",
+      "article": "anatomy-of-deception-engineering-covert-influence-operations",
+      "evidence": "The leaked documents mention 39 consultants working for Africa Politology, based on additional investigations, but our media consortium has been able to track and identify 60 consultants working for Africa Politology throughout the years. 17 of them are former operatives of the Prigozhin’s era like Maxim Shugaley or Yulia Afanasyeva Berg.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-016",
+      "source": "yulia afanasyeva berg",
+      "type": "dirige",
+      "target": "afric",
+      "period": "",
+      "article": "anatomy-of-deception-engineering-covert-influence-operations",
+      "evidence": "Afanasyeva ran AFRIC, a fake thinktank building the profile of Panafrican figures like Nathalie Yamb or Kemi Seba in Russia and abroad but also running political campaigns and fake elections observation missions in Africa.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-017",
+      "source": "viktor lukovenko",
+      "type": "membre_de",
+      "target": "africa politology",
+      "period": "",
+      "article": "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
+      "evidence": "En avril dernier, Viktor Lukovenko, autre cadre célèbre du bureau Africa Politology, a été arrêté au Kyrgyzstan pour espionnage .",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-018",
+      "source": "mikhail potepkin",
+      "type": "membre_de",
+      "target": "africa politology",
+      "period": "",
+      "article": "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
+      "evidence": "Mikhail Potepkin Potepkin, qui a été à la tête de groupes politiques en Russie, a également fait partie du Back Office/Africa Politology du groupe Wagner en charge des activités de communication stratégique et des opérations d’influence en Afrique avec des actions d’interférence au moment des élections de pays africains choisis.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-019",
+      "source": "mikhail potepkin",
+      "type": "dirige",
+      "target": "meroe gold",
+      "period": "",
+      "article": "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
+      "evidence": "Mikhail Potepkin a été le dirigeant de la société Meroe Gold au Soudan en charge de coordonner les activités minières du groupe Wagner dans le pays.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-020",
+      "source": "lev konstantinovich andriashvili",
+      "type": "travaille_pour",
+      "target": "africa politology",
+      "period": "2025",
+      "article": "breached",
+      "evidence": "Indeed, in June 2025, Argentina’s Presidential spokesman, Manuel Adorni, said intelligence services had identified a network of agents led by two representatives of Politology, Lev Konstantinovich Andriashvili and his wife, Irina Yakovenko, operating on behalf of Russia to run influence campaigns.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-021",
+      "source": "irina yakovenko",
+      "type": "travaille_pour",
+      "target": "africa politology",
+      "period": "2025",
+      "article": "breached",
+      "evidence": "Indeed, in June 2025, Argentina’s Presidential spokesman, Manuel Adorni, said intelligence services had identified a network of agents led by two representatives of Politology, Lev Konstantinovich Andriashvili and his wife, Irina Yakovenko, operating on behalf of Russia to run influence campaigns.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-022",
+      "source": "dmitry filatov",
+      "type": "membre_de",
+      "target": "africa politology",
+      "period": "2025",
+      "article": "breached",
+      "evidence": "A memo pointed the finger at two employees whose devices could have been the source of the breach, Dmitry Filatov and Alexander Molodiakov. Both of them are senior figures at Politology.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-023",
+      "source": "alexander molodiakov",
+      "type": "membre_de",
+      "target": "africa politology",
+      "period": "",
+      "article": "breached",
+      "evidence": "A memo pointed the finger at two employees whose devices could have been the source of the breach, Dmitry Filatov and Alexander Molodiakov. Both of them are senior figures at Politology.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-024",
+      "source": "artur tevosyan",
+      "type": "travaille_pour",
+      "target": "africa politology",
+      "period": "2026",
+      "article": "the-svr-arms-politology-with-chatgpt-and-claude-in-the-central-african-republic",
+      "evidence": "From France to Politology: The murky background of Artur Mirzoian Tevosyan Before becoming Politology’s influence coordinator in the CAR, Artur Tevosyan lived in France for a long time.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-025",
+      "source": "artur tevosyan",
+      "type": "a_succede_a",
+      "target": "mikhaïl prudnikov",
+      "period": "",
+      "article": "manufacturing-enemies-politologys-war-on-civil-society-in-car",
+      "evidence": "Meet Artur, Not Rimbaud Exit Mikhail Prudnikov who would have left the country following the revelation of Forbidden Stories, and meet Artur “Mirzoian” Tevosyan, Media Manager for Politology in CAR.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-026",
+      "source": "denis pavlov",
+      "type": "a_succede_a",
+      "target": "vitali perfilev",
+      "period": "sept. 2023",
+      "article": "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+      "evidence": "It is the case of Denis Pavlov , a SVR officer who used to work in Europe and who took over the security partnership with the General Directorate of the Central African National Police in September 2023, historically managed by Vitali Perfilev, a key operative of the Wagner Group.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-027",
+      "source": "denis pavlov",
+      "type": "travaille_pour",
+      "target": "svr",
+      "period": "",
+      "article": "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+      "evidence": "It is the case of Denis Pavlov , a SVR officer who used to work in Europe and who took over the security partnership with the General Directorate of the Central African National Police in September 2023, historically managed by Vitali Perfilev, a key operative of the Wagner Group.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-028",
+      "source": "vitali perfilev",
+      "type": "membre_de",
+      "target": "wagner group",
+      "period": "",
+      "article": "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+      "evidence": "It is the case of Denis Pavlov , a SVR officer who used to work in Europe and who took over the security partnership with the General Directorate of the Central African National Police in September 2023, historically managed by Vitali Perfilev, a key operative of the Wagner Group.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-029",
+      "source": "africa politology",
+      "type": "a_cree",
+      "target": "lengo songo",
+      "period": "",
+      "article": "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+      "evidence": "Radio Lengo Songo -created and managed by Politology and now under the de facto control of Russia’s Foreign Intelligence Service – promotes a campaign from Galaxy Panafricaine in 2026 about alleged corruption within the Catholic Church in CAR.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-030",
+      "source": "wagner group",
+      "type": "finance",
+      "target": "lengo songo",
+      "period": "depuis 2017",
+      "article": "manufacturing-enemies-politologys-war-on-civil-society-in-car",
+      "evidence": "On May 29th 2024, Radio Lengo Songo, a radio created and funded by the Wagner Group in 2017, published the photo of a European man sitting on a stool, looking tired and wearing sand coloured traveling clothes and walking boots.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-031",
+      "source": "jeremie walanda",
+      "type": "relaie",
+      "target": "africa politology",
+      "period": "",
+      "article": "manufacturing-enemies-politologys-war-on-civil-society-in-car",
+      "evidence": "Jeremie Walanda – social media Politology has put in place media like radio Lengo Songo but also networks of people to propagate their campaigns inside the country.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-032",
+      "source": "africa politology",
+      "type": "finance",
+      "target": "cicausac",
+      "period": "2024",
+      "article": "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
+      "evidence": "Despite what Taramboye may claim, the facts remain: The SVR funds Politology, and based on internal Politology documents, the organisation disbursed at least $210,000 over a three-month period, a portion of which was allocated to CICAUSAC, now replaced by the MPAL (Mouvement Panafricain pour une Afrique Libre / Pan-African Movement for a Free Africa), still led by Taramboye.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-033",
+      "source": "africa politology",
+      "type": "finance",
+      "target": "russian house",
+      "period": "",
+      "article": "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
+      "evidence": "Franchised Russian Houses are part of Africa Politology’s strategy for the continent which is in charge of offensive and clandestine influence operations on behalf of the Russian State: the entity is financing their operation costs throughout the continent This franchised model enables the Russian state to go faster at expanding their influence network but also dilutes responsibilities and roles to non-state actors.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-034",
+      "source": "dimitri sytyi",
+      "type": "dirige",
+      "target": "russian house",
+      "period": "",
+      "article": "the-svr-arms-politology-with-chatgpt-and-claude-in-the-central-african-republic",
+      "evidence": "Artur Tevosyan during Victory Day celebrations in Bangui, Mali, with Dmitry Sytyi, head of the Russian House and Wagner Group’s veteran – social media Active in around thirty countries, Politology has become the Russian Foreign Intelligence Service’s (SVR) vehicle for influence across the Global South.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-035",
+      "source": "dimitri sytyi",
+      "type": "membre_de",
+      "target": "wagner group",
+      "period": "",
+      "article": "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
+      "evidence": "Screenshot from Telegram Photos are later released from the Central African Republic where Prigozhin appears with Dimitri Sytyi, a key influence operative of the Wagner Group and historical figure in CAR, in the Russian House in Bangui.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-036",
+      "source": "united world international",
+      "type": "relaie",
+      "target": "africa politology",
+      "period": "",
+      "article": "down-with-trump",
+      "evidence": "To do so, Politology uses the website UWIDATA, backed by United World International, an organisation now under international sanctions and belonging to the Prigozhin galaxy and incorporated in Turkey .",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-037",
+      "source": "africa politology",
+      "type": "finance",
+      "target": "nathalie yamb",
+      "period": "",
+      "article": "influence-as-a-service-lillustration-de-la-dame-de-sochi",
+      "evidence": "Facebook – Nathalie Yamb Facebook – Nathalie Yamb D’ailleurs, les dépenses liées à Nathalie Yamb sont notées sous le code “RP/39” dans le budget du Back Office/Africa Politology et font référence à plusieurs interventions de l’influenceuse en Russie et en Europe.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-038",
+      "source": "nathalie yamb",
+      "type": "relaie",
+      "target": "rybar",
+      "period": "2022",
+      "article": "influence-as-a-service-lillustration-de-la-dame-de-sochi",
+      "evidence": "Compte Rybar sur X le soir Bien qu’il s’agisse d’un sujet particulièrement technique et peu médiatisé, il va rapidement trouver un écho grâce à Nathalie Yamb, qui s’en empare pour le relayer auprès de ses audiences.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-039",
+      "source": "rybar",
+      "type": "travaille_pour",
+      "target": "ministere de la defense russe",
+      "period": "",
+      "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
+      "evidence": "Rybar works for the Russian Ministry of Defense and is financially supported by Rostec , a Russian state-owned defense company sanctioned by the United States since June 2022.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-040",
+      "source": "rostec",
+      "type": "finance",
+      "target": "rybar",
+      "period": "",
+      "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
+      "evidence": "Rybar works for the Russian Ministry of Defense and is financially supported by Rostec , a Russian state-owned defense company sanctioned by the United States since June 2022.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-041",
+      "source": "evgeny prigozhin",
+      "type": "finance",
+      "target": "rybar",
+      "period": "à l'origine",
+      "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
+      "evidence": "Originally a simple Telegram channel launched in 2018 to cover international conflicts, Rybar has since grown into a highly influential pro-Kremlin platform with over 1.3 million subscribers on Telegram. The project was initially funded by Yevgeny Prigozhin (now deceased), the Russian oligarch in charge of the Wagner Group.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-042",
+      "source": "denis shchukin",
+      "type": "a_cree",
+      "target": "rybar",
+      "period": "",
+      "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
+      "evidence": "Bureau Legint’s brands Rybar: the military-media complex Rybar LLC (also known as Rybar, Rybar OOO, or Project Rybar) is a Russian media organization founded by Denis Shchukin and Mikhail Zvinchuk .",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-043",
+      "source": "viktor boyarkin",
+      "type": "a_cree",
+      "target": "bureau legint",
+      "period": "",
+      "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
+      "evidence": "Among them, Bureau Legint , with an annual budget of approximately $1 million, was co-founded by Viktor Boyarkin, a former GRU officer, and his wife Tatiana, a former accountant at GRU headquarters.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-044",
+      "source": "andrey gromov",
+      "type": "a_cree",
+      "target": "gr group",
+      "period": "2020",
+      "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
+      "evidence": "Initsyativa 23’s brands GR Group: commercial lobbying for Russian businesses Founded by Andrey Gromov in 2020 in Moscow, GR Group is a public relations firm offering international lobbying, political consulting, and media project management services in 52 countries, according to its website.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-045",
+      "source": "yulia afanasyeva berg",
+      "type": "associe_a",
+      "target": "andrey gromov",
+      "period": "",
+      "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
+      "evidence": "But behind Gromov is someone well-known: Yulia Afanasyeva Berg, a former member of Evgeny Prigozhin’s African Back Office and the Wagner Group, and with whom Gromov co-founded the International Business Promotion Center (IBAC).",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-046",
+      "source": "viktor lukovenko",
+      "type": "membre_de",
+      "target": "africa initiative",
+      "period": "",
+      "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
+      "evidence": "In April 2023, Viktor Lukovenko, who had been a leading figure in the African Initiative, announced the launch of the Central Asian Initiative from Bishkek, Kyrgyzstan.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-047",
+      "source": "africa initiative",
+      "type": "associe_a",
+      "target": "africa corps",
+      "period": "",
+      "article": "the-lome-lock-from-influence-to-logistics",
+      "evidence": "The mural was produced with the help of African Initiative, the influence network tied to the GRU that follows Africa Corps into countries where Russia is establishing itself.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-048",
+      "source": "mahmadou bah",
+      "type": "associe_a",
+      "target": "africa initiative",
+      "period": "",
+      "article": "love-me-alone-russias-no-rivals-doctrine",
+      "evidence": "But also, Russian organisations closely related to the Russian security services like African Initiative and its spin-off the Perspective Sahelienne , headed by Malian blogger Mahmadou Bah, are present.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-049",
+      "source": "oleg deripaska",
+      "type": "finance",
+      "target": "redut",
+      "period": "présumé",
+      "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
+      "evidence": "The participation of Boyarkin, a former GRU officer who served oligarch Oleg Deripaska, in this meeting, alongside Mirzayants, one of the leading figures of the Redut PMC, is noteworthy: his employer, Deripaska, is cited as one of Redut’s alleged backers .",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-050",
+      "source": "africa politology",
+      "type": "cible",
+      "target": "bancroft",
+      "period": "2024",
+      "article": "manufacturing-enemies-politologys-war-on-civil-society-in-car",
+      "evidence": "For the Politology’s team on the ground, the pressing goal was also to get Bancroft expelled.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-051",
+      "source": "africa politology",
+      "type": "cible",
+      "target": "melanie zimmerman",
+      "period": "",
+      "article": "manufacturing-enemies-politologys-war-on-civil-society-in-car",
+      "evidence": "The campaign has allegedly reached out 1.2-1.3 million unique users with 21 publications Articles allegedly paid by Politology for the campaign against the US Ambassador Melanie Zimmerman, current Chief of Mission at the US Embassy in CAR, did not wish to comment on our investigation.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-052",
+      "source": "africa politology",
+      "type": "cible",
+      "target": "patricia mahoney",
+      "period": "",
+      "article": "manufacturing-enemies-politologys-war-on-civil-society-in-car",
+      "evidence": "The campaign has allegedly reached out 2.6-2.7 million unique users with 20 publications An interview of Patricia Mahoney, then US Ambassador in CAR, given to Radio Ndeke Luka is then framed by Politology as a direct confirmation of Bancroft’s presence in CAR and as an effort to influence rather than bring peace in local and regional media.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-053",
+      "source": "africa politology",
+      "type": "cible",
+      "target": "cour pénale internationale",
+      "period": "2024",
+      "article": "manufacturing-enemies-politologys-war-on-civil-society-in-car",
+      "evidence": "Articles allegedly commissioned by Politology according to leaked documents and retrieved by INPACT/AEOW This included a campaign targeting the International Criminal Court based on the role Joseph Figueira played in providing information on the alleged whereabouts of Joseph Kony .",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-054",
+      "source": "africa politology",
+      "type": "cible",
+      "target": "donald trump",
+      "period": "2026",
+      "article": "down-with-trump",
+      "evidence": "In this new episode, documents show that Russia’s first enemy remains the US with ferocious campaigns aimed at discrediting Donald Trump and his administration in the wake of Operation Epic Fury in Iran despite a more favourable American administration making countless free concessions to the Kremlin.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-055",
+      "source": "hassan bouba",
+      "type": "associe_a",
+      "target": "wagner group",
+      "period": "",
+      "article": "manufacturing-enemies-politologys-war-on-civil-society-in-car",
+      "evidence": "Hassan Bouba, the Ministry of Agriculture at the time and a strong asset of the Wagner group, knew Figueira well.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-056",
+      "source": "valery zakharov",
+      "type": "travaille_pour",
+      "target": "touadera",
+      "period": "",
+      "article": "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
+      "evidence": "Volkhonsky est alors en contact direct avec Valery Zakharov, conseiller sécurité du Président Touadéra et représentant des activités de Prigojine sur place.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-057",
+      "source": "valery zakharov",
+      "type": "travaille_pour",
+      "target": "evgeny prigozhin",
+      "period": "",
+      "article": "du-soudan-a-la-moldavie-lexportation-du-savoir-faire-wagner-pour-la-guerre-hybride-en-europe",
+      "evidence": "Volkhonsky est alors en contact direct avec Valery Zakharov, conseiller sécurité du Président Touadéra et représentant des activités de Prigojine sur place.",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-058",
+      "source": "adama ben diarra",
+      "type": "dirige",
+      "target": "yerewolo",
+      "period": "",
+      "article": "beyond-the-sahelian-illusion",
+      "evidence": "Yerewolo was led by Adama Ben Diarra, alias Ben le Cerveau (Ben the Brain), who was the ex-leader of M5-RFP .",
+      "status": "proposed",
+      "by": "claude"
+    },
+    {
+      "id": "pol-059",
+      "source": "alexander prokhorov",
+      "type": "dirige",
+      "target": "intertechtrade",
+      "period": "",
+      "article": "anatomy-of-deception-engineering-covert-influence-operations",
+      "evidence": "The company specialises in the wholesale trade of computing and telecommunications equipment as well as consulting activities in computer technology, data processing activities, consulting and market research.The director of Intertechtrade, Alexander Prokhorov, has no history in the Russian administration databases.",
+      "status": "proposed",
+      "by": "claude"
+    }
+  ]
+}
