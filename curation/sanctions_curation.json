@@ -338,7 +338,7 @@
   "yana nikitina": {
     "confirm": [],
     "reject": [],
-    "note": "À VÉRIFIER : Une seule liste, nom courant ; rien ne relie cette fiche à la galaxie Prigojine."
+    "note": "À TRANCHER : Nikitina Iana, née en 1987, même décret ukrainien 116/2023 (réseau Prigojine). Probable, mais nom courant et aucune autre information."
   },
   "evgeny kopot": {
     "confirm": [
@@ -421,19 +421,25 @@
     "reject": []
   },
   "mikhail dorofeev": {
-    "confirm": [],
+    "confirm": [
+      "NK-CT8uEGewKZctnvjxatgbZ8"
+    ],
     "reject": [],
-    "note": "À VÉRIFIER : Ni pays ni date de naissance ; vérifier qu'il s'agit du directeur adjoint de PSB."
+    "note": "Vérifié : la décision UE 2026/1843 le présente comme vice-président de PSB Bank, ce qui correspond à l'enquête."
   },
   "andrey andreev": {
     "confirm": [],
     "reject": [],
-    "note": "À VÉRIFIER : Deux homonymes sur une seule liste ukrainienne ; rien ne les relie à l'ambassadeur à Madagascar."
+    "note": "À TRANCHER : deux homonymes sur des listes ukrainiennes (nés en 1962 et en 1976). L'Ukraine sanctionne parfois des ambassadeurs russes, mais rien ne relie ces fiches à l'ambassadeur à Madagascar. À écarter faute de preuve."
   },
   "dmitry savelyev": {
-    "confirm": [],
-    "reject": [],
-    "note": "À VÉRIFIER : Deux homonymes russes sur de nombreuses listes ; vérifier lequel est le député cité."
+    "confirm": [
+      "Q19818062"
+    ],
+    "reject": [
+      "Q19818061"
+    ],
+    "note": "Le député à la Douma est Dmitri Ivanovitch Saveliev (né en 1971, « membre de la Douma d'État » dans la décision UE) ; l'homonyme né en 1968 siège au Conseil de la Fédération."
   },
   "poly technologies inc": {
     "confirm": [
@@ -595,8 +601,10 @@
   },
   "pavel korolev": {
     "confirm": [],
-    "reject": [],
-    "note": "À VÉRIFIER : Né en 1960 selon la liste, ce qui cadre mal avec un troisième secrétaire d'ambassade."
+    "reject": [
+      "NK-nzb73oCrao83ueDEB5uCXp"
+    ],
+    "note": "Homonyme : né en 1960, liste ukrainienne de 2018 ; rien ne le relie au diplomate en poste au Yémen."
   },
   "hamas": {
     "confirm": [
@@ -607,18 +615,22 @@
   "ahmed mohamed yahya hamed": {
     "confirm": [],
     "reject": [
-      "Q4695928",
-      "NK-Xc9yUNZ3HnUfVV2ivHZnD2",
-      "iq-aml-f8b1d4c9d61aeb77a0449fba519bea950f4b7fda",
-      "iq-aml-487f368d34e51e7c5bd4e4309c6a15203b9277ab",
-      "NK-G4DsvsNKuZqK7XXTTjHb86",
+      "NK-9M3nUpJWE92nEEEraJehTZ",
       "NK-9h4jM3AFgPy3fyfNro9MRH",
-      "NK-WdDoC5cMsYomamFJVxwupn",
       "NK-DbY9gqAiqRKSZ4qWmbkaio",
-      "ofac-58630",
-      "NK-Ht9xcFYnDgXzLBTJ72QB5T"
+      "NK-G4DsvsNKuZqK7XXTTjHb86",
+      "NK-Ht9xcFYnDgXzLBTJ72QB5T",
+      "NK-NKAfQGcKFzeRHncqXwDi57",
+      "NK-WRNxaVRCKDF9zikpJoxCUM",
+      "NK-WdDoC5cMsYomamFJVxwupn",
+      "NK-Xc9yUNZ3HnUfVV2ivHZnD2",
+      "NK-njaEFhuZrRqVhzyJZhGXvF",
+      "Q4695928",
+      "iq-aml-487f368d34e51e7c5bd4e4309c6a15203b9277ab",
+      "iq-aml-f8b1d4c9d61aeb77a0449fba519bea950f4b7fda",
+      "ofac-58630"
     ],
-    "note": "Cinq homonymes partiels, aucun ne correspond (pas yéménite, autres dates)."
+    "note": "Nouveaux homonymes partiels (Hamed Dehghan, Ahmed Afraah…) : aucun n'est le dirigeant houthi."
   },
   "abdelmalek al-houthi": {
     "confirm": [
@@ -816,5 +828,177 @@
       "Q24951097"
     ],
     "reject": []
+  },
+  "alexander malkevich": {
+    "confirm": [
+      "Q4279423"
+    ],
+    "reject": [],
+    "note": "Vérifié : Alexandre Malkevitch, né en 1975, propagandiste (chaîne Sankt-Peterburg) ; sanctions UE et autres."
+  },
+  "alexey milchakov": {
+    "confirm": [
+      "Q114267696"
+    ],
+    "reject": [],
+    "note": "Vérifié : Alexeï Miltchakov, né en 1991, cofondateur de Rusich ; sanctions UE depuis 2015."
+  },
+  "anatoly karazi": {
+    "confirm": [
+      "Q120854288"
+    ],
+    "reject": [],
+    "note": "Vérifié : la décision UE 2023/2875 le décrit comme cofondateur de la SMP Redut."
+  },
+  "bois rouge": {
+    "confirm": [
+      "NK-Y2rNkbkf7gkscGgia6k3yi"
+    ],
+    "reject": [],
+    "note": "Vérifié : Bois Rouge Sarlu, Centrafrique / Russie (sanctions ukrainiennes 2025)."
+  },
+  "evgeny khodotov": {
+    "confirm": [
+      "NK-JaePGE9QGgusBoeF2A6GhQ"
+    ],
+    "reject": [],
+    "note": "Vérifié : nationalités Centrafrique et Russie, décret ukrainien 116/2023 visant le réseau Prigojine."
+  },
+  "gennady timchenko": {
+    "confirm": [
+      "Q1502398"
+    ],
+    "reject": [],
+    "note": "Vérifié : Guennadi Timtchenko, né en 1952."
+  },
+  "ibrahim zolfaghari": {
+    "confirm": [
+      "Q138779798"
+    ],
+    "reject": [],
+    "note": "Ebrahim Zolfaghari, Iran, désigné le 13/08/2026 ; un seul titulaire connu de ce nom à ce poste."
+  },
+  "khatam al-anbiya central headquarters": {
+    "confirm": [
+      "eu-oj-0b836dc51e1a8a0a51a8924e741a3386fe42e02d"
+    ],
+    "reject": [
+      "NK-jj3vAETxpV67TYbc8GCkrw"
+    ],
+    "note": "Le quartier général central (KCHG) est sanctionné par l'UE ; Khatam al-Anbiya Construction (KAA) est une autre entité, celle des Gardiens de la révolution."
+  },
+  "leonid gorbachev": {
+    "confirm": [
+      "Q13478424"
+    ],
+    "reject": [],
+    "note": "Le métropolite Léonide (Gorbatchev), né le 26/10/1968 ; sanctions ukrainiennes 2023."
+  },
+  "moran security group": {
+    "confirm": [
+      "NK-eQStdcgF763BDUkRNezydV"
+    ],
+    "reject": [],
+    "note": "Vérifié : Moran Security Group Ltd (Belize / Russie), sécurité maritime ; UE 2026."
+  },
+  "psb": {
+    "confirm": [
+      "NK-Q2UkkGgQpeU7femaMrXgEX"
+    ],
+    "reject": [],
+    "note": "Vérifié : Promsvyazbank PJSC."
+  },
+  "sber": {
+    "confirm": [
+      "NK-gToaaA9V47RYhVzXFMUG74"
+    ],
+    "reject": [
+      "NK-aaC24ZNjyjpsbJCy3UySv6"
+    ],
+    "note": "Sber = PJSC Sberbank of Russia (UE 2022/1270). La « JSC Sberbank » écartée est une filiale étrangère, autre personne morale."
+  },
+  "sergei shoigu": {
+    "confirm": [
+      "Q32024"
+    ],
+    "reject": [],
+    "note": "Vérifié : Sergueï Choïgou, né en 1955."
+  },
+  "shahid kaveh": {
+    "confirm": [
+      "NK-mLdmyVBNxuKj7heX6qnXUc"
+    ],
+    "reject": [],
+    "note": "Vérifié : unité cyber des Gardiens de la révolution (IRGC-CEC)."
+  },
+  "sistema": {
+    "confirm": [
+      "NK-iug77aFLjrD5aszCuhtyhb"
+    ],
+    "reject": [],
+    "note": "Vérifié : AFK Sistema, Moscou (UE 2026/1843)."
+  },
+  "stroytransgaz": {
+    "confirm": [
+      "NK-KqzE6QanuXvUsMrCBNj8f4",
+      "NK-YHEnUgo9Gce98TK7i7JRAn"
+    ],
+    "reject": [],
+    "note": "Vérifié : Stroytransgaz OJSC (UE, régime Syrie) et Stroytransgaz LLC (liste américaine des entités, 2014), groupe de Timtchenko."
+  },
+  "task force rusich": {
+    "confirm": [
+      "NK-SGoKLj97jDeyJGnSyRhJJN"
+    ],
+    "reject": [],
+    "note": "Vérifié : la décision UE 2022/2476 cite ses liens avec Wagner."
+  },
+  "yan petrovsky": {
+    "confirm": [
+      "Q107586452"
+    ],
+    "reject": [],
+    "note": "Vérifié : Yan Petrovski, né en 1987, cofondateur de Rusich."
+  },
+  "mouvement pour le salut de lazawad": {
+    "confirm": [],
+    "reject": [
+      "NK-SHgWpt8jnkJtoqb9Aq4Mtc"
+    ],
+    "note": "Faux rapprochement de sigle (MSA = Machine Sazi Arak, Iran)."
+  },
+  "service k llc": {
+    "confirm": [],
+    "reject": [
+      "NK-gfdL2PPoAwnv9ySBvSiz77"
+    ],
+    "note": "Faux rapprochement : usine de réparation aéronautique (ODK-Service)."
+  },
+  "irina yakovenko": {
+    "confirm": [],
+    "reject": [
+      "NK-WvxAa8zpn9wMBEP3oMdmxf"
+    ],
+    "note": "Homonyme probable, sanction ukrainienne de 2017 expirée en 2020 ; rien ne la relie à la représentante de Politology."
+  },
+  "evgeny zubarev": {
+    "confirm": [],
+    "reject": [],
+    "note": "À TRANCHER : Zubarev Evgenii, né en 1965, décret ukrainien 116/2023 — le même que Khodotov, qui visait le réseau Prigojine. Probablement le directeur de Patriot Media ; à confirmer si sa date de naissance est connue (fiche OpenSanctions NK-e5aj2ew5motKq69gJepPP8)."
+  },
+  "yulia afanasyeva berg": {
+    "confirm": [],
+    "reject": [],
+    "note": "À TRANCHER : Yulia Andreevna Afanasyeva, née en 1988, même décret ukrainien 116/2023 (réseau Prigojine). Probable ; le nom « Berg » n'apparaît pas sur la liste."
+  },
+  "dmitry filatov": {
+    "confirm": [],
+    "reject": [],
+    "note": "À TRANCHER : Filatov Dmitrii, né en 1985, sanction ukrainienne de 2026. Ce peut être le cadre de Politology (l'Ukraine a sanctionné du personnel de Politology), mais rien ne le confirme."
+  },
+  "cour pénale internationale": {
+    "confirm": [],
+    "reject": [],
+    "note": "À TRANCHER : la correspondance est exacte (Cour pénale internationale, décret américain 14203). C'est une décision éditoriale : un badge « Sanctionnée » sur la CPI, dans une carte sur l'influence russe, peut prêter à confusion. Proposition : écarter."
   }
 }
