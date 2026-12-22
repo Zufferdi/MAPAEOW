@@ -91,8 +91,8 @@ def main() -> int:
 
     lines.append(f"## Relations à valider ({n_rel})")
     if n_rel:
-        lines.append(f"Détail, avec le passage de chaque enquête, dans [`relations_review.md`]({REPO_URL}/blob/main/relations_review.md). "
-                     "Dans `relations.json`, passer `status` à `validated` (publiée dans l'index) ou `rejected`.")
+        lines.append(f"À faire sur la [page de validation]({SITE_URL}/valider.html) (boutons Valider / Écarter). "
+                     f"Liste complète, avec le passage de chaque enquête : [`relations_review.md`]({REPO_URL}/blob/main/relations_review.md).")
     else:
         lines.append("Rien à faire.")
     lines.append("")

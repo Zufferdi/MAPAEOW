@@ -131,6 +131,7 @@ Les relations (« dirige », « finance », « membre de », « cible »…) son
 enquêtes publiées : chacune cite l'enquête et le passage qui la fonde. Claude les **propose**,
 l'équipe les **valide** ; seules les relations validées apparaissent dans l'index.
 
+- **Validation : page [valider.html](https://zufferdi.github.io/MAPAEOW/valider.html)** — chaque proposition avec son passage, boutons Valider / Écarter, type et sens modifiables, enregistrement direct (même clé GitHub que la page Actualiser).
 - Revue : `relations_review.md` (régénéré à chaque run) liste les propositions, groupées par
   enquête, avec le passage. Dans `relations.json`, passer `status` à `validated` ou `rejected`
   (garder les écartées : elles ne seront pas reproposées).

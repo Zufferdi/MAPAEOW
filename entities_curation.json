@@ -3111,15 +3111,6 @@
     "canonical_name": "NORINCO",
     "notes": "Groupe chinois d'armement d'État, associé aux transferts de technologie militaire russo-chinois."
   },
-  "michael randrianirina": {
-    "keep": true,
-    "canonical_name": "Michael Randrianirina",
-    "notes": "Colonel à la tête de l'unité CAPSAT, devenu président de Madagascar en octobre 2025 ; rencontre l'ambassadeur russe quatre jours après sa prestation de serment.",
-    "aliases": [
-      "Randrianirina",
-      "randrianirina"
-    ]
-  },
   "siteny randrianasoloniaiko": {
     "keep": true,
     "canonical_name": "Siteny Randrianasoloniaiko",
@@ -4092,8 +4083,7 @@
     "name_en": "Rapid Support Forces (RSF)",
     "notes": "Force paramilitaire soudanaise de Mohamed Hamdan Dagalo (« Hemetti »), approvisionnée en armes via la Libye selon des informations relayées en 2023.",
     "aliases": [
-      "Rapid Support Forces",
-      "RSF"
+      "Rapid Support Forces"
     ]
   },
   "pravda": {
@@ -4202,8 +4192,9 @@
     "type": "PERSON",
     "canonical_name": "Michaël Randrianirina",
     "name_en": "Michaël Randrianirina",
-    "notes": "Colonel, chef du CAPSAT, président de Madagascar depuis octobre 2025 ; reçu à Moscou en février 2026.",
+    "notes": "Colonel à la tête de l'unité CAPSAT, président de Madagascar depuis octobre 2025 ; rencontre l'ambassadeur russe quatre jours après sa prestation de serment, puis est reçu à Moscou en février 2026.",
     "aliases": [
+      "Michael Randrianirina",
       "michael randrianirina"
     ]
   },

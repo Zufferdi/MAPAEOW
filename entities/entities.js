@@ -485,7 +485,7 @@ function renderDetail() {
               <button class="related-pill entity" data-type="${otherEnt ? otherEnt.type : 'ORG'}" data-jump-key="${escapeHtml(r.other)}">${escapeHtml(otherName)}</button>
               ${r.period ? `<span class="relation-period">${escapeHtml(r.period)}</span>` : ''}
               <details class="relation-source">
-                <summary>${u('source')} : ${escapeHtml(r.article_title || r.article)}</summary>
+                <summary>${u('source')} : ${escapeHtml(r.article_title || r.article)}${r.from ? (LANG === 'en' ? ' (PDF report)' : ' (rapport PDF)') : ''}</summary>
                 <blockquote>${escapeHtml(r.evidence)}</blockquote>
                 ${r.article_url ? `<a href="${escapeHtml(r.article_url)}" target="_blank" rel="noopener">${LANG === 'en' ? 'Read the investigation' : 'Lire l\'enquête'} →</a>` : ''}
               </details>

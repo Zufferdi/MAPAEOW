@@ -38,7 +38,7 @@ def main() -> int:
             continue
         common = {"type": r["type"], "period": r.get("period", ""), "article": r.get("article", ""),
                   "article_title": art.get("title", ""), "article_url": art.get("url", ""),
-                  "evidence": r.get("evidence", ""), "id": r["id"]}
+                  "evidence": r.get("evidence", ""), "id": r["id"], "from": r.get("from", "")}
         a.setdefault("relations", []).append({**common, "dir": "out", "other": b["key"],
                                               "other_name": b["name"], "other_name_en": b.get("name_en", "")})
         b.setdefault("relations", []).append({**common, "dir": "in", "other": a["key"],
@@ -54,8 +54,9 @@ def main() -> int:
         "",
         f"_{len(proposed)} relation(s) proposée(s), {published} publiée(s)._",
         "",
-        "Chaque relation est proposée à partir d'un passage d'enquête. Pour la publier, mettre "
-        "`\"status\": \"validated\"` dans `relations.json` ; pour l'écarter, `\"rejected\"`. "
+        f"**Le plus simple : la [page de validation]({SITE}/valider.html)** (boutons Valider / Écarter, "
+        "type modifiable, enregistrement direct dans le dépôt avec la clé GitHub de la page Actualiser). "
+        "Sinon, dans `relations.json`, mettre `\"status\": \"validated\"` ou `\"rejected\"`. "
         "Seules les relations validées apparaissent dans l'index.",
         "",
     ]
@@ -72,7 +73,8 @@ def main() -> int:
             label = types.get(r["type"], {}).get("fr", r["type"])
             period = f" ({r['period']})" if r.get("period") else ""
             lines.append(f"- `{r['id']}` **{a}** {label} **{b}**{period}")
-            lines.append(f"  > {r.get('evidence', '')}")
+            src = " _(rapport PDF)_" if r.get("from") else ""
+            lines.append(f"  > {r.get('evidence', '')}{src}")
         lines.append("")
     Path("relations_review.md").write_text("\n".join(lines), "utf-8")
     print(f"[relations] {published} publiée(s), {len(proposed)} à valider"
