@@ -538,6 +538,47 @@ def fetch_drive_pdf_text(file_id: str) -> str:
         return ""
 
 
+# Rapports PDF publiés par AEOW sur son propre site (wp-content/uploads). Les PDF d'autres
+# sites (ONU, ONG, journaux officiels) sont des sources citées : on ne les lit pas.
+SITE_PDF_RE = re.compile(r'href="(https://alleyesonwagner\.org/wp-content/uploads/[^"]+?\.pdf)"', re.I)
+
+
+def fetch_site_pdf_text(url: str) -> str:
+    """Télécharge un PDF hébergé sur alleyesonwagner.org (même limite : 1 requête/s)."""
+    global _wp_last_request
+    wait = WP_MIN_INTERVAL - (time.monotonic() - _wp_last_request)
+    if wait > 0:
+        time.sleep(wait)
+    _wp_last_request = time.monotonic()
+    try:
+        r = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=120, stream=True)
+        r.raise_for_status()
+    except Exception as e:
+        print(f"  ⚠  PDF du site {url} : échec ({e})")
+        return ""
+    buf = io.BytesIO()
+    for chunk in r.iter_content(chunk_size=64 * 1024):
+        buf.write(chunk)
+        if buf.tell() > MAX_PDF_SIZE:
+            print(f"  ⚠  PDF du site {url} trop gros, ignoré")
+            return ""
+    buf.seek(0)
+    if not buf.read(5).startswith(b"%PDF"):
+        print(f"  ⚠  {url} : le site n'a pas renvoyé un PDF")
+        return ""
+    buf.seek(0)
+    try:
+        return extract_pdf_text(buf)
+    except Exception as e:
+        print(f"  ⚠  parsing {url} échec : {e}")
+        return ""
+
+
+def fetch_report_text(ref: str) -> str:
+    """ref : identifiant Drive, ou adresse d'un PDF du site."""
+    return fetch_site_pdf_text(ref) if ref.startswith("http") else fetch_drive_pdf_text(ref)
+
+
 def extract_drive_links(html: str) -> list[str]:
     """Retourne la liste des IDs Drive uniques trouvés dans le HTML."""
     if not html:
@@ -566,9 +607,11 @@ def enrich_articles_with_drive_reports(articles: list, raw_posts: list[dict],
         slug = post.get("slug") or str(post["id"])
         raw_html_by_slug[slug] = post.get("content", {}).get("rendered", "")
 
+    tried_this_run: set[str] = set()
     for art in articles:
         raw_html = raw_html_by_slug.get(art.id, "")
         drive_ids = extract_drive_links(raw_html)
+        drive_ids += [html_module.unescape(u) for u in dict.fromkeys(SITE_PDF_RE.findall(raw_html or ""))]
         if not drive_ids:
             continue
 
@@ -577,14 +620,17 @@ def enrich_articles_with_drive_reports(articles: list, raw_posts: list[dict],
             # Un PDF dont le texte est vide (téléchargement raté, scan) est retenté à chaque run
             cached_ok = (fid in reports_cache and reports_cache[fid].get("extractor") == PDF_EXTRACTOR
                          and bool((reports_cache[fid].get("text") or "").strip()))
+            if fid in tried_this_run and not cached_ok:
+                continue   # déjà tenté (en vain) pour une autre version de l'enquête
             if cached_ok and not refresh:
                 # Déjà extrait
                 cached = reports_cache[fid]
                 if cached.get("text") and clean_report_text(cached["text"]):
                     added.append(clean_report_text(cached["text"]))
             else:
+                tried_this_run.add(fid)
                 print(f"[drive] téléchargement PDF {fid} (article : {art.id})")
-                text = fetch_drive_pdf_text(fid)
+                text = fetch_report_text(fid)
                 old = reports_cache.get(fid, {})
                 if not text and old.get("text"):
                     # Téléchargement raté : on garde l'ancien texte (re-tenté au prochain run)

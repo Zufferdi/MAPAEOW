@@ -4978,5 +4978,141 @@
       "Sber",
       "Sberbank"
     ]
+  },
+  "khatam al-anbiya central headquarters": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Quartier général central Khatam al-Anbiya",
+    "name_en": "Khatam al-Anbiya Central Headquarters",
+    "notes": "Commandement opérationnel conjoint des forces armées iraniennes ; son porte-parole Ibrahim Zolfaghari est apparu en 2026 dans une vidéo menaçant l'Europe de représailles, au moment des cyberattaques attribuées à l'Iran en France.",
+    "aliases": [
+      "Khatam al-Anbiya Central Headquarters",
+      "Quartier général central Khatam al-Anbiya",
+      "Khatam al-Anbiya"
+    ],
+    "detect": [
+      "Khatam al-Anbiya"
+    ]
+  },
+  "sergey chubko": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Sergueï Tchoubko (« Pioneer »)",
+    "name_en": "Sergey Chubko (\"Pioneer\")",
+    "notes": "Vétéran du groupe Wagner (indicatif « Pioneer »), entré en 2017 ; chef des opérations en Centrafrique à partir de juillet 2021, puis commandant de la base d'Asipovichy en Biélorussie après la mutinerie de juin 2023.",
+    "aliases": [
+      "Sergey Vladimirovich Chubko",
+      "Sergey Chubko",
+      "Chubko",
+      "Tchoubko",
+      "Pioneer"
+    ],
+    "detect": [
+      "Chubko",
+      "Tchoubko",
+      "Pioneer"
+    ]
+  },
+  "cossack society of novorossiysk": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Société des Cosaques de Novorossiisk",
+    "name_en": "Cossack Society of Novorossiysk",
+    "notes": "Société cosaque de Novorossiisk spécialisée dans la sécurité, dirigée de 2014 à 2021 par Sergueï Tchoubko (« Pioneer »), futur cadre de Wagner.",
+    "aliases": [
+      "Cossack Society of the city of Novorossiysk",
+      "Société des Cosaques de la ville de Novorossiysk",
+      "Cossack Society"
+    ],
+    "detect": [
+      "Cossack Society",
+      "Société des Cosaques"
+    ]
+  },
+  "elhadj gamou": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "El Hadj Ag Gamou",
+    "name_en": "El Hadj Ag Gamou",
+    "notes": "Général malien, figure fondatrice du GATIA (groupe armé touareg loyaliste) et gouverneur de Kidal ; le GATIA a géré la mine d'or d'Intahaka avant sa prise par Wagner et les FAMa en février 2024.",
+    "aliases": [
+      "General Elhadj Gamou",
+      "Elhadj Gamou",
+      "El Hadj Gamou",
+      "El Hadj Ag Gamou",
+      "Gamou"
+    ],
+    "detect": [
+      "Gamou"
+    ]
+  },
+  "sistema": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Sistema",
+    "name_en": "Sistema",
+    "notes": "Conglomérat russe sous sanctions internationales, maison mère de Sitronics ; détient, avec Sitronics, l'opérateur d'imagerie satellite Sputnik (Satellite Innovative Space Systems).",
+    "aliases": [
+      "AFK Sistema",
+      "Sistema"
+    ],
+    "detect": [
+      "Sistema"
+    ]
+  },
+  "sitronics": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Sitronics",
+    "name_en": "Sitronics",
+    "notes": "Groupe russe de micro-composants sous sanctions internationales, filiale de Sistema ; actionnaire de l'opérateur d'imagerie satellite Sputnik (Satellite Innovative Space Systems).",
+    "aliases": [
+      "Sitronics"
+    ],
+    "detect": [
+      "Sitronics"
+    ]
+  },
+  "satellite innovative space systems": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Satellite Innovative Space Systems (Sputnik)",
+    "name_en": "Satellite Innovative Space Systems (Sputnik)",
+    "notes": "Société russe d'imagerie satellite (marque Sputnik), lancée en 2023, détenue par Sitronics et Sistema ; propose sans restriction des images haute résolution, dont celles du satellite Zorkiy-2M sur Fujairah en mars 2026.",
+    "aliases": [
+      "Satellite Innovative Space Systems LLC",
+      "Satellite Innovative Space Systems"
+    ],
+    "detect": [
+      "Satellite Innovative Space Systems"
+    ]
+  },
+  "suzhou etron technologies": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Suzhou Etron Technologies",
+    "name_en": "Suzhou Etron Technologies",
+    "notes": "Fabricant chinois d'électronique coté à Shanghai, maison mère d'Elb International (Hong Kong), destinataire de GPU Nvidia A100 soumis à contrôle à l'export via le Vietnam en 2024.",
+    "aliases": [
+      "Suzhou Etron Technologies Co Ltd",
+      "Suzhou Etron"
+    ],
+    "detect": [
+      "Suzhou Etron"
+    ]
+  },
+  "elb international": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Elb International",
+    "name_en": "Elb International",
+    "notes": "Filiale hongkongaise (créée en 2019) de Suzhou Etron Technologies chargée des achats ; a reçu en 2024 des GPU Nvidia A100 expédiés depuis le Vietnam malgré les contrôles américains à l'export.",
+    "aliases": [
+      "Elb International Ltd",
+      "Elb International"
+    ],
+    "detect": [
+      "Elb International"
+    ]
   }
 }

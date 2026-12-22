@@ -13,7 +13,8 @@ Un oubli ne fait qu'afficher les deux versions ; un faux lien cacherait une
 enquête. Les règles restent donc prudentes, et translations.json permet de
 corriger à la main :
 
-    {"pairs": [["slug-fr", "slug-en"]], "separate": [["slug-a", "slug-b"]]}
+    {"pairs": [["slug-fr", "slug-en"]], "separate": [["slug-a", "slug-b"]],
+     "duplicates": [["slug-original", "slug-republie"]]}   # même langue, publié deux fois
 """
 from __future__ import annotations
 
@@ -127,6 +128,12 @@ def group_translations(items: list[dict], overrides: dict | None = None) -> dict
     for a, b in overrides.get("pairs", []):
         if a in parent and b in parent:
             union(a, b)
+    # Republications dans la même langue (même enquête publiée deux fois) : même groupe
+    for a, b in overrides.get("duplicates", []):
+        if a in parent and b in parent:
+            ra, rb = find(a), find(b)
+            if ra != rb:
+                parent[rb] = ra
     for _, _, a, b in sorted(candidates):
         union(a, b)
 

@@ -130,7 +130,7 @@ Strategic arms), désactivable avec « Catégories ».
 Dans un lieu, cliquer sur « voir sur la carte » à côté d'une enquête affiche
 seulement les lieux de cette enquête (lien partageable `#inv=`). Une même
 enquête publiée en plusieurs langues n'est comptée qu'une fois ; ses autres
-versions sont regroupées sous « Versions dans d'autres langues ».
+versions sont regroupées sous « Autres versions ».
 
 ### Index des entités
 

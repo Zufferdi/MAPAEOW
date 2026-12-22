@@ -3736,6 +3736,182 @@
       "evidence": "The elements visible in the photos (clothing, outfit, vehicles of the dead) and the information gathered suggest that the two men killed were fighters from the JNIM (“Jama’a Nusrat ul-Islam wa al-Muslimi”, a jihadist coalition affiliated with al-Qaeda), who were travelling on two motorcycles at the time of the confrontation.",
       "status": "proposed",
       "by": "claude"
+    },
+    {
+      "id": "lec-001",
+      "source": "ibrahim zolfaghari",
+      "type": "travaille_pour",
+      "target": "khatam al-anbiya central headquarters",
+      "period": "2026",
+      "article": "crink-alliance-in-the-european-shadow-war",
+      "evidence": "At the end, the man unmasked himself, revealing the face of Ibrahim Zolfaghari. He is an officer in the Iranian army and spokesperson for the Khatam al-Anbiya Central Headquarters, the joint operational command of the armed forces of the Islamic Republic of Iran.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-002",
+      "source": "sergey chubko",
+      "type": "membre_de",
+      "target": "wagner group",
+      "period": "depuis janv. 2017",
+      "article": "pioneer-asipovichy-base-commander-for-wagner-in-belarus",
+      "evidence": "Behind the nickname Pioneer hides Sergey Vladimirovich Chubko, registration number M-2870, a 47-year-old veteran of the Wagner group. […] In the meantime Pioneer joins Wagner on January 26, 2017 and is sent to Syria.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-003",
+      "source": "sergey chubko",
+      "type": "dirige",
+      "target": "cossack society of novorossiysk",
+      "period": "2014–2021",
+      "article": "pioneer-asipovichy-base-commander-for-wagner-in-belarus",
+      "evidence": "From 2014, we find him at the head of the Cossack Society of the city of Novorossiysk specializing in security with Gennady Vidergold, Oleg Kolesnikov and Leonid Nazarov. He will leave the company in 2021.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-004",
+      "source": "elhadj gamou",
+      "type": "a_cree",
+      "target": "gatia",
+      "period": "",
+      "article": "gold-thirst",
+      "evidence": "After the capture of Kidal in November, management of the mine fell to GATIA, Imghad Tuareg Self-Defense Group and Allies, the loyalist Tuareg armed group. General Elhadj Gamou, founding figure of GATIA and governor of Kidal, did not oppose this change of supervision.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-005",
+      "source": "wagner group",
+      "type": "soutient",
+      "target": "fama",
+      "period": "févr. 2024",
+      "article": "gold-thirst",
+      "evidence": "The Northern Mali offensive supported by the Wagner group has shifted the situation. Since Saturday 10th of February, Wagner group and the Malian Armed Forces (FAMa) have taken control of Intahaka mine, the biggest gold panning location outside of the government’s control in Northern Mali.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-006",
+      "source": "wagner group",
+      "type": "controle",
+      "target": "lobaye invest",
+      "period": "",
+      "article": "dig-dig-baby-russian-gold-tales-in-central-africa",
+      "evidence": "Since arriving in CAR, the Wagner group has acted like a predatory state within a state – seizing power and plundering resources. INPACT/AEOW has repeatedly exposed their network of front companies running gold and diamond operations, with companies like Lobaye Invest, Midas Resources (N’dassima mine) or Diamville.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-007",
+      "source": "wagner group",
+      "type": "controle",
+      "target": "midas resources",
+      "period": "",
+      "article": "dig-dig-baby-russian-gold-tales-in-central-africa",
+      "evidence": "Since arriving in CAR, the Wagner group has acted like a predatory state within a state – seizing power and plundering resources. INPACT/AEOW has repeatedly exposed their network of front companies running gold and diamond operations, with companies like Lobaye Invest, Midas Resources (N’dassima mine) or Diamville.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-008",
+      "source": "wagner group",
+      "type": "controle",
+      "target": "diamville",
+      "period": "",
+      "article": "dig-dig-baby-russian-gold-tales-in-central-africa",
+      "evidence": "Since arriving in CAR, the Wagner group has acted like a predatory state within a state – seizing power and plundering resources. INPACT/AEOW has repeatedly exposed their network of front companies running gold and diamond operations, with companies like Lobaye Invest, Midas Resources (N’dassima mine) or Diamville.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-009",
+      "source": "sistema",
+      "type": "actionnaire_de",
+      "target": "sitronics",
+      "period": "",
+      "article": "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran",
+      "evidence": "La société est détenue, au travers d’un montage financier plutôt simple, par le groupe sitronics spécialisé dans les micro-composants et par la maison mère des deux sociétés Sistema, qui a eu jusqu’en 2021, une filière aérospatiale.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-010",
+      "source": "sitronics",
+      "type": "actionnaire_de",
+      "target": "satellite innovative space systems",
+      "period": "",
+      "article": "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran",
+      "evidence": "Une parution sur le canal Telegram de la société Satellite Innovative Space Systems LLC, aussi nommée Sputnik, met en avant ses capacités dans la fourniture sans restriction des images satellite en haute définition. […] La société est détenue, au travers d’un montage financier plutôt simple, par le groupe sitronics spécialisé dans les micro-composants et par la maison mère des deux sociétés Sistema.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-011",
+      "source": "sistema",
+      "type": "actionnaire_de",
+      "target": "satellite innovative space systems",
+      "period": "",
+      "article": "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran",
+      "evidence": "Une parution sur le canal Telegram de la société Satellite Innovative Space Systems LLC, aussi nommée Sputnik, met en avant ses capacités dans la fourniture sans restriction des images satellite en haute définition. […] La société est détenue, au travers d’un montage financier plutôt simple, par le groupe sitronics spécialisé dans les micro-composants et par la maison mère des deux sociétés Sistema.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-012",
+      "source": "suzhou etron technologies",
+      "type": "actionnaire_de",
+      "target": "elb international",
+      "period": "",
+      "article": "china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia",
+      "evidence": "According to a press article, Elb International Ltd is actually a subsidiary of Suzhou Etron Technologies Co Ltd, listed on the Shanghai Stock Exchange (code: 603380 SH) and was set up to do procurement of electronics and expand overseas markets.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-013",
+      "source": "dirpa",
+      "type": "membre_de",
+      "target": "fama",
+      "period": "",
+      "article": "goni-habe-civilian-massacre-and-influence-operation",
+      "evidence": "In the press release n°57 published on September 22nd by DIRPA, the Malian Armed Forces Communication Department, the FAMA launched an anti-terror offensive operation in the village of Gouni Habé on September 15th and 16th.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-014",
+      "source": "wagner group",
+      "type": "associe_a",
+      "target": "fama",
+      "period": "sept. 2022",
+      "article": "goni-habe-civilian-massacre-and-influence-operation",
+      "evidence": "A new large civilian massacre on the occasion of a joint FAMA/Wagner counter-terrorist operation in Mali in September 2022.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-015",
+      "source": "evgeny prigozhin",
+      "type": "soutient",
+      "target": "the rapid support forces",
+      "period": "",
+      "article": "russia-africa-a-forum-with-mixed-results-overshadowed-by-the-war-in-ukraine",
+      "evidence": "The latter have called for the classification of the RSF as a terrorist group, overlooking the role played by Russia in training and arming the group a few years earlier under the direction of Evgeny Prigozhin.",
+      "status": "proposed",
+      "by": "claude (lecture)"
+    },
+    {
+      "id": "lec-016",
+      "source": "africa initiative",
+      "type": "relaie",
+      "target": "africa corps",
+      "period": "janv. 2026",
+      "article": "in-niamey-the-nighttime-attack-that-reveals-russian-involvement",
+      "evidence": "Indeed, Nigerien officials acknowledged Russian assistance during this attack, which likely involved the use of drones by the assailants in a coordinated attack targeting several points south of the airport. This active participation of the Africa Corps detachment was also reported by African Initiative, even before the official Nigerien statement.",
+      "status": "proposed",
+      "by": "claude (lecture)"
     }
   ]
 }
