@@ -2,8 +2,8 @@
   "@ismaelamnar": null,
   "@casusbellii": null,
   "anacom": {
-    "lat": 38.7356808,
-    "lng": -9.1597697,
+    "lat": 38.7356632,
+    "lng": -9.1598471,
     "country": "Portugal",
     "display": "Anacom, 51, Rua Ramalho Ortigão, Campolide, Lisbonne, 1099-099, Portugal",
     "type": "government",
@@ -76,6 +76,14 @@
     "type": "town",
     "class": "place"
   },
+  "alep": {
+    "lat": 36.19924,
+    "lng": 37.1637253,
+    "country": "Syrie",
+    "display": "Alep, Sous-district du Mont Siméon, District du Mont Siméon, Gouvernorat d'Alep, Syrie",
+    "type": "city",
+    "class": "place"
+  },
   "algérie": {
     "lat": 28.0000272,
     "lng": 2.9999825,
@@ -96,7 +104,7 @@
     "lat": 31.9515694,
     "lng": 35.9239625,
     "country": "Jordanie",
-    "display": "Amman, Amman Sub-District, Amman Qasabah District, Gouvernorat d'Amman, 11118, Jordanie",
+    "display": "Amman, Amman Sub-District, Amman Qasabah District, Gouvernorat d'Amman, 11110, Jordanie",
     "type": "city",
     "class": "place"
   },
@@ -160,7 +168,7 @@
     "lat": 18.739079,
     "lng": 7.393331,
     "country": "Niger",
-    "display": "Arlit, Agadez, Niger",
+    "display": "Arlit, Niger",
     "type": "city",
     "class": "place"
   },
@@ -174,10 +182,10 @@
     "class": "boundary"
   },
   "bamako": {
-    "lat": 12.649319,
-    "lng": -8.000337,
+    "lat": 12.6132656,
+    "lng": -7.9851162,
     "country": "Mali",
-    "display": "Bamako, Mali",
+    "display": "Bamako, Cercle de Kati, Mali",
     "type": "administrative",
     "class": "boundary"
   },
@@ -226,8 +234,8 @@
     "lng": 20.0812174,
     "country": "Libye",
     "display": "Benghazi, Libye",
-    "type": "administrative",
-    "class": "boundary"
+    "type": "city",
+    "class": "place"
   },
   "berlin": {
     "lat": 52.5173885,
@@ -253,6 +261,14 @@
     "type": "administrative",
     "class": "boundary"
   },
+  "bois rouge’s": {
+    "lat": -20.0994431,
+    "lng": 57.5893773,
+    "country": "Maurice",
+    "display": "Bois Rouge, Mapou VCA, South, Pamplemousses, 21013, Maurice",
+    "type": "locality",
+    "class": "place"
+  },
   "bolivie": {
     "lat": -17.0568696,
     "lng": -64.9912286,
@@ -270,10 +286,10 @@
     "class": "boundary"
   },
   "bratislava": {
-    "lat": 48.1359085,
-    "lng": 17.1597441,
+    "lat": 48.1435026,
+    "lng": 17.1082867,
     "country": "Slovaquie",
-    "display": "Bratislava, District of Bratislava II, Région de Bratislava, Bratislavský kraj, Slovaquie",
+    "display": "Bratislava, Région de Bratislava, Slovaquie",
     "type": "administrative",
     "class": "boundary"
   },
@@ -286,10 +302,10 @@
     "class": "boundary"
   },
   "budapest": {
-    "lat": 47.4813896,
-    "lng": 19.1457723,
+    "lat": 47.481849,
+    "lng": 19.1449053,
     "country": "Hongrie",
-    "display": "Budapest, Hongrie centrale, Hongrie",
+    "display": "Budapest, Hongrie",
     "type": "administrative",
     "class": "boundary"
   },
@@ -311,13 +327,13 @@
   },
   "burkina faso takoué": null,
   "burkina kibaya": null,
-  "burundi": {
-    "lat": -3.426449,
-    "lng": 29.9324519,
-    "country": "Burundi",
-    "display": "Burundi",
-    "type": "administrative",
-    "class": "boundary"
+  "burkinabè": {
+    "lat": 12.3474913,
+    "lng": -1.4927393,
+    "country": "Burkina Faso",
+    "display": "Société Burkinabé des Filières Alimentaires, Silmissin, Ouagadougou, Kadiogo, Centre, Burkina Faso",
+    "type": "industrial",
+    "class": "landuse"
   },
   "bénin": {
     "lat": 9.5293472,
@@ -351,10 +367,9 @@
     "type": "administrative",
     "class": "boundary"
   },
-  "cerapport": null,
   "chine": {
-    "lat": 35.000074,
-    "lng": 104.999927,
+    "lat": 34.5412252,
+    "lng": 108.9237067,
     "country": "Chine",
     "display": "Chine",
     "type": "administrative",
@@ -364,7 +379,7 @@
     "lat": 47.0245117,
     "lng": 28.8322923,
     "country": "Moldavie",
-    "display": "Chișinău, Municipalité de Chișinău, Moldavie",
+    "display": "Chișinău, Buiucani Sector, Municipalité de Chișinău, Moldavie",
     "type": "administrative",
     "class": "boundary"
   },
@@ -434,12 +449,12 @@
     "class": "boundary"
   },
   "donbas": {
-    "lat": 49.4183248,
-    "lng": 17.3108801,
-    "country": "Tchéquie",
-    "display": "Tovačovské jezero I, Tovačov, okres Přerov, Olomouc Region, Moravie centrale, Tchéquie",
-    "type": "lake",
-    "class": "water"
+    "lat": 42.0037452,
+    "lng": 21.4178847,
+    "country": "Macédoine du Nord",
+    "display": "Donbas, Debar Maalo, Centar, Municipality of Centar, Skopje, Ville de Skopje, 1000, Macédoine du Nord",
+    "type": "service",
+    "class": "highway"
   },
   "dossier center": null,
   "douala": {
@@ -467,8 +482,8 @@
     "class": "place"
   },
   "dubaï": {
-    "lat": 25.2296341,
-    "lng": 55.289585,
+    "lat": 25.2647227,
+    "lng": 55.2924146,
     "country": "Émirats arabes unis",
     "display": "Doubaï, Émirats arabes unis",
     "type": "city",
@@ -498,12 +513,20 @@
     "type": "administrative",
     "class": "boundary"
   },
+  "etat russe": {
+    "lat": 40.5827641,
+    "lng": -74.1652829,
+    "country": "États-Unis d'Amérique",
+    "display": "Charlotte Russe, Agrig Court, Honey Bee Condominium, Staten Island, Richmond County, New York, 10314, États-Unis d'Amérique",
+    "type": "clothes",
+    "class": "shop"
+  },
   "français": {
-    "lat": 3.9439622,
-    "lng": -53.0373015,
+    "lat": 46.5635644,
+    "lng": 5.7834537,
     "country": "France",
-    "display": "Département d'outre-mer français, Guyane, France",
-    "type": "statistical",
+    "display": "Jura français, France métropolitaine, France",
+    "type": "region",
     "class": "boundary"
   },
   "gpci": null,
@@ -525,20 +548,20 @@
   },
   "ghardabiya": null,
   "global south": {
-    "lat": 18.1960272,
-    "lng": -73.750679,
-    "country": "Haïti",
-    "display": "Global GPA services, Rue du Peuple, 1re Bourdet, Les Cayes, Arrondissement des Cayes, Sud Department, Haïti",
-    "type": "yes",
-    "class": "office"
+    "lat": 28.5062461,
+    "lng": 77.1988746,
+    "country": "Inde",
+    "display": "Joy Global Road, Indira Enclave, Neb Sarai, South, Delhi, South Delhi, Delhi, 110068, Inde",
+    "type": "residential",
+    "class": "highway"
   },
   "google earth": {
-    "lat": -0.9191736,
-    "lng": -80.4496163,
-    "country": "Équateur",
-    "display": "Cooperativa de Transporte Crucitahttps://earth.google.com/web/@-0.95852507,-80.69145646,21.64961062a,790.08329147d,35y,-0.00000005h,0.11675768t,-0r/data=CgRCAggBOgMKATBCAggASg0I____________ARAA, José Joaquín Olmedo, La California, Rocafuerte, Parroquia Rocafuerte, Rocafuerte, Manabí, Équateur",
-    "type": "ticket",
-    "class": "shop"
+    "lat": 28.5339904,
+    "lng": -81.3612417,
+    "country": "États-Unis d'Amérique",
+    "display": "Earth Day, Greenwood Street, Lake Davis/Greenwood, Orlando, Comté d'Orange, Floride, 32801, États-Unis d'Amérique",
+    "type": "monument",
+    "class": "historic"
   },
   "gouni-habé": {
     "lat": 14.1154785,
@@ -548,13 +571,13 @@
     "type": "village",
     "class": "place"
   },
-  "gourma": {
-    "lat": 12.2278267,
-    "lng": 0.5472078,
-    "country": "Burkina Faso",
-    "display": "Gourma, Est, Burkina Faso",
-    "type": "administrative",
-    "class": "boundary"
+  "grey zone": {
+    "lat": 50.1532,
+    "lng": -122.900933,
+    "country": "Canada",
+    "display": "Grey Zone, Area C (Pemberton Valley/Mount Currie/D'Arcy), Squamish-Lillooet Regional District, Colombie-Britannique, V8E 1M2, Canada",
+    "type": "path",
+    "class": "highway"
   },
   "greyzone": null,
   "guinée": {
@@ -591,8 +614,8 @@
     "class": "place"
   },
   "hong kong": {
-    "lat": 22.3492155,
-    "lng": 114.1857978,
+    "lat": 22.2818333,
+    "lng": 114.1582831,
     "country": "Chine",
     "display": "Hong Kong, Chine",
     "type": "administrative",
@@ -632,6 +655,14 @@
     "type": "administrative",
     "class": "boundary"
   },
+  "istanbul": {
+    "lat": 41.006381,
+    "lng": 28.9758715,
+    "country": "Turquie",
+    "display": "Istanbul, Fatih, Istanbul, Région de Marmara, 34122, Turquie",
+    "type": "city",
+    "class": "place"
+  },
   "italie": {
     "lat": 42.6384261,
     "lng": 12.674297,
@@ -655,6 +686,14 @@
     "display": "Japon",
     "type": "administrative",
     "class": "boundary"
+  },
+  "jeune afrique": {
+    "lat": 47.8162046,
+    "lng": 7.3295315,
+    "country": "France",
+    "display": "Place des Combattants en Afrique du Nord, Cité Jeune Bois, Wittenheim, Mulhouse, Haut-Rhin, Grand Est, France métropolitaine, 68270, France",
+    "type": "service",
+    "class": "highway"
   },
   "johannesburg": {
     "lat": -26.205,
@@ -680,13 +719,13 @@
     "type": "administrative",
     "class": "boundary"
   },
-  "kalinka": {
-    "lat": 48.4938486,
-    "lng": 19.2786675,
-    "country": "Slovaquie",
-    "display": "Vígľašská Huta-Kalinka, District of Detva, Région de Banská Bystrica, Stredné Slovensko, Slovaquie",
-    "type": "administrative",
-    "class": "boundary"
+  "k burkina": {
+    "lat": 12.3672442,
+    "lng": -1.5116979,
+    "country": "Burkina Faso",
+    "display": "Bar K, Avenue Guillaume Ouedraogo, Kalgodin, Ouagadougou, Kadiogo, Centre, Burkina Faso",
+    "type": "bar",
+    "class": "amenity"
   },
   "kangamongoulou": null,
   "kazakhstan": {
@@ -698,18 +737,18 @@
     "class": "boundary"
   },
   "kenya": {
-    "lat": 1.4419683,
-    "lng": 38.4313975,
+    "lat": 0.2793165,
+    "lng": 37.5164935,
     "country": "Kenya",
     "display": "Kenya",
-    "type": "administrative",
+    "type": "historic:administrative",
     "class": "boundary"
   },
   "kiev": {
     "lat": 50.4500336,
     "lng": 30.5241361,
     "country": "Ukraine",
-    "display": "Kyiv, Ukraine",
+    "display": "Kiev, Ukraine",
     "type": "administrative",
     "class": "boundary"
   },
@@ -722,13 +761,14 @@
     "class": "boundary"
   },
   "klishchiivka": {
-    "lat": 48.5279,
-    "lng": 37.95828,
+    "lat": 48.5276741,
+    "lng": 37.9588768,
     "country": "Ukraine",
     "display": "Klichtchiïvka, Bakhmut urban hromada, Le raion de Bakhmout, Oblast de Donetsk, 84557, Ukraine",
     "type": "village",
     "class": "place"
   },
+  "koaci": null,
   "koupéla": {
     "lat": 12.178932,
     "lng": -0.3539332,
@@ -745,7 +785,6 @@
     "type": "town",
     "class": "place"
   },
-  "krückesteht": null,
   "kumasi": {
     "lat": 6.6985605,
     "lng": -1.6233086,
@@ -754,21 +793,13 @@
     "type": "city",
     "class": "place"
   },
-  "le cam": {
-    "lat": 47.5004077,
-    "lng": -2.8380077,
-    "country": "France",
-    "display": "Le cam, Rue du Général de Gaulle, Kerfago, Cornaud, Saint-Gildas-de-Rhuys, Vannes, Morbihan, Bretagne, France métropolitaine, 56730, France",
-    "type": "seafood",
-    "class": "shop"
-  },
   "le monde": {
-    "lat": 48.8408496,
-    "lng": 2.3676906,
-    "country": "France",
-    "display": "Groupe Le Monde, 67-69, Avenue Pierre Mendès France, Quartier de la Salpêtrière, Paris 13e Arrondissement, Paris, Île-de-France, France métropolitaine, 75013, France",
-    "type": "newspaper",
-    "class": "office"
+    "lat": 25.2372679,
+    "lng": 55.1954942,
+    "country": "Émirats arabes unis",
+    "display": "The World, Doubaï, Émirats arabes unis",
+    "type": "archipelago",
+    "class": "place"
   },
   "lengo songo": null,
   "lettonie": {
@@ -869,7 +900,6 @@
     "class": "building"
   },
   "mashkevich": null,
-  "maslovest": null,
   "mauritanie": {
     "lat": 20.2540382,
     "lng": -9.2399263,
@@ -894,27 +924,19 @@
     "type": "administrative",
     "class": "boundary"
   },
-  "militärs": {
-    "lat": 43.2827006,
-    "lng": 5.3472959,
-    "country": "France",
-    "display": "Bains militaires, Endoume, 7e Arrondissement, Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, France métropolitaine, 13007, France",
-    "type": "military",
-    "class": "landuse"
+  "moldavie": {
+    "lat": 47.2879608,
+    "lng": 28.5670941,
+    "country": "Moldavie",
+    "display": "Moldavie",
+    "type": "administrative",
+    "class": "boundary"
   },
   "mopti": {
     "lat": 14.514489,
     "lng": -3.6464581,
     "country": "Mali",
     "display": "Mopti, Mali",
-    "type": "administrative",
-    "class": "boundary"
-  },
-  "moscou": {
-    "lat": 55.625578,
-    "lng": 37.6063916,
-    "country": "Russie",
-    "display": "Moscou, District fédéral central, Russie",
     "type": "administrative",
     "class": "boundary"
   },
@@ -938,9 +960,9 @@
     "lat": 19.054999,
     "lng": 72.8692035,
     "country": "Inde",
-    "display": "Mumbai, Mumbai Suburban District, Maharashtra, 400051, Inde",
-    "type": "city",
-    "class": "place"
+    "display": "Bombay, Mumbai Suburban District, Maharashtra, Inde",
+    "type": "administrative",
+    "class": "boundary"
   },
   "muscat": {
     "lat": 23.6123628,
@@ -951,19 +973,19 @@
     "class": "boundary"
   },
   "ménaka": {
-    "lat": 15.9167,
-    "lng": 2.4,
+    "lat": 16.6516783,
+    "lng": 2.8263136,
     "country": "Mali",
     "display": "Ménaka, Mali",
-    "type": "city",
-    "class": "place"
+    "type": "administrative",
+    "class": "boundary"
   },
   "nairobi": {
-    "lat": -1.2890006,
-    "lng": 36.8172812,
+    "lat": -1.302398,
+    "lng": 36.8288509,
     "country": "Kenya",
     "display": "Nairobi, Comté de Nairobi, Kenya",
-    "type": "administrative",
+    "type": "historic:administrative",
     "class": "boundary"
   },
   "namibie": {
@@ -975,11 +997,27 @@
     "class": "boundary"
   },
   "nasiriyah": {
-    "lat": 31.0439957,
-    "lng": 46.2399386,
+    "lat": 31.043549,
+    "lng": 46.2396323,
     "country": "Irak",
     "display": "Nasiriyah, Al-Nasiriyah Central Subdistrict, Al-Nasiriyah District, Dhi Qar, 64002, Irak",
     "type": "city",
+    "class": "place"
+  },
+  "neva": {
+    "lat": 59.8354498,
+    "lng": 30.5614758,
+    "country": "Russie",
+    "display": "Neva River, Korotka District, Saint-Pétersbourg, District fédéral du Nord-Ouest, Russie",
+    "type": "river",
+    "class": "waterway"
+  },
+  "nia-ouro": {
+    "lat": 14.0080752,
+    "lng": -4.1236887,
+    "country": "Mali",
+    "display": "Nia-Ouro, Cercle de Djenné, Mopti, Mali",
+    "type": "village",
     "class": "place"
   },
   "niamey": {
@@ -997,6 +1035,14 @@
     "display": "Nigéria",
     "type": "administrative",
     "class": "boundary"
+  },
+  "niono": {
+    "lat": 14.2515197,
+    "lng": -5.9783345,
+    "country": "Mali",
+    "display": "Niono-Socoura, Cercle de Niono, Ségou, Mali",
+    "type": "town",
+    "class": "place"
   },
   "n’djamena": {
     "lat": 12.1191543,
@@ -1035,28 +1081,28 @@
     "lng": 38.259261,
     "country": "Syrie",
     "display": "Palmyre, M 20, Ḩayy aḑ Ḑāhirīyah, Palmyre, Sous-district de Palmyre, District de Palmyre, Gouvernorat de Homs, Syrie",
-    "type": "attraction",
-    "class": "tourism"
+    "type": "archaeological_site",
+    "class": "historic"
   },
   "pantsir": {
-    "lat": 58.02638,
-    "lng": 33.3027331,
+    "lat": 58.0109777,
+    "lng": 33.2196777,
     "country": "Russie",
-    "display": "Pantsir-S1 96K6 (SA-22 Greyhound), Долгие Бороды, Валдайский муниципальный округ, Oblast de Novgorod, District fédéral du Nord-Ouest, Russie",
+    "display": "Pantsir-S1 96K6 (SA-22 Greyhound), Валдайский муниципальный округ, Oblast de Novgorod, District fédéral du Nord-Ouest, Russie",
     "type": "military",
     "class": "landuse"
   },
   "paris": {
-    "lat": 48.8588897,
-    "lng": 2.320041,
+    "lat": 48.8534951,
+    "lng": 2.3483915,
     "country": "France",
     "display": "Paris, Île-de-France, France métropolitaine, France",
     "type": "administrative",
     "class": "boundary"
   },
   "pays-bas": {
-    "lat": 52.2434979,
-    "lng": 5.6343227,
+    "lat": 52.2498783,
+    "lng": 5.5416179,
     "country": "Pays-Bas",
     "display": "Pays-Bas",
     "type": "administrative",
@@ -1106,8 +1152,8 @@
   "prigozhin": null,
   "présidence centrafricaine": null,
   "pyongyang": {
-    "lat": 39.0167979,
-    "lng": 125.7473609,
+    "lat": 39.0196585,
+    "lng": 125.7526222,
     "country": "Corée du Nord",
     "display": "Pyongyang, Corée du Nord",
     "type": "administrative",
@@ -1129,7 +1175,6 @@
     "type": "administrative",
     "class": "boundary"
   },
-  "rhissa": null,
   "rome": {
     "lat": 41.8933203,
     "lng": 12.4829321,
@@ -1179,18 +1224,10 @@
     "class": "boundary"
   },
   "sanaa": {
-    "lat": 15.35,
-    "lng": 44.2,
+    "lat": 15.3538569,
+    "lng": 44.2058841,
     "country": "Yémen",
-    "display": "Amanat Al Asimah, Yémen",
-    "type": "administrative",
-    "class": "boundary"
-  },
-  "segou": {
-    "lat": 13.441518,
-    "lng": -6.268147,
-    "country": "Mali",
-    "display": "Ségou, Cercle de Ségou, Ségou, Mali",
+    "display": "Sanaa, Sana'a City, Mudiriyat At Tahrir, Amanat Al Asimah, Yémen",
     "type": "city",
     "class": "place"
   },
@@ -1206,7 +1243,7 @@
     "lat": 31.2312707,
     "lng": 121.4700152,
     "country": "Chine",
-    "display": "Shanghai, Chine",
+    "display": "Shanghaï, Chine",
     "type": "administrative",
     "class": "boundary"
   },
@@ -1282,6 +1319,14 @@
     "type": "administrative",
     "class": "boundary"
   },
+  "ségou": {
+    "lat": 13.441518,
+    "lng": -6.268147,
+    "country": "Mali",
+    "display": "Ségou, Cercle de Ségou, Ségou, Mali",
+    "type": "city",
+    "class": "place"
+  },
   "sénégal": {
     "lat": 14.4750607,
     "lng": -14.4529612,
@@ -1315,12 +1360,12 @@
     "class": "boundary"
   },
   "taraz": {
-    "lat": 42.8778381,
-    "lng": 71.3519903,
+    "lat": 42.9015945,
+    "lng": 71.3769302,
     "country": "Kazakhstan",
-    "display": "Taraz, Oblys de Djamboul, 080000, Kazakhstan",
-    "type": "city",
-    "class": "place"
+    "display": "Taraz, Oblys de Djamboul, Kazakhstan",
+    "type": "administrative",
+    "class": "boundary"
   },
   "tartous": {
     "lat": 34.8936225,
@@ -1422,7 +1467,7 @@
     "lat": 35.6892523,
     "lng": 51.3896004,
     "country": "Iran",
-    "display": "Téhéran, بخش مرکزی شهرستان تهران, Tehran County, Téhéran, Iran",
+    "display": "Téhéran, Central Tehran section, Tehran County, Téhéran, Iran",
     "type": "administrative",
     "class": "boundary"
   },
@@ -1438,7 +1483,7 @@
     "lat": 43.8244074,
     "lng": 87.6139038,
     "country": "Chine",
-    "display": "Ürümqi, Saybagh, Xinjiang, Chine",
+    "display": "Ürümqi, Xinjiang, Chine",
     "type": "administrative",
     "class": "boundary"
   },
@@ -1465,14 +1510,6 @@
     "display": "Venezuela",
     "type": "administrative",
     "class": "boundary"
-  },
-  "verbindungen": {
-    "lat": 50.8029333,
-    "lng": 7.2726667,
-    "country": "Allemagne",
-    "display": "Komplizierte Verbindungen, Römerstraße, Braschoß, Kaldauen, Siegburg, Rhein-Sieg-Kreis, Rhénanie-du-Nord-Westphalie, 53721, Allemagne",
-    "type": "board",
-    "class": "information"
   },
   "vienne": {
     "lat": 48.2083537,
@@ -1518,10 +1555,10 @@
   "le roskomnadzor": null,
   "pays du moyen-orient": null,
   "the democratic republic of congo": {
-    "lat": 38.9040127,
-    "lng": -77.0407249,
-    "country": "États-Unis d'Amérique",
-    "display": "Ambassade de la République démocratique du Congo, 1100, Connecticut Avenue Northwest, Golden Triangle, Downtown, Ward 2, Washington, District de Columbia, 20036, États-Unis d'Amérique",
+    "lat": 52.0914943,
+    "lng": 4.3103163,
+    "country": "Pays-Bas",
+    "display": "Embassy Office of The Democratic Republic of the Congo, 60, Koninginnegracht, Archipelbuurt, Centrum, La Haye, Hollande-Méridionale, Pays-Bas, 2514 AE, Pays-Bas",
     "type": "diplomatic",
     "class": "office"
   },
@@ -1559,143 +1596,5 @@
     "class": "boundary"
   },
   "объединенных арабских эмиратах": null,
-  "центральноафриканской республике": null,
-  "ségou": null,
-  "alep": {
-    "lat": 36.19924,
-    "lng": 37.1637253,
-    "country": "Syrie",
-    "display": "Alep, Sous-district du Mont Siméon, District du Mont Siméon, Gouvernorat d'Alep, Syrie",
-    "type": "city",
-    "class": "place"
-  },
-  "burkinabè": {
-    "lat": 12.3474913,
-    "lng": -1.4927393,
-    "country": "Burkina Faso",
-    "display": "Société Burkinabé des Filières Alimentaires, Silmissin, Ouagadougou, Kadiogo, Centre, Burkina Faso",
-    "type": "industrial",
-    "class": "landuse"
-  },
-  "etat russe": {
-    "lat": 40.5827641,
-    "lng": -74.1652829,
-    "country": "États-Unis d'Amérique",
-    "display": "Charlotte Russe, Agrig Court, Honey Bee Condominium, Staten Island, Richmond County, New York, 10314, États-Unis d'Amérique",
-    "type": "clothes",
-    "class": "shop"
-  },
-  "grey zone": {
-    "lat": 50.1532,
-    "lng": -122.900933,
-    "country": "Canada",
-    "display": "Grey Zone, Area C (Pemberton Valley/Mount Currie/D'Arcy), Squamish-Lillooet Regional District, Colombie-Britannique, V8E 1M2, Canada",
-    "type": "path",
-    "class": "highway"
-  },
-  "istanbul": {
-    "lat": 41.006381,
-    "lng": 28.9758715,
-    "country": "Turquie",
-    "display": "Istanbul, Fatih, Istanbul, Région de Marmara, 34122, Turquie",
-    "type": "city",
-    "class": "place"
-  },
-  "jeune afrique": {
-    "lat": 47.816972,
-    "lng": 7.3296449,
-    "country": "France",
-    "display": "Place des Combattants en Afrique du Nord, Cité Jeune Bois, Wittenheim, Mulhouse, Haut-Rhin, Grand Est, France métropolitaine, 68270, France",
-    "type": "service",
-    "class": "highway"
-  },
-  "k burkina": {
-    "lat": 12.3672442,
-    "lng": -1.5116979,
-    "country": "Burkina Faso",
-    "display": "Bar K, Avenue Guillaume Ouedraogo, Kalgodin, Ouagadougou, Kadiogo, Centre, Burkina Faso",
-    "type": "bar",
-    "class": "amenity"
-  },
-  "koaci": null,
-  "la chine": {
-    "lat": 48.0839536,
-    "lng": -1.3786545,
-    "country": "France",
-    "display": "La Chine, Domagné, Fougères-Vitré, Ille-et-Vilaine, Bretagne, France métropolitaine, 35113, France",
-    "type": "hamlet",
-    "class": "place"
-  },
-  "macina": {
-    "lat": 43.0867489,
-    "lng": 21.6287865,
-    "country": "Serbie",
-    "display": "Macina, City of Prokuplje, Toplica Administrative District, Serbie centrale, Serbie",
-    "type": "administrative",
-    "class": "boundary"
-  },
-  "moldavie": {
-    "lat": 47.2879608,
-    "lng": 28.5670941,
-    "country": "Moldavie",
-    "display": "Moldavie",
-    "type": "administrative",
-    "class": "boundary"
-  },
-  "ndanga": {
-    "lat": -12.9185815,
-    "lng": 15.2623691,
-    "country": "Angola",
-    "display": "Ndanga, Longonjo, Huambo, Angola",
-    "type": "suburb",
-    "class": "place"
-  },
-  "neva": {
-    "lat": 59.8354498,
-    "lng": 30.5614758,
-    "country": "Russie",
-    "display": "Neva River, Korotka District, Saint-Pétersbourg, District fédéral du Nord-Ouest, Russie",
-    "type": "river",
-    "class": "waterway"
-  },
-  "nia-ouro": {
-    "lat": 14.0080752,
-    "lng": -4.1236887,
-    "country": "Mali",
-    "display": "Nia-Ouro, Cercle de Djenné, Mopti, Mali",
-    "type": "village",
-    "class": "place"
-  },
-  "niono": {
-    "lat": 14.2515197,
-    "lng": -5.9783345,
-    "country": "Mali",
-    "display": "Niono-Socoura, Cercle de Niono, Ségou, Mali",
-    "type": "town",
-    "class": "place"
-  },
-  "la terre": {
-    "lat": 46.1679433,
-    "lng": -1.286087,
-    "country": "France",
-    "display": "La Terre, Rivedoux-Plage, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17940, France",
-    "type": "hamlet",
-    "class": "place"
-  },
-  "l’europe": {
-    "lat": 48.4548311,
-    "lng": -2.0590025,
-    "country": "France",
-    "display": "L'Europe, Dinan, Côtes-d'Armor, Bretagne, France métropolitaine, 22100, France",
-    "type": "neighbourhood",
-    "class": "place"
-  },
-  "bois rouge’s": {
-    "lat": -20.0994431,
-    "lng": 57.5893773,
-    "country": "Maurice",
-    "display": "Bois Rouge, Mapou VCA, South, Pamplemousses, 21013, Maurice",
-    "type": "locality",
-    "class": "place"
-  }
+  "центральноафриканской республике": null
 }

@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "generated": "2026-12-21",
+    "generated": "2026-12-22",
     "source": "https://alleyesonwagner.org/wp-json/wp/v2",
     "articles_count": 103,
-    "places_count": 200,
+    "places_count": 201,
     "languages": {
       "fr": 52,
       "en": 49,
@@ -1547,8 +1547,8 @@
       "id": "bamako",
       "name": "Bamako",
       "country": "Mali",
-      "lat": 12.649319,
-      "lng": -8.000337,
+      "lat": 12.6132656,
+      "lng": -7.9851162,
       "articles": [
         "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
         "a-niamey-lattaque-nocturne-qui-revele-lengagement-russe",
@@ -1573,8 +1573,8 @@
       "id": "chine",
       "name": "Chine",
       "country": "Chine",
-      "lat": 35.000074,
-      "lng": 104.999927,
+      "lat": 34.5412252,
+      "lng": 108.9237067,
       "articles": [
         "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
         "alabuga-noeud-central-de-la-menace-hybride-russe",
@@ -1872,8 +1872,8 @@
       "id": "dubai",
       "name": "Dubaï",
       "country": "Émirats arabes unis",
-      "lat": 25.2296341,
-      "lng": 55.289585,
+      "lat": 25.2647227,
+      "lng": 55.2924146,
       "articles": [
         "a-new-chef-in-the-kitchen-the-svr-takes-control-of-the-wagners-influence-branch-for-offensive-operations-in-the-global-south",
         "car-prigozhins-blood-diamonds",
@@ -2023,8 +2023,8 @@
       "id": "paris",
       "name": "Paris",
       "country": "France",
-      "lat": 48.8588897,
-      "lng": 2.320041,
+      "lat": 48.8534951,
+      "lng": 2.3483915,
       "articles": [
         "africa-politology-loffensive-feutree-de-moscou",
         "car-prigozhins-blood-diamonds",
@@ -2535,8 +2535,8 @@
       "id": "hong-kong",
       "name": "Hong Kong",
       "country": "Chine",
-      "lat": 22.3492155,
-      "lng": 114.1857978,
+      "lat": 22.2818333,
+      "lng": 114.1582831,
       "articles": [
         "car-prigozhins-blood-diamonds",
         "china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia",
@@ -2585,20 +2585,6 @@
         "le-reseau-catrosa-des-societes-europeennes-liees-aux-developpeurs-darmes-chimiques-russes",
         "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
         "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers"
-      ]
-    },
-    {
-      "id": "kenya",
-      "name": "Kenya",
-      "country": "Kenya",
-      "lat": 1.4419683,
-      "lng": 38.4313975,
-      "articles": [
-        "le-business-du-desespoir",
-        "recruitment-of-africans-in-ukraine-governments-act-in-the-face-of-growing-evidence",
-        "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
-        "the-business-of-despair",
-        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
       ]
     },
     {
@@ -3178,18 +3164,6 @@
       ]
     },
     {
-      "id": "nairobi",
-      "name": "Nairobi",
-      "country": "Kenya",
-      "lat": -1.2890006,
-      "lng": 36.8172812,
-      "articles": [
-        "le-business-du-desespoir",
-        "recruitment-of-africans-in-ukraine-governments-act-in-the-face-of-growing-evidence",
-        "the-business-of-despair"
-      ]
-    },
-    {
       "id": "pakistan",
       "name": "Pakistan",
       "country": "Pakistan",
@@ -3205,8 +3179,8 @@
       "id": "pays-bas",
       "name": "Pays-Bas",
       "country": "Pays-Bas",
-      "lat": 52.2434979,
-      "lng": 5.6343227,
+      "lat": 52.2498783,
+      "lng": 5.5416179,
       "articles": [
         "global-kombat",
         "le-business-du-desespoir",
@@ -3445,8 +3419,8 @@
       "id": "bratislava",
       "name": "Bratislava",
       "country": "Slovaquie",
-      "lat": 48.1359085,
-      "lng": 17.1597441,
+      "lat": 48.1435026,
+      "lng": 17.1082867,
       "articles": [
         "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
         "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
@@ -3456,8 +3430,8 @@
       "id": "budapest",
       "name": "Budapest",
       "country": "Hongrie",
-      "lat": 47.4813896,
-      "lng": 19.1457723,
+      "lat": 47.481849,
+      "lng": 19.1449053,
       "articles": [
         "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
         "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
@@ -3527,6 +3501,17 @@
       "articles": [
         "de-dostoievsky-aux-frappes-de-drone-la-double-vie-des-maisons-russes",
         "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses"
+      ]
+    },
+    {
+      "id": "francais",
+      "name": "Français",
+      "country": "France",
+      "lat": 46.5635644,
+      "lng": 5.7834537,
+      "articles": [
+        "le-business-du-desespoir",
+        "un-an-de-wagner-au-mali"
       ]
     },
     {
@@ -3632,8 +3617,8 @@
       "id": "klishchiivka",
       "name": "Klishchiivka",
       "country": "Ukraine",
-      "lat": 48.5279,
-      "lng": 37.95828,
+      "lat": 48.5276741,
+      "lng": 37.9588768,
       "articles": [
         "le-business-du-desespoir",
         "the-business-of-despair"
@@ -3670,6 +3655,17 @@
       "articles": [
         "le-business-du-desespoir",
         "the-business-of-despair"
+      ]
+    },
+    {
+      "id": "le-monde",
+      "name": "Le Monde",
+      "country": "Émirats arabes unis",
+      "lat": 25.2372679,
+      "lng": 55.1954942,
+      "articles": [
+        "car-prigozhins-blood-diamonds",
+        "one-year-of-wagner-in-mali"
       ]
     },
     {
@@ -3753,8 +3749,8 @@
       "id": "menaka",
       "name": "Ménaka",
       "country": "Mali",
-      "lat": 15.9167,
-      "lng": 2.4,
+      "lat": 16.6516783,
+      "lng": 2.8263136,
       "articles": [
         "africa-flop",
         "un-an-de-wagner-au-mali"
@@ -3775,8 +3771,8 @@
       "id": "nasiriyah",
       "name": "Nasiriyah",
       "country": "Irak",
-      "lat": 31.0439957,
-      "lng": 46.2399386,
+      "lat": 31.043549,
+      "lng": 46.2396323,
       "articles": [
         "one-year-of-wagner-in-mali",
         "un-an-de-wagner-au-mali"
@@ -3874,8 +3870,8 @@
       "id": "pyongyang",
       "name": "Pyongyang",
       "country": "Corée du Nord",
-      "lat": 39.0167979,
-      "lng": 125.7473609,
+      "lat": 39.0196585,
+      "lng": 125.7526222,
       "articles": [
         "alabuga-noeud-central-de-la-menace-hybride-russe",
         "alabuga-the-central-hub-of-the-russian-hybrid-threat"
@@ -3918,8 +3914,8 @@
       "id": "sanaa",
       "name": "Sanaa",
       "country": "Yémen",
-      "lat": 15.35,
-      "lng": 44.2,
+      "lat": 15.3538569,
+      "lng": 44.2058841,
       "articles": [
         "hit-and-sunk",
         "touche-coule"
@@ -3992,6 +3988,17 @@
       ]
     },
     {
+      "id": "segou",
+      "name": "Ségou",
+      "country": "Mali",
+      "lat": 13.441518,
+      "lng": -6.268147,
+      "articles": [
+        "one-year-of-wagner-in-mali",
+        "un-an-de-wagner-au-mali"
+      ]
+    },
+    {
       "id": "sevare",
       "name": "Sévaré",
       "country": "Mali",
@@ -4006,8 +4013,8 @@
       "id": "taraz",
       "name": "Taraz",
       "country": "Kazakhstan",
-      "lat": 42.8778381,
-      "lng": 71.3519903,
+      "lat": 42.9015945,
+      "lng": 71.3769302,
       "articles": [
         "alabuga-noeud-central-de-la-menace-hybride-russe",
         "alabuga-the-central-hub-of-the-russian-hybrid-threat"
