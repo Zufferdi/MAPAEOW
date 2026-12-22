@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "generated": "2026-12-21",
+    "generated": "2026-12-22",
     "model": "claude-haiku-4-5-20251001",
-    "total_places": 209
+    "total_places": 211
   },
   "summaries": {
     "russie": {
@@ -2303,6 +2303,28 @@
         "output_tokens": 71
       },
       "en": "Niono features in investigations documenting Wagner's first year in Mali as a site of reported mass arrests and alleged extrajudicial killings. Between February and March, FAMa and Wagner forces conducted operations in the area resulting in arrests near local markets and discovery of mass graves, documented through witness testimonies and social media evidence."
+    },
+    "francais": {
+      "fr": "La France apparaît comme cible de menaces directes formulées par des combattants étrangers engagés dans l'armée russe, motivés par des griefs personnels et instrumentalisés dans une rhétorique de revanche. Les enquêtes documentent également l'expansion de Wagner au Mali comme vecteur de réaffirmation de l'influence russe en Afrique de l'Ouest, aux dépens des intérêts français et européens traditionnels dans la région.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1025,
+        "output_tokens": 90
+      },
+      "en": "France appears in investigations documenting Russian military recruitment and Wagner's strategic positioning. One investigation traces recruitment of foreign fighters from African and Maghreb countries into Russian armed forces, with documented cases of individuals expressing anti-European hostility and threats toward France. The second investigation contextualizes Wagner's Sahel operations as part of broader Russian interests in controlling regional resources, with France implicitly positioned as a competing external power in the region."
+    },
+    "le-monde": {
+      "fr": "Le Monde apparaît comme source de référence dans les enquêtes sur les réseaux diamantifères liés à Prigozhin en Centrafrique, notamment via des investigations antérieures sur les opérations de Wagner. Les passages cités correspondent à des travaux journalistiques documentant les connexions entre dirigeants de sociétés d'export de diamants et les structures du groupe Wagner opérant en Afrique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 831,
+        "output_tokens": 75
+      },
+      "en": "Le Monde appears as a source citation in investigations examining diamond trafficking networks connected to Wagner and Prigozhin in the Central African Republic. The newspaper's reporting on Russian mercenaries and financial networks serves as documentary reference material for tracking connections between CAR diamond exports, Prigozhin-affiliated companies, and broader Russian influence operations in Africa."
     }
   }
 }
