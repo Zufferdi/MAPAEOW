@@ -118,6 +118,34 @@ ouvre la carte filtrée sur la catégorie Hybrid Warfare en 2024.
 
 ---
 
+### Frise chronologique et catégories
+
+La frise en bas de la carte sélectionne une période (poignées à glisser) ;
+le bouton ▶ rejoue la chronologie des enquêtes. Les points prennent la couleur
+de la catégorie de l'enquête (AEOW, Hybrid Warfare, Russia & Partners,
+Strategic arms), désactivable avec « Catégories ».
+
+### Fiche enquête
+
+Dans un lieu, cliquer sur « voir sur la carte » à côté d'une enquête affiche
+seulement les lieux de cette enquête (lien partageable `#inv=`). Une même
+enquête publiée en plusieurs langues n'est comptée qu'une fois ; ses autres
+versions sont regroupées sous « Versions dans d'autres langues ».
+
+### Index des entités
+
+Le lien **Entités** ouvre l'index des personnes et organisations citées : note
+éditoriale, enquêtes, lieux associés, sanctions vérifiées (source OpenSanctions,
+avec les sanctions levées), et **relations établies par les enquêtes**, chacune
+avec le passage qui la fonde et ses dates. Le menu « Situation en <année> »
+montre les relations attestées une année donnée. Le bouton « Données » télécharge
+la base au format FollowTheMoney (Aleph, OpenSanctions).
+
+### Export
+
+Les lieux et enquêtes affichés (après filtres) s'exportent en CSV depuis
+l'onglet statistiques. Chaque enquête a une copie archivée sur la Wayback Machine.
+
 ## Raccourcis clavier
 
 | Touche | Action |
@@ -147,6 +175,10 @@ processus :
    (NER), en français, anglais et russe
 4. **Géocodage** des lieux via OpenStreetMap (Nominatim)
 5. Filtrage et **curation manuelle** des faux positifs
+6. Relations entre entités **proposées par Claude et validées une à une**
+   par l'équipe, toujours à partir d'un passage publié
+7. Croisement hebdomadaire avec les listes de sanctions (OpenSanctions),
+   chaque correspondance vérifiée à la main
 
 Le tout est entièrement reproductible et maintenu sur
 [GitHub](https://github.com/Zufferdi/MAPAEOW).

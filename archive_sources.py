@@ -64,6 +64,8 @@ def request_save(session: requests.Session, url: str) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-new", type=int, default=12, help="demandes d'archivage maximum par run")
+    ap.add_argument("--max-minutes", type=float, default=10,
+                    help="durée maximale : au-delà, on s'arrête proprement (le reste au run suivant)")
     ap.add_argument("--dry-run", action="store_true", help="applique le cache sans rien demander")
     args = ap.parse_args()
 
@@ -84,8 +86,17 @@ def main() -> int:
         s = requests.Session()
         s.headers["User-Agent"] = UA
         saves = 0
+        deadline = time.monotonic() + args.max_minutes * 60
+        CACHE.parent.mkdir(exist_ok=True)
+
+        def save_cache():
+            CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), "utf-8")
+
         try:
             for u in todo:
+                if time.monotonic() > deadline:
+                    print(f"[archive] durée maximale atteinte ({args.max_minutes:g} min), suite au prochain run")
+                    break
                 snap = snapshot_for(s, u)
                 time.sleep(1.5)
                 if not snap and saves < args.max_new:
@@ -93,12 +104,12 @@ def main() -> int:
                     saves += 1
                     time.sleep(8)
                 cache[u] = {"snapshot": snap, "checked": date.today().isoformat()}
+                save_cache()  # à chaque adresse : rien n'est perdu si le run est interrompu
                 if snap:
                     print(f"  ✓ {u}")
         except RuntimeError:
             pass
-        CACHE.parent.mkdir(exist_ok=True)
-        CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), "utf-8")
+        save_cache()
         print(f"[archive] {saves} demande(s) d'archivage envoyée(s)")
 
     n = 0

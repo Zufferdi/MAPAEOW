@@ -58,7 +58,7 @@ on:
   schedule:
     - cron: "0 4 * * 1"
   # Relance automatique quand on modifie le pipeline, la curation ou qu'on dépose
-  # des articles à la main (bouton favori / actualiser_articles.py)
+  # des articles à la main (bouton favori)
   push:
     branches: [main]
     paths:
@@ -70,6 +70,8 @@ on:
       - "entities_curation.json"
       - "relations.json"
       - "article_categories.json"
+      - "sanctions_curation.json"
+      - "rapports/**"
       - ".github/workflows/update-data.yml"
 
 permissions:
@@ -117,10 +119,14 @@ jobs:
         env:
           # Garde-fou : le pipeline refuse de publier une baisse > 30 % sauf si coché
           ALLOW_DROP: ${{ github.event.inputs.allow_drop == 'true' && '1' || '0' }}
+          # Les champs saisis passent par des variables, jamais collés dans le script
+          MIN_MENTIONS: ${{ github.event.inputs.min_mentions || '2' }}
+          REGEOCODE: ${{ github.event.inputs.regeocode }}
         run: |
           set -x
-          ARGS="--min-mentions ${{ github.event.inputs.min_mentions || '2' }}"
-          if [ "${{ github.event.inputs.regeocode }}" = "true" ]; then
+          case "$MIN_MENTIONS" in ''|*[!0-9]*) MIN_MENTIONS=2 ;; esac
+          ARGS="--min-mentions $MIN_MENTIONS"
+          if [ "$REGEOCODE" = "true" ]; then
             ARGS="$ARGS --regeocode"
           fi
           # À chaque run, on relit les articles du site (1 requête/s, ~8 requêtes).
@@ -140,6 +146,8 @@ jobs:
           github.event.inputs.generate_summaries == 'tous'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODE: ${{ github.event.inputs.generate_summaries }}
+          LANGS: ${{ github.event.inputs.summaries_lang }}
         run: |
           set -e
           if [ -z "$ANTHROPIC_API_KEY" ]; then
@@ -150,12 +158,11 @@ jobs:
 
           # Sur schedule : --only-missing par défaut. Sur dispatch : selon input.
           MODE_ARGS="--only-missing"
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.generate_summaries }}" = "tous" ]; then
+          if [ "$MODE" = "tous" ]; then
             MODE_ARGS=""
           fi
 
-          # Sur schedule : langue FR par défaut. Sur dispatch : selon input (avec fallback fr).
-          LANGS="${{ github.event.inputs.summaries_lang }}"
+          # Langues : choix du lancement manuel, sinon fr+en
           if [ -z "$LANGS" ]; then
             LANGS="fr+en"
           fi
@@ -172,6 +179,9 @@ jobs:
           github.event.inputs.generate_entity_summaries == 'tous'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODE: ${{ github.event.inputs.generate_entity_summaries }}
+          LANGS: ${{ github.event.inputs.summaries_lang }}
+          MIN_MENTIONS: ${{ github.event.inputs.entity_summaries_min }}
         run: |
           set -e
           if [ -z "$ANTHROPIC_API_KEY" ]; then
@@ -180,18 +190,14 @@ jobs:
           fi
 
           # Min-mentions : input ou défaut 2
-          MIN_MENTIONS="${{ github.event.inputs.entity_summaries_min }}"
-          if [ -z "$MIN_MENTIONS" ]; then
-            MIN_MENTIONS="2"
-          fi
+          case "$MIN_MENTIONS" in ''|*[!0-9]*) MIN_MENTIONS=2 ;; esac
           MODE_ARGS="--min-mentions $MIN_MENTIONS --only-missing"
 
           # Sur dispatch + 'tous' : retire --only-missing pour tout regénérer
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.generate_entity_summaries }}" = "tous" ]; then
+          if [ "$MODE" = "tous" ]; then
             MODE_ARGS="--min-mentions $MIN_MENTIONS"
           fi
 
-          LANGS="${{ github.event.inputs.summaries_lang }}"
           if [ -z "$LANGS" ]; then
             LANGS="fr+en"
           fi
@@ -221,12 +227,17 @@ jobs:
         continue-on-error: true
         run: python -u build_relations.py
 
+      - name: Export FollowTheMoney (Aleph, OpenSanctions)
+        # export/mapaeow.ftm.json : entités, enquêtes, mentions, relations validées. Non bloquant.
+        continue-on-error: true
+        run: python -u export_ftm.py
+
       - name: Archivage des sources (Wayback Machine)
         # Copie des enquêtes et des rapports PDF sur l'Internet Archive ; quelques
         # demandes par run, le reste au run suivant. Non bloquant.
         continue-on-error: true
         timeout-minutes: 15
-        run: python -u archive_sources.py --max-new 25
+        run: python -u archive_sources.py --max-new 25 --max-minutes 10
 
       - name: Match sanctions (OpenSanctions)
         # Sur schedule : toujours. Sur dispatch : selon input (défaut oui).
@@ -271,6 +282,7 @@ jobs:
           [ -f sanctions_history.json ] && git add sanctions_history.json
           [ -f relations.json ] && git add relations.json
           [ -f relations_review.md ] && git add relations_review.md
+          [ -d export ] && git add export/
           [ -d cache ] && git ls-files --others --exclude-standard cache/ | xargs -r git add
           [ -d cache ] && git add -u cache/
           [ -f place_aliases.json ] && git add place_aliases.json

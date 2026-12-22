@@ -13,6 +13,8 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
+from relations_period import relation_dates
+
 SITE = "https://zufferdi.github.io/MAPAEOW"
 
 
@@ -36,7 +38,9 @@ def main() -> int:
         if not a or not b or r.get("type") not in types:
             skipped += 1
             continue
+        d = relation_dates(r)
         common = {"type": r["type"], "period": r.get("period", ""), "article": r.get("article", ""),
+                  "start": d["start"] or "", "end": d["end"] or "", "ongoing": d["ongoing"],
                   "article_title": art.get("title", ""), "article_url": art.get("url", ""),
                   "evidence": r.get("evidence", ""), "id": r["id"], "from": r.get("from", "")}
         a.setdefault("relations", []).append({**common, "dir": "out", "other": b["key"],
@@ -60,6 +64,19 @@ def main() -> int:
         "Seules les relations validées apparaissent dans l'index.",
         "",
     ]
+    # Périodes écrites mais sans date lisible : à préciser (ou champs start / end)
+    unread = [r for r in rels if r.get("status") != "rejected" and r.get("period")
+              and not any(relation_dates(r)[k] for k in ("start", "end"))]
+    if unread:
+        lines += ["## Périodes à préciser", "",
+                  "Ces périodes ne contiennent pas de date : écrire par ex. « depuis 2023 », « 2021–2025 », "
+                  "« jusqu'en 2023 », ou ajouter `\"start\"` / `\"end\"` (AAAA ou AAAA-MM). "
+                  "Une période qui n'est pas une date (un lieu, « présumé ») n'a pas sa place dans ce champ.", ""]
+        for r in unread:
+            a = by_key.get(r["source"], {}).get("name", r["source"])
+            c = by_key.get(r["target"], {}).get("name", r["target"])
+            lines.append(f"- `{r['id']}` {a} → {c} : « {r['period']} »")
+        lines.append("")
     by_article = defaultdict(list)
     for r in proposed:
         by_article[r.get("article", "")].append(r)

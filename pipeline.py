@@ -451,9 +451,23 @@ def save_reports_cache(cache: dict) -> None:
     REPORTS_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2), "utf-8")
 
 
+MANUAL_REPORTS_DIR = Path("rapports")  # PDF déposés à la main : rapports/<ID Drive>.pdf
+
+
 def fetch_drive_pdf_text(file_id: str) -> str:
-    """Télécharge un PDF public depuis Google Drive et en extrait le texte.
+    """Texte d'un rapport PDF lié depuis Google Drive. Si le PDF a été déposé à la main
+    dans rapports/<ID Drive>.pdf (Drive refuse parfois le téléchargement automatique),
+    c'est lui qui est lu ; sinon il est téléchargé depuis Drive.
     Retourne '' en cas d'échec (PDF privé, fichier non-PDF, etc.)."""
+    manual = MANUAL_REPORTS_DIR / f"{file_id}.pdf"
+    if manual.exists():
+        print(f"  ↳ PDF déposé à la main : {manual}")
+        try:
+            with manual.open("rb") as fh:
+                return extract_pdf_text(io.BytesIO(fh.read()))
+        except Exception as e:
+            print(f"  ⚠  parsing {manual} échec : {e}")
+            return ""
     base_url = f"https://drive.google.com/uc?export=download&id={file_id}"
     sess = requests.Session()
     try:
@@ -488,7 +502,8 @@ def fetch_drive_pdf_text(file_id: str) -> str:
             if "text/html" not in r.headers.get("Content-Type", ""):
                 break
         else:
-            print(f"  ⚠  Drive renvoie toujours une page HTML pour {file_id!r} (fichier privé ou trop gros pour l'analyse antivirus)")
+            print(f"  ⚠  Drive renvoie toujours une page HTML pour {file_id!r} (fichier privé ou trop gros pour l'analyse antivirus)"
+                  f" — solution : télécharger le PDF et le déposer dans rapports/{file_id}.pdf")
             return ""
 
     # Limite de taille
@@ -1079,7 +1094,7 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
         raw_posts = json.loads(ARTICLES_CACHE.read_text("utf-8"))
     try:
         # Hors --refresh, aucun appel au site : catégories en cache (écrites par
-        # actualiser_articles.py ou par un run précédent).
+        # le bouton favori ou par un run précédent).
         if not refresh_articles and CATEGORIES_CACHE.exists():
             categories = categories_fallback(raw_posts)
         else:

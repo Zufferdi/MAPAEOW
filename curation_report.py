@@ -107,10 +107,11 @@ def main() -> int:
     if empty_pdfs:
         lines.append("Le texte n'a pas pu être extrait (téléchargement refusé, ou PDF scanné sans texte) : "
                      "le rapport ne nourrit ni les lieux, ni les entités, ni les résumés. Le pipeline réessaie à chaque run ; "
-                     "si cela persiste, vérifier que le fichier Drive est public, ou fournir une version texte.")
+                     "si cela persiste : télécharger le PDF et le déposer dans le dossier "
+                     f"[`rapports/`]({REPO_URL}/tree/main/rapports) sous le nom `<identifiant>.pdf` (mode d'emploi dans ce dossier).")
         lines.append("")
         for slug, fid in empty_pdfs:
-            lines.append(f"- [{fid}](https://drive.google.com/file/d/{fid}/view) — enquête `{slug}`")
+            lines.append(f"- [{fid}](https://drive.google.com/file/d/{fid}/view) — enquête `{slug}` → déposer `rapports/{fid}.pdf`")
     else:
         lines.append("Rien à faire.")
     lines.append("")

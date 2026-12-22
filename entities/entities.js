@@ -493,16 +493,18 @@ function renderDetail() {
       ${(ent.relations || []).length ? `
       <div class="detail-section">
         <div class="detail-section-title" title="${escapeHtml(u('relHint'))}">${u('relations')}</div>
+        ${relationYearSelect(ent.relations)}
         <ul class="relations-list">
-          ${ent.relations.slice().sort((x, y) => x.type.localeCompare(y.type) || x.other_name.localeCompare(y.other_name)).map(r => {
+          ${ent.relations.slice().sort((x, y) => x.type.localeCompare(y.type) || (y.start || y.end || '').localeCompare(x.start || x.end || '') || x.other_name.localeCompare(y.other_name)).map(r => {
             const T = (state.meta.relation_types || {})[r.type] || {};
             const verb = r.dir === 'out' ? (T[LANG] || T.fr || r.type) : (T[LANG + '_inv'] || T.fr_inv || r.type);
             const otherEnt = state.entities.find(x => x.key === r.other);
             const otherName = (LANG === 'en' && r.other_name_en) || r.other_name;
-            return `<li class="relation">
+            const [lo, hi] = relationYears(r);
+            return `<li class="relation" data-lo="${lo ?? ''}" data-hi="${hi ?? ''}">
               <span class="relation-verb">${escapeHtml(verb)}</span>
               <button class="related-pill entity" data-type="${otherEnt ? otherEnt.type : 'ORG'}" data-jump-key="${escapeHtml(r.other)}">${escapeHtml(otherName)}</button>
-              ${r.period ? `<span class="relation-period">${escapeHtml(r.period)}</span>` : ''}
+              ${relationPeriodLabel(r) ? `<span class="relation-period" title="${escapeHtml(r.period || '')}">${escapeHtml(relationPeriodLabel(r))}</span>` : ''}
               <details class="relation-source">
                 <summary>${u('source')} : ${escapeHtml(r.article_title || r.article)}${r.from ? (LANG === 'en' ? ' (PDF report)' : ' (rapport PDF)') : ''}</summary>
                 <blockquote>${escapeHtml(r.evidence)}</blockquote>
@@ -665,6 +667,68 @@ function writeUrlState() {
 // ============================================================
 // LANGUAGE SWITCH (synchronisé avec la carte via localStorage)
 // ============================================================
+// ─── Période des relations (dates de début / fin calculées par build_relations.py) ───
+const MONTHS_SHORT = {
+  fr: ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'],
+  en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+};
+function fmtPartialDate(d) {
+  if (!d) return '';
+  const [y, m] = d.split('-');
+  return m ? `${MONTHS_SHORT[LANG === 'en' ? 'en' : 'fr'][+m - 1]} ${y}` : y;
+}
+function relationPeriodLabel(r) {
+  const en = LANG === 'en';
+  const s = r.start, e = r.end;
+  if (s && e) return s === e ? fmtPartialDate(s) : `${fmtPartialDate(s)} – ${fmtPartialDate(e)}`;
+  if (s) return (r.ongoing ? (en ? 'since ' : 'depuis ') : (en ? 'from ' : 'à partir de ')) + fmtPartialDate(s);
+  if (e) return (en ? 'until ' : (e.length === 4 ? 'jusqu\'en ' : 'jusqu\'à ')) + fmtPartialDate(e);
+  return r.period || '';   // période sans date (texte libre, en français)
+}
+// Années couvertes par une relation : [début, fin] (null = inconnu)
+function relationYears(r) {
+  const now = new Date().getFullYear();
+  const lo = r.start ? +r.start.slice(0, 4) : null;
+  let hi = r.end ? +r.end.slice(0, 4) : null;
+  if (!r.end && r.start) hi = (r.ongoing || r.start !== r.end) ? now : lo;
+  return [lo, hi];
+}
+function relationYearSelect(rels) {
+  const dated = rels.map(relationYears).filter(([lo, hi]) => lo != null || hi != null);
+  if (rels.length < 4 || dated.length < 2) return '';
+  const lows = dated.map(([lo, hi]) => lo ?? hi), highs = dated.map(([lo, hi]) => hi ?? lo);
+  const min = Math.min(...lows), max = Math.max(...highs);
+  if (max - min > 40) return '';
+  const years = [];
+  for (let y = max; y >= min; y--) years.push(y);
+  const en = LANG === 'en';
+  return `<label class="relation-year">${en ? 'Situation in' : 'Situation en'}
+    <select data-relation-year>
+      <option value="">${en ? 'all periods' : 'toutes les périodes'}</option>
+      ${years.map(y => `<option value="${y}">${y}</option>`).join('')}
+    </select></label>`;
+}
+// Filtre « Situation en <année> » : ne garde que les relations attestées cette année-là
+document.addEventListener('change', ev => {
+  const sel = ev.target.closest && ev.target.closest('[data-relation-year]');
+  if (!sel) return;
+  const y = sel.value ? +sel.value : null;
+  const list = sel.closest('.detail-section').querySelector('.relations-list');
+  let shown = 0;
+  list.querySelectorAll('.relation').forEach(li => {
+    const lo = li.dataset.lo === '' ? null : +li.dataset.lo;
+    const hi = li.dataset.hi === '' ? null : +li.dataset.hi;
+    const ok = y == null || ((lo != null || hi != null) && (lo == null || lo <= y) && (hi == null || y <= hi));
+    li.hidden = !ok;
+    if (ok) shown++;
+  });
+  let note = list.parentElement.querySelector('.relation-year-empty');
+  if (!shown && y != null) {
+    if (!note) { note = document.createElement('div'); note.className = 'relation-year-empty'; list.after(note); }
+    note.textContent = LANG === 'en' ? `No dated relation for ${y}.` : `Aucune relation datée en ${y}.`;
+  } else if (note) note.remove();
+});
+
 function applyLanguageSwitch() {
   // Met à jour les boutons du switch
   document.querySelectorAll('[data-set-lang]').forEach(b => {
@@ -674,6 +738,12 @@ function applyLanguageSwitch() {
   // Met à jour le label "Carte" en EN
   const mapLabel = document.getElementById('header-link-map-label');
   if (mapLabel) mapLabel.textContent = LANG === 'en' ? 'Map' : 'Carte';
+  const dataLabel = document.getElementById('header-link-data-label');
+  if (dataLabel) dataLabel.textContent = LANG === 'en' ? 'Data' : 'Données';
+  const dataLink = document.getElementById('header-link-data');
+  if (dataLink) dataLink.title = LANG === 'en'
+    ? 'Entities, investigations and validated relations in FollowTheMoney format (Aleph, OpenSanctions)'
+    : 'Entités, enquêtes et relations validées au format FollowTheMoney (Aleph, OpenSanctions)';
 
   // Place les chips Type/Statut en EN si besoin (basique, pour le switch initial)
   document.querySelectorAll('.filter-label').forEach(el => {
