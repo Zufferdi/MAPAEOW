@@ -21,3 +21,7 @@ Thumbs.db
 # Liste OpenSanctions téléchargée à chaque run (~ dizaines de Mo) : jamais commitée
 cache/opensanctions_targets.csv
 cache/*.part
+
+# Bases croisées (scripts/match_external.py) : téléchargées à chaque run, jamais commitées
+cache/ua_war_sanctions.csv
+cache/offshoreleaks.zip

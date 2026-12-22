@@ -97,6 +97,8 @@ fetch('data/etat.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new 
     tile(S.to_verify, 'Sanctions à vérifier', 'correspondances de nom non confirmées', S.to_verify ? 'warn' : ''),
     tile(P.indexed, 'Rapports PDF lus', `${fmt(P.without_text)} sans texte · ${fmt(P.skipped)} écartés (pas AEOW / INPACT)`, P.without_text ? 'warn' : ''),
     tile(s.archives.archived, 'Copies d\'archive', 'Wayback Machine'),
+    ...Object.entries(s.external || {}).map(([src, st]) => tile(st.confirmed, { wikidata: 'Fiches Wikidata', war: 'War & Sanctions', offshore: 'Offshore Leaks' }[src] || src,
+      `confirmées · ${fmt(st.candidate)} à vérifier (revue/external_review.md)`, st.candidate ? 'warn' : '')),
   ].join('');
 
   const tot = R.validated + R.proposed + R.rejected || 1;

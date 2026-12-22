@@ -20,6 +20,7 @@ const state = {
 let sanctionsByKey = {};       // ../data/sanctions.json, uniquement status=confirmed
 let delistedByKey = {};        // status=delisted : plus sur aucune liste (sanction levée)
 let sanctionsMeta = {};
+let externalByKey = {};        // ../data/external.json : fiches Wikidata, War & Sanctions, Offshore Leaks confirmées
 let articlesById = {};         // chargé depuis ../data/data.json pour avoir les titres/dates
 let placesById = {};
 let allPlaces = [];            // array de tous les lieux (pour recherche unifiée)
@@ -67,11 +68,12 @@ function displayName(e) {
 async function loadAll() {
   try {
     // Charge en parallèle : data/entities.json, data/data.json (titres articles + lieux), data/entity_summaries.json (résumés Claude API)
-    const [entitiesResp, dataResp, summariesResp, sanctionsResp] = await Promise.all([
+    const [entitiesResp, dataResp, summariesResp, sanctionsResp, externalResp] = await Promise.all([
       fetch('../data/entities.json').catch(() => null),
       fetch('../data/data.json').catch(() => null),
       fetch('../data/entity_summaries.json').catch(() => null),
       fetch('../data/sanctions.json').catch(() => null),
+      fetch('../data/external.json').catch(() => null),
     ]);
     if (!entitiesResp || !entitiesResp.ok) {
       throw new Error("data/entities.json introuvable. Lance d'abord scripts/pipeline.py.");
@@ -101,6 +103,16 @@ async function loadAll() {
       Object.entries(sData.entities || {}).forEach(([k, v]) => {
         if (v && v.status === 'confirmed' && (v.matches || []).length) sanctionsByKey[k] = v;
         if (v && v.status === 'delisted') delistedByKey[k] = v;
+      });
+    }
+
+    // Autres bases : seules les fiches confirmées (matches), jamais les candidates
+    if (externalResp && externalResp.ok) {
+      const x = await externalResp.json();
+      Object.entries(x.entities || {}).forEach(([k, v]) => {
+        const keep = {};
+        Object.entries(v || {}).forEach(([src, r]) => { if (r && (r.matches || []).length) keep[src] = r.matches; });
+        if (Object.keys(keep).length) externalByKey[k] = keep;
       });
     }
 
@@ -514,6 +526,8 @@ function renderDetail() {
         </div>`;
       })()}
 
+      ${renderExternal(ent)}
+
       ${langPills ? `
       <div class="detail-section">
         <div class="detail-section-title">${u('langs')}</div>
@@ -879,3 +893,52 @@ window.addEventListener('beforeprint', () => {
   const d = new Date().toLocaleDateString(LANG === 'en' ? 'en-GB' : 'fr-FR');
   f.textContent = `${u('printFooter')} — ${location.href} — ${u('printDate')} ${d}`;
 });
+
+
+// ─── Autres bases publiques (Wikidata, War & Sanctions, ICIJ Offshore Leaks) ─────────────
+// Seules les correspondances vérifiées à la main (curation/external_curation.json) sont là.
+function renderExternal(ent) {
+  const x = externalByKey[ent.key];
+  if (!x) return '';
+  const en = LANG === 'en';
+  const fmtD = d => d && d.length === 10 ? new Date(d + 'T12:00:00').toLocaleDateString(en ? 'en-GB' : 'fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : (d || '');
+  const blocks = [];
+  (x.wikidata || []).forEach(m => {
+    const desc = (en && m.description_en) || m.description || '';
+    const born = m.birth ? `${en ? 'born' : 'né(e) le'} ${fmtD(m.birth)}` : (m.inception ? `${en ? 'founded' : 'fondé(e)'} ${fmtD(m.inception)}` : '');
+    const wiki = [m.wiki_fr && !en ? ['Wikipédia', m.wiki_fr] : null, m.wiki_en ? ['Wikipedia (en)', m.wiki_en] : null, m.wiki_fr && en ? ['Wikipédia (fr)', m.wiki_fr] : null].filter(Boolean);
+    blocks.push(`<div class="ext-card">
+      <div class="ext-src">Wikidata</div>
+      <a class="ext-name" href="${escapeHtml(m.url)}" target="_blank" rel="noopener">${escapeHtml(m.label || m.id)} <span class="ext-id">${escapeHtml(m.id)}</span></a>
+      ${desc || born ? `<div class="ext-desc">${escapeHtml([desc, born].filter(Boolean).join(' · '))}</div>` : ''}
+      ${wiki.length ? `<div class="ext-links">${wiki.map(([l, h]) => `<a href="${escapeHtml(h)}" target="_blank" rel="noopener">${l}</a>`).join(' · ')}</div>` : ''}
+    </div>`);
+  });
+  (x.war || []).forEach(m => {
+    blocks.push(`<div class="ext-card">
+      <div class="ext-src">War &amp; Sanctions · ${en ? 'Ukrainian Defence Intelligence' : 'renseignement militaire ukrainien'}</div>
+      <a class="ext-name" href="${escapeHtml(m.url)}" target="_blank" rel="noopener">${escapeHtml(m.name)}</a>
+      ${(m.notes || []).length ? `<div class="ext-desc">${escapeHtml(m.notes.join(' · ').slice(0, 280))}</div>` : ''}
+    </div>`);
+  });
+  (x.offshore || []).forEach(m => {
+    const bits = [m.leak, m.jurisdiction, m.incorporation ? `${en ? 'incorporated' : 'créée'} ${m.incorporation}` : ''].filter(Boolean);
+    blocks.push(`<div class="ext-card">
+      <div class="ext-src">ICIJ Offshore Leaks</div>
+      <a class="ext-name" href="${escapeHtml(m.url)}" target="_blank" rel="noopener">${escapeHtml(m.name)}</a>
+      ${bits.length ? `<div class="ext-desc">${escapeHtml(bits.join(' · '))}</div>` : ''}
+    </div>`);
+  });
+  const notes = [];
+  if (x.war) notes.push(en ? 'War & Sanctions lists people and companies that support the war, sanctioned or not.' : 'War & Sanctions recense des personnes et sociétés qui soutiennent la guerre, sanctionnées ou non.');
+  if (x.offshore) notes.push(en ? 'Appearing in the ICIJ Offshore Leaks database does not imply illegal conduct.' : 'Figurer dans la base Offshore Leaks de l’ICIJ ne signifie pas une activité illégale.');
+  return `
+    <div class="detail-section">
+      <div class="detail-section-title">${en ? 'Other databases' : 'Autres bases'}</div>
+      <div class="ext-list">${blocks.join('')}</div>
+      <div class="sanction-source">${notes.map(escapeHtml).join(' ')}
+        ${en ? 'Checked by hand. Sources' : 'Correspondances vérifiées à la main. Sources'} :
+        Wikidata (CC0)${x.war ? ', <a href="https://war-sanctions.gur.gov.ua/en" target="_blank" rel="noopener">War &amp; Sanctions</a> via OpenSanctions (CC BY-NC 4.0)' : ''}${x.offshore ? ', <a href="https://offshoreleaks.icij.org/" target="_blank" rel="noopener">ICIJ Offshore Leaks</a> (ODbL)' : ''}.
+      </div>
+    </div>`;
+}

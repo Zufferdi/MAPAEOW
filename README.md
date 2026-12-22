@@ -40,6 +40,7 @@ MAPAEOW/
 │   ├── export_ftm.py           # Export FollowTheMoney → export/mapaeow.ftm.json
 │   ├── archive_sources.py      # Copies Wayback Machine des sources
 │   ├── match_sanctions.py      # Croisement OpenSanctions
+│   ├── match_external.py       # Croisement Wikidata, War & Sanctions (Ukraine), ICIJ Offshore Leaks
 │   ├── curation_report.py      # Ticket GitHub « Curation à faire »
 │   ├── build_share_pages.py    # partage/<lieu>.html (aperçu « Lieu — N enquêtes »)
 │   ├── build_status.py         # data/etat.json pour etat.html
@@ -50,6 +51,7 @@ MAPAEOW/
 │   ├── place_aliases.json      # Lieux : alias, liste noire, coordonnées imposées
 │   ├── relations.json          # Relations (proposées / validées / écartées) avec le passage source
 │   ├── sanctions_curation.json # Correspondances de sanctions confirmées / écartées
+│   ├── external_curation.json  # Correspondances Wikidata / War & Sanctions / Offshore Leaks validées
 │   ├── translations.json       # Paires de traductions et republications imposées
 │   ├── article_categories.json # Catégorie des enquêtes restées « Non classé »
 │   ├── reports_skip.json       # Rapports PDF à ne pas lire (pas AEOW / INPACT)
@@ -322,6 +324,27 @@ confirmations et les levées sont postées dans le ticket « Curation à faire �
 `data/sanctions_history.json`. Les nouvelles correspondances (y compris pour une entité déjà confirmée)
 arrivent dans `revue/sanctions_review.md`. Garde-fou : si le fichier OpenSanctions compte 30 % de cibles
 de moins que la fois précédente, rien n'est modifié.
+
+### Autres bases publiques (Wikidata, War & Sanctions, Offshore Leaks)
+
+`scripts/match_external.py` croise chaque entité de l'index avec :
+
+- **Wikidata** (CC0) : identifiant, description, date de naissance ou de création, pages Wikipédia.
+  200 entités interrogées par run (1 requête par seconde), réponses gardées dans `cache/wikidata.json`
+  et relues tous les 4 mois ;
+- **War & Sanctions**, base du renseignement militaire ukrainien (GUR), via OpenSanctions
+  (CC BY-NC 4.0) : personnes et sociétés qui soutiennent la guerre, **sanctionnées ou non** ;
+- **ICIJ Offshore Leaks** (Panama, Paradise, Pandora Papers…, ODbL, citer l'ICIJ) : sociétés
+  offshore, dirigeants, actionnaires. Les organisations d'un seul mot (« Mercury », « Redut ») n'y
+  sont pas cherchées : trop d'homonymes.
+
+Même circuit que les sanctions : les correspondances de nom vont dans `revue/external_review.md`
+et **rien n'est affiché** avant validation dans `curation/external_curation.json`
+(entité → `wikidata` / `war` / `offshore` → `confirm` ou `reject`). Exception : un identifiant déjà
+confirmé comme sanction pour la même entité (souvent l'identifiant Wikidata Q…) est confirmé
+d'office. Les fiches confirmées apparaissent dans l'index (« Autres bases ») et l'identifiant
+Wikidata passe dans l'export FollowTheMoney. Le lundi et sur lancement manuel, les trois bases
+sont relues ; après une modification de la curation, la validation est seulement réappliquée.
 
 ### Curer les données
 

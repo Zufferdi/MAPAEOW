@@ -801,3 +801,15 @@ main {
 .relation-year-empty { font-size: 13px; opacity: .7; font-style: italic; margin-top: 6px; }
 .relation[hidden] { display: none; }
 @media (max-width: 700px) { .header-link-status { display: none; } }
+
+/* Autres bases (Wikidata, War & Sanctions, Offshore Leaks) */
+.ext-list { display: flex; flex-direction: column; gap: 8px; }
+.ext-card { border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; background: var(--bg-elev, transparent); }
+.ext-src { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 4px; }
+.ext-name { color: var(--text); text-decoration: none; font-size: 14px; }
+.ext-name:hover { color: var(--accent); }
+.ext-id { font-family: var(--mono); font-size: 11px; color: var(--text-faint); margin-left: 4px; }
+.ext-desc { font-size: 13px; color: var(--text-dim); margin-top: 3px; line-height: 1.45; }
+.ext-links { font-size: 12px; margin-top: 4px; }
+.ext-links a { color: var(--accent); }
+@media print { .ext-card { border-color: #ccc; } .ext-name { color: black; } }
