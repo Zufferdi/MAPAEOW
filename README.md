@@ -23,8 +23,10 @@ Voir [`docs/USAGE.md`](./docs/USAGE.md) pour le mode d'emploi.
 MAPAEOW/
 ├── index.html                  # La carte (servie par GitHub Pages)
 ├── valider.html                # Validation des relations (écrit curation/relations.json)
+├── etat.html                   # État de la base : compteurs, relations à revoir, sanctions à vérifier
 ├── actualiser.html             # Clé GitHub + bouton favori de secours (docs/ACTUALISER.md)
-├── js/, css/                   # Code de la carte (Leaflet) : map.js, controls.js, timeline.js, i18n.js, boot.js
+├── js/, css/                   # Code de la carte (Leaflet) : map.js, controls.js, timeline.js, i18n.js, boot.js, analytics.js
+├── partage/                    # Pages d'aperçu de partage, une par lieu (générées)
 ├── entities/                   # Index des personnes et organisations
 ├── assets/                     # Favicons, image de partage (og-image)
 │
@@ -39,6 +41,8 @@ MAPAEOW/
 │   ├── archive_sources.py      # Copies Wayback Machine des sources
 │   ├── match_sanctions.py      # Croisement OpenSanctions
 │   ├── curation_report.py      # Ticket GitHub « Curation à faire »
+│   ├── build_share_pages.py    # partage/<lieu>.html (aperçu « Lieu — N enquêtes »)
+│   ├── build_status.py         # data/etat.json pour etat.html
 │   └── build_book_source.py    # Livre « La Méthode Wagner » → sources/ (sur un poste de l'équipe)
 │
 ├── curation/                   # Fichiers édités à la main
@@ -47,11 +51,15 @@ MAPAEOW/
 │   ├── relations.json          # Relations (proposées / validées / écartées) avec le passage source
 │   ├── sanctions_curation.json # Correspondances de sanctions confirmées / écartées
 │   ├── translations.json       # Paires de traductions et republications imposées
-│   └── article_categories.json # Catégorie des enquêtes restées « Non classé »
+│   ├── article_categories.json # Catégorie des enquêtes restées « Non classé »
+│   ├── reports_skip.json       # Rapports PDF à ne pas lire (pas AEOW / INPACT)
+│   ├── reperes.json            # Repères de la frise (mutinerie, mort de Prigojine, coups d'État…)
+│   └── visites.json            # Visites guidées par thème (étapes et légendes FR / EN)
 │
 ├── data/                       # Généré par le workflow (ne pas éditer)
 │   ├── data.json, entities.json, place_summaries.json, entity_summaries.json
-│   └── sanctions.json, sanctions_history.json
+│   ├── sanctions.json, sanctions_history.json
+│   └── etat.json               # Compteurs de la page etat.html
 ├── revue/                      # Listes de revue générées : relations_review.md, sanctions_review.md
 ├── export/                     # Export FollowTheMoney (Aleph, OpenSanctions)
 ├── sources/                    # Données dérivées du livre (sans son texte)
@@ -64,6 +72,27 @@ MAPAEOW/
 La carte reste volontairement **sans outil de build** (pas de bundler, pas de framework) :
 HTML, CSS et JS sont de simples fichiers statiques servis tels quels par GitHub Pages.
 Toutes les libs viennent de CDN (Leaflet + leaflet.heat + Google Fonts).
+
+### Repères, visites guidées, partage, état de la base
+
+- **Repères de la frise** : `curation/reperes.json` (`date`, `fr`, `en`). Un losange par repère
+  sur la frise ; pendant la lecture, le repère du mois s'affiche à côté de la date.
+- **Visites guidées** : `curation/visites.json`. Le bouton « Tour » ouvre un menu : « Les lieux
+  les plus cités » (automatique) et les visites par thème. Chaque étape = un identifiant de lieu
+  (celui de `data/data.json`) et une légende FR / EN d'une ou deux phrases, tirée des enquêtes.
+- **Aperçu de partage** : « Copier le lien » d'un lieu donne `partage/<lieu>.html`, page qui
+  porte le titre « Lieu — N enquêtes » (aperçu WhatsApp, Signal, X, LinkedIn…) et renvoie
+  aussitôt vers la carte ouverte sur ce lieu. Pages régénérées à chaque run.
+- **État de la base** : `etat.html` (lien en bas de l'accueil et dans l'index) lit
+  `data/etat.json` : enquêtes, relations validées / à revoir (avec la raison du doute),
+  sanctions à vérifier, rapports PDF sans texte, dernière mise à jour.
+- **Index** : tri (plus citées, alphabétique, plus récentes, sanctionnées d'abord, plus de
+  relations), filtre « Avec relations », fiche imprimable ou enregistrable en PDF
+  (« Imprimer / PDF »), et « Données (FtM) » : la fiche au format FollowTheMoney (l'acteur,
+  ses relations validées, les entités et enquêtes liées), tirée de `export/mapaeow.ftm.json`.
+- **Mesure d'audience** : `js/analytics.js`, **désactivée** tant que `PROVIDER` est vide.
+  Plausible ou GoatCounter, sans cookie ni donnée personnelle ; « Ne pas me suivre » respecté.
+  Il faut d'abord ouvrir un compte chez le service choisi (voir l'en-tête du fichier).
 
 ### Pipeline de données
 
@@ -195,6 +224,9 @@ totaux et la frise. Les relations tirées du livre (préfixe `mw`) citent la pag
 - Rapports lus : les PDF liés sur Google Drive et ceux qu'AEOW publie sur son propre site
   (`alleyesonwagner.org/wp-content/uploads/…pdf`). Les PDF d'autres sites (ONU, ONG, journaux
   officiels) sont des sources citées : ils ne sont pas lus.
+- Rapports écartés : `curation/reports_skip.json` (identifiant Drive ou adresse → raison). Seuls les
+  rapports d'AEOW / INPACT sont lus ; les rapports de partenaires, pièces justificatives (extraits de
+  registre) et documents russes cités sont écartés, et leur texte retiré du cache.
 - Rapport PDF que Drive refuse de télécharger : le déposer dans [`rapports/`](rapports/) sous le nom
   `<identifiant Drive>.pdf` (voir le mode d'emploi du dossier).
 - Versions FR / EN / RU d'une même enquête : regroupées automatiquement (`scripts/translations.py`) ;

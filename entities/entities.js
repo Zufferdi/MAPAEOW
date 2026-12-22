@@ -10,8 +10,10 @@ const state = {
     types: new Set(),         // 'PERSON', 'ORG'
     langs: new Set(),          // 'fr', 'en', 'ru'
     onlySanctioned: false,
+    hasRelations: false,
     search: '',
   },
+  sort: 'count',
   selectedKey: null,
 };
 
@@ -36,7 +38,7 @@ const UI = {
   fr: { person: 'Personne', org: 'Organisation', persons: 'Personnes', orgs: 'Organisations',
         mentions: 'Mentions', places: 'Lieux liés', ents: 'Entités liées', period: 'Période',
         langs: 'Langues', coPlaces: 'Lieux co-mentionnés', coEnts: 'Entités co-mentionnées',
-        inv1: 'enquête', invN: 'enquêtes', back: '← Retour', print: 'Exporter / Imprimer', copy: 'Copier le lien',
+        inv1: 'enquête', invN: 'enquêtes', back: '← Retour', print: 'Imprimer / PDF', copy: 'Copier le lien', ftm: 'Données (FtM)', ftmHint: 'Cette fiche au format FollowTheMoney : l’acteur, ses relations validées, les entités liées et les sources (Aleph, OpenSanctions)', printFooter: 'Index des entités · All Eyes On Wagner / INPACT', printDate: 'imprimé le', withRelations: 'Avec relations', sort: 'Tri', sortCount: 'Plus citées', sortAlpha: 'Alphabétique', sortRecent: 'Plus récentes', sortSanctioned: 'Sanctionnées d’abord', sortRelations: 'Plus de relations',
         copied: '✓ Copié', entities: 'entités', none: 'Aucune entité ne correspond aux filtres.',
         pick: 'Sélectionne une entité pour voir sa fiche, ses articles et ses liens.',
         search: 'Rechercher une personne, une organisation…',
@@ -45,7 +47,7 @@ const UI = {
   en: { person: 'Person', org: 'Organization', persons: 'People', orgs: 'Organizations',
         mentions: 'Mentions', places: 'Related places', ents: 'Related entities', period: 'Period',
         langs: 'Languages', coPlaces: 'Co-mentioned places', coEnts: 'Co-mentioned entities',
-        inv1: 'investigation', invN: 'investigations', back: '← Back', print: 'Export / Print', copy: 'Copy link',
+        inv1: 'investigation', invN: 'investigations', back: '← Back', print: 'Print / PDF', copy: 'Copy link', ftm: 'Data (FtM)', ftmHint: 'This profile in FollowTheMoney format: the actor, its validated relations, linked entities and sources (Aleph, OpenSanctions)', printFooter: 'Entity index · All Eyes On Wagner / INPACT', printDate: 'printed on', withRelations: 'With relations', sort: 'Sort', sortCount: 'Most cited', sortAlpha: 'Alphabetical', sortRecent: 'Most recent', sortSanctioned: 'Sanctioned first', sortRelations: 'Most relations',
         copied: '✓ Copied', entities: 'entities', none: 'No entity matches the filters.',
         pick: 'Select an entity to see its card, articles and links.',
         search: 'Search for a person, an organization…',
@@ -171,6 +173,16 @@ function initFilters() {
     state.filters.onlySanctioned = !state.filters.onlySanctioned;
     render();
   });
+  // « Avec relations »
+  document.getElementById('relations-count').textContent = state.entities.filter(e => (e.relations || []).length).length;
+  document.getElementById('relations-chip').addEventListener('click', () => {
+    state.filters.hasRelations = !state.filters.hasRelations;
+    render();
+  });
+  // Tri
+  const sortSel = document.getElementById('sort-select');
+  sortSel.value = state.sort;
+  sortSel.addEventListener('change', () => { state.sort = sortSel.value; render(); });
 
   // Search
   const searchInput = document.getElementById('search-input');
@@ -290,12 +302,27 @@ function applyFilters(entities) {
       if (!has) return false;
     }
     if (f.onlySanctioned && !sanctionsByKey[e.key]) return false;
+    if (f.hasRelations && !(e.relations || []).length) return false;
     if (f.search) {
       const haystack = (e.name + ' ' + (e.name_en || '') + ' ' + ((LANG === 'en' ? e.notes_en : e.notes) || '')).toLowerCase();
       if (!haystack.includes(f.search)) return false;
     }
     return true;
   });
+}
+
+// Tri de la liste : plus citées (défaut), alphabétique, plus récentes, sanctionnées d'abord,
+// plus de relations
+function sortEntities(list) {
+  const name = e => ((LANG === 'en' && e.name_en) || e.name || '').toLocaleLowerCase(LANG);
+  const by = {
+    count: (a, b) => b.count - a.count,
+    alpha: (a, b) => name(a).localeCompare(name(b), LANG),
+    recent: (a, b) => (b.last_seen || '').localeCompare(a.last_seen || '') || b.count - a.count,
+    sanctioned: (a, b) => (sanctionsByKey[b.key] ? 1 : 0) - (sanctionsByKey[a.key] ? 1 : 0) || b.count - a.count,
+    relations: (a, b) => (b.relations || []).length - (a.relations || []).length || b.count - a.count,
+  }[state.sort] || ((a, b) => b.count - a.count);
+  return list.slice().sort(by);
 }
 
 // ============================================================
@@ -311,7 +338,9 @@ function render() {
   });
   document.querySelector('[data-sanctioned="1"]').classList.toggle('active', state.filters.onlySanctioned);
 
-  const filtered = applyFilters(state.entities);
+  const filtered = sortEntities(applyFilters(state.entities));
+  const relChip = document.querySelector('[data-has-relations="1"]');
+  if (relChip) relChip.classList.toggle('active', state.filters.hasRelations);
   document.getElementById('filter-status').textContent =
     filtered.length === state.entities.length
       ? `${filtered.length} ${u('entities')}`
@@ -360,6 +389,7 @@ function renderList(entities) {
   pane.querySelectorAll('.entity-row').forEach(row => {
     row.addEventListener('click', () => {
       state.selectedKey = row.dataset.key;
+      if (window.track) window.track('Fiche', row.dataset.key);
       render();
       // Sur mobile, afficher le detail-pane
       document.getElementById('detail-pane').classList.add('open');
@@ -560,13 +590,19 @@ function renderDetail() {
 
       <div class="detail-actions">
         <button class="action-btn primary" id="action-print">${u('print')}</button>
+        <button class="action-btn" id="action-ftm" title="${escapeHtml(u('ftmHint'))}">${u('ftm')}</button>
         <button class="action-btn" id="action-copy">${u('copy')}</button>
       </div>
     </div>
   `;
 
   // Wire actions
-  document.getElementById('action-print').addEventListener('click', () => window.print());
+  document.getElementById('action-print').addEventListener('click', () => {
+    // À l'impression, les passages sources des relations sont dépliés
+    document.querySelectorAll('.detail-pane details').forEach(d => d.setAttribute('open', ''));
+    window.print();
+  });
+  document.getElementById('action-ftm').addEventListener('click', () => exportEntityFtm(ent));
   document.getElementById('action-copy').addEventListener('click', () => {
     const url = `${window.location.origin}${window.location.pathname}#entity=${encodeURIComponent(ent.key)}`;
     navigator.clipboard.writeText(url).then(() => {
@@ -740,6 +776,8 @@ function applyLanguageSwitch() {
   if (mapLabel) mapLabel.textContent = LANG === 'en' ? 'Map' : 'Carte';
   const dataLabel = document.getElementById('header-link-data-label');
   if (dataLabel) dataLabel.textContent = LANG === 'en' ? 'Data' : 'Données';
+  const statusLabel = document.getElementById('header-link-status-label');
+  if (statusLabel) statusLabel.textContent = LANG === 'en' ? 'Status' : 'État';
   const dataLink = document.getElementById('header-link-data');
   if (dataLink) dataLink.title = LANG === 'en'
     ? 'Entities, investigations and validated relations in FollowTheMoney format (Aleph, OpenSanctions)'
@@ -758,6 +796,17 @@ function applyLanguageSwitch() {
       else if (txt === 'Status') el.textContent = 'Statut';
     }
   });
+
+  // Tri et filtre « Avec relations »
+  const sortLabel = document.getElementById('sort-label');
+  if (sortLabel) sortLabel.textContent = u('sort');
+  const relLabel = document.getElementById('relations-chip-label');
+  if (relLabel) relLabel.textContent = u('withRelations');
+  const sortSel = document.getElementById('sort-select');
+  if (sortSel) {
+    const lab = { count: 'sortCount', alpha: 'sortAlpha', recent: 'sortRecent', sanctioned: 'sortSanctioned', relations: 'sortRelations' };
+    [...sortSel.options].forEach(o => { o.textContent = u(lab[o.value]); });
+  }
 
   // Libellés des chips de type et du champ de recherche
   document.querySelectorAll('[data-type] > span:first-child').forEach(el => {
@@ -791,3 +840,42 @@ function setupLanguageSwitch() {
 readUrlState();
 setupLanguageSwitch();
 loadAll();
+
+
+// ─── Export FollowTheMoney d'une fiche ───────────────────────────────────────
+// Reprend export/mapaeow.ftm.json (généré à chaque run) et n'en garde que l'acteur, ses
+// relations validées, les entités et enquêtes qu'elles relient, et ses mentions.
+async function sha1Hex(s) {
+  const buf = await crypto.subtle.digest('SHA-1', new TextEncoder().encode(s));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+async function exportEntityFtm(ent) {
+  const btn = document.getElementById('action-ftm');
+  try {
+    const myId = 'aeow-' + (await sha1Hex('entity|' + ent.key)).slice(0, 20);
+    const text = await fetch('../export/mapaeow.ftm.json', { cache: 'no-store' }).then(r => r.text());
+    const rows = text.split('\n').filter(Boolean).map(l => JSON.parse(l));
+    const byId = Object.fromEntries(rows.map(r => [r.id, r]));
+    const refs = r => Object.values(r.properties || {}).flat().filter(v => typeof v === 'string' && v.startsWith('aeow-'));
+    const keep = new Set([myId]);
+    rows.forEach(r => { if (r.id !== myId && refs(r).includes(myId)) { keep.add(r.id); refs(r).forEach(x => keep.add(x)); } });
+    const out = [...keep].map(id => byId[id]).filter(Boolean);
+    if (!out.length) throw new Error('absent');
+    const blob = new Blob([out.map(r => JSON.stringify(r)).join('\n') + '\n'], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `${ent.key.replace(/[^\w-]+/g, '-')}.ftm.json`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  } catch (e) {
+    if (btn) btn.textContent = LANG === 'en' ? 'Not available yet' : 'Pas encore disponible';
+  }
+}
+
+// Pied de page imprimé : source, adresse et date
+window.addEventListener('beforeprint', () => {
+  let f = document.getElementById('print-footer');
+  if (!f) { f = document.createElement('div'); f.id = 'print-footer'; f.className = 'print-footer'; document.body.appendChild(f); }
+  const d = new Date().toLocaleDateString(LANG === 'en' ? 'en-GB' : 'fr-FR');
+  f.textContent = `${u('printFooter')} — ${location.href} — ${u('printDate')} ${d}`;
+});

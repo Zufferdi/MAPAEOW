@@ -275,7 +275,15 @@ function writeUrlState() {
   });
 }
 
+// Le lien d'un lieu passe par sa page d'aperçu (partage/<id>.html, générée à chaque run) :
+// les réseaux affichent alors le nom du lieu et le nombre d'enquêtes. La page renvoie
+// aussitôt vers la carte ouverte sur ce lieu.
 function getShareUrl() {
+  const id = state.selectedPlaceId;
+  if (id && /^[a-z0-9][a-z0-9-]{0,80}$/.test(id)) {
+    const base = window.location.origin + window.location.pathname.replace(/[^/]*$/, '');
+    return `${base}partage/${id}.html`;
+  }
   return window.location.href;
 }
 
@@ -447,6 +455,10 @@ function thumbUrl(url, w) {
 }
 
 // Les chapitres d'un livre comptent pour une seule source
+// Repères de la frise et visites guidées (curation/reperes.json, curation/visites.json)
+let REPERES = [];
+let VISITES = [];
+
 // Nombre d'enquêtes d'un lieu (filtré ou non)
 function nInv(p) {
   return p.nInv != null ? p.nInv : countInvestigations(dedupeIds(p.articles).map(id => articlesById[id]).filter(Boolean));
@@ -1013,6 +1025,7 @@ function render() {
 // SIDEBAR : sélection lieu
 // ============================================================
 function selectPlace(placeId) {
+  if (placeId && placeId !== state.selectedPlaceId && window.track) window.track('Lieu', placeId);
   const { places } = getFilteredData();
   const place = places.find(p => p.id === placeId);
   if (!place) return;

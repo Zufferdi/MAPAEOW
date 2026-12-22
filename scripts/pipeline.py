@@ -582,11 +582,18 @@ def fetch_drive_pdf_text(file_id: str) -> str:
 
 # Rapports PDF publiés par AEOW sur son propre site (wp-content/uploads). Les PDF d'autres
 # sites (ONU, ONG, journaux officiels) sont des sources citées : on ne les lit pas.
-# PDF du site qui ne sont pas des rapports d'enquête (programme d'un forum russe, listes) :
-# leur texte ne ferait qu'ajouter des noms sans contexte à l'index.
-SITE_PDF_SKIP = {
-    "https://alleyesonwagner.org/wp-content/uploads/2026/04/program.pdf",
-}
+# Rapports à ne pas lire (partenaires, pièces justificatives, documents russes) :
+# curation/reports_skip.json. Seuls les rapports d'AEOW / INPACT nourrissent la carte.
+REPORTS_SKIP_FILE = Path(__file__).resolve().parent.parent / "curation" / "reports_skip.json"
+
+
+def load_reports_skip() -> set[str]:
+    if REPORTS_SKIP_FILE.exists():
+        return {k for k in json.loads(REPORTS_SKIP_FILE.read_text("utf-8")) if not k.startswith("_")}
+    return set()
+
+
+SITE_PDF_SKIP = load_reports_skip()
 SITE_PDF_RE = re.compile(r'href="(https://alleyesonwagner\.org/wp-content/uploads/[^"]+?\.pdf)"', re.I)
 
 
@@ -657,7 +664,7 @@ def enrich_articles_with_drive_reports(articles: list, raw_posts: list[dict],
     tried_this_run: set[str] = set()
     for art in articles:
         raw_html = raw_html_by_slug.get(art.id, "")
-        drive_ids = extract_drive_links(raw_html)
+        drive_ids = [d for d in extract_drive_links(raw_html) if d not in SITE_PDF_SKIP]
         drive_ids += [u for u in (html_module.unescape(x) for x in dict.fromkeys(SITE_PDF_RE.findall(raw_html or "")))
                       if u not in SITE_PDF_SKIP]
         if not drive_ids:
@@ -1228,6 +1235,9 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
     # et concaténer leur texte au texte de l'article (option A : fusion).
     print("\n[drive] recherche de liens Google Drive dans les articles…")
     reports_cache = load_reports_cache()
+    for ref in SITE_PDF_SKIP & set(reports_cache):   # rapports écartés : texte retiré du cache
+        reports_cache.pop(ref)
+        print(f"[drive] rapport écarté (curation/reports_skip.json) : {ref}")
     n_enriched, n_new_pdfs = enrich_articles_with_drive_reports(
         # Les PDF déjà extraits ne sont pas re-téléchargés, même avec --refresh
         articles, raw_posts, reports_cache, refresh=False

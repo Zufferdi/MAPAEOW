@@ -762,7 +762,13 @@ main {
   .article-title { color: black; }
   .related-pill { background: white; border-color: #ccc; color: #444; }
   .article-meta, .article-category { color: #666; }
+  .relation-year, .sort-select, .sort-label { display: none !important; }
+  .relation-source blockquote { color: #333; border-color: #ccc; }
+  .print-footer { display: block !important; margin-top: 18px; padding-top: 8px; border-top: 1px solid #ccc; font-size: 9pt; color: #666; }
 }
+.print-footer { display: none; }
+.sort-select { font: inherit; font-size: 12px; background: transparent; color: inherit; border: 1px solid var(--border, #333); border-radius: 999px; padding: 4px 10px; }
+.sort-select option { color: #111; }
 
 /* Relations établies par les enquêtes */
 .relations-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
@@ -794,3 +800,4 @@ main {
 .relation-year select { font: inherit; text-transform: none; letter-spacing: 0; background: transparent; color: inherit; border: 1px solid currentColor; border-radius: 4px; padding: 2px 6px; opacity: .9; }
 .relation-year-empty { font-size: 13px; opacity: .7; font-style: italic; margin-top: 6px; }
 .relation[hidden] { display: none; }
+@media (max-width: 700px) { .header-link-status { display: none; } }

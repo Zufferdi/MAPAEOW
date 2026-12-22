@@ -44,6 +44,9 @@
       <span id="header-link-data-label">Données</span>
       <span class="arrow">↓</span>
     </a>
+    <a href="../etat.html" class="header-link header-link-status" id="header-link-status" title="Nombre d'enquêtes, relations validées et à revoir, sanctions à vérifier">
+      <span id="header-link-status-label">État</span>
+    </a>
     <a href="../" class="header-link">
       <span id="header-link-map-label">Carte</span>
       <span class="arrow">↗</span>
@@ -64,7 +67,20 @@
       <span>Sanctionnées</span>
       <span class="chip-count" id="sanction-count">0</span>
     </button>
+    <button class="chip" data-has-relations="1" id="relations-chip">
+      <span id="relations-chip-label">Avec relations</span>
+      <span class="chip-count" id="relations-count">0</span>
+    </button>
   </div>
+  <div class="filter-divider"></div>
+  <label class="filter-label sort-label" for="sort-select" id="sort-label">Tri</label>
+  <select id="sort-select" class="sort-select">
+    <option value="count">Plus citées</option>
+    <option value="alpha">Alphabétique</option>
+    <option value="recent">Plus récentes</option>
+    <option value="sanctioned">Sanctionnées d'abord</option>
+    <option value="relations">Plus de relations</option>
+  </select>
   <span class="filter-status" id="filter-status"></span>
 </div>
 
@@ -79,6 +95,7 @@
   </div>
 </main>
 
+<script src="../js/analytics.js"></script>
 <script src="./entities.js"></script>
 </body>
 </html>

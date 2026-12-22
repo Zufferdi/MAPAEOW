@@ -2257,3 +2257,56 @@ main {
   .controls > * { flex-shrink: 0; }
   input[type="search"] { width: 160px; }
 }
+
+/* Repères de la frise */
+.timeline-marker line { stroke: var(--text-dim); stroke-width: 1; stroke-dasharray: 2 3; opacity: .55; pointer-events: none; }
+.timeline-marker path { fill: var(--text); opacity: .75; pointer-events: none; }
+.timeline-marker-hit { fill: transparent; cursor: help; }
+.timeline-marker:hover line { opacity: 1; stroke: var(--accent); }
+.timeline-marker:hover path { fill: var(--accent); opacity: 1; }
+.timeline-marker-now { color: var(--accent); }
+
+/* Visites guidées par thème */
+.tour-menu {
+  position: absolute; z-index: 1200; min-width: 260px;
+  background: var(--bg-elev); border: 1px solid var(--border); box-shadow: var(--shadow-pop);
+  padding: 6px; display: none;
+}
+.tour-menu.open { display: block; }
+.tour-menu-title { font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-faint); padding: 6px 8px; }
+.tour-menu button {
+  display: block; width: 100%; text-align: left; background: none; border: 0; color: var(--text);
+  padding: 8px 10px; cursor: pointer; font: inherit; font-size: 13px;
+}
+.tour-menu button:hover, .tour-menu button:focus-visible { background: rgba(255,255,255,.06); color: var(--accent); outline: none; }
+.tour-menu button small { display: block; color: var(--text-faint); font-size: 11px; }
+.tour-indicator.has-caption { flex-wrap: wrap; max-width: 440px; }
+.tour-caption { flex-basis: 100%; font-size: 13px; line-height: 1.45; color: var(--text); margin-top: 2px; }
+.tour-caption:empty { display: none; }
+
+/* Page d'accueil : sources de la carte */
+.landing-sources { margin: 28px 0 8px; }
+.landing-sources-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
+.landing-source { border: 1px solid var(--border); padding: 14px 16px; background: rgba(255,255,255,.02); }
+.landing-source-book { border-color: rgba(95,211,160,.45); }
+.landing-source-kind { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+.landing-source-book .landing-source-kind { color: #5fd3a0; }
+.landing-source-title { font-family: var(--serif); font-size: 20px; margin-bottom: 4px; }
+.landing-source-text { font-size: 13px; line-height: 1.5; color: var(--text-dim); }
+@media (max-width: 700px) { .landing-sources-grid { grid-template-columns: 1fr; } }
+
+/* Bandeau de visite : le titre de la visite passe à la ligne au lieu d'être coupé */
+.tour-indicator.has-caption .tour-indicator-text { white-space: normal; flex-basis: calc(100% - 20px); order: 0; }
+.tour-indicator.has-caption .tour-indicator-pulse { order: -1; }
+.tour-indicator.has-caption #tour-next { margin-left: auto; }
+@media (max-width: 600px) {
+  .tour-indicator { left: 10px; right: 10px; bottom: 10px; max-width: none; }
+  .tour-indicator.has-caption { max-width: none; }
+  .tour-caption { font-size: 12.5px; }
+  .tour-menu { min-width: 0; width: calc(100vw - 16px); left: 8px !important; }
+  .timeline-marker-now { display: none; }
+}
+@media (max-width: 900px) {
+  /* Pendant une visite, le panneau du lieu s'ouvre en bas : le bandeau passe en haut de la carte */
+  .tour-indicator { position: fixed; top: 112px; bottom: auto; left: 10px; right: 10px; max-width: none; z-index: 1100; }
+}

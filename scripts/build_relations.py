@@ -94,6 +94,8 @@ def main() -> int:
             src = (f" _(livre, p. {r['page']})_" if r.get("page") else
                    " _(rapport PDF)_" if r.get("from") else "")
             lines.append(f"  > {r.get('evidence', '')}{src}")
+            if r.get("doute"):
+                lines.append(f"  ⚠ À revoir : {r['doute']}")
         lines.append("")
     Path("revue/relations_review.md").write_text("\n".join(lines), "utf-8")
     print(f"[relations] {published} publiée(s), {len(proposed)} à valider"
