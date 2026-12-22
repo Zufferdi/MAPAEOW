@@ -1596,5 +1596,415 @@
     "class": "boundary"
   },
   "объединенных арабских эмиратах": null,
-  "центральноафриканской республике": null
+  "центральноафриканской республике": null,
+  "addis ababa": {
+    "lat": 9.0,
+    "lng": 38.75,
+    "country": "Éthiopie",
+    "display": "Addis-Abeba, Éthiopie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "alger": {
+    "lat": 36.7729333,
+    "lng": 3.0588445,
+    "country": "Algérie",
+    "display": "Alger, Daïra Sidi M'Hamed, Alger, 16000, Algérie",
+    "type": "city",
+    "class": "place"
+  },
+  "amachach": {
+    "lat": 20.2581628,
+    "lng": 0.9904272,
+    "country": "Mali",
+    "display": "Amachach, Cercle de Tessalit, Kidal, Mali",
+    "type": "village",
+    "class": "place"
+  },
+  "anthropic": {
+    "lat": 34.2531166,
+    "lng": 71.040319,
+    "country": "Afghanistan",
+    "display": "anthropic features, Lalpur, Lal Pur, Nangarhar, Afghanistan",
+    "type": "residential",
+    "class": "landuse"
+  },
+  "anéfis": {
+    "lat": 18.04589,
+    "lng": 0.602897,
+    "country": "Mali",
+    "display": "Anéfif, Cercle de Kidal, Kidal, Mali",
+    "type": "village",
+    "class": "place"
+  },
+  "arctic": {
+    "lat": 83.0,
+    "lng": -170.0,
+    "country": "—",
+    "display": "Océan Arctique",
+    "type": "ocean",
+    "class": "place"
+  },
+  "averyanov": {
+    "lat": 59.9213817,
+    "lng": 30.4120172,
+    "country": "Russie",
+    "display": "Averyanov, Russian & Eurasian patent attorney, 4, улица Громова, Malaya Okhta, округ Малая Охта, Saint-Pétersbourg, District fédéral du Nord-Ouest, 195196, Russie",
+    "type": "company",
+    "class": "office"
+  },
+  "bali": {
+    "lat": -8.2271303,
+    "lng": 115.1919203,
+    "country": "Indonésie",
+    "display": "Bali, Indonésie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "baltiysk": {
+    "lat": 54.6437214,
+    "lng": 19.8941584,
+    "country": "Russie",
+    "display": "Baltiïsk, Балтийский городской округ, Oblast de Kaliningrad, District fédéral du Nord-Ouest, Russie",
+    "type": "city",
+    "class": "place"
+  },
+  "bangassou": {
+    "lat": 4.743526,
+    "lng": 22.8232963,
+    "country": "République centrafricaine",
+    "display": "Bangassou, Banguiville, Mbomou, République centrafricaine",
+    "type": "city",
+    "class": "place"
+  },
+  "bangui a": {
+    "lat": 18.5367272,
+    "lng": 120.7651067,
+    "country": "Philippines",
+    "display": "A. Garvida Street, Salucag, San Lorenzo, Saranay, Bangui, Ilocos Norte, Ilocos Region, 2920, Philippines",
+    "type": "secondary",
+    "class": "highway"
+  },
+  "bria": {
+    "lat": 45.82,
+    "lng": -0.249167,
+    "country": "France",
+    "display": "Brie-sous-Matha, Saint-Jean-d'Angély, Charente-Maritime, Nouvelle-Aquitaine, France métropolitaine, 17160, France",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "congo": {
+    "lat": -0.7264327,
+    "lng": 15.6419155,
+    "country": "Congo-Brazzaville",
+    "display": "Congo-Brazzaville",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "exarchat": null,
+  "fhi360": {
+    "lat": -15.4025541,
+    "lng": 28.3122487,
+    "country": "Zambie",
+    "display": "FHI360, Tiyende Pamodzi, Mass Media, Lusaka, Lusaka District, Province de Lusaka, Zambie",
+    "type": "community_centre",
+    "class": "amenity"
+  },
+  "hungary": {
+    "lat": 47.1817585,
+    "lng": 19.5060937,
+    "country": "Hongrie",
+    "display": "Hongrie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "ihosy": {
+    "lat": -22.403183,
+    "lng": 46.1289903,
+    "country": "Madagascar",
+    "display": "Ihosy, Ihorombe, Province de Fianarantsoa, 313, Madagascar",
+    "type": "town",
+    "class": "place"
+  },
+  "indonesia": {
+    "lat": -2.4833826,
+    "lng": 117.8902853,
+    "country": "Indonésie",
+    "display": "Indonésie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "ivato": {
+    "lat": -20.625248,
+    "lng": 47.200216,
+    "country": "Madagascar",
+    "display": "Ivato, Ambositra, Amoron'i Mania, Province de Fianarantsoa, Madagascar",
+    "type": "village",
+    "class": "place"
+  },
+  "kaliningrad": {
+    "lat": 54.7046485,
+    "lng": 20.4565666,
+    "country": "Russie",
+    "display": "Kaliningrad, Oblast de Kaliningrad, District fédéral du Nord-Ouest, Russie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "kati": {
+    "lat": -6.2190579,
+    "lng": 39.3938514,
+    "country": "Tanzanie",
+    "display": "Kati, Unguja Sud et Central, Zanzibar, Tanzanie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "kazan": {
+    "lat": 55.7946485,
+    "lng": 49.1115022,
+    "country": "Russie",
+    "display": "Kazan, городской округ Казань, Tatarstan, District fédéral de la Volga, Russie",
+    "type": "city",
+    "class": "place"
+  },
+  "kraoma": null,
+  "krasnodar": {
+    "lat": 45.0351532,
+    "lng": 38.9772396,
+    "country": "Russie",
+    "display": "Krasnodar, Krasnodar Municipality, Kraï de Krasnodar, District fédéral du Sud, 350000, Russie",
+    "type": "city",
+    "class": "place"
+  },
+  "la france": {
+    "lat": 34.6122634,
+    "lng": -82.7654934,
+    "country": "États-Unis d'Amérique",
+    "display": "La France, Anderson County, Caroline du Sud, 29677, États-Unis d'Amérique",
+    "type": "village",
+    "class": "place"
+  },
+  "liberty madagascar": null,
+  "linkedin": {
+    "lat": 37.7864738,
+    "lng": -122.3982635,
+    "country": "États-Unis d'Amérique",
+    "display": "LinkedIn, 222, 2nd Street, South of Market, Financial District, San Francisco, Californie, 94105, États-Unis d'Amérique",
+    "type": "office",
+    "class": "building"
+  },
+  "lyon": {
+    "lat": 45.7578137,
+    "lng": 4.8320114,
+    "country": "France",
+    "display": "Lyon, Métropole de Lyon, Rhône, Auvergne-Rhône-Alpes, France métropolitaine, France",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "malikov": {
+    "lat": 49.7270171,
+    "lng": 16.6831678,
+    "country": "Tchéquie",
+    "display": "Malíkov, okres Svitavy, Pardubice Region, Tchéquie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "mauritius": {
+    "lat": -20.2759451,
+    "lng": 57.5703566,
+    "country": "Maurice",
+    "display": "Maurice",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "mersin": {
+    "lat": 36.7978381,
+    "lng": 34.6298391,
+    "country": "Turquie",
+    "display": "Mersin, Akdeniz, Mersin, Région méditerranéenne, 33060, Turquie",
+    "type": "city",
+    "class": "place"
+  },
+  "middle-eastern": {
+    "lat": 53.3943901,
+    "lng": -2.9495891,
+    "country": "Royaume-Uni",
+    "display": "Middle Eastern, Ritson Street, Canning / Georgian Quarter, Edge Hill, Liverpool, Liverpool City Region, Angleterre, L8 0UF, Royaume-Uni",
+    "type": "restaurant",
+    "class": "amenity"
+  },
+  "naltchik": {
+    "lat": 43.4769604,
+    "lng": 43.5966578,
+    "country": "Russie",
+    "display": "Naltchik, Nalchik Municipality, Kabardino-Balkarie, District fédéral du Caucase du Nord, Russie",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "ndjoni songo": null,
+  "nigerien": {
+    "lat": 50.809841,
+    "lng": 4.3836092,
+    "country": "Belgique",
+    "display": "Ambassade de la République du Niger, Avenue de l'Orée, Solbosch, south extension of Brussels, Bruxelles, Bruxelles-Capitale, 1000, Belgique",
+    "type": "diplomatic",
+    "class": "office"
+  },
+  "organigramme": null,
+  "ouganda": {
+    "lat": 1.5333554,
+    "lng": 32.2166578,
+    "country": "Ouganda",
+    "display": "Ouganda",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "ozerny": {
+    "lat": 55.1211526,
+    "lng": 41.8738168,
+    "country": "Russie",
+    "display": "Озёрный, городской округ Выкса, Oblast de Nijni Novgorod, District fédéral de la Volga, 607047, Russie",
+    "type": "hamlet",
+    "class": "place"
+  },
+  "papshev": null,
+  "politology": null,
+  "randrianasoloniaiko": null,
+  "russie-afrique": {
+    "lat": 55.758955,
+    "lng": 37.5943635,
+    "country": "Russie",
+    "display": "Ambassade d'Afrique du Sud, 1 с9, Granatnyy Lane, 47, Presnenski, Moscou, District fédéral central, 123001, Russie",
+    "type": "diplomatic",
+    "class": "office"
+  },
+  "salisbury": {
+    "lat": 51.0690613,
+    "lng": -1.7954134,
+    "country": "Royaume-Uni",
+    "display": "Salisbury, Wiltshire, Angleterre, Royaume-Uni",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "south sudan": {
+    "lat": 7.8699431,
+    "lng": 29.6667897,
+    "country": "Soudan du Sud",
+    "display": "Soudan du Sud",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "tajikistan": {
+    "lat": 38.6281733,
+    "lng": 70.8156541,
+    "country": "Tadjikistan",
+    "display": "Tadjikistan",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "tevosyan": {
+    "lat": 40.185635,
+    "lng": 44.578636,
+    "country": "Arménie",
+    "display": "Ivan Tevosyan street, Nor Nork, Nor Norq, Erevan, 0076, Arménie",
+    "type": "primary",
+    "class": "highway"
+  },
+  "the united states": {
+    "lat": 36.1337324,
+    "lng": -80.2782636,
+    "country": "États-Unis d'Amérique",
+    "display": "Subway, The, Eure Drive, Reynolda Village, Winston-Salem, Forsyth County, Caroline du Nord, 27109, États-Unis d'Amérique",
+    "type": "fast_food",
+    "class": "amenity"
+  },
+  "ussr": {
+    "lat": 46.3421653,
+    "lng": 48.0254474,
+    "country": "Russie",
+    "display": "USSR, 1/2/5, Казанская улица, Kirovsky District, Astrakhan, Oblast d'Astrakhan, District fédéral du Sud, 414024, Russie",
+    "type": "fast_food",
+    "class": "amenity"
+  },
+  "uganda": {
+    "lat": 1.5333554,
+    "lng": 32.2166578,
+    "country": "Ouganda",
+    "display": "Ouganda",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "walanda": {
+    "lat": 52.2498783,
+    "lng": 5.5416179,
+    "country": "Pays-Bas",
+    "display": "Pays-Bas",
+    "type": "administrative",
+    "class": "boundary"
+  },
+  "west africa’s": {
+    "lat": 5.5714423,
+    "lng": -0.2360584,
+    "country": "Ghana",
+    "display": "Hass West Africa Hearing Clinic, DF 110, Mantse Boi Street, North Kaneshie, Accra, Okaikoi South Sub Metropolitan District, Accra métropolitain, Région du Grand Accra, GA-216-2036, Ghana",
+    "type": "clinic",
+    "class": "amenity"
+  },
+  "zemio": {
+    "lat": 5.0247528,
+    "lng": 25.1292659,
+    "country": "République centrafricaine",
+    "display": "Zémio, Haut-Mbomou, République centrafricaine",
+    "type": "town",
+    "class": "place"
+  },
+  "la défense": {
+    "lat": 48.891008,
+    "lng": 2.2412078,
+    "country": "France",
+    "display": "La Défense, Quartier Gambetta, Courbevoie, Nanterre, Hauts-de-Seine, Île-de-France, France métropolitaine, 92400, France",
+    "type": "suburb",
+    "class": "place"
+  },
+  "pays du golfe": {
+    "lat": 46.3289424,
+    "lng": -0.9505573,
+    "country": "France",
+    "display": "Collège Golfe des Pictons, Rue du Moulin Rouge, Le Passage, L'Île-d'Elle, Fontenay-le-Comte, Vendée, Pays de la Loire, France métropolitaine, 85770, France",
+    "type": "school",
+    "class": "amenity"
+  },
+  "the central african republic (tsaritsyno": null,
+  "the gulf states": {
+    "lat": 24.6771215,
+    "lng": 46.6236103,
+    "country": "Arabie saoudite",
+    "display": "Arab Bureau of Education for the Gulf States, 7054, 4th Roundabout, Al Safarat District, Hayy as Sifarat (Embassy Quarter), Municipalty of Irqah, Riyad, Riyadh governorate, Riyad, 12511, Arabie saoudite",
+    "type": "educational_institution",
+    "class": "office"
+  },
+  "the islamic republic of iran": {
+    "lat": 52.1014931,
+    "lng": 4.2877583,
+    "country": "Pays-Bas",
+    "display": "Ambassade d'Iran, 20, Duinweg, Schéveningue, La Haye, Hollande-Méridionale, Pays-Bas, 2585 JX, Pays-Bas",
+    "type": "diplomatic",
+    "class": "office"
+  },
+  "the middle-east": {
+    "lat": 35.8695749,
+    "lng": -84.1214244,
+    "country": "États-Unis d'Amérique",
+    "display": "Middle East, Concord, Comté de Knox, East Tennessee, Tennessee, 37922, États-Unis d'Amérique",
+    "type": "footway",
+    "class": "highway"
+  },
+  "the republic of tatarstan": {
+    "lat": 55.7949079,
+    "lng": 49.1066488,
+    "country": "Russie",
+    "display": "Academy of Sciences of the Republic of Tatarstan, 20, Baumana Street, Старо-Татарская слобода, Вахитовский район, Kazan, городской округ Казань, Tatarstan, District fédéral de la Volga, 420111, Russie",
+    "type": "research",
+    "class": "office"
+  },
+  "état malien": null
 }

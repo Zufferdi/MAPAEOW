@@ -2,7 +2,7 @@
   "_meta": {
     "generated": "2026-12-22",
     "model": "claude-haiku-4-5-20251001",
-    "total_places": 211
+    "total_places": 241
   },
   "summaries": {
     "russie": {
@@ -2325,6 +2325,336 @@
         "output_tokens": 75
       },
       "en": "Le Monde appears as a source citation in investigations examining diamond trafficking networks connected to Wagner and Prigozhin in the Central African Republic. The newspaper's reporting on Russian mercenaries and financial networks serves as documentary reference material for tracking connections between CAR diamond exports, Prigozhin-affiliated companies, and broader Russian influence operations in Africa."
+    },
+    "kazan": {
+      "fr": "Kazan accueille Alabuga, le site industriel majeur de fabrication de drones russes pour la guerre en Ukraine, auquel des organisations malgaches recrutent des jeunes femmes depuis 2025. La ville, basée en République du Tatarstan, s'affirme également comme pôle central de recrutement pour l'armée russe via des structures comme Ramsar LLC, active depuis 2021, bénéficiant de centres d'enrôlement accélérés et de primes régionales substantielles.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 4,
+        "input_tokens": 1586,
+        "output_tokens": 79
+      },
+      "en": "Kazan serves as a major Russian recruitment and industrial hub for operations linked to the Ukraine war and African recruitment campaigns. The city hosts Alabuga, a drone manufacturing site for which young Malagasy women were recruited through Russian-linked organizations, and contains Ramsar LLC, an established recruitment firm active since 2021 in enlisting personnel for military deployment."
+    },
+    "lyon": {
+      "fr": "Lyon apparaît comme lieu de formation et de résidence d'Artur Tevosyan entre 2011 et 2015, où il a poursuivi ses études supérieures à l'Université Lyon III Jean Moulin avant de devenir une figure clé de Politology en Centrafrique. Cette ville française marque les débuts du parcours de cet individu de nationalité russe qui opérera plus tard pour des structures liées à l'influence russe en Afrique centrale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 4,
+        "input_tokens": 1717,
+        "output_tokens": 100
+      },
+      "en": "Lyon appears as the location where Artur Tevosyan, a key figure in Politology's disinformation operations in the Central African Republic, spent formative years between 2011 and 2015 studying at Jean Moulin University Lyon 3 and living with his mother. The city is documented as part of his biographical background before his later involvement in Wagner-linked propaganda and SVR-supported information warfare campaigns targeting civil society in CAR."
+    },
+    "bria": {
+      "fr": "Bria apparaît comme site de détention clandestin du Groupe Wagner en Centrafrique, où des personnes ont été torturées dans une maison échappant au contrôle de l'État. La ville est également mentionnée pour ses permis miniers d'exploitation de diamants et d'or accordés à Lobaye Invest, société liée à la galaxie Prigojine/Wagner, dans des zones identifiées comme problématiques par le Processus de Kimberley.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1370,
+        "output_tokens": 86
+      },
+      "en": "Bria served as a Wagner Group detention site where individuals were held in an off-grid house beyond state control, with reports of torture and disappearances. The city also hosted mining permits obtained by Lobaye Invest, a company affiliated with the Prigozhin/Wagner network, for diamond and gold extraction in areas flagged under the Kimberley Process as conflict-affected zones."
+    },
+    "congo": {
+      "fr": "Le Congo-Brazzaville apparaît dans les enquêtes en tant que cadre d'une distinction officielle accordée en octobre 2025 à quatre ressortissants russes par décret présidentiel, signalant une reconnaissance formelle des autorités congolaises envers des intérêts russes. La République Démocratique du Congo figure également comme terrain de déploiement diplomatique russe, notamment à travers des postes consulaires impliqués dans la promotion des services Wagner et l'établissement de réseaux religieux orthodoxes.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1278,
+        "output_tokens": 79
+      },
+      "en": "Congo-Brazzaville appears as a site of Russian state recognition and diplomatic engagement. In October 2025, four Russian nationals received the Order of Merit from the Congolese presidency, signaling official bilateral relations. Additionally, Russian diplomats including Viktor Tokmakov operated from Congo to promote Wagner Group services and facilitate Russian Orthodox Church expansion across Central Africa."
+    },
+    "kaliningrad": {
+      "fr": "Kaliningrad apparaît comme centre de formation militaire russe et point nodal de logistique de défense. L'École navale supérieure Ouchakov y forme les officiers du renseignement et de la guerre électronique impliqués dans les opérations du GRU en Océan Indien, tandis que la région reçoit des fournitures militaires via les réseaux d'approvisionnement du groupe Concord liés au Ministère de la Défense russe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1377,
+        "output_tokens": 84
+      },
+      "en": "Kaliningrad appears as a supply and training hub for Russian military operations. The city hosted the Ushakov Baltic Higher Naval School, where intelligence officers specializing in electronic warfare were trained before deployment to Madagascar and other theaters. Additionally, Kaliningrad's military region received frozen food supplies through Prigojine's supply networks in contracts with the Defence Ministry and Voentorg."
+    },
+    "krasnodar": {
+      "fr": "Krasnodar est mentionnée comme région natale d'Artur Tevosyan, coordinateur d'influence de Politology en Centrafrique, impliqué dans les opérations du SVR contre l'ambassade de France. La ville figure également comme site stratégique du groupe Wagner, avec la construction d'une chapelle orthodoxe près du terrain d'entraînement militaire de Mol'kino, servant de base religieuse aux opérations du groupe dans la région.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1433,
+        "output_tokens": 74
+      },
+      "en": "Krasnodar appears as the birthplace of Artur Tevosyan, an influence coordinator for Politology involved in SVR operations in the Central African Republic. The region also hosted a chapel near the Molkino military training facility, associated with Wagner Group's operations and built under the blessing of the Russian Orthodox Church patriarch."
+    },
+    "ouganda": {
+      "fr": "L'Ouganda apparaît dans ces enquêtes selon trois angles d'intervention russe en Afrique. D'abord comme zone de transit et de coordination militaire pour les opérations contre les groupes armés régionaux (LRA, milices), en lien avec Wagner. Ensuite comme site de projets russes d'extraction minière et de surveillance aérienne par Geoscan, focalisés sur l'or et les minéraux critiques. Enfin comme territoire d'expansion religieuse de l'Église orthodoxe autonome russe, avec des baptêmes de masse organisés dans le cadre d'une présence ecclésiale renforcée en Afrique de l'Est.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1459,
+        "output_tokens": 96
+      },
+      "en": "Uganda appears in these investigations for two main reasons: as a geographical reference point in tracking the Lord's Resistance Army and regional armed group networks across Central Africa, and as a site of Russian resource extraction and strategic expansion activities. Geoscan, a Russian company, conducted mineral exploration and mapping projects in Uganda linked to critical minerals and gold extraction, while the Russian Orthodox Church expanded its presence through mass baptisms and religious infrastructure development across East African countries including Uganda."
+    },
+    "salisbury": {
+      "fr": "Salisbury apparaît dans ces enquêtes comme lieu de référence pour identifier le général Andrey Averyanov, commandant de l'Africa Corps : il a organisé la tentative d'empoisonnement du transfuge du GRU Sergei Skripal. Averyanov est présenté comme figure centrale des opérations du GRU en Afrique, notamment à Madagascar, où il coordonne les déploiements militaires russes et les relations diplomatiques.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1343,
+        "output_tokens": 93
+      },
+      "en": "Salisbury is cited in connection with General Andrey Averyanov, commander of Russia's Africa Corps, who was identified as responsible for a 2018 poisoning attack on a GRU defector in the city. These investigations reference Averyanov's past involvement in the Salisbury incident while documenting his current role overseeing GRU operations and military deployments across Africa and the Indian Ocean region."
+    },
+    "addis-ababa": {
+      "fr": "Addis Ababa apparaît comme un carrefour des activités russes en Afrique. Un responsable du renseignement russe y a participé à un forum économique russo-éthiopien en novembre 2024, avant d'être impliqué dans des opérations en République du Congo. La capitale éthiopienne sert également de point de transit pour le recrutement international de combattants vers la Russie, les recrues empruntant des trajets fragmentés passant par Addis Ababa avant de rejoindre Moscou.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 980,
+        "output_tokens": 77
+      },
+      "en": "Addis Ababa appears in investigations tracking Russian state actors and recruitment networks. A Russian official with Africa-related responsibilities attended a Russia-Ethiopia economic forum there in November 2024, while the city served as a transit hub for African recruits being routed to Russia via Dubai, part of a documented pipeline using indirect flight paths to circumvent border controls."
+    },
+    "alger": {
+      "fr": "Alger apparaît comme un point pivot de la diplomatie régionale au Sahel suite aux tensions au Mali, avec un rétablissement des relations diplomatiques entre la capitale algérienne et Bamako en juillet 2026. La ville joue également un rôle dans la réorganisation logistique russe en Méditerranée, servant de port d'escale pour les pétroliers russes redéployés depuis la Syrie vers l'Afrique après 2024.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1142,
+        "output_tokens": 105
+      },
+      "en": "Algiers appears in investigations concerning Russian logistical pivots following the fall of Assad's regime in Syria. A Russian tanker, the Yelnya, docked at Algiers port in December 2024 for military coordination between Russian and Algerian officers, establishing Algeria as a key Mediterranean hub for Russia's African supply chains. Additionally, Algeria plays a diplomatic role mediating regional tensions in Mali, particularly after the July 2026 offensive around Anéfis."
+    },
+    "amachach": {
+      "fr": "Le camp militaire d'Amachach à Tessalit a été le siège d'une présence de Africa Corps aux côtés de l'armée malienne jusqu'à sa capture par le Front pour la Libération de l'Azawad en collaboration avec le groupe JNIM en mai 2026. La prise du camp a donné lieu à une mobilisation sur les réseaux sociaux pour documenter le changement de contrôle territorial.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 988,
+        "output_tokens": 84
+      },
+      "en": "Camp Amachach in Tessalit was a military base held by Africa Corps and the Malian army until May 1, 2026, when forces from the Front for the Liberation of Azawad and the terrorist group JNIM seized control. The capture was documented through photos shared on social media, symbolizing a shift in territorial control in northern Mali's conflict zone."
+    },
+    "arctic": {
+      "fr": "L'Arctique est mentionné comme lieu de travail antérieur d'un employé de Gazprom qui a ensuite transité par la base aérienne libyenne d'al Khadim en route vers la République centrafricaine. Ce parcours professionnel documente un réseau de déplacement de personnel russe reliant les opérations extractives en Arctique aux installations Wagner en Afrique centrale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 953,
+        "output_tokens": 80
+      },
+      "en": "The Arctic appears in investigations as a point of reference for identifying personnel movements within Russian networks in Africa. A former Gazprom employee who previously worked on Arctic extraction operations documented his transit through Libya's al Khadim airbase en route to the Central African Republic, providing evidence of how Russian resource-extraction personnel are redeployed across Wagner-linked operations in Africa."
+    },
+    "bali": {
+      "fr": "Bali accueille l'immatriculation officielle de PT Perdagangan Terbaik Indonesia, la microentreprise indonésienne par laquelle transite la signature des contrats des candidats recrutés via une application mobile liée à des opérations de recrutement hybride. Cette structure juridique s'inscrit dans le dispositif de traçage et de recrutement ciblant les candidats africains pour l'armée russe, coordonné par des tiers russes.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1039,
+        "output_tokens": 81
+      },
+      "en": "Bali serves as the registration location for PT Perdagangan Terbaik Indonesia, a micro-company used as a contracting entity in a recruitment and spyware operation targeting African candidates for the Russian army. The company, managed through an Indonesian front, formalizes contracts signed by recruits within mobile applications connected to Russian-operated infrastructure for military recruitment and tracking."
+    },
+    "baltiysk": {
+      "fr": "Baltiysk est le port de chargement d'où a quitté en juin 2026 le navire sous sanctions Mikhail Britnev, transportant des véhicules militaires russes à destination du Mali via le Togo. Ce port russe constitue un maillon clé dans la chaîne logistique d'acheminement d'équipements militaires vers l'Afrique de l'Ouest, s'inscrivant dans le renforcement des partenariats de sécurité russo-africains entre 2025 et 2026.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1084,
+        "output_tokens": 84
+      },
+      "en": "Baltiysk served as the loading port for military vehicles shipped aboard the sanctioned cargo vessel Mikhail Britnev in June 2026, as part of Russian logistics operations supplying Mali via West Africa. The port was a crucial node in Russia's maritime supply chain to the Sahel region, with vehicles subsequently transported under military escort through Togo before reaching their final destination."
+    },
+    "bangassou": {
+      "fr": "Bangassou apparaît comme un centre stratégique d'exploitation minière en République centrafricaine, avec plusieurs permis d'extraction de diamants et d'or accordés à Lobaye Invest, une société affiliée à la galaxie Prigojine-Wagner. Le site figure également dans les itinéraires de déplacement entre acteurs de terrain, notamment lors d'une visite en mai 2024 suivie de l'arrivée concomitante d'éléments de Wagner, illustrant la présence opérationnelle du groupe dans les zones minières.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1147,
+        "output_tokens": 78
+      },
+      "en": "Bangassou appears in investigations of Wagner Group operations in Central African Republic. The city is cited as a location where Wagner operatives were present during civil society monitoring activities, and as a diamond mining site where Lobaye Invest, a company linked to Prigozhin's network, obtained exploitation permits in areas flagged under the Kimberley Process."
+    },
+    "hungary": {
+      "fr": "La Hongrie apparaît comme terrain d'opérations pour le réseau Politology, branche historique du Wagner Group, où des analystes ont coordonné des efforts d'influence visant des candidats spécifiques. Le pays est également une cible majeure du réseau Pravda, agrégateur de contenu de désinformation opérant via des canaux Telegram, identifié comme une menace informationnelle significative contre l'Europe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 930,
+        "output_tokens": 72
+      },
+      "en": "Hungary appears as a target of Politology's covert influence operations, with Wagner-linked operatives preparing and disseminating materials aimed at specific political candidates. The country is also identified as part of the Pravda Network's expanding disinformation campaign across Europe, utilizing Telegram channels and Russian-sponsored media sources to spread content."
+    },
+    "ihosy": {
+      "fr": "Ihosy apparaît dans les enquêtes sur l'offensive du GRU à Madagascar à travers une géolocalisation de photographie montrant l'église FJKM Fahazavana, publiée sur le compte Telegram d'un officier russe en contact avec les forces armées malgaches. Ce site documente la présence opérationnelle russe en centre-sud de Madagascar dans le contexte d'activités d'Africa Corps auprès des nouvelles autorités gouvernementales.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1081,
+        "output_tokens": 83
+      },
+      "en": "Ihosy appears in investigations documenting Russian military engagement in Madagascar through geolocated social media evidence. A photograph posted by a Russian military adviser was traced to the FJKM Ihosy Fahazavana Church in central-south Madagascar, illustrating the presence of GRU and Africa Corps personnel coordinating with Malagasy armed forces and government officials."
+    },
+    "indonesia": {
+      "fr": "L'Indonésie apparaît comme point de transit dans les chaînes d'approvisionnement militaires chinoises contournant les sanctions internationales, en particulier pour l'acquisition de technologies et de composants sensibles en provenance d'Europe et des États-Unis. Elle figure également en tant que base administrative légale pour Skala Technologies LLC, une entité impliquée dans le recrutement de candidats africains pour l'armée russe via une application de suivi par logiciel espion.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 962,
+        "output_tokens": 65
+      },
+      "en": "Indonesia appears in investigations concerning Russian military supply chains and recruitment operations. The country serves as a transit point for Chinese military equipment sourcing amid international sanctions, and hosts a micro-company in Bali used as a front for contracts in a Russian recruitment scheme targeting African candidates through spyware-equipped applications."
+    },
+    "ivato": {
+      "fr": "L'aéroport international d'Ivato a reçu le 20 décembre 2025 un avion militaire russe sanctionné par les États-Unis en provenance des Seychelles, transportant 40 membres d'Africa Corps dont le général Andrey Averyanov. Ce vol illustre l'intensification de la présence russe à Madagascar par des opérations d'influence combinant déploiements militaires, fournitures d'armes et drones, coordonnées par des émissaires du GRU dans le contexte de la stratégie d'accès à l'océan Indien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1146,
+        "output_tokens": 76
+      },
+      "en": "Ivato airport in Madagascar received a sanctioned Russian military aircraft on December 20, 2025, carrying 40 Africa Corps personnel including General Andrey Averyanov. This arrival marks Russia's intensified engagement with Madagascar through military deployments and diplomatic initiatives, as part of broader GRU operations targeting Indian Ocean access and regional influence."
+    },
+    "kati": {
+      "fr": "Kati apparaît dans ces enquêtes comme un site d'affrontements militaires au Mali impliquant le JNIM et l'Africa Corps. L'assaut du JNIM sur Kati en 2026 a révélé des lacunes tactiques des combattants, tandis que les attaques coordonnées sur Kati et Bamako ont mis en évidence les faiblesses en renseignement et en contrôle territorial de l'Africa Corps malgré les opérations de communication de victoire.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1084,
+        "output_tokens": 74
+      },
+      "en": "Kati appears in investigations documenting military operations in Mali involving the Africa Corps and jihadist groups. The location features as a site of attacks on April 25, 2026, targeting areas near the capital Bamako, revealing intelligence gaps and limited territorial control despite Russia's costly deployment of thousands of troops across Mali since 2022."
+    },
+    "la-france": {
+      "fr": "La France figure dans des opérations hybrides iraniennes visant la déstabilisation européenne, notamment une cyberattaque contre des contrôleurs de réfrigération affectant 700 sites de grande distribution, attribuée au groupe Shahid Kaveh. Elle est également ciblée par une campagne de désinformation menée au Mali par Wagner, destinée à discréditer sa présence régionale tout en promouvoir l'implication russe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 970,
+        "output_tokens": 77
+      },
+      "en": "France appears as a target of Iranian cyberattacks on supermarket refrigeration systems across 700 retail sites, attributed to the Iranian group Shahid Kaveh. France is also mentioned as the subject of a disinformation campaign in Mali, where Wagner Group operations included messaging to discredit French presence while promoting Russian and Wagner involvement in the country."
+    },
+    "malikov": {
+      "fr": "Boris Alexandrovich Malikov, ressortissant russe, opère comme recruteur pour l'armée russe en contactant des candidats africains via des groupes WhatsApp de recherche d'emplois au Kenya. Il utilise une société-écran, OneClickVisa, présentée comme une agence de voyages, pour proposer des engagements militaires et mettre en place un suivi des candidats par logiciel espion.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1075,
+        "output_tokens": 63
+      },
+      "en": "Malikov appears as a Russian recruiter operating recruitment networks for Russian military service targeting African job-seekers via WhatsApp groups in Kenya. His recruitment operations involved travel agencies and shell companies such as OneClickVisa, used to channel candidates into Russian armed forces and facilitate their deployment abroad."
+    },
+    "mauritius": {
+      "fr": "Maurice apparaît comme point d'appui des opérations religieuses russes en Océan Indien, avec la présence d'un prêtre orthodoxe rattaché à l'Exarchat patriarcal d'Afrique. Le territoire est également évoqué comme source de recrutement de combattants étrangers pour l'armée russe engagée en Ukraine, aux côtés d'autres nations africaines, illustrant l'ampleur géographique des réseaux de recrutement russes en 2026.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 965,
+        "output_tokens": 72
+      },
+      "en": "Mauritius appears in investigations of Russian military and religious operations in the Indian Ocean region. An Orthodox priest based in Mauritius participated in a service for Africa Corps troops in Madagascar in May 2026, while Mauritius is also documented as a recruitment source for foreign nationals subsequently deployed to fight in Ukraine as part of Russian military operations."
+    },
+    "mersin": {
+      "fr": "Mersin apparaît comme le port conteneurs turc de référence dans un projet de corridor logistique reliant la Turquie à Lomé, au Togo, pour accéder à l'espace sahélien. Cette initiative s'inscrit dans une stratégie d'infrastructure portuaire concurrente, aux côtés des investissements européens et américains pour sécuriser et moderniser les ports ouest-africains clés.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1044,
+        "output_tokens": 79
+      },
+      "en": "Turkey designated Mersin, its leading container port, as the hub for a logistics corridor to Lomé, Togo, aimed at penetrating Sahel markets. This strategic infrastructure project reflects competition among multiple powers—Russia, Turkey, the European Union, and the United States—over control of West African maritime gateways and their role in regional supply chains."
+    },
+    "naltchik": {
+      "fr": "Naltchik est mentionnée comme ville natale de Denis Gennadevitch Suprunov, ancien légionnaire français devenu chef des opérations du Groupe Wagner en Centrafrique. Cette référence apparaît dans le contexte d'une enquête sur les activités du Groupe Wagner en RCA et ses méthodes de contrôle et d'intimidation envers les civils.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1109,
+        "output_tokens": 80
+      },
+      "en": "Naltchik is identified as the birthplace of Denis Gennadevitch Suprunov, a former French Foreign Legion soldier who currently leads Wagner Group operations in the Central African Republic. The investigations document his role in detaining and interrogating a European individual, illustrating Wagner's operational command structure in Africa and its methods of controlling territory and population through intimidation."
+    },
+    "south-sudan": {
+      "fr": "Le Soudan du Sud apparaît dans le réseau de désinformation Pravda Network comme zone cible de propagande hybride, avec un domaine dédié (south-sudan.news-pravda.com) parmi les nombreuses extensions géographiques du réseau. Il est également mentionné en contexte de mouvements de groupes armés et de médiation internationale, notamment concernant les contacts entre des intermédiaires et des chefs de milices opérant dans la région.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 971,
+        "output_tokens": 78
+      },
+      "en": "South Sudan appears in these investigations as a geographic node in two distinct disinformation and hybrid operations. The Pravda Network, a Russian disinformation infrastructure, operates a dedicated South Sudan domain as part of its expanded targeting of countries and audiences. Additionally, South Sudan is cited in connection with intermediation activities between armed groups and international justice mechanisms in the Central African region."
+    },
+    "tajikistan": {
+      "fr": "Le Tadjikistan apparaît dans ces enquêtes comme l'un des pays d'Asie centrale ciblés par la Russie pour recruter des soldats étrangers destinés au conflit en Ukraine. Avec le Kazakhstan, la Kirghizie et l'Ouzbékistan, le Tadjikistan constitue un vivier historique de main-d'œuvre russe dont les habitants parlent majoritairement russe, facilitant l'application de quotas de recrutement entre 0,5% et 3,5% de la population étrangère par région.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 924,
+        "output_tokens": 80
+      },
+      "en": "Tajikistan appears in investigations documenting Russia's foreign recruitment strategy for the Ukraine war. As a Central Asian country with historical ties to Russia and a Russian-speaking population, Tajikistan was identified as a priority recruitment zone, with regional authorities assigned quotas to enlist foreign nationals. This recruitment effort targeted both Central Asian citizens and African nationals through travel agencies and networks."
+    },
+    "uganda": {
+      "fr": "L'Ouganda apparaît dans une enquête sur les projets de Geoscan, une entreprise russe de cartographie par drone et satellite impliquée en Afrique dans l'exploration de minéraux critiques et d'or. Il est également mentionné en tant que zone de transit pour le suivi de Joseph Kony par la Cour pénale internationale, dans un contexte d'opérations de renseignement impliquant des groupes armés entre la Centrafrique, le Soudan du Sud et l'Ouganda.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 955,
+        "output_tokens": 80
+      },
+      "en": "Uganda appears in these investigations as a location where Russian commercial and intelligence operations intersect. Geoscan, a Russian drone and mapping company with suspected surveillance capabilities, conducted projects in Uganda related to critical minerals and gold exploration. Additionally, Uganda is mentioned as part of the operational geography involving the Lord's Resistance Army (LRA) and international justice efforts in the Central African Region."
+    },
+    "walanda": {
+      "fr": "Walanda est un gestionnaire de média qui dirige Eclipse d'Afrique, un micro-média basé dans les locaux de Radio Lengo Songo, financée par le Groupe Wagner en Centrafrique. Il travaille également pour Ndjoni Songo et a publié une douzaine d'articles couvrant activement un cas de figure contesté, participant ainsi au réseau médiatique d'influence lié à Wagner en Afrique centrale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1088,
+        "output_tokens": 75
+      },
+      "en": "Walanda appears as the manager of Eclipse d'Afrique, a micro-media outlet operating within Radio Lengo Songo's premises in the Central African Republic. The investigations document his role in Wagner-linked disinformation campaigns, including publishing multiple articles targeting civil society figures as part of coordinated media operations by Wagner-funded outlets."
+    },
+    "zemio": {
+      "fr": "Zemio accueille un aérodrome utilisé par Wagner comme site opérationnel en Républ ique centrafricaine, où un commando du groupe a photographié un détenu européen dans un bâtiment militaire. La ville illustre l'implication directe de Wagner dans les opérations de propagande et de violence en RCA, servant de base physique aux activités du groupe et à son réseau de désinformation piloté par Politology.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1039,
+        "output_tokens": 87
+      },
+      "en": "Zemio appears in investigations documenting Wagner Group's operational presence and propaganda activities in the Central African Republic. A photograph taken by Wagner operatives at Zemio aerodrome was published by Radio Lengo Songo, a Wagner-funded media outlet, as part of a disinformation campaign targeting Western actors and civil society organizations, illustrating the group's integration of military infrastructure with information warfare operations."
     }
   }
 }

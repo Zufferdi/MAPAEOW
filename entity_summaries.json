@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "generated": "2026-12-21",
+    "generated": "2026-12-22",
     "model": "claude-haiku-4-5-20251001",
-    "total_entities": 323
+    "total_entities": 474
   },
   "summaries": {
     "wagner group": {
@@ -3557,6 +3557,1667 @@
         "output_tokens": 111
       },
       "en": "Hamadoun Kouffa, JNIM emir of the Macina region, appears in investigations documenting Wagner's first year in Mali (2021–2022) in relation to the Moura massacre. In a video released in June 2022, Kouffa publicly accused Wagner mercenaries and the Malian armed forces (FAMa) of responsibility for the massacre, claiming only approximately 30 jihadists were present during the events and that hundreds of civilians were killed."
+    },
+    "the russian foreign intelligence service": {
+      "fr": "Le Service des renseignements extérieurs (SVR) a pris le contrôle total du réseau Politology, branche historique d'influence du groupe Wagner, selon des documents divulgués en février 2026. Par cette prise de contrôle, le SVR a piloté des campagnes d'influence en Afrique, Amérique latine, Europe, Moyen-Orient et Inde, notamment en Centrafrique où le réseau a instrumentalisé l'arrestation d'un consultant américain pour discréditer les organisations occidentales.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 4,
+        "input_tokens": 1497,
+        "output_tokens": 104
+      },
+      "en": "The Russian Foreign Intelligence Service (SVR) took control of the Politology network, Wagner Group's historical influence branch, and directed its covert operations across multiple theaters including Africa, Latin America, Europe, the Middle East, and India. Documents leaked in February 2026 and analyzed by investigative consortia documented how the SVR used Politology to conduct disinformation campaigns, including weaponizing arrests to undermine Western interests and destabilize civil society in Central African Republic."
+    },
+    "alexander zingman": {
+      "fr": "Alexander Zingman, homme d'affaires biélorusse, apparaît dans les enquêtes comme figure clé facilitant l'engagement russe en Afrique de l'Ouest et l'océan Indien. Il est documenté dans le rapprochement russo-togolais de 2025-2026, opérant via la plateforme financière A7 en collaboration avec des structures russes pour soutenir les intérêts stratégiques de Moscou sur le continent, notamment à Madagascar et au Togo.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 4,
+        "input_tokens": 1689,
+        "output_tokens": 95
+      },
+      "en": "Alexander Zingman is identified as a controversial Belarusian businessman operating as a key facilitator of Russian strategic interests across Africa. He is documented as instrumental in establishing the Russia-Togo partnership from March 2025 onwards, working through the financial and organizational platform A7 in coordination with Belarusian actors, and appears as a central figure in Russia's broader influence operations in Madagascar and the Western Indian Ocean region."
+    },
+    "sadio camara": {
+      "fr": "Sadio Camara, ministre malien de la Défense, est mentionné dans les enquêtes comme victime d'une attaque au véhicule piégé lancée par le JNIM le 25 avril 2026 lors d'une offensive coordonnée FLA/JNIM contre plusieurs villes du nord du Mali, opération qui a entraîné sa mort et celle de sa famille. Son assassinat est également référencé dans le contexte des opérations de relations publiques russes à Madagascar, où un service commémoratif a été organisé par l'Église orthodoxe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 4,
+        "input_tokens": 1832,
+        "output_tokens": 103
+      },
+      "en": "Sadio Camara, Mali's Defence Minister, was killed during the 25 April 2026 FLA/JNIM offensive that resulted in the fall of Kidal, Tessalit and Aguelhok. His residence in Mali was targeted by SVBIED attack, with his wife and son also killed. A memorial service was held by the Orthodox Church in Madagascar, attended by pro-Russian figures, reflecting the incident's regional diplomatic resonance."
+    },
+    "artur tevosyan": {
+      "fr": "Artur Tevosyan, coordinateur et responsable de la gestion des médias de Politology en Centrafrique, apparaît comme une figure clé des opérations d'influence du SVR en Afrique de l'Ouest. Identifié via des comptes associés à une adresse à Madrid avec des abonnements à ChatGPT et Claude, il est documenté participant aux célébrations du Jour de la Victoire à Bangui en mai 2024 aux côtés de représentants de la Maison Russe et de Wagner.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 4,
+        "input_tokens": 1824,
+        "output_tokens": 96
+      },
+      "en": "Artur Tevosyan, identified as Politology's coordinator in the Central African Republic, appears as a key operational figure in the SVR's influence campaign. Documented coordinating media operations and managing accounts linked to ChatGPT and Claude subscriptions from Madrid, he facilitated Victory Day ceremonies in Bangui with Russian official structures in May 2024, operating Politology's influence network across approximately thirty countries in the Global South."
+    },
+    "human networks": {
+      "fr": "Human Networks est une série d'enquêtes lancée en février 2026 par INPACT/AEOW documentant les réseaux de recrutement de ressortissants étrangers, notamment africains, vers l'armée russe. Les enquêtes tracent l'infrastructure de cette opération de recrutement, incluant des agences de visas en ligne comme oneclickvisa.pro créée en janvier 2026 et l'implication de la société technologique Skala Technologies LLC dans l'installation de logiciels espions sur les téléphones des candidats.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1333,
+        "output_tokens": 92
+      },
+      "en": "Human Networks is an investigative series documenting Russia's recruitment infrastructure for foreign nationals into the Russian Army, launched following INPACT/AEOW's February 2026 exposé of African recruitment networks. The series tracks recruitment intermediaries, visa agencies, and related logistics, including the use of spyware by tech company Skala Technologies LLC deployed against African military candidates, with investigations spanning recruitment tactics across multiple countries."
+    },
+    "kaspersky": {
+      "fr": "Kaspersky apparaît dans les enquêtes comme prestataire de classification de logiciels malveillants et comme exemple de technologie russe suscitant la méfiance internationale. L'entreprise a identifié sur VirusTotal le spyware utilisé par une agence de voyages russe pour tracker les candidats africains à l'armée russe comme logiciel espion plutôt que légitime. Elle est également citée comme précédent des préoccupations américaines concernant les liens entre entreprises technologiques russes et les services de sécurité russes.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1441,
+        "output_tokens": 98
+      },
+      "en": "Kaspersky appears in investigations of Russian recruitment and surveillance operations targeting African candidates. On VirusTotal, the company classified spyware used in recruitment campaigns as malicious software based on code and behavior analysis. The investigations also reference Kaspersky's historical ties to Russian security services, citing the 2024 U.S. Commerce Department ban on Kaspersky technologies as evidence of concerns regarding potential backdoor access embedded in Russian-origin equipment."
+    },
+    "the russian army": {
+      "fr": "L'armée russe apparaît dans les enquêtes comme destination et employeur de soldats étrangers africains recrutés via des réseaux de voyages et d'intermédiaires opérant sur les réseaux sociaux et les applications de messagerie. Entre février 2026 et les suivis ultérieurs, les enquêtes documentent les canaux de recrutement hybride (agences de voyage factices, offres d'emploi sur WhatsApp, tickets aériens subventionnés) connectant des candidats d'Afrique de l'Ouest et centrale vers l'engagement militaire en Russie.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1169,
+        "output_tokens": 74
+      },
+      "en": "The Russian Army recruits foreign soldiers from African countries through networks of intermediaries and shell companies operating travel agencies. Between February 2026 and ongoing investigations, recruiters posted offers via WhatsApp and social media, using discounted airline tickets to Russia as entry points for young men from Kenya and across the African continent who subsequently enlisted as foreign fighters."
+    },
+    "rosneft": {
+      "fr": "Rosneft apparaît dans deux enquêtes portant sur l'influence russe en Afrique de l'Ouest et l'Océan Indien. À Madagascar, l'entreprise est impliquée dans un projet de hub énergétique régional échappant aux sanctions internationales, avec annonce publique en février 2026 d'accueil conjoint avec Gazprom et création subséquente d'une entité d'importation de carburant contrôlée par l'État. Dans le dossier kurde, Rosneft figure dans le contexte d'un accord renforçant les relations russo-kurdes face aux États-Unis.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1372,
+        "output_tokens": 105
+      },
+      "en": "Rosneft appears in investigations documenting Russian economic penetration in strategically important regions. In Kurdistan, the state oil company signed an agreement that strengthened Russian-Kurdish relations and provided Moscow leverage to distance the Kurdish government from Western alignment. In Madagascar, Rosneft was invited in February 2026 as part of a GRU-coordinated strategy to establish a regional economic hub outside international sanctions, with fuel storage capacity expansion and fuel import monopoly restructuring as initial joint projects."
+    },
+    "cour pénale internationale": {
+      "fr": "La Cour pénale internationale apparaît comme cible des opérations d'influence du réseau Politology en Europe, figurant aux côtés d'institutions comme l'Union européenne dans le registre des sujets de désinformation. Elle est également mentionnée dans les campagnes de propagande menées en Afrique centrale, notamment lors du « Projet Figueira » en Centrafrique, où Politology a alimenté un écosystème médiatique pour discréditer l'institution aux côtés des États-Unis et des ONG internationales.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1526,
+        "output_tokens": 79
+      },
+      "en": "The International Criminal Court appears as a target of the Politology disinformation network's influence operations across Europe and Africa. In Central African Republic, it was specifically discredited through propaganda campaigns coordinated by Russian-backed media to delegitimize international institutions alongside Western states and NGOs. Wagner operations in Mali were also referenced in relation to potential ICC accountability for documented activities."
+    },
+    "assemblée nationale": {
+      "fr": "L'Assemblée Nationale apparaît dans trois contextes géographiques distincts : à Madagascar, où son président confirme publiquement les visites de délégations russes et les livraisons d'équipements militaires, et en République centrafricaine, où des membres de son commission de législation orchestrent une correspondance vers le Congrès américain contestant les activités des ONG. Le personnel d'Africa Corps assure également la sécurité de hauts responsables de l'institution à Madagascar.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1637,
+        "output_tokens": 101
+      },
+      "en": "The National Assembly appears in investigations of Russian influence operations in Madagascar and Central African Republic. In Madagascar, Africa Corps personnel provide security for the National Assembly president, while the assembly president publicly confirmed a Russian military delegation's visit and arms deliveries to the presidential guard in December 2025. In Central African Republic, a National Assembly legislative commission chair sent letters to the U.S. Congress and American NGOs in August 2024, demanding clarifications on surveillance of American organizations' activities."
+    },
+    "capsat": {
+      "fr": "Le CAPSAT, unité militaire d'élite malgache dirigée par le Colonel Michael Randrianirina, a joué un rôle central dans le renversement du président Andry Rajoelina en octobre 2025, en rejoignant le mouvement de protestation de la Génération Z avant de prendre le pouvoir. Randrianirina, devenu président par intérim, a établi des contacts directs avec l'ambassadeur russe dans les jours suivant son accession au pouvoir, s'inscrivant dans une continuité des relations russo-malgaches malgré le changement politique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1544,
+        "output_tokens": 92
+      },
+      "en": "CAPSAT, a powerful Madagascan military unit, joined Gen Z protests against President Rajoelina in October 2025 and subsequently seized power, with its leader becoming interim President. The investigations document CAPSAT's central role in Madagascar's political transition and the subsequent intensification of Russian diplomatic engagement with the new military-led government, including meetings between the interim President and Russian officials within days of the takeover."
+    },
+    "ortm": {
+      "fr": "L'ORTM (Télévision et Radio nationales malgaches) apparaît dans les enquêtes comme cible d'influence russe à Madagascar. En juin 2026, l'ambassadeur de Russie et un représentant d'African Initiative ont rencontré l'ORTM pour discuter de coopération médiatique ; parallèlement, l'ORTM a refusé un partenariat lui donnant accès aux dépêches des agences de presse occidentales. L'organisation figure également comme source d'images documentant des convois d'équipements militaires russes acheminés vers le Mali en 2025.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1494,
+        "output_tokens": 89
+      },
+      "en": "ORTM (Malagasy National Television and Radio) appears in investigations documenting Russian influence operations in Madagascar and regional military logistics. In June 2026, Russian diplomatic and proxy representatives met ORTM to discuss cooperation; simultaneously, ORTM rejected a partnership offering free access to Western newswires. ORTM also served as a source for documenting Russian military equipment movements toward Mali in 2025."
+    },
+    "ephrem yalike": {
+      "fr": "Journaliste centrafricain, Ephrem Yalike-Ngonzo a révélé les opérations du groupe Wagner et du réseau d'influence Politology (contrôlé par le SVR) auquel il avait participé. Son témoignage, documenté par Forbidden Stories, a fourni des informations détaillées sur les méthodes de manipulation médiatique et les réseaux de propagande de Politology en Centrafrique, notamment via Radio Lengo Songo.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1336,
+        "output_tokens": 91
+      },
+      "en": "Ephrem Yalike, a Central African journalist, exposed Wagner Group operations and Politology, an SVR-controlled Russian influence network in which he had participated. His revelations documented Politology's methods targeting civil society in the Central African Republic, including the use of media outlets like Radio Lengo Songo and coordinated networks for disinformation campaigns. His asylum request to France was rejected despite his testimony."
+    },
+    "laurent obertone": {
+      "fr": "Laurent Obertone est mentionné dans trois enquêtes comme auteur d'un ouvrage critique envers l'Occident intitulé « France Interdite » (ou « La France Interdite »), dont la traduction en russe a été effectuée par Artur Tevosyan, présenté comme une figure clé de Politology en République centrafricaine. Ces enquêtes documentent cette traduction comme élément du profil de Tevosyan au sein des réseaux ultranationalistes russes impliqués dans les opérations d'influence en Afrique centrale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1453,
+        "output_tokens": 77
+      },
+      "en": "Laurent Obertone appears in investigations as an anti-liberal Western critic whose book on Emmanuel Macron was translated into Russian by Artur Tevosyan, a key Politology operative in the Central African Republic. The translation activity is documented across multiple investigations examining Politology's information operations and the network's connections to Russian ultra-nationalist circles."
+    },
+    "cia": {
+      "fr": "La CIA est mentionnée dans les enquêtes sur la RCA comme cible de campagnes d'accusation lancées par Politology (branche d'influence du groupe Wagner contrôlée par le SVR). Les documents internes de Politology accusent des consultants d'ONG américaines et des pasteurs chrétiens d'être des agents de la CIA, des allégations présentées sans preuves documentées, pour discréditer les organisations de la société civile et les groupes chrétiens non-orthodoxes en Afrique centrale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1449,
+        "output_tokens": 88
+      },
+      "en": "The CIA appears in investigations as a target of disinformation campaigns orchestrated by Politology, the SVR-controlled influence branch of Wagner. Leaked internal documents reveal that Politology falsely accused an American NGO consultant of CIA espionage in CAR (May 2024) and systematically labeled American Christian missionaries and pastors as CIA agents without evidence to undermine Western presence in Central Africa."
+    },
+    "bancroft": {
+      "fr": "Bancroft, société militaire privée américaine, intervient en République centrafricaine depuis décembre 2023 suite à un accord de sécurité avec les autorités locales. Cette présence déclenche une réaction agressive de Politology, contrôlée par le SVR, qui intensifie ses opérations d'influence en RCA pour défendre les intérêts russes, notamment via des campagnes de désinformation contre les organisations américaines et les valeurs occidentales.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 3,
+        "input_tokens": 1413,
+        "output_tokens": 88
+      },
+      "en": "Bancroft, an American private military company, arrived in the Central African Republic in December 2023 following a security agreement with CAR authorities, coinciding with Wagner's presence in the country. This deployment triggered an aggressive counterintelligence response from the SVR-controlled Politology network, which organized civil society campaigns and demonstrations to portray American military and NGO presence as interference in CAR."
+    },
+    "skala technologies llc": {
+      "fr": "Skala Technologies LLC est une entreprise technologique russe qui installe un logiciel espion sur les téléphones des candidats africains à l'armée russe via une infrastructure de recrutement automatisée et internationalisée. L'entreprise opère en arrière-plan d'une agence de voyages utilisée pour le recrutement de ressortissants étrangers, documentée dans la série d'enquêtes « Human Networks » portant sur les efforts russes de recrutement militaire en Afrique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1106,
+        "output_tokens": 63
+      },
+      "en": "Skala Technologies LLC operates as a technology company embedded within a Russian recruitment infrastructure targeting African candidates for the Russian army. The company installs spyware on the phones of recruits, functioning as part of a sophisticated, automated international system designed to maximize foreign military recruitment alongside visa and travel services."
+    },
+    "afri beat": {
+      "fr": "Afri Beat est un site d'information synthétique créé en mai 2026 dans le cadre d'une infrastructure de recrutement russe destinée aux candidats africains. Enregistré en 48 heures aux côtés de ZW Today et Zim Daily, il présente les caractéristiques des réseaux d'influence automatisés avec un modèle technologique, textuel et idéologique homogène visant à conditionner et influencer les recrues potentielles.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1138,
+        "output_tokens": 89
+      },
+      "en": "Afri Beat is a synthetic news website registered in May 2026 as part of a coordinated infrastructure supporting recruitment operations targeting African candidates for the Russian Army. It shares homogeneous technological, textual and ideological characteristics with other automated media platforms (ZW Today, Zim Daily) created by the same network, functioning as part of a broader influence operation linked to spyware tracking of recruits."
+    },
+    "zim daily": {
+      "fr": "Zim Daily figure parmi trois sites d'information créés en mai 2026 et intégrés à l'infrastructure d'un réseau de recrutement pour l'armée russe en Afrique. Le site présente les caractéristiques d'une plateforme d'information synthétique automatisée, partageant un modèle technologique, textuel et idéologique homogène avec d'autres médias du réseau destiné à diffuser de l'influence.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1134,
+        "output_tokens": 83
+      },
+      "en": "Zim Daily is a synthetic news website registered in May 2026 as part of a coordinated infrastructure supporting recruitment operations targeting African candidates for the Russian military. The site shares standardized technological, textual, and ideological templates with two other simultaneously registered platforms (Afri Beat and ZW Today), exhibiting characteristics of automated influence and syndication networks used in hybrid recruitment operations."
+    },
+    "vadim viktorovich dujakov": {
+      "fr": "Vadim Viktorovich Dujakov est identifié comme employé de OneClickVisa, la marque de recrutement opérée par Skala Technologies LLC, aux côtés de Boris Alexandrovich Malikov. Les deux enquêtes le citent en tant que personnel de cette structure impliquée dans le recrutement de candidats africains pour l'armée russe via des offres d'emploi en ligne, sans détailler ses fonctions spécifiques au sein de l'organisation.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1167,
+        "output_tokens": 80
+      },
+      "en": "Vadim Viktorovich Dujakov is identified as an employee of OneClickVisa, a recruitment platform operated by Skala Technologies LLC that targeted African candidates for the Russian Army. The investigations document his role in the company's staffing structure alongside other identified personnel, as part of a recruitment operation that combined visa services with spyware tracking of applicants."
+    },
+    "valentina ivanovna rybnikova": {
+      "fr": "Valentina Ivanovna Rybnikova est identifiée comme actionnaire et directrice de Skala Technologies LLC, une entreprise proposant une plateforme CRM intégrée dotée de capacités d'IA et de gestion de contrats. Cette société est documentée dans deux enquêtes (versions française et anglaise) sur un système de recrutement pour l'armée russe utilisant des logiciels espions pour suivre des candidats africains, les contrats étant formellement signés avec une microentreprise indonésienne à Bali.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1179,
+        "output_tokens": 82
+      },
+      "en": "Valentina Ivanovna Rybnikova is identified as shareholder and director of Skala Technologies LLC, a Russian company offering integrated client management and AI services. The company's platform was used in recruitment operations targeting African candidates for the Russian Army, with user contracts formally signed through an Indonesian shell company; Skala Technologies did not respond to investigative requests for comment."
+    },
+    "ayueka lehner": {
+      "fr": "Ayueka Lehner est directrice de PT Perdagangan Terbaik Indonesia, une microentreprise indonésienne immatriculée à Bali par laquelle transitent les contrats d'utilisateurs dans les applications de recrutement liées à l'armée russe. Contactée par INPACT/AEOW, elle a confirmé l'authenticité du numéro de téléphone figurant sur ces contrats mais a nié avoir connaissance du dispositif de recrutement.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1179,
+        "output_tokens": 94
+      },
+      "en": "Ayueka Lehner manages PT Perdagangan Terbaik Indonesia, an Indonesian micro-company registered in Bali through which recruitment contracts are executed in a mobile application used to solicit African candidates for the Russian army. INPACT/AEOW contacted her via the phone number listed in these contracts; she confirmed the number was hers but denied knowledge of the OneClickVisa platform and its operations."
+    },
+    "da i tochka": {
+      "fr": "Da i Tochka, Financial Services LLC, est identifiée comme opérateur de traitement des données collectées via le formulaire de recrutement personaindex.ru, hébergé à la même adresse IP que OneClickVisa. Dirigée par Mikhail Vyacheslavovich Gasanov depuis 2023, cette entité fait partie d'un réseau de sociétés associées à des activités de recrutement pour l'armée russe en Afrique, documentées dans deux enquêtes parallèles menées en février 2026.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1135,
+        "output_tokens": 96
+      },
+      "en": "Da i Tochka, Financial Services LLC appears as an operator handling personal data collected through personaindex.ru, a recruitment form associated with the spyware tracking operations targeting African candidates for the Russian Army. The company, created in 2022 and directed by Mikhail Vyacheslavovich Gasanov since 2023, is part of a network of recruitment-sector entities hosted on shared infrastructure with OneClickVisa."
+    },
+    "mikhail vyacheslavovich gasanov": {
+      "fr": "Mikhail Vyacheslavovich Gasanov est directeur et actionnaire depuis 2023 de Da i Tochka, Financial Services LLC, société créée en 2022 et enregistrée pour des services juridiques et du transport international de passagers. Cette entreprise a opéré un formulaire de recrutement en ligne (personaindex.ru) qui collectait des données auprès de candidats africains à travers un logiciel espion, avec Gasanov responsable du traitement de ces données en 2026.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1144,
+        "output_tokens": 100
+      },
+      "en": "Mikhail Vyacheslavovich Gasanov is director and shareholder since 2023 of Da i Tochka, Financial Services LLC, a company registered for legal services and international passenger transport that was created in 2022 and resumed operations in 2026. The company operates personaindex.ru, a recruitment form collecting data on African candidates for the Russian army, with Gasanov's entity designated as the data processor handling collected information."
+    },
+    "arina evgenyevna blishchenko": {
+      "fr": "Arina Evgenyevna Blishchenko apparaît liée à OneClickVisa dans les enquêtes sur le recrutement africain pour l'armée russe. Elle a publié une offre d'emploi de spécialiste en relation client mentionnant un CRM, parallèlement à des offres similaires de Da i Tochka, Financial Services LLC, dans le contexte d'un dispositif utilisant un logiciel espion pour suivre les candidats africains.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1193,
+        "output_tokens": 82
+      },
+      "en": "Arina Evgenyevna Blishchenko appears linked to OneClickVisa and posted a job advertisement for a Customer Relation Specialist position around the same time as a related entity published a similar offer mentioning CRM tools. The investigations document her involvement in recruitment-related postings connected to the network operating the spyware tracking system targeting African military candidates."
+    },
+    "konsul group llc": {
+      "fr": "Konsul Group LLC est une société immatriculée à Moscou en juin 2025, dirigée par Blishchenko. L'organisation intervient dans le conseil, le négoce, l'entreposage et le recrutement, et apparaît dans les enquêtes sur le recrutement de candidats africains pour l'armée russe via des opérations d'infiltration utilisant des logiciels espions de suivi.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1119,
+        "output_tokens": 82
+      },
+      "en": "Konsul Group LLC is a Moscow-registered company incorporated in June 2025, active in consulting, trading, warehousing, and recruitment. Directed and owned by Blishchenko, it appears in investigations documenting recruitment operations targeting African candidates for the Russian Army, potentially as part of a broader network facilitating spyware-based tracking and military recruitment hybrid operations."
+    },
+    "janis kluge": {
+      "fr": "Janis Kluge est cité comme chercheur dans deux enquêtes sur le recrutement et la mobilisation militaire russe en Afrique. Ses analyses portent sur la structure administrative de la conscription en Russie, notamment comment le Kremlin délègue les objectifs de recrutement aux gouverneurs régionaux et aux administrations locales, transférant ainsi les risques politiques et logistiques des quotas de troupes fédérales.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1136,
+        "output_tokens": 89
+      },
+      "en": "Janis Kluge is cited as a researcher whose policy analysis on Russian federal mobilization law (No. 31-FZ) appears in both the French and English versions of investigations into recruitment networks. His work examines how the Kremlin's mobilization structure distributes logistical and political responsibility through regional governors to local administrations, informing the investigations' analysis of recruitment mechanisms linked to hybrid operations."
+    },
+    "ramsar llc": {
+      "fr": "Ramsar LLC est un cabinet de recrutement basé à Kazan, en République du Tatarstan, actif depuis 2021, identifié dans les enquêtes comme l'une des structures impliquées dans le recrutement de candidats pour l'armée russe. L'organisation utilise la marque « 101 » pour ses activités de recrutement traditionnelles, opérant dans un contexte documenté de pratiques trompeuses où des promesses de missions en Afrique dissimulent des déploiements en Ukraine.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1148,
+        "output_tokens": 83
+      },
+      "en": "Ramsar LLC is a recruitment firm based in Kazan, Tatarstan, operating since 2021 and identified in investigations as part of Russian military recruitment infrastructure. The company uses the recruitment brand \"101\" and operates within Tatarstan's centralized enlistment system, recruiting candidates for deployment in Ukraine, with documented complaints regarding unpaid salaries among recruits."
+    },
+    "skala technologies": {
+      "fr": "Skala Technologies LLC opère une infrastructure technologique sophistiquée au service du recrutement de ressortissants africains dans l'armée russe. L'entreprise installe des logiciels espions sur les téléphones des candidats recrutés, fonctionnant en arrière-plan d'une agence de voyages qui gère l'intégralité du processus de visa et de recrutement, selon les enquêtes « Traqués jusqu'à la mort » et « Stalking you to death » (2026).",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1103,
+        "output_tokens": 67
+      },
+      "en": "Skala Technologies LLC operates a sophisticated technological infrastructure designed to facilitate Russian military recruitment of foreign nationals, particularly from Africa. The company installs spyware on the phones of African candidates for the Russian army as part of a broader automated recruitment system managed through a travel agency front, documented in investigations spanning 2026."
+    },
+    "sim": {
+      "fr": "Les enquêtes mentionnent les cartes SIM dans deux contextes opérationnels distincts : d'abord comme élément de surveillance dans une application de suivi des recrutés pour l'armée russe, capable de détecter le retrait de la carte et de signaler la localisation avant désactivation ; ensuite dans la modification des drones Geran-2 produits à Alabuga, où des cartes SIM d'opérateurs ukrainiens ou polonais permettent la correction de trajectoire en vol. Ces usages illustrent l'intégration de technologies civiles dans des dispositifs de renseignement et de frappe hybrides russes.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1092,
+        "output_tokens": 86
+      },
+      "en": "SIM cards are documented in two distinct operational contexts within Russian hybrid warfare. In recruitment operations, spyware-equipped devices detect when a SIM card is removed as a tracking evasion trigger. In drone operations, SIM cards from Ukrainian and Polish GSM operators are integrated into modified Geran-2 drones to enable flight path corrections, supporting sustained production at Alabuga industrial facilities."
+    },
+    "navy": {
+      "fr": "La Marine apparaît dans deux enquêtes par ses liens institutionnels avec le recrutement pour l'Africa Corps. La branche tatare de la DOSAAF (Société de volontariat d'assistance à l'armée, l'aviation et la marine) finance via Ramsar LLC le recrutement de candidats pour diverses positions au sein de l'Africa Corps. Un capitaine de marine, Anton Papshev, figure parmi les acteurs centraux des opérations russes en Madagascar, révélant l'implication de la hiérarchie navale dans la stratégie d'implantation russe dans l'océan Indien occidental.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1090,
+        "output_tokens": 82
+      },
+      "en": "The Navy appears through individual military personnel engaged in Russian operations in Africa. A Navy Captain (Anton Papshev) is identified as central to establishing Russian military presence in Madagascar, while DOSAAF's Navy branch (Tatarstan division) financially supports Africa Corps recruitment operations, channeling approximately 112,800 USD monthly to cover civilian recruitment and contract military service advisory activities."
+    },
+    "meta": {
+      "fr": "Meta a supprimé une partie limitée de campagnes d'influence russes en ligne, notamment certains comptes impliqués dans des opérations de désinformation au Kenya en 2025-2026. La plateforme a également supprimé des pages Facebook utilisées pour le recrutement direct de soldats dans l'armée russe, bien que ces comptes aient tendance à réapparaître rapidement après leur suppression.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1054,
+        "output_tokens": 68
+      },
+      "en": "Meta identified and removed a portion of a Russian digital influence network targeting Kenya in 2025–2026, though the investigation notes only partial success in disruption. The platform also took down Facebook pages explicitly recruiting Africans for the Russian Army, though the passages indicate such accounts are routinely recreated by the operators."
+    },
+    "the us department of justice": {
+      "fr": "Rybar, groupe de communication opérant pour le ministère russe de la Défense, fait l'objet d'une offre de récompense du Département de la Justice américain depuis 2023, en parallèle de sanctions internationales. Cette mention s'inscrit dans le contexte des opérations d'influence post-Wagner en Afrique, où Rybar a lancé une formation en OSINT destinée à former des communicateurs russes.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 925,
+        "output_tokens": 82
+      },
+      "en": "The U.S. Department of Justice issued a reward offer against Rybar and its founders, who operate as a Russian state-funded information operation and have been under international sanctions since 2023. Rybar, supported by the Russian Ministry of Defense and Rostec, produces content and trains operatives across Africa and Central Asia as part of Russia's post-Wagner influence campaign."
+    },
+    "the trump administration": {
+      "fr": "L'administration Trump apparaît dans deux enquêtes sur le réseau Politology de Wagner comme cible de campagnes d'influence coordonnées. Elle est documentée comme ayant concédé des avantages diplomatiques à la Russie (levée de sanctions, accord sur le carburant en 2026) sans obtenir de contreparties, et figure parmi les géographies où Politology mène des opérations de discrédit systématique aux côtés de campagnes régionales sur l'Iran, la Syrie et le Soudan.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1001,
+        "output_tokens": 79
+      },
+      "en": "The Trump Administration appears as a target of Politology's influence campaigns documented in investigations from February 2026. Politology systematically discredited the administration across all geographies, while the administration itself demonstrated willingness to make concessions to Russia, including a fuel deal involving sanctions relief, illustrating a strategic shift favouring Russian interests during the mid-term elections period."
+    },
+    "the orthodox church": {
+      "fr": "L'Église orthodoxe apparaît dans deux contextes opérationnels distincts : en tant qu'interlocutrice diplomatique russe auprès de représentants kurdes dans le cadre des activités du réseau Politologie de Wagner, et comme vecteur d'influence en Madagascar où elle a officialisé sa présence en avril 2026 après avoir conduit un service religieux en faveur des troupes d'Africa Corps stationnées à la base d'Ivato, en présence du chargé d'affaires russe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1067,
+        "output_tokens": 72
+      },
+      "en": "The Orthodox Church appears in two distinct contexts: in Kurdistan, where it figures among Russian diplomatic channels engaged with Kurdish officials; and in Madagascar, where it conducted a religious service for Africa Corps troops at the Ivato base in 2026 and subsequently received official status from the Malagasy government following coordination between Russian and local authorities."
+    },
+    "united world international": {
+      "fr": "United World International, organisation basée à Istanbul placée sous sanctions internationales et liée à la galaxie Prigozhin, apparaît dans deux enquêtes comme plateforme de diffusion pour le réseau Politology (branche historique d'influence du groupe Wagner). Le site UWIDATA, adossé à UWI et contrôlé par la Fondation Gorev, a servi à publier des articles de propagande en Turquie (contre les systèmes militaires américains) et à soutenir les campagnes de désinformation en Afrique du Nord, notamment sur le dossier libyen.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1056,
+        "output_tokens": 110
+      },
+      "en": "United World International, a Turkey-based organization under international sanctions and linked to Yevgeny Prigozhin's network, operated the website UWIDATA to disseminate articles by Africa Politology across multiple theaters including Turkey, Iran, and Libya. The organization, controlled by the Gorev Foundation, served as an infrastructure node for spreading influence narratives opposing U.S. policy positions and amplifying geopolitical divisions through low-visibility online content between 2024 and 2026."
+    },
+    "the rapid support forces": {
+      "fr": "Les Rapid Support Forces (RSF) apparaissent dans deux enquêtes documentant des opérations russes en Afrique. Dans l'enquête sur le Soudan, le réseau Politology planifiait de discréditer les négociations de paix menées par les États-Unis en présentant le Quartet comme un prétexte permettant aux RSF de se regrouper. Dans l'enquête sur la logistique libyenne, un avion Wagner a livré des armes aux RSF au camp Chevrolet en avril 2023, établissant un lien direct entre le groupe et l'approvisionnement militaire russe en Afrique du Nord-Est.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1094,
+        "output_tokens": 87
+      },
+      "en": "The Rapid Support Forces appear in investigations documenting Wagner Group's operational networks in Sudan and broader influence operations. In Sudan, the RSF is mentioned as a beneficiary of Russian weapons deliveries via aircraft rotations between Syria and Libya, while simultaneously featuring in Politology network narratives designed to undermine U.S.-led peace processes and portray the Quartet as facilitating RSF regrouping."
+    },
+    "pravda": {
+      "fr": "Pravda apparaît comme un réseau de domaines et de sous-domaines identifié par le watchdog français Viginum, utilisé pour amplifier des contenus désinformationnistes. L'enquête « Down With Trump » documente son rôle dans la circulation rapide de fausses informations via Telegram et X, notamment un faux article attribué à une agence iranienne, relayé en parallèle par Russia Today. « Global Kombat » le décrit comme une menace informationnelle majeure et en rapide évolution contre l'Europe, avec une portée géographique et thématique croissante.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 968,
+        "output_tokens": 84
+      },
+      "en": "Pravda Network functions as a Russian disinformation distribution hub identified by French watchdog Viginum, amplifying fabricated content across multiple platforms and languages, including fake news about Iran. The network has expanded significantly in scope, topics, and targeted countries, positioning itself as a major informational threat against Europe through coordinated circulation on Telegram, X, and affiliated media outlets like Russia Today."
+    },
+    "irgc": {
+      "fr": "Les enquêtes documentent l'implication de l'IRGC dans deux domaines distincts : d'une part, sa présence militaire et logistique en Syrie (activités d'acheminement d'armes, déploiements dans l'est syrien et région de Damas), suivie par un compte de désinformation lié au Wagner via la plateforme X; d'autre part, sa contribution technique à la production de drones d'attaque (Geran-2/Shahed) en Russie, via la participation de cadres du secteur aérospatial de l'IRGC à des délégations en zones franches russes en 2023.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1105,
+        "output_tokens": 100
+      },
+      "en": "The IRGC appears in investigations documenting two distinct operational contexts. In the Politology network investigation, a Wagner-controlled social media account tracked IRGC military activities and logistics operations in Syria, particularly in eastern Syria and Damascus. In the Alabuga report, IRGC aerospace specialists reportedly visited the Russian special economic zone in January 2023 to provide technical expertise for drone production, linking Iranian and Russian hybrid capabilities in the post-sanctions environment."
+    },
+    "shahid kaveh": {
+      "fr": "Shahid Kaveh, groupe de cyberattaque iranien, apparaît dans les enquêtes pour sa responsabilité dans des cyberattaques contre des contrôleurs de réfrigération de supermarchés en France, visant 700 sites de grande distribution. Les enquêtes documentent l'attribution française de cette opération hybride à Shahid Kaveh et aux structures hiérarchiques iraniennes supérieures, s'inscrivant dans une campagne de déstabilisation de l'Europe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1100,
+        "output_tokens": 78
+      },
+      "en": "Shahid Kaveh is an Iranian cyberattack group attributed by France with conducting operations against supermarket refrigeration controllers across 700 major retail sites in France. France assessed that the group executed the attacks under direction from higher-level Iranian state hierarchical structures, based on indicators of compromise discovered subsequently. The group has a documented history of targeting critical infrastructure."
+    },
+    "ibrahim zolfaghari": {
+      "fr": "Ibrahim Zolfaghari, officier de l'armée iranienne et porte-parole du Quartier général central Khatam al-Anbiya, apparaît dans les enquêtes sur les opérations hybrides en Europe via une vidéo diffusée par des organes médiatiques iraniens. Dans ce contexte de cyberattaques attribuées à l'Iran contre des infrastructures françaises, il menace la région de représailles violentes et appelle à la révolte contre les attaques américaines en territoire iranien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1124,
+        "output_tokens": 96
+      },
+      "en": "Ibrahim Zolfaghari, an officer in the Iranian armed forces and spokesperson for Khatam al-Anbiya Central Headquarters, appeared in a masked video posted via Iranian media outlets threatening Europe with violent reprisals and calling for popular uprising against American attacks on Iranian territory. The video was circulated during the CRINK Alliance hybrid warfare campaign in Europe, following cyberattacks on French supermarket refrigeration systems attributed to Iran."
+    },
+    "manuel adorni": {
+      "fr": "En juin 2025, le porte-parole de la présidence argentine Manuel Adorni a annoncé que les services de renseignement avaient identifié un réseau d'agents dirigé par des représentants de Politology opérant pour le compte de la Russie afin de mener des campagnes d'influence en Argentine. Cette révélation, documentée dans les enquêtes Intrusion et Breached, s'inscrit dans le contexte plus large de la divulgation des opérations du réseau Politology en février 2026.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1101,
+        "output_tokens": 102
+      },
+      "en": "Manuel Adorni, Argentina's Presidential spokesman, publicly disclosed in June 2025 that Argentine intelligence services had identified a Politology network operating on behalf of Russia, led by representatives Lev Konstantinovich Andriashvili and Irina Yakovenko, conducting influence campaigns in the country. This disclosure was part of a broader pattern where leaked intelligence about the Politology network's activities prompted official accusations in Argentina, Angola, and the Dominican Republic."
+    },
+    "lev konstantinovich andriashvili": {
+      "fr": "Lev Konstantinovich Andriashvili apparaît comme l'un des deux représentants dirigeants du réseau Politology identifiés par les services de renseignement argentins en juin 2025. Avec son épouse, il a mené des campagnes d'influence pour la Russie en Amérique latine, notamment en Argentine, Angola et République dominicaine, dans le cadre des opérations du groupe Wagner documentées lors du piratage de février 2026.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1130,
+        "output_tokens": 72
+      },
+      "en": "Lev Konstantinovich Andriashvili appears as a co-leader of a Politology influence network identified by Argentine intelligence in June 2025. Operating with his wife across Argentina, Angola, and the Dominican Republic, he directed agents conducting Russian influence campaigns documented in investigations from February 2026 onward."
+    },
+    "irina yakovenko": {
+      "fr": "Irina Yakovenko apparaît dans les enquêtes sur le réseau Politology comme l'épouse de Lev Konstantinovich Andriashvili. En juin 2025, les services de renseignement argentins ont identifié le couple comme dirigeant un réseau d'agents opérant pour la Russie afin de mener des campagnes d'influence, dans un contexte de réorganisation du réseau Politology sous contrôle du renseignement d'État russe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1122,
+        "output_tokens": 65
+      },
+      "en": "Irina Yakovenko appears as a co-leader of a Politology influence network operating for Russia across Latin America. Argentine intelligence identified her and her husband as heading agents conducting influence campaigns in June 2025, while associated operatives faced arrests in Angola and the Dominican Republic in subsequent months."
+    },
+    "dmitry filatov": {
+      "fr": "Dmitry Filatov, cadre de Politology, apparaît dans les enquêtes de février 2026 suite à la fuite de documents sur le réseau d'influence de Wagner. Identifié comme analyste de projet spécial en 2025, il a collaboré avec Alexander Molodiakov sur les opérations d'influence de Politology en Hongrie et figure parmi les deux employés suspectés d'être à l'origine de la compromission de données de l'organisation.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1117,
+        "output_tokens": 85
+      },
+      "en": "Dmitry Filatov was identified as a Special Project Analyst at Politology, the Wagner Group's influence branch, in 2025. Following the February 2026 media revelations about the leaked Politology network, security investigators flagged him and Alexander Molodiakov as potential sources of the breach, noting both had collaborated on the organization's influence operations in Hungary."
+    },
+    "alexander molodiakov": {
+      "fr": "Alexander Molodiakov est directeur de projet chez Politology, la branche d'influence du groupe Wagner. Il apparaît dans les enquêtes de février 2026 comme l'un des deux cadres soupçonnés d'être à l'origine de la fuite de 74 documents internes, aux côtés de Dmitry Filatov, avec lequel il avait collaboré sur les opérations d'influence du réseau en Hongrie.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1122,
+        "output_tokens": 80
+      },
+      "en": "Alexander Molodiakov was a Project Director at Politology, the Wagner Group's influence branch, and worked with Dmitry Filatov on influence operations targeting Hungary. Following the February 2026 media revelations about leaked Politology documents, internal security investigations identified Molodiakov's compromised electronic device as a potential source of the breach."
+    },
+    "zmei prigozhin": {
+      "fr": "En octobre 2026, un collectif de hackers s'identifiant sous le nom « Zmei Prigozhin » a contacté INPACT/AEOW et fourni des centaines de documents compromettant l'infrastructure de Politology, le réseau d'influence historique du groupe Wagner. Ces documents, couvrant principalement 2025 et 2026, révèlent les objectifs et opérations du réseau suite à sa prise de contrôle.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1120,
+        "output_tokens": 89
+      },
+      "en": "Zmei Prigozhin is an unknown hacking team that contacted INPACT/AEOW in October 2026 and provided hundreds of leaked documents from the Politology network, Wagner's historical influence branch. The documents, covering 2025 and 2026, revealed the network's takeover and control, as well as its operational objectives and infrastructure compromises spanning several years."
+    },
+    "media": {
+      "fr": "Media est identifiée comme la branche d'influence historique du groupe Wagner, opérant sous le réseau Politology. Les enquêtes documentent son takeover par le SVR en février 2026 et ses campagnes d'influence internationales menées entre 2025 et 2026, révélées via des documents piratés obtenant par The Continent.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1061,
+        "output_tokens": 94
+      },
+      "en": "Media appears as a designation for the Politology network, the historical influence branch of the Wagner Group, documented in a February 2026 investigation by INPACT/AEOW and consortium partners based on 74 leaked documents. The investigation revealed Politology's international influence campaigns and its takeover by Russia's Foreign Intelligence Service (SVR), with sources stating they targeted Media operations to dismantle the network's expansion."
+    },
+    "the international criminal court": {
+      "fr": "La Cour pénale internationale apparaît dans deux enquêtes comme cible de campagnes de désinformation menées par Politology, la branche d'influence historique du groupe Wagner. Elle figure parmi les institutions internationales directement visées par le réseau à travers des opérations de propagande en Afrique centrale et en Europe, notamment lors de la détention d'un ressortissant américain en Centrafrique en 2024-2026, utilisée pour discréditer les institutions occidentales.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1059,
+        "output_tokens": 81
+      },
+      "en": "The International Criminal Court appears as a target of Politology's disinformation operations, particularly in Europe and Africa. Investigations document how the Wagner-linked network systematically discredits the ICC in its messaging campaigns, notably during the \"Figueira Project\" in the Central African Republic, as part of broader efforts to undermine international institutions and anti-Western narratives."
+    },
+    "sergei lavrov": {
+      "fr": "Sergei Lavrov apparaît dans deux contextes distincts de diplomatie russe en Afrique. En mars 2026, lors d'une réunion avec le ministre kényan des Affaires étrangères, il adopte une position défensive sur le recrutement de citoyens africains dans l'armée russe, affirmant que les engagements sont volontaires et conformes à la loi russe. En juillet 2026, il confirme l'ouverture de la mission diplomatique russe à Lomé, Togo, marquant l'expansion du réseau consulaire russe africain.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1077,
+        "output_tokens": 103
+      },
+      "en": "Sergei Lavrov appears in two investigations documenting Russian diplomatic engagement in Africa between 2025 and 2026. In March 2026, following bilateral discussions with Kenya's Foreign Minister regarding recruitment of African citizens into the Russian Army, Lavrov stated foreign fighters joined voluntarily in compliance with Russian law. In July 2026, he confirmed the opening of a Russian diplomatic mission in Lomé, Togo, as part of Russia's expanded African embassy network."
+    },
+    "max": {
+      "fr": "MAX apparaît dans deux enquêtes relatives aux opérations russes hybrides. D'abord identifié comme plateforme de messagerie utilisée pour le recrutement de ressortissants africains dans l'armée russe, aux côtés de WhatsApp, Telegram et VK, parmi 73 comptes de messagerie documentés. MAX figure également dans l'architecture de censure d'Internet russe, classé comme service autorisé inscrit sur les listes blanches de filtrage régionales, aux côtés de VKontakte et d'autres services gouvernementaux et commerciaux.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1131,
+        "output_tokens": 80
+      },
+      "en": "MAX appears as a Russian messaging platform mentioned in two distinct operational contexts. In recruitment investigations, it is identified among 73 messaging accounts or channels used to disseminate Russian military recruitment content targeting Africans. In internet censorship mapping, MAX is listed as an authorized national messenger included in Russian regional whitelists, indicating its role in infrastructure control during periods of network filtering."
+    },
+    "systema": {
+      "fr": "Systema, service de Radio Free Europe, a collaboré à une enquête sur les opérations du GRU à Madagascar et dans l'océan Indien occidental. L'enquête, publiée en octobre 2025 en versions française et anglaise, documente la nomination de ressortissants russes à des distinctions officielles par la République du Congo en lien avec ces activités de renseignement.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1011,
+        "output_tokens": 61
+      },
+      "en": "Systema, a Radio Free Europe investigative project, collaborated on reporting documenting GRU operations targeting Madagascar and the Western Indian Ocean. The investigation examined Russian influence activities in the region, including the nomination of Russian nationals to the Congo's Order of Merit in October 2025."
+    },
+    "alexei orekhov": {
+      "fr": "Alexei Orekhov apparaît comme directeur de la Direction principale de la coopération militaire internationale (GUMVS) au sein de l'État-major des forces armées russes. Les enquêtes le désignent comme proche collaborateur du général Andrey Averyanov, superviseur du projet Africa Corps, tous deux nommés par décret présidentiel congolais en octobre 2025 dans un contexte d'opérations stratégiques du GRU vers l'océan Indien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1178,
+        "output_tokens": 86
+      },
+      "en": "General Alexei Orekhov, a longtime associate of GRU officer General Andrey Averyanov, serves as Director of the Main Administration for International Military Cooperation (GUMVS) within Russia's General Staff. He was nominated to Congo's Order of Merit in October 2025 alongside other Russian military figures involved in Russia's Africa Corps operations across the continent."
+    },
+    "direction": {
+      "fr": "La Direction principale de la coopération militaire internationale (GUMVS) apparaît comme une structure clé du dispositif militaire russe en Afrique, dirigée par le général Alexei Orekhov qui supervise la coordination des opérations. Par ailleurs, la 4ᵉ Direction du GRU est documentée comme réactivant depuis 2018 d'anciens réseaux soviétiques en Afrique, créant des structures de conseil et d'influence économique aux côtés de la 5ᵉ Direction du FSB pour soutenir les opérations russes du continent.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1259,
+        "output_tokens": 101
+      },
+      "en": "The Direction (GUMVS—Main Directorate of International Military Cooperation) appears as the institutional framework overseeing Russia's Africa Corps operations, with its director coordinating military engagement across the continent. Additionally, the GRU's 4th Directorate is documented coordinating with the FSB's 5th Directorate since 2018 to reactivate Soviet-era networks and establish front companies and consulting firms supporting influence operations in Africa."
+    },
+    "yuri mikheev": {
+      "fr": "Le colonel Yuri Mikheev apparaît dans les enquêtes sur l'offensive du GRU à Madagascar, révélé comme figure centrale des opérations russes dans l'Océan Indien bien que n'ayant jamais été publiquement associé aux actions russes en Afrique auparavant. Son implication dans les efforts d'établissement d'une présence russe à Madagascar est documentée aux côtés du général Alexei Orekhov et du capitaine Anton Papshev dans les décrets de nomination de personnalités russes en octobre 2025.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1163,
+        "output_tokens": 73
+      },
+      "en": "Colonel Yuri Mikheev appeared in investigations documenting GRU operations in Madagascar and the Indian Ocean region. Previously unpublished in connection with Russian African operations, he was identified as a central figure in a new Russian military effort to establish presence in Madagascar, alongside other senior Russian officials nominated to official positions in October 2025."
+    },
+    "anton papshev": {
+      "fr": "Capitaine de vaisseau de la marine russe, Anton Papshev apparaît dans deux enquêtes parallèles (versions française et anglaise) consacrées aux opérations du GRU à Madagascar. Les passages le désignent comme une figure centrale, non secondaire, dans un nouvel effort russe visant à établir une présence à Madagascar, bien qu'il n'ait jamais été publiquement associé aux opérations russes en Afrique avant cette révélation.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1159,
+        "output_tokens": 68
+      },
+      "en": "Navy Captain Anton Papshev, previously undisclosed in connection with Russian African operations, is identified as a central figure in a GRU effort to establish a strategic presence in Madagascar. His role in this initiative, documented in investigations from October 2025, reflects Russian military planning targeting the Western Indian Ocean region."
+    },
+    "denis sassou nguesso": {
+      "fr": "Denis Sassou Nguesso, président de la République du Congo, a bénéficié de services de sécurité fournis directement par Africa Corps depuis au moins janvier 2025, selon les décrets de nomination de responsables russes parus en octobre 2025. Cette présence s'est intensifiée durant la campagne électorale de 2026, documentée par les enquêtes sur les opérations du GRU en Afrique australe et de l'Océan Indien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1184,
+        "output_tokens": 80
+      },
+      "en": "Denis Sassou Nguesso, President of the Republic of Congo, received direct security services from Russia's Africa Corps since at least January 2025, with the organization notably visible during the 2026 electoral campaign. The investigations document this arrangement as part of GRU operations across the continent, with specific mention of decorated Russian military officers overseeing these security provisions."
+    },
+    "michaël randrianirina": {
+      "fr": "Michaël Randrianirina, président de la Refondation de la République de Madagascar, est au centre d'une relation construite par le général Andrey Averyanov d'Africa Corps. Averyanov a participé à des rencontres diplomatiques à Moscou en février 2026, notamment aux côtés du vice-Premier ministre Alexander Novak lors d'une entrevue avec le ministre des Forces armées malgache, établissant ainsi des contacts de haut niveau entre structures russes et autorités malgaches.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1210,
+        "output_tokens": 97
+      },
+      "en": "Michaël Randrianirina, President of the Re-Foundation of the Republic of Madagascar, is documented as the central focus of relationship-building by General Andrey Averyanov of Africa Corps. Averyanov coordinated engagement with Randrianirina as part of GRU operations targeting Madagascar and the Indian Ocean region, with documented high-level diplomatic meetings in Moscow in February 2026 involving Madagascar's armed forces minister."
+    },
+    "alexander novak": {
+      "fr": "Alexander Novak, vice-Premier ministre russe, apparaît dans les enquêtes sur l'offensive du GRU à Madagascar lors d'une rencontre à Moscou le 5 février 2026 avec le ministre malgache des Forces armées Maminirina Ely Razafitombo. Il y côtoie Averyanov, figure centrale du GRU construisant la relation avec le président malgache Michaël Randrianirina, dans le cadre des opérations russes visant à sécuriser une présence stratégique à l'Océan Indien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1197,
+        "output_tokens": 79
+      },
+      "en": "Alexander Novak appears as Deputy Prime Minister of Russia meeting with Madagascar's Minister of Armed Forces in Moscow on 5 February 2026, alongside a GRU operative building relations with Madagascar's political leadership. His presence at this high-level diplomatic engagement documents Russian state involvement in developing military and political ties with Madagascar during the GRU's broader Indian Ocean operations."
+    },
+    "lonu": {
+      "fr": "L'ONU apparaît dans deux contextes distincts. D'abord, comme cadre diplomatique : un officiel russe y a représenté la Russie auprès du Conseil des droits de l'homme à Genève en 2018 et 2019, notamment lors de débats sur la Syrie. Ensuite, au Mali : un rapport de l'ONU a documenté des meurtres commis à Hombori, confirmant des violations imputées aux forces maliennes et aux mercenaires Wagner en 2022.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1234,
+        "output_tokens": 93
+      },
+      "en": "The UN appears in investigations documenting Russian operations in Africa through two distinct contexts: a Russian diplomat's previous position at the Russian Mission to the UN in Geneva, where he spoke at UN Human Rights Council events on Syria in 2018 and 2019; and a UN report confirming killings at Hombori, Mali, cited in documentation of alleged Wagner involvement in mass graves and human rights violations in Mali in 2022."
+    },
+    "académie militaire du ministère de la défense": {
+      "fr": "L'Académie militaire du ministère de la Défense (aussi appelée « Conservatoire » ou unité 22177) apparaît dans deux enquêtes comme institution de formation du GRU pour ses officiers de renseignement, attachés militaires et opérateurs clandestins. Les enquêtes documentent ses liens avec des officiers du GRU déployés ensuite en Afrique (notamment à Madagascar) et en Syrie, ainsi que l'hébergement de personnel dans les complexes résidentiels adjacents.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1331,
+        "output_tokens": 100
+      },
+      "en": "The Military Academy of the Ministry of Defence, known as the \"Conservatoire\" or unit 22177, appears in investigations as a GRU training facility for military intelligence officers, clandestine agents, military attachés and operators, located in Moscow opposite GRU headquarters. Personnel associated with the academy, including officers and administrative staff, have been documented in connection with GRU operations targeting Madagascar and the Indian Ocean region, as well as activities in Syria."
+    },
+    "artemi polochenkov": {
+      "fr": "Artemi Polochenkov est identifié comme un instructeur de l'Africa Corps déployé à Madagascar en avril-mai 2026 pour former les forces armées malgaches. Son identité vérifiée est Artur Zhitsov, qui a documenté son séjour via un compte Telegram utilisant le pseudonyme Artemi Georgiev, avec des photos montrant sa présence sur place aux côtés des militaires malgaches.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1207,
+        "output_tokens": 89
+      },
+      "en": "Artemi Polochenkov is an Africa Corps trainer identified in Madagascar during 2026, operating under the alias \"Artemi Georgiev\" on Telegram. His real identity is Artur Zhitsov. He was documented as part of the training team delivering instruction to Malagasy armed forces in April and May 2026, with photographic evidence of his presence in-country."
+    },
+    "artur zhitsov": {
+      "fr": "Artur Zhitsov a été identifié comme formateur de l'Africa Corps déployé à Madagascar sous l'alias « Artemi Polochenkov ». Présent sur l'île en avril et mai 2026, il a participé à des opérations de formation aux côtés des forces armées malgaches, activité documentée via son compte Telegram sous le pseudonyme « Artemi Georgiev ».",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1223,
+        "output_tokens": 76
+      },
+      "en": "Artur Zhitsov was identified as a member of the Africa Corps training team deployed to Madagascar under the alias \"Artemi Polochenkov\". Telegram evidence shows his presence with Malagasy armed forces in April and May 2026, documenting the GRU-coordinated military training operations in the Indian Ocean region."
+    },
+    "artemi georgiev": {
+      "fr": "Artur Zhitsov, opérant sous les pseudonymes « Artemi Polochenkov » et « Artemi Georgiev », est identifié comme membre d'une équipe de formation du GRU à Madagascar. Des photos publiées sur son compte Telegram le montrent présent à Madagascar en avril et mai 2026, y compris aux côtés des forces armées malgaches. Cette présence documente l'activité de formation et de conseil militaire russe dans la région de l'océan Indien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1236,
+        "output_tokens": 99
+      },
+      "en": "Artemi Georgiev (identified as Artur Zhitsov) appears as a member of a GRU training team in Madagascar, operating under the cover names \"Artemi Polochenkov\" and \"Artemi Georgiev\". His Telegram account documented his presence in Madagascar in April and May 2026, including photographs with Malagasy armed forces personnel, linking him to Russian military advisory operations in the Indian Ocean region."
+    },
+    "alice ndiaye": {
+      "fr": "Alice N'Diaye apparaît comme ministre malgache des Affaires étrangères dans deux enquêtes parallèles (FR et EN) consacrées aux opérations du GRU à Madagascar. Le 27 avril 2026, elle a conduit une délégation officielle accompagnée de responsables de l'ambassade de Russie pour visiter le site de la SECREN, une entreprise de construction et maintenance navale basée à Antsiranana au port de Diego-Suarez, dans le contexte des intérêts russes en matière de hubs logistiques et d'accès portuaire dans l'océan Indien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1193,
+        "output_tokens": 84
+      },
+      "en": "Alice N'Diaye, Malagasy Foreign Minister, led an official delegation on 27 April 2026 to visit SECREN, a naval construction and maintenance facility in Diego-Suarez, Northern Madagascar, accompanied by Russian Embassy officials. The visit occurred within the context of documented Russian efforts to establish naval logistics infrastructure and port access in Madagascar for its shadow fleet operations."
+    },
+    "guilot ramilison": {
+      "fr": "Guilot Ramilison dirige la State Procurement of Madagascar (SPM), entité publique créée par loi en juillet 2026 pour centraliser l'importation de carburant à Madagascar, marquant un changement majeur dans la gestion des approvisionnements énergétiques. Cette restructuration intervient dans le contexte du rapprochement annoncé entre Madagascar et les sociétés énergétiques russes Gazprom et Rosneft, documenté par les enquêtes du GRU en Océan Indien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1212,
+        "output_tokens": 86
+      },
+      "en": "Guilot Ramilison was appointed director of the State Procurement of Madagascar (SPM), a newly created state-controlled entity established by law on July 1st to centralize fuel imports. This reorganization replaced the previous private consortium system that had operated for 25 years, coinciding with Madagascar's publicly announced openness to Russian energy companies Gazprom and Rosneft."
+    },
+    "axian group": {
+      "fr": "Axian Group figure comme l'une des quatre entreprises privées composant le Groupement Pétrolier de Madagascar depuis 25 ans, aux côtés de TotalEnergies, Vitol SA/Vivo Energy et Rubis Énergie/Galana. Son implication est mentionnée dans le contexte d'une réforme de la gestion des importations de carburant à Madagascar, où le passage du consortium privé à une entité publique soulève des préoccupations concernant d'éventuels approvisionnements auprès d'entités russes sanctionnées.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1187,
+        "output_tokens": 101
+      },
+      "en": "Axian Group appears as a private company member of Madagascar's Groupement Pétrolier de Madagascar (GPM), which managed fuel imports for 25 years alongside TotalEnergies, Vitol SA/Vivo Energy, and Rubis Énergie/Galana. The investigations document concerns that replacement of this private consortium with a new public entity could enable purchases from Russian sanctioned entities, creating compliance risks for sector stakeholders."
+    },
+    "gpm": {
+      "fr": "Le GPM, nouvelle entité publique malgache créée en août 2026, apparaît dans les enquêtes sur les opérations du GRU à Madagascar comme un acteur potentiellement vulnérable aux approvisionnements en carburant auprès d'entités russes sanctionnées, créant des risques de conformité pour le secteur pétrolier. L'organisation n'a pas répondu aux demandes de commentaires des enquêteurs concernant ses pratiques d'approvisionnement et ses premiers contrats avec Sahara Energy.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1179,
+        "output_tokens": 63
+      },
+      "en": "GPM is a new public entity in Madagascar established in August 2026 to manage fuel supply, initially procuring diesel through Sahara Energy. Analysts flagged potential compliance risks if GPM sourced fuel from Russian sanctioned entities, though GPM declined to comment on these concerns."
+    },
+    "sund": {
+      "fr": "Le navire SUND 1 a effectué une livraison de 64 000 tonnes de diesel le 12 août 2026 depuis le terminal pétrolier de Qinglanshan en Chine vers Madagascar, destinée à approvisionner la JIRAMA, la compagnie publique malgache de services collectifs. Cette opération s'inscrit dans un nouveau système d'approvisionnement en carburant mis en place en août 2026 impliquant Sahara Energy, un acteur pétrolier nigérian, documenté dans les enquêtes sur les opérations du GRU à Madagascar.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1195,
+        "output_tokens": 98
+      },
+      "en": "SUND 1 is a vessel used in August 2026 to deliver fuel shipments to Madagascar's public utility company JIRAM, transporting 64,000 tonnes of diesel from the Qinglanshan Oil Terminal in China as part of a fuel supply system implemented that month. The ship appears in investigations documenting GRU-linked fuel procurement operations in the Indian Ocean region, coordinated through Nigerian oil trader Sahara Energy."
+    },
+    "crea": {
+      "fr": "CREA apparaît comme source d'analyse des flux énergétiques dans les enquêtes sur l'influence du GRU à Madagascar. L'organisation est citée pour ses données sur l'approvisionnement en pétrole brut de la raffinerie indienne de Jamnagar, documentant que 35 % de ses flux provenaient de Russie au cours d'une période de trois mois, dans le contexte d'importations de carburant destinées à l'infrastructure énergétique malgache.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1189,
+        "output_tokens": 75
+      },
+      "en": "CREA is cited as a source for analysis of fuel supply chains to Madagascar. The investigations reference CREA data documenting that 35% of crude oil feedstock supplied to the Indian Jamnagar refinery (which delivered fuel to Madagascar's public utility JIRAMA) originated from Russia during a three-month period in 2025."
+    },
+    "arus": {
+      "fr": "Arus, entreprise russe d'ingénierie industrielle, apparaît dans les enquêtes sur l'activité du GRU à Madagascar. En novembre 2025, elle a signé un contrat avec le ministère malgache de l'Énergie et des Hydrocarbures pour une solution énergétique de 30 MW, accompagné d'un accord de coopération incluant la formation de spécialistes malgaches en Russie et la mise en œuvre de projets solaires, hydrauliques et de distribution.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1168,
+        "output_tokens": 98
+      },
+      "en": "Arus, a Russian industrial engineering company, signed a contract with Madagascar's Ministry of Energy and Hydrocarbures in November 2025 for a 30 MW power solution and a broader cooperation agreement covering training of Malagasy specialists in Russia and implementation of solar, hydro, and distribution projects. The company appears in investigations documenting Russia's economic and strategic penetration of Madagascar as part of broader GRU operations targeting Indian Ocean access."
+    },
+    "russmada": {
+      "fr": "RUSSMADA est un programme lancé sur la Radio nationale malgache (RNM) par African Initiative en soutien à sa campagne de diplomatie culturelle à Madagascar. Le programme s'inscrit dans un ensemble d'initiatives ciblant les jeunes malgaches et coordonnées avec des rencontres officielles entre l'ambassadeur russe et les responsables des médias nationaux malgaches en juin 2026.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1164,
+        "output_tokens": 79
+      },
+      "en": "RUSSMADA is a radio program launched on Malagasy National Radio as part of African Initiative's multi-pronged campaign in Madagascar, targeting young audiences alongside academic prizes, sports training, and media support initiatives. The program was established following June 2026 discussions between the Russian Ambassador and African Initiative representatives with Madagascar's national television and radio authorities regarding broader cooperation."
+    },
+    "stéphanie bachra": {
+      "fr": "Stéphanie Bachra, chanteuse malgache, apparaît dans les enquêtes sur l'offensive du GRU à Madagascar aux côtés d'African Initiative lors d'événements publics incluant une célébration de Pâques. Sa participation à ces manifestations s'inscrit dans la stratégie d'influence de l'organisation, qui cultive une image d'accessibilité en s'associant à des célébrités locales pour légitimer sa présence sur l'île.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1186,
+        "output_tokens": 81
+      },
+      "en": "Singer Stéphanie Bachra appeared alongside African Initiative, the GRU-linked organization conducting influence operations in Madagascar, at Easter celebrations documented in photos shared by the organization's local branch. These appearances were part of African Initiative's broader visibility campaign in Madagascar, which included public events, billboards, and ceremonies designed to cultivate an approachable image in the country."
+    },
+    "tatiana mandrykina": {
+      "fr": "Tatiana Mandrykina apparaît comme responsable du Centre de jeunesse SHUM aux côtés de Dmitri Ivanov. Les deux ont signé les certificats de participation d'une « académie de communication stratégique » organisée par African Initiative à Madagascar, programme documenté dans le contexte des opérations d'influence du GRU visant à mobiliser les influenceurs locaux après les événements politiques d'octobre 2025.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1138,
+        "output_tokens": 81
+      },
+      "en": "Tatiana Mandrykina served as an official of the World Youth Festival and SHUM Youth Centre, roles used to organize a \"strategic communications academy\" in Madagascar under the African Initiative banner during 2025. She co-signed certificates of participation alongside Dmitry Ivanov, positioning these training activities within documented GRU influence operations targeting the Indian Ocean region."
+    },
+    "les amis de la russie": {
+      "fr": "Les Amis de la Russie à Madagascar (ARM) apparaît dans deux enquêtes sur les opérations d'influence du GRU à Madagascar. L'organisation, fondée par Richard Rakotonirina, mobilise des événements bilatéraux et a intensifié le recrutement de jeunes femmes malgaches pour le complexe industriel d'Alabuga. En novembre 2024, une délégation d'Alabuga a signé un mémorandum de coopération avec ARM et organisé des séances de présentation destinées aux candidats potentiels.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1265,
+        "output_tokens": 82
+      },
+      "en": "Les Amis De la Russie à Madagascar (ARM) is a bilateral organization that Russia has revitalized as part of its strategic outreach operations. The organization organizes bilateral events and initiatives while serving as a key partner for Russian recruitment efforts, including hosting an Alabuga industrial site delegation in November 2024 to present economic opportunities to potential Malagasy participants."
+    },
+    "arm": {
+      "fr": "ARM (Les Amis de la Russie à Madagascar) est une organisation bilatérale de longue date mobilisée par la Russie pour renforcer ses relations à Madagascar. Elle s'est concentrée sur le recrutement de jeunes femmes malgaches pour Alabuga, le site industriel de Kazan, notamment via une délégation visitée en novembre 2024 qui a signé un mémorandum de coopération et organisé des événements de présentation aux participants potentiels.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1253,
+        "output_tokens": 98
+      },
+      "en": "ARM (Les Amis de la Russie à Madagascar) is a bilateral civil society organization revitalized by Russian authorities to coordinate influence operations in Madagascar. It has organized recruitment campaigns targeting young Malagasy women for employment at Alabuga, Russia's industrial site in Kazan, and signed a cooperation memorandum with Alabuga delegations visiting the country in late 2024, serving as a key channel for Russian economic and diplomatic engagement."
+    },
+    "richard rakotonirina": {
+      "fr": "Richard Rakotonirina a fondé l'organisation bilatérale « Les Amis de la Russie à Madagascar / Amis Russes Madagascar (ARM) », documentée dans les enquêtes sur les opérations du GRU à Madagascar. Cette organisation organise des événements bilatéraux et s'est concentrée sur le recrutement de jeunes femmes malgaches pour Alabuga, le site industriel de Kazan produisant des drones pour la guerre en Ukraine.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1153,
+        "output_tokens": 84
+      },
+      "en": "Richard Rakotonirina founded the \"Friends of Russia in Madagascar\" (ARM), a bilateral organization that Russia revitalized as part of its broader engagement strategy on the island. The organization participates in bilateral events and initiatives while increasingly focusing on recruiting young Malagasy women for Alabuga, the industrial site in Kazan that manufactures drones for Russia's operations in Ukraine."
+    },
+    "georgy maximov": {
+      "fr": "Georgy Maximov, chef du département missionnaire de l'Exarchat patriarcal d'Afrique, apparaît dans les enquêtes sur l'influence du GRU à Madagascar comme acteur religieux intégré aux opérations d'influence russes. Le 24 mai 2026, il a célébré un office religieux pour les troupes d'Africa Corps à la base d'Ivato à Madagascar, illustrant le rôle de l'Église orthodoxe russe comme vecteur d'influence préexistant en soutien aux opérations militaires russes.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1209,
+        "output_tokens": 94
+      },
+      "en": "Father Georgy Maximov, head of the missionary department of the Patriarchal Exarchate of Africa, conducted a religious service for Africa Corps troops stationed at Ivato base in Madagascar on 24 May 2026. This operation reflects the Russian Orthodox Church's role as a vector of GRU influence in Madagascar, with the Church training local Malagasy clergy and maintaining institutional presence across the Indian Ocean region."
+    },
+    "mamitiana rajaonarison": {
+      "fr": "Mamitiana Rajaonarison est présenté comme une figure politique malgache clé dans l'approfondissement des liens de Madagascar avec la Russie. Avant sa nomination en tant que premier ministre fin 2025, il a dirigé la SAMIFIN, l'unité de renseignement financier du pays, ce qui lui confère une connaissance approfondie du système de contrôle financier national.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1206,
+        "output_tokens": 88
+      },
+      "en": "Mamitiana Rajaonarison appears as a key political figure advancing Madagascar's ties with Russia. Before becoming prime minister in late 2025, he headed SAMIFIN, Madagascar's financial intelligence unit, providing him knowledge of the country's financial oversight system. Investigations document him among prominent Madagascan politicians supporting strengthened Russian relations and his role in the new government formed in 2025."
+    },
+    "eulalie yvette bodosoa": {
+      "fr": "Eulalie Yvette Bodosoa figure parmi les personnalités politiques malgaches identifiées dans les enquêtes du GRU en Océan Indien comme soutenant le renforcement des liens avec la Russie. Elle apparaît aux côtés d'autres figures pro-Moscou à Madagascar dans les analyses de l'influence russe sur la scène politique locale, sans que son rôle spécifique ne soit détaillé dans les passages disponibles.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1249,
+        "output_tokens": 70
+      },
+      "en": "Eulalie Yvette Bodosoa appears in investigations documenting Russian influence operations in Madagascar as one of several Malagasy political figures identified as strongly supporting deepened ties with Russia. She is listed among pro-Moscow personalities in the context of GRU efforts to secure strategic access to the Indian Ocean region."
+    },
+    "mahazaka solofonantenaina": {
+      "fr": "Mahazaka Solofonantenaina est identifiée comme l'une des personnalités politiques malgaches soutenant fermement le renforcement des liens avec la Russie, selon l'enquête du GRU sur Madagascar. Elle apparaît aux côtés d'autres figures pro-Moscou dans une analyse des appuis politiques locaux aux intérêts russes dans la région de l'Océan Indien, sans que son rôle spécifique soit détaillé dans les passages consultés.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1249,
+        "output_tokens": 73
+      },
+      "en": "Mahazaka Solofonantenaina is identified in investigations of GRU operations in Madagascar as a Malagasy political figure supporting deepened ties with Russia, appearing in a visual grouping of pro-Moscow personalities within Madagascar's political establishment. The investigations provide no additional details on his specific role or activities beyond this classification."
+    },
+    "marius vizer": {
+      "fr": "Marius Vizer apparaît dans les enquêtes sur Madagascar comme un intermédiaire des réseaux d'influence russes via le judo. Les passages le décrivent comme proche de Vladimir Poutine et en relation avec Siteny Randrianasoloniaiko, président du Parlement national malgache et président de l'Union africaine de judo, sugérant un canal d'accès du GRU aux élites politiques malgaches par les structures sportives internationales.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1229,
+        "output_tokens": 86
+      },
+      "en": "Marius Vizer appears in investigations on Russian GRU operations in Madagascar as a figure connected to Vladimir Putin through judo networks. He is documented as being close to Siteny Randrianasoloniaiko, the head of Madagascar's National Parliament and President of the African Judo Union, linking judo-based influence channels to Moscow's strategic interests in the Indian Ocean region."
+    },
+    "samifin": {
+      "fr": "SAMIFIN est la cellule de renseignement financier de Madagascar, dirigée à partir de 2021 par Mamitiana Rajaonarison. Cette institution apparaît dans les enquêtes sur l'influence du GRU à Madagascar comme un élément clé du rapprochement russo-malgache, Rajaonarison ayant utilisé sa connaissance approfondie du système de surveillance financière national avant sa nomination à la tête du gouvernement fin 2025.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1181,
+        "output_tokens": 87
+      },
+      "en": "SAMIFIN, Madagascar's financial intelligence unit, appears in investigations documenting GRU influence operations targeting the Indian Ocean region. The organization is mentioned in connection with Mamitiana Rajaonarison, who headed SAMIFIN from 2021 before becoming Prime Minister in late 2025, positioning him to leverage deep knowledge of Madagascar's financial oversight system within Russian-aligned governance structures."
+    },
+    "gafi": {
+      "fr": "Le GAFI apparaît dans les enquêtes comme cadre de conformité financière internationale : Madagascar aurait amélioré sa gouvernance financière et sa conformité aux recommandations du GAFI sous la direction de son autorité de lutte contre le blanchiment. Aux Émirats arabes unis, le GAFI a classé le pays en liste grise en mars 2022 pour lacunes dans les régimes de lutte contre le blanchiment d'argent et le financement du terrorisme, contexte pertinent aux activités de Diamville.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1222,
+        "output_tokens": 93
+      },
+      "en": "The Financial Action Task Force (GAFI) appears in investigations as the international standards-setting body for anti-money laundering and counter-terrorist financing compliance. Madagascar's financial intelligence unit head improved the country's governance alignment with GAFI recommendations before 2025, while the UAE's placement on GAFI's grey list in March 2022 is cited in analysis of potential money laundering vulnerabilities relevant to diamond export networks."
+    },
+    "hasina andriamanjato": {
+      "fr": "Ny Hasina Andriamanjato apparaît dans les enquêtes sur l'influence du GRU à Madagascar comme une figure politique proche de l'ancien président Rajoelina, ayant participé à son accession au pouvoir en 2009 et servi ministre des Affaires étrangères. Nommé ambassadeur auprès de la Russie en mai 2026, il est identifié comme l'un des personnalités malgaches défendant un renforcement des liens avec Moscou.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1210,
+        "output_tokens": 85
+      },
+      "en": "Ny Hasina Andriamanjato appears as a prominent Malagasy political figure aligned with Russian interests. He is identified as part of former President Rajoelina's inner circle and served as Foreign Minister in his first government; in May 2026, he was appointed Ambassador to Russia, positioning him among key Malagasy personalities documented as supporting closer ties with Moscow."
+    },
+    "liva velondrazana": {
+      "fr": "Liva Velondrazana apparaît dans deux enquêtes du AEOW (versions française et anglaise) consacrées aux opérations du GRU à Madagascar. Elle figure parmi un groupe de personnalités politiques malgaches documentées comme soutenant fermement le renforcement des liens avec la Russie, sans détail spécifique sur ses activités ou son rôle dans les opérations d'influence du renseignement russe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1241,
+        "output_tokens": 76
+      },
+      "en": "Liva Velondrazana appears in investigations of GRU operations in Madagascar as one of several Malagasy political figures documented as supporting strengthened ties with Russia. The investigations identify her as part of a network of local politicians aligned with Moscow's interests in the Indian Ocean region, though her specific role or activities are not detailed in the passages."
+    },
+    "gemcorp capital llp": {
+      "fr": "Gemcorp Capital LLP figure dans les enquêtes sur l'offensive du GRU à Madagascar, mentionnée comme signataire d'un accord-cadre de financement du commerce Russie-Afrique en octobre 2019. Aux côtés de Sberbank, du Centre russe des exportations et du groupe VEB.RF, cette structure a participé à la création d'un mécanisme de financement de 5 milliards de dollars destiné à soutenir les ventes russes en Afrique dans les secteurs de l'énergie, de la santé, de la chimie, de l'éducation et de l'agriculture.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1175,
+        "output_tokens": 93
+      },
+      "en": "Gemcorp Capital LLP signed a framework agreement in October 2019 at the Russia-Africa Forum alongside Sberbank, the Russian Export Center JSC, and VEB.RF Group to establish a trade finance mechanism supporting Russian goods sales to African countries. The five-billion-dollar facility targeted energy, health, chemical, education, and agriculture sectors, positioning it as potential financing infrastructure for Russian operations in Africa including Madagascar."
+    },
+    "george voloshin": {
+      "fr": "George Voloshin, expert en sanctions internationales, intervient dans les enquêtes sur les opérations du GRU à Madagascar pour analyser les capacités de la banque russe Sber à contourner les sanctions occidentales. Il explique comment Sber pourrait conclure des accords bilatéraux avec Madagascar à condition d'éviter les infrastructures occidentales, et détaille les exemptions relatives aux équipements médicaux et aux fournitures humanitaires.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1150,
+        "output_tokens": 75
+      },
+      "en": "George Voloshin appears as an international sanctions expert in investigations on GRU operations and Russian economic engagement in Madagascar. He provides analysis on how Sber, a sanctioned Russian bank, can conduct bilateral agreements with Madagascar while circumventing Western infrastructure restrictions imposed by the US, EU, and UK, and discusses exemptions for medical equipment transfers."
+    },
+    "roman medvedev": {
+      "fr": "Roman Medvedev, responsable fintech de Sberbank chargé du développement commercial de Sber en Afrique, apparaît dans les enquêtes sur Madagascar comme négociateur probable d'un accord de partenariat entre Sberbank et le gouvernement malgache en 2026. Son profil LinkedIn documente sa présence à Madagascar fin 2025/début 2026, période précédant la signature du partenariat avec le Premier ministre Rajaonarison à Moscou en avril 2026.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1188,
+        "output_tokens": 87
+      },
+      "en": "Roman Medvedev appears as Sberbank's fintech lead overseeing the bank's business development in Africa. Investigations document his presence in Madagascar in late 2025/early 2026, where he likely negotiated a commercial partnership between Sberbank and the Madagascan government signed in April 2026, positioning the Russian financial institution within Indian Ocean geopolitical competition."
+    },
+    "bison agro machinery": {
+      "fr": "Bison Agro Machinery, filiale zimbabwéenne d'Aftrade exploitant des centres de maintenance et de formation pour équipements agricoles, a accueilli en août 2024 le président malgache Andry Rajoelina. Cette visite s'inscrivait dans un processus de rapprochement culminant avec la signature d'un contrat d'Aftrade avec Madagascar en 2025, documenté dans les enquêtes sur les opérations du GRU visant à renforcer l'influence russe dans l'océan Indien occidental.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1208,
+        "output_tokens": 89
+      },
+      "en": "Bison Agro Machinery, a Zimbabwe-based subsidiary of Aftrade operating agricultural equipment maintenance and training centers, hosted Madagascar's President Andry Rajoelina in August 2024. This visit preceded a contract award to Aftrade by Madagascar's government in 2025, documented as part of a broader Russian intelligence (GRU) engagement strategy in the Indian Ocean region."
+    },
+    "ilan shor": {
+      "fr": "Ilan Shor apparaît dans les enquêtes sur l'offensive du GRU à Madagascar comme figure associée à l'architecture financière russe alternative. Igor Khimitch, décrit comme son proche associé, représente A7 LLC, la société structurant cette architecture financière, et s'est rendu à Madagascar simultanément avec des représentants du renseignement militaire russe et de Promsvyazbank, une banque sanctionnée au service du complexe militaro-industriel.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1202,
+        "output_tokens": 94
+      },
+      "en": "Ilan Shor is identified as a close associate of Igor Khimich, who represents A7 LLC, a company described as central to Russia's alternative financial architecture. The investigations document Khimich's October 2025 visit to Madagascar alongside other Russian financial operatives, coinciding with GRU activities in the Indian Ocean region, though Shor's direct involvement in this operation is not detailed in the passages."
+    },
+    "a7 llc": {
+      "fr": "A7 LLC est présentée dans les enquêtes sur Madagascar comme la société à l'origine de l'architecture financière alternative de la Russie. Igor Khimitch, associé d'Ilan Shor, la représente lors d'une visite à Madagascar en 2025 coïncidant avec celle d'autres acteurs russes du complexe militaro-industriel, dans un contexte d'opérations du GRU visant à renforcer l'accès russe à l'Océan Indien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1199,
+        "output_tokens": 95
+      },
+      "en": "A7 LLC appears as a key entity in Russia's financial infrastructure operations targeting Madagascar and the Indian Ocean region. The organization, described as behind Russia's alternative financial architecture, was represented during a 2025 visit to Madagascar by Igor Khimich, a close associate of Ilan Shor, coinciding with visits by other sanctioned Russian bankers to the island, suggesting coordinated efforts to establish financial networks in the strategic theater."
+    },
+    "zafer air": {
+      "fr": "Zafer Air apparaît comme opérateur aérien utilisé pour les déplacements de personnel du GRU et d'Africa Corps. Le 7 juillet 2026, l'aircraft Zafer Air (TC-ALG), un Gulfstream G550, a assuré un vol des Seychelles vers Madagascar transportant des officiers russes impliqués dans les opérations du GRU dans l'océan Indien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1203,
+        "output_tokens": 76
+      },
+      "en": "Zafer Air operated a Gulfstream G550 aircraft (TC-ALG) used for transport between the Seychelles and Madagascar in July 2026, carrying individuals connected to Russian military intelligence operations in the Indian Ocean region. Flight records document the aircraft's movement in coordination with GRU and Africa Corps personnel involved in operational activities."
+    },
+    "tc-alg": {
+      "fr": "TC-ALG est un immatriculation d'aéronef (Gulfstream G550) utilisé par Zafer Air pour un vol reliant les Seychelles à Madagascar le 7 juillet 2026, transportant des personnels liés au GRU et à Africa Corps. Les documents de vol montrent que cet appareil était impliqué dans les déplacements de cadres opérationnels du dispositif russe dans la région de l'océan Indien.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1204,
+        "output_tokens": 90
+      },
+      "en": "TC-ALG is a Zafer Air flight registration documented in investigations of GRU operations in the Indian Ocean region. On 7 July 2026, flight records show it operated a Gulfstream G550 service from the Seychelles to Madagascar, carrying individuals linked to Africa Corps/GRU operations, including an identified GRU captain involved in the organization's presence on the island."
+    },
+    "cir": {
+      "fr": "CIR a documenté la présence de figures liées à Africa Corps à Madagascar et au Nigeria, identifiant un chevauchement géographique récurrent avec les activités d'expansion d'A7 et la présence de Zingman. Ces observations soulèvent des questions sur une possible coordination de leurs activités dans le cadre d'un dispositif de financement destiné à contourner les sanctions liées à la présence russe en Afrique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1156,
+        "output_tokens": 86
+      },
+      "en": "CIR reported on the presence of Africa Corps-linked figures in Nigeria and Madagascar, documenting a geographic overlap between Zingman's presence, A7's expansion, and Africa Corps operatives. This recurrent pattern across multiple African countries raised questions about potential coordination of activities as part of a broader sanctions-evasion financing effort linked to Russian operations in Africa, though no formal relationship was established."
+    },
+    "the armed forces": {
+      "fr": "Les Forces armées de Madagascar apparaissent dans une enquête sur l'influence du GRU, notamment via une rencontre en février 2026 entre le Ministre des Forces armées malgache et des représentants russes en Moscou. Les Forces armées du Yémen sont mentionnées dans une enquête sur les opérations hybrides, en tant qu'institution autorité de commandement pour le Centre de coordination des opérations humanitaires établi à Sanaa en 2024.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1089,
+        "output_tokens": 87
+      },
+      "en": "Madagascar's Minister of the Armed Forces met with Russian officials including a GRU-connected figure in Moscow in February 2026, part of broader diplomatic engagement between Russia and the Madagascan government. In Yemen, the Houthis' Supreme Commander established a Humanitarian Operations Coordination Centre affiliated with his office, formally tasked with civilian protection in military theaters across land, sea, and air operations."
+    },
+    "church": {
+      "fr": "L'Église orthodoxe russe apparaît dans les enquêtes comme un vecteur de soft power russe en Afrique, particulièrement à Madagascar, où elle est mobilisée dans le cadre des stratégies d'influence diplomatique et culturelle. Les enquêtes documentent également des opérations de désinformation ciblant les groupes chrétiens non-orthodoxes (catholiques notamment) en Afrique, présentés par des canaux contrôlés par le SVR comme des agents occidentaux.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1103,
+        "output_tokens": 69
+      },
+      "en": "The Russian Orthodox Church appears as a component of Russia's soft power strategy in Madagascar, promoted alongside cultural diplomacy initiatives. Separately, investigations document Russian information warfare networks using disinformation to delegitimize the Catholic Church and other non-Orthodox Christian groups in Africa, portraying them as Western agents in hybrid influence operations."
+    },
+    "mikhail britnev": {
+      "fr": "Le Mikhail Britnev, navire de fret sous sanctions internationales, s'est amarré à Lomé le 9 juillet 2026, marquant l'activation opérationnelle du partenariat russo-togolais de sécurité formalisé en 2025. Son passage a précédé un convoi blindé vers le Mali le 23 juillet, établissant un corridor logistique Lomé–Bamako pour soutenir les opérations russes en Afrique de l'Ouest.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1194,
+        "output_tokens": 121
+      },
+      "en": "The sanctioned cargo ship Mikhail Britnev docked in Lomé on 9 July 2026, followed by an armoured convoy heading toward Mali on 23 July, establishing a Lomé–Bamako logistics corridor. This vessel's arrival marked the operationalization of Russia-Togo military cooperation agreements signed in March–April 2025 and ratified by the Russian Duma in October 2025, which included provisions for joint exercises, training, intelligence sharing, and reciprocal use of military port facilities."
+    },
+    "faure gnassingbé": {
+      "fr": "Faure Gnassingbé apparaît dans les enquêtes sur le rapprochement russo-togolais comme acteur clé du début de ce partenariat : son déplacement en Russie en 2019 est documenté comme l'un des premiers contacts de haut niveau entre Togo et la Russie, avant l'accélération du partenariat de sécurité entre mars 2025 et juillet 2026. Ces deux enquêtes (version anglaise et française) traitent de la transformation de la relation diplomatique dormante entre Moscou et Lomé en un accord de sécurité formalisé avec composante logistique et maritime.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1238,
+        "output_tokens": 78
+      },
+      "en": "Gnassingbé visited Russia in 2019, marking early contact in what would develop into a Russia-Togo security partnership. Between 2024 and 2026, Russian officials conducted multiple diplomatic visits to Lomé, culminating in the establishment of resident embassies and a ratified security framework with maritime and logistical components."
+    },
+    "yunusbek yevkurov": {
+      "fr": "Yunusbek Yevkurov, vice-ministre russe, s'est rendu à Lomé en novembre 2024 aux côtés du lieutenant-général Andrei Averyanov pour des discussions avec le ministère togolais de l'Économie, dans le contexte de la formalisation du partenariat de sécurité russo-togolais. Cette visite s'inscrit dans une série de contacts diplomatiques et militaires qui ont transformé la relation bilatérale entre la Russie et le Togo, entre mars 2025 et juillet 2026, en une coopération institutionnalisée avec base juridique et composante logistique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1244,
+        "output_tokens": 110
+      },
+      "en": "Yunusbek Yevkurov, Deputy Minister, visited Lomé in November 2024 alongside Lieutenant-General Andrei Averyanov to meet with Togo's Ministry of Economy, as part of Russia's escalating diplomatic engagement with Togo. This visit formed part of a broader sequence of high-level contacts between Moscow and Togo that culminated in a reciprocal embassy opening and security partnership ratified between March 2025 and July 2026."
+    },
+    "ais": {
+      "fr": "L'AIS (Automatic Identification System) apparaît dans deux enquêtes comme outil de suivi des mouvements maritimes impliqués dans les réseaux logistiques russes. Dans « The Lomé Lock », le désactivation de l'AIS du cargo Mikhail Britnev lors de son voyage vers le Togo en juin-juillet 2026 est documentée comme technique d'occultation. Dans « Sailing Sanctions », l'exploitation de données AIS combinées à des images satellitaires permet de documenter les contournements des sanctions, incluant la désactivation ou manipulation des signaux AIS pour poursuivre les exportations nord-coréennes.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1173,
+        "output_tokens": 103
+      },
+      "en": "AIS (Automatic Identification System) tracking data appears in two distinct contexts: monitoring Russian military cargo shipments to West Africa, particularly the US-sanctioned vessel Mikhail Britnev's July 2026 transit to Togo with intentional AIS blackouts during transit, and documenting North Korean mineral export evasion networks where AIS manipulation and disabling are documented as key sanctions-circumvention techniques employed alongside satellite imagery and open-source analysis."
+    },
+    "aleksandr shabalin": {
+      "fr": "Le navire de guerre russe Aleksandr Shabalin a assuré l'escorte militaire du cargo Mikhail Britnev depuis le port de Baltiysk en Russie jusqu'au port de Lomé au Togo entre juin et juillet 2026. Cette opération maritime s'inscrit dans le corridor logistique russo-togolais établi pour acheminer du matériel militaire vers le Mali via le Burkina Faso, avec une partie du voyage effectuée sans activation du système de positionnement AIS.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1240,
+        "output_tokens": 105
+      },
+      "en": "The Aleksandr Shabalin is a Russian warship that provided military escort to the US-sanctioned cargo ship Mikhail Britnev during its voyage from Baltiysk to Togo in June 2026, with part of the journey conducted with AIS switched off. The escort operation facilitated the delivery of military vehicles to Lomé port, which were subsequently transported to Mali via Burkina Faso as part of Russia's logistics network in West Africa."
+    },
+    "niampourma": {
+      "fr": "Niampourma accueille une base du 4ème régiment d'infanterie togolais où la Russie a déployé environ 300 militaires depuis janvier 2026, dont 200 combattants. L'aéroport de Niampourma a servi de point d'escale pour les vols russes entre la Russie, le Mali et le Togo entre mars 2025 et juillet 2026, formant un élément clé de la logistique russe en Afrique de l'Ouest.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1168,
+        "output_tokens": 80
+      },
+      "en": "Niampourma served as a Russian military deployment hub in Togo from January 2026 onwards, hosting approximately 200 fighters stationed at the 4th Infantry Regiment base. The location also functioned as an air transit point for Russian logistics, with initial deployments involving flights connecting Russia, Mali, and Togo via Niampourma airport."
+    },
+    "the alliance of sahel states": {
+      "fr": "L'Alliance des États du Sahel (AES) apparaît dans les enquêtes comme un cadre géopolitique régional composé du Mali, du Burkina Faso et du Niger, où la Russie maintient des troupes déployées sous la bannière de l'Africa Corps et poursuit des ambitions d'exploitation économique. Les passages documentent également des revendications russes concernant l'implication dans la création de cette confédération, avec des objectifs d'établir une ceinture anti-occidentale en Afrique de l'Ouest.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1083,
+        "output_tokens": 107
+      },
+      "en": "The Alliance of Sahel States (comprising Mali, Burkina Faso, and Niger) appears as a regional bloc where Moscow maintains troop deployments under the Africa Corps banner and pursues economic exploitation objectives, particularly in mining. Togo, though not a member, has entered the AES functional orbit and opened public debate on membership in January 2025, while investigations attribute strategic influence over the AES formation to Russian actors seeking to establish an anti-Western regional alignment since 2021."
+    },
+    "robert dussey": {
+      "fr": "Robert Dussey apparaît dans les enquêtes sur le Togo comme figure politique togolaise intervenant dans le débat sur l'adhésion à l'Alliance des États du Sahel. En janvier 2025, il qualifie cette adhésion de « pas impossible », participant ainsi à l'ouverture d'une discussion publique qui précède la stratégie Togo-Sahel 2026-2028 incluant coopération sécuritaire et partage de renseignement.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1199,
+        "output_tokens": 95
+      },
+      "en": "Robert Dussey is cited in connection with Togo's potential alignment with the Alliance of Sahel States (AES). In January 2025, he characterized AES membership as \"not impossible,\" marking the opening of public debate on the issue in Togo, which subsequently unveiled a 2026-2028 Togo-Sahel Strategy in April 2026 centered on security cooperation and intelligence-sharing."
+    },
+    "douma": {
+      "fr": "La Douma russe a ratifié l'accord militaire russo-togolais en octobre 2025, établissant la base juridique du partenariat de sécurité entre la Russie et le Togo. Elle est également mentionnée comme institution d'affiliation d'une des directrices de la Maison russe du Burkina Faso, ouverte en 2024 dans le cadre d'opérations de soft power au Sahel.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1263,
+        "output_tokens": 99
+      },
+      "en": "The Russian State Duma ratified a military agreement between Russia and Togo on 7 October 2025, which provides for joint exercises, training, intelligence exchange, and reciprocal use of military port facilities. It also appears as an affiliation for a director of a Russian cultural centre (Maison russe) opened in Burkina Faso in 2024 as part of public diplomacy operations in the Sahel region."
+    },
+    "cedeao": {
+      "fr": "La CEDEAO apparaît dans deux enquêtes comme un cadre institutionnel régional traversé par des tensions géopolitiques. Elle est mentionnée au sein de fractures émergentes en Afrique de l'Ouest, où certains États membres maintiennent des partenariats avec les puissances occidentales tandis que d'autres se réorientent vers des accords de sécurité avec la Russie. Des représentants de la CEDEAO ont également participé au deuxième Russia-Africa Ministerial Partnership Forum au Caire en décembre 2025.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1177,
+        "output_tokens": 89
+      },
+      "en": "CEDEAO appears in investigations documenting Russian diplomatic engagement with West Africa and shifting regional alignments. The organization is cited as a framework within which member states show diverging security partnerships, with some remaining aligned with Western partners while others pivot toward Russian agreements, potentially deepening fractures within the regional bloc. CEDEAO representatives participated in the December 2024 Russia–Africa Ministerial Partnership Forum in Cairo."
+    },
+    "douma détat": {
+      "fr": "La Douma d'État a ratifié le 7 octobre 2025 l'accord-cadre de coopération militaire russo-togolaise, inscrivant dans le processus législatif russe le renforcement des relations de sécurité avec le Togo. Cette mention intervient dans le contexte d'une accélération diplomatique entre Moscou et Lomé, entre mars et novembre 2025, formalisée par des signatures gouvernementales et une visite d'État du président togolais.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1038,
+        "output_tokens": 94
+      },
+      "en": "The State Duma ratified a military cooperation framework agreement between Russia and Togo on 7 October 2025, following legislative commission approval in July and preceding presidential promulgation in October. This ratification was part of an accelerated 18-month escalation (March 2025–July 2026) of Russia-Togo relations from dormant diplomatic ties to a comprehensive security partnership with maritime and logistics components."
+    },
+    "mouvement pour le salut de lazawad": {
+      "fr": "Le Mouvement pour le Salut de l'Azawad (MSA) apparaît dans deux enquêtes comme une milice du Nord Mali à majorité touareg, alignée avec la junte et l'Africa Corps. Dirigé par Moussa Ag Acharatoumane, membre du CNT, le MSA participe à des patrouilles mixtes avec l'Africa Corps et les FAMa, notamment lors de la bataille d'Anéfis en juillet 2026 et dans des opérations de contrôle territorial au Mali.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1263,
+        "output_tokens": 109
+      },
+      "en": "The Mouvement pour le Salut de l'Azawad (MSA) appears as a Northern Mali militia aligned with the junta, led by Moussa Ag Acharatoumane, a member of the CNT. It conducted mixed patrols with the Africa Corps and FAMa against the FLA-JNIM coalition during the July 2026 Anéfis offensive, and participated in territorial control operations in Northern Mali alongside Russian-backed forces."
+    },
+    "mrap": {
+      "fr": "Le MRAP apparaît dans les enquêtes comme véhicule blindé utilisé par l'Africa Corps au Mali. Les enquêtes documentent des MRAP VP11 déployés lors de l'offensive contre Anéfis en juillet 2026, engagés aux côtés des forces maliennes face à la coalition FLA/JNIM. Des véhicules MRAP TIGR figurent également dans les livraisons russes au Mali en 2024, communiquées officiellement par le gouvernement malien comme équipement militaire reçu depuis la Russie.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1286,
+        "output_tokens": 103
+      },
+      "en": "MRAP vehicles appear in two operational contexts in Mali. The investigations document MRAP VP11 models deployed with Africa Corps forces during the July 2026 Battle of Anéfis, engaged in combat operations against FLA/JNIM coalition forces. Additionally, MRAP TIGR variants are recorded as part of Russian military equipment deliveries to Mali, displayed by the Malian government in communications showcasing armored vehicle reinforcements arriving via Russian logistics networks."
+    },
+    "in afarak": {
+      "fr": "In Afarak apparaît dans les enquêtes comme une localité du Nord-Mali ciblée par des frappes de drones Geran-2 menées par l'Africa Corps et les autorités maliennes en juillet 2026, dans le contexte de l'offensive FLA/JNIM contre Anéfis et Gao. Elle figure également comme point de départ d'une reconnaissance militaire conjointe FAMa-forces russes en juillet 2024, opération qui a mobilisé les acteurs du mouvement indépendantiste arabo-touareg dans la zone frontalière Mali-Algérie.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1262,
+        "output_tokens": 84
+      },
+      "en": "In Afarak appears as a location in northern Mali subjected to military operations during 2024–2026. Mali's armed forces and their Russian Africa Corps allies conducted reconnaissance there in July 2024 and subsequently launched drone strikes using Geran-2 systems against the settlement as part of counter-offensive operations against FLA/JNIM positions in the Azawad region."
+    },
+    "iyad ag ghali": {
+      "fr": "Iyad Ag Ghali, chef du JNIM, apparaît dans deux enquêtes documentant les opérations en Afrique sahélienne. Il figure comme commandant de la coalition jihadiste ayant lancé une offensive coordonnée contre plusieurs villes maliennes en juillet 2026 aux côtés du FLA, avec des rapports contradictoires le décrivant comme blessé ou tué lors des combats à Anéfis. Son rôle illustre la polarisation des forces opposées au déploiement de l'Africa Corps russe au Mali.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1282,
+        "output_tokens": 96
+      },
+      "en": "Iyad Ag Ghali appears as leader of the JNIM (Groupe de Soutien à l'Islam et aux Musulmans), directing coordinated attacks against Malian military positions in July 2026, including the Battle of Anéfis. Reports document his reported wounding during these operations and his central role in the coalition offensive alongside the FLA, which undermined Russian Africa Corps positioning in Mali."
+    },
+    "feran": {
+      "fr": "Feran apparaît comme un nom de code dans des documents d'inventaire d'équipement et de matériel découverts au camp d'Amachach au Mali en 2026. Ces documents, attribués à la 1re batterie/section de mortiers d'Africa Corps, détaillent l'organisation et l'assignation d'armes des unités présentes sur site, confirmant la présence de forces russes et la structure opérationnelle au moment du retrait du 1er mai 2026.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1161,
+        "output_tokens": 88
+      },
+      "en": "Feran appears as a call sign in an equipment inventory document recovered from Camp Amachach in Mali following Africa Corps' withdrawal in May 2026. The document lists Feran alongside other call signs (Romb, Gueriy) in a 1st Battery/Mortar Section, detailing weapon assignments within the operational structure of Africa Corps forces deployed in the Tessalit region."
+    },
+    "sigint": {
+      "fr": "Le FSB 16th Center (Unité 71330), organisation de renseignement signaux et de cryptanalyse russe, apparaît dans une enquête sur les intrusions cyber contre la France et l'Europe attribuées à cet organe du FSB. Par ailleurs, le 18e Institut central de recherche (Unité militaire 11135) du GRU, impliqué dans le renseignement signaux, est documenté comme destinataire de paiements d'une entreprise espagnole en violation des sanctions, pour des précurseurs chimiques liés aux armes chimiques russes.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1077,
+        "output_tokens": 104
+      },
+      "en": "The FSB 16th Center (Unit 71330) appears as Russia's premier signals intelligence and cryptanalysis organization, attributed by France for conducting offensive cyber campaigns against France and Europe using the Turla Intrusion Set. The GRU's 18th Central Research Institute (Military Unit 11135), also identified as a signals intelligence unit, received payments from EU companies for chemicals and materials between 2023 and 2024 according to sanctions evasion investigations."
+    },
+    "mikhaïl prudnikov": {
+      "fr": "Mikhaïl Prudnikov apparaît comme responsable des opérations de communication russes en République centrafricaine au sein du réseau d'influence Politology, contrôlé par le SVR. Les enquêtes documentent son rôle dans les campagnes informationnelles du groupe Wagner en RCA jusqu'à son départ du pays suite aux révélations journalistiques, avec sa succession apparente par Artur Tevosyan pour la gestion des médias.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1343,
+        "output_tokens": 69
+      },
+      "en": "Mikhaïl Prudnikov served as head of Russian communications operations in the Central African Republic under the Politology influence network controlled by the SVR. He was identified through investigations revealing Russian hybrid warfare methods in CAR and subsequently sanctioned by European authorities; he reportedly left the country following public exposure of these operations."
+    },
+    "artur mirzoian tevosyan": {
+      "fr": "Artur Tevosyan apparaît dans les enquêtes comme l'une des figures clés de Politology, une organisation en République centrafricaine contrôlée par le SVR. Les passages documentent son rôle dans les opérations d'influence russe en Afrique, notamment via l'utilisation d'outils d'IA (ChatGPT et Claude) financés depuis une adresse à Madrid, révélant son implication dans les campagnes de désinformation.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1030,
+        "output_tokens": 81
+      },
+      "en": "Artur \"Mirzoian\" Tevosyan is identified as a key figure in Politology, an organization operating in the Central African Republic that investigations document as controlled by the Russian Foreign Intelligence Service (SVR). The investigations trace his activity through digital infrastructure in Madrid, including subscriptions to ChatGPT and Claude, linking him to Russian influence operations in Africa."
+    },
+    "artur mirzoian": {
+      "fr": "Artur « Mirzoian » Tevosyan figure comme responsable clé des opérations d'influence de Politology en République centrafricaine, contrôlées par le SVR. Basé à Madrid avec accès à des outils d'IA (ChatGPT, Claude), il gère les médias et les campagnes de désinformation pour l'organisation, participant notamment à des événements institutionnels russes à Bangui aux côtés de la Maison Russe et de l'ambassade.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1281,
+        "output_tokens": 98
+      },
+      "en": "Artur Tevosyan, identified as a key figure in Politology operations in Central African Republic, managed media activities for the organization while based in Madrid. Investigations document his role in coordinating influence operations linked to Russian intelligence (SVR), including facilitating official Russian state events in Bangui and accessing AI tools (ChatGPT, Claude) for content production related to Politology's disinformation campaigns against civil society in CAR."
+    },
+    "manuel godsin": {
+      "fr": "Manuel Godsin est un personnage fictif utilisé dans une campagne d'influence du SVR documentée par Code for Africa. Ce pseudonyme a servi à attribuer des articles analytiques générés par intelligence artificielle (ChatGPT et Claude) sur la dynamique géopolitique en Afrique subsaharienne, notamment au Ghana, Kenya et Angola, sans trace crédible d'existence réelle.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1168,
+        "output_tokens": 82
+      },
+      "en": "Manuel Godsin was a fictional persona created as part of a Politology disinformation campaign documented in investigations of SVR-backed operations in Central Africa. Articles attributed to this non-existent author were generated using ChatGPT and Claude to produce analytical content on sub-Saharan African geopolitics for social media accounts and publications across Ghana, Kenya, and Angola."
+    },
+    "harouna drabo": {
+      "fr": "Harouna Drabo, expert en guerre de l'information et journaliste, intervient dans les enquêtes sur les opérations d'influence du SVR en Centrafrique pour analyser le rôle de l'intelligence artificielle. Il commente comment la saturation de l'espace informationnel avec des narratifs de désinformation anti-occidentaux constitue le principe opérationnel central de l'appareil d'influence russe en Afrique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1173,
+        "output_tokens": 67
+      },
+      "en": "Harouna Drabo, an expert on information warfare and journalist, is cited in investigations documenting Russian influence operations in Central Africa. He provided analysis on how artificial intelligence is deployed to saturate the information space with anti-Western disinformation narratives as part of Russia's broader influence apparatus across Africa."
+    },
+    "arthur tevosyan": {
+      "fr": "Arthur Tevosyan apparaît comme une figure clé de Politology, l'entité de propagande numérique du SVR opérant en Centrafrique. Les enquêtes documentent son utilisation de services d'IA (ChatGPT, Claude) depuis Madrid via des factures utilisant son nom ou des alias comme « David Denis », pour réduire les coûts des opérations de trolling et d'influence dirigées contre la France.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1199,
+        "output_tokens": 84
+      },
+      "en": "Arthur Tevosyan is identified as a key figure within Politology, the influence operation documented in investigations of SVR activities in the Central African Republic. Documents recovered from his Madrid residential address show invoices for ChatGPT and Claude subscriptions, one registered under an alias \"David Denis,\" suggesting use of AI tools to generate disinformation content while obscuring operational costs and personnel involvement."
+    },
+    "david denis": {
+      "fr": "David Denis figure comme nom associé à une facture OpenAI liée aux opérations de Politology en Centrafrique, sans apparaître sur les listes d'employés officiels de l'organisation identifiées lors d'enquêtes antérieures. Les passages suggèrent que ce nom pourrait être un alias utilisé pour dissimuler les paiements relatifs aux services d'IA (ChatGPT, Claude) financés par le SVR, bien que sa véritable identité reste à établir.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1195,
+        "output_tokens": 83
+      },
+      "en": "David Denis is a name appearing on an OpenAI invoice associated with Politology's operations in the Central African Republic, distinct from the account holder Artur Tevosyan. The name does not appear on identified Politology employee rosters from prior investigations, though the passages suggest it was deliberately chosen rather than random, though details of its significance remain incomplete in the provided extracts."
+    },
+    "arthur mirzoian": {
+      "fr": "Arthur Mirzoian (Artur Tevosyan) figure dans deux enquêtes sur les opérations du SVR en Centrafrique. Présenté comme une figure clé de Politology, il utilise plusieurs identités et a résidé à Lyon (2011-2015) puis Paris (2015+), où il a dirigé une entreprise de traduction à partir de juin 2023, tout en étant associé à des factures pour des outils d'IA (ChatGPT, Claude) depuis Madrid.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1245,
+        "output_tokens": 97
+      },
+      "en": "Arthur Mirzoian (also known as Artur Tevosyan, Arthur Miroy) is identified as a key figure in Politology, an organization documented in investigations into SVR operations in Central African Republic. Between 2011 and 2015 he studied in Lyon and Paris; from June 2023 to December 2025 he operated a translation company in Paris while maintaining multiple online identities across social media platforms."
+    },
+    "arthur miroy": {
+      "fr": "Arthur Miroy (alias Artur Tevosyan, Arthur Mirzoian) est identifié comme une figure clé de Politology, l'organisation de manipulation en ligne armée par le SVR en Centrafrique. Entre 2011 et 2015, il a étudié à Lyon et Paris avant de diriger une société de services de traduction à Paris de juin 2023 à décembre 2025, opérant depuis Madrid avec des abonnements aux outils d'IA ChatGPT et Claude.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1247,
+        "output_tokens": 99
+      },
+      "en": "Arthur Miroy (also known as Arthur Mirzoian and Artur Tevosyan) is identified as a key figure in Politology, an organization linked to SVR operations in the Central African Republic. Between 2011 and 2015, he studied in Lyon and Paris; from June 2023 to December 2025, he operated a translation services company in Paris while maintaining multiple social media identities used for online influence activities."
+    },
+    "arthur nerimbaud": {
+      "fr": "Artur Tevosyan, opérant sous le pseudonyme « Arthur Nerimbaud », apparaît comme traducteur et contributeur aux activités ultra-nationalistes russes en ligne. Les enquêtes le documentent en France traduisant en russe des ouvrages antilibéraux (notamment le livre de Laurent Obertone sur Emmanuel Macron pour la publication *Vandeya*), puis plus tard en Centrafrique où il est associé aux opérations numériques de Politology, incluant la gestion de comptes de messagerie et services de traduction financés par le SVR.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1260,
+        "output_tokens": 98
+      },
+      "en": "Arthur Nerimbaud (pseudonym of Artur Tevosyan, born 1998) operated as a Russian-French translator and online activist contributing to ultra-nationalist Russian publications while based in France. He translated anti-Western works into Russian, including a book on Emmanuel Macron by Obertone, and later appears connected to Politology operations in Central African Republic, where he may have been involved in content creation or information warfare activities."
+    },
+    "cfa": {
+      "fr": "CFA apparaît dans les enquêtes comme objet de campagnes d'influence de longue durée menées par des réseaux liés au SVR en Afrique. Les documents internes de Politology et les médias affiliés à ce réseau documentent des débats sur le franc CFA alimentés par la Russie, notamment une campagne de dénigrement autour d'une prétendue dette de 900 milliards CFA envers le groupe Wagner en Centrafrique, relayée par des outlets comme Radio Lengo Songo et Ndjoni Songo à partir de 2026.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1121,
+        "output_tokens": 65
+      },
+      "en": "The CFA franc appears in investigations as a topic of Russian influence operations targeting African political debates. Investigations document Russian-coordinated media outlets affiliated with Politology running campaigns around the CFA franc on the African continent, though these long-term Russian efforts are described as failing to convert into concrete outcomes."
+    },
+    "embassy": {
+      "fr": "L'ambassade de France à Bangui apparaît dans une enquête sur les opérations de désinformation liées à Politology en République centrafricaine, où un diplomate français a été la cible d'une campagne de diffamation coordonnée via des médias affiliés à ce groupe entre mars et juin 2026. L'ambassade russe à Nairobi est mentionnée pour avoir démenti systématiquement l'implication de la Russie dans le recrutement de combattants africains en Ukraine, niant l'émission de visas pour des combattants malgré les témoignages concordants des recrues et de leurs familles.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1117,
+        "output_tokens": 87
+      },
+      "en": "The French Embassy in Bangui appears as a site where personnel were targeted; one diplomat stationed there from October 2025 to January 2026 became subject to a smear campaign by Politology-affiliated media outlets. The Russian Embassy in Nairobi is documented denying recruitment of Kenyans for the Ukraine war, contradicting testimonies from recruits and families of missing persons."
+    },
+    "citizens alliance for north korean human rights": {
+      "fr": "Citizens' Alliance for North Korean Human Rights a publié le rapport « Sailing Sanctions » documentant le commerce des minerais nord-coréens extraits par le travail forcé et leur expansion commerciale maritime avec la Chine et la Russie. Cette enquête combine témoignages, renseignement en sources ouvertes et analyse maritime pour examiner les liens entre extraction minière, commerce maritime et expansion militaire nord-coréenne.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1065,
+        "output_tokens": 63
+      },
+      "en": "Citizens' Alliance for North Korean Human Rights published the report \"Sailing Sanctions,\" examining North Korea's mineral trade expansion with China and Russia through maritime channels. The investigation combined witness testimony, open-source intelligence, and maritime analysis to document forced labor in North Korean mines and links to military expansion."
+    },
+    "nkhr": {
+      "fr": "La NKHR (Citizens' Alliance for North Korean Human Rights) est l'auteur du rapport « Sailing Sanctions » documenté dans le corpus AEOW. Ce rapport combine témoignages, renseignement en sources ouvertes et analyse maritime pour examiner le commerce des minerais nord-coréens extraits par le travail forcé et son expansion commerciale avec la Chine et la Russie, en lien avec l'expansion militaire de la Corée du Nord.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1063,
+        "output_tokens": 68
+      },
+      "en": "NKHR published the \"Sailing Sanctions\" report documenting North Korea's mineral trade expansion with China and Russia, examining forced labor in mining operations and maritime trade mechanisms. The investigation combined witness testimony, open-source intelligence, and maritime analysis to track how North Korean mineral exports fuel military expansion despite international sanctions."
+    },
+    "the un panel of experts": {
+      "fr": "Le Panel d'experts des Nations unies est mentionné dans le contexte de la surveillance du commerce illicite entre la Corée du Nord, la Chine et la Russie, particulièrement concernant l'évasion des sanctions et les minéraux extraits par le travail forcé. L'expiration de son mandat en 2024 est présentée comme un facteur facilitant l'intensification des activités maritimes et l'expansion des réseaux logistiques et financiers entre les trois pays, compliquant ainsi les efforts de suivi du commerce illégal.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 914,
+        "output_tokens": 76
+      },
+      "en": "The UN Panel of Experts appears in investigations concerning sanctions monitoring and enforcement. The panel's mandate expiration in 2024 is documented as a factor facilitating sanctions evasion in North Korea's mineral trade and deepening strategic cooperation between North Korea, China, and Russia, with investigations noting the loss of monitoring capacity over illicit maritime and logistics networks."
+    },
+    "joseph figueira": {
+      "fr": "Joseph Figueira, consultant belgo-portugais pour l'ONG américaine FHI360, a été la cible d'une campagne de désinformation lancée le 29 mai 2024 par Radio Lengo Songo, radio financée par le groupe Wagner en Centrafrique. Radio Lengo Songo l'a accusé publiquement d'espionnage pour la CIA et de déstabilisation du pays, déclenchant une tempête médiatique régionale documentée comme une opération d'influence orchestrée par Politology, ancienne branche de Wagner sous contrôle du Service de renseignement extérieur russe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1218,
+        "output_tokens": 110
+      },
+      "en": "Joseph Figueira, a Belgo-Portuguese consultant for FHI360, became the subject of a disinformation campaign in May 2024 when Radio Lengo Songo—a Wagner Group-funded station—published his photograph and accused him of CIA espionage and destabilizing the Central African Republic. Leaked documents from Politology, Wagner's former influence branch, later revealed this accusation as part of a broader operation to discredit civil society actors in the CAR."
+    },
+    "patricia mahoney": {
+      "fr": "Patricia Mahoney, ambassadrice des États-Unis en République centrafricaine, a accordé une interview à Radio Ndeke Luka en 2024. La campagne Politology a ensuite instrumentalisé cette interview dans les médias locaux et régionaux pour la présenter comme une confirmation de la présence de Bancroft en RCA et comme une tentative d'influence plutôt qu'un effort de paix, dans le cadre d'une opération visant à créer un différend entre États-Unis et France.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1191,
+        "output_tokens": 108
+      },
+      "en": "Patricia Mahoney, then US Ambassador in CAR, gave an interview to Radio Ndeke Luka that was subsequently repurposed by the Politology disinformation campaign in local and regional media to frame US involvement in the country as an interference operation rather than a peace effort. This reframing was part of a broader influence operation reaching 2.6–2.7 million users across 20 publications, designed to create friction between the United States and France in the Central African Republic."
+    },
+    "melanie zimmerman": {
+      "fr": "Melanie Zimmerman, ambassadrice américaine en République centrafricaine, a été la cible d'une campagne de désinformation orchestrée par Politology à partir de mai 2024. Cette campagne, amplifiée via Radio Lengo Songo (financée par Wagner), comprenait 21 publications diffusées à environ 1,2 à 1,3 million d'utilisateurs uniques, visant à discréditer la diplomatie américaine et à obtenir son expulsion.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1188,
+        "output_tokens": 99
+      },
+      "en": "Melanie Zimmerman, US Ambassador and Chief of Mission at the US Embassy in CAR, was the target of a disinformation campaign allegedly funded by Politology between May 2024 and beyond. The campaign, promoted via Wagner-linked Radio Lengo Songo and other media, reached 1.2–1.3 million unique users across 21 publications and sought to undermine her diplomatic presence in the Central African Republic."
+    },
+    "joseph kony": {
+      "fr": "Joseph Kony est mentionné dans le contexte du travail humanitaire antérieur d'une personne dans la région du Haut-Mbomou en Centrafrique, où elle a travaillé pour des organisations comme African Parks et Invisible Children sur des questions liées à l'Armée de Résistance du Seigneur dirigée par Kony. Cette mention intervient dans le récit d'une enquête documentant les opérations d'influence du Groupe Wagner en Centrafrique, sans que Kony lui-même soit un sujet central de la cartographie.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1178,
+        "output_tokens": 98
+      },
+      "en": "Joseph Kony appears in investigations of CAR as the historical leader of the Lord's Resistance Army (LRA), an armed group that operated in the Haut-Mbomou region along the three-border zone. The investigations reference his group's decades-long violence in this area as contextual backdrop to understanding why international humanitarian organizations, including those documenting his insurgency, later became targets of Wagner-backed disinformation campaigns in the country."
+    },
+    "hassan bouba": {
+      "fr": "Hassan Bouba apparaît dans les enquêtes sur la RCA comme ministre de l'Agriculture et agent du groupe Wagner. Il entretient des relations établies avec des milices et groupes armés opposés au gouvernement de Bangui, notamment la 3R et l'UPC, dont il est un commandant. Son arrivée à Zemio le 24 mai 2024 coïncide avec celle de forces Wagner, suggérant une coordination d'opérations sur le terrain.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1213,
+        "output_tokens": 74
+      },
+      "en": "Hassan Bouba served as Minister of Agriculture in the Central African Republic and operated as a Wagner Group asset. He maintained connections with armed opposition groups including 3R and UPC, and was present in Zemio on May 24, 2024, coinciding with Wagner operatives' arrival in the city during a researcher's investigation visit."
+    },
+    "upc": {
+      "fr": "L'UPC apparaît dans les enquêtes sur la RCA comme un groupe armé opposé au gouvernement de Bangui, avec lequel un chercheur avait établi des contacts réguliers pour ses travaux. Hassan Bouba, ancien numéro 2 de l'UPC devenu ministre de l'Agriculture et agent Wagner, a fourni des informations sur ces connexions à Politology, contribuant à la fabrication d'accusations contre le chercheur.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1195,
+        "output_tokens": 85
+      },
+      "en": "The UPC appears as an armed group opposed to the Bangui government in the Central African Republic, with which a researcher cultivated contacts for his work. Hassan Bouba, identified as the former number two of the UPC and later Agriculture Minister and Wagner asset, reportedly provided information about the researcher's connections to the UPC and other armed groups to Politology, a Wagner-linked entity."
+    },
+    "lra": {
+      "fr": "La LRA est mentionnée dans le contexte d'une opération de renseignement en Centrafrique, où un intermédiaire aurait travaillé avec la Cour internationale de Justice et des chefs de milices pour localiser Joseph Kony, chef de la LRA, entre la Centrafrique, le Soudan du Sud et l'Ouganda. Cette information aurait été transmise à Politology, une structure liée à Wagner, dans le cadre d'une opération contre la société civile en RCA en mai 2024.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1195,
+        "output_tokens": 71
+      },
+      "en": "The LRA is mentioned in the context of an intermediary's work between the International Court of Justice and militia leaders to track Joseph Kony, the LRA head, across CAR, South Sudan and Uganda. This reference appears in investigations documenting Wagner Group operations and alleged surveillance activities targeting civil society actors in the Central African Republic."
+    },
+    "denis gennadevitch suprunov": {
+      "fr": "Denis Gennadevitch Suprunov, ancien légionnaire français, dirige les opérations du groupe Wagner en Centrafrique. Les enquêtes le documentent en 2024 en tant que chef opérationnel basé à Bangui, intervenant dans les cellules de détention et impliqué dans les activités de Politology, la structure de communication et de répression du groupe Wagner en RCA.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1250,
+        "output_tokens": 92
+      },
+      "en": "Denis Gennadevitch Suprunov, born in Naltchik and formerly a French Foreign Legion soldier, operates as head of operations for the Wagner Group in the Central African Republic. Documented in 2024, he previously managed Suprunov LLC, an agricultural company, and is cited in connection with Wagner's control of media infrastructure and detention operations in Bangui during the organization's activities in CAR."
+    },
+    "suprunov llc": {
+      "fr": "Suprunov LLC est une société dirigée par Denis Gennadevitch Suprunov, ancien légionnaire français reconverti en chef des opérations du groupe Wagner en Centrafrique. L'entreprise apparaît dans les enquêtes comme couverture civile associée aux activités agricoles et aux opérations Wagner en RCA, documentée dans les rapports de 2024 sur les stratégies de désinformation et de contrôle du groupe en Afrique centrale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1236,
+        "output_tokens": 83
+      },
+      "en": "Suprunov LLC was an agricultural company operated by Denis Gennadevitch Suprunov in the Central African Republic. Suprunov, a former French Foreign Legion soldier, used the company as cover while serving as head of operations for the Wagner Group in CAR, as documented in investigations into Wagner's control of civil society and media operations in the country during 2024."
+    },
+    "brace kakpayen": {
+      "fr": "Brace Kakpayen, président de la commission de législation de l'Assemblée nationale centrafricaine, a envoyé en août 2024 une lettre à la commission des affaires étrangères du Congrès américain demandant des éclaircissements sur la surveillance des activités des ONG américaines. Cette action s'inscrit dans une campagne orchestrée contre la société civile, documentée dans les enquêtes sur les opérations de désinformation menées par le groupe Politology en République centrafricaine.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1191,
+        "output_tokens": 85
+      },
+      "en": "Brace Kakpayen, Chair of the Legislation Committee of the Central African Republic's National Assembly, sent a letter to the US Congress Committee on Foreign Affairs in August 2024 demanding clarification on monitoring of American NGO activities. This action was part of a broader campaign documented in the Central African Republic that targeted American civil society organizations and individuals, coordinated alongside other public pressure tactics."
+    },
+    "sylvain nguema": {
+      "fr": "Sylvain Nguema était un faux compte en ligne utilisé par Politology pour diffuser des informations extraites du téléphone de Joseph Figueira en Centrafrique. Ce compte, présenté comme celui d'un analyste géopolitique, faisait partie d'un réseau de comptes frauduleux activés pour soutenir le groupe Wagner en RCA.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1189,
+        "output_tokens": 73
+      },
+      "en": "Sylvain Nguema was a fake online account used by Politology to disseminate disinformation in the Central African Republic. The account posed as a geopolitical analyst and was part of a coordinated network of fraudulent accounts operated to support the Wagner Group's activities in CAR, spreading materials stolen from phone communications."
+    },
+    "maxime audinet": {
+      "fr": "Maxime Audinet, spécialiste de la politique d'influence russe, est cité dans les enquêtes sur la RCA pour analyser les opérations de désinformation du projet Lakhta menées par Prigozhin en Afrique. Il commente particulièrement le rôle des faux comptes de réseaux sociaux, notamment le compte « Sylvain Nguema », utilisés pour diffuser du contenu de propagande favorisant le groupe Wagner en Afrique centrale.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1215,
+        "output_tokens": 82
+      },
+      "en": "Maxime Audinet, a lecturer at INALCO and specialist in Russian influence operations, is cited in investigations documenting Wagner Group activities in the Central African Republic. He provides analysis of the Lakhta Project's information warfare tactics in Africa, specifically identifying fake social media accounts used to disseminate disinformation as emblematic of Russia's influence operations on the continent."
+    },
+    "jeremy walanda": {
+      "fr": "Jeremy Walanda est présenté comme un acteur clé du réseau de propagande de Politology en République Centrafricaine, chargé de diffuser des narratifs favorables via les réseaux sociaux. Il redistribue des sommes importantes à son réseau et organise des conférences de presse où il distribue des per-diem, bénéficiant d'une protection liée à sa proximité avec la présidence.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1166,
+        "output_tokens": 77
+      },
+      "en": "Jeremy Walanda appears in investigations of Politology's influence operations in the Central African Republic as a figure involved in propagating Wagner-linked narratives through media and civil networks. He is documented as receiving and redistributing substantial funds, organizing press conferences with monetary incentives for attendees, and maintaining proximity to the presidency that afforded him protection from scrutiny."
+    },
+    "jeremie walanda": {
+      "fr": "Jeremie Walanda apparaît dans les enquêtes sur Politology en Centrafrique comme opérateur de campagnes de désinformation liées au Groupe Wagner. Il gère Eclipse d'Afrique, un micro-média basé dans les locaux de Radio Lengo Songo (financée par Wagner), et travaille simultanément pour Ndjoni Songo, coordonnant la diffusion d'articles agressifs contre des cibles spécifiques de la société civile et opérant au sein d'un réseau de propagande Politology.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1191,
+        "output_tokens": 91
+      },
+      "en": "Jeremie Walanda manages Eclipse d'Afrique, a micro-media outlet located within Radio Lengo Songo's premises in the Central African Republic, and also works for Ndjoni Songo. He coordinated multiple articles attacking civil society figures and produced aggressive media campaigns against targets investigated by Politology, operating as part of Wagner Group's broader media infrastructure in CAR since 2017."
+    },
+    "médecins sans frontières": {
+      "fr": "Médecins Sans Frontières apparaît dans deux enquêtes comme organisation ayant documenté des incidents impliquant Wagner et ses alliés au Mali. L'ONG a rapporté l'arrestation violente d'un individu au marché de Hombori le 20 avril 2022, incident corroboré par les investigations. Elle est également citée comme cible d'une campagne de diffamation coordonnée par Politology en Afrique centrale, aux côtés d'autres organisations de défense des droits humains.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1280,
+        "output_tokens": 94
+      },
+      "en": "Médecins Sans Frontières appears in two investigations documenting Wagner operations in Africa. In Mali, MSF reported violent incidents at Hombori market in April 2022 involving Wagner mercenaries and Malian armed forces. In Central African Republic, MSF is listed among international NGOs and civil society organizations targeted by propaganda campaigns coordinated through Politology, a Russian-backed information operation documented across multiple African contexts."
+    },
+    "the central african republic": {
+      "fr": "La République centrafricaine apparaît dans les enquêtes comme terrain d'expérimentation pour les opérations d'influence et la capture de l'État par le groupe Wagner, en coordination avec le SVR à partir de décembre 2023. Les enquêtes documentent l'utilisation de médias contrôlés (Radio Lengo Songo) pour des campagnes de désinformation ciblant les puissances occidentales, ainsi que des incidents impliquant des cadres Wagner diffusés via des campagnes informationnelles coordonnées vers d'autres pays africains comme le Burkina Faso.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1082,
+        "output_tokens": 98
+      },
+      "en": "The Central African Republic appears as a primary theater for Russian influence operations and state capture activities. Wagner Group established media infrastructure there (Radio Lengo Songo, funded since 2017) and used the country as a testing ground for disinformation campaigns; the SVR assumed operational control of the Politology network in December 2023, while coordinated online campaigns originating from CAR targeted neighboring Burkina Faso with anti-Western messaging."
+    },
+    "cicausac": {
+      "fr": "CICAUSAC apparaît dans les enquêtes comme un comité de mobilisation civile créé en début 2024 en Centrafrique et dirigé par Socrate Taramboye, mobilisé par Politology (contrôlée par le SVR) pour mener des campagnes contre les États-Unis et les organisations américaines. Le comité a coordonné des articles de presse et des tables rondes de démonstration visant à discréditer la compagnie militaire privée Bancroft et les ONG occidentales, regroupant représentants de mouvements politiques de jeunesse et médias locaux.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1141,
+        "output_tokens": 105
+      },
+      "en": "CICAUSAC emerged in early 2024 in the Central African Republic as a committee mobilized by Politology, an SVR-controlled organization, to campaign against U.S. and Western presence. The committee, led by Socrate Taramboye and comprising youth political movements and media figures, was designed to demonstrate against the American private military company Bancroft and to organize round tables undermining Western NGOs, particularly American ones, as part of broader hybrid influence operations."
+    },
+    "camp roux": {
+      "fr": "Camp Roux est identifié comme un lieu de détention à Bangui où Joseph Figueira a été transféré en juillet 2024 après son arrestation, où il aurait séjourné dans des conditions inhumaines avant son procès en octobre 2025. C'est également un site de rencontres régulières entre le responsable des opérations Wagner et le chef de la police centrafricaine, servant de point de coordination sécuritaire aux hauts niveaux de l'État.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1172,
+        "output_tokens": 80
+      },
+      "en": "Camp Roux appears as a detention facility in Bangui where a civil society activist was held in inhuman conditions following arrest in May 2024, with trial scheduled for October 2025. It also functioned as a meeting location for Wagner Group security operations, where the head of police reportedly met regularly with Wagner's operational commander to coordinate security matters in Central African Republic."
+    },
+    "the 102nd motorised rifle infantry division": {
+      "fr": "Un serviceman de la 102e Division motorisée de fusiliers a été identifié déployé sur la base aérienne d'Al Khadim en Libye en janvier 2024, bien que son statut actif au sein de l'unité n'ait pu être confirmé. Cette présence documente l'implication de personnel militaire russe régulier sur la base, utilisée comme avant-poste pour les activités russes en Libye.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 976,
+        "output_tokens": 77
+      },
+      "en": "A serviceman from the 102nd Motorised Rifle Infantry Division was identified through social media geolocation as deployed on al Khadim airbase in Libya, though his current status within the unit could not be confirmed. The investigation documented Russian personnel presence at this airbase, which serves as a key logistics and operational node for Russian activities in Libya."
+    },
+    "the 102nd motorised infantry regiment": {
+      "fr": "Un compte Telegram d'un individu en 2018 affichait un uniforme militaire avec les insignes du 102nd Motorised Infantry Regiment de la 150th Mechanised Division basée à Rostov. Les enquêtes documentent ce lien à travers l'analyse de publications de médias sociaux identifiant une présence de ce régiment sur la base aérienne al Khadim en Libye, sans confirmer le statut actuel du service de la personne impliquée.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 952,
+        "output_tokens": 93
+      },
+      "en": "The 102nd Motorised Infantry Regiment, based in Rostov as part of the 150th Mechanised Division, appears in investigations documenting Russian military presence at al Khadim airbase in Libya. A soldier from this regiment was identified via social media in 2018 wearing the unit's distinctive patches, though investigations could not confirm whether this individual remained actively stationed at al Khadim during the documented period."
+    },
+    "marechal haftar": {
+      "fr": "Marechal Haftar apparaît dans les enquêtes comme interlocuteur principal des autorités russes en Libye depuis 2023. Après la mort de Prigozhin en août 2023, le ministère russe de la Défense a intensifié les discussions avec lui, avec quatre visites de délégations russes depuis août 2022, incluant une invitation de Haftar à Moscou en septembre 2023, marquant un réengagement stratégique russe en Libye autour de la base aérienne d'al Khadim.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 1143,
+        "output_tokens": 114
+      },
+      "en": "Haftar was engaged by Russia's Ministry of Defense in renewed diplomatic discussions following Prigozhin's death in August 2023, with delegations led by Yunus Bek Yevkurov visiting Libya four times since August 2022. He was invited to Moscow in September 2023, marking a shift from earlier private Russian operatives' assessments of him as a \"flawed and outmatched military leader\" in 2020, as Russia sought to establish direct control over Libya and Mediterranean access."
+    },
+    "the russian mod": {
+      "fr": "Le ministère de la Défense russe a engagé des discussions renouvelées avec la Libye et le maréchal Haftar après la mort de Prigozhin en août 2023, avec une délégation conduite par Yunus Bek Yevkurov effectuant quatre visites en Libye depuis août 2022. Cette réengagement du ministère a été perçu par les observateurs comme un tournant majeur pour l'implication russe dans le pays, parallèlement aux activités Wagner à la base aérienne d'al Khadim et aux mines libyennes contrôlées par le groupe.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-22",
+        "articles_count": 2,
+        "input_tokens": 965,
+        "output_tokens": 95
+      },
+      "en": "The Russian Ministry of Defense reengaged with Libya following Prigozhin's death in August 2023, with a delegation led by Yunus Bek Yevkurov conducting multiple visits to the country since August 2022. These diplomatic efforts targeted Marshal Haftar and aimed to reinvigorate Russian military and political engagement in Libya, where al Khadim airbase serves as a key operational outpost."
     }
   }
 }
