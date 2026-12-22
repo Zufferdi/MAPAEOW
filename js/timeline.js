@@ -362,17 +362,9 @@ getFilteredData = function(range) {
   if (state.scrubMode && state.scrubDate && range === undefined) {
     // Filtre toutes les enquêtes parues avant ou pendant le mois scrub
     const scrubMonth = state.scrubDate.slice(0, 7);
-    const validArticleIds = new Set(
-      DATA.articles.filter(a => {
-        if (state.filters.categories.size && !state.filters.categories.has(a.category)) return false;
-        if (!langOk(a)) return false;
-        return a.date.slice(0, 7) <= scrubMonth;
-      }).map(a => a.id)
-    );
-    const places = DATA.places
-      .map(p => ({ ...p, articles: p.articles.filter(id => validArticleIds.has(id)) }))
-      .filter(p => p.articles.length > 0);
-    return { validArticleIds, places };
+    return filteredFromBase(a =>
+      (!state.filters.categories.size || state.filters.categories.has(a.category)) &&
+      a.date.slice(0, 7) <= scrubMonth);
   }
   return _origGetFilteredData(range);
 };

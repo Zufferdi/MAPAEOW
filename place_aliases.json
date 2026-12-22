@@ -165,7 +165,17 @@
     "Geneva": "Genève",
     "Kassaï": "Kassai",
     "République Démocratique du Congo": "République démocratique du Congo",
-    "La Chine": "Chine"
+    "La Chine": "Chine",
+    "Uganda": "Ouganda",
+    "Hungary": "Hongrie",
+    "Indonesia": "Indonésie",
+    "Mauritius": "Maurice",
+    "South Sudan": "Soudan du Sud",
+    "Tajikistan": "Tadjikistan",
+    "Addis Ababa": "Addis-Abeba",
+    "Addis Abeba": "Addis-Abeba",
+    "La France": "France",
+    "Arctic": "Arctique"
   },
   "blacklist": [
     "afp",
@@ -308,7 +318,9 @@
     "la Terre",
     "Terre",
     "l’Europe",
-    "l'Europe"
+    "l'Europe",
+    "Malikov",
+    "Walanda"
   ],
   "overrides": {
     "Moyen-Orient": {
@@ -460,6 +472,51 @@
       "lat": 13.9617,
       "lng": -5.3583,
       "country": "Mali"
+    },
+    "Bria": {
+      "lat": 6.5423,
+      "lng": 21.9863,
+      "country": "République centrafricaine"
+    },
+    "Kati": {
+      "lat": 12.7441,
+      "lng": -8.0726,
+      "country": "Mali"
+    },
+    "Hongrie": {
+      "lat": 47.1625,
+      "lng": 19.5033,
+      "country": "Hongrie"
+    },
+    "Indonésie": {
+      "lat": -2.5489,
+      "lng": 118.0149,
+      "country": "Indonésie"
+    },
+    "Maurice": {
+      "lat": -20.3484,
+      "lng": 57.5522,
+      "country": "Maurice"
+    },
+    "Soudan du Sud": {
+      "lat": 7.8627,
+      "lng": 29.6949,
+      "country": "Soudan du Sud"
+    },
+    "Tadjikistan": {
+      "lat": 38.861,
+      "lng": 71.2761,
+      "country": "Tadjikistan"
+    },
+    "Addis-Abeba": {
+      "lat": 9.0249,
+      "lng": 38.7469,
+      "country": "Éthiopie"
+    },
+    "Arctique": {
+      "lat": 76.0,
+      "lng": 40.0,
+      "country": "—"
     }
   }
 }

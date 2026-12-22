@@ -285,7 +285,7 @@ function applyFilters(entities) {
     }
     if (f.onlySanctioned && !sanctionsByKey[e.key]) return false;
     if (f.search) {
-      const haystack = (e.name + ' ' + (e.name_en || '') + ' ' + (e.notes || '')).toLowerCase();
+      const haystack = (e.name + ' ' + (e.name_en || '') + ' ' + ((LANG === 'en' ? e.notes_en : e.notes) || '')).toLowerCase();
       if (!haystack.includes(f.search)) return false;
     }
     return true;
@@ -420,10 +420,10 @@ function renderDetail() {
         </div>
       </div>
 
-      ${ent.notes ? `
+      ${(LANG === 'en' ? ent.notes_en : ent.notes) ? `
       <div class="detail-section">
-        <div class="detail-section-title">${LANG === 'en' ? 'Editorial note (in French)' : 'Note éditoriale'}</div>
-        <div class="detail-notes">${escapeHtml(ent.notes)}</div>
+        <div class="detail-section-title"${LANG === 'en' ? ' title="Translated from the French editorial note"' : ''}>${LANG === 'en' ? 'Editorial note' : 'Note éditoriale'}</div>
+        <div class="detail-notes">${escapeHtml(LANG === 'en' ? ent.notes_en : ent.notes)}</div>
       </div>` : ''}
 
       ${(() => {
@@ -473,7 +473,7 @@ function renderDetail() {
         <div class="related-pills">
           ${coPlaces.slice(0, 20).map(cp => `
             <a class="related-pill" href="../#place=${encodeURIComponent(cp.place_id || '')}" target="_blank" rel="noopener">
-              ${escapeHtml(cp.place)}
+              ${escapeHtml((LANG === 'en' && cp.place_en) || cp.place)}
               <span class="count">${cp.count}</span>
             </a>
           `).join('')}

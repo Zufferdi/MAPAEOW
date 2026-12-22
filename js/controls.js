@@ -28,14 +28,14 @@ function setupSearch() {
 
     // Lieux : nom / pays match (les noms qui commencent par la saisie d'abord)
     const placesMatched = places
-      .filter(p => has(p.name, q) || has(p.country, q))
+      .filter(p => has(p.name, q) || has(p.name_en, q) || has(p.country, q) || has(p.country_en, q))
       .sort((a, b) => (fold(b.name).startsWith(q) - fold(a.name).startsWith(q)) || (b.articles.length - a.articles.length))
       .slice(0, 5);
 
     // Entités : nom (FR ou EN) / notes match (depuis ENTITIES global)
     const entitiesMatched = ENTITIES && ENTITIES.entities
       ? ENTITIES.entities
-          .filter(e => has(e.name, q) || has(e.name_en, q) || has(e.notes, q))
+          .filter(e => has(e.name, q) || has(e.name_en, q) || has(CURRENT_LANG === 'en' ? e.notes_en : e.notes, q))
           .slice(0, 5)
       : [];
 
@@ -59,8 +59,8 @@ function setupSearch() {
       html += `<div class="search-section-label">${t('search_places')}</div>`;
       html += places.map(p => `<button class="search-item" data-action="place" data-id="${escapeHtml(p.id)}">
         <span class="search-icon">●</span>
-        <span class="search-name">${escapeHtml(p.name)}</span>
-        <span class="search-meta">${escapeHtml(p.country || '')} · ${p.articles.length}</span>
+        <span class="search-name">${escapeHtml(pName(p))}</span>
+        <span class="search-meta">${escapeHtml(countryLabel(p.country))} · ${p.articles.length}</span>
       </button>`).join('');
     }
     if (entities.length) {

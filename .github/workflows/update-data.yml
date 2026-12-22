@@ -60,10 +60,12 @@ on:
       - "translations.json"
       - "place_aliases.json"
       - "entities_curation.json"
+      - "article_categories.json"
       - ".github/workflows/update-data.yml"
 
 permissions:
   contents: write
+  issues: write   # ticket « Curation à faire »
 
 # Un seul run à la fois (lundi + lancement manuel) : le second attend le premier.
 concurrency:
@@ -98,6 +100,9 @@ jobs:
           python -m spacy download en_core_web_lg
           python -m spacy download ru_core_news_lg
           python -m spacy download xx_ent_wiki_sm
+
+      - name: Garde une copie de la carte actuelle (pour repérer les nouveaux lieux)
+        run: cp data.json /tmp/previous-data.json 2>/dev/null || true
 
       - name: Run pipeline
         env:
@@ -186,6 +191,14 @@ jobs:
             python -u generate_entity_summaries.py --lang "$LANG" $MODE_ARGS
           done
 
+      - name: Version anglaise (noms de lieux, pays, notes)
+        # Traduit seulement ce qui manque (cache/translations_en.json) ; sans clé API,
+        # applique le cache. Non bloquant.
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -u translate_en.py
+
       - name: Match sanctions (OpenSanctions)
         # Sur schedule : toujours. Sur dispatch : selon input (défaut oui).
         # Non bloquant : si OpenSanctions est indisponible, la carte est quand même mise à jour.
@@ -238,4 +251,34 @@ jobs:
             # on rejoue notre commit par-dessus avant de pousser.
             git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
             git push
+          fi
+
+      - name: Ticket « Curation à faire »
+        # Liste ce qui attend une décision : entités sans note, sanctions à vérifier,
+        # articles non classés ; les nouveaux lieux du run sont postés en commentaire.
+        # Non bloquant : la carte est déjà publiée à ce stade.
+        if: success()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          python curation_report.py --previous-data /tmp/previous-data.json \
+            --out /tmp/curation_report.md --places-out /tmp/curation_places.md | tee /tmp/curation_summary.txt
+          TOTAL=$(grep -oE '^[0-9]+' /tmp/curation_summary.txt | head -1)
+          gh label create curation --color FBCA04 --description "Curation de la carte" --force >/dev/null
+          NUM=$(gh issue list --state open --label curation --json number --jq '.[0].number // empty')
+          if [ "$TOTAL" = "0" ] && [ ! -s /tmp/curation_places.md ]; then
+            [ -n "$NUM" ] && gh issue close "$NUM" --comment "Plus rien à traiter après le run du $(date -u +%Y-%m-%d)."
+            exit 0
+          fi
+          if [ -z "$NUM" ]; then
+            URL=$(gh issue create --title "Curation à faire" --label curation --body-file /tmp/curation_report.md)
+            NUM=${URL##*/}
+          else
+            gh issue edit "$NUM" --body-file /tmp/curation_report.md
+          fi
+          if [ -s /tmp/curation_places.md ]; then
+            { echo "**Run du $(date -u +%Y-%m-%d)**"; echo; cat /tmp/curation_places.md; } > /tmp/curation_comment.md
+            gh issue comment "$NUM" --body-file /tmp/curation_comment.md
           fi

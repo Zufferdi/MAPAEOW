@@ -21,6 +21,7 @@
   SUMMARIES = summariesResult;
   articlesById = Object.fromEntries(DATA.articles.map(a => [a.id, a]));
   indexGroups();
+  indexPlaceNames();
   if (ENTITIES && ENTITIES.entities) {
     // Index pour lookup rapide par lieu
     entitiesByPlace = {};
@@ -35,6 +36,7 @@
           count_at_place: cp.count,
           total_count: e.count,
           notes: e.notes,
+          notes_en: e.notes_en || '',
           curated: e.curated,
         });
       });
@@ -53,11 +55,8 @@
   // ET on applique le filtre langue correspondant (mode B : "version FR" ou "version EN")
   if (shouldSkipLanding()) {
     hideLanding();
-    // Applique le filtre langue auto, sauf si l'URL contient déjà un filtre lang explicite
-    // (cas du partage de lien personnalisé qui doit primer)
-    if (state.filters.languages.size === 0) {
-      state.filters.languages = new Set([CURRENT_LANG]);
-    }
+    // Pas de filtre de langue par défaut : toutes les enquêtes et tous les lieux sont
+    // visibles ; chaque enquête est montrée dans la langue de l'interface si possible.
   }
 
   // 4. Init UI

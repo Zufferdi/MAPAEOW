@@ -1,0 +1,123 @@
+"""Rapport de curation : ce qui attend une décision humaine après un run.
+
+Écrit curation_report.md (corps du ticket GitHub « Curation à faire ») et affiche
+le nombre de points ouverts. Utilisé par le workflow après la mise à jour.
+
+    python curation_report.py [--previous-data ANCIEN_data.json] [--out curation_report.md]
+
+Rubriques :
+- entités affichées sans note éditoriale (à annoter, fusionner ou écarter) ;
+- correspondances de sanctions non vérifiées (sanctions.json, status=candidate) ;
+- articles sans catégorie (à classer dans article_categories.json) ;
+- lieux apparus depuis le run précédent (fichier séparé, posté en commentaire du ticket).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+from pathlib import Path
+
+REPO_URL = "https://github.com/Zufferdi/MAPAEOW"
+SITE_URL = "https://zufferdi.github.io/MAPAEOW"
+UNCATEGORIZED = {"Non classé", "Uncategorized", "Без рубрики", "—"}
+
+
+def load(path: str | Path):
+    p = Path(path)
+    return json.loads(p.read_text("utf-8")) if p.exists() else None
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--previous-data", help="data.json du run précédent (pour les nouveaux lieux)")
+    ap.add_argument("--out", default="curation_report.md", help="corps du ticket")
+    ap.add_argument("--places-out", default="curation_places.md",
+                    help="nouveaux lieux de ce run (posté en commentaire, vide s'il n'y en a pas)")
+    args = ap.parse_args()
+
+    data = load("data.json") or {}
+    entities = (load("entities.json") or {}).get("entities", [])
+    sanctions = load("sanctions.json") or {}
+    previous = load(args.previous_data) if args.previous_data else None
+
+    no_note = sorted((e for e in entities if not e.get("notes")), key=lambda e: -e.get("count", 0))
+
+    n = sum(1 for v in (sanctions.get("entities") or {}).values()
+            if isinstance(v, dict) and v.get("status") == "candidate")
+
+    unclassed = [a for a in data.get("articles", []) if a.get("category") in UNCATEGORIZED]
+
+    new_places = []
+    if previous:
+        old_ids = {p["id"] for p in previous.get("places", [])}
+        new_places = [p for p in data.get("places", []) if p["id"] not in old_ids]
+
+    total = len(no_note) + n + len(unclassed)   # les nouveaux lieux vont en commentaire
+    lines = [
+        "Liste mise à jour automatiquement après chaque run de **Update map data**. "
+        "Le ticket se ferme tout seul quand il n'y a plus rien à faire.",
+        "",
+    ]
+
+    lines.append(f"## Entités sans note ({len(no_note)})")
+    if no_note:
+        lines.append("Pour chacune, dans `entities_curation.json` : ajouter une note (`notes`, `canonical_name`, "
+                     "`name_en`), la fusionner avec une entité existante (`aliases`), ou l'écarter "
+                     "(`keep: false` + `_motif`, ou `_blacklist` pour le bruit d'extraction).")
+        lines.append("")
+        lines.append("| clé | nom affiché | type | enquêtes |")
+        lines.append("|---|---|---|---|")
+        for e in no_note[:80]:
+            link = f"{SITE_URL}/entities/#entity={e['key'].replace(' ', '%20')}"
+            lines.append(f"| `{e['key']}` | [{e['name']}]({link}) | {e.get('type', '')} | {e.get('count', 0)} |")
+        if len(no_note) > 80:
+            lines.append(f"| … | et {len(no_note) - 80} autres | | |")
+    else:
+        lines.append("Rien à faire.")
+    lines.append("")
+
+    lines.append(f"## Correspondances de sanctions à vérifier ({n})")
+    if n:
+        lines.append(f"Détail dans [`sanctions_review.md`]({REPO_URL}/blob/main/sanctions_review.md). "
+                     "Après vérification (date de naissance, fonctions, pays), noter l'id dans "
+                     "`sanctions_curation.json` → `confirm` ou `reject`. Une correspondance non confirmée "
+                     "n'est jamais affichée.")
+    else:
+        lines.append("Rien à faire.")
+    lines.append("")
+
+    lines.append(f"## Articles sans catégorie ({len(unclassed)})")
+    if unclassed:
+        lines.append("Ajouter `\"slug\": \"Catégorie\"` dans `article_categories.json`.")
+        lines.append("")
+        for a in unclassed:
+            lines.append(f"- `{a['id']}` — [{a['title']}]({a['url']}) ({a['date']})")
+    else:
+        lines.append("Rien à faire.")
+    lines.append("")
+
+    places_lines = []
+    if new_places:
+        places_lines.append(f"### Nouveaux lieux sur la carte ({len(new_places)})")
+        places_lines.append("Vérifier qu'il s'agit de vrais lieux bien placés. Une erreur se corrige dans "
+                            "`place_aliases.json` (`blacklist`, `aliases` ou `overrides`).")
+        places_lines.append("")
+        for p in sorted(new_places, key=lambda p: -len(p.get("articles", []))):
+            places_lines.append(f"- {p['name']} ({p.get('country') or '?'}) — {len(p.get('articles', []))} enquête(s) "
+                                f"— [voir]({SITE_URL}/#place={p['id']})")
+    Path(args.places_out).write_text("\n".join(places_lines), "utf-8")
+
+    Path(args.out).write_text("\n".join(lines), "utf-8")
+    print(f"{total} point(s) à traiter : {len(no_note)} entités sans note, {n} sanctions à vérifier, "
+          f"{len(unclassed)} articles non classés ; {len(new_places)} nouveaux lieux")
+    # Sortie pour GitHub Actions
+    print(f"::notice title=Curation::{total} point(s) à traiter")
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(f"total={total}\n")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

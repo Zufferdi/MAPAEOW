@@ -361,25 +361,40 @@ function initMap() {
 // ============================================================
 // ------------------------------------------------------------
 // Traductions : une enquête peut exister en FR, EN et RU (data.json → a.group).
-// Filtre de langue = « version FR / EN / RU quand elle existe, sinon l'autre » :
-// une enquête publiée seulement en anglais reste visible en mode FR, une seule fois.
+// Chaque enquête compte une fois. On montre la version dans la langue choisie
+// (puces de langue, sinon langue de l'interface), et à défaut une autre version.
+// Un lieu cité dans une seule des versions reste visible.
 // ------------------------------------------------------------
 let groupMembers = {};
-const LANG_FALLBACK = ['en', 'fr', 'ru'];
 function groupOf(a) { return a.group || a.id; }
 function indexGroups() {
   groupMembers = {};
   DATA.articles.forEach(a => { (groupMembers[groupOf(a)] = groupMembers[groupOf(a)] || []).push(a); });
 }
-function langOk(a, langs) {
-  langs = langs || state.filters.languages;
-  if (!langs.size || langs.has(a.lang)) return true;
-  const members = groupMembers[groupOf(a)] || [a];
-  if (members.some(m => langs.has(m.lang))) return false;   // la version choisie existe
-  const rank = l => { const i = LANG_FALLBACK.indexOf(l); return i < 0 ? 99 : i; };
-  const preferred = members.slice().sort((x, y) => rank(x.lang) - rank(y.lang) || x.id.localeCompare(y.id))[0];
-  return preferred === a;
+function preferredOf(list, langs) {
+  const order = [...(langs || state.filters.languages), CURRENT_LANG, 'en', 'fr', 'ru'];
+  const rank = l => { const i = order.indexOf(l); return i < 0 ? 99 : i; };
+  return list.slice().sort((x, y) => rank(x.lang) - rank(y.lang) || x.id.localeCompare(y.id))[0];
 }
+// Vrai si a est la version affichée de son enquête
+function langOk(a, langs) {
+  return preferredOf(groupMembers[groupOf(a)] || [a], langs) === a;
+}
+// Liste d'articles d'un lieu → une version par enquête (parmi celles qui citent le lieu)
+function dedupeIds(ids, langs) {
+  const byGroup = {};
+  ids.forEach(id => { const a = articlesById[id]; if (a) (byGroup[groupOf(a)] = byGroup[groupOf(a)] || []).push(a); });
+  return Object.values(byGroup).map(list => preferredOf(list, langs).id);
+}
+// Noms de lieux et de pays en anglais (data.json → name_en / country_en, voir translate_en.py)
+let COUNTRY_EN = {};
+function indexPlaceNames() {
+  COUNTRY_EN = {};
+  DATA.places.forEach(p => { if (p.country && p.country_en) COUNTRY_EN[p.country] = p.country_en; });
+}
+function pName(p) { return (CURRENT_LANG === 'en' && p.name_en) || p.name; }
+function countryLabel(c) { return (CURRENT_LANG === 'en' && COUNTRY_EN[c]) || c || ''; }
+
 function countInvestigations(articles) {
   return new Set(articles.map(groupOf)).size;
 }
@@ -395,14 +410,28 @@ function articleMatchesFilters(a, range) {
   return true;
 }
 
-function getFilteredData(range) {
-  const validArticleIds = new Set(
-    DATA.articles.filter(a => articleMatchesFilters(a, range)).map(a => a.id)
-  );
+// Filtres catégorie + date (sans la langue)
+function articleMatchesBase(a, range) {
+  if (state.filters.categories.size && !state.filters.categories.has(a.category)) return false;
+  const r = range !== undefined ? range : state.filters.dateRange;
+  if (r) {
+    const [s, e] = r;
+    if (a.date < s || a.date > e) return false;
+  }
+  return true;
+}
+
+function filteredFromBase(baseOk) {
+  const base = new Set(DATA.articles.filter(baseOk).map(a => a.id));
+  const validArticleIds = new Set([...base].filter(id => langOk(articlesById[id])));
   const places = DATA.places
-    .map(p => ({ ...p, articles: p.articles.filter(id => validArticleIds.has(id)) }))
+    .map(p => ({ ...p, articles: dedupeIds(p.articles.filter(id => base.has(id))) }))
     .filter(p => p.articles.length > 0);
   return { validArticleIds, places };
+}
+
+function getFilteredData(range) {
+  return filteredFromBase(a => articleMatchesBase(a, range));
 }
 
 // ============================================================
@@ -524,12 +553,8 @@ function renderHeatmap(filteredPlaces) {
 function buildTooltipHtml(place) {
   // Le tooltip reflète la langue (ou les langues) sélectionnée(s) dans les filtres.
   // Si aucune langue cochée → on prend tous les articles
-  const langFilter = state.filters.languages;
-  const articlesAll = place.articles.map(aid => articlesById[aid]).filter(Boolean);
-  const articles = (langFilter && langFilter.size > 0)
-    ? articlesAll.filter(a => langOk(a))
-    : articlesAll;
-  if (!articles.length) return `<strong>${escapeHtml(place.name)}</strong>`;
+  const articles = dedupeIds(place.articles).map(aid => articlesById[aid]).filter(Boolean);
+  if (!articles.length) return `<strong>${escapeHtml(pName(place))}</strong>`;
 
   // Sparkline par année
   const years = {};
@@ -551,9 +576,9 @@ function buildTooltipHtml(place) {
   const isHot = state.hotPlaceIds.has(place.id);
   const isEmerging = state.emergingPlaceIds.has(place.id);
   const word = articles.length > 1 ? t('tooltip_many') : t('tooltip_one');
-  const tags = [`${articles.length} ${word}`, escapeHtml(place.country)];
+  const tags = [`${articles.length} ${word}`, escapeHtml(countryLabel(place.country))];
   if (isHot) tags.push(t('tooltip_hotspot'));
-  let html = `<strong>${escapeHtml(place.name)}</strong>`;
+  let html = `<strong>${escapeHtml(pName(place))}</strong>`;
   if (isEmerging) html += `<span class="tooltip-emerging" style="display:block;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin-top:2px">${t('tooltip_emerging')}</span>`;
   html += `<div class="meta">${tags.join(' · ')}</div>`;
   if (yearRange.length > 1) {
@@ -659,7 +684,7 @@ function renderLinks(filteredPlaces) {
         className, interactive: true }
     );
     polyline.bindTooltip(
-      `<strong>${escapeHtml(link.a.name)} ↔ ${escapeHtml(link.b.name)}</strong><div class="meta">${link.weight} ${link.weight > 1 ? t('tooltip_many') : t('tooltip_one')}</div>`,
+      `<strong>${escapeHtml(pName(link.a))} ↔ ${escapeHtml(pName(link.b))}</strong><div class="meta">${link.weight} ${link.weight > 1 ? t('tooltip_many') : t('tooltip_one')}</div>`,
       { sticky: true }
     );
     polyline.addTo(linkLayer);
@@ -690,7 +715,7 @@ function renderCompareLayers() {
       iconSize: [11, 11], iconAnchor: [5.5, 5.5],
     });
     const marker = L.marker([place.lat, place.lng], { icon });
-    marker.bindTooltip(`<strong>${escapeHtml(place.name)}</strong><div class="meta tooltip-emerging">${t('tooltip_appears')}</div>`, { direction: 'top' });
+    marker.bindTooltip(`<strong>${escapeHtml(pName(place))}</strong><div class="meta tooltip-emerging">${t('tooltip_appears')}</div>`, { direction: 'top' });
     marker.addTo(markerLayer);
   }
 }
@@ -735,7 +760,7 @@ function renderFilterBar() {
   const categoryEl = document.getElementById('category-chips');
   const totalByCat = {}, dynByCat = {};
   for (const a of DATA.articles) {
-    totalByCat[a.category] = (totalByCat[a.category] || 0) + 1;
+    if (langOk(a)) totalByCat[a.category] = (totalByCat[a.category] || 0) + 1;   // enquêtes, pas articles
     if (articleEligibleForCat(a)) dynByCat[a.category] = (dynByCat[a.category] || 0) + 1;
   }
   const cats = Object.keys(totalByCat).sort();
@@ -823,8 +848,8 @@ function renderTopPlaces(filteredPlaces) {
     return `<button class="top-place-row${isSelected ? ' selected' : ''}" data-place-id="${escapeHtml(p.id)}">
       <span class="top-place-rank">${String(idx + 1).padStart(2, '0')}</span>
       <span class="top-place-name-wrap">
-        <span class="top-place-name">${escapeHtml(p.name)}${isEmerging ? `<span class="top-place-emerging-badge">${t('top_places_emerging')}</span>` : ''}</span>
-        <span class="top-place-country">${escapeHtml(p.country)}</span>
+        <span class="top-place-name">${escapeHtml(pName(p))}${isEmerging ? `<span class="top-place-emerging-badge">${t('top_places_emerging')}</span>` : ''}</span>
+        <span class="top-place-country">${escapeHtml(countryLabel(p.country))}</span>
       </span>
       <span class="top-place-count">${p.articles.length}</span>
     </button>`;
@@ -1030,8 +1055,8 @@ function renderSidebar(place) {
     <div class="sidebar-header">
       <button class="close-btn" id="sidebar-close" aria-label="${t('aria_close')}">✕</button>
       <div class="crumb">${t('sidebar_crumb')}</div>
-      <h2>${escapeHtml(place.name)}${isEmerging ? `<span class="emerging-tag">${t('sidebar_emerging')}</span>` : ''}</h2>
-      <div class="country">${escapeHtml(place.country)}</div>
+      <h2>${escapeHtml(pName(place))}${isEmerging ? `<span class="emerging-tag">${t('sidebar_emerging')}</span>` : ''}</h2>
+      <div class="country">${escapeHtml(countryLabel(place.country))}</div>
       ${periodLine}
       <div class="count">
         <strong>${articlesInLang.length}</strong>
@@ -1223,7 +1248,7 @@ function renderStatsPanel(filteredPlaces, validArticleIds) {
           ${countrySorted.map(([c, n]) => `
             <div class="stats-bar-row">
               <div>
-                <div class="stats-bar-name">${escapeHtml(c)}</div>
+                <div class="stats-bar-name">${escapeHtml(countryLabel(c))}</div>
                 <div class="stats-bar-track"><div class="stats-bar-fill" style="width:${(n/maxCountry)*100}%"></div></div>
               </div>
               <div class="stats-bar-count">${n}</div>
@@ -1239,8 +1264,8 @@ function renderStatsPanel(filteredPlaces, validArticleIds) {
             ${emergingList.map(p => `
               <div class="stats-bar-row" data-place-id="${escapeHtml(p.id)}">
                 <div>
-                  <div class="stats-bar-name" style="color:var(--emerging)">↑ ${escapeHtml(p.name)}</div>
-                  <div class="top-place-country">${escapeHtml(p.country)}</div>
+                  <div class="stats-bar-name" style="color:var(--emerging)">↑ ${escapeHtml(pName(p))}</div>
+                  <div class="top-place-country">${escapeHtml(countryLabel(p.country))}</div>
                 </div>
                 <div class="stats-bar-count" style="color:var(--emerging)">${p.articles.length}</div>
               </div>
