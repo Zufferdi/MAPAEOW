@@ -21,34 +21,40 @@ Voir [`USAGE.md`](./USAGE.md) pour le mode d'emploi.
 
 ```
 MAPAEOW/
-├── index.html              # Carte : structure HTML
-├── css/map.css             # Carte : styles
-├── js/map.js               # Carte : application (filtres, timeline, sidebar…)
-├── data.json               # Données générées par le pipeline
-├── pipeline.py             # Scraper WP + NER + géocodage + extraction PDF
-├── place_aliases.json      # Curation manuelle (aliases, blacklist, overrides)
-├── entities/               # Index des personnes et organisations (index.html, entities.css, entities.js)
-├── entities.json           # Entités extraites (NER) + co-mentions
-├── entities_curation.json  # Curation manuelle des entités (alias, notes, blacklist)
-├── entity_summaries.json   # Résumés contextuels d'entités (Claude API)
-├── place_summaries.json    # Résumés thématiques des lieux (Claude API)
-├── generate_summaries.py, generate_entity_summaries.py
-├── actualiser_articles.py  # Récupération des articles depuis un poste de l'équipe
-├── passages.py             # Texte intégral du corpus : passages pour les résumés, garde-fous
-├── match_sanctions.py      # Croisement entités ↔ listes de sanctions (OpenSanctions)
-├── sanctions_curation.json # Validation manuelle des correspondances sanctions
-├── sanctions.json          # Résultat (seules les correspondances validées sont affichées)
-├── sanctions_review.md     # Correspondances candidates à vérifier (régénéré chaque lundi)
-├── requirements.txt
-├── og-image.png            # Image OpenGraph (partage réseaux sociaux)
-├── favicon.ico, *.png      # Favicons logo INPACT
+├── index.html, css/, js/       # Carte (Leaflet) : map.js, controls.js, timeline.js, i18n.js, boot.js
+├── entities/                   # Index des personnes et organisations (fiches, relations, sanctions)
+├── valider.html                # Validation des relations (écrit relations.json avec la clé GitHub)
+├── actualiser.html             # Clé GitHub + bouton favori de secours (js/actualiser-outil.js, ACTUALISER.md)
+│
+├── pipeline.py                 # Site WP → PDF liés → NER → géocodage → data.json, entities.json
+├── translations.py             # Regroupe les versions FR / EN / RU d'une même enquête
+├── passages.py                 # Passages du corpus pour les résumés (garde-fous)
+├── generate_summaries.py       # Résumés des lieux (Claude API) → place_summaries.json
+├── generate_entity_summaries.py# Résumés des entités (Claude API) → entity_summaries.json
+├── translate_en.py             # Version anglaise : noms de lieux, pays, notes (Claude API)
+├── extract_relations.py        # Propose des relations sourcées (Claude API) → relations.json
+├── build_relations.py          # Relations validées → entities.json ; relations_review.md
+├── relations_period.py         # Période d'une relation : texte → dates de début / fin
+├── export_ftm.py               # Export FollowTheMoney (Aleph, OpenSanctions) → export/ftm.json
+├── archive_sources.py          # Copies Wayback Machine des enquêtes et des PDF
+├── match_sanctions.py          # Croisement avec OpenSanctions → sanctions.json, sanctions_review.md
+├── curation_report.py          # Ticket GitHub « Curation à faire »
+│
+├── entities_curation.json      # Curation des entités (alias, notes, détection forcée, homonymes…)
+├── place_aliases.json          # Curation des lieux (alias, blacklist, coordonnées imposées)
+├── sanctions_curation.json     # Correspondances de sanctions confirmées / écartées
+├── relations.json              # Relations (proposées, validées, écartées) avec le passage source
+├── translations.json           # Paires de traductions imposées
+├── article_categories.json     # Catégorie des enquêtes restées « Non classé »
+├── rapports/                   # PDF déposés à la main quand Drive refuse le téléchargement
+│
+├── data.json, entities.json, place_summaries.json, entity_summaries.json,
+│   sanctions.json, sanctions_history.json  # Générés par le workflow
 ├── .github/workflows/
-│   ├── update-data.yml     # Run hebdomadaire (lundi 4h UTC)
-│   └── validate.yml        # Vérification des fichiers JSON et de la curation
-└── cache/
-    ├── articles.json       # Cache brut WP REST API
-    ├── geocode.json        # Cache Nominatim (un appel par lieu unique)
-    └── reports.json        # Cache des PDFs Google Drive extraits
+│   ├── update-data.yml         # Mise à jour (lundi 4h UTC, à la demande, ou après une modification)
+│   └── validate.yml            # Vérifie JSON, curation et relations à chaque modification
+└── cache/                      # articles.json (site), reports.json (PDF), geocode.json (Nominatim),
+                                # translations_en.json, archives.json (Wayback), categories.json
 ```
 
 La carte reste volontairement **sans outil de build** (pas de bundler, pas de framework) :
@@ -121,8 +127,8 @@ Le commit automatique met à jour `data.json` et les fichiers du cache.
 
 Automatique chaque lundi (le workflow relit les articles, 1 requête/s). Pour
 lancer tout de suite : Actions → Update map data → Run workflow (chaque run relit le site).
-Secours si le site refuse GitHub : bouton favori ([actualiser.html](https://zufferdi.github.io/MAPAEOW/actualiser.html)) ou `python actualiser_articles.py --envoyer`
-(voir [ACTUALISER.md](ACTUALISER.md)) ; l'envoi de `cache/articles.json` déclenche
+Secours si le site refuse GitHub : bouton favori ([actualiser.html](https://zufferdi.github.io/MAPAEOW/actualiser.html),
+voir [ACTUALISER.md](ACTUALISER.md)) ; l'envoi de `cache/articles.json` déclenche
 la mise à jour de la carte.
 
 **Détection forcée** : pour une entité que la reconnaissance automatique ne repère pas (marque en un
@@ -144,6 +150,30 @@ l'équipe les **valide** ; seules les relations validées apparaissent dans l'in
   `python extract_relations.py --series Madagascar --prefix mdg`.
 - Règles : jamais de relation déduite ni de connaissance extérieure ; pas de lien vers des
   victimes, témoins, recrues ou sources ; une co-mention n'est pas une relation.
+- **Période** : le champ `period` reste du texte libre (« depuis déc. 2023 », « 2021–2025 »,
+  « jusqu'en 2023 », « mars 2026 ») ; `relations_period.py` en tire une date de début et de fin
+  (AAAA ou AAAA-MM), affichées dans la langue de la page, avec un filtre « Situation en <année> »
+  dans les fiches. Une date seule veut dire « constaté à cette date ». Pour imposer les dates,
+  ajouter `"start"` / `"end"`. Les périodes sans date lisible sont listées dans `relations_review.md`.
+
+### Export FollowTheMoney (`export/mapaeow.ftm.json`)
+
+À chaque run, `export_ftm.py` écrit la base au format [FollowTheMoney](https://followthemoney.tech/),
+celui d'OpenSanctions et d'Aleph : une entité par ligne. On y trouve les personnes et organisations
+(nom, alias, note, sujet « sanction » si confirmée), les enquêtes (`Article`), les mentions
+(`Documentation`) et **seulement les relations validées** (`Directorship`, `Membership`,
+`Employment`, `Control`, `Ownership`, `Succession`, `Associate`, sinon `UnknownLink`), avec dates,
+passage source et enquête. Téléchargeable depuis l'index (bouton « Données ») ; import dans Aleph :
+`alephclient write-entities -i export/mapaeow.ftm.json -f <collection>`.
+
+### Archives et rapports PDF
+
+- `archive_sources.py` demande une copie Wayback Machine de chaque enquête et de chaque rapport PDF
+  (10 minutes maximum par run, le reste au run suivant) ; le lien « copie archivée » apparaît dans la carte.
+- Rapport PDF que Drive refuse de télécharger : le déposer dans [`rapports/`](rapports/) sous le nom
+  `<identifiant Drive>.pdf` (voir le mode d'emploi du dossier).
+- Versions FR / EN / RU d'une même enquête : regroupées automatiquement (`translations.py`) ;
+  une paire non reconnue s'impose dans `translations.json`.
 
 ### Ticket « Curation à faire »
 

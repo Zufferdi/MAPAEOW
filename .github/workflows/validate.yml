@@ -38,7 +38,7 @@ jobs:
       - name: Curation cohérente
         run: |
           python - <<'PY'
-          import json, sys
+          import json, re, sys
           errs = []
           for name, allowed in [("entities_curation.json", {"keep", "aliases", "canonical_name", "name_en", "type", "notes", "_motif", "homonyms", "detect"}),
                                 ("sanctions_curation.json", {"confirm", "reject", "note"})]:
@@ -77,6 +77,11 @@ jobs:
                           errs.append(f"relations.json › {rid} : {side} {r.get(side)!r} absente de l'index (entité renommée ou écartée ?)")
               if r.get("article") not in arts:
                   errs.append(f"relations.json › {rid} : enquête {r.get('article')!r} introuvable")
+              for k in ("start", "end"):
+                  if r.get(k) and not re.match(r"^(19|20)\d\d(-(0[1-9]|1[0-2]))?$", str(r[k])):
+                      errs.append(f"relations.json › {rid} : {k} doit être AAAA ou AAAA-MM (ex. 2023 ou 2023-12)")
+              if r.get("start") and r.get("end") and str(r["start"]) > str(r["end"]):
+                  errs.append(f"relations.json › {rid} : start après end")
               if not r.get("evidence"):
                   errs.append(f"relations.json › {rid} : passage (evidence) manquant")
           print("\n".join(errs) or "Curation cohérente.")

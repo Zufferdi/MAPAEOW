@@ -221,7 +221,7 @@ def main() -> None:
     print(f"=== Génération de résumés ({args.lang.upper()}, modèle: {args.model}) ===")
     print(f"  {len(places)} lieux à traiter")
     if args.dry_run:
-        print(f"  MODE DRY-RUN : aucun appel API")
+        print("  MODE DRY-RUN : aucun appel API")
     print()
 
     total_input = 0
