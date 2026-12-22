@@ -6,10 +6,18 @@ jobs:
   t:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q -r requirements.txt
       - run: |
-          UA="MAPAEOW/1.0 (+https://github.com/Zufferdi/MAPAEOW)"
-          B="https://alleyesonwagner.org/wp-json/wp/v2"
-          for q in "posts?per_page=20&page=1" "posts?per_page=20&page=7" "categories?per_page=20&page=1" "posts?per_page=20&page=1&_fields=id,date,link,slug,title,categories,content,excerpt"; do
-            curl -s -o /tmp/r -w "%{http_code} %{content_type} %{size_download}" -A "$UA" -H "Accept: application/json" "$B/$q"; echo "  <- $q"
-            sleep 2
-          done
+          python - <<'PY'
+          import pipeline, json
+          old = json.load(open("cache/articles.json"))
+          posts = pipeline.fetch_all_posts(False)
+          cats = pipeline.fetch_categories()
+          olds = {p["slug"] for p in old}
+          new = [p for p in posts if p["slug"] not in olds]
+          print("RESULTAT", len(old), "->", len(posts), "articles,", len(cats), "categories,", len(new), "nouveaux")
+          for p in sorted(new, key=lambda p: p["date"]): print("NOUVEAU", p["date"][:10], p["title"]["rendered"][:70])
+          PY

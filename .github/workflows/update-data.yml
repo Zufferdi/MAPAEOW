@@ -8,7 +8,7 @@ on:
         type: boolean
         default: false
       refresh:
-        description: "Re-télécharger les articles depuis GitHub (bloqué par le site : utiliser actualiser_articles.py)"
+        description: "Re-télécharger les articles du site (fait automatiquement chaque lundi)"
         type: boolean
         default: false
       allow_drop:
@@ -103,7 +103,8 @@ jobs:
           if [ "${{ github.event.inputs.regeocode }}" = "true" ]; then
             ARGS="$ARGS --regeocode"
           fi
-          if [ "${{ github.event.inputs.refresh }}" = "true" ]; then
+          # Lundi (schedule) : on relit les articles du site (1 requête/s, ~8 requêtes).
+          if [ "${{ github.event.inputs.refresh }}" = "true" ] || [ "${{ github.event_name }}" = "schedule" ]; then
             ARGS="$ARGS --refresh"
           fi
           python -u pipeline.py $ARGS

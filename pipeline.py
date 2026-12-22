@@ -298,6 +298,11 @@ def fetch_all_posts(cache_articles: bool) -> list[dict]:
             break
         page += 1
 
+    # Garde-fou : une liste plus courte que le cache = réponse partielle du site
+    if ARTICLES_CACHE.exists():
+        n_old = len(json.loads(ARTICLES_CACHE.read_text("utf-8")))
+        if len(posts) < n_old:
+            raise WPUnavailable(f"{len(posts)} articles reçus contre {n_old} en cache")
     CACHE_DIR.mkdir(exist_ok=True)
     ARTICLES_CACHE.write_text(json.dumps(posts, ensure_ascii=False), "utf-8")
     return posts
@@ -1006,7 +1011,8 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
     print("\n[drive] recherche de liens Google Drive dans les articles…")
     reports_cache = load_reports_cache()
     n_enriched, n_new_pdfs = enrich_articles_with_drive_reports(
-        articles, raw_posts, reports_cache, refresh=refresh_articles
+        # Les PDF déjà extraits ne sont pas re-téléchargés, même avec --refresh
+        articles, raw_posts, reports_cache, refresh=False
     )
     save_reports_cache(reports_cache)
     cached_count = sum(1 for v in reports_cache.values() if v.get("text"))
