@@ -259,11 +259,13 @@
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
         "articles_count": 14,
-        "input_tokens": 3419,
-        "output_tokens": 95,
-        "articles_count_en": 14
+        "input_tokens": 3698,
+        "output_tokens": 168,
+        "articles_count_en": 14,
+        "articles_count_fr": 14
       },
-      "en": "Touadéra's administration is documented as closely integrated with Wagner operations in the Central African Republic from 2016 onwards. His security adviser Valery Zakharov represented Prigozhin's activities; Wagner personnel trained state security forces; his party Mouvement Cœurs Unis received digital campaign support linked to Wagner-affiliated entities; and Wagner operatives coordinated directly with presidential intelligence and police leadership at the highest levels."
+      "en": "Touadéra's administration is documented as closely integrated with Wagner operations in the Central African Republic from 2016 onwards. His security adviser Valery Zakharov represented Prigozhin's activities; Wagner personnel trained state security forces; his party Mouvement Cœurs Unis received digital campaign support linked to Wagner-affiliated entities; and Wagner operatives coordinated directly with presidential intelligence and police leadership at the highest levels.",
+      "fr": "Faustin-Archange Touadéra apparaît dans les enquêtes comme le président centrafricain au cœur du partenariat avec Wagner puis Africa Corps. Les investigations documentent son environnement sécuritaire (conseillers Zakharov et Perfilev), l'implication de son parti politique dans les campagnes numériques orchestrées via le réseau GPCI, et les négociations directes avec les délégations russes concernant la transition post-Wagner. Son rôle s'étend des opérations de formation militaire aux activités économiques (ressources forestières, minières) liées à la galaxie Prigozhin en Centrafrique."
     },
     "maxim shugaley": {
       "fr": "Maxim Shugaley apparaît comme cadre clé des opérations d'influence russes en Afrique de l'ère Prigojine. Ancien consultant politique, il a orchestré des campagnes politiques en Libye, Soudan et Mali avant son arrestation pour espionnage en Libye, puis a continué à diriger des opérations d'influence via Africa Politology et les Maisons russes au Niger et Tchad, notamment en approchant mouvements politiques et médias locaux pour diffuser des récits pro-russes.",
@@ -1940,12 +1942,14 @@
     "norinco": {
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
+        "generated": "2026-12-22",
         "articles_count": 2,
-        "input_tokens": 1259,
-        "output_tokens": 69
+        "input_tokens": 1527,
+        "output_tokens": 150,
+        "articles_count_fr": 2
       },
-      "en": "NORINCO appears in investigations examining Chinese military-industrial support to Russia since the Ukraine war. The entity is cited as an established state arms exporter that Poly Technologies was created in 1984 to compete against, both operating as People's Liberation Army instruments for weapons exports and military revenue generation across Africa and globally."
+      "en": "NORINCO appears in investigations examining Chinese military-industrial support to Russia since the Ukraine war. The entity is cited as an established state arms exporter that Poly Technologies was created in 1984 to compete against, both operating as People's Liberation Army instruments for weapons exports and military revenue generation across Africa and globally.",
+      "fr": "NORINCO apparaît dans deux enquêtes (versions anglaise et française identiques) consacrées aux relations sino-russes en matière d'armement. Le groupe est mentionné comme concurrent historique de Poly Technologies Inc, créée en 1984 par l'Armée Populaire de Libération pour exporter des armes et concurrencer NORINCO sur les marchés internationaux, notamment africains. Les enquêtes ne détaillent pas le rôle direct de NORINCO au-delà de cette relation concurrentielle avec Poly Technologies dans le secteur de l'exportation d'armements."
     },
     "china poly group": {
       "meta": {
@@ -2603,11 +2607,15 @@
     "hussein badr al-din al-houthi": {
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
+        "generated": "2026-12-22",
         "articles_count": 2,
-        "input_tokens": 1228,
-        "output_tokens": 101
-      }
+        "input_tokens": 1236,
+        "output_tokens": 105,
+        "articles_count_fr": 2,
+        "articles_count_en": 2
+      },
+      "fr": "Hussein Badr al-Din al-Houthi est mentionné dans deux enquêtes sur les opérations hybrides des Houthis post-octobre 2023 comme fondateur du mouvement Houthi et frère d'Abdelmalek al-Houthi, l'actuel chef du mouvement. Il est cité en contexte généalogique et organisationnel pour établir les liens familiaux au sein de la direction Houthi, notamment en relation avec Ahmed Hamed, figure clé du gouvernement Houthi à Sanaa.",
+      "en": "Hussein Badr al-Din al-Houthi is cited in investigations as the founder of the Houthi movement and brother of current Houthi leader Abdelmalek al-Houthi. The investigations reference him in relation to Ahmed Hamed, a Houthi government official born in the same village as Hussein Badr al-Din al-Houthi in 1972, to establish historical context within the movement's leadership structure."
     },
     "scmcha": {
       "fr": "Le SCMCHA est mentionné dans deux enquêtes sur la guerre maritime houthie en Mer Rouge depuis octobre 2023. Organisation créée en 2019 pour superviser l'importation et la distribution de l'aide humanitaire dans les territoires contrôlés par les Houthis, elle remplace une structure antérieure de gestion des affaires humanitaires. Les enquêtes la situent dans le contexte des activités régionales houthies sans détailler son rôle dans les opérations hybrides documentées.",
@@ -2679,12 +2687,14 @@
     "concord m llc": {
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
+        "generated": "2026-12-22",
         "articles_count": 2,
-        "input_tokens": 1169,
-        "output_tokens": 86
+        "input_tokens": 1437,
+        "output_tokens": 162,
+        "articles_count_fr": 2
       },
-      "en": "Concord M LLC appears as a company within the Concord holding, in which Pavel Prigozhin held majority shares as of end 2023. The investigations document the Concord Group's structure following Wagner's transformation, noting the family's retention of control over hundreds of subsidiary companies involved in catering, mining, and oil operations, despite reported pressure from Russian defense authorities for asset transfers."
+      "en": "Concord M LLC appears as a company within the Concord holding, in which Pavel Prigozhin held majority shares as of end 2023. The investigations document the Concord Group's structure following Wagner's transformation, noting the family's retention of control over hundreds of subsidiary companies involved in catering, mining, and oil operations, despite reported pressure from Russian defense authorities for asset transfers.",
+      "fr": "Concord M LLC apparaît dans deux enquêtes parallèles (versions EN et FR) comme l'une des sociétés du groupe Concord dans lesquelles Pavel Prigojine détient des parts de majorité de facto à la fin 2023. Elle est mentionnée aux côtés d'autres entités phares du holding (Concord Management and Consulting LLC, Concord Catering LLC, Aurum LLC) impliquées dans les opérations commerciales et logistiques du groupe Wagner, dans un contexte de succession et de pression présumée du Ministère de la Défense russe pour le transfert des actifs miniers et pétroliers."
     },
     "vladislav vladimirovich pisarenok": {
       "fr": "Vladislav Vladimirovich Pisarenok a été nommé directeur général de Concord Management & Consulting LLC et Concord Catering LLC en décembre 2023, reprenant ainsi la direction de structures clés du groupe Concord suite aux événements touchant Yevgeny Prigozhin. Depuis sa nomination, les identités des sociétés actionnaires sont devenues confidentielles dans le registre commercial russe, rendant opaque le contrôle effectif de ces entités.",
@@ -4080,10 +4090,12 @@
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
         "articles_count": 2,
-        "input_tokens": 1249,
-        "output_tokens": 73
+        "input_tokens": 1556,
+        "output_tokens": 120,
+        "articles_count_fr": 2
       },
-      "en": "Mahazaka Solofonantenaina is identified in investigations of GRU operations in Madagascar as a Malagasy political figure supporting deepened ties with Russia, appearing in a visual grouping of pro-Moscow personalities within Madagascar's political establishment. The investigations provide no additional details on his specific role or activities beyond this classification."
+      "en": "Mahazaka Solofonantenaina is identified in investigations of GRU operations in Madagascar as a Malagasy political figure supporting deepened ties with Russia, appearing in a visual grouping of pro-Moscow personalities within Madagascar's political establishment. The investigations provide no additional details on his specific role or activities beyond this classification.",
+      "fr": "Mahazaka Solofonantenaina est identifiée dans les enquêtes sur l'influence du GRU à Madagascar comme l'une des figures politiques malgaches soutenant fermement un renforcement des liens avec la Russie. Elle apparaît dans une photographie documentant les personnalités politiques locales défendant cette orientation pro-russe, sans détail supplémentaire sur ses activités spécifiques ou ses rôles dans les opérations d'influence documentées."
     },
     "marius vizer": {
       "meta": {
@@ -4136,9 +4148,11 @@
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-22",
         "articles_count": 2,
-        "input_tokens": 1241,
-        "output_tokens": 76
-      }
+        "input_tokens": 1275,
+        "output_tokens": 74,
+        "articles_count_en": 2
+      },
+      "en": "Liva Velondrazana appears in investigations of GRU operations in Madagascar as one of several Malagasy political figures identified as strongly supporting deepened ties with Russia. The investigations document her as part of a network of pro-Moscow personalities within Madagascar's political landscape, though without detailing specific activities or positions she may have held."
     },
     "gemcorp capital llp": {
       "fr": "Gemcorp Capital LLP figure dans les enquêtes sur l'offensive du GRU à Madagascar, mentionnée comme signataire d'un accord-cadre de financement du commerce Russie-Afrique en octobre 2019. Aux côtés de Sberbank, du Centre russe des exportations et du groupe VEB.RF, cette structure a participé à la création d'un mécanisme de financement de 5 milliards de dollars destiné à soutenir les ventes russes en Afrique dans les secteurs de l'énergie, de la santé, de la chimie, de l'éducation et de l'agriculture.",
