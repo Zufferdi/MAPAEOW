@@ -188,7 +188,7 @@
         </div>
         <blockquote>${highlight(r.evidence, r)}</blockquote>
         <div class="rel-foot">
-          <span class="src">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title || r.article)}</a>` : esc(r.article)} ${a.date ? '· ' + esc(a.date) : ''}${r.from ? ' · <em>rapport PDF lié</em>' : ''}</span>
+          <span class="src">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title || r.article)}</a>` : esc(r.article)} ${a.date ? '· ' + esc(a.date) : ''}${r.page ? ` · <em>livre, p. ${esc(r.page)}</em>` : r.from ? ' · <em>rapport PDF lié</em>' : ''}</span>
           <button class="b-ok ${r.status === 'validated' ? 'on' : ''}" data-a="validated">✓ Valider</button>
           <button class="b-no ${r.status === 'rejected' ? 'on' : ''}" data-a="rejected">✗ Écarter</button>
           ${r.status !== 'proposed' ? '<button data-a="proposed" title="Remettre à valider">↺</button>' : ''}

@@ -116,6 +116,8 @@ const I18N = {
     sidebar_read: "Lire l'enquête →",
     sidebar_no_articles_lang: "Aucune enquête disponible en français pour ce lieu.",
     sidebar_show_other_lang: "Autres versions (traductions, republications)",
+    book_label: "Livre",
+    book_read: "Voir le livre (non publié en ligne) →",
 
     // Stats panel
     stats_section_monthly: "Enquêtes par mois",
@@ -282,6 +284,8 @@ const I18N = {
     sidebar_read: "Read the investigation →",
     sidebar_no_articles_lang: "No investigation available in English for this location.",
     sidebar_show_other_lang: "Other versions (translations, reposts)",
+    book_label: "Book",
+    book_read: "About the book (not published online) →",
 
     stats_section_monthly: "Investigations per month",
     stats_section_categories: "Categories",

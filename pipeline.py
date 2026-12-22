@@ -163,10 +163,14 @@ class Article:
     group: str = ""   # id commun aux traductions d'une même enquête (translations.py)
     image: str = ""   # image principale de l'article (fournie par le site)
     text: str = ""
+    # Source hors site (livre) : métadonnées publiques ; vide pour les articles du site
+    source: dict = field(default_factory=dict)
 
     def to_public(self) -> dict:
         d = asdict(self)
         d.pop("text", None)
+        if not d.get("source"):
+            d.pop("source", None)
         return d
 
 
@@ -359,7 +363,37 @@ def article_image(post: dict, content_html: str) -> str:
 CORE_MIN_MENTIONS = 5
 
 
-def mark_core_articles(places: list, articles: list, aliases: dict[str, str]) -> int:
+# ----------------------------------------------------------------------
+# Sources hors site : le livre « La Méthode Wagner » (sources/*.json)
+# ----------------------------------------------------------------------
+SOURCES_DIR = Path(__file__).with_name("sources")
+
+
+def load_book_sources() -> tuple[list, dict]:
+    """Chapitres de livre, sous forme d'articles sans texte, et leurs mentions déjà
+    extraites (sources/build_book_source.py). Le texte du livre n'est pas dans le dépôt."""
+    arts, mentions = [], {}
+    for f in sorted(SOURCES_DIR.glob("*.json")):
+        doc = json.loads(f.read_text("utf-8"))
+        book = doc.get("book") or {}
+        for ch in doc.get("chapters", []):
+            a, b = ch["pages"]
+            arts.append(Article(
+                id=ch["id"], title=f"{book['title']} — {ch['title']}", url=book.get("url", ""),
+                date=book["date"], category=book.get("category", "Livre"), lang=book.get("lang", "fr"),
+                excerpt=ch.get("summary", ""), group=ch["id"],
+                source={"type": "livre", "book": book["id"], "book_title": book["title"],
+                        "authors": book.get("authors", []), "publisher": book.get("publisher", ""),
+                        "chapter": ch["title"], "part": ch.get("part", ""), "pages": f"{a}–{b}"},
+            ))
+            mentions[ch["id"]] = ch
+        # Lieux relus à la main : gardés même s'ils ne sont cités que dans un chapitre
+        mentions.setdefault("_reviewed_places", set()).update(doc.get("reviewed_places", []))
+    return arts, mentions
+
+
+def mark_core_articles(places: list, articles: list, aliases: dict[str, str],
+                       book_mentions: dict | None = None) -> int:
     """Pour chaque lieu, les enquêtes qui portent vraiment sur lui : lieu cité dans le
     titre ou le chapeau, ou au moins CORE_MIN_MENTIONS fois dans le texte (rapports
     compris). Les autres le citent en passant."""
@@ -375,6 +409,10 @@ def mark_core_articles(places: list, articles: list, aliases: dict[str, str]) ->
         for aid in place.articles:
             a = by_id.get(aid)
             if not a:
+                continue
+            if book_mentions and aid in book_mentions:   # chapitre de livre : compté à l'avance
+                if place.name in book_mentions[aid].get("core_places", []):
+                    place.core.append(aid)
                 continue
             head = f"{a.title} {a.excerpt}"
             if any(pt.search(head) for pt in pats) or \
@@ -1160,6 +1198,11 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
     for a in articles:
         a.group = groups.get(a.id, a.id)
     print(f"[traductions] {len(articles)} articles = {len(set(groups.values()))} enquêtes distinctes")
+    # Livre « La Méthode Wagner » : un article par chapitre, mentions déjà extraites
+    book_articles, book_mentions = load_book_sources()
+    if book_articles:
+        articles.extend(book_articles)
+        print(f"[livre] {len(book_articles)} chapitre(s) ajouté(s) comme sources")
     left = fill_missing_categories(articles)
     if left:
         print(f"::warning title=Articles non classés::{left} article(s) sans catégorie : "
@@ -1216,9 +1259,17 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
     entity_data: dict[str, dict] = {}  # key -> agrégat
     print("\n[ner] extraction des lieux et entités par article…")
     for art in tqdm(articles):
-        places, entity_hits = extract_places_and_entities(
-            art, ner, blacklist, aliases, use_prefix_filter
-        )
+        if art.id in book_mentions:
+            # Chapitre de livre : lieux et entités relus et extraits à l'avance
+            bm = book_mentions[art.id]
+            places = [p for p in bm.get("places", []) if p.lower() not in blacklist]
+            entity_hits = [(k, (entity_curation.get(k) or {}).get("type", "ORG")
+                            if isinstance(entity_curation.get(k), dict) else "ORG")
+                           for k in bm.get("entities", [])]
+        else:
+            places, entity_hits = extract_places_and_entities(
+                art, ner, blacklist, aliases, use_prefix_filter
+            )
         # Lieux
         for place in places:
             place_to_articles.setdefault(place, []).append(art.id)
@@ -1302,6 +1353,7 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
         place_to_articles = {
             name: ids for name, ids in place_to_articles.items()
             if len(set(ids)) >= min_mentions or name in overrides
+            or name in book_mentions.get("_reviewed_places", ())
         }
         dropped_freq = before_freq - len(place_to_articles)
         print(f"[filtre fréquence] {dropped_freq} lieux écartés (mentionnés < {min_mentions} fois)")
@@ -1347,7 +1399,7 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
             else geocode_cache)
 
     print(f"\n[geo] {len(geocoded)} lieux géocodés et retenus")
-    n_core = mark_core_articles(geocoded, articles, aliases)
+    n_core = mark_core_articles(geocoded, articles, aliases, book_mentions)
     print(f"[geo] {n_core} liens lieu-enquête marqués comme centraux (titre, chapeau ou ≥ {CORE_MIN_MENTIONS} mentions)")
     if rejected_by_type:
         print(f"[filtre type] {len(rejected_by_type)} lieux écartés (mauvais type Nominatim)")

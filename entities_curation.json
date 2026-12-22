@@ -902,7 +902,19 @@
     "keep": false
   },
   "service k llc": {
-    "keep": false
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Service K",
+    "name_en": "Service K",
+    "notes": "Société de Saint-Pétersbourg de la galaxie Prigojine, chargée selon « La Méthode Wagner » des ressources humaines des sociétés opérationnelles liées à Wagner, dont l'activité diamants en Centrafrique.",
+    "aliases": [
+      "Service K",
+      "Service K LLC",
+      "Service K Ltd"
+    ],
+    "detect": [
+      "Service K"
+    ]
   },
   "lakhta plaza llc": {
     "keep": false
@@ -1449,7 +1461,10 @@
     "notes": "Cadre des opérations d'influence russes en Afrique liée à l'écosystème Prigojine.",
     "aliases": [
       "afanasyeva",
-      "Afanasyeva"
+      "Afanasyeva",
+      "Ioulia Afanaseva",
+      "Afanaseva",
+      "Julia Afanasyeva"
     ]
   },
   "vitali perfilev": {
@@ -1739,7 +1754,9 @@
     "aliases": [
       "Omar Bashir",
       "Omar al-Bashir",
-      "Omar el-Béchir"
+      "Omar el-Béchir",
+      "Omar el-Bechir",
+      "el-Béchir"
     ],
     "notes": "Président du Soudan de 1989 à 2019, sous mandat d'arrêt de la CPI pour génocide au Darfour. Renversé par un coup d'État. Sa période a vu l'arrivée des opérations Wagner aurifères au Soudan.",
     "name_en": "Omar al-Bashir"
@@ -1919,7 +1936,9 @@
       "The Foundation for the Protection of National Values14",
       "the foundation for the protection of national values14",
       "Foundation for the Defence of National Values",
-      "The Foundation for the Protection of National Values"
+      "The Foundation for the Protection of National Values",
+      "FZNC",
+      "Fondation pour la protection des valeurs nationales"
     ]
   },
   "guy marius sagna": {
@@ -1962,7 +1981,10 @@
   "internet research agency": {
     "keep": true,
     "canonical_name": "Internet Research Agency",
-    "notes": "« Usine à trolls » de Prigojine à Saint-Pétersbourg ; ses réseaux de comptes soutenant les Forces de soutien rapide soudanaises ont été supprimés par Facebook en 2021."
+    "notes": "« Usine à trolls » de Prigojine à Saint-Pétersbourg ; ses réseaux de comptes soutenant les Forces de soutien rapide soudanaises ont été supprimés par Facebook en 2021.",
+    "aliases": [
+      "Internet Research Agency"
+    ]
   },
   "andrey gromov": {
     "keep": true,
@@ -2196,7 +2218,8 @@
     "aliases": [
       "Concord Management",
       "concord management",
-      "Concord Management & Consulting"
+      "Concord Management & Consulting",
+      "Concord Management and Consulting"
     ]
   },
   "concord catering llc": {
@@ -3263,12 +3286,23 @@
   "m-invest": {
     "keep": true,
     "canonical_name": "M-Invest",
-    "notes": "Société historique de Prigojine pour ses affaires au Soudan (or), dont Mikhail Potepkin a été l'un des responsables ; sanctionnée (UE, États-Unis)."
+    "notes": "Société historique de Prigojine pour ses affaires au Soudan (or), dont Mikhail Potepkin a été l'un des responsables ; sanctionnée (UE, États-Unis).",
+    "aliases": [
+      "M-Invest LLC",
+      "M-Invest"
+    ]
   },
   "sewa sécurité services": {
     "keep": true,
     "canonical_name": "Sewa Sécurité Services",
-    "notes": "Société privée sous couvert de laquelle des instructeurs russes de Wagner se sont présentés en Centrafrique, selon les Nations unies ; sanctionnée par l'UE."
+    "notes": "Société privée sous couvert de laquelle des instructeurs russes de Wagner se sont présentés en Centrafrique, selon les Nations unies ; sanctionnée par l'UE.",
+    "aliases": [
+      "Sewa Security",
+      "Sewa Security Services"
+    ],
+    "detect": [
+      "Sewa Security"
+    ]
   },
   "dmitri utkin": {
     "keep": true,
@@ -5171,6 +5205,298 @@
     "detect": [
       "Shoigu",
       "Choïgou"
+    ]
+  },
+  "moran security group": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Moran Security Group",
+    "name_en": "Moran Security Group",
+    "notes": "Société militaire privée russe dirigée par un ancien gradé du FSB, pionnière de la lutte anti-piraterie ; Slavonic Corps en est une filiale et plusieurs fondateurs de Wagner y sont passés.",
+    "aliases": [
+      "Moran Security Group",
+      "Moran Security",
+      "Moran"
+    ],
+    "detect": [
+      "Moran Security"
+    ]
+  },
+  "slavonic corps": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Slavonic Corps",
+    "name_en": "Slavonic Corps",
+    "notes": "Société enregistrée à Hong Kong, filiale de Moran, qui recrute en 2013 d'anciens militaires russes pour la Syrie ; préfiguration directe du groupe Wagner.",
+    "aliases": [
+      "Slavonic Corps",
+      "Slavonic Corps LLC",
+      "Corps slave"
+    ],
+    "detect": [
+      "Slavonic Corps"
+    ]
+  },
+  "antiterror": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Antiterror",
+    "name_en": "Antiterror",
+    "notes": "Réseau de vétérans du renseignement et des forces spéciales fondé à Orel ; les racines du groupe Wagner remontent à ses activités de sécurité à l'étranger dans les années 2000.",
+    "aliases": [
+      "Antiterror",
+      "Antiterror-Orel",
+      "Antiterror Orel"
+    ],
+    "detect": [
+      "Antiterror-Orel"
+    ]
+  },
+  "gennady timchenko": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Guennadi Timtchenko",
+    "name_en": "Gennady Timchenko",
+    "notes": "Milliardaire russe proche de Vladimir Poutine, sous sanctions ; présenté dans « La Méthode Wagner » comme financeur de la SMP Redut, et à la tête de Stroytransgaz.",
+    "aliases": [
+      "Gennady Timchenko",
+      "Guennadi Timtchenko",
+      "Gennadi Timchenko"
+    ],
+    "detect": [
+      "Gennady Timchenko",
+      "Guennadi Timtchenko"
+    ]
+  },
+  "anatoly karazi": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Anatoli Karazi",
+    "name_en": "Anatoly Karazi",
+    "notes": "Placé par le GRU à la tête de la société militaire privée Redut, selon « La Méthode Wagner ».",
+    "aliases": [
+      "Anatoli Karazi",
+      "Anatoly Karazi",
+      "Karazi"
+    ],
+    "detect": [
+      "Karazi"
+    ]
+  },
+  "alexey milchakov": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Alexeï Miltchakov",
+    "name_en": "Alexey Milchakov",
+    "notes": "Néonazi russe, cofondateur et commandant de la Task Force Rusich, unité engagée dans le Donbass dès 2014 puis aux côtés de Wagner ; sous sanctions.",
+    "aliases": [
+      "Alexey Milchakov",
+      "Alexeï Miltchakov",
+      "Aleksei Milchakov",
+      "Milchakov",
+      "Miltchakov"
+    ],
+    "detect": [
+      "Milchakov",
+      "Miltchakov"
+    ]
+  },
+  "yan petrovsky": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Yan Petrovsky",
+    "name_en": "Yan Petrovsky",
+    "notes": "Néonazi russe, cofondateur de la Task Force Rusich avec Alexeï Miltchakov ; sous sanctions.",
+    "aliases": [
+      "Yan Petrovsky",
+      "Jan Petrovsky",
+      "Ian Petrovsky"
+    ],
+    "detect": [
+      "Yan Petrovsky",
+      "Jan Petrovsky"
+    ]
+  },
+  "task force rusich": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Task Force Rusich",
+    "name_en": "Task Force Rusich",
+    "notes": "Unité paramilitaire néonazie russe fondée par Alexeï Miltchakov et Yan Petrovsky, engagée dans le Donbass en 2014-2015 puis sous commandement de Wagner en Syrie et en Libye ; sous sanctions.",
+    "aliases": [
+      "TaskForce Rusich",
+      "Task Force Rusich",
+      "Rusich",
+      "DShRG Rusich"
+    ],
+    "detect": [
+      "Rusich"
+    ]
+  },
+  "evgeny zubarev": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Evgueni Zoubarev",
+    "name_en": "Evgeny Zubarev",
+    "notes": "Directeur de Patriot Media, la holding médiatique de Prigojine ; a confirmé en 2023 l'existence de fermes à trolls depuis 2009.",
+    "aliases": [
+      "Evgueni Zoubarev",
+      "Evgeny Zubarev",
+      "Yevgeny Zubarev",
+      "Zoubarev"
+    ],
+    "detect": [
+      "Zoubarev",
+      "Zubarev"
+    ]
+  },
+  "megaline": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Megaline LLC",
+    "name_en": "Megaline LLC",
+    "notes": "Filiale de Concord (Prigojine) qui remporte dès 2015 des marchés d'entretien de la base du GRU à Molkino.",
+    "aliases": [
+      "Megaline LLC",
+      "Megaline"
+    ],
+    "detect": [
+      "Megaline"
+    ]
+  },
+  "teplosintez": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Teplosintez LLC",
+    "name_en": "Teplosintez LLC",
+    "notes": "Filiale de Concord (Prigojine) attributaire de marchés d'entretien de la base du GRU à Molkino.",
+    "aliases": [
+      "Teplosintez LLC",
+      "Teplosintez"
+    ],
+    "detect": [
+      "Teplosintez"
+    ]
+  },
+  "evgeny khodotov": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Evgueni Khodotov",
+    "name_en": "Evgeny Khodotov",
+    "notes": "Ancien policier, dirigeant de M-Finance et propriétaire de sociétés de la galaxie Prigojine en Centrafrique ; sous sanctions.",
+    "aliases": [
+      "Evgueni Khodotov",
+      "Evgeny Khodotov",
+      "Yevgeny Khodotov",
+      "Khodotov"
+    ],
+    "detect": [
+      "Khodotov"
+    ]
+  },
+  "kraoma": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Kraoma",
+    "name_en": "Kraoma",
+    "notes": "Société publique malgache d'exploitation de chromite, entrée en 2018 dans une coentreprise avec Ferrum Mining, société liée à Prigojine.",
+    "aliases": [
+      "Kraoma"
+    ],
+    "detect": [
+      "Kraoma"
+    ]
+  },
+  "stroytransgaz": {
+    "keep": true,
+    "type": "ORG",
+    "canonical_name": "Stroytransgaz",
+    "name_en": "Stroytransgaz",
+    "notes": "Société russe d'ingénierie des hydrocarbures dirigée par Guennadi Timtchenko, partenaire d'accords pétroliers et gaziers avec Damas.",
+    "aliases": [
+      "Stroytransgaz",
+      "Stroïtransgaz"
+    ],
+    "detect": [
+      "Stroytransgaz",
+      "Stroïtransgaz"
+    ]
+  },
+  "vadim gusev": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Vadim Goussev",
+    "name_en": "Vadim Gusev",
+    "notes": "Ancien employé de Moran, dirigeant de Slavonic Corps à partir de 2012.",
+    "aliases": [
+      "Vadim Goussev",
+      "Vadim Gusev"
+    ],
+    "detect": [
+      "Vadim Goussev",
+      "Vadim Gusev"
+    ]
+  },
+  "evgeny sidorov": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Evgueni Sidorov",
+    "name_en": "Evgeny Sidorov",
+    "notes": "Ancien employé de Moran, dirigeant de Slavonic Corps à partir de 2012.",
+    "aliases": [
+      "Evgueni Sidorov",
+      "Evgeny Sidorov",
+      "Yevgeny Sidorov"
+    ],
+    "detect": [
+      "Evgueni Sidorov",
+      "Evgeny Sidorov"
+    ]
+  },
+  "sergey epishkin": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Sergueï Epichkine",
+    "name_en": "Sergey Epishkin",
+    "notes": "Directeur d'Antiterror-Orel, réseau de sécurité de vétérans à l'origine du mercenariat russe moderne.",
+    "aliases": [
+      "Sergueï Epichkin",
+      "Sergey Epishkin",
+      "Epichkin",
+      "Epishkin"
+    ],
+    "detect": [
+      "Epichkin",
+      "Epishkin"
+    ]
+  },
+  "jose matemulane": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "José Matemulane",
+    "name_en": "José Matemulane",
+    "notes": "Psychologue mozambicain qui dirige depuis Maputo le think tank AFRIC, lié à la galaxie Prigojine.",
+    "aliases": [
+      "José Matemulane",
+      "Jose Matemulane",
+      "Matemulane"
+    ],
+    "detect": [
+      "Matemulane"
+    ]
+  },
+  "filipe nyusi": {
+    "keep": true,
+    "type": "PERSON",
+    "canonical_name": "Filipe Nyusi",
+    "name_en": "Filipe Nyusi",
+    "notes": "Président du Mozambique (2015-2025), qui a fait appel à Wagner en 2019 contre l'insurrection du Cabo Delgado.",
+    "aliases": [
+      "Filipe Nyusi",
+      "Nyusi"
+    ],
+    "detect": [
+      "Nyusi"
     ]
   }
 }

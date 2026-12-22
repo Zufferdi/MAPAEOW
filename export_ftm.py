@@ -112,6 +112,12 @@ def main() -> int:
                  "sourceUrl": [a["url"]], "publisher": [PUBLISHER], "publisherUrl": [PUBLISHER_URL]}
         if a.get("excerpt"):
             props["summary"] = [a["excerpt"]]
+        src = a.get("source") or {}
+        if src:   # chapitre de livre
+            props["author"] = src.get("authors", [])
+            props["publisher"] = [src.get("publisher") or PUBLISHER]
+            props["description"] = [f"{src.get('book_title')}, {src.get('chapter')}, p. {src.get('pages')}"]
+            props.pop("publisherUrl", None)
         out.append({"id": art_id(a["id"]), "schema": "Article", "properties": props})
 
     n_mentions = 0
@@ -136,7 +142,8 @@ def main() -> int:
         art = art_by_id.get(r.get("article"), {})
         props = {ps: [ent_id(a["key"])], pt: [ent_id(b["key"])],
                  "description": [x for x in (label.get("fr"), label.get("en")) if x],
-                 "summary": [r["evidence"]], "publisher": [PUBLISHER], "recordId": [r["id"]]}
+                 "summary": [r["evidence"] + (f" (p. {r['page']})" if r.get("page") else "")],
+                 "publisher": [PUBLISHER], "recordId": [r["id"]]}
         if art.get("url"):
             props["sourceUrl"] = [art["url"]]
         if r.get("article") in art_by_id:

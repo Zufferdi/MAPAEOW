@@ -42,7 +42,8 @@ def main() -> int:
         common = {"type": r["type"], "period": r.get("period", ""), "article": r.get("article", ""),
                   "start": d["start"] or "", "end": d["end"] or "", "ongoing": d["ongoing"],
                   "article_title": art.get("title", ""), "article_url": art.get("url", ""),
-                  "evidence": r.get("evidence", ""), "id": r["id"], "from": r.get("from", "")}
+                  "evidence": r.get("evidence", ""), "id": r["id"], "from": r.get("from", ""),
+                  "page": r.get("page", ""), "book": (art.get("source") or {}).get("book_title", "")}
         a.setdefault("relations", []).append({**common, "dir": "out", "other": b["key"],
                                               "other_name": b["name"], "other_name_en": b.get("name_en", "")})
         b.setdefault("relations", []).append({**common, "dir": "in", "other": a["key"],
@@ -90,7 +91,8 @@ def main() -> int:
             label = types.get(r["type"], {}).get("fr", r["type"])
             period = f" ({r['period']})" if r.get("period") else ""
             lines.append(f"- `{r['id']}` **{a}** {label} **{b}**{period}")
-            src = " _(rapport PDF)_" if r.get("from") else ""
+            src = (f" _(livre, p. {r['page']})_" if r.get("page") else
+                   " _(rapport PDF)_" if r.get("from") else "")
             lines.append(f"  > {r.get('evidence', '')}{src}")
         lines.append("")
     Path("relations_review.md").write_text("\n".join(lines), "utf-8")

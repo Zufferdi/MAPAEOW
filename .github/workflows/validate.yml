@@ -66,6 +66,9 @@ jobs:
           rel = json.load(open("relations.json", encoding="utf-8"))
           ents = {e["key"] for e in json.load(open("entities.json", encoding="utf-8"))["entities"]}
           arts = {a["id"] for a in json.load(open("data.json", encoding="utf-8"))["articles"]}
+          import glob
+          for f in glob.glob("sources/*.json"):   # chapitres de livre (ajoutés à data.json au prochain run)
+              arts |= {c["id"] for c in json.load(open(f, encoding="utf-8")).get("chapters", [])}
           ids = set()
           for r in rel.get("relations", []):
               rid = r.get("id", "?")
