@@ -3550,12 +3550,14 @@
     "fekola": {
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-21",
+        "generated": "2026-12-22",
         "articles_count": 2,
-        "input_tokens": 1032,
-        "output_tokens": 75
+        "input_tokens": 1300,
+        "output_tokens": 125,
+        "articles_count_fr": 2
       },
-      "en": "Fekola mine appears in investigations as one of three major gold mining permits in Mali identified as targets of Wagner's strategic interests following the group's arrival in the country around September 2021. The investigations reference the mine in the context of analyzing Wagner's potential economic objectives in Mali, though they do not detail specific operational activities or control attempts at the site."
+      "en": "Fekola mine appears in investigations as one of three major gold mining permits in Mali identified as targets of Wagner's strategic interests following the group's arrival in the country around September 2021. The investigations reference the mine in the context of analyzing Wagner's potential economic objectives in Mali, though they do not detail specific operational activities or control attempts at the site.",
+      "fr": "La mine de Fekola apparaît dans les enquêtes comme l'un des trois permis aurifères maliens identifiés comme objets de convoitise de Wagner lors de son déploiement au Mali à partir de 2021. Exploitée par B2Gold, elle est mentionnée aux côtés des mines de Loulo-Gounkoto et Syama dans le contexte des enjeux économiques sous-tendant la présence du groupe de mercenaires en Afrique de l'Ouest."
     },
     "cma": {
       "meta": {

@@ -22,14 +22,14 @@
   "orgs": 206,
   "with_notes": 452,
   "with_summary": 436,
-  "with_relations": 273
+  "with_relations": 262
  },
  "relations": {
   "validated": 333,
   "proposed": 40,
   "to_review": 40,
   "rejected": 0,
-  "published": 373
+  "published": 333
  },
  "sanctions": {
   "confirmed": 107,

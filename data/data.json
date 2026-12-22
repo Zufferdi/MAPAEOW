@@ -15,12 +15,12 @@
       "type_filter": true
     },
     "filter_stats": {
-      "dropped_by_frequency": 1290,
-      "dropped_by_type": 53
+      "dropped_by_frequency": 1190,
+      "dropped_by_type": 52
     },
     "reports": {
-      "articles_with_drive_pdfs": 23,
-      "pdfs_indexed": 25
+      "articles_with_drive_pdfs": 21,
+      "pdfs_indexed": 22
     }
   },
   "articles": [
@@ -2368,7 +2368,6 @@
         "un-an-de-wagner-au-mali",
         "un-nouveau-chef-en-cuisine-le-svr-prend-le-controle-de-la-branche-influence-du-groupe-wagner-pour-les-operations-offensives-dans-le-sud-global",
         "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
-        "wagner-like-nobodys-business",
         "wagner-peau-de-chagrin",
         "wood-for-mercenaries-on-the-road-to-international-markets"
       ],
