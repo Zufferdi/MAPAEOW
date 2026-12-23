@@ -178,18 +178,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q263274",
-      "label": "kremlin",
-      "description": "citadelle de certaines villes anciennes russes",
-      "description_en": "major fortified central complex found in historic Slavic cities",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin",
-      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin_(fortification)",
-      "url": "https://www.wikidata.org/wiki/Q263274",
-      "score": 100.0
-     },
-     {
       "id": "Q133274",
       "label": "Kremlin",
       "description": "grande forteresse située au cœur de Moscou, Russie",
@@ -199,6 +187,18 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin_de_Moscou",
       "wiki_en": "https://en.wikipedia.org/wiki/Kremlin",
       "url": "https://www.wikidata.org/wiki/Q133274",
+      "score": 100.0
+     },
+     {
+      "id": "Q263274",
+      "label": "kremlin",
+      "description": "citadelle de certaines villes anciennes russes",
+      "description_en": "major fortified central complex found in historic Slavic cities",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin",
+      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin_(fortification)",
+      "url": "https://www.wikidata.org/wiki/Q263274",
       "score": 100.0
      }
     ],
@@ -2042,18 +2042,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q1141123",
-      "label": "Rosneft",
-      "description": "entreprise pétrolière russe",
-      "description_en": "Russian energy company",
-      "birth": "",
-      "inception": "1993",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Rosneft",
-      "wiki_en": "https://en.wikipedia.org/wiki/Rosneft",
-      "url": "https://www.wikidata.org/wiki/Q1141123",
-      "score": 100.0
-     },
-     {
       "id": "Q113407999",
       "label": "Institute of Geology for the Development of Fossil Fuels",
       "description": "Joint stock company in Moscow",
@@ -2063,6 +2051,18 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q113407999",
+      "score": 100.0
+     },
+     {
+      "id": "Q1141123",
+      "label": "Rosneft",
+      "description": "entreprise pétrolière russe",
+      "description_en": "Russian energy company",
+      "birth": "",
+      "inception": "1993",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Rosneft",
+      "wiki_en": "https://en.wikipedia.org/wiki/Rosneft",
+      "url": "https://www.wikidata.org/wiki/Q1141123",
       "score": 100.0
      }
     ],
@@ -2094,18 +2094,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q136500275",
-      "label": "Michael Randrianirina",
-      "description": "militaire et homme d'État malgache",
-      "description_en": "Malagasy military officer and president of Madagascar since 2025",
-      "birth": "1973-08-23",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Michaël_Randrianirina",
-      "wiki_en": "https://en.wikipedia.org/wiki/Michael_Randrianirina",
-      "url": "https://www.wikidata.org/wiki/Q136500275",
-      "score": 100.0
-     },
-     {
       "id": "Q138712568",
       "label": "Michaêl RANDRIANIRINA",
       "description": "Président de la Réfondation de la république de Madagascar",
@@ -2115,6 +2103,18 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q138712568",
+      "score": 100.0
+     },
+     {
+      "id": "Q136500275",
+      "label": "Michael Randrianirina",
+      "description": "militaire et homme d'État malgache",
+      "description_en": "Malagasy military officer and president of Madagascar since 2025",
+      "birth": "1973-08-23",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Michaël_Randrianirina",
+      "wiki_en": "https://en.wikipedia.org/wiki/Michael_Randrianirina",
+      "url": "https://www.wikidata.org/wiki/Q136500275",
       "score": 100.0
      }
     ],
@@ -2633,17 +2633,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "240104731",
-      "name": "SBERBANK OF RUSSIA PJSC",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240104731",
-      "score": 100.0
-     },
-     {
       "id": "240104727",
       "name": "SBERBANK OF RUSSIA PJSC",
       "role": "officers",
@@ -2652,6 +2641,17 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/240104727",
+      "score": 100.0
+     },
+     {
+      "id": "240104731",
+      "name": "SBERBANK OF RUSSIA PJSC",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240104731",
       "score": 100.0
      }
     ],
@@ -2967,19 +2967,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "240220468",
-      "name": "OLEG V. DERIPASKA",
-      "role": "officers",
-      "leak": "Pandora Papers - CILTrust International",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240220468",
-      "score": 100.0
-     },
-     {
       "id": "13003657",
       "name": "Oleg Deripaska",
       "role": "officers",
@@ -2990,6 +2977,19 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/13003657",
+      "score": 100.0
+     },
+     {
+      "id": "240220468",
+      "name": "OLEG V. DERIPASKA",
+      "role": "officers",
+      "leak": "Pandora Papers - CILTrust International",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240220468",
       "score": 100.0
      }
     ],
@@ -3150,6 +3150,19 @@
     "status": "confirmed",
     "matches": [
      {
+      "id": "12197690",
+      "name": "Mr. Guennadi Timtchenko",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "Switzerland"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12197690",
+      "score": 100.0
+     },
+     {
       "id": "240057775",
       "name": "GUENNADI TIMTCHENKO",
       "role": "officers",
@@ -3173,19 +3186,6 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/12154018",
-      "score": 100.0
-     },
-     {
-      "id": "12197690",
-      "name": "Mr. Guennadi Timtchenko",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "Switzerland"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/12197690",
       "score": 100.0
      }
     ],
@@ -4237,8 +4237,8 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "12158844",
-      "name": "POLY TECHNOLOGIES, INC.",
+      "id": "13005652",
+      "name": "POLY TECHNOLOGIES INC",
       "role": "officers",
       "leak": "Panama Papers",
       "countries": [
@@ -4246,7 +4246,7 @@
       ],
       "jurisdiction": "",
       "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/12158844",
+      "url": "https://offshoreleaks.icij.org/nodes/13005652",
       "score": 100.0
      },
      {
@@ -4263,8 +4263,8 @@
       "score": 100.0
      },
      {
-      "id": "13005652",
-      "name": "POLY TECHNOLOGIES INC",
+      "id": "12158844",
+      "name": "POLY TECHNOLOGIES, INC.",
       "role": "officers",
       "leak": "Panama Papers",
       "countries": [
@@ -4272,7 +4272,7 @@
       ],
       "jurisdiction": "",
       "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/13005652",
+      "url": "https://offshoreleaks.icij.org/nodes/12158844",
       "score": 100.0
      }
     ],
@@ -4706,19 +4706,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "10762",
-      "name": "ALEXANDER ZAYTSEV",
-      "role": "officers",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Not identified"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/10762",
-      "score": 100.0
-     },
-     {
       "id": "240474992",
       "name": "Alexander ZAYTSEV",
       "role": "officers",
@@ -4729,6 +4716,19 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/240474992",
+      "score": 100.0
+     },
+     {
+      "id": "10762",
+      "name": "ALEXANDER ZAYTSEV",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/10762",
       "score": 100.0
      },
      {
