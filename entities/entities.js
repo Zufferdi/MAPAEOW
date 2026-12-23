@@ -713,6 +713,9 @@ function renderDetail() {
     </div>
   `;
 
+  // Sections repliables (fiches longues) : on ne déroule que ce qu'on veut lire
+  foldSections(pane);
+
   // Wire actions
   document.getElementById('action-print').addEventListener('click', () => {
     // À l'impression, les passages sources des relations sont dépliés
@@ -739,9 +742,89 @@ function renderDetail() {
       pane.scrollTo({ top: 0, behavior: 'smooth' });
     });
   });
-  // Réseau : construit après l'affichage de la fiche
-  if (document.getElementById('eg-svg')) egInit(ent.key);
+  // Réseau : construit quand sa section est dépliée (calcul évité sinon)
+  const egSvg = document.getElementById('eg-svg');
+  if (egSvg) {
+    const fold = egSvg.closest('details.fold');
+    egState = null;
+    if (!fold || fold.open) egInit(ent.key);
+    if (fold) fold.addEventListener('toggle', () => { if (fold.open && (!egState || egState.root !== ent.key)) egInit(ent.key); });
+  }
 }
+
+// ─── Sections repliables ───────────────────────────────────────────────────────
+// Chaque section de la fiche devient un menu qu'on déroule (élément <details>), avec dans
+// son titre ce qu'elle contient (nombre de relations, d'enquêtes…). Note, résumé et
+// sanctions sont ouverts d'office ; le choix de l'utilisateur est retenu d'une fiche à l'autre.
+const FOLD_OPEN = ['note', 'summary', 'sanctions'];
+function foldKey(title) {
+  const t = title.toLowerCase();
+  if (/note/.test(t)) return 'note';
+  if (/synth|summary/.test(t)) return 'summary';
+  if (/sanction/.test(t)) return 'sanctions';
+  if (/autres bases|other databases/.test(t)) return 'bases';
+  if (/chronolog|timeline/.test(t)) return 'timeline';
+  if (/réseau|network/.test(t)) return 'network';
+  if (/relation/.test(t)) return 'relations';
+  if (/lieux|places/.test(t)) return 'places';
+  if (/entités|entities/.test(t)) return 'entities';
+  if (/enquête|investigation/.test(t)) return 'articles';
+  if (/langue|language/.test(t)) return 'langs';
+  return t.replace(/[^a-z]+/g, '-');
+}
+function foldPrefs() { try { return JSON.parse(localStorage.getItem('mapaeow_fold') || '{}'); } catch (e) { return {}; } }
+function foldSections(pane) {
+  const inner = pane.querySelector('.detail-inner');
+  if (!inner) return;
+  const prefs = foldPrefs();
+  const sections = [...inner.querySelectorAll(':scope > .detail-section')];
+  sections.forEach(sec => {
+    const title = sec.querySelector(':scope > .detail-section-title');
+    if (!title) return;
+    const key = foldKey(title.textContent);
+    // Ce que contient la section, affiché dans le titre replié
+    const n = key === 'relations' ? sec.querySelectorAll('li.relation').length
+      : key === 'articles' ? 0
+      : (key === 'places' || key === 'entities') ? sec.querySelectorAll('.related-pill').length : 0;
+    const det = document.createElement('details');
+    det.className = 'detail-section fold';
+    det.dataset.fold = key;
+    if (sec.id) { det.id = sec.id; sec.removeAttribute('id'); }
+    det.open = key in prefs ? prefs[key] : FOLD_OPEN.includes(key);
+    const sum = document.createElement('summary');
+    sum.className = 'fold-summary';
+    title.classList.add('fold-title');
+    sum.appendChild(title);
+    if (n) { const c = document.createElement('span'); c.className = 'fold-count'; c.textContent = n; title.appendChild(c); }
+    det.appendChild(sum);
+    while (sec.firstChild) det.appendChild(sec.firstChild);
+    [...sec.attributes].forEach(a => { if (a.name.startsWith('data-')) det.setAttribute(a.name, a.value); });
+    sec.replaceWith(det);
+    det.addEventListener('toggle', () => {
+      const p = foldPrefs(); p[key] = det.open;
+      try { localStorage.setItem('mapaeow_fold', JSON.stringify(p)); } catch (e) {}
+    });
+  });
+  // Lien « voir toutes les relations » de la fiche d'identité : déplie la section et y descend
+  pane.querySelectorAll('[data-open-fold]').forEach(b => b.addEventListener('click', () => {
+    const d = inner.querySelector(`details.fold[data-fold="${b.dataset.openFold}"]`);
+    if (d) { d.open = true; d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  }));
+  // Tout déplier / tout replier
+  const folds = [...inner.querySelectorAll(':scope > details.fold')];
+  if (folds.length > 2) {
+    const en = LANG === 'en';
+    const bar = document.createElement('div');
+    bar.className = 'fold-bar';
+    bar.innerHTML = `<button class="fold-all" data-open="1">${en ? 'Expand all' : 'Tout déplier'}</button><button class="fold-all" data-open="0">${en ? 'Collapse all' : 'Tout replier'}</button>`;
+    folds[0].before(bar);
+    bar.addEventListener('click', ev => {
+      const b = ev.target.closest('.fold-all'); if (!b) return;
+      folds.forEach(d => { d.open = b.dataset.open === '1'; });
+    });
+  }
+}
+window.addEventListener('beforeprint', () => document.querySelectorAll('.detail-pane details').forEach(d => { d.open = true; }));
 
 // ============================================================
 // HELPERS
@@ -1030,7 +1113,7 @@ function renderIdentity(ent) {
     const verb = r.dir === 'out' ? (t[LANG] || t.fr) : (t[LANG + '_inv'] || t.fr_inv);
     const o = state.entities.find(x => x.key === r.other);
     return `<span class="id-rel">${escapeHtml(verb || r.type)} ${pill(r.other, (en && r.other_name_en) || r.other_name, o && o.type)}${relationPeriodLabel(r) ? ` <span class="id-when">${escapeHtml(relationPeriodLabel(r))}</span>` : ''}</span>`;
-  }).join('') + (list.length > 6 ? `<span class="id-more">${en ? `and ${list.length - 6} more — see Relations below` : `et ${list.length - 6} autres — voir Relations plus bas`}</span>` : '');
+  }).join('') + (list.length > 6 ? `<button class="id-more" data-open-fold="relations">${en ? `and ${list.length - 6} more — see all relations` : `et ${list.length - 6} autres — voir toutes les relations`}</button>` : '');
   // Autre langue et variantes du nom
   const other = en ? ent.name : (ent.name_en || '');
   const shown = new Set([displayName(ent), other, P.native].filter(Boolean).map(x => x.toLowerCase()));
