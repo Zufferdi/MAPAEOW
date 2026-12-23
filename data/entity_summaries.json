@@ -48,16 +48,22 @@
       "en": "The Russian Ministry of Defense deployed the Africa Corps across Mali, Libya, and Central African Republic from 2023 onwards, managing approximately 2,500 personnel across two dozen bases at a reported cost of 500–900 million USD. The ministry coordinated military delegations and security partnerships in CAR and Mali following Wagner's reorganization, while also overseeing drone production at Alabuga (Geran-2 and Gerbera models) and conducting military aircraft operations to Madagascar and other African locations."
     },
     "vladimir putin": {
-      "fr": "Vladimir Poutine apparaît dans les enquêtes comme autorité derrière les décrets de mobilisation militaire (notamment les décrets présidentiels n° 647 de septembre 2022 et n° 1609 sur le recrutement fédéral) encadrant le recrutement africain massif pour l'armée russe. Il est aussi mentionné en tant que chef d'État recevant des délégations étrangères (Erbil 2018, Madagascar février 2026) et figure centrale des événements géopolitiques russes de 2024, dans un contexte de réaffirmation des messages du Kremlin en Afrique et au-delà.",
+      "fr": "Vladimir Poutine apparaît dans le corpus principalement par ses décrets et ordres exécutifs encadrant les opérations russes : décret présidentiel n° 647 (septembre 2022) mandatant les gouverneurs régionaux pour les quotas de mobilisation, et initiatives diplomatiques visant à renforcer les relations avec des régions stratégiques (Kurdistan 2018, Madagascar 2026). Les enquêtes le situent comme autorité politique commandant les opérations d'influence, les déploiements militaires privés en Afrique et les restructurations post-Prigozhin du groupe Wagner sous contrôle des services de renseignement fédéraux.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-22",
-        "articles_count": 57,
-        "input_tokens": 7171,
-        "output_tokens": 165,
-        "articles_count_fr": 57
+        "generated": "2026-12-23",
+        "articles_count": 58,
+        "input_tokens": 6980,
+        "output_tokens": 98,
+        "articles_count_fr": 58,
+        "generated_legacy": "2026-12-22",
+        "generated_fr": "2026-12-23",
+        "notes_hash_fr": "f27b702ab379",
+        "generated_en": "2026-12-23",
+        "articles_count_en": 58,
+        "notes_hash_en": "f27b702ab379"
       },
-      "en": "Putin appears in the investigations primarily in relation to Russian state-sponsored operations across Africa and the Global South. The corpus documents his administration's orchestration of influence campaigns in Mali and Madagascar, repatriation efforts following African recruitment in Ukraine, and the transition of Wagner's intelligence activities to state control following Prigozhin's death in August 2023, presented as retaliation for the failed mutiny."
+      "en": "Putin issued Presidential Decree No. 647 in September 2022 establishing mobilization quotas and enforcement mechanisms for regional recruitment, documented in investigations of Russian military recruitment networks operating in Africa and beyond. His administration coordinated high-level diplomatic engagement with African and Middle Eastern leaders—including Madagascar's president in February 2026 and Kurdish officials in 2018—as part of broader strategic outreach tied to Russian military and influence operations across the Global South."
     },
     "africa corps": {
       "fr": "Africa Corps apparaît dans 34 enquêtes documentant ses opérations en Afrique depuis sa création fin 2023 : déploiement de 2 500 hommes au Mali (avec retrait du camp d'Amachach en mai 2026), présence au Niger (révélée lors de l'attaque de Niamey en janvier 2026), opérations en Libye auprès du maréchal Haftar, et opérations de séduction à Madagascar via transport d'armes et drones. Les enquêtes documentent également ses méthodes de recrutement trompeuses en Russie (promesses de missions africaines suivi de déploiements ukrainiens), sa logistique via le port de Lomé au Togo, et son transit d'uranium du Niger vers Togo, le tout supervisé par le GRU sous l'autorité du général Andrey Averyanov.",
@@ -118,16 +124,22 @@
       "en": "The Kremlin appears across investigations as the central authority directing Russia's hybrid operations in Africa and beyond. Documents reveal its control of influence networks (Africa Politology transferred from Wagner to the SVR), manipulation of religious institutions for geopolitical messaging, recruitment operations in Ukraine targeting African nationals, military-industrial coordination at Alabuga involving Iran, China and North Korea, and information warfare campaigns targeting specific African states, alongside diplomatic denial of systematic recruitment practices."
     },
     "svr": {
-      "fr": "Le SVR, service de renseignements extérieurs russe, prend le contrôle de Politology, le réseau d'influence historique du groupe Wagner, après la mort de Prigojine en 2023. Depuis février 2026, des documents piratés révèlent que le SVR utilise Politology pour conduire des campagnes d'influence coordonnées en Afrique, Amérique latine, Europe, Moyen-Orient et Inde, en instrumentalisant des outils d'intelligence artificielle et des personnels comme Artur Tevosyan en Centrafrique.",
+      "fr": "Le SVR contrôle depuis 2023 le réseau Politology, héritage de l'appareil d'influence du groupe Wagner, et l'utilise pour des campagnes offensives en Afrique, Amérique latine, Europe, Moyen-Orient et Inde. Les documents divulgués en février 2026 documentent ses opérations d'influence géolocalisées, notamment en Centrafrique, au Kenya et au Togo, incluant l'armement des cadres Politology avec des outils d'IA commerciaux pour amplifier ses narratifs stratégiques.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-22",
+        "generated": "2026-12-23",
         "articles_count": 28,
-        "input_tokens": 4987,
-        "output_tokens": 147,
-        "articles_count_fr": 28
+        "input_tokens": 4728,
+        "output_tokens": 112,
+        "articles_count_fr": 28,
+        "generated_legacy": "2026-12-22",
+        "generated_fr": "2026-12-23",
+        "notes_hash_fr": "36e3c6719d5f",
+        "generated_en": "2026-12-23",
+        "articles_count_en": 28,
+        "notes_hash_en": "36e3c6719d5f"
       },
-      "en": "Following Prigozhin's death in August 2023, the SVR assumed direct control of Africa Politology, Wagner's influence apparatus, transforming it into an extensive covert campaign across the Global South. The SVR-controlled network operates influence operations in Central African Republic, South Africa, and beyond, deploying media outlets like Radio Lengo Songo and coordinating with affiliated actors to shape perceptions, undermine adversaries, and advance Moscow's interests through targeted disinformation campaigns."
+      "en": "The SVR took control of Africa Politology, Wagner's historical influence network, following Prigozhin's death, and now directly commands the organization's global operations across Africa, Latin America, Europe, the Middle East and India. Documents reveal the SVR equips Politology operatives with AI tools and coordinates coordinated influence campaigns targeting specific countries—including anti-British operations in Kenya and broader \"no-rivals\" doctrines—while leveraging Russian cultural infrastructure and spin operations as extensions of Moscow's strategic objectives."
     },
     "fsb": {
       "fr": "Le FSB apparaît en arrière-plan des opérations russes en Afrique, notamment en Centrafrique où il intervient dans la formation et l'encadrement des forces de sécurité locales aux côtés de Wagner. Les enquêtes le situent également dans la gestion de la censure et du contrôle d'Internet en Russie, mobilisant des algorithmes de classification pour réguler les flux de télécommunications, ainsi que dans la réorganisation des structures paramilitaires russes après la crise Prigozhin.",
@@ -158,15 +170,22 @@
       "en": "Dimitri Sytyi appears as director of the Russian House in Bangui and a veteran of the Wagner Group, serving as a key influence operative in the Central African Republic. The investigations document his role in facilitating Russian business investments and his participation in Victory Day celebrations and high-level diplomatic visits, positioning him as a historical figure in Wagner's influence operations in CAR during the transition from Prigozhin's direct control to SVR management."
     },
     "yunus bek yevkurov": {
-      "fr": "Yunus Bek Yevkurov apparaît comme négociateur central des opérations russes post-Prigojine en Afrique et au-delà. Les enquêtes le documentent lors de visites régionales au Sahel (Niamey, Mali en septembre 2023) où il coordonne les délégations officielles incluant officiers du GRU, et en Libye (août 2023) pour rencontrer le Maréchal Haftar avant son déploiement militaire à Khalifa Haftar Military City. Il intervient également dans la coordination des Maisons russes en Afrique, canaux d'influence hybride intégrant soft power culturel et opérations stratégiques.",
+      "fr": "Yunousbek Yevkourov apparaît comme négociateur clé de la présence russe en Afrique post-Prigojine, effectuant des visites diplomatiques régionales pour établir des partenariats de sécurité : visite en Libye en août 2023 auprès du maréchal Haftar, déplacement au Togo en novembre 2024 avec le lieutenant-général Averyanov pour discuter de coopération militaire, et missions répétées au Niger notamment pour annoncer l'ouverture de cours de russe via les Maisons russes. Ces missions documentent la transition d'une stratégie basée sur Wagner à des accords institutionnels formalisés avec des États africains clés.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 15,
-        "input_tokens": 3740,
-        "output_tokens": 100
+        "generated": "2026-12-23",
+        "articles_count": 21,
+        "input_tokens": 4238,
+        "output_tokens": 102,
+        "generated_legacy": "2026-12-17",
+        "generated_fr": "2026-12-23",
+        "articles_count_fr": 21,
+        "notes_hash_fr": "bd986e888142",
+        "generated_en": "2026-12-23",
+        "articles_count_en": 21,
+        "notes_hash_en": "bd986e888142"
       },
-      "en": "Yunus Bek Yevkurov, Russian Deputy Defense Minister, appears as a key coordinator of post-Wagner operations in Africa. Investigations document his visits to Libya (August 2023, meeting Marshal Haftar), Mali (September 2023, leading official delegation), Niger and Tanzania, where he promoted Russian cultural centers and announced military cooperation initiatives. His presence signals Moscow's direct state control over African operations following Prigozhin's death."
+      "en": "Yunusbek Yevkurov appears as Russia's principal diplomatic and defense representative in Africa post-Wagner, conducting high-level security negotiations across the continent. Between 2024 and 2025, he led delegations to Togo (November 2024), Niger (Niamey), and Libya (August 2023, meeting Marshal Haftar), establishing military cooperation frameworks and promoting Russian cultural influence through Russian Houses as instruments of strategic engagement."
     },
     "andrey averyanov": {
       "fr": "Général du GRU superviseur du projet Africa Corps, Andrey Averyanov apparaît comme coordinateur des opérations russes en Afrique entre 2023 et 2026. Il est documenté lors de visites diplomatiques et militaires clés : nomination en octobre 2025 à l'Ordre du Mérite congolais, visite à Madagascar fin 2025 pour orchestrer une offensive d'influence russo-africaine, et déplacement au Togo en novembre 2024 pour négocier des accords de coopération militaire avec le ministère de l'Économie togolais.",
@@ -222,15 +241,22 @@
       "en": "MINUSMA bases in northern Mali served as operational infrastructure for Wagner and Africa Corps deployments following the UN mission's withdrawal. Investigations document Wagner's occupation of former MINUSMA installations at Kidal, Gao, and other northern sites from 2022 onwards, while Russian influence networks conducted coordinated campaigns against MINUSMA's presence and credibility across francophone and anglophone Africa through social media and influencer networks."
     },
     "africa initiative": {
-      "fr": "African Initiative est une agence de presse russe lancée en 2023 qui amplifie les narratifs du Kremlin en Afrique, notamment au Mali, Madagascar et Niger, en relayant les opérations de l'Africa Corps et en propageant des récits accusant l'Occident de soutenir les groupes terroristes. Intégrée au dispositif d'influence post-Wagner aux côtés d'autres entités liées aux services de sécurité russes, elle fonctionne comme caisse de résonance des opérations hybrides russes, avec des antennes locales coordonnant recrutement et propagande sur le continent.",
+      "fr": "African Initiative apparaît dans les enquêtes comme l'agence de presse russe centrale de propagande et d'influence en Afrique depuis 2023, relayant les narratifs officiels du Kremlin sur les opérations de l'Africa Corps au Mali, au Niger et Madagascar, ainsi que sur le recrutement de soldats africains. Elle anime la « diplomatie culturelle » russe, amplifie les opérations par les Maisons russes, coordonne des campagnes d'influence religieuse via l'Église orthodoxe russe, et demeure structurellement liée aux services de sécurité russes comme composante du dispositif post-Wagner.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-17",
-        "articles_count": 9,
-        "input_tokens": 3311,
-        "output_tokens": 84
+        "generated": "2026-12-23",
+        "articles_count": 13,
+        "input_tokens": 3737,
+        "output_tokens": 93,
+        "generated_legacy": "2026-12-17",
+        "generated_fr": "2026-12-23",
+        "articles_count_fr": 13,
+        "notes_hash_fr": "d26153f278f8",
+        "generated_en": "2026-12-23",
+        "articles_count_en": 13,
+        "notes_hash_en": "d26153f278f8"
       },
-      "en": "African Initiative functions as a Russian state media outlet amplifying Moscow's strategic narratives across Africa since 2023. It disseminates content on military operations (Mali, Madagascar, Niger), recruits foreign fighters for Russian forces, amplifies disinformation about Western involvement in regional conflicts, and coordinates with Russian cultural centers and security services to shape public opinion and facilitate military-intelligence operations on the continent."
+      "en": "African Initiative operates as a Russian state-aligned news agency and propaganda outlet documenting Russian military and diplomatic activities across Africa since 2023. It amplifies Moscow's narratives on operations in Mali, Madagascar, and Niger, coordinates with Russian cultural institutions and intelligence services to disseminate influence content, and functions as part of a broader ecosystem of Russian media, lobbying entities, and hybrid warfare infrastructure deployed across the continent following Wagner's reorganization."
     },
     "rossotrudnichestvo": {
       "fr": "Rossotrudnichestvo apparaît comme agence fédérale coordonnant un réseau de « Maisons russes » en Afrique (Mali, Burkina Faso, Niger, Guinée, Madagascar) servant de façade à des opérations d'influence politique et de recrutement, opérées via des partenariats avec des entités privées et des figures civiles locales. L'agence figure aux côtés des services de renseignement russe dans les forums de sécurité moscovites et délègue la gestion de ses centres culturels à des modèles de franchise échappant au contrôle direct de l'État, contournant ainsi les sanctions internationales.",
@@ -304,15 +330,20 @@
     "touadera": {
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-22",
-        "articles_count": 14,
-        "input_tokens": 3698,
-        "output_tokens": 168,
-        "articles_count_en": 14,
-        "articles_count_fr": 14
+        "generated": "2026-12-23",
+        "articles_count": 19,
+        "input_tokens": 3769,
+        "output_tokens": 80,
+        "articles_count_en": 19,
+        "articles_count_fr": 19,
+        "generated_legacy": "2026-12-22",
+        "generated_fr": "2026-12-23",
+        "notes_hash_fr": "f82789853405",
+        "generated_en": "2026-12-23",
+        "notes_hash_en": "f82789853405"
       },
-      "en": "Touadéra's administration is documented as closely integrated with Wagner operations in the Central African Republic from 2016 onwards. His security adviser Valery Zakharov represented Prigozhin's activities; Wagner personnel trained state security forces; his party Mouvement Cœurs Unis received digital campaign support linked to Wagner-affiliated entities; and Wagner operatives coordinated directly with presidential intelligence and police leadership at the highest levels.",
-      "fr": "Faustin-Archange Touadéra apparaît dans les enquêtes comme le président centrafricain au cœur du partenariat avec Wagner puis Africa Corps. Les investigations documentent son environnement sécuritaire (conseillers Zakharov et Perfilev), l'implication de son parti politique dans les campagnes numériques orchestrées via le réseau GPCI, et les négociations directes avec les délégations russes concernant la transition post-Wagner. Son rôle s'étend des opérations de formation militaire aux activités économiques (ressources forestières, minières) liées à la galaxie Prigozhin en Centrafrique."
+      "en": "Touadéra's administration integrated Wagner operatives into Central African security structures through direct advisers and personnel management systems. Between 2018 and 2021, Wagner coordinated military training, payroll operations, and digital campaign support for Touadéra's political party via front companies and information offices, while maintaining security advisory roles within the presidency and intelligence apparatus.",
+      "fr": "Touadéra apparaît dans les enquêtes comme le principal allié politique de Wagner/Africa Corps en Centrafrique, avec notamment Valery Zakharov comme conseiller sécurité représentant les activités de Prigojine auprès de lui, et Vitali Perfilev comme conseiller à la sécurité. Les opérations documentées incluent la formation des forces de sécurité centrafricaines, le déploiement de conseillers Wagner au sein de son gouvernement, et l'orchestration de campagnes numériques d'influence en faveur de son parti, le Mouvement Cœurs Unis, entre 2018 et 2021."
     },
     "maxim shugaley": {
       "fr": "Maxim Shugaley apparaît comme cadre clé des opérations d'influence russes en Afrique de l'ère Prigojine. Ancien consultant politique, il a orchestré des campagnes politiques en Libye, Soudan et Mali avant son arrestation pour espionnage en Libye, puis a continué à diriger des opérations d'influence via Africa Politology et les Maisons russes au Niger et Tchad, notamment en approchant mouvements politiques et médias locaux pour diffuser des récits pro-russes.",
@@ -360,16 +391,22 @@
       "en": "Yulia Afanasyeva Berg, a former operative from the Prigozhin era, led AFRIC, a fake think tank that built profiles of pan-African figures in Russia and abroad while conducting political campaigns and fictitious election observation missions across Africa. She organized Africa Politology strategy in South Africa to support the ANC during the 2019 elections, with travel records from March 2024 documenting her movement between Moscow, Dubai, and Johannesburg; she was sanctioned by the US Treasury in 2021."
     },
     "lna": {
-      "fr": "L'Armée nationale libyenne apparaît dans les enquêtes comme partenaire militaire clé de la Russie en Libye, contrôlant une partie du territoire libyen et accueillant des contingents russes sur plusieurs bases (Kharouba, Jufra, Tobruk, Ghardabiya). Les documents montrent une présence russe renouvelée depuis 2023, incluant des exercices militaires conjoints et une coordination stratégique avec le Vice-Ministre de la Défense russe, la Libye servant de plateforme logistique et de lien vers l'expansion russe au Sahel.",
+      "fr": "L'Armée nationale libyenne apparaît dans les enquêtes comme partenaire clé du déploiement russe en Libye, contrôlant plusieurs bases militaires (Kharouba, Jufra, Tobruk, Ghardabiya) où des contingents russes sont stationnés à partir de 2023-2024. Les documents internes de Wagner et les rapports d'expertise de l'ONU documentent le soutien russe au maréchal Haftar, notamment après la chute du régime syrien, réaffirmant la Libye comme plateforme stratégique russe reliant le Sahel à la Méditerranée.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-22",
+        "generated": "2026-12-23",
         "articles_count": 15,
-        "input_tokens": 3598,
-        "output_tokens": 159,
-        "articles_count_fr": 15
+        "input_tokens": 3330,
+        "output_tokens": 124,
+        "articles_count_fr": 15,
+        "generated_legacy": "2026-12-22",
+        "generated_fr": "2026-12-23",
+        "notes_hash_fr": "e24386d53e68",
+        "generated_en": "2026-12-23",
+        "articles_count_en": 15,
+        "notes_hash_en": "e24386d53e68"
       },
-      "en": "The Libyan National Army, commanded by Marshal Haftar and controlling eastern Libya, served as Russia's primary military partner documented across six investigations. Investigations tracked Russian presence at multiple LNA bases (Kharouba, Jufra, Tobruk, Ghardabiya) from 2023 onwards, Russian military adviser deployments coinciding with LNA exercises, and high-level meetings between Russian defense officials and Haftar, positioning Libya as a strategic hub linking Russian Sahel operations and Mediterranean objectives."
+      "en": "The Libyan National Army, commanded by Marshal Haftar and controlling eastern Libya, appears as the primary military partner of Russian operations in Libya since at least 2018. Investigations document Russian personnel deployment at multiple LNA bases (Kharouba, Jufra, Tobruk, Ghardabiya), training camp establishment near Benghazi, and high-level Russian military visits (Deputy Defense Minister Yevkurov in August 2023), positioning Libya as a strategic logistics hub linking Russian expansion in the Sahel to Mediterranean operations."
     },
     "midas resources": {
       "fr": "Midas Resources apparaît dans six enquêtes comme mine d'or opérant à N'dassima en Centrafrique, intégrée au réseau de sociétés écrans de la galaxie Prigojine/Wagner. La société a reçu des équipements via M-Finance et Kraoma, et a vendu du bois transformé vers des marchés européens et internationaux, illustrant le contrôle russe sur la chaîne de valeur complète des ressources minérales et forestières centrafricaines.",
@@ -383,16 +420,22 @@
       "en": "Midas Resources operates the N'dassima gold mine in the Central African Republic as part of the Wagner/Prigozhin network. The company appears across investigations into gold and diamond extraction chains, receiving equipment from Russian-affiliated entities like M-Finance and Kraoma, and exporting products to European and international markets alongside other front companies including Lobaye Invest and Diamville."
     },
     "faca": {
-      "fr": "Les FACA sont mentionnées dans les enquêtes sur les opérations de contrôle territorial et de sécurisation des zones d'exploitation aurifère et forestière en Centrafrique, notamment à Beloko, Ndiba et Boda entre 2021 et 2023, en coordination avec les instructeurs et éléments armés de Wagner. Selon les rapports d'incidents et les données de violence, les FACA figurent parmi les acteurs armés centrafricains responsables de violences, avec un taux inférieur à celui du groupe Wagner dans les incidents ciblant les civils.",
+      "fr": "Les FACA apparaissent dans les enquêtes AEOW comme force de sécurité opérant aux côtés de Wagner en République centrafricaine, notamment dans les zones d'extraction aurifère (Bouar, Ndiba, Beloko) et de concessions forestières (région de Lobaye). Les rapports documentent des pertes humaines lors d'incidents (janvier 2023 à Beloko), des opérations militaires conjointes contre les groupes rebelles et l'intégration d'éléments des FACA portant les insignes Wagner, illustrant l'enmêlement institutionnel entre armée centrafricaine et mercenaires russes de 2020 à 2023.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-22",
+        "generated": "2026-12-23",
         "articles_count": 17,
-        "input_tokens": 3449,
-        "output_tokens": 146,
-        "articles_count_fr": 17
+        "input_tokens": 3175,
+        "output_tokens": 101,
+        "articles_count_fr": 17,
+        "generated_legacy": "2026-12-22",
+        "generated_fr": "2026-12-23",
+        "notes_hash_fr": "f3b3cb431aa4",
+        "generated_en": "2026-12-23",
+        "articles_count_en": 17,
+        "notes_hash_en": "f3b3cb431aa4"
       },
-      "en": "FACA soldiers are documented operating alongside Wagner personnel in security operations across the Central African Republic, particularly in the Lobaye and Nana-Mambéré regions during 2021–2023. The investigations track FACA involvement in military campaigns to remove armed groups, gold-mining security, and customs border control, while noting FACA casualties in armed clashes and documenting individual FACA members wearing Wagner insignia, suggesting operational integration between the two forces."
+      "en": "The FACA appear across investigations as a security force deployed in gold and timber extraction zones in the Central African Republic, particularly in regions like Nana-Mambéré and Lobaye where Wagner operates. Incidents documented include clashes with armed groups at border posts (January 2023) and military operations coordinated with Wagner to secure concessions and remove rebel forces. Violence statistics indicate FACA involvement in civilian targeting, though at lower rates than Wagner operations."
     },
     "mercury": {
       "fr": "Mercury LLC apparaît comme une filiale syrienne de Prigojine active dans l'exploitation pétrolière (blocs offshore) et la fourniture de services de restauration au ministère russe de la Défense. Son actionnariat change en juillet 2024, passant à Anna Sergeyeva, ancienne employée du ministère de l'Intérieur russe. La société emploie également du personnel opérationnel, notamment Yana Nikitina, illustrant son rôle dans l'écosystème économique et logistique de Wagner en Syrie.",
@@ -668,16 +711,22 @@
       "en": "Aimons notre Afrique, an NGO founded in 2011 in Côte d'Ivoire, operated as a propaganda channel for the GPCI network coordinating Russian influence campaigns across West and Central Africa. The organization, financed by Lobaye Invest (Wagner's historical entity), deployed inauthentic social media operations in Burkina Faso and Central African Republic, including radio stations and news websites, before Facebook dismantled its digital network in May 2021."
     },
     "sergey lavrov": {
-      "fr": "Lavrov apparaît dans les enquêtes comme le ministre russe des Affaires étrangères conduisant les négociations bilatérales post-Wagner en Afrique. Entre mars et juillet 2026, il rencontre le Kenya pour débattre du recrutement de combattants africains, confirme l'ouverture de la mission diplomatique russe à Lomé (Togo) et visite les trois juntes de l'AES au Mali le 8 juillet 2026, marquant la réaffirmation de l'influence diplomatique russe dans la région sahélienne.",
+      "fr": "Sergueï Lavrov apparaît comme ministre russe des Affaires étrangères coordonnant l'expansion diplomatique et sécuritaire russe en Afrique entre 2026. Il confirme l'ouverture de nouvelles ambassades (Togo notamment, portant le réseau à quarante-neuf postes africains) et effectue des visites officielles aux juntes de l'AES au Mali en juillet 2026, tout en déniant publiquement le recrutement forcé de citoyens étrangers dans l'armée russe lors de réunions bilatérales avec des ministres africains.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-22",
+        "generated": "2026-12-23",
         "articles_count": 14,
-        "input_tokens": 3664,
-        "output_tokens": 141,
-        "articles_count_fr": 14
+        "input_tokens": 3390,
+        "output_tokens": 91,
+        "articles_count_fr": 14,
+        "generated_legacy": "2026-12-22",
+        "generated_fr": "2026-12-23",
+        "notes_hash_fr": "1481e2d7b890",
+        "generated_en": "2026-12-23",
+        "articles_count_en": 14,
+        "notes_hash_en": "1481e2d7b890"
       },
-      "en": "Lavrov appears in investigations as the official Russian Foreign Minister conducting diplomatic engagement with armed groups in Africa. He met with General Hemetti of Sudan's Rapid Support Forces in February 2023, facilitating Russian military cooperation including weapons deliveries via Libya, and publicly announced the evacuation of a Wagner operative from Central Africa in December 2022, coordinating official Russian narratives around Wagner operations."
+      "en": "Sergei Lavrov appears as the principal diplomatic actor implementing Russia's African expansion strategy. Between March and July 2026, he conducted bilateral negotiations with Kenya on foreign recruitment practices, confirmed the opening of new Russian diplomatic missions in Togo and other African states, and visited the Sahel's AES junta leaders to advance Russian mediation roles in regional conflicts, expanding Russia's continental network to forty-nine posts."
     },
     "houthis": {
       "fr": "Les Houthis apparaissent dans les enquêtes sur fond d'engagement militaire déclaré en faveur de la Palestine depuis octobre 2023, avec des opérations maritimes croissantes en mer Rouge ciblant le trafic commercial. Moscou entretient un double jeu au Yémen : des délégations houthies rencontrent le vice-ministre russe Bogdanov en 2024 pour discuter coordination opérationnelle, tandis que des réseaux yéménites liés aux Houthis orchestrent le trafic de combattants vers l'Ukraine et le trafic d'armes, avec un possible approvisionnement russe.",
@@ -3510,13 +3559,17 @@
       "fr": "Dmitri Utkin apparaît comme cofondateur et commandant en chef du groupe Wagner dans les enquêtes. Il est documenté aux postes clés de la structuration de Wagner : création de structures de couverture comme la Ligue pour la protection des intérêts des vétérans (2016), participation aux acquisitions asiatiques d'armements, et déploiement au Mali où il délègue le commandement opérationnel à Ivan Maslov. Les enquêtes le situent également en Biélorussie en 2023 lors de la remobilisation post-mutinerie avant le crash fatal du 23 août.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-22",
-        "articles_count": 10,
-        "input_tokens": 2477,
-        "output_tokens": 153,
-        "articles_count_fr": 10
+        "generated": "2026-12-23",
+        "articles_count": 12,
+        "input_tokens": 2338,
+        "output_tokens": 92,
+        "articles_count_fr": 10,
+        "generated_legacy": "2026-12-22",
+        "generated_en": "2026-12-23",
+        "articles_count_en": 12,
+        "notes_hash_en": "296bfd290413"
       },
-      "en": "Dmitri Utkin appears in investigations documenting Wagner's deployment in Mali, cited as one of the figures who entrusted operational command of mercenary units deployed there to other officers. The investigations reference him in relation to Wagner's chain of command during its initial year of operations in Mali, though detailed specifics of his direct role in the country are not elaborated."
+      "en": "Dmitri Utkin served as military commander of Wagner Group, entrusted by Prigozhin with strategic operations including Mali deployment and coordination of acquisition networks for weapons and satellite capabilities. The investigations document his role in Wagner's operational structure from the Donbass testing ground through Mali's deployment, and his presence at Asipovichski base during post-Ukraine reorganization before his death in August 2023."
     },
     "commission nationale des droits de lhomme du mali": {
       "meta": {

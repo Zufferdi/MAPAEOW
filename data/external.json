@@ -843,18 +843,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q1329608",
-      "label": "KGB",
-      "description": "service de renseignement extérieur biélorusse",
-      "description_en": "National intelligence agency of Belarus",
-      "birth": "",
-      "inception": "1991-10-23",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB_(Biélorussie)",
-      "wiki_en": "https://en.wikipedia.org/wiki/State_Security_Committee_of_the_Republic_of_Belarus",
-      "url": "https://www.wikidata.org/wiki/Q1329608",
-      "score": 100.0
-     },
-     {
       "id": "Q80919",
       "label": "KGB",
       "description": "principal service de renseignements de l'URSS post-stalinienne",
@@ -864,6 +852,18 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/KGB",
       "wiki_en": "https://en.wikipedia.org/wiki/KGB",
       "url": "https://www.wikidata.org/wiki/Q80919",
+      "score": 100.0
+     },
+     {
+      "id": "Q1329608",
+      "label": "KGB",
+      "description": "service de renseignement extérieur biélorusse",
+      "description_en": "National intelligence agency of Belarus",
+      "birth": "",
+      "inception": "1991-10-23",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB_(Biélorussie)",
+      "wiki_en": "https://en.wikipedia.org/wiki/State_Security_Committee_of_the_Republic_of_Belarus",
+      "url": "https://www.wikidata.org/wiki/Q1329608",
       "score": 100.0
      }
     ],
@@ -1583,18 +1583,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q114341246",
-      "label": "Ibrahim Traoré",
-      "description": "militaire et homme d'État burkinabè",
-      "description_en": "military leader of Burkina Faso since 2022",
-      "birth": "1988-03-14",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Ibrahim_Traoré",
-      "wiki_en": "https://en.wikipedia.org/wiki/Ibrahim_Traoré",
-      "url": "https://www.wikidata.org/wiki/Q114341246",
-      "score": 100.0
-     },
-     {
       "id": "Q134717793",
       "label": "Ibrahim Traore",
       "description": "homme politique burkinabé",
@@ -1604,6 +1592,18 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q134717793",
+      "score": 100.0
+     },
+     {
+      "id": "Q114341246",
+      "label": "Ibrahim Traoré",
+      "description": "militaire et homme d'État burkinabè",
+      "description_en": "military leader of Burkina Faso since 2022",
+      "birth": "1988-03-14",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Ibrahim_Traoré",
+      "wiki_en": "https://en.wikipedia.org/wiki/Ibrahim_Traoré",
+      "url": "https://www.wikidata.org/wiki/Q114341246",
       "score": 100.0
      }
     ],
@@ -2042,18 +2042,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q113407999",
-      "label": "Institute of Geology for the Development of Fossil Fuels",
-      "description": "Joint stock company in Moscow",
-      "description_en": "Joint stock company in Moscow",
-      "birth": "",
-      "inception": "1934",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q113407999",
-      "score": 100.0
-     },
-     {
       "id": "Q1141123",
       "label": "Rosneft",
       "description": "entreprise pétrolière russe",
@@ -2063,6 +2051,18 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Rosneft",
       "wiki_en": "https://en.wikipedia.org/wiki/Rosneft",
       "url": "https://www.wikidata.org/wiki/Q1141123",
+      "score": 100.0
+     },
+     {
+      "id": "Q113407999",
+      "label": "Institute of Geology for the Development of Fossil Fuels",
+      "description": "Joint stock company in Moscow",
+      "description_en": "Joint stock company in Moscow",
+      "birth": "",
+      "inception": "1934",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q113407999",
       "score": 100.0
      }
     ],
@@ -2633,17 +2633,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "240104731",
-      "name": "SBERBANK OF RUSSIA PJSC",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240104731",
-      "score": 100.0
-     },
-     {
       "id": "240104727",
       "name": "SBERBANK OF RUSSIA PJSC",
       "role": "officers",
@@ -2652,6 +2641,17 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/240104727",
+      "score": 100.0
+     },
+     {
+      "id": "240104731",
+      "name": "SBERBANK OF RUSSIA PJSC",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240104731",
       "score": 100.0
      }
     ],
@@ -3040,18 +3040,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q58707",
-      "label": "Aeroflot",
-      "description": "compagnie aérienne nationale russe",
-      "description_en": "flag carrier of Russia",
-      "birth": "",
-      "inception": "1923-02-03",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Aeroflot",
-      "wiki_en": "https://en.wikipedia.org/wiki/Aeroflot",
-      "url": "https://www.wikidata.org/wiki/Q58707",
-      "score": 100.0
-     },
-     {
       "id": "Q97659094",
       "label": "Aeroflot",
       "description": "compagnie aérienne nationale de l'URSS",
@@ -3061,6 +3049,18 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q97659094",
+      "score": 100.0
+     },
+     {
+      "id": "Q58707",
+      "label": "Aeroflot",
+      "description": "compagnie aérienne nationale russe",
+      "description_en": "flag carrier of Russia",
+      "birth": "",
+      "inception": "1923-02-03",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Aeroflot",
+      "wiki_en": "https://en.wikipedia.org/wiki/Aeroflot",
+      "url": "https://www.wikidata.org/wiki/Q58707",
       "score": 100.0
      }
     ],
@@ -4250,19 +4250,6 @@
       "score": 100.0
      },
      {
-      "id": "13009990",
-      "name": "POLY TECHNOLOGIES INC",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "China"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/13009990",
-      "score": 100.0
-     },
-     {
       "id": "13005652",
       "name": "POLY TECHNOLOGIES INC",
       "role": "officers",
@@ -4273,6 +4260,19 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/13005652",
+      "score": 100.0
+     },
+     {
+      "id": "13009990",
+      "name": "POLY TECHNOLOGIES INC",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "China"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/13009990",
       "score": 100.0
      }
     ],
@@ -5295,18 +5295,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q139915818",
-      "label": "Bienvenu Zokoué",
-      "description": "policier et homme politique centrafricain",
-      "description_en": "Centrafrican policeman and politician",
-      "birth": "1979",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q139915818",
-      "score": 100.0
-     },
-     {
       "id": "Q141276721",
       "label": "Bienvenu Zokoué",
       "description": "homme politique centrafricain, ministre de l'Intérieur et de la Sécurité publique",
@@ -5316,6 +5304,18 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q141276721",
+      "score": 100.0
+     },
+     {
+      "id": "Q139915818",
+      "label": "Bienvenu Zokoué",
+      "description": "policier et homme politique centrafricain",
+      "description_en": "Centrafrican policeman and politician",
+      "birth": "1979",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q139915818",
       "score": 100.0
      }
     ],
