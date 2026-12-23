@@ -154,7 +154,10 @@
     const lots = Object.keys(doc.lots || {});
     const prev = $('f-lot').value;
     $('f-lot').innerHTML = lots.map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join('');
-    $('f-lot').value = lots.includes(prev) ? prev : lots[lots.length - 1];
+    // Lot demandé dans l'adresse (lien du rappel de curation), sinon le plus récent
+    const wanted = new URLSearchParams(location.search).get('lot');
+    $('f-lot').value = lots.includes(prev) ? prev : lots.includes(wanted) ? wanted
+      : ([...lots].reverse().find(l => doc.lots[l].proposals.some(p => p.status === 'proposed')) || lots[lots.length - 1]);
     const cats = [...new Set(lots.flatMap(l => doc.lots[l].proposals.map(p => p.cat)))];
     $('f-cat').innerHTML = '<option value="">Toutes les catégories</option>' + cats.map(c => `<option>${esc(c)}</option>`).join('');
     status('');

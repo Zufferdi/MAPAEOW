@@ -127,7 +127,7 @@ def main() -> int:
         done[k] = today
     props.sort(key=lambda p: p.pop("_n"))
     if props:
-        cor.setdefault("lots", {})[f"noms-{today}"] = {"proposals": props}
+        cor.setdefault("lots", {}).setdefault(f"noms-{today}", {"proposals": []})["proposals"].extend(props)   # même jour : on complète le lot
         CORRECTIONS.write_text(json.dumps(cor, ensure_ascii=False, indent=2) + "\n", "utf-8")
     CACHE.parent.mkdir(exist_ok=True)
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), "utf-8")

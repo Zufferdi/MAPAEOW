@@ -125,6 +125,9 @@ jobs:
       - name: Checkout (avec history)
         uses: actions/checkout@v5
         with:
+          # Dernier état de main (pas le commit qui a déclenché le run) : un run mis en
+          # attente derrière un autre part ainsi des données que celui-ci vient de publier
+          ref: ${{ github.ref_name == 'main' && 'main' || github.sha }}
           fetch-depth: 2
 
       - name: Relevés du jour
@@ -458,10 +461,20 @@ jobs:
             echo "Pas de changement, rien à commiter."
           else
             git commit -m "🌍 Mise à jour data ($(date -u +%Y-%m-%d))"
-            # Si quelqu'un a modifié main pendant le run (curation éditée sur GitHub…),
-            # on rejoue notre commit par-dessus avant de pousser.
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
-            git push
+            # Si main a changé pendant le run (décision enregistrée sur une page de validation…),
+            # on rejoue notre commit par-dessus. En cas de conflit, on ne pousse rien : ce changement
+            # a lui-même lancé un run, qui republie tout à partir de l'état le plus récent.
+            for i in 1 2 3; do
+              if ! git pull --rebase --autostash origin "${GITHUB_REF_NAME}"; then
+                git rebase --abort 2>/dev/null || true
+                echo "::warning title=Publication::main a changé pendant le relevé (conflit) : rien n'est poussé, le run suivant republie."
+                exit 0
+              fi
+              git push && exit 0
+              sleep 10
+            done
+            echo "::error title=Publication::push refusé trois fois"
+            exit 1
           fi
 
       - name: Ticket « Curation à faire »

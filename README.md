@@ -43,6 +43,11 @@ traductions), `UCDP_TOKEN` (couche Incidents), `OPENSANCTIONS_API_KEY` (facultat
 
 ## Ce qu'il reste à faire à la main
 
+Toutes les deux semaines (jeudi soir, heure des Samoa), un ticket « Curation du … » est ouvert et
+vous est assigné (e-mail GitHub) avec le nombre de propositions à trancher et un lien direct vers
+chaque lot (`.github/workflows/rappel-curation.yml`). Ce qu'il contient :
+
+
 - **Chaque semaine** : trancher les propositions de [corriger.html](https://zufferdi.github.io/MAPAEOW/corriger.html)
   (fiches à relire du jeudi) et de [valider.html](https://zufferdi.github.io/MAPAEOW/valider.html)
   (relations des nouveaux articles).

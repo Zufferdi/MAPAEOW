@@ -267,7 +267,7 @@ def main() -> int:
     if props or archived:
         lot = f"suivi-{today.isoformat()}"
         if props:
-            cor.setdefault("lots", {})[lot] = {"proposals": props}
+            cor.setdefault("lots", {}).setdefault(lot, {"proposals": []})["proposals"].extend(props)   # même jour : on complète le lot
         CORRECTIONS.write_text(json.dumps(cor, ensure_ascii=False, indent=2) + "\n", "utf-8")
     print(f"✓ suivi des fiches : {len(props)} proposition(s) "
           f"(Wikidata {n_wd}, nouvelles enquêtes {n_new}, notes anciennes {n_old})")
