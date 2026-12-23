@@ -1,4 +1,1006 @@
 {
+ "entity_names": {
+  "abbas djuma": {
+   "en": "Abbas Djuma",
+   "fr": "Abbas Djuma"
+  },
+  "abdelmalek al-houthi": {
+   "en": "Abdelmalek al-Houthi",
+   "fr": "Abdelmalek al-Houthi"
+  },
+  "abdoulaye maiga": {
+   "en": "Abdoulaye Maïga",
+   "fr": "Abdoulaye Maïga"
+  },
+  "abdourahamane tchiani": {
+   "en": "Abdourahamane Tchiani",
+   "fr": "Abdourahamane Tchiani"
+  },
+  "adama ben diarra": {
+   "en": "Adama Ben Diarra",
+   "fr": "Adama Ben Diarra"
+  },
+  "aeroflot": {
+   "en": "Aeroflot",
+   "fr": "Aeroflot"
+  },
+  "afric": {
+   "en": "AFRIC",
+   "fr": "AFRIC"
+  },
+  "africa corps": {
+   "en": "Africa Corps",
+   "fr": "Africa Corps"
+  },
+  "africa initiative": {
+   "en": "African Initiative",
+   "fr": "African Initiative"
+  },
+  "africa politology": {
+   "en": "Africa Politology",
+   "fr": "Africa Politology"
+  },
+  "afrik times": {
+   "en": "Afrik Times",
+   "fr": "Afrik Times"
+  },
+  "afrin records": {
+   "en": "AFRIN Records",
+   "fr": "AFRIN Records"
+  },
+  "afrique media": {
+   "en": "Afrique Media",
+   "fr": "Afrique Media"
+  },
+  "agat llc": {
+   "en": "AGAT LLC",
+   "fr": "AGAT LLC"
+  },
+  "agence malagasy de presse": {
+   "en": "Agence Malagasy de Presse",
+   "fr": "Agence Malagasy de Presse"
+  },
+  "ahoua don mello": {
+   "en": "Ahoua Don Mello",
+   "fr": "Ahoua Don Mello"
+  },
+  "aimons notre afrique": {
+   "en": "Aimons notre Afrique",
+   "fr": "Aimons notre Afrique"
+  },
+  "aka kossougro": {
+   "en": "Aka Kossougro",
+   "fr": "Aka Kossougro"
+  },
+  "al jabri general trading investment": {
+   "en": "Al Jabri General Trading & Investment",
+   "fr": "Al Jabri General Trading & Investment"
+  },
+  "al-ejri": {
+   "en": "Abdelmalek al-Ejri",
+   "fr": "Abdelmalek al-Ejri"
+  },
+  "alabuga polytech": {
+   "en": "Alabuga Polytech",
+   "fr": "Alabuga Polytech"
+  },
+  "alabuga start": {
+   "en": "Alabuga Start",
+   "fr": "Alabuga Start"
+  },
+  "albert avdolyan": {
+   "en": "Albert Avdolyan",
+   "fr": "Albert Avdolyan"
+  },
+  "alexander ivanov": {
+   "en": "Alexander Ivanov",
+   "fr": "Alexander Ivanov"
+  },
+  "alexander prokhorov": {
+   "en": "Alexander Prokhorov",
+   "fr": "Alexander Prokhorov"
+  },
+  "alexander zalichev": {
+   "en": "Alexander Zalichev",
+   "fr": "Alexander Zalichev"
+  },
+  "alghabass ag intallah": {
+   "en": "Alghabass Ag Intallah",
+   "fr": "Alghabass Ag Intallah"
+  },
+  "aliou tounkara": {
+   "en": "Aliou Tounkara",
+   "fr": "Aliou Tounkara"
+  },
+  "anastasia samarkina": {
+   "en": "Anastasia Samarkina",
+   "fr": "Anastasia Samarkina"
+  },
+  "anastasie naneth yakoïma": {
+   "en": "Anastasie Naneth Yakoïma",
+   "fr": "Anastasie Naneth Yakoïma"
+  },
+  "andrey gromov": {
+   "en": "Andrey Gromov",
+   "fr": "Andrey Gromov"
+  },
+  "andrey shokin": {
+   "en": "Andrey Shokin",
+   "fr": "Andrey Shokin"
+  },
+  "anna sergeyeva": {
+   "en": "Anna Sergeyeva",
+   "fr": "Anna Sergeyeva"
+  },
+  "arouna nikiéma": {
+   "en": "Harouna Nikiéma",
+   "fr": "Harouna Nikiéma"
+  },
+  "artem kureev": {
+   "en": "Artem Kureev",
+   "fr": "Artem Kureev"
+  },
+  "artem tolmachev": {
+   "en": "Artem Tolmachev",
+   "fr": "Artem Tolmachev"
+  },
+  "artem vitalievich gorniy": {
+   "en": "Artem Vitalievich Gorniy",
+   "fr": "Artem Vitalievich Gorniy"
+  },
+  "assimi goita": {
+   "en": "Assimi Goïta",
+   "fr": "Assimi Goïta"
+  },
+  "aurum llc": {
+   "en": "Aurum LLC",
+   "fr": "Aurum LLC"
+  },
+  "barrick gold": {
+   "en": "Barrick Gold",
+   "fr": "Barrick Gold"
+  },
+  "belqacem haftar": {
+   "en": "Belqacem Haftar",
+   "fr": "Belqacem Haftar"
+  },
+  "bienvenu patrick setem bonguende": {
+   "en": "Bienvenu Patrick Setem Bonguende",
+   "fr": "Bienvenu Patrick Setem Bonguende"
+  },
+  "bienvenu zokoué": {
+   "en": "Bienvenu Zokoué",
+   "fr": "Bienvenu Zokoué"
+  },
+  "boris alexandrovich malikov": {
+   "en": "Boris Alexandrovich Malikov",
+   "fr": "Boris Alexandrovich Malikov"
+  },
+  "boris titov": {
+   "en": "Boris Titov",
+   "fr": "Boris Titov"
+  },
+  "bss holding": {
+   "en": "BSS Holding",
+   "fr": "BSS Holding"
+  },
+  "bureau legint": {
+   "en": "Bureau Legint",
+   "fr": "Bureau Legint"
+  },
+  "burval se": {
+   "en": "Burval SE",
+   "fr": "Burval SE"
+  },
+  "catrosa reactiv": {
+   "en": "Catrosa Reactiv",
+   "fr": "Catrosa Reactiv"
+  },
+  "cetc international": {
+   "en": "CETC International",
+   "fr": "CETC International"
+  },
+  "china poly group": {
+   "en": "China Poly Group",
+   "fr": "China Poly Group"
+  },
+  "coalition afrique engagée": {
+   "en": "Coalition Afrique engagée (CAE)",
+   "fr": "Coalition Afrique engagée (CAE)"
+  },
+  "collectif des leaders panafricains": {
+   "en": "Collectif des leaders panafricains",
+   "fr": "Collectif des leaders panafricains"
+  },
+  "complexe sancu sl": {
+   "en": "Complexe Sancu SL",
+   "fr": "Complexe Sancu SL"
+  },
+  "concord catering llc": {
+   "en": "Concord Catering LLC",
+   "fr": "Concord Catering"
+  },
+  "concord llc": {
+   "en": "Concord LLC",
+   "fr": "Concord LLC"
+  },
+  "concord m llc": {
+   "en": "Concord M LLC",
+   "fr": "Concord M LLC"
+  },
+  "concord management consulting llc": {
+   "en": "Concord Management & Consulting",
+   "fr": "Concord Management & Consulting"
+  },
+  "danon eric": {
+   "en": "Eric Danon",
+   "fr": "Eric Danon"
+  },
+  "denis anatolevich dmitrov": {
+   "en": "Denis Anatolevich Dmitrov",
+   "fr": "Denis Anatolevich Dmitrov"
+  },
+  "denis kazarin": {
+   "en": "Denis Kazarin",
+   "fr": "Denis Kazarin"
+  },
+  "denis larin": {
+   "en": "Denis Larin",
+   "fr": "Denis Larin"
+  },
+  "denis pavlov": {
+   "en": "Denis Pavlov",
+   "fr": "Denis Pavlov"
+  },
+  "denis shchukin": {
+   "en": "Denis Shchukin",
+   "fr": "Denis Shchukin"
+  },
+  "denis vladimirovich alexandrov": {
+   "en": "Denis Vladimirovich Alexandrov",
+   "fr": "Denis Vladimirovich Alexandrov"
+  },
+  "dennis volkoff": {
+   "en": "Dennis Volkoff",
+   "fr": "Dennis Volkoff"
+  },
+  "diamville": {
+   "en": "Diamville",
+   "fr": "Diamville"
+  },
+  "dimitri sytyi": {
+   "en": "Dmitri Sytyi",
+   "fr": "Dimitri Sytyi"
+  },
+  "dimtri muraviev": {
+   "en": "Dmitri Muraviev",
+   "fr": "Dmitri Muraviev"
+  },
+  "dina trumm": {
+   "en": "Dina Trumm",
+   "fr": "Dina Trumm"
+  },
+  "dirpa": {
+   "en": "DIRPA",
+   "fr": "DIRPA"
+  },
+  "dmitri efimov": {
+   "en": "Dmitri Efimov",
+   "fr": "Dmitri Efimov"
+  },
+  "dmitri utkin": {
+   "en": "Dmitri Utkin",
+   "fr": "Dmitri Utkin"
+  },
+  "dmitry faddeev": {
+   "en": "Dmitry Faddeev",
+   "fr": "Dmitry Faddeev"
+  },
+  "dmitry olegovich boud": {
+   "en": "Dmitry Olegovich Boud",
+   "fr": "Dmitry Olegovich Boud"
+  },
+  "dmitry savelyev": {
+   "en": "Dmitry Savelyev",
+   "fr": "Dmitry Savelyev"
+  },
+  "dmitry zamulevich": {
+   "en": "Dmitry Zamulevich",
+   "fr": "Dmitry Zamulevich"
+  },
+  "dmitry zelenkovsky": {
+   "en": "Dmitry Zelenkovsky",
+   "fr": "Dmitry Zelenkovsky"
+  },
+  "donald trump": {
+   "en": "Donald Trump",
+   "fr": "Donald Trump"
+  },
+  "duduzile zuma-sambudla": {
+   "en": "Duduzile Zuma-Sambudla",
+   "fr": "Duduzile Zuma-Sambudla"
+  },
+  "edward kamau gituku": {
+   "en": "Edward Kamau Gituku",
+   "fr": "Edward Kamau Gituku"
+  },
+  "elena boychuk": {
+   "en": "Elena Boychuk",
+   "fr": "Elena Boychuk"
+  },
+  "elena branson": {
+   "en": "Elena Branson",
+   "fr": "Elena Branson"
+  },
+  "emile parfait simb": {
+   "en": "Emile Parfait Simb",
+   "fr": "Emile Parfait Simb"
+  },
+  "enangue holding": {
+   "en": "Enangue Holding",
+   "fr": "Enangue Holding"
+  },
+  "eveguenya tikhonova": {
+   "en": "Eveguenya Tikhonova",
+   "fr": "Eveguenya Tikhonova"
+  },
+  "evgeny kopot": {
+   "en": "Evgeny Kopot",
+   "fr": "Evgeny Kopot"
+  },
+  "evgenya pavlova": {
+   "en": "Evgenya Pavlova",
+   "fr": "Evgenya Pavlova"
+  },
+  "evro polis": {
+   "en": "Evro Polis",
+   "fr": "Evro Polis"
+  },
+  "faca": {
+   "en": "FACA",
+   "fr": "FACA"
+  },
+  "fawasel media": {
+   "en": "Fawasel Media",
+   "fr": "Fawasel Media"
+  },
+  "ferrum mining": {
+   "en": "Ferrum Mining",
+   "fr": "Ferrum Mining"
+  },
+  "festus omambia": {
+   "en": "Festus Omambia",
+   "fr": "Festus Omambia"
+  },
+  "francois bozize": {
+   "en": "François Bozizé",
+   "fr": "François Bozizé"
+  },
+  "fédération nationale des ivoiriens": {
+   "en": "Fédération nationale des Ivoiriens d'origine étrangère",
+   "fr": "Fédération nationale des Ivoiriens d'origine étrangère"
+  },
+  "galina guerasimova": {
+   "en": "Galina Guerasimova",
+   "fr": "Galina Guerasimova"
+  },
+  "gatia": {
+   "en": "GATIA",
+   "fr": "GATIA"
+  },
+  "general petroleum corp": {
+   "en": "General Petroleum Corp",
+   "fr": "General Petroleum Corp"
+  },
+  "ghassem damavandian": {
+   "en": "Ghassem Damavandian",
+   "fr": "Ghassem Damavandian"
+  },
+  "gr group": {
+   "en": "GR Group",
+   "fr": "GR Group"
+  },
+  "guy marius sagna": {
+   "en": "Guy Marius Sagna",
+   "fr": "Guy Marius Sagna"
+  },
+  "haftar": {
+   "en": "Khalifa Haftar",
+   "fr": "Khalifa Haftar"
+  },
+  "hamadoun kouffa": {
+   "en": "Hamadoun Kouffa",
+   "fr": "Hamadoun Kouffa"
+  },
+  "hamas": {
+   "en": "Hamas",
+   "fr": "Hamas"
+  },
+  "harouna douamba": {
+   "en": "Harouna Douamba",
+   "fr": "Harouna Douamba"
+  },
+  "hashim ismail ali": {
+   "en": "Hashim Ismail Ali",
+   "fr": "Hashim Ismail Ali"
+  },
+  "heavy industrial": {
+   "en": "Heavy Industrial",
+   "fr": "Heavy Industrial"
+  },
+  "henri wanzet-linguissara": {
+   "en": "Henri Wanzet-Linguissara",
+   "fr": "Henri Wanzet-Linguissara"
+  },
+  "hezbollah": {
+   "en": "Hezbollah",
+   "fr": "Hezbollah"
+  },
+  "hope travel sarl": {
+   "en": "Hope Travel SARL",
+   "fr": "Hope Travel SARL"
+  },
+  "hussein badr al-din al-houthi": {
+   "en": "Hussein Badr al-Din al-Houthi",
+   "fr": "Hussein Badr al-Din al-Houthi"
+  },
+  "ibrahim boubacar keïta": {
+   "en": "Ibrahim Boubacar Keïta",
+   "fr": "Ibrahim Boubacar Keïta"
+  },
+  "ibrahim traoré": {
+   "en": "Ibrahim Traoré",
+   "fr": "Ibrahim Traoré"
+  },
+  "igor dudukin": {
+   "en": "Igor Dudukin",
+   "fr": "Igor Dudukin"
+  },
+  "igor ratchin": {
+   "en": "Igor Ratchin",
+   "fr": "Igor Ratchin"
+  },
+  "ilya savelyev": {
+   "en": "Ilya Savelyev",
+   "fr": "Ilya Savelyev"
+  },
+  "incomad": {
+   "en": "INCOMAD",
+   "fr": "INCOMAD"
+  },
+  "independent patriots for change": {
+   "en": "Independent Patriots for Change",
+   "fr": "Independent Patriots for Change"
+  },
+  "internet research agency": {
+   "en": "Internet Research Agency",
+   "fr": "Internet Research Agency"
+  },
+  "intertechtrade": {
+   "en": "Intertechtrade",
+   "fr": "Intertechtrade"
+  },
+  "irina muraviev oleinikova": {
+   "en": "Irina Muraviev Oleinikova",
+   "fr": "Irina Muraviev Oleinikova"
+  },
+  "ivan maslov": {
+   "en": "Ivan Maslov",
+   "fr": "Ivan Maslov"
+  },
+  "jnim": {
+   "en": "JNIM",
+   "fr": "JNIM"
+  },
+  "juhang aviation technology": {
+   "en": "Juhang Aviation Technology",
+   "fr": "Juhang Aviation Technology"
+  },
+  "kemi seba": {
+   "en": "Kemi Seba",
+   "fr": "Kemi Seba"
+  },
+  "kgb": {
+   "en": "KGB",
+   "fr": "KGB"
+  },
+  "konstantin myrzoyants": {
+   "en": "Konstantin Myrzoyants",
+   "fr": "Konstantin Myrzoyants"
+  },
+  "kremlin": {
+   "en": "Kremlin",
+   "fr": "Kremlin"
+  },
+  "ksenia valeryevna soboleva": {
+   "en": "Ksenia Valeryevna Soboleva",
+   "fr": "Ksenia Valeryevna Soboleva"
+  },
+  "lakhta park premium llc": {
+   "en": "Lakhta Park Premium LLC",
+   "fr": "Lakhta Park Premium LLC"
+  },
+  "landry ulrich dépôt": {
+   "en": "Landry Ulrich Dépôt",
+   "fr": "Landry Ulrich Dépôt"
+  },
+  "larissa kryukova": {
+   "en": "Larissa Kryukova",
+   "fr": "Larissa Kryukova"
+  },
+  "lavarsan llc": {
+   "en": "Lavarsan LLC",
+   "fr": "Lavarsan LLC"
+  },
+  "le patriote politologue": {
+   "en": "Le Patriote Politologue",
+   "fr": "Le Patriote Politologue"
+  },
+  "lengo songo": {
+   "en": "Lengo Songo",
+   "fr": "Lengo Songo"
+  },
+  "leonid isaev": {
+   "en": "Leonid Isaev",
+   "fr": "Leonid Isaev"
+  },
+  "lev dengov": {
+   "en": "Lev Dengov",
+   "fr": "Lev Dengov"
+  },
+  "lev lakshtanov": {
+   "en": "Lev Lakshtanov",
+   "fr": "Lev Lakshtanov"
+  },
+  "lobaye invest": {
+   "en": "Lobaye Invest",
+   "fr": "Lobaye Invest"
+  },
+  "léopold mboli-fatran": {
+   "en": "Léopold Mboli-Fatran",
+   "fr": "Léopold Mboli-Fatran"
+  },
+  "m-finance": {
+   "en": "M-Finance",
+   "fr": "M-Finance"
+  },
+  "m-invest": {
+   "en": "M-Invest",
+   "fr": "M-Invest"
+  },
+  "magazin kupsov": {
+   "en": "Magazin Kupsov Elisevykh LLC",
+   "fr": "Magazin Kupsov Elisevykh LLC"
+  },
+  "mahamat issa ali": {
+   "en": "Mahamat Issa Ali",
+   "fr": "Mahamat Issa Ali"
+  },
+  "mahmadou bah": {
+   "en": "Mahmadou Bah",
+   "fr": "Mahmadou Bah"
+  },
+  "mali kibarou tv": {
+   "en": "Mali Kibarou TV",
+   "fr": "Mali Kibarou TV"
+  },
+  "maria oleinikova": {
+   "en": "Maria Oleinikova",
+   "fr": "Maria Oleinikova"
+  },
+  "maria tikhonova": {
+   "en": "Maria Tikhonova",
+   "fr": "Maria Tikhonova"
+  },
+  "mariam diarra savané": {
+   "en": "Mariam Diarra Savané",
+   "fr": "Mariam Diarra Savané"
+  },
+  "maryam feudjio": {
+   "en": "Maryam Feudjio",
+   "fr": "Maryam Feudjio"
+  },
+  "maxim kukol": {
+   "en": "Maxim Kukol",
+   "fr": "Maxim Kukol"
+  },
+  "maxim yurevich grekhov": {
+   "en": "Maxim Yurevich Grekhov",
+   "fr": "Maxim Yurevich Grekhov"
+  },
+  "mehrabi": {
+   "en": "Abdollah Mehrabi",
+   "fr": "Abdollah Mehrabi"
+  },
+  "mercury": {
+   "en": "Mercury LLC",
+   "fr": "Mercury LLC"
+  },
+  "meroe gold": {
+   "en": "Meroe Gold",
+   "fr": "Meroe Gold"
+  },
+  "methe media": {
+   "en": "Methè Media",
+   "fr": "Methè Media"
+  },
+  "michel ateba": {
+   "en": "Michel Ateba",
+   "fr": "Michel Ateba"
+  },
+  "midas resources": {
+   "en": "Midas Resources",
+   "fr": "Midas Resources"
+  },
+  "mikhail lyapin": {
+   "en": "Mikhail Lyapin",
+   "fr": "Mikhail Lyapin"
+  },
+  "mikhail potepkin": {
+   "en": "Mikhail Potepkin",
+   "fr": "Mikhail Potepkin"
+  },
+  "minusca": {
+   "en": "MINUSCA",
+   "fr": "MINUSCA"
+  },
+  "minusma": {
+   "en": "MINUSMA",
+   "fr": "MINUSMA"
+  },
+  "mohamed abdou moussa": {
+   "en": "Mohamed Abdou Moussa",
+   "fr": "Mohamed Abdou Moussa"
+  },
+  "mohamed dicko": {
+   "en": "Mohamed Dicko",
+   "fr": "Mohamed Dicko"
+  },
+  "monolit llc": {
+   "en": "MONOLIT LLC",
+   "fr": "MONOLIT LLC"
+  },
+  "muzey chocolad llc": {
+   "en": "Muzey Chocolad LLC",
+   "fr": "Muzey Chocolad LLC"
+  },
+  "nana adjei acheampong": {
+   "en": "Nana Adjei Acheampong",
+   "fr": "Nana Adjei Acheampong"
+  },
+  "natalia krasovskaya": {
+   "en": "Natalia Krasovskaya",
+   "fr": "Natalia Krasovskaya"
+  },
+  "nathalia zhagladovna tiam": {
+   "en": "Nathalia Zhagladovna Tiam",
+   "fr": "Nathalia Zhagladovna Tiam"
+  },
+  "nathalie yamb": {
+   "en": "Nathalie Yamb",
+   "fr": "Nathalie Yamb"
+  },
+  "ndassima": {
+   "en": "Ndassima",
+   "fr": "Ndassima"
+  },
+  "nika fruit llc": {
+   "en": "Nika Fruit LLC",
+   "fr": "Nika Fruit LLC"
+  },
+  "nikita fedyanin": {
+   "en": "Nikita Fedyanin",
+   "fr": "Nikita Fedyanin"
+  },
+  "nk muras llc": {
+   "en": "NK Muras LLC",
+   "fr": "NK Muras"
+  },
+  "norinco": {
+   "en": "NORINCO",
+   "fr": "NORINCO"
+  },
+  "oje parvaz mado nafar company": {
+   "en": "Oje Parvaz Mado Nafar Company",
+   "fr": "Oje Parvaz Mado Nafar Company"
+  },
+  "oleg deripaska": {
+   "en": "Oleg Deripaska",
+   "fr": "Oleg Deripaska"
+  },
+  "orano": {
+   "en": "Orano",
+   "fr": "Orano"
+  },
+  "oumar diallo": {
+   "en": "Oumar Diallo",
+   "fr": "Oumar Diallo"
+  },
+  "oumy sene": {
+   "en": "Oumy Sène",
+   "fr": "Oumy Sène"
+  },
+  "parade international": {
+   "en": "PARADE International",
+   "fr": "PARADE International"
+  },
+  "patriot media": {
+   "en": "Patriot Media",
+   "fr": "Patriot Media"
+  },
+  "pavel grinin": {
+   "en": "Pavel Grinin",
+   "fr": "Pavel Grinin"
+  },
+  "pavel korolev": {
+   "en": "Pavel Korolev",
+   "fr": "Pavel Korolev"
+  },
+  "pitanya plant llc": {
+   "en": "Pitanya Plant LLC",
+   "fr": "Pitanya Plant LLC"
+  },
+  "polina alexandrovna azarnykh": {
+   "en": "Polina Alexandrovna Azarnykh",
+   "fr": "Polina Alexandrovna Azarnykh"
+  },
+  "poly international holding co ltd": {
+   "en": "Poly International Holding",
+   "fr": "Poly International Holding"
+  },
+  "poly technologies inc": {
+   "en": "Poly Technologies",
+   "fr": "Poly Technologies"
+  },
+  "qods aviation industries": {
+   "en": "Qods Aviation Industries",
+   "fr": "Qods Aviation Industries"
+  },
+  "rajaonarimampianina": {
+   "en": "Hery Rajaonarimampianina",
+   "fr": "Hery Rajaonarimampianina"
+  },
+  "rajoelina": {
+   "en": "Andry Rajoelina",
+   "fr": "Andry Rajoelina"
+  },
+  "recep tayyip erdoğan": {
+   "en": "Recep Tayyip Erdoğan",
+   "fr": "Recep Tayyip Erdoğan"
+  },
+  "redut": {
+   "en": "Redut",
+   "fr": "Redut"
+  },
+  "rhema group": {
+   "en": "Rhema Group",
+   "fr": "Rhema Group"
+  },
+  "ripperwood": {
+   "en": "Ripperwood",
+   "fr": "Ripperwood"
+  },
+  "ritm llc": {
+   "en": "Ritm LLC",
+   "fr": "Ritm LLC"
+  },
+  "rossotrudnichestvo": {
+   "en": "Rossotrudnichestvo",
+   "fr": "Rossotrudnichestvo"
+  },
+  "rostec": {
+   "en": "Rostec",
+   "fr": "Rostec"
+  },
+  "rybar": {
+   "en": "Rybar",
+   "fr": "Rybar"
+  },
+  "rybar africa": {
+   "en": "Rybar Africa",
+   "fr": "Rybar Africa"
+  },
+  "saddam haftar": {
+   "en": "Saddam Haftar",
+   "fr": "Saddam Haftar"
+  },
+  "sagam international": {
+   "en": "Sagam International",
+   "fr": "Sagam International"
+  },
+  "sahel liberty news": {
+   "en": "Sahel Liberty News",
+   "fr": "Sahel Liberty News"
+  },
+  "sahel maghreb tv": {
+   "en": "Sahel Maghreb TV",
+   "fr": "Sahel Maghreb TV"
+  },
+  "samer sueifan": {
+   "en": "Samer Sueifan",
+   "fr": "Samer Sueifan"
+  },
+  "sana news": {
+   "en": "SANA News",
+   "fr": "SANA News"
+  },
+  "scharlab sl": {
+   "en": "Scharlab SL",
+   "fr": "Scharlab SL"
+  },
+  "scmcha": {
+   "en": "SCMCHA",
+   "fr": "SCMCHA"
+  },
+  "sergei sergeyevich klyukin": {
+   "en": "Sergei Sergeyevich Klyukin",
+   "fr": "Sergei Sergeyevich Klyukin"
+  },
+  "sergey habibi travel": {
+   "en": "Sergey Habibi Travel",
+   "fr": "Sergey Habibi Travel"
+  },
+  "sergey vasilyevich mashkevich": {
+   "en": "Sergey Vasilyevich Mashkevich",
+   "fr": "Sergey Vasilyevich Mashkevich"
+  },
+  "sewa sécurité services": {
+   "en": "Sewa Sécurité Services",
+   "fr": "Sewa Sécurité Services"
+  },
+  "siteny randrianasoloniaiko": {
+   "en": "Siteny Randrianasoloniaiko",
+   "fr": "Siteny Randrianasoloniaiko"
+  },
+  "soinvest llc": {
+   "en": "Soinvest LLC",
+   "fr": "Soinvest LLC"
+  },
+  "somair": {
+   "en": "SOMAIR",
+   "fr": "SOMAIR"
+  },
+  "souleymane dembelé": {
+   "en": "Souleymane Dembélé",
+   "fr": "Souleymane Dembélé"
+  },
+  "spetsagregat llc": {
+   "en": "Spetsagregat LLC",
+   "fr": "Spetsagregat LLC"
+  },
+  "stella kougue ibanga": {
+   "en": "Stella Kougue Ibanga",
+   "fr": "Stella Kougue Ibanga"
+  },
+  "sts logistics llc": {
+   "en": "STS Logistics LLC",
+   "fr": "STS Logistics"
+  },
+  "svetlana petrova": {
+   "en": "Svetlana Petrova",
+   "fr": "Svetlana Petrova"
+  },
+  "svetlana troitskaia": {
+   "en": "Svetlana Troitskaia",
+   "fr": "Svetlana Troitskaia"
+  },
+  "sylvain takoué": {
+   "en": "Sylvain Takoué",
+   "fr": "Sylvain Takoué"
+  },
+  "synthesia": {
+   "en": "Synthesia",
+   "fr": "Synthesia"
+  },
+  "tatiana rakitina": {
+   "en": "Tatiana Rakitina",
+   "fr": "Tatiana Rakitina"
+  },
+  "tatiana vitusheva": {
+   "en": "Tatiana Vitusheva",
+   "fr": "Tatiana Vitusheva"
+  },
+  "timur shagivaleev": {
+   "en": "Timur Shagivaleev",
+   "fr": "Timur Shagivaleev"
+  },
+  "touadera": {
+   "en": "Faustin-Archange Touadéra",
+   "fr": "Faustin-Archange Touadéra"
+  },
+  "urpanaf-ci": {
+   "en": "URPANAF-CI",
+   "fr": "URPANAF-CI"
+  },
+  "valery chekalov": {
+   "en": "Valery Chekalov",
+   "fr": "Valery Chekalov"
+  },
+  "valery golubsov": {
+   "en": "Valery Golubsov",
+   "fr": "Valery Golubsov"
+  },
+  "valery zakharov": {
+   "en": "Valery Zakharov",
+   "fr": "Valery Zakharov"
+  },
+  "viktor bout": {
+   "en": "Viktor Bout",
+   "fr": "Viktor Bout"
+  },
+  "viktor boyarkin": {
+   "en": "Viktor Boyarkin",
+   "fr": "Viktor Boyarkin"
+  },
+  "viktor lukovenko": {
+   "en": "Viktor Lukovenko",
+   "fr": "Viktor Lukovenko"
+  },
+  "viktor popov": {
+   "en": "Viktor Popov",
+   "fr": "Viktor Popov"
+  },
+  "vitali perfilev": {
+   "en": "Vitali Perfilev",
+   "fr": "Vitali Perfilev"
+  },
+  "vladimir alekseev": {
+   "en": "Vladimir Alekseev",
+   "fr": "Vladimir Alekseev"
+  },
+  "vladimir zlenko": {
+   "en": "Vladimir Zlenko",
+   "fr": "Vladimir Zlenko"
+  },
+  "vladislav vladimirovich pisarenok": {
+   "en": "Vladislav Vladimirovich Pisarenok",
+   "fr": "Vladislav Vladimirovich Pisarenok"
+  },
+  "vlate logistik": {
+   "en": "Vlate Logistik",
+   "fr": "Vlate Logistik"
+  },
+  "vtb": {
+   "en": "VTB",
+   "fr": "VTB"
+  },
+  "vyacheslav muraviev oleinikova": {
+   "en": "Vyacheslav Muraviev Oleinikova",
+   "fr": "Vyacheslav Muraviev Oleinikova"
+  },
+  "wang xingye": {
+   "en": "Wang Xingye",
+   "fr": "Wang Xingye"
+  },
+  "wings recruitment agency limited": {
+   "en": "Wings Recruitment Agency",
+   "fr": "Wings Recruitment Agency"
+  },
+  "xiu niansha": {
+   "en": "Xiu Niansha",
+   "fr": "Xiu Niansha"
+  },
+  "xu peng xu peng": {
+   "en": "Xu Peng",
+   "fr": "Xu Peng"
+  },
+  "yana nikitina": {
+   "en": "Yana Nikitina",
+   "fr": "Yana Nikitina"
+  },
+  "yevgeny sosonkin": {
+   "en": "Yevgeny Sosonkin",
+   "fr": "Yevgeny Sosonkin"
+  },
+  "yulia afanasyeva berg": {
+   "en": "Yulia Afanasyeva Berg",
+   "fr": "Yulia Afanasyeva Berg"
+  },
+  "yumna investment": {
+   "en": "Yumna Investment",
+   "fr": "Yumna Investment"
+  }
+ },
  "names": {
   "Abidjan": "Abidjan",
   "Accra": "Accra",
