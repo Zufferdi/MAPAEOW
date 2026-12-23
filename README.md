@@ -49,6 +49,9 @@ traductions), `UCDP_TOKEN` (couche Incidents), `OPENSANCTIONS_API_KEY` (facultat
 - **Correspondances à vérifier** (lot « verifier-… » de [corriger.html](https://zufferdi.github.io/MAPAEOW/corriger.html)) :
   pour chaque sanction, fiche Wikidata, War & Sanctions ou Offshore Leaks trouvée par le nom,
   « Même entité » ou « Homonyme » (un homonyme écarté ne revient plus).
+- **Noms** (lot « noms-… » de corriger.html) : pour chaque nouvelle personne au nom russe,
+  biélorusse ou ukrainien, la forme française (Dmitri Outkine) et la forme anglaise (Dmitry Utkin)
+  proposées ; l'index affiche l'une en français, l'autre en anglais.
 - **Quand le ticket « Curation à faire » s'ouvre** : nouvelles entités à nommer ou écarter,
   rapports PDF à déposer dans [`rapports/`](rapports/).
 - **Signalements** : le bouton « Signaler une erreur » des fiches ouvre un ticket GitHub.
