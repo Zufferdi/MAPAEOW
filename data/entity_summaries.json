@@ -3119,17 +3119,20 @@
       "en": "Belqacem Haftar, son of Marshal Haftar, appears in investigations documenting Russian diplomatic engagement with Libya in 2023. In May 2023, he declared meeting with a Russian diplomat in Moscow to discuss unification of Libyan political factions and resolution of the political and military crisis, part of broader Kremlin outreach to both Tripoli-aligned and Haftar-aligned Libyan officials."
     },
     "valerian shuvaev": {
-      "fr": "Valerian Chouvaev est ambassadeur de Russie en Algérie et représente les intérêts russes dans le contexte stratégique méditerranéen liée aux opérations de l'African Corps. Les enquêtes le positionnent comme un diplomate arabophone et francophone placé par le Kremlin dans la région, bénéficiant d'une expérience antérieure comme numéro 2 dans plusieurs postes clés du Moyen-Orient et d'Afrique du Nord (Yémen, Irak, Libye, Maroc).",
+      "fr": "Valerian Chouvaev est présenté dans les deux enquêtes comme ambassadeur de Russie en Algérie, ambassadeur arabophone et francophone ayant précédemment servi comme numéro 2 en Libye, en Irak, au Yémen et au Maroc. Les enquêtes le désignent comme représentant des intérêts russes dans le contexte des opérations du Kremlin en Méditerranée et en Afrique du Nord, notamment lors du repositionnement stratégique russe en Libye après la mort de Prigojine en août 2023.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-23",
         "articles_count": 2,
-        "input_tokens": 1288,
-        "output_tokens": 85,
+        "input_tokens": 1556,
+        "output_tokens": 154,
         "generated_legacy": "2026-12-17",
         "generated_en": "2026-12-23",
         "articles_count_en": 2,
-        "notes_hash_en": "fb6fc7535d6d"
+        "notes_hash_en": "fb6fc7535d6d",
+        "generated_fr": "2026-12-23",
+        "articles_count_fr": 2,
+        "notes_hash_fr": "fb6fc7535d6d"
       },
       "en": "Valerian Shuvaev served as Russian ambassador to Algeria, representing Kremlin interests in the Mediterranean region alongside other senior diplomats posted to neighboring countries. The investigations identify him as an Arabic and French-speaking diplomat with prior experience as deputy in Yemen, Iraq, Libya, and Morocco, positioning him within Russia's coordinated diplomatic presence across North Africa and the Eastern Mediterranean during 2023."
     },
