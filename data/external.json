@@ -24,15 +24,15 @@
   "stats": {
    "wikidata": {
     "confirmed": 128,
-    "candidate": 46
+    "candidate": 17
    },
    "war": {
     "confirmed": 13,
-    "candidate": 3
+    "candidate": 0
    },
    "offshore": {
     "confirmed": 13,
-    "candidate": 39
+    "candidate": 30
    }
   },
   "_doc": "Par entité et par base : matches = fiches confirmées (affichées dans l'index) ; candidates = correspondances de nom NON vérifiées (jamais affichées). Validation : curation/external_curation.json."
@@ -178,18 +178,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q263274",
-      "label": "kremlin",
-      "description": "citadelle de certaines villes anciennes russes",
-      "description_en": "major fortified central complex found in historic Slavic cities",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin",
-      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin_(fortification)",
-      "url": "https://www.wikidata.org/wiki/Q263274",
-      "score": 100.0
-     },
-     {
       "id": "Q133274",
       "label": "Kremlin",
       "description": "grande forteresse située au cœur de Moscou, Russie",
@@ -199,6 +187,18 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin_de_Moscou",
       "wiki_en": "https://en.wikipedia.org/wiki/Kremlin",
       "url": "https://www.wikidata.org/wiki/Q133274",
+      "score": 100.0
+     },
+     {
+      "id": "Q263274",
+      "label": "kremlin",
+      "description": "citadelle de certaines villes anciennes russes",
+      "description_en": "major fortified central complex found in historic Slavic cities",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin",
+      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin_(fortification)",
+      "url": "https://www.wikidata.org/wiki/Q263274",
       "score": 100.0
      }
     ],
@@ -372,18 +372,6 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Fanconi_anemia_group_A_protein",
       "url": "https://www.wikidata.org/wiki/Q17927056",
       "score": 100.0
-     },
-     {
-      "id": "Q5448115",
-      "label": "Fiji Cycling Association",
-      "description": "national governing body of cycle racing in Fiji",
-      "description_en": "national governing body of cycle racing in Fiji",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Fiji_Cycling_Association",
-      "url": "https://www.wikidata.org/wiki/Q5448115",
-      "score": 100.0
      }
     ]
    }
@@ -484,25 +472,6 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q61126962",
-      "score": 100.0
-     }
-    ]
-   },
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "12106176",
-      "name": "LAVROV SERGEI",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/12106176",
       "score": 100.0
      }
     ]
@@ -661,18 +630,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "Q2177146",
-      "label": "Maison russe",
-      "description": "bâtiment de l'arrondissement de Mitte, Berlin, Allemagne",
-      "description_en": "Russian (formerly Soviet) culture centre and cinema in Mitte, Berlin, Germany",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Russian_House_(Berlin)",
-      "url": "https://www.wikidata.org/wiki/Q2177146",
-      "score": 100.0
-     },
-     {
       "id": "Q133756385",
       "label": "Russian House",
       "description": "Russian cultural centre in Fitzroy, Victoria, Australia",
@@ -682,37 +639,6 @@
       "wiki_fr": "",
       "wiki_en": "https://en.wikipedia.org/wiki/Russian_House_(Melbourne)",
       "url": "https://www.wikidata.org/wiki/Q133756385",
-      "score": 100.0
-     },
-     {
-      "id": "Q29890450",
-      "label": "Russian House",
-      "description": "residential building in Wassen in the canton of Uri, Switzerland",
-      "description_en": "residential building in Wassen in the canton of Uri, Switzerland",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q29890450",
-      "score": 100.0
-     }
-    ]
-   },
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "55049165",
-      "name": "RUSSIAN HOUSE LIMITED",
-      "role": "entities",
-      "leak": "Paradise Papers - Malta corporate registry",
-      "countries": [
-       "Malta"
-      ],
-      "jurisdiction": "Malta",
-      "incorporation": "27-OCT-2011",
-      "url": "https://offshoreleaks.icij.org/nodes/55049165",
       "score": 100.0
      }
     ]
@@ -1020,18 +946,6 @@
     ],
     "candidates": [
      {
-      "id": "Q90754",
-      "label": "redoute",
-      "description": "fort ou un système de fortification consistant généralement en un emplacement fortifié défensif à l’extérieur d’un fort plus grand",
-      "description_en": "type of fort or fort system",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Redoute_(fortification)",
-      "wiki_en": "https://en.wikipedia.org/wiki/Redoubt",
-      "url": "https://www.wikidata.org/wiki/Q90754",
-      "score": 100.0
-     },
-     {
       "id": "Q65172567",
       "label": "Redut",
       "description": "stream in Moscow Oblast, Russia",
@@ -1046,87 +960,11 @@
     ]
    }
   },
-  "valery zakharov": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q29865097",
-      "label": "Valery Zakharov",
-      "description": "Russian scientist",
-      "description_en": "Russian scientist",
-      "birth": "1955-03-21",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q29865097",
-      "score": 100.0
-     },
-     {
-      "id": "Q86662276",
-      "label": "Valery P Zakharov",
-      "description": "researcher",
-      "description_en": "researcher",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q86662276",
-      "score": 100.0
-     }
-    ]
-   },
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "56025562",
-      "name": "VALERY ZAKHAROV",
-      "role": "officers",
-      "leak": "Paradise Papers - Malta corporate registry",
-      "countries": [
-       "United States",
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/56025562",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "midas resources": {
    "offshore": {
     "status": "candidate",
     "matches": [],
     "candidates": [
-     {
-      "id": "10214442",
-      "name": "MIDAS RESOURCES LIMITED",
-      "role": "entities",
-      "leak": "Panama Papers",
-      "countries": [
-       "United Arab Emirates"
-      ],
-      "jurisdiction": "Bahamas",
-      "incorporation": "24-AUG-2007",
-      "url": "https://offshoreleaks.icij.org/nodes/10214442",
-      "score": 100.0
-     },
-     {
-      "id": "20150083",
-      "name": "MIDAS RESOURCES LIMITED",
-      "role": "entities",
-      "leak": "Bahamas Leaks",
-      "countries": [],
-      "jurisdiction": "Bahamas",
-      "incorporation": "24-AUG-2007",
-      "url": "https://offshoreleaks.icij.org/nodes/20150083",
-      "score": 100.0
-     },
      {
       "id": "20162392",
       "name": "MINAS RESOURCES LTD.",
@@ -1302,30 +1140,6 @@
     ],
     "candidates": [
      {
-      "id": "Q27947481",
-      "label": "Donald Trump",
-      "description": "oncologue américain",
-      "description_en": "American physician",
-      "birth": "1945-07-31",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Donald_L._Trump",
-      "url": "https://www.wikidata.org/wiki/Q27947481",
-      "score": 100.0
-     },
-     {
-      "id": "Q3713655",
-      "label": "Donald Trump, Jr.",
-      "description": "fils de Donald Trump",
-      "description_en": "American businessman and reality television personality (born 1977)",
-      "birth": "1977-12-31",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Donald_Trump,_Jr.",
-      "wiki_en": "https://en.wikipedia.org/wiki/Donald_Trump_Jr.",
-      "url": "https://www.wikidata.org/wiki/Q3713655",
-      "score": 100.0
-     },
-     {
       "id": "Q23000825",
       "label": "Donald Trump III",
       "description": "fils de Donald Trump Jr.",
@@ -1345,30 +1159,6 @@
     "status": "candidate",
     "matches": [],
     "candidates": [
-     {
-      "id": "Q17629446",
-      "label": "Groupe autodéfense touareg Imghad et alliés",
-      "description": "groupe armé au Mali",
-      "description_en": "armed group in northern Mali",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_autodéfense_touareg_Imghad_et_alliés",
-      "wiki_en": "https://en.wikipedia.org/wiki/Imghad_Tuareg_Self-Defense_Group_and_Allies",
-      "url": "https://www.wikidata.org/wiki/Q17629446",
-      "score": 100.0
-     },
-     {
-      "id": "Q60437475",
-      "label": "Gatia",
-      "description": "établissement humain en Inde",
-      "description_en": "human settlement in Kandi community development block, Kandi subdivision, Murshidabad district, India",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q60437475",
-      "score": 100.0
-     },
      {
       "id": "Q22631060",
       "label": "Gatia",
@@ -1537,28 +1327,6 @@
    }
   },
   "service k llc": {
-   "war": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "NK-gfdL2PPoAwnv9ySBvSiz77",
-      "name": "JSC ODK-SERVICE",
-      "birth_date": "",
-      "countries": [
-       "ru"
-      ],
-      "notes": [
-       "russian aircraft repair plant. Specializes in repairing AL-21F engines for Su-24 front-line bombers, as well as its components: front and main landing gear supports, hydraulic system pumps. As a branch of UEC-Service JSC, it is a part of the United Engine Corporation holding of the russian state corporation Rostec.",
-       "russian aircraft repair plant. Specializes in the overhaul of aircraft jet engines of the AL-31F and RD-33 types for Su-27 and MiG-29 aircraft, as well as AI25TL for L-39 training aircraft. As a branch of UEC-Service JSC, it is a part of the United Engine Corporation holding of the russian state corporation Rostec.",
-       "russian aircraft repair plant. The main competencies are the overhaul of AI-24 engines for An-24/26 aircraft, D-36 engines for An-72 aircraft, and D-136 engines for Mi-26 heavy helicopters. As a branch of UEC-Service JSC, it is a part of the United Engine Corporation holding of the russian state corporation Rostec."
-      ],
-      "url": "https://www.opensanctions.org/entities/NK-gfdL2PPoAwnv9ySBvSiz77/",
-      "score": 90.0,
-      "name_main": "BRANCH OF JSC UEC-SERVICE – 570 AVIATION REPAIR PLANT"
-     }
-    ]
-   },
    "offshore": {
     "status": "candidate",
     "matches": [],
@@ -1633,42 +1401,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "Q4177517",
-      "label": "Pyotr Yefremov",
-      "description": "Russian literary historian (1830–1907)",
-      "description_en": "Russian literary historian (1830–1907)",
-      "birth": "1830-11-02",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Pyotr_Yefremov",
-      "url": "https://www.wikidata.org/wiki/Q4177517",
-      "score": 100.0
-     },
-     {
-      "id": "Q4284006",
-      "label": "Ivan Maslov",
-      "description": "",
-      "description_en": "",
-      "birth": "1978-11-15",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q4284006",
-      "score": 100.0
-     },
-     {
-      "id": "Q87721920",
-      "label": "Ivan Maslov",
-      "description": "researcher",
-      "description_en": "researcher",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q87721920",
-      "score": 100.0
-     },
-     {
       "id": "Q15072104",
       "label": "Ivan Maslov",
       "description": "",
@@ -1715,26 +1447,6 @@
     "candidates": []
    }
   },
-  "alabuga start": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q135413159",
-      "label": "Alabuga Start",
-      "description": "",
-      "description_en": "",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Alabuga_Start",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q135413159",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "taliban": {
    "wikidata": {
     "status": "confirmed",
@@ -1763,30 +1475,6 @@
       "wiki_fr": "",
       "wiki_en": "https://en.wikipedia.org/wiki/Talibans_(song)",
       "url": "https://www.wikidata.org/wiki/Q123190696",
-      "score": 100.0
-     },
-     {
-      "id": "Q20741368",
-      "label": "Modèle:Palette Talibans",
-      "description": "modèle de Wikimedia",
-      "description_en": "Wikimedia template",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Modèle:Palette_Talibans",
-      "wiki_en": "https://en.wikipedia.org/wiki/Template:Taliban",
-      "url": "https://www.wikidata.org/wiki/Q20741368",
-      "score": 100.0
-     },
-     {
-      "id": "Q122850546",
-      "label": "Taliban",
-      "description": "criminal group in Kenya",
-      "description_en": "criminal group in Kenya",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q122850546",
       "score": 100.0
      },
      {
@@ -1825,67 +1513,10 @@
    }
   },
   "m-invest": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q134661735",
-      "label": "M Invest",
-      "description": "",
-      "description_en": "",
-      "birth": "",
-      "inception": "1986-07-01",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q134661735",
-      "score": 100.0
-     }
-    ]
-   },
    "offshore": {
     "status": "candidate",
     "matches": [],
     "candidates": [
-     {
-      "id": "10041805",
-      "name": "M INVEST INC.",
-      "role": "entities",
-      "leak": "Panama Papers",
-      "countries": [
-       "Luxembourg"
-      ],
-      "jurisdiction": "Panama",
-      "incorporation": "27-MAY-2005",
-      "url": "https://offshoreleaks.icij.org/nodes/10041805",
-      "score": 100.0
-     },
-     {
-      "id": "55025339",
-      "name": "m-Invest Ltd",
-      "role": "entities",
-      "leak": "Paradise Papers - Malta corporate registry",
-      "countries": [
-       "Malta"
-      ],
-      "jurisdiction": "Malta",
-      "incorporation": "19-DEC-2003",
-      "url": "https://offshoreleaks.icij.org/nodes/55025339",
-      "score": 100.0
-     },
-     {
-      "id": "56080582",
-      "name": "m-Invest Ltd",
-      "role": "officers",
-      "leak": "Paradise Papers - Malta corporate registry",
-      "countries": [
-       "Malta"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/56080582",
-      "score": 100.0
-     },
      {
       "id": "200136470",
       "name": "MP INVEST LIMITED",
@@ -1943,18 +1574,6 @@
      }
     ],
     "candidates": [
-     {
-      "id": "Q140701331",
-      "label": "Ibrahim Traoré",
-      "description": "Footballeur français",
-      "description_en": "French footballer",
-      "birth": "2006-03-12",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Ibrahim_Traoré_(football,_2006)",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q140701331",
-      "score": 100.0
-     },
      {
       "id": "Q27918525",
       "label": "Ibrahim Traoré",
@@ -2095,18 +1714,6 @@
     ],
     "candidates": [
      {
-      "id": "Q4089250",
-      "label": "Mikhail Bogdanov",
-      "description": "Soviet production designer (1914-1995)",
-      "description_en": "Soviet production designer (1914-1995)",
-      "birth": "1914-11-17",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Mikhail_Bogdanov_(artist)",
-      "url": "https://www.wikidata.org/wiki/Q4089250",
-      "score": 100.0
-     },
-     {
       "id": "Q102432134",
       "label": "Mikhail Bogdanov",
       "description": "Ph.D. Université de Nice-Sophia Antipolis 2013",
@@ -2116,18 +1723,6 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q102432134",
-      "score": 100.0
-     },
-     {
-      "id": "Q4089255",
-      "label": "Mikhail Bogdanov",
-      "description": "Soviet general (1897–1950)",
-      "description_en": "Soviet general (1897–1950)",
-      "birth": "1897-06-02",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q4089255",
       "score": 100.0
      },
      {
@@ -2290,30 +1885,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "Q5257456",
-      "label": "Denis Pavlov",
-      "description": "joueur de football russe",
-      "description_en": "Russian footballer",
-      "birth": "1983-01-27",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q5257456",
-      "score": 100.0
-     },
-     {
-      "id": "Q21857141",
-      "label": "Denis Pavlov",
-      "description": "Russian judoka (1980-)",
-      "description_en": "Russian judoka (1980-)",
-      "birth": "1980-05-22",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q21857141",
-      "score": 100.0
-     },
-     {
       "id": "Q71312946",
       "label": "Denis Pavlov",
       "description": "chess player",
@@ -2323,18 +1894,6 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q71312946",
-      "score": 100.0
-     },
-     {
-      "id": "Q136619024",
-      "label": "Denis Pavlov",
-      "description": "Russian basketball player (born 1985)",
-      "description_en": "Russian basketball player (born 1985)",
-      "birth": "1985-05-15",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q136619024",
       "score": 100.0
      }
     ]
@@ -2366,32 +1925,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "2220",
-      "name": "Mr. Andrei Ivanov",
-      "role": "officers",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Not identified"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/2220",
-      "score": 100.0
-     },
-     {
-      "id": "7296",
-      "name": "Andrey Ivanov",
-      "role": "officers",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Not identified"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/7296",
-      "score": 100.0
-     },
-     {
       "id": "35852",
       "name": "ANDREI IVANOV",
       "role": "officers",
@@ -2415,19 +1948,6 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/36051",
-      "score": 100.0
-     },
-     {
-      "id": "22997",
-      "name": "Andrey Ivanov",
-      "role": "officers",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/22997",
       "score": 100.0
      }
     ]
@@ -2575,18 +2095,6 @@
       "score": 100.0
      },
      {
-      "id": "Q2460565",
-      "label": "Bancroft",
-      "description": "village du Nebraska",
-      "description_en": "village in Nebraska",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Bancroft_(Nebraska)",
-      "wiki_en": "https://en.wikipedia.org/wiki/Bancroft,_Nebraska",
-      "url": "https://www.wikidata.org/wiki/Q2460565",
-      "score": 100.0
-     },
-     {
       "id": "Q1833104",
       "label": "Bancroft",
       "description": "ville américaine de l'État de l'Iowa",
@@ -2609,18 +2117,6 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Bancroft,_Idaho",
       "url": "https://www.wikidata.org/wiki/Q1516899",
       "score": 100.0
-     },
-     {
-      "id": "Q623473",
-      "label": "Bancroft",
-      "description": "cratère lunaire",
-      "description_en": "lunar crater",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Bancroft_(cratère)",
-      "wiki_en": "https://en.wikipedia.org/wiki/Bancroft_(crater)",
-      "url": "https://www.wikidata.org/wiki/Q623473",
-      "score": 100.0
      }
     ]
    }
@@ -2642,32 +2138,7 @@
       "score": 100.0
      }
     ],
-    "candidates": [
-     {
-      "id": "Q56567157",
-      "label": "Abdoulaye Maïga",
-      "description": "researcher",
-      "description_en": "researcher",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q56567157",
-      "score": 100.0
-     },
-     {
-      "id": "Q1141137",
-      "label": "Abdoulaye Maïga",
-      "description": "joueur de football malien",
-      "description_en": "Malian footballer",
-      "birth": "1987-08-01",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Abdoulaye_Maïga_(football)",
-      "wiki_en": "https://en.wikipedia.org/wiki/Abdoulaye_Maïga_(footballer)",
-      "url": "https://www.wikidata.org/wiki/Q1141137",
-      "score": 100.0
-     }
-    ]
+    "candidates": []
    }
   },
   "abdourahamane tchiani": {
@@ -2748,32 +2219,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "10062992",
-      "name": "CONCORD MANAGEMENT LIMITED",
-      "role": "entities",
-      "leak": "Panama Papers",
-      "countries": [
-       "Hong Kong"
-      ],
-      "jurisdiction": "British Virgin Islands",
-      "incorporation": "24-NOV-1992",
-      "url": "https://offshoreleaks.icij.org/nodes/10062992",
-      "score": 100.0
-     },
-     {
-      "id": "12200016",
-      "name": "CONCORD MANAGEMENT LIMITED",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "British Virgin Islands"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/12200016",
-      "score": 100.0
-     },
-     {
       "id": "20030153",
       "name": "CONRAD MANAGEMENT LIMITED",
       "role": "entities",
@@ -2835,42 +2280,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "Q17198200",
-      "label": "Alexander Ivanov",
-      "description": "chanteur biélorusse (29 octobre 1994-)",
-      "description_en": "Belarusian-Russian singer",
-      "birth": "1994-10-29",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexander_Ivanov_(chanteur)",
-      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Ivanov_(singer)",
-      "url": "https://www.wikidata.org/wiki/Q17198200",
-      "score": 100.0
-     },
-     {
-      "id": "Q2118320",
-      "label": "Alexander Ivanov",
-      "description": "collectionneur d'art russe",
-      "description_en": "Russian art collector",
-      "birth": "1962-10-27",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Ivanov_(collectionneur)",
-      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Ivanov_(art_collector)",
-      "url": "https://www.wikidata.org/wiki/Q2118320",
-      "score": 100.0
-     },
-     {
-      "id": "Q21518120",
-      "label": "Alexander O. Ivanov",
-      "description": "paléontologue russe",
-      "description_en": "Russian paleontologist",
-      "birth": "1959-12-24",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q21518120",
-      "score": 100.0
-     },
-     {
       "id": "Q2833146",
       "label": "Alexander Ivanov",
       "description": "joueur d'échecs américain",
@@ -2921,45 +2330,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "56058019",
-      "name": "ALEXANDER IVANOV",
-      "role": "officers",
-      "leak": "Paradise Papers - Malta corporate registry",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/56058019",
-      "score": 100.0
-     },
-     {
-      "id": "240053545",
-      "name": "ALEKSANDR IVANOV",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [
-       "Russian Federation"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240053545",
-      "score": 100.0
-     },
-     {
-      "id": "240131836",
-      "name": "IVANOV ALEKSANDR",
-      "role": "officers",
-      "leak": "Pandora Papers - Alpha Consulting",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240131836",
-      "score": 100.0
-     },
-     {
       "id": "240131277",
       "name": "ALEKSANDR IVANOV",
       "role": "officers",
@@ -2994,30 +2364,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "Q71072288",
-      "label": "Globus",
-      "description": "magazine (1861–1910)",
-      "description_en": "magazine (1861–1910)",
-      "birth": "",
-      "inception": "1861",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q71072288",
-      "score": 100.0
-     },
-     {
-      "id": "Q457503",
-      "label": "Globus",
-      "description": "groupe de distribution allemande",
-      "description_en": "German multinational hypermarket and home improvement chain",
-      "birth": "",
-      "inception": "1828",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Globus_(hypermarché)",
-      "wiki_en": "https://en.wikipedia.org/wiki/Globus_Holding",
-      "url": "https://www.wikidata.org/wiki/Q457503",
-      "score": 100.0
-     },
-     {
       "id": "Q1575927",
       "label": "Globus",
       "description": "groupe de rock symphonique américain, inspiré par la musique de bandes-annonces du studio Immediate Music qui a fondé Globus",
@@ -3027,18 +2373,6 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Globus_(groupe)",
       "wiki_en": "https://en.wikipedia.org/wiki/Globus_(band)",
       "url": "https://www.wikidata.org/wiki/Q1575927",
-      "score": 100.0
-     },
-     {
-      "id": "Q683505",
-      "label": "Globus",
-      "description": "chaîne de magasins suisse fondée en 1907 à Zurich",
-      "description_en": "Swiss department store company",
-      "birth": "",
-      "inception": "1907",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Globus",
-      "wiki_en": "https://en.wikipedia.org/wiki/Globus_(department_store)",
-      "url": "https://www.wikidata.org/wiki/Q683505",
       "score": 100.0
      },
      {
@@ -3120,18 +2454,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q5205886",
-      "label": "DOSAAF",
-      "description": "Belarusian paramilitary organization",
-      "description_en": "Belarusian paramilitary organization",
-      "birth": "",
-      "inception": "2003",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF_(Belarus)",
-      "url": "https://www.wikidata.org/wiki/Q5205886",
-      "score": 100.0
-     },
-     {
       "id": "Q1154782",
       "label": "DOSAAF",
       "description": "organisation d'aviation sportive et paramilitaire en Russie",
@@ -3141,6 +2463,18 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/DOSAAF",
       "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF",
       "url": "https://www.wikidata.org/wiki/Q1154782",
+      "score": 100.0
+     },
+     {
+      "id": "Q5205886",
+      "label": "DOSAAF",
+      "description": "Belarusian paramilitary organization",
+      "description_en": "Belarusian paramilitary organization",
+      "birth": "",
+      "inception": "2003",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF_(Belarus)",
+      "url": "https://www.wikidata.org/wiki/Q5205886",
       "score": 100.0
      }
     ],
@@ -3238,20 +2572,7 @@
       "score": 100.0
      }
     ],
-    "candidates": [
-     {
-      "id": "Q114815018",
-      "label": "Cooling, Annealing, and Pointing Satellite",
-      "description": "expérience à bord de la station spatiale internationale",
-      "description_en": "International Space Station experiment",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q114815018",
-      "score": 100.0
-     }
-    ]
+    "candidates": []
    }
   },
   "gafi": {
@@ -3273,18 +2594,6 @@
     ],
     "candidates": [
      {
-      "id": "Q24313129",
-      "label": "Gafi",
-      "description": "village in South Halmahera Regency, North Maluku, Indonesia",
-      "description_en": "village in South Halmahera Regency, North Maluku, Indonesia",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q24313129",
-      "score": 100.0
-     },
-     {
       "id": "Q24966137",
       "label": "Gafi Island",
       "description": "island in South Halmahera Regency, North Maluku Province, Indonesia",
@@ -3294,18 +2603,6 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q24966137",
-      "score": 100.0
-     },
-     {
-      "id": "Q20462522",
-      "label": "Tommy Airport",
-      "description": "aéroport en Afrique du Sud",
-      "description_en": "airport in South Africa",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q20462522",
       "score": 100.0
      }
     ]
@@ -3336,17 +2633,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "240104727",
-      "name": "SBERBANK OF RUSSIA PJSC",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240104727",
-      "score": 100.0
-     },
-     {
       "id": "240104731",
       "name": "SBERBANK OF RUSSIA PJSC",
       "role": "officers",
@@ -3355,6 +2641,17 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/240104731",
+      "score": 100.0
+     },
+     {
+      "id": "240104727",
+      "name": "SBERBANK OF RUSSIA PJSC",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240104727",
       "score": 100.0
      }
     ],
@@ -3366,30 +2663,6 @@
     "status": "candidate",
     "matches": [],
     "candidates": [
-     {
-      "id": "Q501746",
-      "label": "Andreï Andreïev",
-      "description": "homme politique soviétique",
-      "description_en": "Soviet politician (1895–1971)",
-      "birth": "1895-10-30",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Andreï_Andreïev",
-      "wiki_en": "https://en.wikipedia.org/wiki/Andrey_Andreyevich_Andreyev",
-      "url": "https://www.wikidata.org/wiki/Q501746",
-      "score": 100.0
-     },
-     {
-      "id": "Q104498463",
-      "label": "Andrey Andreev",
-      "description": "chercheur",
-      "description_en": "researcher ORCID 0000-0002-7833-1390",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q104498463",
-      "score": 100.0
-     },
      {
       "id": "Q130778131",
       "label": "Andrey Andreev",
@@ -3412,37 +2685,6 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q46729449",
-      "score": 100.0
-     },
-     {
-      "id": "Q2846781",
-      "label": "Andrey Andreev",
-      "description": "milliardaire et homme d'affaires russo-britannique",
-      "description_en": "Russian/British Billionaire and Businessman",
-      "birth": "1974-02-03",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Andrey_Andreev",
-      "wiki_en": "https://en.wikipedia.org/wiki/Andrey_Andreev",
-      "url": "https://www.wikidata.org/wiki/Q2846781",
-      "score": 100.0
-     }
-    ]
-   },
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "20723",
-      "name": "Andrey Andreev",
-      "role": "officers",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/20723",
       "score": 100.0
      }
     ]
@@ -3468,50 +2710,6 @@
     "candidates": []
    }
   },
-  "mikhaïl prudnikov": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q104051046",
-      "label": "Mikhail Mikhaylovich Prudnikov",
-      "description": "Soviet cameraman, front-line cameraman during World War II",
-      "description_en": "Soviet cameraman, front-line cameraman during World War II",
-      "birth": "1912-09-14",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q104051046",
-      "score": 100.0
-     },
-     {
-      "id": "Q4382465",
-      "label": "Mikhail Prudnikov",
-      "description": "",
-      "description_en": "",
-      "birth": "1913-04-15",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q4382465",
-      "score": 100.0
-     },
-     {
-      "id": "Q49103765",
-      "label": "Mikhail Prudnikov",
-      "description": "rameur soviétique",
-      "description_en": "Soviet rower",
-      "birth": "1928",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Mikhail_Prudnikov",
-      "url": "https://www.wikidata.org/wiki/Q49103765",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "patricia mahoney": {
    "wikidata": {
     "status": "confirmed",
@@ -3532,26 +2730,6 @@
     "candidates": []
    }
   },
-  "aliou tounkara": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q109491890",
-      "label": "Алиу Тункара",
-      "description": "",
-      "description_en": "",
-      "birth": "1960-09-02",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q109491890",
-      "score": 91.1
-     }
-    ]
-   }
-  },
   "oumar diallo": {
    "wikidata": {
     "status": "confirmed",
@@ -3570,30 +2748,6 @@
      }
     ],
     "candidates": [
-     {
-      "id": "Q2407869",
-      "label": "Oumar Diallo",
-      "description": "footballeur sénégalais",
-      "description_en": "Senegalese footballer",
-      "birth": "1972-09-28",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Oumar_Diallo",
-      "wiki_en": "https://en.wikipedia.org/wiki/Omar_Diallo",
-      "url": "https://www.wikidata.org/wiki/Q2407869",
-      "score": 100.0
-     },
-     {
-      "id": "Q130300521",
-      "label": "Oumar Diallo",
-      "description": "joueur de football canadien",
-      "description_en": "Canadian association football player",
-      "birth": "2005-02-27",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Oumar_Diallo_(soccer)",
-      "url": "https://www.wikidata.org/wiki/Q130300521",
-      "score": 100.0
-     },
      {
       "id": "Q95235578",
       "label": "Oumar Diallo",
@@ -3720,17 +2874,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "20043640",
-      "name": "PARADE INTERNATIONAL LIMITED",
-      "role": "entities",
-      "leak": "Bahamas Leaks",
-      "countries": [],
-      "jurisdiction": "Bahamas",
-      "incorporation": "06-MAY-1996",
-      "url": "https://offshoreleaks.icij.org/nodes/20043640",
-      "score": 100.0
-     },
-     {
       "id": "10091007",
       "name": "PARASIDE INTERNATIONAL LTD.",
       "role": "entities",
@@ -3798,20 +2941,7 @@
       "score": 100.0
      }
     ],
-    "candidates": [
-     {
-      "id": "Q200106",
-      "label": "Armée populaire de libération",
-      "description": "ensemble des forces armées de la république populaire de Chine",
-      "description_en": "principal military force of the People's Republic of China",
-      "birth": "",
-      "inception": "1927-08-01",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Armée_populaire_de_libération",
-      "wiki_en": "https://en.wikipedia.org/wiki/People's_Liberation_Army",
-      "url": "https://www.wikidata.org/wiki/Q200106",
-      "score": 100.0
-     }
-    ]
+    "candidates": []
    }
   },
   "oleg deripaska": {
@@ -3910,18 +3040,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q97659094",
-      "label": "Aeroflot",
-      "description": "compagnie aérienne nationale de l'URSS",
-      "description_en": "Soviet national airline predecessor of Aeroflot Russian Airlines",
-      "birth": "",
-      "inception": "1923",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q97659094",
-      "score": 100.0
-     },
-     {
       "id": "Q58707",
       "label": "Aeroflot",
       "description": "compagnie aérienne nationale russe",
@@ -3932,22 +3050,21 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Aeroflot",
       "url": "https://www.wikidata.org/wiki/Q58707",
       "score": 100.0
-     }
-    ],
-    "candidates": [
+     },
      {
-      "id": "Q112632149",
+      "id": "Q97659094",
       "label": "Aeroflot",
-      "description": "gare ferroviaire russe",
-      "description_en": "railway station in Ob, Russia",
+      "description": "compagnie aérienne nationale de l'URSS",
+      "description_en": "Soviet national airline predecessor of Aeroflot Russian Airlines",
       "birth": "",
-      "inception": "",
+      "inception": "1923",
       "wiki_fr": "",
       "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q112632149",
+      "url": "https://www.wikidata.org/wiki/Q97659094",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "henri wanzet-linguissara": {
@@ -3968,26 +3085,6 @@
      }
     ],
     "candidates": []
-   }
-  },
-  "yana nikitina": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q18405867",
-      "label": "Yana Vitalyevna Nikitina",
-      "description": "actrice azérie",
-      "description_en": "Azerbaijani actress",
-      "birth": "1975-08-15",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q18405867",
-      "score": 100.0
-     }
-    ]
    }
   },
   "lev dengov": {
@@ -4053,16 +3150,16 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "240057775",
-      "name": "GUENNADI TIMTCHENKO",
+      "id": "12197690",
+      "name": "Mr. Guennadi Timtchenko",
       "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "leak": "Panama Papers",
       "countries": [
        "Switzerland"
       ],
       "jurisdiction": "",
       "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240057775",
+      "url": "https://offshoreleaks.icij.org/nodes/12197690",
       "score": 100.0
      },
      {
@@ -4079,16 +3176,16 @@
       "score": 100.0
      },
      {
-      "id": "12197690",
-      "name": "Mr. Guennadi Timtchenko",
+      "id": "240057775",
+      "name": "GUENNADI TIMTCHENKO",
       "role": "officers",
-      "leak": "Panama Papers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
       "countries": [
        "Switzerland"
       ],
       "jurisdiction": "",
       "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/12197690",
+      "url": "https://offshoreleaks.icij.org/nodes/240057775",
       "score": 100.0
      }
     ],
@@ -4137,26 +3234,6 @@
     ]
    }
   },
-  "pravda": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q124709119",
-      "label": "Réseau Portal Kombat",
-      "description": "Réseau de désinformation russe",
-      "description_en": "Russian disinformation network",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Réseau_Portal_Kombat",
-      "wiki_en": "https://en.wikipedia.org/wiki/Pravda_network",
-      "url": "https://www.wikidata.org/wiki/Q124709119",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "shahid kaveh": {
    "wikidata": {
     "status": "confirmed",
@@ -4174,20 +3251,7 @@
       "score": 100.0
      }
     ],
-    "candidates": [
-     {
-      "id": "Q51846729",
-      "label": "Shahid Kaveh",
-      "description": "station du métro de Machhad",
-      "description_en": "metro station in Mashhad, Iran",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Shahid_Kaveh_Metro_Station_(Mashhad_Metro)",
-      "url": "https://www.wikidata.org/wiki/Q51846729",
-      "score": 100.0
-     }
-    ]
+    "candidates": []
    }
   },
   "ibrahim zolfaghari": {
@@ -4256,42 +3320,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "Q19957781",
-      "label": "Dmitri Filatov",
-      "description": "joueur de football russe",
-      "description_en": "Russian association football player",
-      "birth": "1977-02-09",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Dmitri_Filatov",
-      "url": "https://www.wikidata.org/wiki/Q19957781",
-      "score": 100.0
-     },
-     {
-      "id": "Q42161357",
-      "label": "Dmitry A. Filatov",
-      "description": "researcher",
-      "description_en": "researcher",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q42161357",
-      "score": 100.0
-     },
-     {
-      "id": "Q21142467",
-      "label": "Dmitry Filatov",
-      "description": "",
-      "description_en": "",
-      "birth": "1981-04-15",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q21142467",
-      "score": 100.0
-     },
-     {
       "id": "Q90600065",
       "label": "Dmitry Filatov",
       "description": "researcher (ORCID 0000-0001-5231-5037)",
@@ -4313,38 +3341,6 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q27525010",
-      "score": 100.0
-     }
-    ]
-   },
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "2552",
-      "name": "Dmitriy Filatov",
-      "role": "officers",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Not identified"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/2552",
-      "score": 100.0
-     },
-     {
-      "id": "27886",
-      "name": "Dmitry Filatov",
-      "role": "officers",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/27886",
       "score": 100.0
      }
     ]
@@ -4516,38 +3512,6 @@
     ]
    }
   },
-  "arus": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q12472564",
-      "label": "Arus",
-      "description": "village indonésien",
-      "description_en": "village in East Manggarai Regency, East Nusa Tenggara, Indonesia",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q12472564",
-      "score": 100.0
-     },
-     {
-      "id": "Q25637877",
-      "label": "Arus",
-      "description": "établissement humain en Papouasie occidentale, Indonésie",
-      "description_en": "village in Maybrat Regency, West Papua, Indonesia",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q25637877",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "richard rakotonirina": {
    "wikidata": {
     "status": "confirmed",
@@ -4605,40 +3569,7 @@
       "score": 100.0
      }
     ],
-    "candidates": [
-     {
-      "id": "Q105763561",
-      "label": "Marius Vizer Jr",
-      "description": "",
-      "description_en": "",
-      "birth": "1984",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Marius_Vizer_Jr",
-      "url": "https://www.wikidata.org/wiki/Q105763561",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "samifin": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q7409430",
-      "label": "Samifin",
-      "description": "",
-      "description_en": "",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Samifin",
-      "url": "https://www.wikidata.org/wiki/Q7409430",
-      "score": 100.0
-     }
-    ]
+    "candidates": []
    }
   },
   "hasina andriamanjato": {
@@ -4659,38 +3590,6 @@
      }
     ],
     "candidates": []
-   }
-  },
-  "roman medvedev": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q4287316",
-      "label": "Roman Medvedev",
-      "description": "joueur de hockey sur glace kazakh",
-      "description_en": "Kazakhstani ice hockey player",
-      "birth": "1981-08-31",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q4287316",
-      "score": 100.0
-     },
-     {
-      "id": "Q3940517",
-      "label": "Roman Medvedjev",
-      "description": "joueur de football ukrainien",
-      "description_en": "Ukrainian association football player",
-      "birth": "1990-11-06",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q3940517",
-      "score": 97.1
-     }
-    ]
    }
   },
   "ilan shor": {
@@ -4774,26 +3673,6 @@
     "candidates": []
    }
   },
-  "melanie zimmerman": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q1919020",
-      "label": "Melanie Webelhorst-Zimmermann",
-      "description": "Swiss actor and voice actor (1895–1959)",
-      "description_en": "Swiss actor and voice actor (1895–1959)",
-      "birth": "1895-09-15",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q1919020",
-      "score": 97.4
-     }
-    ]
-   }
-  },
   "timur shagivaleev": {
    "wikidata": {
     "status": "confirmed",
@@ -4850,20 +3729,7 @@
       "score": 100.0
      }
     ],
-    "candidates": [
-     {
-      "id": "Q1373250",
-      "label": "Vitebsk Vostochny Airport",
-      "description": "aéroport en Biélorussie",
-      "description_en": "airport",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Vitebsk_Vostochny_Airport",
-      "url": "https://www.wikidata.org/wiki/Q1373250",
-      "score": 100.0
-     }
-    ]
+    "candidates": []
    }
   },
   "oje parvaz mado nafar company": {
@@ -4906,63 +3772,11 @@
     "candidates": []
    }
   },
-  "dmitry faddeev": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q1232555",
-      "label": "Dmitri Faddeev",
-      "description": "mathématicien soviétique",
-      "description_en": "Soviet mathematician (1907–1989)",
-      "birth": "1907-06-17",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Dmitri_Faddeev",
-      "wiki_en": "https://en.wikipedia.org/wiki/Dmitry_Faddeev",
-      "url": "https://www.wikidata.org/wiki/Q1232555",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "ilya savelyev": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q6001505",
-      "label": "Ilia Saveliev",
-      "description": "joueur russe de volley-ball",
-      "description_en": "volleyball player",
-      "birth": "1971-06-10",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Ilia_Saveliev",
-      "wiki_en": "https://en.wikipedia.org/wiki/Ilya_Savelev",
-      "url": "https://www.wikidata.org/wiki/Q6001505",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "svetlana petrova": {
    "wikidata": {
     "status": "candidate",
     "matches": [],
     "candidates": [
-     {
-      "id": "Q27914357",
-      "label": "Svetlana Petrova",
-      "description": "joueuse de badminton biélorusse",
-      "description_en": "badminton player",
-      "birth": "1987",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q27914357",
-      "score": 100.0
-     },
      {
       "id": "Q61157737",
       "label": "Svetlana Petrova",
@@ -4976,30 +3790,6 @@
       "score": 100.0
      },
      {
-      "id": "Q98035706",
-      "label": "Svetlana Petrova",
-      "description": "Russian radio journalist",
-      "description_en": "Russian radio journalist",
-      "birth": "1955-12-07",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q98035706",
-      "score": 100.0
-     },
-     {
-      "id": "Q134382018",
-      "label": "Svetlana Petrova",
-      "description": "Soviet economic personnel and statesman resided in Estonia (1940-2021)",
-      "description_en": "Soviet economic personnel and statesman resided in Estonia (1940-2021)",
-      "birth": "1940-12-26",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q134382018",
-      "score": 100.0
-     },
-     {
       "id": "Q126624829",
       "label": "Svetlana Petrova",
       "description": "",
@@ -5009,69 +3799,6 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q126624829",
-      "score": 100.0
-     }
-    ]
-   },
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "240054661",
-      "name": "SVETLANA PETROVA FEDUKOVA",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [
-       "Monaco"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240054661",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "alexander prokhorov": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q83552",
-      "label": "Alexandre Mikhaïlovitch Prokhorov",
-      "description": "physicien soviétique (1916—2002)",
-      "description_en": "Soviet and Russian physicist (1916-2002)",
-      "birth": "1916-07-11",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Mikhaïlovitch_Prokhorov",
-      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Prokhorov",
-      "url": "https://www.wikidata.org/wiki/Q83552",
-      "score": 100.0
-     },
-     {
-      "id": "Q88019471",
-      "label": "Alexander V Prokhorov",
-      "description": "researcher",
-      "description_en": "researcher",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q88019471",
-      "score": 100.0
-     },
-     {
-      "id": "Q4382122",
-      "label": "Alexander Prokhorov",
-      "description": "",
-      "description_en": "",
-      "birth": "1953-04-22",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q4382122",
       "score": 100.0
      }
     ]
@@ -5339,38 +4066,6 @@
     "candidates": []
    }
   },
-  "leonid isaev": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q12075017",
-      "label": "Leonid Isaiev",
-      "description": "politician",
-      "description_en": "politician",
-      "birth": "1937-04-17",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q12075017",
-      "score": 100.0
-     },
-     {
-      "id": "Q4203554",
-      "label": "Leonid Issaïev",
-      "description": "",
-      "description_en": "",
-      "birth": "1899-11-03",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q4203554",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "dmitry savelyev": {
    "wikidata": {
     "status": "confirmed",
@@ -5519,78 +4214,6 @@
     "candidates": []
    }
   },
-  "danon eric": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q3591062",
-      "label": "Éric Danon",
-      "description": "diplomate français",
-      "description_en": "French diplomat",
-      "birth": "1957-02-22",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Éric_Danon",
-      "wiki_en": "https://en.wikipedia.org/wiki/Éric_Danon",
-      "url": "https://www.wikidata.org/wiki/Q3591062",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "tatiana rakitina": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q89744995",
-      "label": "Tatiana V Rakitina",
-      "description": "researcher",
-      "description_en": "researcher",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q89744995",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "maria tikhonova": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q95966250",
-      "label": "Maria Tikhonova",
-      "description": "chercheur",
-      "description_en": "researcher",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q95966250",
-      "score": 100.0
-     },
-     {
-      "id": "Q65203329",
-      "label": "Maria Tikhonova",
-      "description": "joueuse de football ukrainienne",
-      "description_en": "Ukrainian footballer",
-      "birth": "1992-07-22",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q65203329",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "poly technologies inc": {
    "wikidata": {
     "status": "confirmed",
@@ -5608,26 +4231,13 @@
       "score": 100.0
      }
     ],
-    "candidates": [
-     {
-      "id": "Q134670629",
-      "label": "Poly Technologies",
-      "description": "",
-      "description_en": "",
-      "birth": "",
-      "inception": "1988-02-23",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q134670629",
-      "score": 100.0
-     }
-    ]
+    "candidates": []
    },
    "offshore": {
     "status": "confirmed",
     "matches": [
      {
-      "id": "13009990",
+      "id": "13005652",
       "name": "POLY TECHNOLOGIES INC",
       "role": "officers",
       "leak": "Panama Papers",
@@ -5636,7 +4246,7 @@
       ],
       "jurisdiction": "",
       "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/13009990",
+      "url": "https://offshoreleaks.icij.org/nodes/13005652",
       "score": 100.0
      },
      {
@@ -5653,7 +4263,7 @@
       "score": 100.0
      },
      {
-      "id": "13005652",
+      "id": "13009990",
       "name": "POLY TECHNOLOGIES INC",
       "role": "officers",
       "leak": "Panama Papers",
@@ -5662,7 +4272,7 @@
       ],
       "jurisdiction": "",
       "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/13005652",
+      "url": "https://offshoreleaks.icij.org/nodes/13009990",
       "score": 100.0
      }
     ],
@@ -5690,26 +4300,6 @@
       "incorporation": "24-APR-2013",
       "url": "https://offshoreleaks.icij.org/nodes/200515052",
       "score": 91.9
-     }
-    ]
-   }
-  },
-  "norinco": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q1538336",
-      "label": "Norinco",
-      "description": "Chinese state-owned enterprise",
-      "description_en": "Chinese state-owned enterprise",
-      "birth": "",
-      "inception": "1980",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Norinco",
-      "wiki_en": "https://en.wikipedia.org/wiki/Norinco",
-      "url": "https://www.wikidata.org/wiki/Q1538336",
-      "score": 100.0
      }
     ]
    }
@@ -5901,42 +4491,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "Q27989794",
-      "label": "Xu Peng",
-      "description": "Chinese ice skater in short track and long track",
-      "description_en": "Chinese ice skater in short track and long track",
-      "birth": "1991-07-18",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q27989794",
-      "score": 100.0
-     },
-     {
-      "id": "Q38800240",
-      "label": "Xu Peng",
-      "description": "researcher (ORCID 0000-0003-3926-7514)",
-      "description_en": "researcher (ORCID 0000-0003-3926-7514)",
-      "birth": "2000",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q38800240",
-      "score": 100.0
-     },
-     {
-      "id": "Q20063345",
-      "label": "Xu Peng",
-      "description": "politician",
-      "description_en": "politician",
-      "birth": "1451",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q20063345",
-      "score": 100.0
-     },
-     {
       "id": "Q89286910",
       "label": "Xu Peng",
       "description": "researcher (ORCID 0000-0001-9502-6382)",
@@ -5966,43 +4520,6 @@
     "status": "candidate",
     "matches": [],
     "candidates": [
-     {
-      "id": "12091577",
-      "name": "XU JUN PENG",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/12091577",
-      "score": 100.0
-     },
-     {
-      "id": "12186961",
-      "name": "PENG XU",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "China"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/12186961",
-      "score": 100.0
-     },
-     {
-      "id": "12194436",
-      "name": "XU PENG",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "China"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/12194436",
-      "score": 100.0
-     },
      {
       "id": "12219584",
       "name": "XU PENG",
@@ -6097,26 +4614,6 @@
     "candidates": []
    }
   },
-  "dimtri muraviev": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q63895667",
-      "label": "Dmitri Muraviev",
-      "description": "researcher",
-      "description_en": "researcher",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q63895667",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "sts logistics llc": {
    "offshore": {
     "status": "candidate",
@@ -6205,24 +4702,6 @@
    }
   },
   "alexander zaytsev": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q901593",
-      "label": "Alexandre Mikhaïlovitch Zaïtsev",
-      "description": "chimiste russe",
-      "description_en": "Russian chemist (1841–1910)",
-      "birth": "1841-06-20",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexandre_Zaïtsev_(chimiste)",
-      "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Zaytsev_(chemist)",
-      "url": "https://www.wikidata.org/wiki/Q901593",
-      "score": 100.0
-     }
-    ]
-   },
    "offshore": {
     "status": "confirmed",
     "matches": [
@@ -6240,19 +4719,6 @@
       "score": 100.0
      },
      {
-      "id": "56098766",
-      "name": "ALEXANDER ZAYTSEV",
-      "role": "officers",
-      "leak": "Paradise Papers - Malta corporate registry",
-      "countries": [
-       "Belarus"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/56098766",
-      "score": 100.0
-     },
-     {
       "id": "240474992",
       "name": "Alexander ZAYTSEV",
       "role": "officers",
@@ -6264,54 +4730,25 @@
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/240474992",
       "score": 100.0
+     },
+     {
+      "id": "56098766",
+      "name": "ALEXANDER ZAYTSEV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Belarus"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56098766",
+      "score": 100.0
      }
     ],
     "candidates": []
    }
   },
   "oleg petrov": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q59702",
-      "label": "Oleg Petrov",
-      "description": "joueur de hockey sur glace russe",
-      "description_en": "Russian ice hockey player",
-      "birth": "1971-04-18",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Oleg_Petrov",
-      "wiki_en": "https://en.wikipedia.org/wiki/Oleg_Petrov",
-      "url": "https://www.wikidata.org/wiki/Q59702",
-      "score": 100.0
-     },
-     {
-      "id": "Q7086112",
-      "label": "Oleg Petrov",
-      "description": "joueur de football russe",
-      "description_en": "Russian footballer",
-      "birth": "1968-05-29",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Oleg_Petrov_(footballer)",
-      "url": "https://www.wikidata.org/wiki/Q7086112",
-      "score": 100.0
-     },
-     {
-      "id": "Q79256628",
-      "label": "Oleg V. Petrov",
-      "description": "researcher",
-      "description_en": "researcher",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q79256628",
-      "score": 100.0
-     }
-    ]
-   },
    "offshore": {
     "status": "confirmed",
     "matches": [
@@ -6330,60 +4767,7 @@
       "score": 100.0
      }
     ],
-    "candidates": [
-     {
-      "id": "240104998",
-      "name": "OLEG PETROV",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [
-       "Russian Federation"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240104998",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "oleg barabanov": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q4077569",
-      "label": "Oleg Barabanov",
-      "description": "historien russe",
-      "description_en": "Russian historian",
-      "birth": "1971-03-18",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q4077569",
-      "score": 100.0
-     }
-    ]
-   },
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "31272",
-      "name": "Oleg Barabanov",
-      "role": "officers",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Not identified"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/31272",
-      "score": 100.0
-     }
-    ]
+    "candidates": []
    }
   },
   "gr group": {
@@ -6391,19 +4775,6 @@
     "status": "candidate",
     "matches": [],
     "candidates": [
-     {
-      "id": "10042217",
-      "name": "GR GROUP LTD.",
-      "role": "entities",
-      "leak": "Panama Papers",
-      "countries": [
-       "Switzerland"
-      ],
-      "jurisdiction": "Niue",
-      "incorporation": "08-OCT-2003",
-      "url": "https://offshoreleaks.icij.org/nodes/10042217",
-      "score": 100.0
-     },
      {
       "id": "200146717",
       "name": "GRF Group Ltd.",
@@ -6462,42 +4833,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "Q2783327",
-      "label": "Andreï Gromov",
-      "description": "acteur et réalisateur russe (1883-1922)",
-      "description_en": "Russian actor and film director (1887-1922)",
-      "birth": "1887-01-03",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Andreï_Gromov",
-      "wiki_en": "https://en.wikipedia.org/wiki/Andrey_Gromov",
-      "url": "https://www.wikidata.org/wiki/Q2783327",
-      "score": 100.0
-     },
-     {
-      "id": "Q85350461",
-      "label": "Andrey Gromov",
-      "description": "researcher",
-      "description_en": "researcher",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q85350461",
-      "score": 100.0
-     },
-     {
-      "id": "Q4150189",
-      "label": "Andrey Gromov",
-      "description": "acteur russe",
-      "description_en": "Russian actor",
-      "birth": "1959-06-16",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q4150189",
-      "score": 100.0
-     },
-     {
       "id": "Q102303119",
       "label": "Andrey L. Gromov",
       "description": "Ph.D. St. Petersburg State University 1992",
@@ -6522,25 +4857,6 @@
       "score": 100.0
      }
     ]
-   },
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "18604",
-      "name": "Mr. Andrey Gromov",
-      "role": "officers",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Not identified"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/18604",
-      "score": 100.0
-     }
-    ]
    }
   },
   "bss holding": {
@@ -6548,17 +4864,6 @@
     "status": "candidate",
     "matches": [],
     "candidates": [
-     {
-      "id": "20155769",
-      "name": "BSS HOLDING LTD.",
-      "role": "entities",
-      "leak": "Bahamas Leaks",
-      "countries": [],
-      "jurisdiction": "Bahamas",
-      "incorporation": "16-DEC-2008",
-      "url": "https://offshoreleaks.icij.org/nodes/20155769",
-      "score": 100.0
-     },
      {
       "id": "20057130",
       "name": "BESS HOLDING INC.",
@@ -6627,30 +4932,6 @@
     ],
     "candidates": [
      {
-      "id": "Q97223481",
-      "label": "Ḥizb Allāh",
-      "description": "faction de croyants en Islam",
-      "description_en": "faction of believers in Islam",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q97223481",
-      "score": 100.0
-     },
-     {
-      "id": "Q16126787",
-      "label": "Hezbollah",
-      "description": "Yemeni political party",
-      "description_en": "Yemeni political party",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q16126787",
-      "score": 100.0
-     },
-     {
       "id": "Q136217989",
       "label": "Hezbollah",
       "description": "monographie publiée par Pluto Press (2016)",
@@ -6672,27 +4953,6 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q136102639",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "mohamed abdulsalam": {
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "56065781",
-      "name": "Abdulsalam Mohamed  Elshaikh",
-      "role": "officers",
-      "leak": "Paradise Papers - Malta corporate registry",
-      "countries": [
-       "Libya"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/56065781",
       "score": 100.0
      }
     ]
@@ -6723,42 +4983,6 @@
     "status": "candidate",
     "matches": [],
     "candidates": [
-     {
-      "id": "Q12549877",
-      "label": "Pavel Korolyov",
-      "description": "skieur kazakh",
-      "description_en": "Kazakhstani cross-country skier",
-      "birth": "1968-03-21",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Pavel_Korolyov",
-      "url": "https://www.wikidata.org/wiki/Q12549877",
-      "score": 100.0
-     },
-     {
-      "id": "Q12269937",
-      "label": "Pavel Korolyov",
-      "description": "",
-      "description_en": "",
-      "birth": "1915-07-29",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q12269937",
-      "score": 100.0
-     },
-     {
-      "id": "Q133301680",
-      "label": "Королев, Павел Владимирович",
-      "description": "",
-      "description_en": "",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q133301680",
-      "score": 100.0
-     },
      {
       "id": "Q131408615",
       "label": "Pavel Korolev",
@@ -6791,20 +5015,7 @@
       "score": 100.0
      }
     ],
-    "candidates": [
-     {
-      "id": "Q22006558",
-      "label": "Hamas",
-      "description": "race horse",
-      "description_en": "race horse",
-      "birth": "1989-04-28",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Hamas_(horse)",
-      "url": "https://www.wikidata.org/wiki/Q22006558",
-      "score": 100.0
-     }
-    ]
+    "candidates": []
    }
   },
   "ahmed mohamed yahya hamed": {
@@ -6812,43 +5023,6 @@
     "status": "candidate",
     "matches": [],
     "candidates": [
-     {
-      "id": "12040074",
-      "name": "HAMED AHMED ALHAMED",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/12040074",
-      "score": 100.0
-     },
-     {
-      "id": "12128860",
-      "name": "Hamed Bin Ahmed Al Hamed",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "United Kingdom"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/12128860",
-      "score": 100.0
-     },
-     {
-      "id": "12132983",
-      "name": "HAMED BIN AHMED AL HAMED",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "United Arab Emirates"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/12132983",
-      "score": 100.0
-     },
      {
       "id": "12182230",
       "name": "HAMED BIN AHMED AL HAMED",
@@ -6949,60 +5123,6 @@
     ]
    }
   },
-  "dmitri efimov": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q4177379",
-      "label": "Dmitry Yefimov",
-      "description": "Russian architect (1811-1864)",
-      "description_en": "Russian architect (1811-1864)",
-      "birth": "1811",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q4177379",
-      "score": 100.0
-     },
-     {
-      "id": "Q19908916",
-      "label": "Dmitry Yefimov",
-      "description": "",
-      "description_en": "",
-      "birth": "1904",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q19908916",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "ritm llc": {
-   "war": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "NK-jRkwXc54TgLALuhHovxEtp",
-      "name": "COMPANY RITM JSC",
-      "birth_date": "",
-      "countries": [
-       "ru"
-      ],
-      "notes": [
-       "The company is a russian manufacturer of radio-measuring and radio-electronic equipment. It is engaged in the design, development, production, and maintenance of precision calibrators, voltmeters, multimeters, and reference measuring equipment. It supplies products to the russian ministry of defense. In April 2022, the enterprise received license No. L052-00102-77/00142021 from the russian ministry of industry and trade for the maintenance of weapons and military equipment. It is part of Concern Radio-Electronic Technologies JSC (KRET JSC), a subsidiary of the russian state corporation Rostec."
-      ],
-      "url": "https://www.opensanctions.org/entities/NK-jRkwXc54TgLALuhHovxEtp/",
-      "score": 100.0,
-      "name_main": "JOINT-STOCK COMPANY SCIENTIFIC AND PRODUCTION COMPANY RITM"
-     }
-    ]
-   }
-  },
   "albert avdolyan": {
    "wikidata": {
     "status": "confirmed",
@@ -7024,48 +5144,6 @@
    }
   },
   "anna sergeyeva": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q47471227",
-      "label": "Anna Sergeeva",
-      "description": "rameuse russe",
-      "description_en": "Russian rower",
-      "birth": "1975-05-07",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Anna_Sergeyeva",
-      "url": "https://www.wikidata.org/wiki/Q47471227",
-      "score": 100.0
-     },
-     {
-      "id": "Q4416861",
-      "label": "Anna Sergeyeva-Klyatis",
-      "description": "Russian scientist",
-      "description_en": "Russian scientist",
-      "birth": "1970-07-03",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q4416861",
-      "score": 100.0
-     },
-     {
-      "id": "Q139470992",
-      "label": "Anna Sergeyeva",
-      "description": "actor",
-      "description_en": "actor",
-      "birth": "1909-12-09",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q139470992",
-      "score": 100.0
-     }
-    ]
-   },
    "offshore": {
     "status": "candidate",
     "matches": [],
@@ -7147,46 +5225,6 @@
     "candidates": []
    }
   },
-  "vladimir baibakov": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q124314082",
-      "label": "Vladimir Baibakov",
-      "description": "Estonian boxer (1946-2007)",
-      "description_en": "Estonian boxer (1946-2007)",
-      "birth": "1946-10-24",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q124314082",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "alexandre zolotov": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q15067127",
-      "label": "Alexander Zolotov",
-      "description": "",
-      "description_en": "",
-      "birth": "1959-09-17",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q15067127",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "timur ivanov": {
    "wikidata": {
     "status": "confirmed",
@@ -7238,42 +5276,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "Q4061637",
-      "label": "Vladimir Mikhaïlovitch Alekseïev",
-      "description": "mathématicien russe",
-      "description_en": "Russian mathematician (1932–1980)",
-      "birth": "1932-06-17",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Vladimir_Alekseev_(mathematician)",
-      "url": "https://www.wikidata.org/wiki/Q4061637",
-      "score": 100.0
-     },
-     {
-      "id": "Q102379705",
-      "label": "Vladimir E. Alekseev",
-      "description": "",
-      "description_en": "",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q102379705",
-      "score": 100.0
-     },
-     {
-      "id": "Q126726918",
-      "label": "Vladimir Alekseev",
-      "description": "merchant",
-      "description_en": "merchant",
-      "birth": "1795-07-04",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q126726918",
-      "score": 100.0
-     },
-     {
       "id": "Q126620734",
       "label": "Vladimir Alekseev",
       "description": "",
@@ -7293,18 +5295,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q141276721",
-      "label": "Bienvenu Zokoué",
-      "description": "homme politique centrafricain, ministre de l'Intérieur et de la Sécurité publique",
-      "description_en": "",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q141276721",
-      "score": 100.0
-     },
-     {
       "id": "Q139915818",
       "label": "Bienvenu Zokoué",
       "description": "policier et homme politique centrafricain",
@@ -7314,6 +5304,18 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q139915818",
+      "score": 100.0
+     },
+     {
+      "id": "Q141276721",
+      "label": "Bienvenu Zokoué",
+      "description": "homme politique centrafricain, ministre de l'Intérieur et de la Sécurité publique",
+      "description_en": "",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q141276721",
       "score": 100.0
      }
     ],
@@ -7348,30 +5350,6 @@
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q18112226",
       "score": 100.0
-     },
-     {
-      "id": "Q12057983",
-      "label": "Synthesia",
-      "description": "Czech company",
-      "description_en": "Czech company",
-      "birth": "",
-      "inception": "1920",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q12057983",
-      "score": 100.0
-     },
-     {
-      "id": "Q117322900",
-      "label": "Synthesia",
-      "description": "British multinational artificial intelligence company",
-      "description_en": "British multinational artificial intelligence company",
-      "birth": "",
-      "inception": "2017",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Synthesia_(company)",
-      "url": "https://www.wikidata.org/wiki/Q117322900",
-      "score": 100.0
      }
     ]
    }
@@ -7402,18 +5380,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "Q4372441",
-      "label": "Viktor Popov",
-      "description": "Russian conductor (1934-2008)",
-      "description_en": "Russian conductor (1934-2008)",
-      "birth": "1934-12-10",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q4372441",
-      "score": 100.0
-     },
-     {
       "id": "Q65029802",
       "label": "Viktor Popov",
       "description": "footballeur bulgare",
@@ -7436,30 +5402,6 @@
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q4372434",
       "score": 100.0
-     },
-     {
-      "id": "Q4372438",
-      "label": "Viktor Popov",
-      "description": "Soviet writer (1922-1999)",
-      "description_en": "Soviet writer (1922-1999)",
-      "birth": "1922-06-01",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q4372438",
-      "score": 100.0
-     },
-     {
-      "id": "Q104253068",
-      "label": "Viktor Popov",
-      "description": "homme politique russe",
-      "description_en": "Russian politician",
-      "birth": "1949-12-14",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q104253068",
-      "score": 100.0
      }
     ]
    },
@@ -7467,43 +5409,6 @@
     "status": "candidate",
     "matches": [],
     "candidates": [
-     {
-      "id": "56003678",
-      "name": "VIKTOR POPOV",
-      "role": "officers",
-      "leak": "Paradise Papers - Malta corporate registry",
-      "countries": [],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/56003678",
-      "score": 100.0
-     },
-     {
-      "id": "240220723",
-      "name": "VIKTOR POPOV",
-      "role": "officers",
-      "leak": "Pandora Papers - CILTrust International",
-      "countries": [
-       "Ukraine"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240220723",
-      "score": 100.0
-     },
-     {
-      "id": "240220490",
-      "name": "VIKTOR POPOV",
-      "role": "officers",
-      "leak": "Pandora Papers - CILTrust International",
-      "countries": [
-       "Ukraine"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240220490",
-      "score": 100.0
-     },
      {
       "id": "56001442",
       "name": "VICTOR POPOV",
@@ -7550,32 +5455,7 @@
       "score": 100.0
      }
     ],
-    "candidates": [
-     {
-      "id": "Q3491651",
-      "label": "Souleymane Dembélé",
-      "description": "joueur de football malien",
-      "description_en": "Malian footballer",
-      "birth": "1984-09-03",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Souleymane_Dembélé",
-      "wiki_en": "https://en.wikipedia.org/wiki/Souleymane_Dembélé",
-      "url": "https://www.wikidata.org/wiki/Q3491651",
-      "score": 100.0
-     },
-     {
-      "id": "Q135360994",
-      "label": "Souleymane Dembele",
-      "description": "Malian basketball player (born 2003)",
-      "description_en": "Malian basketball player (born 2003)",
-      "birth": "2003-01-09",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q135360994",
-      "score": 100.0
-     }
-    ]
+    "candidates": []
    }
   },
   "moran security group": {
@@ -7687,38 +5567,6 @@
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q25395151",
       "score": 100.0
-     },
-     {
-      "id": "Q128800330",
-      "label": "SISTEMA",
-      "description": "Software for evaluation of failure probability of machine controls according to ISO 13849-1",
-      "description_en": "Software for evaluation of failure probability of machine controls according to ISO 13849-1",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q128800330",
-      "score": 100.0
-     }
-    ]
-   }
-  },
-  "sitronics": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q1022148",
-      "label": "Sitronics",
-      "description": "company",
-      "description_en": "company",
-      "birth": "",
-      "inception": "1997",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Sitronics",
-      "url": "https://www.wikidata.org/wiki/Q1022148",
-      "score": 100.0
      }
     ]
    }
@@ -7797,69 +5645,6 @@
     ]
    }
   },
-  "evgeny sidorov": {
-   "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q4418846",
-      "label": "Yevgeny Sidorov",
-      "description": "critique littéraire",
-      "description_en": "Russian diplomat",
-      "birth": "1938-02-11",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q4418846",
-      "score": 100.0
-     },
-     {
-      "id": "Q107319655",
-      "label": "Evgeny Sidorov",
-      "description": "Russian biathlete",
-      "description_en": "Russian biathlete",
-      "birth": "1997-09-09",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q107319655",
-      "score": 100.0
-     },
-     {
-      "id": "Q102212492",
-      "label": "Evgeny V Sidorov",
-      "description": "chercheur",
-      "description_en": "researcher",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q102212492",
-      "score": 100.0
-     }
-    ]
-   },
-   "war": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "NK-XWi7irxyvt7XnhMMax9s3t",
-      "name": "SIDOROV Evgeniy Dmitrievich",
-      "birth_date": "1997-09-09",
-      "countries": [
-       "ru"
-      ],
-      "notes": [
-       "\"He is a member of the russian national biathlon team. - He represents the Central Sports Club of the russian Army (CSKA), which is subordinated to the Ministry of Defense. - CSKA provides active assistance to the military and veterans of the so-called \"\"SMO\"\" by purchasing and delivering special equipment, FPV drones, generators and humanitarian supplies to the frontline, conducts military-patriotic education of children and youth, organizes and conducts sports and patriotic events and promotes international cooperation, in particular within the framework of the World War Games project. - Thus, CSKA athletes at international competitions actually represent the armed forces of the aggressor state.\""
-      ],
-      "url": "https://www.opensanctions.org/entities/NK-XWi7irxyvt7XnhMMax9s3t/",
-      "score": 100.0
-     }
-    ]
-   }
-  },
   "vadim gusev": {
    "wikidata": {
     "status": "confirmed",
@@ -7879,18 +5664,6 @@
     ],
     "candidates": [
      {
-      "id": "Q2507162",
-      "label": "Vadim Gusev",
-      "description": "Lithuanian biathlete",
-      "description_en": "Lithuanian biathlete",
-      "birth": "1981-06-16",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/Vadim_Gusevas",
-      "url": "https://www.wikidata.org/wiki/Q2507162",
-      "score": 100.0
-     },
-     {
       "id": "Q123401748",
       "label": "Vadim Gusev",
       "description": "",
@@ -7900,18 +5673,6 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q123401748",
-      "score": 100.0
-     },
-     {
-      "id": "Q133728548",
-      "label": "Vadim Gusev",
-      "description": "actor",
-      "description_en": "actor",
-      "birth": "1925-02-25",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q133728548",
       "score": 100.0
      },
      {
