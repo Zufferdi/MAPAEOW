@@ -74,7 +74,7 @@ MAPAEOW/
 ├── rapports/                   # PDF déposés à la main quand Drive refuse le téléchargement
 ├── docs/                       # USAGE.md (mode d'emploi), ACTUALISER.md
 ├── cache/                      # articles.json, reports.json (PDF), geocode.json, translations_en.json, archives.json
-└── .github/workflows/          # update-data.yml (lundi 4h UTC, à la demande, après une modification), validate.yml
+└── .github/workflows/          # update-data.yml (lundi au jeudi, à la demande, après une modification), validate.yml (données + test des pages)
 ```
 
 La carte reste volontairement **sans outil de build** (pas de bundler, pas de framework) :
@@ -153,7 +153,7 @@ python -m http.server 8000
 
 ### GitHub Actions
 
-Le workflow `update-data.yml` tourne automatiquement chaque lundi à 4h UTC, et
+Le workflow `update-data.yml` tourne automatiquement du lundi au jeudi (voir « Relevés de la semaine »), et
 peut être déclenché manuellement via Actions → Update map data → Run workflow.
 Trois inputs disponibles :
 
@@ -300,7 +300,7 @@ importante de l'index, relancer le workflow avec la génération sur « tous ».
 
 ### Sanctions (OpenSanctions)
 
-`scripts/match_sanctions.py` télécharge chaque lundi la collection
+`scripts/match_sanctions.py` télécharge chaque mardi la collection
 [« sanctions » d'OpenSanctions](https://www.opensanctions.org/datasets/sanctions/)
 (UE, OFAC, Royaume-Uni, SECO, ONU, Canada…) et cherche, pour chaque entité,
 les cibles dont le nom ou un alias correspond (translittération cyrillique et
@@ -352,7 +352,7 @@ et **rien n'est affiché** avant validation dans `curation/external_curation.jso
 (entité → `wikidata` / `war` / `offshore` → `confirm` ou `reject`). Exception : un identifiant déjà
 confirmé comme sanction pour la même entité (souvent l'identifiant Wikidata Q…) est confirmé
 d'office. Les fiches confirmées apparaissent dans l'index (« Autres bases ») et l'identifiant
-Wikidata passe dans l'export FollowTheMoney. Le lundi et sur lancement manuel, les trois bases
+Wikidata passe dans l'export FollowTheMoney. Le mardi et sur lancement manuel, les trois bases
 sont relues ; après une modification de la curation, la validation est seulement réappliquée.
 
 ### Rapports de l'ONU, flux d'or, registre russe
@@ -392,7 +392,7 @@ sont relues ; après une modification de la curation, la validation est seulemen
 
 ### Relevés de la semaine
 
-Le robot tourne du lundi au jeudi à 4 h UTC, un thème par jour, et reconstruit chaque fois
+Le robot tourne du lundi au jeudi vers 3 h 30 UTC (créneau de rattrapage vers 15 h 40 UTC si le premier n'a pas eu lieu), un thème par jour, et reconstruit chaque fois
 tout ce qui en découle (index, export, pages par pays, aperçus de partage, état de la base) :
 
 | Jour | Relevé |
@@ -400,7 +400,7 @@ tout ce qui en découle (index, export, pages par pays, aperçus de partage, ét
 | Lundi | articles d'AEOW (site relu), résumés, traductions, archives Wayback |
 | Mardi | OpenSanctions, Wikidata, War & Sanctions, Offshore Leaks, registre russe (EGRUL) |
 | Mercredi | rapports de l'ONU, flux d'or (Comtrade) |
-| Jeudi | archives Wayback, contrôles |
+| Jeudi | archives Wayback, contrôles, suivi des fiches (propositions sur `corriger.html`) |
 
 Lancement manuel : choix « taches » (tout, articles, sanctions, sources, controles). Une
 modification poussée sur `main` ne relit rien à l'extérieur. À chaque run,

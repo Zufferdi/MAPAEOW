@@ -66,8 +66,11 @@ on:
   #   mercredi : sources (rapports de l'ONU, flux d'or Comtrade) ;
   #   jeudi : contrôles (archives Wayback, vérifications de cohérence).
   # Chaque run reconstruit aussi tout ce qui en découle (index, export, pages, état de la base).
+  # Deux créneaux par jour, hors des heures pleines (GitHub retarde ou saute souvent les
+  # tâches lancées à :00) : le second ne fait le relevé que si le premier n'a pas eu lieu.
   schedule:
-    - cron: "0 4 * * 1-4"
+    - cron: "23 3 * * 1-4"
+    - cron: "41 15 * * 1-4"
   # Relance automatique quand on modifie le pipeline, la curation ou qu'on dépose
   # des articles à la main (bouton favori)
   push:
@@ -90,7 +93,31 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Créneau de rattrapage : si le relevé du jour est déjà fait (cache/releves.json), on s'arrête
+  decide:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.d.outputs.run }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: cache/releves.json
+          sparse-checkout-cone-mode: false
+      - id: d
+        run: |
+          RUN=true
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f cache/releves.json ]; then
+            TODAY=$(date -u +%F)
+            if python3 -c "import json,sys; sys.exit(0 if json.load(open('cache/releves.json')).get('dernier') == '$TODAY' else 1)"; then
+              echo "Relevé du $TODAY déjà fait : rien à faire sur ce créneau."
+              RUN=false
+            fi
+          fi
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+
   update:
+    needs: decide
+    if: needs.decide.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
 
@@ -393,6 +420,12 @@ jobs:
           [ -d cache ] && git add -u cache/
           [ -f curation/place_aliases.json ] && git add curation/place_aliases.json
           [ -f curation/corrections.json ] && git add curation/corrections.json
+
+          # Date du dernier relevé planifié réussi (le créneau de rattrapage la lit)
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python3 -c "import json,datetime; json.dump({'dernier': datetime.date.today().isoformat(), 'taches': '$TACHES'}, open('cache/releves.json','w'))"
+            git add cache/releves.json
+          fi
 
           if git diff --staged --quiet; then
             echo "Pas de changement, rien à commiter."
