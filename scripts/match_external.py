@@ -352,7 +352,14 @@ def table_matches(ent, locals_, idx, skip_single_token_orgs=False) -> list[dict]
                 names = [n for n in names if len(norm_tokens(n or "", kind)) >= 2]
             s = best_score(kind, locals_, names)
             if s >= THRESHOLD:
-                out.append({**{k: v for k, v in r.items() if k != "names"}, "score": s})
+                m = {**{k: v for k, v in r.items() if k != "names"}, "score": s}
+                # Nom affiché : la variante la plus proche de notre entité (la fiche
+                # « SBERBANK INDIA » a pour variante « Sberbank », que l'on montre plutôt)
+                best = max(names, key=lambda n: (best_score(kind, locals_, [n]), -len(n or "")), default="")
+                if best and best != m.get("name") and best_score(kind, locals_, [best]) > best_score(kind, locals_, [m.get("name", "")]):
+                    m["name_main"] = m.get("name", "")
+                    m["name"] = best
+                out.append(m)
     out.sort(key=lambda m: -m["score"])
     return out
 

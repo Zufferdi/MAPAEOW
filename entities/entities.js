@@ -20,6 +20,41 @@ const state = {
 // Listes reprises par OpenSanctions qui ne sont pas des sanctions au sens juridique
 const OTHER_LIST_RE = /Screening List|End User|Entity List|Commodities|Denied Persons|Military|ESMA|Disqualified|Kleptocracy|Visa Restrictions|Blacklist|Terror|Exclusion|Politically Exposed|FinCEN|Investment Bans|Sanctions Map|War and Sanctions/i;
 const isOtherList = d => OTHER_LIST_RE.test(d);
+// Clé de fiche à partir d'un texte approché : sans accents ni ponctuation, puis distance d'édition ≤ 2
+const normKey = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+  .replace(/[^a-z0-9а-я]+/g, ' ').trim();
+function editDistance(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    let best = i;
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      best = Math.min(best, cur[j]);
+    }
+    if (best > max) return max + 1;
+    prev = cur;
+  }
+  return prev[b.length];
+}
+function resolveEntityKey(raw, entities) {
+  const q = normKey(raw);
+  if (!q) return null;
+  const forms = e => [e.key, e.name, e.name_en, ...(e.aliases || [])].filter(Boolean).map(normKey);
+  const exact = entities.find(e => forms(e).includes(q));
+  if (exact) return exact.key;
+  let best = null, bestD = 3;
+  for (const e of entities) {
+    for (const f of forms(e)) {
+      const d = editDistance(q, f, 2);
+      if (d < bestD || (d === bestD && best && e.count > best.count)) { best = e; bestD = d; }
+    }
+  }
+  return best && bestD <= (q.length > 6 ? 2 : 1) ? best.key : null;
+}
+
+// Date AAAA, AAAA-MM ou AAAA-MM-JJ en toutes lettres (décès, relecture d'une note)
 function fmtDeathDate(iso) {
   const [y, m, d] = iso.split('-').map(Number);
   if (!m) return String(y);
@@ -95,6 +130,14 @@ async function loadAll() {
     }
     const entitiesData = await entitiesResp.json();
     state.entities = entitiesData.entities || [];
+    // Lien vers une clé inconnue (faute de frappe, ancienne clé, nom affiché) : fiche la plus proche
+    if (state.selectedKey && !state.entities.some(e => e.key === state.selectedKey)) {
+      const k = resolveEntityKey(state.selectedKey, state.entities);
+      if (k) {
+        state.selectedKey = k;
+        history.replaceState(null, '', `${location.pathname}${location.search}#entity=${encodeURIComponent(k)}`);
+      }
+    }
     state.meta = entitiesData._meta || {};
 
     if (dataResp && dataResp.ok) {
@@ -334,7 +377,7 @@ function applyFilters(entities) {
     if (f.onlySanctioned && !sanctionsByKey[e.key]) return false;
     if (f.hasRelations && !(e.relations || []).length) return false;
     if (f.search) {
-      const haystack = (e.name + ' ' + (e.name_en || '') + ' ' + ((LANG === 'en' ? e.notes_en : e.notes) || '')).toLowerCase();
+      const haystack = (e.name + ' ' + (e.name_en || '') + ' ' + (e.aliases || []).join(' ') + ' ' + ((LANG === 'en' ? e.notes_en : e.notes) || '')).toLowerCase();
       if (!haystack.includes(f.search)) return false;
     }
     return true;
@@ -400,7 +443,7 @@ function renderList(entities) {
     const typeLetter = e.type === 'PERSON' ? 'P' : 'O';
     const sanctionFlag = sanctionsByKey[e.key]
       ? `<span class="sanction-flag">● ${LANG === 'en' ? 'sanctioned' : 'sanctionnée'}</span>` : '';
-    return `<div class="entity-row${isSelected ? ' selected' : ''}" data-key="${escapeHtml(e.key)}">
+    return `<div class="entity-row${isSelected ? ' selected' : ''}" data-key="${escapeHtml(e.key)}" role="button" tabindex="0" aria-pressed="${isSelected}">
       <div class="entity-type-badge ${typeClass}" title="${e.type}">${typeLetter}</div>
       <div class="entity-main">
         <div class="entity-name">${escapeHtml(displayName(e))}${e.deceased ? ' <span class="deceased-mark" title="' + (LANG === 'en' ? 'Deceased' : 'Décédé(e)') + '">†</span>' : ''}</div>
@@ -423,6 +466,10 @@ function renderList(entities) {
       render();
       // Sur mobile, afficher le detail-pane
       document.getElementById('detail-pane').classList.add('open');
+    });
+    // Clavier : Entrée ou Espace ouvre la fiche
+    row.addEventListener('keydown', ev => {
+      if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); row.click(); }
     });
   });
 }
@@ -491,6 +538,7 @@ function renderDetail() {
       <div class="detail-section">
         <div class="detail-section-title"${LANG === 'en' ? ' title="Translated from the French editorial note"' : ''}>${LANG === 'en' ? 'Editorial note' : 'Note éditoriale'}</div>
         <div class="detail-notes">${escapeHtml(LANG === 'en' ? ent.notes_en : ent.notes)}</div>
+        ${ent.verifie ? `<div class="detail-verified">${LANG === 'en' ? 'Note checked on' : 'Note vérifiée le'} ${escapeHtml(fmtDeathDate(ent.verifie))}</div>` : ''}
       </div>` : ''}
 
       ${(() => {
@@ -913,7 +961,7 @@ async function exportEntityFtm(ent) {
   const btn = document.getElementById('action-ftm');
   try {
     const myId = 'aeow-' + (await sha1Hex('entity|' + ent.key)).slice(0, 20);
-    const text = await fetch('../export/mapaeow.ftm.json', { cache: 'no-store' }).then(r => r.text());
+    const text = await fetch('../export/mapaeow.ftm.json', { cache: 'no-cache' }).then(r => r.text());
     const rows = text.split('\n').filter(Boolean).map(l => JSON.parse(l));
     const byId = Object.fromEntries(rows.map(r => [r.id, r]));
     const refs = r => Object.values(r.properties || {}).flat().filter(v => typeof v === 'string' && v.startsWith('aeow-'));
@@ -964,7 +1012,7 @@ function renderExternal(ent) {
   (x.war || []).forEach(m => {
     blocks.push(`<div class="ext-card">
       <div class="ext-src">War &amp; Sanctions · ${en ? 'Ukrainian Defence Intelligence' : 'renseignement militaire ukrainien'}</div>
-      <a class="ext-name" href="${escapeHtml(m.url)}" target="_blank" rel="noopener">${escapeHtml(m.name)}</a>
+      <a class="ext-name" href="${escapeHtml(m.url)}" target="_blank" rel="noopener"${m.name_main ? ` title="${escapeHtml(m.name_main)}"` : ""}>${escapeHtml(m.name)}</a>
       ${(m.notes || []).length ? `<div class="ext-desc">${escapeHtml(m.notes.join(' · ').slice(0, 280))}</div>` : ''}
     </div>`);
   });
@@ -982,7 +1030,7 @@ function renderExternal(ent) {
     const bits = [m.leak, m.jurisdiction, m.incorporation ? `${en ? 'incorporated' : 'créée'} ${m.incorporation}` : ''].filter(Boolean);
     blocks.push(`<div class="ext-card">
       <div class="ext-src">ICIJ Offshore Leaks</div>
-      <a class="ext-name" href="${escapeHtml(m.url)}" target="_blank" rel="noopener">${escapeHtml(m.name)}</a>
+      <a class="ext-name" href="${escapeHtml(m.url)}" target="_blank" rel="noopener"${m.name_main ? ` title="${escapeHtml(m.name_main)}"` : ""}>${escapeHtml(m.name)}</a>
       ${bits.length ? `<div class="ext-desc">${escapeHtml(bits.join(' · '))}</div>` : ''}
     </div>`);
   });

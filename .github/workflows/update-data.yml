@@ -329,6 +329,14 @@ jobs:
         continue-on-error: true
         run: python -u scripts/check_data.py
 
+      - name: Suivi des fiches d'entités (propositions sur corriger.html)
+        # Jeudi (controles) : décès / fonctions signalés par Wikidata, nouvelles enquêtes,
+        # notes anciennes. Rien n'est modifié : propositions dans curation/corrections.json.
+        if: contains(env.TACHES, 'controles')
+        continue-on-error: true
+        timeout-minutes: 10
+        run: python -u scripts/check_freshness.py
+
       - name: État de la base (data/etat.json, page etat.html)
         continue-on-error: true
         run: python -u scripts/build_status.py
@@ -384,6 +392,7 @@ jobs:
           [ -d cache ] && git ls-files --others --exclude-standard cache/ | xargs -r git add
           [ -d cache ] && git add -u cache/
           [ -f curation/place_aliases.json ] && git add curation/place_aliases.json
+          [ -f curation/corrections.json ] && git add curation/corrections.json
 
           if git diff --staged --quiet; then
             echo "Pas de changement, rien à commiter."
