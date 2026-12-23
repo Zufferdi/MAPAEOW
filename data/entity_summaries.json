@@ -3250,14 +3250,17 @@
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-23",
         "articles_count": 2,
-        "input_tokens": 1487,
-        "output_tokens": 129,
+        "input_tokens": 1219,
+        "output_tokens": 114,
         "generated_legacy": "2026-12-17",
         "generated_fr": "2026-12-23",
         "articles_count_fr": 2,
-        "notes_hash_fr": "3d005b4dddda"
+        "notes_hash_fr": "3d005b4dddda",
+        "generated_en": "2026-12-23",
+        "articles_count_en": 2,
+        "notes_hash_en": "3d005b4dddda"
       },
-      "en": "Bienvenu Zokoué, as General Director of the Central African Police, appears in investigations documenting Wagner's institutional integration in the Central African Republic. He is documented meeting regularly with Vitali Perfilev, Wagner's operations chief and presidential security adviser, at police headquarters and military camps, and participating in official ceremonies with Perfilev and other Russian operatives during 2021–2022."
+      "en": "Bienvenu Zokoué, as National Police General Director in the Central African Republic, maintained regular contact with Vitali Perfilev, Wagner's operations chief and security advisor to President Touadéra, meeting him at Camp Roux or police headquarters. Zokoué appeared alongside Perfilev and other Wagner operatives in official ceremonies marking police training graduations and institutional events between 2021 and 2022, reflecting close coordination between the police leadership and Wagner's security apparatus in Bangui."
     },
     "henri wanzet-linguissara": {
       "fr": "Henri Wanzet-Linguissara, chef du renseignement à la présidence centrafricaine, figure dans le réseau de Vitali Perfilev, responsable des opérations Wagner en Centrafrique. Les enquêtes documentent un dialogue et une collaboration étroits entre Wagner et Wanzet-Linguissara depuis l'arrivée du groupe en Républi­que Centrafricaine, l'intégrant ainsi aux relais institutionnels de l'influence mercenaire à Bangui.",
