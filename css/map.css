@@ -2375,3 +2375,7 @@ a.share-btn { text-decoration: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Couche Incidents (UCDP) */
+.legend-incident-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: rgba(255,159,67,.5); border: 1px solid #ff9f43; margin-right: 6px; vertical-align: -1px; }
+.legend-incident-dot.civ { background: rgba(255,77,109,.5); border-color: #ff4d6d; }

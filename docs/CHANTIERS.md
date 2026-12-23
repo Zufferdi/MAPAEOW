@@ -31,7 +31,7 @@ Idées étudiées et mises de côté, avec ce qu'on en sait, pour ne pas reparti
 
 Par ordre d'intérêt pour la carte. Licence et accès vérifiés en décembre 2026.
 
-- **UCDP GED (Uppsala)** : événements de violence armée géolocalisés et datés (au moins un mort),
+- **UCDP GED (Uppsala)** — *fait (couche Incidents, décembre 2026)* : événements de violence armée géolocalisés et datés (au moins un mort),
   avec les acteurs ; données gratuites, API avec jeton gratuit. Alternative ouverte à ACLED pour
   une couche « Incidents » (Mali, Centrafrique, Libye, Soudan), sans attendre d'accord. À vérifier :
   comment UCDP code Wagner / Africa Corps (acteur propre ou rattaché aux forces gouvernementales).

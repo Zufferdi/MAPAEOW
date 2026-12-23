@@ -10,7 +10,7 @@
   applyI18n();
 
   // 2. Charge les données (data/data.json + data/entities.json + summaries.json en parallèle)
-  const [dataResult, entitiesResult, summariesResult, reperes, visites, gold, pays] = await Promise.all([
+  const [dataResult, entitiesResult, summariesResult, reperes, visites, gold, pays, ucdp] = await Promise.all([
     loadData(),
     loadEntities(),
     loadSummaries(),
@@ -18,12 +18,14 @@
     fetch('./curation/visites.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null),
     fetch('./data/or.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null),
     fetch('./data/pays.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null),
+    fetch('./data/ucdp.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null),
   ]);
   // Repères de la frise et visites guidées par thème (fichiers de curation, optionnels)
   REPERES = (reperes && reperes.reperes) || [];
   VISITES = (visites && visites.visites) || [];
   GOLD = gold && (gold.flows || []).length ? gold : null;
-  PAYS = (pays && pays.pays) || {};   // flux d'or (UN Comtrade), optionnel
+  PAYS = (pays && pays.pays) || {};
+  UCDP = ucdp && (ucdp.events || []).length ? ucdp : null;   // incidents armés UCDP, optionnel
   if (!dataResult) { showLoadError(); return; }
   DATA = dataResult;
   ENTITIES = entitiesResult;

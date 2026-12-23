@@ -169,7 +169,7 @@ function setupToggles() {
       state.layers[layer] = !state.layers[layer];
       btn.classList.toggle('active', state.layers[layer]);
       // Couche de contexte allumée : la légende s'ouvre pour expliquer ce qu'on voit
-      if ((layer === 'gold' || layer === 'forest') && state.layers[layer]) {
+      if (['gold', 'forest', 'incidents'].includes(layer) && state.layers[layer]) {
         const lg = document.getElementById('legend');
         if (lg && lg.classList.contains('collapsed')) document.getElementById('legend-header').click();
       }
@@ -197,7 +197,7 @@ function setupToggles() {
 function updateLayersCount() {
   const el = document.getElementById('layers-count');
   if (!el) return;
-  const n = ['gold', 'forest'].filter(k => state.layers[k]).length;
+  const n = ['gold', 'forest', 'incidents'].filter(k => state.layers[k]).length;
   el.textContent = n ? `+${n}` : '';
 }
 

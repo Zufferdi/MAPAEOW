@@ -483,3 +483,15 @@ les afficher.
 Détection côté front : `isCountry(place)` compare `place.name` et `place.country`
 (insensible à la casse, gère les préfixes type "États-Unis" vs
 "États-Unis d'Amérique").
+
+## Incidents armés (UCDP)
+
+`scripts/fetch_ucdp.py` (mercredi) interroge l'API de l'UCDP (Université d'Uppsala) pour le Mali,
+la Centrafrique, la Libye, le Soudan, le Burkina Faso, le Niger, le Mozambique, le Tchad, la
+Mauritanie et la Syrie, depuis 2017 : version annuelle vérifiée (GED), puis version mensuelle
+provisoire (Candidate) pour les mois qu'elle ne couvre pas encore. Ne sont gardés que les
+événements dont un camp, la dyade ou le titre de la source cite Wagner, l'Africa Corps ou des
+forces russes. `data/ucdp.json` ne contient que les données d'événement (date, lieu, camps,
+morts estimés, type de violence), pas le texte des sources. Couche « Incidents » du menu
+Couches, filtrée par la frise ; jeton dans le secret `UCDP_TOKEN`.
+
