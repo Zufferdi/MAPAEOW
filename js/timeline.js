@@ -15,7 +15,16 @@ const Timeline = (() => {
   function buildBins(articles) {
     if (!articles.length) return [];
     const sorted = articles.map(a => a.date).sort();
-    const minDate = sorted[0], maxDate = sorted[sorted.length-1];
+    // La frise commence au premier article d'All Eyes On Wagner : les rapports de l'ONU et
+    // le livre (champ « source ») peuvent être plus anciens, sans laisser d'années vides devant
+    const own = articles.filter(a => !a.source).map(a => a.date).sort();
+    // … en gardant visible un repère tombé juste avant (invasion de l'Ukraine, 24 février 2022)
+    let minDate = own[0] || sorted[0];
+    const maxDate = sorted[sorted.length-1];
+    const reps = (typeof REPERES !== 'undefined' ? REPERES : []).map(r => r.date).filter(Boolean).sort();
+    const months = d => Number(d.slice(0, 4)) * 12 + Number(d.slice(5, 7));
+    const near = reps.filter(d => d < minDate && months(minDate) - months(d) <= 2);   // au plus 2 mois avant
+    if (near.length) minDate = near[0];
     let [y, m] = minDate.split('-').map(Number);
     const [endY, endM] = maxDate.split('-').map(Number);
     const counts = {};

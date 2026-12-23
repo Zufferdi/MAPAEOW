@@ -3243,9 +3243,10 @@
       "period": "2011–2012",
       "article": "denis-pavlov-the-man-in-bangui",
       "evidence": "Mr and Mrs Pavlov: Family of Intelligence Agents Pavlov’s wife, Evgenya Pavlova, maiden name Merinova, worked with her husband during their stay in Geneva.",
-      "status": "validated",
+      "status": "rejected",
       "by": "claude",
-      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : denis-pavlov-the-man-in-bangui — Pavlov était à la mission de l'ONU à Genève « in 2011 and 2012 with his wife who assisted him »."
+      "period_note": "Daté par recherche (confiance moyenne) : article AEOW : denis-pavlov-the-man-in-bangui — Pavlov était à la mission de l'ONU à Genève « in 2011 and 2012 with his wife who assisted him ».",
+      "note_audit": "Entité retirée de l'index public (particulier, membre de la famille) : relation écartée."
     },
     {
       "id": "auto-102",
