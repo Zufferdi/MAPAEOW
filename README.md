@@ -46,8 +46,11 @@ traductions), `UCDP_TOKEN` (couche Incidents), `OPENSANCTIONS_API_KEY` (facultat
 - **Chaque semaine** : trancher les propositions de [corriger.html](https://zufferdi.github.io/MAPAEOW/corriger.html)
   (fiches à relire du jeudi) et de [valider.html](https://zufferdi.github.io/MAPAEOW/valider.html)
   (relations des nouveaux articles).
+- **Correspondances à vérifier** (lot « verifier-… » de [corriger.html](https://zufferdi.github.io/MAPAEOW/corriger.html)) :
+  pour chaque sanction, fiche Wikidata, War & Sanctions ou Offshore Leaks trouvée par le nom,
+  « Même entité » ou « Homonyme » (un homonyme écarté ne revient plus).
 - **Quand le ticket « Curation à faire » s'ouvre** : nouvelles entités à nommer ou écarter,
-  correspondances de sanctions à confirmer, rapports PDF à déposer dans [`rapports/`](rapports/).
+  rapports PDF à déposer dans [`rapports/`](rapports/).
 - **Signalements** : le bouton « Signaler une erreur » des fiches ouvre un ticket GitHub.
 
 ## Règles éditoriales

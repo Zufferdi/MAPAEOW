@@ -328,6 +328,12 @@ jobs:
             python -u scripts/match_external.py --apply-only
           fi
 
+      - name: Correspondances à vérifier (lot sur corriger.html)
+        # Après les croisements : sanctions, Wikidata, War & Sanctions, Offshore Leaks non tranchés,
+        # proposés en « Même entité / Homonyme ». Seules les nouvelles correspondances sont ajoutées.
+        continue-on-error: true
+        run: python -u scripts/build_curation_lot.py
+
       - name: Registre russe des sociétés (EGRUL via OpenSanctions)
         # Ne fait rien sans le secret OPENSANCTIONS_API_KEY. Non bloquant.
         continue-on-error: true
