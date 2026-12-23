@@ -67,6 +67,7 @@ let sanctionsByKey = {};       // ../data/sanctions.json, uniquement status=conf
 let delistedByKey = {};        // status=delisted : plus sur aucune liste (sanction levée)
 let sanctionsMeta = {};
 let reperes = [];             // ../curation/reperes.json : repères communs à la carte
+let profilesByKey = {};        // ../data/profiles.json : identité Wikidata (naissance, fonctions, siège, site, logo…)
 let egrulByKey = {};           // ../data/egrul.json : fiches du registre russe confirmées
 let externalByKey = {};        // ../data/external.json : fiches Wikidata, War & Sanctions, Offshore Leaks confirmées
 let articlesById = {};         // chargé depuis ../data/data.json pour avoir les titres/dates
@@ -116,7 +117,7 @@ function displayName(e) {
 async function loadAll() {
   try {
     // Charge en parallèle : data/entities.json, data/data.json (titres articles + lieux), data/entity_summaries.json (résumés Claude API)
-    const [entitiesResp, dataResp, summariesResp, sanctionsResp, externalResp, egrulResp, reperesResp] = await Promise.all([
+    const [entitiesResp, dataResp, summariesResp, sanctionsResp, externalResp, egrulResp, reperesResp, profilesResp] = await Promise.all([
       fetch('../data/entities.json').catch(() => null),
       fetch('../data/data.json').catch(() => null),
       fetch('../data/entity_summaries.json').catch(() => null),
@@ -124,6 +125,7 @@ async function loadAll() {
       fetch('../data/external.json').catch(() => null),
       fetch('../data/egrul.json').catch(() => null),
       fetch('../curation/reperes.json').catch(() => null),
+      fetch('../data/profiles.json').catch(() => null),
     ]);
     if (!entitiesResp || !entitiesResp.ok) {
       throw new Error("data/entities.json introuvable. Lance d'abord scripts/pipeline.py.");
@@ -175,6 +177,7 @@ async function loadAll() {
     }
 
     if (egrulResp && egrulResp.ok) egrulByKey = (await egrulResp.json()).entities || {};
+    if (profilesResp && profilesResp.ok) profilesByKey = (await profilesResp.json()).profiles || {};
     if (reperesResp && reperesResp.ok) reperes = (await reperesResp.json()).reperes || [];
 
     initFilters();
@@ -486,8 +489,22 @@ function renderDetail() {
   pane.classList.remove('empty');
 
   // Articles enrichis (titre, date, catégorie, langue, url) via articlesById
+  // Une enquête et sa traduction ne comptent qu'une fois : on montre la version dans la langue
+  // de la page (enquêtes en anglais sur la fiche anglaise), sinon celle qui existe
+  if (!window.__byGroup) {
+    window.__byGroup = {};
+    Object.values(articlesById).forEach(a => { (window.__byGroup[a.group || a.id] ||= []).push(a); });
+  }
+  const seenGroups = new Set();
   const articles = (ent.articles || [])
     .map(id => articlesById[id])
+    .filter(Boolean)
+    .map(a => {
+      const g = a.group || a.id;
+      if (seenGroups.has(g)) return null;
+      seenGroups.add(g);
+      return (window.__byGroup[g] || []).find(x => x.lang === LANG) || a;
+    })
     .filter(Boolean)
     .sort((a, b) => b.date.localeCompare(a.date));
 
@@ -510,9 +527,7 @@ function renderDetail() {
   pane.innerHTML = `
     <button class="detail-back" id="detail-back">${u('back')}</button>
     <div class="detail-inner">
-      <div class="detail-eyebrow">${ent.type === 'PERSON' ? u('person') : u('org')}</div>
-      <h1 class="detail-name">${escapeHtml(displayName(ent))}</h1>
-      ${ent.deceased ? `<div class="detail-deceased">† ${LANG === 'en' ? 'Died' : 'Décédé(e) le'} ${escapeHtml(fmtDeathDate(ent.deceased))}</div>` : ''}
+      ${renderIdentity(ent)}
 
       <div class="detail-stats">
         <div>
@@ -588,8 +603,9 @@ function renderDetail() {
                   // (contrôle des exportations, filtrage, listes antiterroristes ou de vigilance)
                   const ds = m.datasets || [];
                   const off = ds.filter(d => !isOtherList(d)), oth = ds.filter(isOtherList);
-                  return `<div class="sanction-card-lists">${off.map(escapeHtml).join('<br>') || '—'}</div>`
-                    + (oth.length ? `<div class="sanction-card-other"><span>${en ? 'Other lists (export control, screening, watch lists)' : 'Autres listes (contrôle des exportations, filtrage, vigilance)'}</span>${oth.map(escapeHtml).join('<br>')}</div>` : '');
+                  const li = l => `<span class="sl">${escapeHtml(l)}</span>`;
+                  return `<div class="sanction-card-lists">${off.map(li).join('') || '—'}</div>`
+                    + (oth.length ? `<div class="sanction-card-other"><span class="sco-label">${en ? 'Other lists (export control, screening, watch lists)' : 'Autres listes (contrôle des exportations, filtrage, vigilance)'}</span>${oth.map(li).join('')}</div>` : '');
                 })()}
               </a>`).join('')}
           </div>
@@ -698,6 +714,9 @@ function renderDetail() {
     </div>
   `;
 
+  // Sections repliables (fiches longues) : on ne déroule que ce qu'on veut lire
+  foldSections(pane);
+
   // Wire actions
   document.getElementById('action-print').addEventListener('click', () => {
     // À l'impression, les passages sources des relations sont dépliés
@@ -724,9 +743,89 @@ function renderDetail() {
       pane.scrollTo({ top: 0, behavior: 'smooth' });
     });
   });
-  // Réseau : construit après l'affichage de la fiche
-  if (document.getElementById('eg-svg')) egInit(ent.key);
+  // Réseau : construit quand sa section est dépliée (calcul évité sinon)
+  const egSvg = document.getElementById('eg-svg');
+  if (egSvg) {
+    const fold = egSvg.closest('details.fold');
+    egState = null;
+    if (!fold || fold.open) egInit(ent.key);
+    if (fold) fold.addEventListener('toggle', () => { if (fold.open && (!egState || egState.root !== ent.key)) egInit(ent.key); });
+  }
 }
+
+// ─── Sections repliables ───────────────────────────────────────────────────────
+// Chaque section de la fiche devient un menu qu'on déroule (élément <details>), avec dans
+// son titre ce qu'elle contient (nombre de relations, d'enquêtes…). Note, résumé et
+// sanctions sont ouverts d'office ; le choix de l'utilisateur est retenu d'une fiche à l'autre.
+const FOLD_OPEN = ['note', 'summary', 'sanctions'];
+function foldKey(title) {
+  const t = title.toLowerCase();
+  if (/note/.test(t)) return 'note';
+  if (/synth|summary/.test(t)) return 'summary';
+  if (/sanction/.test(t)) return 'sanctions';
+  if (/autres bases|other databases/.test(t)) return 'bases';
+  if (/chronolog|timeline/.test(t)) return 'timeline';
+  if (/réseau|network/.test(t)) return 'network';
+  if (/relation/.test(t)) return 'relations';
+  if (/lieux|places/.test(t)) return 'places';
+  if (/entités|entities/.test(t)) return 'entities';
+  if (/enquête|investigation/.test(t)) return 'articles';
+  if (/langue|language/.test(t)) return 'langs';
+  return t.replace(/[^a-z]+/g, '-');
+}
+function foldPrefs() { try { return JSON.parse(localStorage.getItem('mapaeow_fold') || '{}'); } catch (e) { return {}; } }
+function foldSections(pane) {
+  const inner = pane.querySelector('.detail-inner');
+  if (!inner) return;
+  const prefs = foldPrefs();
+  const sections = [...inner.querySelectorAll(':scope > .detail-section')];
+  sections.forEach(sec => {
+    const title = sec.querySelector(':scope > .detail-section-title');
+    if (!title) return;
+    const key = foldKey(title.textContent);
+    // Ce que contient la section, affiché dans le titre replié
+    const n = key === 'relations' ? sec.querySelectorAll('li.relation').length
+      : key === 'articles' ? 0
+      : (key === 'places' || key === 'entities') ? sec.querySelectorAll('.related-pill').length : 0;
+    const det = document.createElement('details');
+    det.className = 'detail-section fold';
+    det.dataset.fold = key;
+    if (sec.id) { det.id = sec.id; sec.removeAttribute('id'); }
+    det.open = key in prefs ? prefs[key] : FOLD_OPEN.includes(key);
+    const sum = document.createElement('summary');
+    sum.className = 'fold-summary';
+    title.classList.add('fold-title');
+    sum.appendChild(title);
+    if (n) { const c = document.createElement('span'); c.className = 'fold-count'; c.textContent = n; title.appendChild(c); }
+    det.appendChild(sum);
+    while (sec.firstChild) det.appendChild(sec.firstChild);
+    [...sec.attributes].forEach(a => { if (a.name.startsWith('data-')) det.setAttribute(a.name, a.value); });
+    sec.replaceWith(det);
+    det.addEventListener('toggle', () => {
+      const p = foldPrefs(); p[key] = det.open;
+      try { localStorage.setItem('mapaeow_fold', JSON.stringify(p)); } catch (e) {}
+    });
+  });
+  // Lien « voir toutes les relations » de la fiche d'identité : déplie la section et y descend
+  pane.querySelectorAll('[data-open-fold]').forEach(b => b.addEventListener('click', () => {
+    const d = inner.querySelector(`details.fold[data-fold="${b.dataset.openFold}"]`);
+    if (d) { d.open = true; d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  }));
+  // Tout déplier / tout replier
+  const folds = [...inner.querySelectorAll(':scope > details.fold')];
+  if (folds.length > 2) {
+    const en = LANG === 'en';
+    const bar = document.createElement('div');
+    bar.className = 'fold-bar';
+    bar.innerHTML = `<button class="fold-all" data-open="1">${en ? 'Expand all' : 'Tout déplier'}</button><button class="fold-all" data-open="0">${en ? 'Collapse all' : 'Tout replier'}</button>`;
+    folds[0].before(bar);
+    bar.addEventListener('click', ev => {
+      const b = ev.target.closest('.fold-all'); if (!b) return;
+      folds.forEach(d => { d.open = b.dataset.open === '1'; });
+    });
+  }
+}
+window.addEventListener('beforeprint', () => document.querySelectorAll('.detail-pane details').forEach(d => { d.open = true; }));
 
 // ============================================================
 // HELPERS
@@ -740,13 +839,14 @@ function escapeHtml(s) {
     .replace(/'/g, '&#39;');
 }
 
+const monthsEN = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEPT', 'OCT', 'NOV', 'DEC'];
 const monthsFR = ['JAN', 'FÉV', 'MAR', 'AVR', 'MAI', 'JUIN', 'JUIL', 'AOÛT', 'SEPT', 'OCT', 'NOV', 'DÉC'];
 function formatDate(iso) {
   if (!iso) return '—';
   const [y, m, d] = iso.split('-');
   if (!y || !m) return iso;
   const monthIdx = parseInt(m, 10) - 1;
-  const month = monthsFR[monthIdx] || m;
+  const month = (LANG === 'en' ? monthsEN : monthsFR)[monthIdx] || m;
   return `${parseInt(d || '1', 10)} ${month} ${y}`;
 }
 
@@ -988,6 +1088,86 @@ window.addEventListener('beforeprint', () => {
   f.textContent = `${u('printFooter')} — ${location.href} — ${u('printDate')} ${d}`;
 });
 
+
+// ─── Fiche d'identité (en-tête de la fiche) ─────────────────────────────────────
+// Ce que l'on sait de l'entité, présenté comme une fiche : identité (Wikidata, pour les
+// personnes et organisations publiques), rôles établis par les enquêtes (relations validées),
+// identifiants. Chaque ligne indique sa source.
+function renderIdentity(ent) {
+  const en = LANG === 'en';
+  const P = profilesByKey[ent.key] || {};
+  const L = o => o ? escapeHtml((en ? o.en : o.fr) || o.fr || o.en || '') : '';
+  const fmtD = d => d ? escapeHtml(fmtDeathDate(d)) : '';
+  const yrs = r => (r.start || r.end) ? ` <span class="id-when">${escapeHtml([r.start ? r.start.slice(0, 4) : '…', r.end ? r.end.slice(0, 4) : (en ? 'today' : 'auj.')].join('–'))}</span>` : '';
+  const src = {
+    wd: P.wikidata ? `<a class="id-src" href="https://www.wikidata.org/wiki/${escapeHtml(P.wikidata)}" target="_blank" rel="noopener">Wikidata</a>` : '',
+    inv: `<span class="id-src">${en ? 'investigations' : 'enquêtes'}</span>`,
+    egrul: `<span class="id-src">${en ? 'Russian register' : 'registre russe'}</span>`,
+  };
+  const rows = [];
+  const row = (label, html, source) => { if (html) rows.push(`<dt>${escapeHtml(label)}</dt><dd>${html}${source ? ' ' + source : ''}</dd>`); };
+  const pill = (key, name, type) => `<button class="related-pill entity" data-type="${type || 'ORG'}" data-jump-key="${escapeHtml(key)}">${escapeHtml(name)}</button>`;
+  // Rôles établis par les enquêtes (relations validées)
+  const T = state.meta.relation_types || {};
+  const rel = (dir, types) => (ent.relations || []).filter(r => r.dir === dir && types.includes(r.type));
+  const relHtml = list => list.slice(0, 6).map(r => {
+    const t = T[r.type] || {};
+    const verb = r.dir === 'out' ? (t[LANG] || t.fr) : (t[LANG + '_inv'] || t.fr_inv);
+    const o = state.entities.find(x => x.key === r.other);
+    return `<span class="id-rel">${escapeHtml(verb || r.type)} ${pill(r.other, (en && r.other_name_en) || r.other_name, o && o.type)}${relationPeriodLabel(r) ? ` <span class="id-when">${escapeHtml(relationPeriodLabel(r))}</span>` : ''}</span>`;
+  }).join('') + (list.length > 6 ? `<button class="id-more" data-open-fold="relations">${en ? `and ${list.length - 6} more — see all relations` : `et ${list.length - 6} autres — voir toutes les relations`}</button>` : '');
+  // Autre langue et variantes du nom
+  const other = en ? ent.name : (ent.name_en || '');
+  const shown = new Set([displayName(ent), other, P.native].filter(Boolean).map(x => x.toLowerCase()));
+  const aliases = (ent.aliases || []).filter(a => /[A-ZА-Я]/.test(a[0] || '') && !/['’]s$/.test(a) && !shown.has(a.toLowerCase()))
+    .filter((a, i, arr) => arr.findIndex(b => b.toLowerCase() === a.toLowerCase()) === i).slice(0, 6);
+  if (other && other !== displayName(ent)) row(en ? 'In French' : 'En anglais', escapeHtml(other));
+  row(en ? 'Original name' : "Nom d'origine", P.native ? `<span lang="ru">${escapeHtml(P.native)}</span>` : '', src.wd);
+  row(en ? 'Also known as' : 'Alias connus', aliases.map(escapeHtml).join(' · '));
+  const eg = (egrulByKey[ent.key] || [])[0];
+  if (ent.type === 'PERSON') {
+    row(en ? 'Born' : 'Naissance', [fmtD(P.born), L(P.birth_place)].filter(Boolean).join(en ? ', ' : ', à '), src.wd);
+    const died = P.died || ent.deceased;
+    row(en ? 'Died' : 'Décès', [fmtD(died), L(P.death_place)].filter(Boolean).join(en ? ', ' : ', à '), P.died ? src.wd : '');
+    row(en ? 'Nationality' : 'Nationalité', (P.citizenship || []).map(L).join(', '), src.wd);
+    row(en ? 'Occupation' : 'Profession', (P.occupation || []).slice(0, 4).map(L).join(', '), src.wd);
+    row(en ? 'Positions held' : 'Fonctions', (P.positions || []).slice(0, 6).map(r => `<span class="id-rel">${L(r)}${yrs(r)}</span>`).join(''), src.wd);
+    row(en ? 'Party' : 'Parti', (P.party || []).map(L).join(', '), src.wd);
+    row(en ? 'Roles (investigations)' : 'Rôles (enquêtes)', relHtml(rel('out', ['dirige', 'travaille_pour', 'membre_de', 'a_cree', 'actionnaire_de', 'controle', 'finance', 'recrute_pour'])), src.inv);
+  } else {
+    row(en ? 'Type' : 'Nature', (P.nature || []).slice(0, 3).map(L).join(', '), src.wd);
+    row(en ? 'Founded' : 'Création', fmtD(P.inception), src.wd);
+    row(en ? 'Dissolved' : 'Dissolution', fmtD(P.dissolved), src.wd);
+    row(en ? 'Headquarters' : 'Siège', [L(P.hq), (P.country || []).map(L).join(', ')].filter(Boolean).join(' — '), src.wd);
+    row(en ? 'Website' : 'Site web', P.website ? `<a href="${escapeHtml(P.website)}" target="_blank" rel="noopener nofollow">${escapeHtml(P.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>` : '', src.wd);
+    row(en ? 'Founders' : 'Fondateurs', (P.founders || []).map(L).join(', '), src.wd);
+    row(en ? 'Leaders' : 'Dirigeants', (P.leaders || []).map(L).join(', '), src.wd);
+    row(en ? 'Parent organisation' : 'Maison mère', (P.parent || []).map(L).join(', '), src.wd);
+    row(en ? 'People (investigations)' : 'Personnes (enquêtes)', relHtml(rel('in', ['dirige', 'a_cree', 'controle', 'travaille_pour', 'actionnaire_de', 'finance'])), src.inv);
+    row(en ? 'Links (investigations)' : 'Rattachement (enquêtes)', relHtml(rel('out', ['membre_de', 'controle', 'travaille_pour', 'soutient'])), src.inv);
+    row(en ? 'Registration' : 'Immatriculation', eg ? [eg.ogrn ? `OGRN ${escapeHtml(eg.ogrn)}` : '', eg.inn ? `INN ${escapeHtml(eg.inn)}` : '', eg.status ? escapeHtml(eg.status) : ''].filter(Boolean).join(' · ') : '', src.egrul);
+  }
+  // Pastilles de statut
+  const badges = [];
+  if (sanctionsByKey[ent.key]) badges.push(`<span class="id-badge sanction">${en ? 'Sanctioned' : (ent.type === 'PERSON' ? 'Sanctionné(e)' : 'Sanctionnée')}</span>`);
+  if (ent.deceased || P.died) badges.push(`<span class="id-badge">† ${en ? 'Deceased' : 'Décédé(e)'}</span>`);
+  if (P.dissolved) badges.push(`<span class="id-badge">${en ? 'Dissolved' : 'Dissoute'}</span>`);
+  const descr = P.descr ? escapeHtml((en ? P.descr.en : P.descr.fr) || P.descr.fr || P.descr.en || '') : '';
+  const logo = ent.type === 'ORG' && P.logo
+    ? `<a class="id-logo" href="${escapeHtml(P.logo_page || P.logo)}" target="_blank" rel="noopener" title="Logo : Wikimedia Commons"><img src="${escapeHtml(P.logo)}" alt="${escapeHtml((en ? 'Logo of ' : 'Logo de ') + displayName(ent))}" loading="lazy" onerror="this.parentNode.remove()"></a>` : '';
+  return `
+    <div class="id-card">
+      <div class="id-head">
+        <div class="id-head-text">
+          <div class="detail-eyebrow">${ent.type === 'PERSON' ? u('person') : u('org')}${badges.join('')}</div>
+          <h1 class="detail-name">${escapeHtml(displayName(ent))}</h1>
+          ${descr ? `<div class="id-descr">${descr}</div>` : ''}
+        </div>
+        ${logo}
+      </div>
+      ${rows.length ? `<dl class="id-grid">${rows.join('')}</dl>` : ''}
+    </div>`;
+}
 
 // ─── Autres bases publiques (Wikidata, War & Sanctions, ICIJ Offshore Leaks) ─────────────
 // Seules les correspondances vérifiées à la main (curation/external_curation.json) sont là.

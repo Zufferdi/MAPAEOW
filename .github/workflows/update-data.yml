@@ -345,6 +345,16 @@ jobs:
         continue-on-error: true
         run: python -u scripts/build_curation_lot.py
 
+      - name: Fiches d'identité (Wikidata → data/profiles.json)
+        # Naissance, nationalité, fonctions, siège, site web, logo… des entités reliées à une fiche
+        # Wikidata confirmée. Mardi (sanctions) ou si le fichier n'existe pas ; sinon le cache suffit.
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          if [[ "$TACHES" == *sanctions* ]] || [ ! -f data/profiles.json ]; then
+            python -u scripts/build_profiles.py
+          fi
+
       - name: Registre russe des sociétés (EGRUL via OpenSanctions)
         # Ne fait rien sans le secret OPENSANCTIONS_API_KEY. Non bloquant.
         continue-on-error: true
@@ -437,6 +447,7 @@ jobs:
           [ -f data/etat.json ] && git add data/etat.json
           [ -f data/or.json ] && git add data/or.json
           [ -f data/ucdp.json ] && git add data/ucdp.json
+          [ -f data/profiles.json ] && git add data/profiles.json
           [ -d pays ] && git add -A pays/
           [ -f data/pays.json ] && git add data/pays.json
           [ -f revue/controles.md ] && git add revue/controles.md
