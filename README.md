@@ -12,12 +12,12 @@ chaque semaine.
 | Page | Pour quoi faire |
 |---|---|
 | [Carte](https://zufferdi.github.io/MAPAEOW/) | lieux des enquêtes, frise, couches (or, déforestation, incidents armés, réseau), visites guidées |
-| [Index des entités](https://zufferdi.github.io/MAPAEOW/entities/) | fiche de chaque personne ou organisation : note, relations, sanctions, chronologie |
+| [Index des entités](https://zufferdi.github.io/MAPAEOW/entities/) | fiche de chaque personne ou organisation : identité, note, sanctions, chronologie, réseau, relations, enquêtes |
 | [Chemin](https://zufferdi.github.io/MAPAEOW/entities/chemin.html) | relier deux acteurs par leurs relations établies |
 | [Pays](https://zufferdi.github.io/MAPAEOW/pays/) | une page par pays (enquêtes, acteurs, lieux) |
 | [État de la base](https://zufferdi.github.io/MAPAEOW/etat.html) | chiffres, derniers relevés, points à vérifier |
 | [Valider les relations](https://zufferdi.github.io/MAPAEOW/valider.html) | accepter ou écarter les relations proposées (clé GitHub) |
-| [Valider les corrections](https://zufferdi.github.io/MAPAEOW/corriger.html) | corrections et fiches à relire, en un clic (clé GitHub) |
+| [Valider les corrections](https://zufferdi.github.io/MAPAEOW/corriger.html) | correspondances à vérifier, fiches à relire, noms, corrections : en un clic (clé GitHub) |
 | [Actualiser](https://zufferdi.github.io/MAPAEOW/actualiser.html) | relire le site d'AEOW sans attendre lundi (clé GitHub) |
 
 Mode d'emploi de la carte : [`docs/USAGE.md`](docs/USAGE.md).
@@ -31,7 +31,7 @@ reconstruit carte, index, pages par pays et export :
 | Jour | Relevé |
 |---|---|
 | Lundi | nouveaux articles d'AEOW, résumés IA, traductions anglaises |
-| Mardi | sanctions (OpenSanctions), Wikidata, War & Sanctions, Offshore Leaks, registre russe |
+| Mardi | sanctions (OpenSanctions), Wikidata, War & Sanctions, Offshore Leaks, registre russe, fiches d'identité |
 | Mercredi | rapports de l'ONU, flux d'or (UN Comtrade), incidents armés (UCDP) |
 | Jeudi | archives Wayback, contrôles de cohérence, fiches à relire |
 
