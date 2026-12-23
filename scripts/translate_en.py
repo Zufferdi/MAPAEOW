@@ -159,6 +159,10 @@ def main() -> int:
         for cp in e.get("co_places", []):
             cp["place_en"] = names.get(cp["place"], cp["place"])
         tn = enames.get(e["key"])
+        # Ignore une « traduction » qui ne fait qu'ajouter une forme juridique (Concord Catering → … LLC)
+        added = tn["en"][len(e["name"]):].strip(" ,.").upper() if tn and tn["en"].startswith(e["name"]) else None
+        if added in ("LLC", "LTD", "JSC", "OOO", "SA", "SARL", "INC"):
+            tn = None
         if not e.get("name_en") and tn and tn.get("fr") == e["name"] and tn["en"] != e["name"]:
             e["name_en"] = tn["en"]
     Path("data/data.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), "utf-8")
