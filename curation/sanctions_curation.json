@@ -1003,8 +1003,10 @@
   },
   "dmitry filatov": {
     "confirm": [],
-    "reject": [],
-    "note": "À TRANCHER : Filatov Dmitrii, né en 1985, sanction ukrainienne de 2026. Ce peut être le cadre de Politology (l'Ukraine a sanctionné du personnel de Politology), mais rien ne le confirme."
+    "reject": [
+      "ua-nsdc-37575-filatov-dmitro-mikolajovic"
+    ],
+    "note": "Écarté sur la page de correction (23/12/2026) : Filatov Dmitrii, né en 1985, sanction ukrainienne de 2026 ; rien ne permet de l'identifier au cadre de Politology."
   },
   "cour pénale internationale": {
     "confirm": [
