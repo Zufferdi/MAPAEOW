@@ -58,10 +58,24 @@ class Client:
         self.s = requests.Session()
         self.s.headers.update({"Authorization": f"ApiKey {key}", "User-Agent": "MAPAEOW/1.0"})
 
+    scope = None   # « ru_egrul » si l'API l'accepte, sinon « default » limité à ce jeu de données
+
     def match(self, names: list[str]) -> list[dict]:
         q = {"queries": {"q": {"schema": "Company", "properties": {"name": names[:5], "country": ["ru"]}}}}
-        r = self.s.post(f"{API}/match/{DATASET}", json=q, params={"limit": 5}, timeout=60)
-        r.raise_for_status()
+        tries = [self.scope] if self.scope else [(DATASET, {}), ("default", {"include_dataset": DATASET})]
+        for ds, extra in tries:
+            r = self.s.post(f"{API}/match/{ds}", json=q, params={"limit": 5, **extra}, timeout=60)
+            if r.status_code == 404 and not self.scope:
+                continue
+            if not r.ok:
+                # Message lisible dans le journal du relevé (clé refusée, quota épuisé…)
+                print(f"⚠ OpenSanctions a répondu {r.status_code} : {r.text[:200]}")
+            r.raise_for_status()
+            self.scope = (ds, extra)
+            break
+        if not self.scope:
+            print(f"⚠ OpenSanctions : jeu de données {DATASET} introuvable ({r.status_code})")
+            r.raise_for_status()
         time.sleep(0.5)
         return ((r.json().get("responses") or {}).get("q") or {}).get("results") or []
 

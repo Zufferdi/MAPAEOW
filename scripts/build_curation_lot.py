@@ -84,6 +84,16 @@ def reconcile(cor) -> int:
     return fixed
 
 
+_EXT_CUR = None
+
+
+def load_ext_cur():
+    global _EXT_CUR
+    if _EXT_CUR is None:
+        _EXT_CUR = load("curation/external_curation.json", {})
+    return _EXT_CUR
+
+
 def main() -> int:
     today = date.today().isoformat()
     ents = {e["key"]: e for e in load("data/entities.json", {}).get("entities", [])}
@@ -152,6 +162,9 @@ def main() -> int:
         for src, (src_label, path) in SRC.items():
             if (v.get(src) or {}).get("status") == "confirmed":
                 continue                              # déjà reliée à une fiche de cette base
+            ext_cur = load_ext_cur().get(key, {}).get(src, {}) if isinstance(load_ext_cur().get(key), dict) else {}
+            if len(ext_cur.get("reject") or []) >= 2 and not ext_cur.get("confirm"):
+                continue                              # nom trop courant : deux homonymes écartés suffisent
             cands = [m for m in ((v.get(src) or {}).get("candidates") or []) if plausible(key, src, m)]
             # Les plus pertinentes d'abord (description qui parle de Russie, d'Afrique, d'armée…), 3 au plus
             cands.sort(key=lambda m: -len(RELEVANT.findall(describe(src, m))))
@@ -159,12 +172,30 @@ def main() -> int:
                 add(f"ext-{src}-{key}-{m['id']}", src_label, key, src, src_label, m,
                     (path, [key, src, "confirm"]), (path, [key, src, "reject"]), m.get("url", ""))
 
-    order = ["Sanctions", "War & Sanctions", "Wikidata", "Offshore Leaks"]
+    # Registre russe des sociétés (EGRUL)
+    egrul_cache = load("cache/egrul.json", {})
+    egrul_cur = load("curation/egrul_curation.json", {})
+    for key, rec in egrul_cache.items():
+        if key.startswith("entity:") or not isinstance(rec, dict) or key not in ents:
+            continue
+        c = egrul_cur.get(key) if isinstance(egrul_cur.get(key), dict) else {}
+        decided = set(c.get("confirm") or []) | set(c.get("reject") or [])
+        if c.get("confirm"):
+            continue
+        for r in [r for r in rec.get("results") or [] if r["id"] not in decided][:3]:
+            m = {"id": r["id"], "name": r.get("caption", ""), "score": r.get("score", 0),
+                 "notes": [" — ".join(x for x in (f"OGRN {r['ogrn']}" if r.get("ogrn") else "", f"INN {r['inn']}" if r.get("inn") else "",
+                                                  r.get("address") or "", r.get("status") or "") if x)]}
+            add(f"egrul-{key}-{r['id']}", "Registre russe (EGRUL)", key, "war", "Registre russe des sociétés", m,
+                ("curation/egrul_curation.json", [key, "confirm"]), ("curation/egrul_curation.json", [key, "reject"]),
+                f"https://www.opensanctions.org/entities/{r['id']}/")
+
+    order = ["Sanctions", "War & Sanctions", "Registre russe (EGRUL)", "Wikidata", "Offshore Leaks"]
     props.sort(key=lambda p: (order.index(p["cat"]), p["_rank"]))
     for p in props:
         p.pop("_rank")
     if props:
-        cor.setdefault("lots", {})[f"verifier-{today}"] = {"proposals": props}
+        cor.setdefault("lots", {}).setdefault(f"verifier-{today}", {"proposals": []})["proposals"].extend(props)   # même jour : on complète le lot
         CORRECTIONS.write_text(json.dumps(cor, ensure_ascii=False, indent=2) + "\n", "utf-8")
     from collections import Counter
     print(f"✓ correspondances à vérifier : {len(props)} nouvelle(s)", dict(Counter(p["cat"] for p in props)))

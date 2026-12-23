@@ -1,0 +1,53 @@
+name: Rappel de curation
+
+# Toutes les deux semaines, le jeudi soir (heure des Samoa) après le relevé du jeudi : ouvre un
+# ticket « Curation du … » assigné au propriétaire du dépôt (GitHub envoie un e-mail), avec le
+# nombre de propositions à trancher et un lien direct vers chaque lot de corriger.html.
+on:
+  schedule:
+    - cron: "17 5 * * 4"
+  workflow_dispatch:
+    inputs:
+      forcer:
+        description: "Envoyer le rappel même une semaine impaire"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  rappel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Semaine du rappel ?
+        id: w
+        run: |
+          # Une semaine sur deux (semaines ISO paires), sauf lancement manuel
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ $(( 10#$(date -u +%V) % 2 )) -eq 0 ]; then
+            echo "go=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "Semaine impaire : pas de rappel."
+          fi
+      - uses: actions/checkout@v5
+        if: steps.w.outputs.go == '1'
+      - name: Ouvrir le ticket de rappel
+        if: steps.w.outputs.go == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          set -e
+          TOTAL=$(python3 scripts/curation_reminder.py --out /tmp/rappel.md)
+          gh label create rappel --color 0E8A16 --description "Rappel de curation" --force >/dev/null
+          # L'ancien rappel est fermé : un seul rappel ouvert à la fois
+          for n in $(gh issue list --state open --label rappel --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Remplacé par le rappel du $(date -u +%d/%m/%Y)."
+          done
+          if [ "$TOTAL" = "0" ]; then
+            echo "Rien à trancher : pas de rappel."
+            exit 0
+          fi
+          gh issue create --title "Curation du $(date -u +%d/%m/%Y) : $TOTAL point(s) à trancher" \
+            --label rappel --assignee "$OWNER" --body-file /tmp/rappel.md
