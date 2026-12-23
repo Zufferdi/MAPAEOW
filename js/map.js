@@ -158,7 +158,7 @@ const state = {
     dateRange: null,        // primary range
     dateRange2: null,       // for compare mode
   },
-  layers: { heat: true, markers: true, links: false, cats: true, gold: false, forest: false },
+  layers: { heat: true, markers: true, links: false, cats: true, gold: false, forest: false, incidents: false },
   focusGroup: null,       // vue d'une seule enquête (groupe de traductions)
   showCountries: false,   // pays atténués par défaut, toggle dans la filterbar
   selectedPlaceId: null,
@@ -184,6 +184,8 @@ let heatLayer = null;
 let markerLayer;
 let linkLayer;
 let goldLayer;
+let incidentsLayer = null;  // incidents armés UCDP (data/ucdp.json)
+let UCDP = null;
 let forestLayer = null;   // perte de couvert forestier (Global Forest Watch), créée à la demande
 let forestYears = '';
 let GOLD = null;
@@ -247,6 +249,7 @@ function readUrlState() {
     state.layers.cats = ls.includes('cats');
     state.layers.gold = ls.includes('gold');
     state.layers.forest = ls.includes('forest');
+    state.layers.incidents = ls.includes('incidents');
   }
   if (params.has('inv')) state.focusGroup = params.get('inv');
   // Vue imposée (pages par pays) : « vue=lat,lng,zoom »
@@ -280,7 +283,8 @@ function writeUrlState() {
     if (state.layers.cats) layers.push('cats');
     if (state.layers.gold) layers.push('gold');
     if (state.layers.forest) layers.push('forest');
-    const defaultLayers = state.layers.heat && state.layers.markers && !state.layers.links && state.layers.cats && !state.layers.gold && !state.layers.forest;
+    if (state.layers.incidents) layers.push('incidents');
+    const defaultLayers = state.layers.heat && state.layers.markers && !state.layers.links && state.layers.cats && !state.layers.gold && !state.layers.forest && !state.layers.incidents;
     if (!defaultLayers) params.set('layers', layers.join(','));
     if (state.showCountries) params.set('countries', '1');
     if (state.sidebarTab === 'stats') params.set('tab', 'stats');
@@ -402,6 +406,7 @@ function initMap() {
   markerLayer = L.layerGroup().addTo(map);
   linkLayer = L.layerGroup();
   goldLayer = L.layerGroup();
+  incidentsLayer = L.layerGroup();
   map.on('click', (e) => {
     if (!e.originalEvent.target.closest('.leaflet-marker-icon')) {
       clearSelection();
@@ -917,6 +922,55 @@ function renderGold() {
   }
 }
 
+// ─── Couche « Incidents » : UCDP (Uppsala), événements de violence armée ─────────────
+// Événements où un camp, la dyade ou le titre de la source cite Wagner, l'Africa Corps ou des
+// forces russes (scripts/fetch_ucdp.py). Filtrés par la période choisie sur la frise.
+const UCDP_TYPE = { state: 'incident_state', nonstate: 'incident_nonstate', onesided: 'incident_onesided' };
+function renderIncidents() {
+  const btn = document.getElementById('incidents-btn');
+  if (btn) btn.hidden = !UCDP;
+  const legend = document.getElementById('legend-incidents');
+  if (!incidentsLayer) return;
+  incidentsLayer.clearLayers();
+  if (!UCDP || !state.layers.incidents) {
+    if (map.hasLayer(incidentsLayer)) map.removeLayer(incidentsLayer);
+    if (legend) legend.style.display = 'none';
+    return;
+  }
+  if (!map.hasLayer(incidentsLayer)) incidentsLayer.addTo(map);
+  const [d0, d1] = state.filters.dateRange || ['0000', '9999'];
+  const evs = UCDP.events.filter(e => e.date >= d0 && e.date <= d1);
+  const lang = CURRENT_LANG === 'en' ? 'en-GB' : 'fr-FR';
+  const countries = (UCDP._meta && UCDP._meta.countries) || {};
+  for (const e of evs) {
+    const r = 3 + Math.min(14, Math.sqrt(e.deaths || 0) * 1.6);
+    const civ = e.type === 'onesided';
+    const m = L.circleMarker([e.lat, e.lng], {
+      radius: r, color: civ ? '#ff4d6d' : '#ff9f43', weight: 1, opacity: 0.9,
+      fillColor: civ ? '#ff4d6d' : '#ff9f43', fillOpacity: 0.35, className: 'ucdp-incident',
+    });
+    const c = countries[e.country_id] || [];
+    const where = [e.where, CURRENT_LANG === 'en' ? c[1] : c[0]].filter(Boolean).join(' · ');
+    const dates = e.date_end && e.date_end !== e.date
+      ? `${new Date(e.date).toLocaleDateString(lang)} – ${new Date(e.date_end).toLocaleDateString(lang)}`
+      : new Date(e.date).toLocaleDateString(lang);
+    m.bindTooltip(`<strong>${escapeHtml(dates)}</strong>
+      <div class="meta">${escapeHtml(where)}</div>
+      <div class="meta">${escapeHtml(t(UCDP_TYPE[e.type] || 'incident_state'))} : ${escapeHtml(e.side_a)} / ${escapeHtml(e.side_b)}</div>
+      <div class="meta">${escapeHtml(t('incident_deaths'))} : ${e.deaths}${e.deaths_civilians ? ` (${escapeHtml(t('incident_civilians'))} : ${e.deaths_civilians})` : ''}</div>
+      <div class="meta">UCDP ${e.source === 'candidate' ? escapeHtml(t('incident_provisional')) : 'GED'} ${escapeHtml(e.version || '')}${e.precision > 2 ? ' · ' + escapeHtml(t('incident_approx')) : ''}</div>`, { sticky: true });
+    m.addTo(incidentsLayer);
+  }
+  if (legend) {
+    legend.style.display = '';
+    const deaths = evs.reduce((s, e) => s + (e.deaths || 0), 0);
+    document.getElementById('legend-incidents-text').innerHTML =
+      `<span class="legend-incident-dot"></span>${evs.length} ${escapeHtml(t('incident_events'))} · ${deaths.toLocaleString(lang)} ${escapeHtml(t('incident_deaths_total'))}`
+      + `<div class="legend-gold-note"><span class="legend-incident-dot civ"></span>${escapeHtml(t('incident_onesided'))}</div>`
+      + `<div class="legend-gold-note">${escapeHtml(t('incident_note'))} <a href="https://ucdp.uu.se/" target="_blank" rel="noopener">UCDP</a></div>`;
+  }
+}
+
 // ─── Couche « Déforestation » : Global Forest Watch (UMD tree cover loss) ─────────
 // Tuiles publiques de GFW, où chaque pixel code l'année de la perte (bleu = année − 2000)
 // et son intensité (rouge). On ne dessine que les pertes des années choisies sur la frise
@@ -1211,6 +1265,7 @@ function render() {
   renderLinks(places);
   renderGold();
   renderForest();
+  renderIncidents();
   renderStats(places, validArticleIds);
   renderFilterBar();
   renderTopPlaces(places);

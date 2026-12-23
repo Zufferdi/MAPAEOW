@@ -369,6 +369,7 @@
           <button data-layer="links"><span class="tick"></span><span data-i18n="layer_links">Liens</span><kbd>L</kbd></button>
           <div class="layers-panel-title" data-i18n="layers_context">Contexte</div>
           <button data-layer="gold" id="gold-btn" hidden data-i18n-title="layer_gold_title" title="Flux d'or déclarés (UN Comtrade)"><span class="tick"></span><span data-i18n="layer_gold">Or</span><small data-i18n="layer_gold_src">UN Comtrade</small></button>
+          <button data-layer="incidents" id="incidents-btn" hidden data-i18n-title="layer_incidents_title" title="Incidents armés impliquant Wagner, l'Africa Corps ou des forces russes (UCDP)"><span class="tick"></span><span data-i18n="layer_incidents">Incidents</span><small>UCDP</small></button>
           <button data-layer="forest" id="forest-btn" data-i18n-title="layer_forest_title" title="Perte de couvert forestier (Global Forest Watch)"><span class="tick"></span><span data-i18n="layer_forest">Déforestation</span><small>Global Forest Watch</small></button>
         </div>
       </div>
@@ -424,6 +425,10 @@
           <button class="legend-toggle" id="legend-toggle" aria-label="Replier" data-i18n-aria="aria_collapse">−</button>
         </div>
         <div class="legend-body">
+          <div class="legend-section" id="legend-incidents" style="display:none">
+            <div class="legend-section-label" data-i18n="legend_incidents">Incidents armés (UCDP)</div>
+            <div class="legend-gold-text" id="legend-incidents-text"></div>
+          </div>
           <div class="legend-section" id="legend-forest" style="display:none">
             <div class="legend-section-label" data-i18n="legend_forest">Perte de couvert forestier (Global Forest Watch)</div>
             <div class="legend-gold-text" id="legend-forest-text"></div>

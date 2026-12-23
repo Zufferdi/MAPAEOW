@@ -347,6 +347,18 @@ jobs:
             python -u scripts/fetch_gold.py
           fi
 
+      - name: Incidents armés (UCDP → data/ucdp.json)
+        # Mercredi (sources), ou si le fichier n'existe pas encore. Sans le secret UCDP_TOKEN,
+        # ne fait rien. Non bloquant.
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          UCDP_TOKEN: ${{ secrets.UCDP_TOKEN }}
+        run: |
+          if [[ "$TACHES" == *sources* ]] || [ ! -f data/ucdp.json ]; then
+            python -u scripts/fetch_ucdp.py
+          fi
+
       - name: Pages par pays (pays/*.html)
         continue-on-error: true
         run: python -u scripts/build_country_pages.py
@@ -407,6 +419,7 @@ jobs:
           [ -d sources ] && git add sources/
           [ -f data/etat.json ] && git add data/etat.json
           [ -f data/or.json ] && git add data/or.json
+          [ -f data/ucdp.json ] && git add data/ucdp.json
           [ -d pays ] && git add -A pays/
           [ -f data/pays.json ] && git add data/pays.json
           [ -f revue/controles.md ] && git add revue/controles.md

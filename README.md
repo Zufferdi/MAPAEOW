@@ -11,7 +11,7 @@ chaque semaine.
 
 | Page | Pour quoi faire |
 |---|---|
-| [Carte](https://zufferdi.github.io/MAPAEOW/) | lieux des enquêtes, frise, couches (or, déforestation, réseau), visites guidées |
+| [Carte](https://zufferdi.github.io/MAPAEOW/) | lieux des enquêtes, frise, couches (or, déforestation, incidents armés, réseau), visites guidées |
 | [Index des entités](https://zufferdi.github.io/MAPAEOW/entities/) | fiche de chaque personne ou organisation : note, relations, sanctions, chronologie |
 | [Chemin](https://zufferdi.github.io/MAPAEOW/entities/chemin.html) | relier deux acteurs par leurs relations établies |
 | [Pays](https://zufferdi.github.io/MAPAEOW/pays/) | une page par pays (enquêtes, acteurs, lieux) |
@@ -32,14 +32,14 @@ reconstruit carte, index, pages par pays et export :
 |---|---|
 | Lundi | nouveaux articles d'AEOW, résumés IA, traductions anglaises |
 | Mardi | sanctions (OpenSanctions), Wikidata, War & Sanctions, Offshore Leaks, registre russe |
-| Mercredi | rapports de l'ONU, flux d'or (UN Comtrade) |
+| Mercredi | rapports de l'ONU, flux d'or (UN Comtrade), incidents armés (UCDP) |
 | Jeudi | archives Wayback, contrôles de cohérence, fiches à relire |
 
 À chaque modification, `validate.yml` vérifie les fichiers de données et ouvre chaque page du site
 (test de fumée) : une erreur bloque avant publication.
 
 **Secrets du dépôt** (Settings → Secrets → Actions) : `ANTHROPIC_API_KEY` (résumés et
-traductions), `OPENSANCTIONS_API_KEY` (facultatif : registre russe des sociétés).
+traductions), `UCDP_TOKEN` (couche Incidents), `OPENSANCTIONS_API_KEY` (facultatif : registre russe des sociétés).
 
 ## Ce qu'il reste à faire à la main
 
@@ -79,7 +79,8 @@ traductions), `OPENSANCTIONS_API_KEY` (facultatif : registre russe des société
   ([renseignement militaire ukrainien](https://war-sanctions.gur.gov.ua/)), [ICIJ Offshore Leaks](https://offshoreleaks.icij.org) (ODbL)
 - Rapports des groupes d'experts de l'[ONU](https://documents.un.org) ; flux d'or
   [UN Comtrade](https://comtradeplus.un.org) ; déforestation Hansen / UMD via
-  [Global Forest Watch](https://www.globalforestwatch.org) (CC BY 4.0)
+  [Global Forest Watch](https://www.globalforestwatch.org) (CC BY 4.0) ; incidents armés
+  [UCDP, Université d'Uppsala](https://ucdp.uu.se) (Sundberg & Melander 2013)
 - Extraction : [spaCy](https://spacy.io), [pdfplumber](https://github.com/jsvine/pdfplumber),
   [RapidFuzz](https://github.com/rapidfuzz/RapidFuzz) ; résumés et traductions : Claude (Anthropic)
 - Polices : Instrument Serif, Manrope, JetBrains Mono (Google Fonts)
