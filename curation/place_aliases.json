@@ -64,8 +64,8 @@
     "Sevare": "Sévaré",
     "Severe": "Sévaré",
     "Bamako Mali": "Bamako",
-    "Tin-Zaouatene": "Tin Zaouaten",
-    "Tin Zaouatene": "Tin Zaouaten",
+    "Tin-Zaouatene": "Tin Zaouatine",
+    "Tin Zaouatene": "Tin Zaouatine",
     "Gouni": "Gouni-Habé",
     "Gouni Habé": "Gouni-Habé",
     "la Chine": "Chine",
@@ -151,8 +151,6 @@
     "ukraine": "Ukraine",
     "Region Mopti": "Mopti",
     "Méditerranée": "Mer Méditerranée",
-    "Bois Rouge": "Bangui",
-    "bois rouge": "Bangui",
     "Georgia": "Géorgie",
     "Géorgie": "Géorgie",
     "the Middle East": "Moyen-Orient",
@@ -181,7 +179,17 @@
     "Мали": "Mali",
     "Амачач": "Amachach",
     "лагере Амачач": "Amachach",
-    "Anefis": "Anéfis"
+    "Anefis": "Anéfis",
+    "Ghardabiya": "Qardabiyah",
+    "Gardabya": "Qardabiyah",
+    "Tin Zaouaten": "Tin Zaouatine",
+    "Tin Za Ouatine": "Tin Zaouatine",
+    "Tinzaouaten": "Tin Zaouatine",
+    "Rostov": "Rostov-sur-le-Don",
+    "Uzbekistan": "Ouzbékistan",
+    "Taiwan": "Taïwan",
+    "Goni Habé": "Gouni-Habé",
+    "Goni-Habé": "Gouni-Habé"
   },
   "blacklist": [
     "afp",
@@ -332,12 +340,14 @@
     "francais",
     "le monde",
     "russian",
-    "серия"
+    "серия",
+    "bois rouge",
+    "golfe"
   ],
   "overrides": {
     "Moyen-Orient": {
-      "lat": 29.0,
-      "lng": 41.0,
+      "lat": 29,
+      "lng": 41,
       "country": "—"
     },
     "Gaza": {
@@ -406,8 +416,8 @@
       "country": "Émirats arabes unis"
     },
     "Qardabiyah": {
-      "lat": 31.16,
-      "lng": 16.68,
+      "lat": 31.06,
+      "lng": 16.61,
       "country": "Libye"
     },
     "Le Caire": {
@@ -416,13 +426,13 @@
       "country": "Égypte"
     },
     "Asie": {
-      "lat": 45.0,
-      "lng": 90.0,
+      "lat": 45,
+      "lng": 90,
       "country": "—"
     },
     "Donbass": {
-      "lat": 48.0,
-      "lng": 38.0,
+      "lat": 48,
+      "lng": 38,
       "country": "Ukraine"
     },
     "Golfe": {
@@ -436,18 +446,18 @@
       "country": "Tchad"
     },
     "Nampala": {
-      "lat": 14.86,
-      "lng": -5.69,
+      "lat": 15.28,
+      "lng": -5.55,
       "country": "Mali"
     },
     "Serma": {
-      "lat": 14.5,
-      "lng": -1.4,
+      "lat": 14.86,
+      "lng": -2.26,
       "country": "Mali"
     },
     "Moura": {
-      "lat": 14.65,
-      "lng": -4.68,
+      "lat": 14.33,
+      "lng": -4.6,
       "country": "Mali"
     },
     "Genève": {
@@ -526,14 +536,49 @@
       "country": "Éthiopie"
     },
     "Arctique": {
-      "lat": 76.0,
-      "lng": 40.0,
+      "lat": 76,
+      "lng": 40,
       "country": "—"
     },
     "Palma": {
       "lat": -10.7766,
       "lng": 40.4797,
       "country": "Mozambique"
+    },
+    "Jufra": {
+      "lat": 29.2,
+      "lng": 16,
+      "country": "Libye"
+    },
+    "Ménaka": {
+      "lat": 15.92,
+      "lng": 2.4,
+      "country": "Mali"
+    },
+    "Ivato": {
+      "lat": -18.8,
+      "lng": 47.48,
+      "country": "Madagascar"
+    },
+    "Tin Zaouatine": {
+      "lat": 19.96,
+      "lng": 2.92,
+      "country": "Mali"
+    },
+    "Rostov-sur-le-Don": {
+      "lat": 47.22,
+      "lng": 39.72,
+      "country": "Russie"
+    },
+    "Ouzbékistan": {
+      "lat": 41.32,
+      "lng": 63.95,
+      "country": "Ouzbékistan"
+    },
+    "Taïwan": {
+      "lat": 23.97,
+      "lng": 120.98,
+      "country": "Taïwan"
     }
   }
 }

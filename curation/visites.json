@@ -7,8 +7,8 @@
       "etapes": [
         {"place": "bangui", "fr": "Centrafrique, premier laboratoire : des sociétés-écrans (Lobaye Invest, Midas Resources, Diamville) gèrent or, diamants et bois.", "en": "Central African Republic, the first laboratory: front companies (Lobaye Invest, Midas Resources, Diamville) handle gold, diamonds and timber."},
         {"place": "lobaye", "fr": "La Lobaye : concessions minières et forestières de la galaxie Prigojine.", "en": "Lobaye: mining and forestry concessions of the Prigozhin galaxy."},
-        {"place": "khartoum", "fr": "Soudan : Meroe Gold, détenue à 99 % par Mikhaïl Potepkine (M-Invest), vitrine de l'or russe.", "en": "Sudan: Meroe Gold, 99% owned by Mikhail Potepkin (M-Invest), the showcase of Russian gold."},
-        {"place": "gao", "fr": "Nord du Mali : en février 2024, Wagner et les FAMa prennent la mine d'or d'Intahaka, à 80 km de Gao.", "en": "Northern Mali: in February 2024, Wagner and the FAMa seize the Intahaka gold mine, 80 km from Gao."},
+        {"place": "khartoum", "fr": "Soudan : Meroe Gold, filiale de M-Invest (Prigojine), dirigée sur place par Mikhaïl Potepkine, vitrine de l'or russe.", "en": "Sudan: Meroe Gold, a subsidiary of Prigozhin's M-Invest run locally by Mikhail Potepkin, the showcase of Russian gold."},
+        {"place": "gao", "fr": "Nord du Mali : en février 2024, Wagner et les FAMa prennent la mine d'or d'Intahaka, dans la région de Gao.", "en": "Northern Mali: in February 2024, Wagner and the FAMa seize the Intahaka gold mine in the Gao region."},
         {"place": "dubai", "fr": "Dubaï : débouché d'une grande partie de l'or extrait au Sahel.", "en": "Dubai: where much of the gold mined in the Sahel ends up."}
       ]
     },
@@ -19,7 +19,7 @@
         {"place": "moscou", "fr": "Juin 2023, mutinerie ; août 2023, mort de Prigojine. Le ministère de la Défense et le GRU reprennent le dispositif.", "en": "June 2023, mutiny; August 2023, Prigozhin's death. The Defence Ministry and the GRU take over."},
         {"place": "molkino", "fr": "Molkino : camp d'entraînement de Wagner, voisin d'une brigade de forces spéciales du GRU.", "en": "Molkino: Wagner's training camp, next to a GRU special forces brigade."},
         {"place": "benghazi", "fr": "Libye : dès août 2023, Iounous-bek Evkourov négocie l'après-Wagner avec le maréchal Haftar.", "en": "Libya: from August 2023, Yunus-Bek Yevkurov negotiates the post-Wagner era with Marshal Haftar."},
-        {"place": "bamako", "fr": "Mali : Africa Corps, environ 2 500 hommes, prend le relais auprès de la junte.", "en": "Mali: Africa Corps, about 2,500 men, takes over alongside the junta."},
+        {"place": "bamako", "fr": "Mali : Africa Corps, environ 2 000 à 2 500 hommes, prend le relais auprès de la junte.", "en": "Mali: Africa Corps, about 2,000 to 2,500 men, takes over alongside the junta."},
         {"place": "niamey", "fr": "Niger : en janvier 2026, l'attaque de l'aéroport révèle la présence d'Africa Corps.", "en": "Niger: in January 2026, the airport attack reveals Africa Corps' presence."}
       ]
     },
@@ -27,7 +27,7 @@
       "id": "libye",
       "titre": {"fr": "La Libye, plateforme logistique", "en": "Libya, the logistics hub"},
       "etapes": [
-        {"place": "tripoli", "fr": "Avril 2019 : Wagner participe à l'offensive de l'ANL du maréchal Haftar sur Tripoli.", "en": "April 2019: Wagner takes part in Marshal Haftar's LNA offensive on Tripoli."},
+        {"place": "tripoli", "fr": "Avril 2019 : offensive de l'ANL du maréchal Haftar sur Tripoli ; Wagner rejoint le front à l'automne 2019.", "en": "April 2019: Marshal Haftar's LNA launches its offensive on Tripoli; Wagner joins the front in autumn 2019."},
         {"place": "jufra", "fr": "Al-Joufra : base aérienne au centre du dispositif russe en Libye.", "en": "Al-Jufra: an air base at the heart of Russia's set-up in Libya."},
         {"place": "benghazi", "fr": "Benghazi et la base d'Al Khadim : étape de transit vers la Centrafrique et le Soudan.", "en": "Benghazi and the Al Khadim air base: a transit stop towards the Central African Republic and Sudan."},
         {"place": "tobrouk", "fr": "Tobrouk : la façade maritime de « l'objectif Méditerranée » de Moscou.", "en": "Tobruk: the seafront of Moscow's \"Mediterranean objective\"."},

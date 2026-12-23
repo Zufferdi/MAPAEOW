@@ -344,8 +344,9 @@
       "the 'Wagner Group'",
       "Wagner/Prigozhin"
     ],
-    "notes": "Groupe paramilitaire russe fondé par Yevgeny Prigojine, actif en Syrie, Libye, Mali, Centrafrique, Soudan, Ukraine. Officiellement dissous après la mort de Prigojine en 2023, ses éléments ont été réorganisés sous l'Africa Corps.",
-    "name_en": "Wagner Group"
+    "notes": "Groupe paramilitaire russe fondé par Evgueni Prigojine, actif en Syrie, en Libye, au Mali, en Centrafrique, au Soudan et en Ukraine. Après la mutinerie et la mort de Prigojine en 2023, ses activités africaines sont reprises en grande partie par l'Africa Corps ; il quitte le Mali en juin 2025 mais reste présent en Centrafrique.",
+    "name_en": "Wagner Group",
+    "verifie": "2026-12-23"
   },
   "evgeny prigozhin": {
     "keep": true,
@@ -368,7 +369,8 @@
       "Eugène Prigojine"
     ],
     "notes": "Fondateur de Wagner Group et de Concord Catering. Architecte de l'Internet Research Agency (Olgino). Mort dans un crash d'avion le 23 août 2023, deux mois après sa mutinerie contre le commandement militaire russe.",
-    "name_en": "Yevgeny Prigozhin"
+    "name_en": "Yevgeny Prigozhin",
+    "deceased": "2023-08-23"
   },
   "pavel prigozhin": {
     "keep": true,
@@ -405,7 +407,8 @@
       "African Corps",
       "the Africa Corps"
     ],
-    "notes": "Force paramilitaire russe créée fin 2023 sous la tutelle du ministère de la Défense et du GRU pour reprendre les opérations africaines de Wagner (Mali, Burkina Faso, Niger, Centrafrique, Libye)."
+    "notes": "Force expéditionnaire russe créée fin 2023 sous la tutelle du ministère de la Défense et du GRU pour reprendre les opérations africaines de Wagner (Mali, Burkina Faso, Niger, Centrafrique, Libye). Sanctionnée par le Royaume-Uni en novembre 2024.",
+    "verifie": "2026-12-23"
   },
   "ministere de la defense russe": {
     "keep": true,
@@ -439,7 +442,8 @@
       "Africa Politologie",
       "Politology"
     ],
-    "notes": "Société écran liée à l'écosystème Prigojine / Concord, active en Centrafrique et au Mali pour des opérations d'influence."
+    "notes": "Structure d'influence née dans l'écosystème Prigojine, active en Centrafrique, au Mali et dans une trentaine de pays ; passée sous le contrôle du SVR après 2023. Sanctionnée par le Trésor américain.",
+    "verifie": "2026-12-23"
   },
   "lobaye invest": {
     "keep": true,
@@ -494,7 +498,8 @@
       "Goita",
       "Assimi Goïta"
     ],
-    "notes": "Chef de la junte militaire malienne issue du coup d'État de 2020, président de la transition."
+    "notes": "Chef de la junte militaire malienne issue du coup d'État de 2020, président de la transition ; cumule le portefeuille de la Défense depuis avril 2026.",
+    "verifie": "2026-12-23"
   },
   "touadera": {
     "keep": true,
@@ -537,7 +542,8 @@
       "Maréchal Haftar",
       "maréchal Haftar –"
     ],
-    "notes": "Maréchal libyen, commandant de l'Armée nationale libyenne (LNA) basée en Cyrénaïque, allié des forces russes en Libye."
+    "notes": "Maréchal libyen, commandant de l'Armée nationale libyenne (ANL) basée en Cyrénaïque, allié des forces russes en Libye ; délègue progressivement le commandement à son fils Saddam depuis 2025.",
+    "verifie": "2026-12-23"
   },
   "dimitri sytyi": {
     "keep": true,
@@ -553,7 +559,8 @@
       "Dmitri Syty",
       "Syty"
     ],
-    "notes": "Cadre de l'écosystème Prigojine en Centrafrique, responsable d'Africa Politology et de la Russian House à Bangui."
+    "notes": "Cadre historique de l'écosystème Wagner en Centrafrique, directeur de la Maison russe de Bangui ; sanctionné par l'UE, le Royaume-Uni et les États-Unis.",
+    "verifie": "2026-12-23"
   },
   "mali": {
     "keep": false
@@ -574,7 +581,8 @@
     "aliases": [
       "Kémi Seba"
     ],
-    "notes": "Activiste panafricaniste pro-russe, conseiller de plusieurs juntes ouest-africaines, basé à Moscou depuis 2024."
+    "notes": "Activiste panafricaniste pro-russe, proche de plusieurs juntes ouest-africaines ; déchu de la nationalité française en 2024, visé par un mandat d'arrêt du Bénin (décembre 2025) et arrêté en Afrique du Sud en avril 2026.",
+    "verifie": "2026-12-23"
   },
   "africa initiative": {
     "keep": true,
@@ -1143,7 +1151,8 @@
     "aliases": [
       "RYBAR"
     ],
-    "notes": "Chaîne Telegram pro-russe d'analyses militaires (700 000+ abonnés). Reflète et amplifie les positions du ministère de la Défense et des forces Wagner."
+    "notes": "Chaîne Telegram pro-russe d'analyses militaires, qui reflète et amplifie les positions du ministère de la Défense et des forces Wagner ; sanctionnée par le Royaume-Uni.",
+    "verifie": "2026-12-23"
   },
   "jnim": {
     "keep": true,
@@ -1202,14 +1211,15 @@
     "keep": true,
     "type": "ORG",
     "canonical_name": "Front de libération de l'Azawad (FLA)",
-    "notes": "Coalition séparatiste touarègue du nord du Mali, dirigée par Alghabass Ag Intallah, en conflit ouvert avec la junte et ses partenaires russes ; elle inflige à Wagner la défaite de Tin Zaouatine (juillet 2024) et mène avec le JNIM les attaques d'avril 2026.",
+    "notes": "Coalition séparatiste touarègue du nord du Mali, dirigée par Alghabass Ag Intallah, issue en novembre 2024 du CSP-DPA, qui avait infligé à Wagner la défaite de Tin Zaouatine (juillet 2024) ; mène avec le JNIM les attaques d'avril 2026.",
     "name_en": "Azawad Liberation Front (FLA)",
     "aliases": [
       "front de libération de lazawad",
       "Front de Libération de l’Azawad",
       "Front de libération de l'Azawad (FLA)",
       "Azawad Liberation Front (FLA)"
-    ]
+    ],
+    "verifie": "2026-12-23"
   },
   "dirpa": {
     "keep": true,
@@ -1501,23 +1511,25 @@
     "detect": [
       "Chekalov",
       "Tchekalov"
-    ]
+    ],
+    "deceased": "2023-08-23"
   },
   "ivan maslov": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Ivan Maslov",
-    "notes": "Commandant de Wagner au Mali à partir de 2021 ; sanctionné par l'UE (février 2023) et par le Trésor américain (2023).",
+    "notes": "Commandant de Wagner au Mali à partir de 2021 ; sanctionné par l'UE (2023, puis 2025), le Royaume-Uni et les États-Unis.",
     "aliases": [
       "maslov",
       "Maslov"
-    ]
+    ],
+    "verifie": "2026-12-23"
   },
   "mikhail potepkin": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Mikhail Potepkin",
-    "notes": "Cadre Wagner / Prigojine au Soudan, géré M-Invest pour les opérations aurifères.",
+    "notes": "Cadre de l'écosystème Wagner / Prigojine au Soudan, a dirigé sur place M-Invest et Meroe Gold pour les opérations aurifères ; sanctionné par l'UE, le Royaume-Uni et les États-Unis.",
     "aliases": [
       "Mikhaïl Potepkine",
       "Potepkine",
@@ -1526,7 +1538,8 @@
     "detect": [
       "Potepkin",
       "Potepkine"
-    ]
+    ],
+    "verifie": "2026-12-23"
   },
   "evgeny primakov": {
     "keep": true,
@@ -1537,8 +1550,9 @@
       "Evgueni Primakov",
       "Yevgeny Primakov"
     ],
-    "notes": "Petit-fils de l'ancien Premier ministre russe Evgueni Primakov ; a dirigé Rossotrudnichestvo à partir de 2020 (présenté comme ancien chef de l'agence par l'UE en septembre 2026).",
-    "name_en": "Yevgeny Primakov"
+    "notes": "Petit-fils de l'ancien Premier ministre Evgueni Primakov ; a dirigé Rossotrudnichestvo de 2020 à son limogeage en avril 2026.",
+    "name_en": "Yevgeny Primakov",
+    "verifie": "2026-12-23"
   },
   "nathalie yamb": {
     "keep": true,
@@ -1570,7 +1584,8 @@
     "keep": true,
     "type": "ORG",
     "canonical_name": "Patriot Media",
-    "notes": "Holding média de Yevgeny Prigojine, regroupant RIA FAN ('Federal News Agency') et plusieurs sites de désinformation. Fermé après la mort de Prigojine en 2023."
+    "notes": "Holding média d'Evgueni Prigojine, regroupant RIA FAN (Agence fédérale d'information) et plusieurs sites de désinformation ; sa dissolution a été annoncée le 30 juin 2023, après la mutinerie.",
+    "verifie": "2026-12-23"
   },
   "sahel liberty news": {
     "keep": true,
@@ -1594,7 +1609,8 @@
     "keep": true,
     "type": "ORG",
     "canonical_name": "SANA News",
-    "notes": "Agence de presse officielle syrienne (Syrian Arab News Agency), propriété de l'État, principal canal de communication du régime Assad."
+    "notes": "Agence de presse officielle syrienne (Syrian Arab News Agency), propriété de l'État, principal canal de communication du régime Assad jusqu'à sa chute en décembre 2024.",
+    "verifie": "2026-12-23"
   },
   "agence malagasy de presse": {
     "keep": true,
@@ -1695,17 +1711,19 @@
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Boris Titov",
-    "notes": "Ombudsman des entrepreneurs russes auprès du Kremlin, lien entre milieux d'affaires russes et coopération économique avec les juntes africaines."
+    "notes": "Ombudsman des entrepreneurs russes auprès du Kremlin de 2012 à 2024, puis représentant spécial ; à la tête du comité d'amitié russo-chinois, il reçoit Xu Niansha en 2015.",
+    "verifie": "2026-12-23"
   },
   "oleg deripaska": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Oleg Deripaska",
-    "notes": "Oligarque russe, propriétaire de Rusal et En+. Sanctionné par l'OFAC en 2018, identifié dans plusieurs montages liés à Wagner et aux opérations d'influence russes.",
+    "notes": "Oligarque russe, fondateur de Rusal et d'En+ (participation réduite en 2019) ; sanctionné par l'OFAC en 2018 ; présenté comme financeur présumé de la SMP Redut.",
     "aliases": [
       "Deripaska",
       "deripaska"
-    ]
+    ],
+    "verifie": "2026-12-23"
   },
   "viktor bout": {
     "keep": true,
@@ -1794,11 +1812,12 @@
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Abdourahamane Tchiani",
-    "notes": "Général nigérien, chef de la junte militaire issue du coup d'État du 26 juillet 2023, président du Conseil National pour la Sauvegarde de la Patrie (CNSP).",
+    "notes": "Général nigérien, chef de la junte issue du coup d'État du 26 juillet 2023 (CNSP), investi président de la transition le 26 mars 2025.",
     "aliases": [
       "tiani",
       "Tiani"
-    ]
+    ],
+    "verifie": "2026-12-23"
   },
   "mikhail khodorkovsky": {
     "keep": true,
@@ -1840,12 +1859,14 @@
   "abbas djuma": {
     "keep": true,
     "canonical_name": "Abbas Djuma",
-    "notes": "Journaliste russe active sur Telegram (61 000 abonnés en août 2024), rémunérée par Africa Politology selon les archives internes ; sanctionnée par les États-Unis."
+    "notes": "Journaliste russe actif sur Telegram (61 000 abonnés en août 2024), rémunéré par Africa Politology selon les archives internes ; sanctionné par les États-Unis.",
+    "verifie": "2026-12-23"
   },
   "evgenya pavlova": {
-    "keep": true,
+    "keep": false,
     "canonical_name": "Evgenya Pavlova",
-    "notes": "Épouse de Denis Pavlov (née Merinova), a travaillé avec lui à Genève et occupé des fonctions administratives au sein de l'unité 35690 du FSB selon des bases de données russes."
+    "notes": "Épouse de Denis Pavlov (née Merinova), a travaillé avec lui à Genève et occupé des fonctions administratives au sein de l'unité 35690 du FSB selon des bases de données russes.",
+    "note_retrait": "Retiré de l'index public après l'audit : particulier (épouse de Denis Pavlov)."
   },
   "ilya savelyev": {
     "keep": true,
@@ -1959,7 +1980,8 @@
     "keep": true,
     "canonical_name": "Independent Patriots for Change",
     "type": "ORG",
-    "notes": "Parti d'opposition zambien, visé par une allégation de financement britannique diffusée dans le cadre des opérations d'influence étudiées : cité comme cible."
+    "notes": "Parti d'opposition namibien, visé par une allégation de financement britannique diffusée dans le cadre des opérations d'influence étudiées : cité comme cible.",
+    "verifie": "2026-12-23"
   },
   "recep tayyip erdoğan": {
     "keep": true,
@@ -2114,11 +2136,12 @@
   "maxim kukol": {
     "keep": true,
     "canonical_name": "Maxim Kukol",
-    "notes": "Militaire russe de 28 ans identifié derrière le compte « Arkan », dans l'enquête sur le redéploiement d'Africa Corps en Méditerranée.",
+    "notes": "Militaire russe identifié derrière le compte « Arkan », dans l'enquête sur le redéploiement d'Africa Corps en Méditerranée.",
     "aliases": [
       "Kukol",
       "kukol"
-    ]
+    ],
+    "verifie": "2026-12-23"
   },
   "alexander ivanov": {
     "keep": true,
@@ -2170,7 +2193,8 @@
   "bienvenu zokoué": {
     "keep": true,
     "canonical_name": "Bienvenu Zokoué",
-    "notes": "Directeur général de la police centrafricaine, interlocuteur régulier de Vitali Perfilev selon Jeune Afrique."
+    "notes": "Ancien directeur général de la police centrafricaine, interlocuteur régulier de Vitali Perfilev selon Jeune Afrique ; ministre de l'Intérieur en 2026.",
+    "verifie": "2026-12-23"
   },
   "henri wanzet-linguissara": {
     "keep": true,
@@ -2199,9 +2223,10 @@
     "notes": "Directeur officiel centrafricain de Diamville selon le registre du commerce, présenté comme prête-nom de Wagner."
   },
   "anastasie naneth yakoïma": {
-    "keep": true,
+    "keep": false,
     "canonical_name": "Anastasie Naneth Yakoïma",
-    "notes": "Directrice d'une société enregistrée le même jour que Diamville au registre centrafricain (mars 2019)."
+    "notes": "Directrice d'une société enregistrée le même jour que Diamville au registre centrafricain (mars 2019).",
+    "note_retrait": "Retiré de l'index public après l'audit : particulier (seul lien : une société enregistrée le même jour que Diamville)."
   },
   "stella kougue ibanga": {
     "keep": true,
@@ -2673,7 +2698,8 @@
   "ahoua don mello": {
     "keep": true,
     "canonical_name": "Ahoua Don Mello",
-    "notes": "Personnalité politique ivoirienne proche de Laurent Gbagbo, présentée comme vice-président des BRICS, soutien de réseaux pro-russes en Côte d'Ivoire."
+    "notes": "Personnalité politique ivoirienne, longtemps proche de Laurent Gbagbo (démis de ses fonctions au PPA-CI en juillet 2025), présentée comme vice-président des BRICS, soutien de réseaux pro-russes en Côte d'Ivoire.",
+    "verifie": "2026-12-23"
   },
   "mohamed dicko": {
     "keep": true,
@@ -2728,7 +2754,8 @@
   "elena branson": {
     "keep": true,
     "canonical_name": "Elena Branson",
-    "notes": "Russo-Américaine, fondatrice du réseau de compatriotes dont la branche américaine a fermé en 2021 ; accusée par le FBI en 2022 de travailler pour le GRU."
+    "notes": "Russo-Américaine, fondatrice du réseau de compatriotes dont la branche américaine a fermé en 2021 ; inculpée en mars 2022 aux États-Unis comme agente non déclarée du gouvernement russe (le rapport AEOW évoque le GRU).",
+    "verifie": "2026-12-23"
   },
   "mahamat issa ali": {
     "keep": true,
@@ -2745,11 +2772,12 @@
     "canonical_name": "GPCI (Groupe panafricain pour le commerce et l'investissement)",
     "name_en": "GPCI (Pan-African Group for Trade and Investment)",
     "type": "ORG",
-    "notes": "Important réseau d'influence médiatique russe en Afrique identifié par AEOW en février 2023 (sites coordonnés, mêmes adresses IP).",
+    "notes": "Groupe panafricain pour le commerce et l'investissement (GPCI), réseau d'influence médiatique pro-russe dirigé par Harouna Douamba, identifié par AEOW en février 2023 (sites coordonnés, mêmes adresses IP) ; sanctionné par l'UE.",
     "aliases": [
       "GPCI (Groupe panafricain pour le commerce et l'investissement)",
       "GPCI (Pan-African Group for Trade and Investment)"
-    ]
+    ],
+    "verifie": "2026-12-23"
   },
   "harouna douamba": {
     "keep": true,
@@ -2856,7 +2884,8 @@
   "saddam haftar": {
     "keep": true,
     "canonical_name": "Saddam Haftar",
-    "notes": "Fils du maréchal Khalifa Haftar, commandant d'une partie des forces de l'Armée nationale libyenne, partenaire de la présence russe."
+    "notes": "Fils du maréchal Khalifa Haftar ; nommé commandant en chef adjoint de l'Armée nationale libyenne en août 2025, il en devient la figure de commandement ; partenaire de la présence russe.",
+    "verifie": "2026-12-23"
   },
   "belqacem haftar": {
     "keep": true,
@@ -2904,10 +2933,12 @@
     "keep": true,
     "canonical_name": "Valerian Chouvaev",
     "name_en": "Valerian Shuvaev",
-    "notes": "Ambassadeur de Russie en Algérie, ancien numéro 2 au Yémen, en Irak, en Libye et au Maroc.",
+    "notes": "Ambassadeur de Russie en Algérie (2022-2024), mort en fonctions le 3 juillet 2024 ; auparavant ambassadeur au Maroc (2018-2022) et diplomate au Yémen, en Irak et en Libye.",
     "aliases": [
       "Valerian Chouvaev"
-    ]
+    ],
+    "deceased": "2024-07-03",
+    "verifie": "2026-12-23"
   },
   "hemetti": {
     "keep": true,
@@ -2916,8 +2947,10 @@
     "type": "PERSON",
     "notes": "Chef des Forces de soutien rapide soudanaises, ancien chef janjawid proche de la Russie, livré en armes depuis la Libye par Wagner en 2023.",
     "aliases": [
+      "Hemedti (Mohamed Hamdan Dagalo)",
       "Hemetti (Mohamed Hamdan Dagalo)",
-      "Hemedti (Mohamed Hamdan Dagalo)"
+      "Mohamed Hamdan Dagalo",
+      "Mohammad Hamdan Daglo Mousa"
     ]
   },
   "ahmed mohamed yahya hamed": {
@@ -3178,8 +3211,9 @@
   },
   "xiu niansha": {
     "keep": true,
-    "canonical_name": "Xiu Niansha",
-    "notes": "Président du conseil d'administration de China Poly Group, reçu à Pékin par Boris Titov en 2015."
+    "canonical_name": "Xu Niansha",
+    "notes": "Alors président du conseil d'administration de China Poly Group, reçu à Pékin par Boris Titov en 2015.",
+    "verifie": "2026-12-23"
   },
   "xu peng xu peng": {
     "keep": true,
@@ -3290,7 +3324,8 @@
   "valery zakharov": {
     "keep": true,
     "canonical_name": "Valery Zakharov",
-    "notes": "Ancien officier russe, conseiller du président Touadéra pour la sécurité intérieure, en contact direct avec les structures financières de Wagner en Centrafrique ; sanctionné par l'UE."
+    "notes": "Ancien officier russe, ancien conseiller du président Touadéra pour la sécurité, en contact direct avec les structures financières de Wagner en Centrafrique ; sanctionné par l'UE et les États-Unis.",
+    "verifie": "2026-12-23"
   },
   "m-invest": {
     "keep": true,
@@ -3331,7 +3366,8 @@
     "detect": [
       "Utkin",
       "Outkine"
-    ]
+    ],
+    "deceased": "2023-08-23"
   },
   "saber jendoubi": {
     "keep": false,
@@ -3817,7 +3853,9 @@
     "keep": true,
     "canonical_name": "Ibrahim Boubacar Keïta",
     "type": "PERSON",
-    "notes": "Président du Mali de 2013 à 2020, renversé par le coup d'État militaire d'août 2020."
+    "notes": "Président du Mali de 2013 à 2020, renversé par le coup d'État militaire d'août 2020 ; mort en janvier 2022.",
+    "deceased": "2022-01-16",
+    "verifie": "2026-12-23"
   },
   "synthesia": {
     "keep": true,
@@ -4065,7 +4103,8 @@
       "Mohamed Abdulsalam ash-Shukri",
       "Mohamed Abdulsalam al-Shukri"
     ],
-    "notes": "Gouverneur de la Banque centrale de Libye, sujet d'un mémo d'analyse rédigé par Africa Politology en octobre 2024 : cité comme cible d'étude, pas comme membre du réseau."
+    "notes": "Ancien vice-gouverneur de la Banque centrale de Libye, désigné gouverneur en 2024 dans une nomination contestée ; sujet d'un mémo d'analyse d'Africa Politology (octobre 2024) : cité comme cible d'étude, pas comme membre du réseau.",
+    "verifie": "2026-12-23"
   },
   "alexander zingman": {
     "keep": true,
@@ -4079,14 +4118,16 @@
     "type": "PERSON",
     "canonical_name": "Sadio Camara",
     "name_en": "Sadio Camara",
-    "notes": "Ministre malien de la Défense, interlocuteur clé de Moscou. Tué lors de l'offensive FLA/JNIM du 25 avril 2026."
+    "notes": "Ministre malien de la Défense (2020-2026), interlocuteur clé de Moscou ; tué lors de l'offensive FLA/JNIM du 25 avril 2026.",
+    "deceased": "2026-04-25",
+    "verifie": "2026-12-23"
   },
   "artur tevosyan": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Artur « Mirzoian » Tevosyan",
     "name_en": "Artur \"Mirzoian\" Tevosyan",
-    "notes": "Coordinateur de Politology en Centrafrique, chargé des médias. Né en 1998, a vécu en France ; utilise plusieurs identités (Arthur Mirzoian, Arthur Miroy, « Arthur Nerimbaud »).",
+    "notes": "Coordinateur de Politology en Centrafrique, chargé des médias ; utilise plusieurs identités (Arthur Mirzoian, Arthur Miroy, « Arthur Nerimbaud »).",
     "aliases": [
       "artur mirzoian tevosyan",
       "artur mirzoian",
@@ -4094,7 +4135,8 @@
       "arthur mirzoian",
       "arthur miroy",
       "arthur nerimbaud"
-    ]
+    ],
+    "verifie": "2026-12-23"
   },
   "rosneft": {
     "keep": true,
@@ -4247,7 +4289,8 @@
     "type": "PERSON",
     "canonical_name": "Manuel Adorni",
     "name_en": "Manuel Adorni",
-    "notes": "Porte-parole de la présidence argentine ; a annoncé en juin 2025 le démantèlement d'un réseau lié à Politology."
+    "notes": "Porte-parole de la présidence argentine, puis chef de cabinet des ministres (novembre 2025 – juin 2026) ; a annoncé en juin 2025 le démantèlement d'un réseau lié à Politology.",
+    "verifie": "2026-12-23"
   },
   "lev konstantinovich andriashvili": {
     "keep": true,
@@ -4268,14 +4311,16 @@
     "type": "PERSON",
     "canonical_name": "Dmitri Filatov",
     "name_en": "Dmitry Filatov",
-    "notes": "Cadre de Politology (analyste de projets spéciaux en 2025), soupçonné en interne d'être à l'origine de la fuite de documents."
+    "notes": "Cadre de Politology (analyste de projets spéciaux en 2025).",
+    "verifie": "2026-12-23"
   },
   "alexander molodiakov": {
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Alexandre Molodiakov",
     "name_en": "Alexander Molodiakov",
-    "notes": "Directeur de projet chez Politology, soupçonné en interne d'être à l'origine de la fuite de documents."
+    "notes": "Directeur de projet chez Politology.",
+    "verifie": "2026-12-23"
   },
   "zmei prigozhin": {
     "keep": true,
@@ -4450,7 +4495,8 @@
     "type": "PERSON",
     "canonical_name": "Ny Hasina Andriamanjato",
     "name_en": "Ny Hasina Andriamanjato",
-    "notes": "Ancien ministre malgache des Affaires étrangères, proche de l'ex-président Rajoelina, favorable au rapprochement avec la Russie."
+    "notes": "Ancien ministre malgache des Affaires étrangères, proche de l'ex-président Rajoelina ; nommé ambassadeur de Madagascar en Russie en mai 2026.",
+    "verifie": "2026-12-23"
   },
   "liva velondrazana": {
     "keep": true,
@@ -4526,7 +4572,8 @@
     "type": "PERSON",
     "canonical_name": "Faure Gnassingbé",
     "name_en": "Faure Gnassingbé",
-    "notes": "Président du Togo depuis 2005 ; visite d'État à Moscou en novembre 2025, tournant du rapprochement avec la Russie."
+    "notes": "Chef de l'État togolais de 2005 à 2025, puis Président du Conseil des ministres depuis mai 2025 ; visite d'État à Moscou en novembre 2025, tournant du rapprochement avec la Russie.",
+    "verifie": "2026-12-23"
   },
   "robert dussey": {
     "keep": true,
@@ -4590,7 +4637,8 @@
     "type": "ORG",
     "canonical_name": "UPC (Unité pour la paix en Centrafrique)",
     "name_en": "UPC (Union for Peace in the Central African Republic)",
-    "notes": "Groupe armé centrafricain dont Hassan Bouba a été le numéro deux."
+    "notes": "Union pour la paix en Centrafrique, groupe armé dont Hassan Bouba a été le numéro deux ; ses chefs ont annoncé sa dissolution en juillet 2025.",
+    "verifie": "2026-12-23"
   },
   "lra": {
     "keep": true,
@@ -5267,7 +5315,7 @@
     "type": "PERSON",
     "canonical_name": "Guennadi Timtchenko",
     "name_en": "Gennady Timchenko",
-    "notes": "Milliardaire russe proche de Vladimir Poutine, sous sanctions ; présenté dans « La Méthode Wagner » comme financeur de la SMP Redut, et à la tête de Stroytransgaz.",
+    "notes": "Milliardaire russe proche de Vladimir Poutine, sous sanctions ; principal actionnaire de Stroytransgaz (via Volga Group) ; présenté dans « La Méthode Wagner » comme financeur de la SMP Redut.",
     "aliases": [
       "Gennady Timchenko",
       "Guennadi Timtchenko",
@@ -5276,7 +5324,8 @@
     "detect": [
       "Gennady Timchenko",
       "Guennadi Timtchenko"
-    ]
+    ],
+    "verifie": "2026-12-23"
   },
   "anatoly karazi": {
     "keep": true,
@@ -5348,7 +5397,7 @@
     "type": "PERSON",
     "canonical_name": "Evgueni Zoubarev",
     "name_en": "Evgeny Zubarev",
-    "notes": "Directeur de Patriot Media, la holding médiatique de Prigojine ; a confirmé en 2023 l'existence de fermes à trolls depuis 2009.",
+    "notes": "Ancien directeur de Patriot Media, la holding médiatique de Prigojine fermée en juillet 2023 ; a confirmé en 2023 l'existence de fermes à trolls depuis 2009.",
     "aliases": [
       "Evgueni Zoubarev",
       "Evgeny Zubarev",
@@ -5358,7 +5407,8 @@
     "detect": [
       "Zoubarev",
       "Zubarev"
-    ]
+    ],
+    "verifie": "2026-12-23"
   },
   "megaline": {
     "keep": true,
@@ -5422,7 +5472,7 @@
     "type": "ORG",
     "canonical_name": "Stroytransgaz",
     "name_en": "Stroytransgaz",
-    "notes": "Société russe d'ingénierie des hydrocarbures dirigée par Guennadi Timtchenko, partenaire d'accords pétroliers et gaziers avec Damas.",
+    "notes": "Société russe d'ingénierie des hydrocarbures contrôlée par Guennadi Timtchenko (Volga Group), partenaire d'accords pétroliers et gaziers avec Damas.",
     "aliases": [
       "Stroytransgaz",
       "Stroïtransgaz"
@@ -5430,7 +5480,8 @@
     "detect": [
       "Stroytransgaz",
       "Stroïtransgaz"
-    ]
+    ],
+    "verifie": "2026-12-23"
   },
   "vadim gusev": {
     "keep": true,

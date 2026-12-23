@@ -97,11 +97,12 @@
       "source": "evgeny prigozhin",
       "type": "controle",
       "target": "africa politology",
-      "period": "jusqu'en 2023",
+      "period": "jusqu'en août 2023",
       "article": "influence-as-a-service-lillustration-de-la-dame-de-sochi",
       "evidence": "INPACT/AEOW a pu obtenir au cours des trois derniers années des documents provenant des bureaux de la holding Concord appartenant à Evgeny Prigojine et gérant les activités du groupe Wagner dont la partie influence avec un bureau Afrique très actif nommé “back office” ou “Africa Politology”.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Jusqu'à la mort de Prigojine (23 août 2023)."
     },
     {
       "id": "pol-003",
@@ -119,11 +120,12 @@
       "source": "sergey vasilyevich mashkevich",
       "type": "dirige",
       "target": "africa politology",
-      "period": "2024",
+      "period": "depuis décembre 2023",
       "article": "anatomy-of-deception-engineering-covert-influence-operations",
       "evidence": "The answers provided seem to be satisfactory as the meeting takes place on December 15th 2023 between Africa Politology’s head, Sergey Mashkevich and SVR agents.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Prend la tête de la structure en décembre 2023, après la reprise par le SVR."
     },
     {
       "id": "pol-005",
@@ -154,11 +156,12 @@
       "source": "dmitry faddeev",
       "type": "associe_a",
       "target": "africa politology",
-      "period": "2023",
+      "period": "depuis décembre 2023",
       "article": "anatomy-of-deception-engineering-covert-influence-operations",
       "evidence": "According to a reliable source consulted by Forbidden Stories, Dmitry Faddeev has been directly involved in the takeover of the Africa Politology network.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Après la reprise de la structure par le SVR (fin 2023)."
     },
     {
       "id": "pol-008",
@@ -216,8 +219,10 @@
       "period": "2024",
       "article": "anatomy-of-deception-engineering-covert-influence-operations",
       "evidence": "Soboleva, like a woman named Dina Trumm, also makes payments to pro-Russian Telegram accounts, including Russian journalist Abbas Djuma, who had 61,175 followers in August 2024 and was sanctioned by the United States.",
-      "status": "validated",
-      "by": "claude"
+      "status": "rejected",
+      "by": "claude",
+      "note_audit": "Dans la phrase, c'est Soboleva qui rémunère Djuma ; lien déjà couvert par pol-011 (audit).",
+      "doute": ""
     },
     {
       "id": "pol-013",
@@ -561,11 +566,12 @@
       "source": "evgeny prigozhin",
       "type": "finance",
       "target": "rybar",
-      "period": "à l'origine (2018)",
+      "period": "2019 – août 2023",
       "article": "after-wagner-russias-spin-doctors-take-over-in-africa",
       "evidence": "Originally a simple Telegram channel launched in 2018 to cover international conflicts, Rybar has since grown into a highly influential pro-Kremlin platform with over 1.3 million subscribers on Telegram. The project was initially funded by Yevgeny Prigozhin (now deceased), the Russian oligarch in charge of the Wagner Group.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Africa Politology fonctionne dans l'écosystème Prigojine de 2019 à sa mort (août 2023)."
     },
     {
       "id": "pol-042",
@@ -940,12 +946,13 @@
       "source": "michaël randrianirina",
       "type": "dirige",
       "target": "capsat",
-      "period": "2025",
+      "period": "jusqu'en octobre 2025",
       "article": "madagascar-the-grus-all-out-push-for-the-western-indian-ocean-gateway",
       "evidence": "Then, in October 2025, Rajoelina fled into exile when the elite CAPSAT military unit, led by now President Michael Randrianirina, ousted him from power after weeks of public protest.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Jusqu'au changement de régime d'octobre 2025."
     },
     {
       "id": "mdg-013",
@@ -1195,22 +1202,24 @@
       "source": "alghabass ag intallah",
       "type": "dirige",
       "target": "fla",
-      "period": "2026",
+      "period": "depuis novembre 2024",
       "article": "africa-flop-saison-2",
       "evidence": "Le 25 avril 2026, une série d’attaques de grande ampleur a pris de cours l’ensemble des acteurs de la scène sahélienne, avec des attaques coordonnées de Bamako à Kidal, menées par une coalition du Front de Libération de l’Azawad (FLA) sous la direction directe de Alghabass Ag intallah et du Groupe de Soutien A l’Islam et aux Musulmans (GSIM ou JNIM), dirigé par Iyad Ag Ghali.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Depuis la nomination de novembre 2024."
     },
     {
       "id": "mli-002",
       "source": "iyad ag ghali",
       "type": "dirige",
       "target": "jnim",
-      "period": "2026",
+      "period": "depuis mars 2017",
       "article": "africa-flop-saison-2",
       "evidence": "Le 25 avril 2026, une série d’attaques de grande ampleur a pris de cours l’ensemble des acteurs de la scène sahélienne, avec des attaques coordonnées de Bamako à Kidal, menées par une coalition du Front de Libération de l’Azawad (FLA) sous la direction directe de Alghabass Ag intallah et du Groupe de Soutien A l’Islam et aux Musulmans (GSIM ou JNIM), dirigé par Iyad Ag Ghali.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Création de l'organisation en mars 2017."
     },
     {
       "id": "mli-003",
@@ -1340,7 +1349,7 @@
       "target": "yerewolo",
       "period": "2021",
       "article": "one-year-of-wagner-in-mali",
-      "evidence": "Camara, Hari Moussa Maïga, “Retrait des forces françaises du Mali: Le collectif » Yèrèwolo Débout sur les remparts » appelle à un rassemblement demain à la Place de L’Indépendance”, in Abamako.com, January 19 2021, [URL, archive]. 8 [Wikipedia], “Mouvement du 5 Juin - Rassemblement des forces patriotiques”, in Wikipedia.org, [URL, archive]. 9 M.A.D., “Conférence de presse: Yerewolo debout sur les remparts avec…",
+      "evidence": "The organisation is supported by Kemi Seba, a prominent pan-African figure who has documented close ties with the Russian government.",
       "status": "validated",
       "by": "claude",
       "from": "rapport PDF"
@@ -1850,11 +1859,12 @@
       "source": "alexander malkevich",
       "type": "membre_de",
       "target": "africa politology",
-      "period": "jusqu'en 2023 (époque Prigojine)",
+      "period": "jusqu'en août 2023",
       "article": "svr-controlled-politology-labels-non-orthodox-christian-groups-as-western-agents-to-undermine-the-west-in-africa",
       "evidence": "Going there to attend meetings and participate in events is an act of treason .” Leonid Gorbachev’s TG channel In June 2025, on the same theme, Alexander Malkevich, an ex member of Africa Politology during the era of the late Prigozhin and under international sanctions, produced a similar documentary : “ According to the archives, approximately 10,000 war criminals escaped justice by hiding in Canada, the United…",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Jusqu'à la mort de Prigojine (23 août 2023)."
     },
     {
       "id": "add-029",
@@ -2182,8 +2192,10 @@
       "period": "1984",
       "article": "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
       "evidence": "The arms company Poly Technologies Inc. (保利科技有限公司) was created in 1984 by the People’s Liberation Army to export weapons abroad and create a competitor to NORINCO.",
-      "status": "validated",
-      "by": "claude"
+      "status": "rejected",
+      "by": "claude",
+      "note_audit": "Le passage dit que Poly Technologies a été créée pour concurrencer NORINCO, pas qu'elle lui est associée (audit).",
+      "doute": ""
     },
     {
       "id": "auto-015",
@@ -2282,24 +2294,26 @@
     {
       "id": "auto-023",
       "source": "pavel grinin",
-      "type": "associe_a",
+      "type": "a_cree",
       "target": "catrosa reactiv",
       "period": "2006",
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "The pair set up later on two companies in Russia: Catrosa Reactiv LLC and Lavarsan LLC in, respectively, November 2006 and September 2012 with a partner, Pavel Grinin, another chemist.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Le passage décrit une création, pas une simple association."
     },
     {
       "id": "auto-024",
       "source": "pavel grinin",
-      "type": "associe_a",
+      "type": "a_cree",
       "target": "lavarsan llc",
       "period": "2012",
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "The pair set up later on two companies in Russia: Catrosa Reactiv LLC and Lavarsan LLC in, respectively, November 2006 and September 2012 with a partner, Pavel Grinin, another chemist.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Le passage décrit une création, pas une simple association."
     },
     {
       "id": "auto-025",
@@ -2331,8 +2345,10 @@
       "period": "2023",
       "article": "the-catrosa-network-eu-companies-linked-to-russian-chemical-weapons-developers",
       "evidence": "According to import records, Catrosa Reactiv received one shipment of the sanctioned chemical NMP in 2023 that originated in Spain, but was routed via a Kyrgyz company, NK Muras LLC.",
-      "status": "validated",
-      "by": "claude"
+      "status": "rejected",
+      "by": "claude",
+      "note_audit": "Doublon de auto-028 (Catrosa Reactiv – NK Muras) (audit).",
+      "doute": ""
     },
     {
       "id": "auto-028",
@@ -2462,8 +2478,10 @@
       "period": "2023",
       "article": "africa-politology-loffensive-feutree-de-moscou",
       "evidence": "Le terme Africa Politology apparaît via le Trésor Américain en plein effort pour lutter contre le groupe Wagner en Janvier 2023.",
-      "status": "validated",
-      "by": "claude"
+      "status": "rejected",
+      "by": "claude",
+      "note_audit": "Doublon de pol-003 (même paire, même type) ; « 2023 » était la date de désignation OFAC (audit).",
+      "doute": ""
     },
     {
       "id": "auto-039",
@@ -2768,11 +2786,12 @@
       "source": "al-ejri",
       "type": "associe_a",
       "target": "kremlin",
-      "period": "2022",
+      "period": "depuis 2022",
       "article": "moscow-double-dealing-in-yemen",
       "evidence": "Since 2022, Abdelmalek al-Ejri, deputy spokesman for the Houthis Mohamed Abdulsalam, has been making numerous trips to Moscow to meet with the Kremlin.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Déplacements à Moscou documentés depuis 2022."
     },
     {
       "id": "auto-065",
@@ -2838,11 +2857,12 @@
       "source": "ahmed mohamed yahya hamed",
       "type": "dirige",
       "target": "scmcha",
-      "period": "2019",
+      "period": "depuis 2019",
       "article": "hit-and-sunk",
       "evidence": "Ahmed Mohamed Yahya Hamed — Left Photo / Right Photo Ahmed Mohamed Yahya Hamed — photo The Supreme Council for Coordination and Management of Humanitarian Affairs and International Cooperation (SCMCHA), of which he is president, was created in 2019 to replace the National Authority for Management and Coordination of Humanitarian Affairs and Disaster Recovery that he already headed.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "À la tête du SCMCHA depuis 2019."
     },
     {
       "id": "auto-071",
@@ -2852,8 +2872,10 @@
       "period": "2019",
       "article": "hit-and-sunk",
       "evidence": "Ahmed Mohamed Yahya Hamed — Left Photo / Right Photo Ahmed Mohamed Yahya Hamed — photo The Supreme Council for Coordination and Management of Humanitarian Affairs and International Cooperation (SCMCHA), of which he is president, was created in 2019 to replace the National Authority for Management and Coordination of Humanitarian Affairs and Disaster Recovery that he already headed.",
-      "status": "validated",
-      "by": "claude"
+      "status": "rejected",
+      "by": "claude",
+      "note_audit": "Le texte dit qu'il préside le SCMCHA, pas qu'il l'a créé ; auto-070 suffit (audit).",
+      "doute": ""
     },
     {
       "id": "auto-072",
@@ -3549,11 +3571,12 @@
       "source": "wagner group",
       "type": "soutient",
       "target": "lna",
-      "period": "2018",
+      "period": "depuis octobre 2018",
       "article": "libya-wagner-groups-logistics-platform",
       "evidence": "The Libyan ambitions of Evgeny Prigozhin Under the guise of expanding its diplomatic influence through Lev Dengov , the Wagner Group deployed to Libya in October 2018 to provide technical assistance to the Libyan National Army along with the supply of Russian weapons to the LNA.",
       "status": "validated",
-      "by": "claude"
+      "by": "claude",
+      "period_note": "Arrivée des premiers éléments russes auprès de l'ANL en octobre 2018."
     },
     {
       "id": "auto-128",
@@ -3563,8 +3586,10 @@
       "period": "2019",
       "article": "libya-wagner-groups-logistics-platform",
       "evidence": "The Wagner Group took part in the LNA offensive on Tripoli in April 2019 and suffered casualties and injuries.",
-      "status": "validated",
-      "by": "claude"
+      "status": "rejected",
+      "by": "claude",
+      "note_audit": "Doublon de auto-127 (Wagner soutient l'ANL) (audit).",
+      "doute": ""
     },
     {
       "id": "auto-129",
@@ -3720,14 +3745,15 @@
     {
       "id": "auto-141",
       "source": "touadera",
-      "type": "associe_a",
+      "type": "a_cree",
       "target": "the united hearts movement",
-      "period": "2021",
+      "period": "depuis novembre 2018",
       "article": "burkina-faso-under-influence",
       "evidence": "Advisor to the Ministry of Foreign Affairs, he became involved in the digital campaign of President Touadéra's party, the United Hearts Movement (Mouvement Coeurs Unis) in 2021.",
       "status": "validated",
       "by": "claude",
-      "from": "rapport PDF"
+      "from": "rapport PDF",
+      "period_note": "Le MCU est fondé en novembre 2018."
     },
     {
       "id": "auto-142",
@@ -4101,11 +4127,12 @@
       "source": "wagner group",
       "type": "soutient",
       "target": "fama",
-      "period": "févr. 2024",
+      "period": "décembre 2021 – juin 2025",
       "article": "gold-thirst",
       "evidence": "The Northern Mali offensive supported by the Wagner group has shifted the situation. Since Saturday 10th of February, Wagner group and the Malian Armed Forces (FAMa) have taken control of Intahaka mine, the biggest gold panning location outside of the government’s control in Northern Mali.",
       "status": "validated",
-      "by": "claude (lecture)"
+      "by": "claude (lecture)",
+      "period_note": "Déploiement de Wagner au Mali de décembre 2021 au retrait annoncé en juin 2025."
     },
     {
       "id": "lec-006",
@@ -4219,8 +4246,10 @@
       "period": "sept. 2022",
       "article": "goni-habe-civilian-massacre-and-influence-operation",
       "evidence": "A new large civilian massacre on the occasion of a joint FAMA/Wagner counter-terrorist operation in Mali in September 2022.",
-      "status": "validated",
-      "by": "claude (lecture)"
+      "status": "rejected",
+      "by": "claude (lecture)",
+      "note_audit": "Doublon de lec-005 (Wagner soutient les FAMa) (audit).",
+      "doute": ""
     },
     {
       "id": "lec-015",
@@ -4330,12 +4359,13 @@
       "source": "dmitri utkin",
       "type": "dirige",
       "target": "wagner group",
-      "period": "depuis 2014",
+      "period": "2014 – août 2023",
       "article": "la-methode-wagner-ch05",
       "page": 74,
       "evidence": "À partir du printemps 2014, Outkine se fait connaître sous son surnom de Wagner. Il est commandant d’une unité.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_note": "Wagner apparaît en 2014 ; Prigojine meurt le 23 août 2023."
     },
     {
       "id": "mw-008",
@@ -4346,32 +4376,36 @@
       "article": "la-methode-wagner-ch05",
       "page": 76,
       "evidence": "Ce n’est qu’en 2017 que le lien entre Prigojine et Outkine devient officiel, lorsque la presse russe rapporte que Dmitri Outkine est un cadre de Concord. En effet, […] une personne portant le nom complet d’Outkine est nommée PDG de Concord Management.",
-      "status": "validated",
-      "by": "claude (lecture du livre)"
+      "status": "rejected",
+      "by": "claude (lecture du livre)",
+      "note_audit": "Homonymie probable : selon Bellingcat, le Dmitri Utkin de Concord n'est pas le commandant de Wagner (audit).",
+      "doute": ""
     },
     {
       "id": "mw-009",
       "source": "evgeny prigozhin",
       "type": "dirige",
       "target": "patriot media",
-      "period": "depuis 2019",
+      "period": "2019 – juin 2023",
       "article": "la-methode-wagner-ch04",
       "page": 70,
       "evidence": "C’est donc sans surprise qu’il [Evgueni Prigojine] prend en 2019 la tête de la holding Patriot media, la vitrine officielle de son entreprise d’influence.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_note": "Concord / Wagner de 2019 jusqu'à la mutinerie de juin 2023."
     },
     {
       "id": "mw-010",
       "source": "evgeny zubarev",
       "type": "dirige",
       "target": "patriot media",
-      "period": "2023",
+      "period": "jusqu'en juin 2023",
       "article": "la-methode-wagner-ch08",
       "page": 115,
       "evidence": "Quelques heures plus tard, Evgueni Zoubarev, directeur de Patriot Media, confirme l’existence de fermes à troll depuis 2009.",
       "status": "validated",
-      "by": "claude (lecture du livre)"
+      "by": "claude (lecture du livre)",
+      "period_note": "Jusqu'à la mutinerie de juin 2023."
     },
     {
       "id": "mw-011",

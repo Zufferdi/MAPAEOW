@@ -337,9 +337,11 @@
     "note": "Retenu : le seul lié à la Centrafrique (pays cf, ru). Les quatre autres sont des homonymes russes."
   },
   "yana nikitina": {
-    "confirm": [],
+    "confirm": [
+      "NK-VFaA32M24mpM6vuyPTMyHr"
+    ],
     "reject": [],
-    "note": "À TRANCHER : Nikitina Iana, née en 1987, même décret ukrainien 116/2023 (réseau Prigojine). Probable, mais nom courant et aucune autre information."
+    "note": "Registre ukrainien ; propriétaire et directrice de Servis K (audit)."
   },
   "evgeny kopot": {
     "confirm": [
@@ -430,8 +432,11 @@
   },
   "andrey andreev": {
     "confirm": [],
-    "reject": [],
-    "note": "À TRANCHER : deux homonymes sur des listes ukrainiennes (nés en 1962 et en 1976). L'Ukraine sanctionne parfois des ambassadeurs russes, mais rien ne relie ces fiches à l'ambassadeur à Madagascar. À écarter faute de preuve."
+    "reject": [
+      "NK-Rsm3jBXrZ7NTaLShCSP8aZ",
+      "Q4065431"
+    ],
+    "note": "Deux homonymes (ancien député né en 1976 ; personne née en 1962) : aucun n'est l'ambassadeur à Madagascar (audit)."
   },
   "dmitry savelyev": {
     "confirm": [
@@ -983,14 +988,18 @@
     "note": "Homonyme probable, sanction ukrainienne de 2017 expirée en 2020 ; rien ne la relie à la représentante de Politology."
   },
   "evgeny zubarev": {
-    "confirm": [],
+    "confirm": [
+      "NK-e5aj2ew5motKq69gJepPP8"
+    ],
     "reject": [],
-    "note": "À TRANCHER : Zubarev Evgenii, né en 1965, décret ukrainien 116/2023 — le même que Khodotov, qui visait le réseau Prigojine. Probablement le directeur de Patriot Media ; à confirmer si sa date de naissance est connue (fiche OpenSanctions NK-e5aj2ew5motKq69gJepPP8)."
+    "note": "Registre ukrainien ; ancien directeur général de RIA FAN (audit)."
   },
   "yulia afanasyeva berg": {
-    "confirm": [],
+    "confirm": [
+      "NK-UiwDqYmgBEQRSWT8Phb25F"
+    ],
     "reject": [],
-    "note": "À TRANCHER : Yulia Andreevna Afanasyeva, née en 1988, même décret ukrainien 116/2023 (réseau Prigojine). Probable ; le nom « Berg » n'apparaît pas sur la liste."
+    "note": "OFAC 15 avril 2021 (jy0126), employée de l'« Africa Back Office », a dirigé AFRIC ; registre ukrainien (audit)."
   },
   "dmitry filatov": {
     "confirm": [],
@@ -998,8 +1007,32 @@
     "note": "À TRANCHER : Filatov Dmitrii, né en 1985, sanction ukrainienne de 2026. Ce peut être le cadre de Politology (l'Ukraine a sanctionné du personnel de Politology), mais rien ne le confirme."
   },
   "cour pénale internationale": {
-    "confirm": [],
+    "confirm": [
+      "NK-9Jzh8ePUVqcjLfLQNUHqbd"
+    ],
     "reject": [],
-    "note": "À TRANCHER : la correspondance est exacte (Cour pénale internationale, décret américain 14203). C'est une décision éditoriale : un badge « Sanctionnée » sur la CPI, dans une carte sur l'influence russe, peut prêter à confusion. Proposition : écarter."
+    "note": "Correspondance exacte ; désignation américaine (E.O. 14203) (audit).",
+    "note_public": "Sanction américaine unilatérale visant la Cour elle-même (décret présidentiel 14203), dénoncée par l'UE et de nombreux États ; elle ne relève pas de l'influence russe."
+  },
+  "hemetti": {
+    "confirm": [
+      "Q63145660"
+    ],
+    "reject": [],
+    "note": "Mohammad Hamdan Daglo Mousa, chef des FSR ; OFAC 7 janvier 2025 (communiqué jy2789) (audit)."
+  },
+  "a7 llc": {
+    "confirm": [
+      "NK-ZoBhzZv7NdLLmjMYu9QXxg"
+    ],
+    "reject": [],
+    "note": "A7 Limited Liability Company ; OFAC 14 août 2025 (communiqué sb0225), détenue par Shor et PSB (audit)."
+  },
+  "michel ateba": {
+    "confirm": [
+      "NK-Wx3RyUxdmKeWxHSRo2SmQJ"
+    ],
+    "reject": [],
+    "note": "Michel Guy France Awana ATEBA ; Royaume-Uni, avis du 5 mai 2026, même jour qu'Enangue Holding (audit)."
   }
 }
