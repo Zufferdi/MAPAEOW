@@ -23,16 +23,16 @@
   },
   "stats": {
    "wikidata": {
-    "confirmed": 35,
-    "candidate": 139
+    "confirmed": 128,
+    "candidate": 46
    },
    "war": {
     "confirmed": 13,
     "candidate": 3
    },
    "offshore": {
-    "confirmed": 0,
-    "candidate": 52
+    "confirmed": 13,
+    "candidate": 39
    }
   },
   "_doc": "Par entité et par base : matches = fiches confirmées (affichées dans l'index) ; candidates = correspondances de nom NON vérifiées (jamais affichées). Validation : curation/external_curation.json."
@@ -155,9 +155,8 @@
   },
   "africa corps": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q126097398",
       "label": "Africa Corps",
@@ -170,26 +169,14 @@
       "url": "https://www.wikidata.org/wiki/Q126097398",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "kremlin": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q133274",
-      "label": "Kremlin",
-      "description": "grande forteresse située au cœur de Moscou, Russie",
-      "description_en": "fortified complex in Moscow, Russia",
-      "birth": "",
-      "inception": "1420",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin_de_Moscou",
-      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin",
-      "url": "https://www.wikidata.org/wiki/Q133274",
-      "score": 100.0
-     },
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q263274",
       "label": "kremlin",
@@ -202,6 +189,20 @@
       "url": "https://www.wikidata.org/wiki/Q263274",
       "score": 100.0
      },
+     {
+      "id": "Q133274",
+      "label": "Kremlin",
+      "description": "grande forteresse située au cœur de Moscou, Russie",
+      "description_en": "fortified complex in Moscow, Russia",
+      "birth": "",
+      "inception": "1420",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin_de_Moscou",
+      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin",
+      "url": "https://www.wikidata.org/wiki/Q133274",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
      {
       "id": "Q548490",
       "label": "Kremlin",
@@ -264,9 +265,8 @@
   },
   "haftar": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q2298768",
       "label": "Khalifa Belqasim Haftar",
@@ -279,7 +279,8 @@
       "url": "https://www.wikidata.org/wiki/Q2298768",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "yunus bek yevkurov": {
@@ -304,9 +305,8 @@
   },
   "touadera": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q57758",
       "label": "Faustin-Archange Touadéra",
@@ -319,7 +319,8 @@
       "url": "https://www.wikidata.org/wiki/Q57758",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "andrey averyanov": {
@@ -344,9 +345,8 @@
   },
   "faca": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q2862862",
       "label": "Armée centrafricaine",
@@ -358,7 +358,9 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Central_African_Armed_Forces",
       "url": "https://www.wikidata.org/wiki/Q2862862",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "Q17927056",
       "label": "FANCA",
@@ -388,9 +390,8 @@
   },
   "minusma": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q12525579",
       "label": "mission multidimensionnelle intégrée des Nations unies pour la stabilisation au Mali",
@@ -403,7 +404,8 @@
       "url": "https://www.wikidata.org/wiki/Q12525579",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "sergey lavrov": {
@@ -508,9 +510,8 @@
   },
   "africa initiative": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q141178820",
       "label": "African Initiative",
@@ -523,14 +524,14 @@
       "url": "https://www.wikidata.org/wiki/Q141178820",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "kemi seba": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q3201104",
       "label": "Kémi Séba",
@@ -543,14 +544,14 @@
       "url": "https://www.wikidata.org/wiki/Q3201104",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "assimi goita": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q98497406",
       "label": "Assimi Goïta",
@@ -563,7 +564,8 @@
       "url": "https://www.wikidata.org/wiki/Q98497406",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "maxim shugaley": {
@@ -635,9 +637,8 @@
   },
   "rossotrudnichestvo": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q2167813",
       "label": "Rossotroudnitchestvo",
@@ -650,7 +651,8 @@
       "url": "https://www.wikidata.org/wiki/Q2167813",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "russian house": {
@@ -718,9 +720,8 @@
   },
   "jnim": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q28877411",
       "label": "Groupe de soutien à l'islam et aux musulmans",
@@ -733,7 +734,8 @@
       "url": "https://www.wikidata.org/wiki/Q28877411",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "nathalie yamb": {
@@ -756,9 +758,8 @@
     "candidates": []
    },
    "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "240552481",
       "name": "Nathalie Yamb",
@@ -770,14 +771,14 @@
       "url": "https://offshoreleaks.icij.org/nodes/240552481",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "ndassima": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q96395135",
       "label": "Ndassima",
@@ -790,14 +791,14 @@
       "url": "https://www.wikidata.org/wiki/Q96395135",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "task force rusich": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q113391513",
       "label": "Groupe Roussitch",
@@ -810,7 +811,8 @@
       "url": "https://www.wikidata.org/wiki/Q113391513",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "sergei shoigu": {
@@ -872,9 +874,8 @@
   },
   "afrique media": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q125725987",
       "label": "Afrique média",
@@ -887,14 +888,14 @@
       "url": "https://www.wikidata.org/wiki/Q125725987",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "internet research agency": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q19842818",
       "label": "Internet Research Agency",
@@ -907,14 +908,14 @@
       "url": "https://www.wikidata.org/wiki/Q19842818",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "kgb": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q80919",
       "label": "KGB",
@@ -928,18 +929,6 @@
       "score": 100.0
      },
      {
-      "id": "Q15633500",
-      "label": "KGB",
-      "description": "album by KGB",
-      "description_en": "album by KGB",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q15633500",
-      "score": 100.0
-     },
-     {
       "id": "Q1329608",
       "label": "KGB",
       "description": "service de renseignement extérieur biélorusse",
@@ -949,6 +938,20 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/KGB_(Biélorussie)",
       "wiki_en": "https://en.wikipedia.org/wiki/State_Security_Committee_of_the_Republic_of_Belarus",
       "url": "https://www.wikidata.org/wiki/Q1329608",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "Q15633500",
+      "label": "KGB",
+      "description": "album by KGB",
+      "description_en": "album by KGB",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q15633500",
       "score": 100.0
      },
      {
@@ -980,9 +983,8 @@
   },
   "yulia afanasyeva berg": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q111080021",
       "label": "Yulia Afanasieva",
@@ -995,13 +997,27 @@
       "url": "https://www.wikidata.org/wiki/Q111080021",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "redut": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q114038008",
+      "label": "Redut (SMP)",
+      "description": "Russian Private Military and Security Company",
+      "description_en": "Russian Private Military and Security Company",
+      "birth": "",
+      "inception": "2008",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Redut_(SMP)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Redut",
+      "url": "https://www.wikidata.org/wiki/Q114038008",
+      "score": 100.0
+     }
+    ],
     "candidates": [
      {
       "id": "Q90754",
@@ -1013,18 +1029,6 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Redoute_(fortification)",
       "wiki_en": "https://en.wikipedia.org/wiki/Redoubt",
       "url": "https://www.wikidata.org/wiki/Q90754",
-      "score": 100.0
-     },
-     {
-      "id": "Q114038008",
-      "label": "Redut (SMP)",
-      "description": "Russian Private Military and Security Company",
-      "description_en": "Russian Private Military and Security Company",
-      "birth": "",
-      "inception": "2008",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Redut_(SMP)",
-      "wiki_en": "https://en.wikipedia.org/wiki/Redut",
-      "url": "https://www.wikidata.org/wiki/Q114038008",
       "score": 100.0
      },
      {
@@ -1153,9 +1157,8 @@
   },
   "diamville": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q115917601",
       "label": "Diamville",
@@ -1168,7 +1171,8 @@
       "url": "https://www.wikidata.org/wiki/Q115917601",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "pavel prigozhin": {
@@ -1213,9 +1217,8 @@
   },
   "bois rouge": {
    "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "200500875",
       "name": "WOOD INTERNATIONAL LLC",
@@ -1226,7 +1229,9 @@
       "incorporation": "25-JUN-1998",
       "url": "https://offshoreleaks.icij.org/nodes/200500875",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "30013296",
       "name": "INTERNATIONAL WOODS LIMITED",
@@ -1280,8 +1285,21 @@
   },
   "donald trump": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q22686",
+      "label": "Donald Trump",
+      "description": "homme d'affaires et homme d'État américain",
+      "description_en": "President of the United States (2017–2021; since 2025)",
+      "birth": "1946-06-14",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Donald_Trump",
+      "wiki_en": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "url": "https://www.wikidata.org/wiki/Q22686",
+      "score": 100.0
+     }
+    ],
     "candidates": [
      {
       "id": "Q27947481",
@@ -1293,18 +1311,6 @@
       "wiki_fr": "",
       "wiki_en": "https://en.wikipedia.org/wiki/Donald_L._Trump",
       "url": "https://www.wikidata.org/wiki/Q27947481",
-      "score": 100.0
-     },
-     {
-      "id": "Q22686",
-      "label": "Donald Trump",
-      "description": "homme d'affaires et homme d'État américain",
-      "description_en": "President of the United States (2017–2021; since 2025)",
-      "birth": "1946-06-14",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Donald_Trump",
-      "wiki_en": "https://en.wikipedia.org/wiki/Donald_Trump",
-      "url": "https://www.wikidata.org/wiki/Q22686",
       "score": 100.0
      },
      {
@@ -1380,9 +1386,8 @@
   },
   "hassan bouba": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q112083123",
       "label": "Hassan Bouba",
@@ -1395,14 +1400,14 @@
       "url": "https://www.wikidata.org/wiki/Q112083123",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "minusca": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q16664777",
       "label": "mission multidimensionnelle intégrée des Nations unies pour la stabilisation en Centrafrique",
@@ -1415,14 +1420,14 @@
       "url": "https://www.wikidata.org/wiki/Q16664777",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "barkhane": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q17354007",
       "label": "opération Barkhane",
@@ -1435,7 +1440,8 @@
       "url": "https://www.wikidata.org/wiki/Q17354007",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "m-finance": {
@@ -1512,9 +1518,8 @@
   },
   "saddam haftar": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q116754004",
       "label": "Saddam Haftar",
@@ -1527,7 +1532,8 @@
       "url": "https://www.wikidata.org/wiki/Q116754004",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "service k llc": {
@@ -1691,9 +1697,8 @@
   },
   "rajoelina": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q57363",
       "label": "Andry Rajoelina",
@@ -1706,7 +1711,8 @@
       "url": "https://www.wikidata.org/wiki/Q57363",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "alabuga start": {
@@ -1731,9 +1737,8 @@
   },
   "taliban": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q42418",
       "label": "taliban",
@@ -1745,7 +1750,9 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Taliban",
       "url": "https://www.wikidata.org/wiki/Q42418",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "Q123190696",
       "label": "Talibans",
@@ -1908,9 +1915,20 @@
   },
   "ibrahim traoré": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q134717793",
+      "label": "Ibrahim Traore",
+      "description": "homme politique burkinabé",
+      "description_en": "Burkinabe politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q134717793",
+      "score": 100.0
+     },
      {
       "id": "Q114341246",
       "label": "Ibrahim Traoré",
@@ -1922,7 +1940,9 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Ibrahim_Traoré",
       "url": "https://www.wikidata.org/wiki/Q114341246",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "Q140701331",
       "label": "Ibrahim Traoré",
@@ -1957,18 +1977,6 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q130369802",
-      "score": 100.0
-     },
-     {
-      "id": "Q134717793",
-      "label": "Ibrahim Traore",
-      "description": "homme politique burkinabé",
-      "description_en": "Burkinabe politician",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q134717793",
       "score": 100.0
      }
     ]
@@ -2030,9 +2038,8 @@
   },
   "sadio camara": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q100152366",
       "label": "Садио Камара",
@@ -2045,14 +2052,14 @@
       "url": "https://www.wikidata.org/wiki/Q100152366",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "cedeao": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q193272",
       "label": "communauté économique des États de l'Afrique de l'Ouest",
@@ -2065,14 +2072,14 @@
       "url": "https://www.wikidata.org/wiki/Q193272",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "mikhail bogdanov": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q4089252",
       "label": "Mikhaïl Bogdanov",
@@ -2084,7 +2091,9 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Mikhail_Bogdanov_(diplomat)",
       "url": "https://www.wikidata.org/wiki/Q4089252",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "Q4089250",
       "label": "Mikhail Bogdanov",
@@ -2138,9 +2147,8 @@
   },
   "al-qaeda": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q34490",
       "label": "Al-Qaïda",
@@ -2153,7 +2161,8 @@
       "url": "https://www.wikidata.org/wiki/Q34490",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "joseph kony": {
@@ -2237,9 +2246,8 @@
   },
   "adama ben diarra": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q135689078",
       "label": "Adama Diarra",
@@ -2252,14 +2260,14 @@
       "url": "https://www.wikidata.org/wiki/Q135689078",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "orano": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q61585271",
       "label": "Orano",
@@ -2272,7 +2280,8 @@
       "url": "https://www.wikidata.org/wiki/Q61585271",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "denis pavlov": {
@@ -2333,9 +2342,8 @@
   },
   "rostec": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q1840188",
       "label": "Rostec",
@@ -2348,7 +2356,8 @@
       "url": "https://www.wikidata.org/wiki/Q1840188",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "andrey ivanov": {
@@ -2426,9 +2435,8 @@
   },
   "rosneft": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q1141123",
       "label": "Rosneft",
@@ -2453,14 +2461,14 @@
       "url": "https://www.wikidata.org/wiki/Q113407999",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "alexander zingman": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q106145090",
       "label": "Alexander Zingman",
@@ -2473,14 +2481,14 @@
       "url": "https://www.wikidata.org/wiki/Q106145090",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "michaël randrianirina": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q136500275",
       "label": "Michael Randrianirina",
@@ -2505,14 +2513,14 @@
       "url": "https://www.wikidata.org/wiki/Q138712568",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "siteny randrianasoloniaiko": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q110892169",
       "label": "Siteny Randrianasoloniaiko",
@@ -2525,14 +2533,14 @@
       "url": "https://www.wikidata.org/wiki/Q110892169",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "rajaonarimampianina": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q15382355",
       "label": "Hery Rajaonarimampianina",
@@ -2545,7 +2553,8 @@
       "url": "https://www.wikidata.org/wiki/Q15382355",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "bancroft": {
@@ -2618,9 +2627,8 @@
   },
   "abdoulaye maiga": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q113577661",
       "label": "Abdoulaye Maïga",
@@ -2632,7 +2640,9 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Abdoulaye_Maiga_(officer)",
       "url": "https://www.wikidata.org/wiki/Q113577661",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "Q56567157",
       "label": "Abdoulaye Maïga",
@@ -2662,9 +2672,8 @@
   },
   "abdourahamane tchiani": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q120965176",
       "label": "Abdourahamane Tchiani",
@@ -2677,7 +2686,8 @@
       "url": "https://www.wikidata.org/wiki/Q120965176",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "alexander lukashenko": {
@@ -2713,9 +2723,8 @@
     ]
    },
    "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "41069",
       "name": "Alexander Lukashenko",
@@ -2729,7 +2738,8 @@
       "url": "https://offshoreleaks.icij.org/nodes/41069",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "concord management consulting llc": {
@@ -2801,9 +2811,8 @@
   },
   "elhadj gamou": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q16011279",
       "label": "El Hadj Ag Gamou",
@@ -2816,7 +2825,8 @@
       "url": "https://www.wikidata.org/wiki/Q16011279",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "alexander ivanov": {
@@ -3048,9 +3058,8 @@
   },
   "omar bashir": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q57265",
       "label": "Omar el-Béchir",
@@ -3063,12 +3072,12 @@
       "url": "https://www.wikidata.org/wiki/Q57265",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    },
    "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "56047342",
       "name": "OMAR BASHIR SHIBANI",
@@ -3082,14 +3091,14 @@
       "url": "https://offshoreleaks.icij.org/nodes/56047342",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "mikhail khodorkovsky": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q152503",
       "label": "Mikhaïl Khodorkovski",
@@ -3102,26 +3111,14 @@
       "url": "https://www.wikidata.org/wiki/Q152503",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "dosaaf": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q1154782",
-      "label": "DOSAAF",
-      "description": "organisation d'aviation sportive et paramilitaire en Russie",
-      "description_en": "paramilitary aviation sport and education organization in the USSR",
-      "birth": "",
-      "inception": "1927-01-23",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/DOSAAF",
-      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF",
-      "url": "https://www.wikidata.org/wiki/Q1154782",
-      "score": 100.0
-     },
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q5205886",
       "label": "DOSAAF",
@@ -3133,8 +3130,21 @@
       "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF_(Belarus)",
       "url": "https://www.wikidata.org/wiki/Q5205886",
       "score": 100.0
+     },
+     {
+      "id": "Q1154782",
+      "label": "DOSAAF",
+      "description": "organisation d'aviation sportive et paramilitaire en Russie",
+      "description_en": "paramilitary aviation sport and education organization in the USSR",
+      "birth": "",
+      "inception": "1927-01-23",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/DOSAAF",
+      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF",
+      "url": "https://www.wikidata.org/wiki/Q1154782",
+      "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "united world international": {
@@ -3213,9 +3223,8 @@
   },
   "capsat": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q136504957",
       "label": "Corps d'administration du personnel des services administratifs et techniques",
@@ -3227,7 +3236,9 @@
       "wiki_en": "https://en.wikipedia.org/wiki/CAPSAT",
       "url": "https://www.wikidata.org/wiki/Q136504957",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "Q114815018",
       "label": "Cooling, Annealing, and Pointing Satellite",
@@ -3245,8 +3256,21 @@
   },
   "gafi": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q681487",
+      "label": "Groupe d'action financière",
+      "description": "organisation intergouvernementale",
+      "description_en": "intergovernmental organization to combat money laundering and terrorism financing",
+      "birth": "",
+      "inception": "1989",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_d'action_financière",
+      "wiki_en": "https://en.wikipedia.org/wiki/Financial_Action_Task_Force",
+      "url": "https://www.wikidata.org/wiki/Q681487",
+      "score": 100.0
+     }
+    ],
     "candidates": [
      {
       "id": "Q24313129",
@@ -3258,18 +3282,6 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q24313129",
-      "score": 100.0
-     },
-     {
-      "id": "Q681487",
-      "label": "Groupe d'action financière",
-      "description": "organisation intergouvernementale",
-      "description_en": "intergovernmental organization to combat money laundering and terrorism financing",
-      "birth": "",
-      "inception": "1989",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Groupe_d'action_financière",
-      "wiki_en": "https://en.wikipedia.org/wiki/Financial_Action_Task_Force",
-      "url": "https://www.wikidata.org/wiki/Q681487",
       "score": 100.0
      },
      {
@@ -3321,9 +3333,8 @@
     "candidates": []
    },
    "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "240104727",
       "name": "SBERBANK OF RUSSIA PJSC",
@@ -3346,7 +3357,8 @@
       "url": "https://offshoreleaks.icij.org/nodes/240104731",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "andrey andreev": {
@@ -3502,9 +3514,8 @@
   },
   "patricia mahoney": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q61948280",
       "label": "Patricia Mahoney",
@@ -3517,7 +3528,8 @@
       "url": "https://www.wikidata.org/wiki/Q61948280",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "aliou tounkara": {
@@ -3542,8 +3554,21 @@
   },
   "oumar diallo": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q135411147",
+      "label": "Oumar Diallo",
+      "description": "homme politique nigérien",
+      "description_en": "Nigerien politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q135411147",
+      "score": 100.0
+     }
+    ],
     "candidates": [
      {
       "id": "Q2407869",
@@ -3580,18 +3605,6 @@
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q95235578",
       "score": 100.0
-     },
-     {
-      "id": "Q135411147",
-      "label": "Oumar Diallo",
-      "description": "homme politique nigérien",
-      "description_en": "Nigerien politician",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q135411147",
-      "score": 100.0
      }
     ]
    }
@@ -3619,9 +3632,8 @@
   },
   "recep tayyip erdoğan": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q39259",
       "label": "Recep Tayyip Erdoğan",
@@ -3634,7 +3646,8 @@
       "url": "https://www.wikidata.org/wiki/Q39259",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "sergey naryshkin": {
@@ -3770,8 +3783,21 @@
   },
   "armée populaire de libération": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q2732263",
+      "label": "Armée populaire de libération",
+      "description": "guerrilla movement and organization of Colombia",
+      "description_en": "guerrilla movement and organization of Colombia",
+      "birth": "",
+      "inception": "1967",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Armée_populaire_de_libération_(Colombie)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Popular_Liberation_Army",
+      "url": "https://www.wikidata.org/wiki/Q2732263",
+      "score": 100.0
+     }
+    ],
     "candidates": [
      {
       "id": "Q200106",
@@ -3783,18 +3809,6 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Armée_populaire_de_libération",
       "wiki_en": "https://en.wikipedia.org/wiki/People's_Liberation_Army",
       "url": "https://www.wikidata.org/wiki/Q200106",
-      "score": 100.0
-     },
-     {
-      "id": "Q2732263",
-      "label": "Armée populaire de libération",
-      "description": "guerrilla movement and organization of Colombia",
-      "description_en": "guerrilla movement and organization of Colombia",
-      "birth": "",
-      "inception": "1967",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Armée_populaire_de_libération_(Colombie)",
-      "wiki_en": "https://en.wikipedia.org/wiki/Popular_Liberation_Army",
-      "url": "https://www.wikidata.org/wiki/Q2732263",
       "score": 100.0
      }
     ]
@@ -3820,22 +3834,8 @@
     "candidates": []
    },
    "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "13003657",
-      "name": "Oleg Deripaska",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/13003657",
-      "score": 100.0
-     },
+    "status": "confirmed",
+    "matches": [
      {
       "id": "240220468",
       "name": "OLEG V. DERIPASKA",
@@ -3848,15 +3848,28 @@
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/240220468",
       "score": 100.0
+     },
+     {
+      "id": "13003657",
+      "name": "Oleg Deripaska",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/13003657",
+      "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "barrick gold": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q808908",
       "label": "Société minière Barrick",
@@ -3869,7 +3882,8 @@
       "url": "https://www.wikidata.org/wiki/Q808908",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    },
    "offshore": {
     "status": "candidate",
@@ -3893,21 +3907,8 @@
   },
   "aeroflot": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q58707",
-      "label": "Aeroflot",
-      "description": "compagnie aérienne nationale russe",
-      "description_en": "flag carrier of Russia",
-      "birth": "",
-      "inception": "1923-02-03",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Aeroflot",
-      "wiki_en": "https://en.wikipedia.org/wiki/Aeroflot",
-      "url": "https://www.wikidata.org/wiki/Q58707",
-      "score": 100.0
-     },
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q97659094",
       "label": "Aeroflot",
@@ -3920,6 +3921,20 @@
       "url": "https://www.wikidata.org/wiki/Q97659094",
       "score": 100.0
      },
+     {
+      "id": "Q58707",
+      "label": "Aeroflot",
+      "description": "compagnie aérienne nationale russe",
+      "description_en": "flag carrier of Russia",
+      "birth": "",
+      "inception": "1923-02-03",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Aeroflot",
+      "wiki_en": "https://en.wikipedia.org/wiki/Aeroflot",
+      "url": "https://www.wikidata.org/wiki/Q58707",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
      {
       "id": "Q112632149",
       "label": "Aeroflot",
@@ -3937,9 +3952,8 @@
   },
   "henri wanzet-linguissara": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q112080021",
       "label": "Henri Wanzet Linguissara",
@@ -3952,7 +3966,8 @@
       "url": "https://www.wikidata.org/wiki/Q112080021",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "yana nikitina": {
@@ -3977,9 +3992,8 @@
   },
   "lev dengov": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q96357556",
       "label": "Lev Dengov",
@@ -3992,14 +4006,14 @@
       "url": "https://www.wikidata.org/wiki/Q96357556",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "ibrahim boubacar keïta": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q324108",
       "label": "Ibrahim Boubacar Keïta",
@@ -4012,7 +4026,8 @@
       "url": "https://www.wikidata.org/wiki/Q324108",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "gennady timchenko": {
@@ -4035,9 +4050,21 @@
     "candidates": []
    },
    "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "240057775",
+      "name": "GUENNADI TIMTCHENKO",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [
+       "Switzerland"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240057775",
+      "score": 100.0
+     },
      {
       "id": "12154018",
       "name": "Guennadi TIMTCHENKO",
@@ -4063,28 +4090,15 @@
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/12197690",
       "score": 100.0
-     },
-     {
-      "id": "240057775",
-      "name": "GUENNADI TIMTCHENKO",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [
-       "Switzerland"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240057775",
-      "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "slavonic corps": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q18168371",
       "label": "Corps slave",
@@ -4097,7 +4111,8 @@
       "url": "https://www.wikidata.org/wiki/Q18168371",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "skala technologies llc": {
@@ -4144,8 +4159,21 @@
   },
   "shahid kaveh": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q142097764",
+      "label": "Shahid Kaveh",
+      "description": "cyberware unit from Iran",
+      "description_en": "cyberware unit from Iran",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Shahid_Kaveh",
+      "wiki_en": "https://en.wikipedia.org/wiki/Shahid_Kaveh",
+      "url": "https://www.wikidata.org/wiki/Q142097764",
+      "score": 100.0
+     }
+    ],
     "candidates": [
      {
       "id": "Q51846729",
@@ -4157,18 +4185,6 @@
       "wiki_fr": "",
       "wiki_en": "https://en.wikipedia.org/wiki/Shahid_Kaveh_Metro_Station_(Mashhad_Metro)",
       "url": "https://www.wikidata.org/wiki/Q51846729",
-      "score": 100.0
-     },
-     {
-      "id": "Q142097764",
-      "label": "Shahid Kaveh",
-      "description": "cyberware unit from Iran",
-      "description_en": "cyberware unit from Iran",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Shahid_Kaveh",
-      "wiki_en": "https://en.wikipedia.org/wiki/Shahid_Kaveh",
-      "url": "https://www.wikidata.org/wiki/Q142097764",
       "score": 100.0
      }
     ]
@@ -4196,9 +4212,8 @@
   },
   "khatam al-anbiya central headquarters": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q27627591",
       "label": "Quartier général central de Khatam-al Anbiya",
@@ -4211,14 +4226,14 @@
       "url": "https://www.wikidata.org/wiki/Q27627591",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "manuel adorni": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q123752008",
       "label": "Manuel Adorni",
@@ -4231,7 +4246,8 @@
       "url": "https://www.wikidata.org/wiki/Q123752008",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "dmitry filatov": {
@@ -4336,9 +4352,8 @@
   },
   "denis sassou nguesso": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q57418",
       "label": "Denis Sassou-Nguesso",
@@ -4351,12 +4366,12 @@
       "url": "https://www.wikidata.org/wiki/Q57418",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    },
    "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "240045592",
       "name": "DENIS SASSOU NGUESSO",
@@ -4370,7 +4385,8 @@
       "url": "https://offshoreleaks.icij.org/nodes/240045592",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "alexander novak": {
@@ -4437,9 +4453,8 @@
   },
   "alice ndiaye": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q138792966",
       "label": "Alice N'Diaye",
@@ -4452,7 +4467,8 @@
       "url": "https://www.wikidata.org/wiki/Q138792966",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "axian group": {
@@ -4534,9 +4550,8 @@
   },
   "richard rakotonirina": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q89408569",
       "label": "Richard Rakotonirina",
@@ -4549,14 +4564,14 @@
       "url": "https://www.wikidata.org/wiki/Q89408569",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "mamitiana rajaonarison": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q138678989",
       "label": "Mamitiana Rajaonarison",
@@ -4569,14 +4584,14 @@
       "url": "https://www.wikidata.org/wiki/Q138678989",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "marius vizer": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q11341013",
       "label": "Marius Vizer",
@@ -4588,7 +4603,9 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Marius_Vizer",
       "url": "https://www.wikidata.org/wiki/Q11341013",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "Q105763561",
       "label": "Marius Vizer Jr",
@@ -4626,9 +4643,8 @@
   },
   "hasina andriamanjato": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q7070753",
       "label": "Ny Hasina Andriamanjato",
@@ -4641,7 +4657,8 @@
       "url": "https://www.wikidata.org/wiki/Q7070753",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "roman medvedev": {
@@ -4698,9 +4715,8 @@
   },
   "faure gnassingbé": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q4414",
       "label": "Faure Essozimna Gnassingbé",
@@ -4713,7 +4729,8 @@
       "url": "https://www.wikidata.org/wiki/Q4414",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "aleksandr shabalin": {
@@ -4739,9 +4756,8 @@
   },
   "robert dussey": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q27756289",
       "label": "Robert Dussey",
@@ -4754,7 +4770,8 @@
       "url": "https://www.wikidata.org/wiki/Q27756289",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "melanie zimmerman": {
@@ -4818,9 +4835,8 @@
   },
   "vtb": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q1549389",
       "label": "VTB",
@@ -4832,7 +4848,9 @@
       "wiki_en": "https://en.wikipedia.org/wiki/VTB_Bank",
       "url": "https://www.wikidata.org/wiki/Q1549389",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "Q1373250",
       "label": "Vitebsk Vostochny Airport",
@@ -4850,9 +4868,8 @@
   },
   "oje parvaz mado nafar company": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q115804131",
       "label": "Oje Parvaz Mado Nafar Company",
@@ -4865,14 +4882,14 @@
       "url": "https://www.wikidata.org/wiki/Q115804131",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "alabuga polytech": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q139736287",
       "label": "Alabuga Polytech",
@@ -4885,7 +4902,8 @@
       "url": "https://www.wikidata.org/wiki/Q139736287",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "dmitry faddeev": {
@@ -5061,9 +5079,8 @@
   },
   "guy marius sagna": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q105883759",
       "label": "Guy Marius Sagna",
@@ -5076,14 +5093,14 @@
       "url": "https://www.wikidata.org/wiki/Q105883759",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "independent patriots for change": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q98081326",
       "label": "Patriotes indépendants pour le changement",
@@ -5096,7 +5113,8 @@
       "url": "https://www.wikidata.org/wiki/Q98081326",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "rhema group": {
@@ -5185,9 +5203,8 @@
   },
   "enangue holding": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q134645445",
       "label": "Enangue Holding",
@@ -5200,14 +5217,14 @@
       "url": "https://www.wikidata.org/wiki/Q134645445",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "emile parfait simb": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q106463630",
       "label": "Emile Parfait Simb",
@@ -5220,14 +5237,14 @@
       "url": "https://www.wikidata.org/wiki/Q106463630",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "duduzile zuma-sambudla": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q118259067",
       "label": "Duduzile Zuma-Sambudla",
@@ -5240,14 +5257,14 @@
       "url": "https://www.wikidata.org/wiki/Q118259067",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "agence malagasy de presse": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q136562618",
       "label": "Agence Malagasy de Presse",
@@ -5260,7 +5277,8 @@
       "url": "https://www.wikidata.org/wiki/Q136562618",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "konstantin malofeev": {
@@ -5302,9 +5320,8 @@
     "candidates": []
    },
    "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "22079",
       "name": "Konstantin Malofeev",
@@ -5318,7 +5335,8 @@
       "url": "https://offshoreleaks.icij.org/nodes/22079",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "leonid isaev": {
@@ -5483,9 +5501,8 @@
   },
   "ahoua don mello": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q402598",
       "label": "Ahoua Don Mello",
@@ -5498,7 +5515,8 @@
       "url": "https://www.wikidata.org/wiki/Q402598",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "danon eric": {
@@ -5575,9 +5593,8 @@
   },
   "poly technologies inc": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q7226114",
       "label": "Poly Technologies",
@@ -5589,7 +5606,9 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Poly_Technologies",
       "url": "https://www.wikidata.org/wiki/Q7226114",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "Q134670629",
       "label": "Poly Technologies",
@@ -5605,9 +5624,21 @@
     ]
    },
    "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "13009990",
+      "name": "POLY TECHNOLOGIES INC",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "China"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/13009990",
+      "score": 100.0
+     },
      {
       "id": "12158844",
       "name": "POLY TECHNOLOGIES, INC.",
@@ -5633,20 +5664,9 @@
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/13005652",
       "score": 100.0
-     },
-     {
-      "id": "13009990",
-      "name": "POLY TECHNOLOGIES INC",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "China"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/13009990",
-      "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "10095963",
       "name": "PONY TECHNOLOGIES LTD.",
@@ -5696,9 +5716,8 @@
   },
   "china poly group": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q5099859",
       "label": "China Poly Group Corporation",
@@ -5711,7 +5730,8 @@
       "url": "https://www.wikidata.org/wiki/Q5099859",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    },
    "offshore": {
     "status": "candidate",
@@ -6059,9 +6079,8 @@
   },
   "somair": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q3488158",
       "label": "Société des mines de l'Aïr",
@@ -6074,7 +6093,8 @@
       "url": "https://www.wikidata.org/wiki/Q3488158",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "dimtri muraviev": {
@@ -6164,9 +6184,8 @@
     "candidates": []
    },
    "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "56077947",
       "name": "MIKALAI VARABEI",
@@ -6181,7 +6200,8 @@
       "url": "https://offshoreleaks.icij.org/nodes/56077947",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "alexander zaytsev": {
@@ -6204,9 +6224,8 @@
     ]
    },
    "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "10762",
       "name": "ALEXANDER ZAYTSEV",
@@ -6246,7 +6265,8 @@
       "url": "https://offshoreleaks.icij.org/nodes/240474992",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "oleg petrov": {
@@ -6293,22 +6313,8 @@
     ]
    },
    "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "240104998",
-      "name": "OLEG PETROV",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [
-       "Russian Federation"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240104998",
-      "score": 100.0
-     },
+    "status": "confirmed",
+    "matches": [
      {
       "id": "56001057",
       "name": "OLEG PETROV",
@@ -6321,6 +6327,21 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/56001057",
+      "score": 100.0
+     }
+    ],
+    "candidates": [
+     {
+      "id": "240104998",
+      "name": "OLEG PETROV",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [
+       "Russian Federation"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240104998",
       "score": 100.0
      }
     ]
@@ -6589,9 +6610,8 @@
   },
   "hezbollah": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q41053",
       "label": "Hezbollah",
@@ -6603,7 +6623,9 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Hezbollah",
       "url": "https://www.wikidata.org/wiki/Q41053",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "Q97223481",
       "label": "Ḥizb Allāh",
@@ -6754,9 +6776,8 @@
   },
   "hamas": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q38799",
       "label": "Hamas",
@@ -6768,7 +6789,9 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Hamas",
       "url": "https://www.wikidata.org/wiki/Q38799",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "Q22006558",
       "label": "Hamas",
@@ -7086,9 +7109,8 @@
   },
   "denis anatolevich dmitrov": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q120854945",
       "label": "Denis Anatolevich Dmitrov",
@@ -7101,14 +7123,14 @@
       "url": "https://www.wikidata.org/wiki/Q120854945",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "valerian shuvaev": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q4527247",
       "label": "Valériane Chouvaïev",
@@ -7121,7 +7143,8 @@
       "url": "https://www.wikidata.org/wiki/Q4527247",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "vladimir baibakov": {
@@ -7267,21 +7290,8 @@
   },
   "bienvenu zokoué": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "Q139915818",
-      "label": "Bienvenu Zokoué",
-      "description": "policier et homme politique centrafricain",
-      "description_en": "Centrafrican policeman and politician",
-      "birth": "1979",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q139915818",
-      "score": 100.0
-     },
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q141276721",
       "label": "Bienvenu Zokoué",
@@ -7293,8 +7303,21 @@
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q141276721",
       "score": 100.0
+     },
+     {
+      "id": "Q139915818",
+      "label": "Bienvenu Zokoué",
+      "description": "policier et homme politique centrafricain",
+      "description_en": "Centrafrican policeman and politician",
+      "birth": "1979",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q139915818",
+      "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "synthesia": {
@@ -7355,9 +7378,8 @@
   },
   "léopold mboli-fatran": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q112075014",
       "label": "Léopold Mboli Fatran",
@@ -7370,7 +7392,8 @@
       "url": "https://www.wikidata.org/wiki/Q112075014",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "viktor popov": {
@@ -7512,8 +7535,21 @@
   },
   "souleymane dembelé": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q135677721",
+      "label": "Souleymane Dembele",
+      "description": "homme politique malien",
+      "description_en": "Malian politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q135677721",
+      "score": 100.0
+     }
+    ],
     "candidates": [
      {
       "id": "Q3491651",
@@ -7538,27 +7574,14 @@
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q135360994",
       "score": 100.0
-     },
-     {
-      "id": "Q135677721",
-      "label": "Souleymane Dembele",
-      "description": "homme politique malien",
-      "description_en": "Malian politician",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q135677721",
-      "score": 100.0
      }
     ]
    }
   },
   "moran security group": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q140455369",
       "label": "Moran Security Group",
@@ -7571,14 +7594,14 @@
       "url": "https://www.wikidata.org/wiki/Q140455369",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "stroytransgaz": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q4444191",
       "label": "Stroytransgaz",
@@ -7591,7 +7614,8 @@
       "url": "https://www.wikidata.org/wiki/Q4444191",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   },
   "alexander malkevich": {
@@ -7636,9 +7660,8 @@
   },
   "sistema": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q1781702",
       "label": "Sistema",
@@ -7650,7 +7673,9 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Sistema",
       "url": "https://www.wikidata.org/wiki/Q1781702",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "Q25395151",
       "label": "Sistema",
@@ -7837,9 +7862,8 @@
   },
   "vadim gusev": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q117425072",
       "label": "Vadim Gusev",
@@ -7851,7 +7875,9 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Vadim_Gusev",
       "url": "https://www.wikidata.org/wiki/Q117425072",
       "score": 100.0
-     },
+     }
+    ],
+    "candidates": [
      {
       "id": "Q2507162",
       "label": "Vadim Gusev",
@@ -7945,9 +7971,8 @@
   },
   "filipe nyusi": {
    "wikidata": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
+    "status": "confirmed",
+    "matches": [
      {
       "id": "Q5448556",
       "label": "Filipe Nyusi",
@@ -7960,7 +7985,8 @@
       "url": "https://www.wikidata.org/wiki/Q5448556",
       "score": 100.0
      }
-    ]
+    ],
+    "candidates": []
    }
   }
  }
