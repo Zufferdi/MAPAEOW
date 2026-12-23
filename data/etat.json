@@ -32,10 +32,10 @@
   "published": 360
  },
  "sanctions": {
-  "confirmed": 128,
-  "to_verify": 6,
+  "confirmed": 135,
+  "to_verify": 1,
   "delisted": 0,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "reports": {
   "indexed": 24,
@@ -48,8 +48,8 @@
  },
  "external": {
   "wikidata": {
-   "confirmed": 32,
-   "candidate": 128
+   "confirmed": 35,
+   "candidate": 139
   },
   "war": {
    "confirmed": 13,
@@ -72,28 +72,8 @@
   "relations_to_review": [],
   "sanctions_to_verify": [
    {
-    "key": "andrey andreev",
-    "name": "Andreï Andreïev"
-   },
-   {
-    "key": "cour pénale internationale",
-    "name": "Cour pénale internationale (CPI)"
-   },
-   {
     "key": "dmitry filatov",
     "name": "Dmitri Filatov"
-   },
-   {
-    "key": "evgeny zubarev",
-    "name": "Evgueni Zoubarev"
-   },
-   {
-    "key": "yana nikitina",
-    "name": "Yana Nikitina"
-   },
-   {
-    "key": "yulia afanasyeva berg",
-    "name": "Yulia Afanasyeva Berg"
    }
   ],
   "reports_without_text": [

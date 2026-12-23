@@ -265,10 +265,10 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 ## War & Sanctions (GUR, Ukraine) via OpenSanctions
 
 ### Service K (`service k llc`, ORG, 7 mentions)
-- `NK-gfdL2PPoAwnv9ySBvSiz77` · BRANCH OF JSC UEC-SERVICE – 570 AVIATION REPAIR PLANT · score 90.0 · ru · russian aircraft repair plant. Specializes in repairing AL-21F engines for Su-24 front-line bombers, as well as its components: front and main landing gear supports, hydraulic system pumps. As a branc — https://www.opensanctions.org/entities/NK-gfdL2PPoAwnv9ySBvSiz77/
+- `NK-gfdL2PPoAwnv9ySBvSiz77` · JSC ODK-SERVICE · score 90.0 · ru · russian aircraft repair plant. Specializes in repairing AL-21F engines for Su-24 front-line bombers, as well as its components: front and main landing gear supports, hydraulic system pumps. As a branc — https://www.opensanctions.org/entities/NK-gfdL2PPoAwnv9ySBvSiz77/
 
 ### Ritm LLC (`ritm llc`, ORG, 2 mentions)
-- `NK-jRkwXc54TgLALuhHovxEtp` · JOINT-STOCK COMPANY SCIENTIFIC AND PRODUCTION COMPANY RITM · score 100.0 · ru · The company is a russian manufacturer of radio-measuring and radio-electronic equipment. It is engaged in the design, development, production, and maintenance of precision calibrators, voltmeters, mul — https://www.opensanctions.org/entities/NK-jRkwXc54TgLALuhHovxEtp/
+- `NK-jRkwXc54TgLALuhHovxEtp` · COMPANY RITM JSC · score 100.0 · ru · The company is a russian manufacturer of radio-measuring and radio-electronic equipment. It is engaged in the design, development, production, and maintenance of precision calibrators, voltmeters, mul — https://www.opensanctions.org/entities/NK-jRkwXc54TgLALuhHovxEtp/
 
 ### Evgueni Sidorov (`evgeny sidorov`, PERSON, 1 mentions)
 - `NK-XWi7irxyvt7XnhMMax9s3t` · SIDOROV Evgeniy Dmitrievich · score 100.0 · 1997-09-09 · ru · "He is a member of the russian national biathlon team. - He represents the Central Sports Club of the russian Army (CSKA), which is subordinated to the Ministry of Defense. - CSKA provides active assi — https://www.opensanctions.org/entities/NK-XWi7irxyvt7XnhMMax9s3t/
@@ -818,4 +818,54 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 ### Bienvenu Zokoué (`bienvenu zokoué`, PERSON, 2 mentions)
 - `Q139915818` · Bienvenu Zokoué · score 100.0 · policier et homme politique centrafricain · 1979 — https://www.wikidata.org/wiki/Q139915818
 - `Q141276721` · Bienvenu Zokoué · score 100.0 · homme politique centrafricain, ministre de l'Intérieur et de la Sécurité publique — https://www.wikidata.org/wiki/Q141276721
+
+### Synthesia (`synthesia`, ORG, 2 mentions)
+- `Q7662707` · Synthesia · score 100.0 · jeu vidéo de 2013 — https://www.wikidata.org/wiki/Q7662707
+- `Q18112226` · Synthesia · score 100.0 · genre d'insectes — https://www.wikidata.org/wiki/Q18112226
+- `Q12057983` · Synthesia · score 100.0 · Czech company — https://www.wikidata.org/wiki/Q12057983
+- `Q117322900` · Synthesia · score 100.0 · British multinational artificial intelligence company — https://www.wikidata.org/wiki/Q117322900
+
+### Léopold Mboli-Fatran (`léopold mboli-fatran`, PERSON, 2 mentions)
+- `Q112075014` · Léopold Mboli Fatran · score 100.0 · homme politique centrafricain — https://www.wikidata.org/wiki/Q112075014
+
+### Viktor Popov (`viktor popov`, PERSON, 2 mentions)
+- `Q4372441` · Viktor Popov · score 100.0 · Russian conductor (1934-2008) · 1934-12-10 — https://www.wikidata.org/wiki/Q4372441
+- `Q65029802` · Viktor Popov · score 100.0 · footballeur bulgare · 2000-03-05 — https://www.wikidata.org/wiki/Q65029802
+- `Q4372434` · Viktor Popov · score 100.0 · biologist · 1910-03-15 — https://www.wikidata.org/wiki/Q4372434
+- `Q4372438` · Viktor Popov · score 100.0 · Soviet writer (1922-1999) · 1922-06-01 — https://www.wikidata.org/wiki/Q4372438
+- `Q104253068` · Viktor Popov · score 100.0 · homme politique russe · 1949-12-14 — https://www.wikidata.org/wiki/Q104253068
+
+### Souleymane Dembélé (`souleymane dembelé`, PERSON, 2 mentions)
+- `Q3491651` · Souleymane Dembélé · score 100.0 · joueur de football malien · 1984-09-03 — https://www.wikidata.org/wiki/Q3491651
+- `Q135360994` · Souleymane Dembele · score 100.0 · Malian basketball player (born 2003) · 2003-01-09 — https://www.wikidata.org/wiki/Q135360994
+- `Q135677721` · Souleymane Dembele · score 100.0 · homme politique malien — https://www.wikidata.org/wiki/Q135677721
+
+### Moran Security Group (`moran security group`, ORG, 2 mentions)
+- `Q140455369` · Moran Security Group · score 100.0 · Russian maritime security company — https://www.wikidata.org/wiki/Q140455369
+
+### Stroytransgaz (`stroytransgaz`, ORG, 2 mentions)
+- `Q4444191` · Stroytransgaz · score 100.0 · Russian petroleum, natural gas, & engineering construction company — https://www.wikidata.org/wiki/Q4444191
+
+### Sistema (`sistema`, ORG, 1 mentions)
+- `Q1781702` · Sistema · score 100.0 · conglomérat russe — https://www.wikidata.org/wiki/Q1781702
+- `Q25395151` · Sistema · score 100.0 · 2016 album by Centr — https://www.wikidata.org/wiki/Q25395151
+- `Q128800330` · SISTEMA · score 100.0 · Software for evaluation of failure probability of machine controls according to ISO 13849-1 — https://www.wikidata.org/wiki/Q128800330
+
+### Sitronics (`sitronics`, ORG, 1 mentions)
+- `Q1022148` · Sitronics · score 100.0 · company — https://www.wikidata.org/wiki/Q1022148
+
+### Evgueni Sidorov (`evgeny sidorov`, PERSON, 1 mentions)
+- `Q4418846` · Yevgeny Sidorov · score 100.0 · critique littéraire · 1938-02-11 — https://www.wikidata.org/wiki/Q4418846
+- `Q107319655` · Evgeny Sidorov · score 100.0 · Russian biathlete · 1997-09-09 — https://www.wikidata.org/wiki/Q107319655
+- `Q102212492` · Evgeny V Sidorov · score 100.0 · chercheur — https://www.wikidata.org/wiki/Q102212492
+
+### Vadim Goussev (`vadim gusev`, PERSON, 1 mentions)
+- `Q117425072` · Vadim Gusev · score 100.0 · Mercenary — https://www.wikidata.org/wiki/Q117425072
+- `Q2507162` · Vadim Gusev · score 100.0 · Lithuanian biathlete · 1981-06-16 — https://www.wikidata.org/wiki/Q2507162
+- `Q123401748` · Vadim Gusev · score 100.0 · 1977-01-12 — https://www.wikidata.org/wiki/Q123401748
+- `Q133728548` · Vadim Gusev · score 100.0 · actor · 1925-02-25 — https://www.wikidata.org/wiki/Q133728548
+- `Q133859021` · Гусев, Вадим Михайлович · score 100.0 · 1976-01-15 — https://www.wikidata.org/wiki/Q133859021
+
+### Filipe Nyusi (`filipe nyusi`, PERSON, 1 mentions)
+- `Q5448556` · Filipe Nyusi · score 100.0 · homme d'État mozambicain · 1959-02-09 — https://www.wikidata.org/wiki/Q5448556
 

@@ -5,26 +5,26 @@
    "wikidata": {
     "label": "Wikidata",
     "license": "CC0",
-    "checked": "2026-12-22",
-    "queried_this_run": 200
+    "checked": "2026-12-23",
+    "queried_this_run": 50
    },
    "war": {
     "label": "War & Sanctions (GUR, Ukraine) via OpenSanctions",
     "license": "CC BY-NC 4.0",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "source": "https://data.opensanctions.org/datasets/latest/ua_war_sanctions/targets.simple.csv"
    },
    "offshore": {
     "label": "ICIJ Offshore Leaks",
     "license": "ODbL / CC BY-SA — citer l'ICIJ",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "source": "https://offshoreleaks-data.icij.org/offshoreleaks/csv/full-oldb.LATEST.zip"
    }
   },
   "stats": {
    "wikidata": {
-    "confirmed": 32,
-    "candidate": 128
+    "confirmed": 35,
+    "candidate": 139
    },
    "war": {
     "confirmed": 13,
@@ -572,7 +572,7 @@
     "matches": [
      {
       "id": "Q106574308",
-      "name": "SHUGALEI Maksim Anatolievich",
+      "name": "ШУГАЛЕЙ Максим Анатольевич",
       "birth_date": "1966-02-24",
       "countries": [
        "ru"
@@ -581,7 +581,8 @@
        "\"He has close ties to the founder of the FPNV, Alexander Malkevich. It was Malkevich who supervised Shugaley's activities in Libya, organized the campaign for his release, and initiated the creation of films about Shugaley. After Shugaley's return from captivity, Malkevich facilitated his political integration, including his nomination to the State Council of the Komi Republic and his participation in the elections in St. Petersburg. Both defendants are public faces of russia's soft power and coordinate their activities within the state system of information influence. Cooperation with Malkevich indicates the existence of a centralized system of information expansion that serves the strategic interests of the aggressor state. - In 2024, Shugaley was detained in Chad, where he was part of the so-called \"\"russian House\"\", which is actually a cover for influence operations. He was again charged with election interference and espionage. After a short period of detention, he was released and returned to Moscow. - He is one of the key figures in the russian propaganda system with a special focus on the African continent and the Middle East and one of the important instruments of the russian federation's external influence, combining participation in international missions, media operations and domestic political processes. Within the framework of its activities, it is closely connected with the Foundation for the Protection of National Values (FPNV), which it has been heading since 2021, as well as with structures that were under the control of Yevgeny Prigozhin, in particular the so-called Wagner Group. Acting as a public mouthpiece for the foreign policy information operations of the aggressor state, Shuhaley positions himself as a \"\"sociologist\"\" and \"\"expert on international relations,\"\" which allows him to disguise propaganda activities as pseudo-analytical work. - He is actively involved in the information support of russia's armed aggression against Ukraine. In his Telegram channel with an audience of over 18 thousand subscribers, he systematically disseminates propaganda materials in support of the so-called \"\"special military operation,\"\" promotes anti-Western narratives and emphasizes his presence in combat zones. Such actions are aimed at legitimizing the foreign policy of the aggressor state and creating the image of a \"\"field expert\"\". - In 2019, Shugaley was detained in Libya on suspicion of election interference and espionage. After 18 months of detention, Shugaley was released and reportedly received a monetary compensation from Prigozhin in the amount of 18 million rubles. His return to russia was accompanied by a large-scale information campaign, including the creation of the films \"\"Shugaley\"\", \"\"Shugaley-2\"\" and \"\"Shugaley-3\"\", which shaped the image of a \"\"hero\"\" and at the same time strengthened the public image of the Wagner Group.\""
       ],
       "url": "https://www.opensanctions.org/entities/Q106574308/",
-      "score": 100.0
+      "score": 100.0,
+      "name_main": "SHUGALEI Maksim Anatolievich"
      }
     ],
     "candidates": []
@@ -1536,7 +1537,7 @@
     "candidates": [
      {
       "id": "NK-gfdL2PPoAwnv9ySBvSiz77",
-      "name": "BRANCH OF JSC UEC-SERVICE – 570 AVIATION REPAIR PLANT",
+      "name": "JSC ODK-SERVICE",
       "birth_date": "",
       "countries": [
        "ru"
@@ -1547,7 +1548,8 @@
        "russian aircraft repair plant. The main competencies are the overhaul of AI-24 engines for An-24/26 aircraft, D-36 engines for An-72 aircraft, and D-136 engines for Mi-26 heavy helicopters. As a branch of UEC-Service JSC, it is a part of the United Engine Corporation holding of the russian state corporation Rostec."
       ],
       "url": "https://www.opensanctions.org/entities/NK-gfdL2PPoAwnv9ySBvSiz77/",
-      "score": 90.0
+      "score": 90.0,
+      "name_main": "BRANCH OF JSC UEC-SERVICE – 570 AVIATION REPAIR PLANT"
      }
     ]
    },
@@ -3303,7 +3305,7 @@
     "matches": [
      {
       "id": "NK-gToaaA9V47RYhVzXFMUG74",
-      "name": "SBERBANK INDIA",
+      "name": "SBERBANK PJSC",
       "birth_date": "",
       "countries": [
        "ru"
@@ -3312,7 +3314,8 @@
        "\"It is the largest financial institution in the russian federation and serves as a key financial contributor to the russian state. It plays one of the key roles in providing financial support to enterprises in the defense-industrial complex and fulfilling state defense contracts. Historically, the bank has been one of the largest operators servicing defense contracts. Starting in 2018, a significant portion of defense loans and special accounts was centrally transferred to Promsvyazbank (PSB) in order to reduce sanctions risk for the bank’s civilian operations. However, the bank has retained its classified infrastructure, licenses, and permits to conduct activities related to state secrets, and continues to service specialized contracts within the scope of classified lists. \"\"Sberbank of russia\"\" services or has serviced accounts of russian enterprises involved in the production of ballistic and cruise missiles, fighter jets, guided aerial bombs, and other weapons used by the russian federation in the war against Ukraine, including \"\"CONCERN VKO ‘ALMAZ-ANTEY’\"\" JSC, \"\"NPK ‘KBM’\"\" JSC, \"\"VMP ‘AVITEK’\"\" JSC, and others. Through the \"\"Domklik\"\" service, the bank implements a special state mortgage program for employees of defense industry enterprises. The bank holds a license as an information system operator for the issuance of digital financial assets, which allows it to create additional channels for internal settlements outside of traditional international payment channels and the associated sanctions control mechanisms.\""
       ],
       "url": "https://www.opensanctions.org/entities/NK-gToaaA9V47RYhVzXFMUG74/",
-      "score": 100.0
+      "score": 100.0,
+      "name_main": "SBERBANK INDIA"
      }
     ],
     "candidates": []
@@ -4798,7 +4801,7 @@
     "matches": [
      {
       "id": "Q133303535",
-      "name": "SHAGIVALEYEV Timur Nailevich",
+      "name": "ШАГИВАЛЕЕВ Тимур Наилевич",
       "birth_date": "1978-01-28",
       "countries": [],
       "notes": [
@@ -4806,7 +4809,8 @@
        "T. Shagivaleev is the organizer of the mass production of Geran-series strike UAVs, including through the use of labor by underage citizens of russian federation and foreign states. The enterprise’s facilities are also engaged in the development, modernization, and production of Gerbera loitering munitions. - T. Shagivaleev played a key role in the russian localization of loitering munition production, maintaining continuous contacts with Iranian specialists. In addition, research and development activities aimed at improving the tactical and technical characteristics of these weapon systems are conducted on a permanent basis within the Alabuga Special Economic Zone. - Geran and Gerbera UAVs are used by russia in its aggressive war against Ukraine, including for strikes against civilian targets, resulting in civilian deaths and injuries."
       ],
       "url": "https://www.opensanctions.org/entities/Q133303535/",
-      "score": 100.0
+      "score": 100.0,
+      "name_main": "SHAGIVALEYEV Timur Nailevich"
      }
     ],
     "candidates": []
@@ -6961,7 +6965,7 @@
     "candidates": [
      {
       "id": "NK-jRkwXc54TgLALuhHovxEtp",
-      "name": "JOINT-STOCK COMPANY SCIENTIFIC AND PRODUCTION COMPANY RITM",
+      "name": "COMPANY RITM JSC",
       "birth_date": "",
       "countries": [
        "ru"
@@ -6970,7 +6974,8 @@
        "The company is a russian manufacturer of radio-measuring and radio-electronic equipment. It is engaged in the design, development, production, and maintenance of precision calibrators, voltmeters, multimeters, and reference measuring equipment. It supplies products to the russian ministry of defense. In April 2022, the enterprise received license No. L052-00102-77/00142021 from the russian ministry of industry and trade for the maintenance of weapons and military equipment. It is part of Concern Radio-Electronic Technologies JSC (KRET JSC), a subsidiary of the russian state corporation Rostec."
       ],
       "url": "https://www.opensanctions.org/entities/NK-jRkwXc54TgLALuhHovxEtp/",
-      "score": 100.0
+      "score": 100.0,
+      "name_main": "JOINT-STOCK COMPANY SCIENTIFIC AND PRODUCTION COMPANY RITM"
      }
     ]
    }
@@ -7292,7 +7297,149 @@
     ]
    }
   },
+  "synthesia": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q7662707",
+      "label": "Synthesia",
+      "description": "jeu vidéo de 2013",
+      "description_en": "piano keyboard trainer",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Synthesia_(video_game)",
+      "url": "https://www.wikidata.org/wiki/Q7662707",
+      "score": 100.0
+     },
+     {
+      "id": "Q18112226",
+      "label": "Synthesia",
+      "description": "genre d'insectes",
+      "description_en": "genus of insects",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q18112226",
+      "score": 100.0
+     },
+     {
+      "id": "Q12057983",
+      "label": "Synthesia",
+      "description": "Czech company",
+      "description_en": "Czech company",
+      "birth": "",
+      "inception": "1920",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q12057983",
+      "score": 100.0
+     },
+     {
+      "id": "Q117322900",
+      "label": "Synthesia",
+      "description": "British multinational artificial intelligence company",
+      "description_en": "British multinational artificial intelligence company",
+      "birth": "",
+      "inception": "2017",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Synthesia_(company)",
+      "url": "https://www.wikidata.org/wiki/Q117322900",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "léopold mboli-fatran": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q112075014",
+      "label": "Léopold Mboli Fatran",
+      "description": "homme politique centrafricain",
+      "description_en": "Central African politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q112075014",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "viktor popov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q4372441",
+      "label": "Viktor Popov",
+      "description": "Russian conductor (1934-2008)",
+      "description_en": "Russian conductor (1934-2008)",
+      "birth": "1934-12-10",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4372441",
+      "score": 100.0
+     },
+     {
+      "id": "Q65029802",
+      "label": "Viktor Popov",
+      "description": "footballeur bulgare",
+      "description_en": "Bulgarian association football player",
+      "birth": "2000-03-05",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Viktor_Popov_(football)",
+      "wiki_en": "https://en.wikipedia.org/wiki/Viktor_Popov",
+      "url": "https://www.wikidata.org/wiki/Q65029802",
+      "score": 100.0
+     },
+     {
+      "id": "Q4372434",
+      "label": "Viktor Popov",
+      "description": "biologist",
+      "description_en": "biologist",
+      "birth": "1910-03-15",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4372434",
+      "score": 100.0
+     },
+     {
+      "id": "Q4372438",
+      "label": "Viktor Popov",
+      "description": "Soviet writer (1922-1999)",
+      "description_en": "Soviet writer (1922-1999)",
+      "birth": "1922-06-01",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4372438",
+      "score": 100.0
+     },
+     {
+      "id": "Q104253068",
+      "label": "Viktor Popov",
+      "description": "homme politique russe",
+      "description_en": "Russian politician",
+      "birth": "1949-12-14",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q104253068",
+      "score": 100.0
+     }
+    ]
+   },
    "offshore": {
     "status": "candidate",
     "matches": [],
@@ -7363,7 +7510,109 @@
     ]
    }
   },
+  "souleymane dembelé": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q3491651",
+      "label": "Souleymane Dembélé",
+      "description": "joueur de football malien",
+      "description_en": "Malian footballer",
+      "birth": "1984-09-03",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Souleymane_Dembélé",
+      "wiki_en": "https://en.wikipedia.org/wiki/Souleymane_Dembélé",
+      "url": "https://www.wikidata.org/wiki/Q3491651",
+      "score": 100.0
+     },
+     {
+      "id": "Q135360994",
+      "label": "Souleymane Dembele",
+      "description": "Malian basketball player (born 2003)",
+      "description_en": "Malian basketball player (born 2003)",
+      "birth": "2003-01-09",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q135360994",
+      "score": 100.0
+     },
+     {
+      "id": "Q135677721",
+      "label": "Souleymane Dembele",
+      "description": "homme politique malien",
+      "description_en": "Malian politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q135677721",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "moran security group": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q140455369",
+      "label": "Moran Security Group",
+      "description": "Russian maritime security company",
+      "description_en": "Russian maritime security company",
+      "birth": "",
+      "inception": "2011-01-18",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q140455369",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "stroytransgaz": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q4444191",
+      "label": "Stroytransgaz",
+      "description": "Russian petroleum, natural gas, & engineering construction company",
+      "description_en": "Russian petroleum, natural gas, & engineering construction company",
+      "birth": "",
+      "inception": "1990",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Stroytransgaz",
+      "url": "https://www.wikidata.org/wiki/Q4444191",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "alexander malkevich": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q4279423",
+      "label": "Alexander Malkevich",
+      "description": "journaliste russe",
+      "description_en": "Russian journalist",
+      "birth": "1975-06-14",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4279423",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   },
    "war": {
     "status": "confirmed",
     "matches": [
@@ -7383,6 +7632,70 @@
      }
     ],
     "candidates": []
+   }
+  },
+  "sistema": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q1781702",
+      "label": "Sistema",
+      "description": "conglomérat russe",
+      "description_en": "large Russian conglomerate company",
+      "birth": "",
+      "inception": "1993",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Sistema",
+      "wiki_en": "https://en.wikipedia.org/wiki/Sistema",
+      "url": "https://www.wikidata.org/wiki/Q1781702",
+      "score": 100.0
+     },
+     {
+      "id": "Q25395151",
+      "label": "Sistema",
+      "description": "2016 album by Centr",
+      "description_en": "2016 album by Centr",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q25395151",
+      "score": 100.0
+     },
+     {
+      "id": "Q128800330",
+      "label": "SISTEMA",
+      "description": "Software for evaluation of failure probability of machine controls according to ISO 13849-1",
+      "description_en": "Software for evaluation of failure probability of machine controls according to ISO 13849-1",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q128800330",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "sitronics": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q1022148",
+      "label": "Sitronics",
+      "description": "company",
+      "description_en": "company",
+      "birth": "",
+      "inception": "1997",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Sitronics",
+      "url": "https://www.wikidata.org/wiki/Q1022148",
+      "score": 100.0
+     }
+    ]
    }
   },
   "elb international": {
@@ -7460,6 +7773,48 @@
    }
   },
   "evgeny sidorov": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q4418846",
+      "label": "Yevgeny Sidorov",
+      "description": "critique littéraire",
+      "description_en": "Russian diplomat",
+      "birth": "1938-02-11",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4418846",
+      "score": 100.0
+     },
+     {
+      "id": "Q107319655",
+      "label": "Evgeny Sidorov",
+      "description": "Russian biathlete",
+      "description_en": "Russian biathlete",
+      "birth": "1997-09-09",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q107319655",
+      "score": 100.0
+     },
+     {
+      "id": "Q102212492",
+      "label": "Evgeny V Sidorov",
+      "description": "chercheur",
+      "description_en": "researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q102212492",
+      "score": 100.0
+     }
+    ]
+   },
    "war": {
     "status": "candidate",
     "matches": [],
@@ -7475,6 +7830,134 @@
        "\"He is a member of the russian national biathlon team. - He represents the Central Sports Club of the russian Army (CSKA), which is subordinated to the Ministry of Defense. - CSKA provides active assistance to the military and veterans of the so-called \"\"SMO\"\" by purchasing and delivering special equipment, FPV drones, generators and humanitarian supplies to the frontline, conducts military-patriotic education of children and youth, organizes and conducts sports and patriotic events and promotes international cooperation, in particular within the framework of the World War Games project. - Thus, CSKA athletes at international competitions actually represent the armed forces of the aggressor state.\""
       ],
       "url": "https://www.opensanctions.org/entities/NK-XWi7irxyvt7XnhMMax9s3t/",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "vadim gusev": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q117425072",
+      "label": "Vadim Gusev",
+      "description": "Mercenary",
+      "description_en": "Mercenary",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Vadim_Gusev",
+      "url": "https://www.wikidata.org/wiki/Q117425072",
+      "score": 100.0
+     },
+     {
+      "id": "Q2507162",
+      "label": "Vadim Gusev",
+      "description": "Lithuanian biathlete",
+      "description_en": "Lithuanian biathlete",
+      "birth": "1981-06-16",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/Vadim_Gusevas",
+      "url": "https://www.wikidata.org/wiki/Q2507162",
+      "score": 100.0
+     },
+     {
+      "id": "Q123401748",
+      "label": "Vadim Gusev",
+      "description": "",
+      "description_en": "",
+      "birth": "1977-01-12",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q123401748",
+      "score": 100.0
+     },
+     {
+      "id": "Q133728548",
+      "label": "Vadim Gusev",
+      "description": "actor",
+      "description_en": "actor",
+      "birth": "1925-02-25",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q133728548",
+      "score": 100.0
+     },
+     {
+      "id": "Q133859021",
+      "label": "Гусев, Вадим Михайлович",
+      "description": "",
+      "description_en": "",
+      "birth": "1976-01-15",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q133859021",
+      "score": 100.0
+     }
+    ]
+   }
+  },
+  "alexey milchakov": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q114267696",
+      "label": "Alexeï Miltchakov",
+      "description": "néonazi russe",
+      "description_en": "Russian neo-Nazi",
+      "birth": "1991-04-30",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Alexeï_Miltchakov",
+      "wiki_en": "https://en.wikipedia.org/wiki/Alexey_Milchakov",
+      "url": "https://www.wikidata.org/wiki/Q114267696",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "yan petrovsky": {
+   "wikidata": {
+    "status": "confirmed",
+    "matches": [
+     {
+      "id": "Q107586452",
+      "label": "Ian Petrovski",
+      "description": "néonazi russo-norvégien",
+      "description_en": "Russian-Norwegian neo-Nazi war criminal",
+      "birth": "1987-01-01",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Ian_Petrovski",
+      "wiki_en": "https://en.wikipedia.org/wiki/Yan_Petrovsky",
+      "url": "https://www.wikidata.org/wiki/Q107586452",
+      "score": 100.0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "filipe nyusi": {
+   "wikidata": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "Q5448556",
+      "label": "Filipe Nyusi",
+      "description": "homme d'État mozambicain",
+      "description_en": "President of Mozambique, 2015-2025",
+      "birth": "1959-02-09",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Filipe_Nyusi",
+      "wiki_en": "https://en.wikipedia.org/wiki/Filipe_Nyusi",
+      "url": "https://www.wikidata.org/wiki/Q5448556",
       "score": 100.0
      }
     ]
