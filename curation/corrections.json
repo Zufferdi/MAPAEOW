@@ -3772,7 +3772,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/sanctions_curation.json",
@@ -3792,7 +3792,8 @@
               ],
               "add": "ua-nsdc-37575-filatov-dmitro-mikolajovic"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-war-service k llc-NK-gfdL2PPoAwnv9ySBvSiz77",
@@ -3806,7 +3807,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -3828,7 +3829,8 @@
               ],
               "add": "NK-gfdL2PPoAwnv9ySBvSiz77"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-war-ritm llc-NK-jRkwXc54TgLALuhHovxEtp",
@@ -3842,7 +3844,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -3864,7 +3866,8 @@
               ],
               "add": "NK-jRkwXc54TgLALuhHovxEtp"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-war-evgeny sidorov-NK-XWi7irxyvt7XnhMMax9s3t",
@@ -3878,7 +3881,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -3900,7 +3903,8 @@
               ],
               "add": "NK-XWi7irxyvt7XnhMMax9s3t"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-africa corps-Q126097398",
@@ -3914,7 +3918,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -3936,7 +3940,8 @@
               ],
               "add": "Q126097398"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-kremlin-Q133274",
@@ -3950,7 +3955,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -3972,7 +3977,8 @@
               ],
               "add": "Q133274"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-kremlin-Q263274",
@@ -3986,7 +3992,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4008,7 +4014,8 @@
               ],
               "add": "Q263274"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-haftar-Q2298768",
@@ -4022,7 +4029,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4044,7 +4051,8 @@
               ],
               "add": "Q2298768"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-touadera-Q57758",
@@ -4058,7 +4066,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4080,7 +4088,8 @@
               ],
               "add": "Q57758"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-faca-Q2862862",
@@ -4094,7 +4103,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4116,7 +4125,8 @@
               ],
               "add": "Q2862862"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-faca-Q5448115",
@@ -4130,7 +4140,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4152,7 +4162,8 @@
               ],
               "add": "Q5448115"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-minusma-Q12525579",
@@ -4166,7 +4177,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4188,7 +4199,8 @@
               ],
               "add": "Q12525579"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-africa initiative-Q141178820",
@@ -4202,7 +4214,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4224,7 +4236,8 @@
               ],
               "add": "Q141178820"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-kemi seba-Q3201104",
@@ -4238,7 +4251,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4260,7 +4273,8 @@
               ],
               "add": "Q3201104"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-assimi goita-Q98497406",
@@ -4274,7 +4288,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4296,7 +4310,8 @@
               ],
               "add": "Q98497406"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-rossotrudnichestvo-Q2167813",
@@ -4310,7 +4325,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4332,7 +4347,8 @@
               ],
               "add": "Q2167813"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-russian house-Q2177146",
@@ -4346,7 +4362,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4368,7 +4384,8 @@
               ],
               "add": "Q2177146"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-russian house-Q29890450",
@@ -4382,7 +4399,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4404,7 +4421,8 @@
               ],
               "add": "Q29890450"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-jnim-Q28877411",
@@ -4418,7 +4436,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4440,7 +4458,8 @@
               ],
               "add": "Q28877411"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-ndassima-Q96395135",
@@ -4454,7 +4473,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4476,7 +4495,8 @@
               ],
               "add": "Q96395135"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-task force rusich-Q113391513",
@@ -4490,7 +4510,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4512,7 +4532,8 @@
               ],
               "add": "Q113391513"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-afrique media-Q125725987",
@@ -4526,7 +4547,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4548,7 +4569,8 @@
               ],
               "add": "Q125725987"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-internet research agency-Q19842818",
@@ -4562,7 +4584,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4584,7 +4606,8 @@
               ],
               "add": "Q19842818"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-kgb-Q1329608",
@@ -4598,7 +4621,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4620,7 +4643,8 @@
               ],
               "add": "Q1329608"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-kgb-Q80919",
@@ -4634,7 +4658,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4656,7 +4680,8 @@
               ],
               "add": "Q80919"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-yulia afanasyeva berg-Q111080021",
@@ -4670,7 +4695,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4692,7 +4717,8 @@
               ],
               "add": "Q111080021"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-redut-Q114038008",
@@ -4706,7 +4732,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4728,7 +4754,8 @@
               ],
               "add": "Q114038008"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-redut-Q90754",
@@ -4742,7 +4769,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4764,7 +4791,8 @@
               ],
               "add": "Q90754"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-valery zakharov-Q29865097",
@@ -4778,7 +4806,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4800,7 +4828,8 @@
               ],
               "add": "Q29865097"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-valery zakharov-Q86662276",
@@ -4814,7 +4843,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4836,7 +4865,8 @@
               ],
               "add": "Q86662276"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-diamville-Q115917601",
@@ -4850,7 +4880,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4872,7 +4902,8 @@
               ],
               "add": "Q115917601"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-donald trump-Q27947481",
@@ -4886,7 +4917,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4908,7 +4939,8 @@
               ],
               "add": "Q27947481"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-donald trump-Q22686",
@@ -4922,7 +4954,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4944,7 +4976,8 @@
               ],
               "add": "Q22686"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-donald trump-Q3713655",
@@ -4958,7 +4991,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -4980,7 +5013,8 @@
               ],
               "add": "Q3713655"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-gatia-Q17629446",
@@ -4994,7 +5028,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5016,7 +5050,8 @@
               ],
               "add": "Q17629446"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-gatia-Q60437475",
@@ -5030,7 +5065,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5052,7 +5087,8 @@
               ],
               "add": "Q60437475"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-hassan bouba-Q112083123",
@@ -5066,7 +5102,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5088,7 +5124,8 @@
               ],
               "add": "Q112083123"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-minusca-Q16664777",
@@ -5102,7 +5139,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5124,7 +5161,8 @@
               ],
               "add": "Q16664777"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-barkhane-Q17354007",
@@ -5138,7 +5176,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5160,7 +5198,8 @@
               ],
               "add": "Q17354007"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-saddam haftar-Q116754004",
@@ -5174,7 +5213,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5196,7 +5235,8 @@
               ],
               "add": "Q116754004"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-ivan maslov-Q4177517",
@@ -5210,7 +5250,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5232,7 +5272,8 @@
               ],
               "add": "Q4177517"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-ivan maslov-Q4284006",
@@ -5246,7 +5287,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5268,7 +5309,8 @@
               ],
               "add": "Q4284006"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-ivan maslov-Q87721920",
@@ -5282,7 +5324,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5304,7 +5346,8 @@
               ],
               "add": "Q87721920"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-rajoelina-Q57363",
@@ -5318,7 +5361,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5340,7 +5383,8 @@
               ],
               "add": "Q57363"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-alabuga start-Q135413159",
@@ -5354,7 +5398,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5376,7 +5420,8 @@
               ],
               "add": "Q135413159"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-taliban-Q42418",
@@ -5390,7 +5435,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5412,7 +5457,8 @@
               ],
               "add": "Q42418"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-taliban-Q20741368",
@@ -5426,7 +5472,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5448,7 +5494,8 @@
               ],
               "add": "Q20741368"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-taliban-Q122850546",
@@ -5462,7 +5509,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5484,7 +5531,8 @@
               ],
               "add": "Q122850546"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-m-invest-Q134661735",
@@ -5498,7 +5546,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5520,7 +5568,8 @@
               ],
               "add": "Q134661735"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-ibrahim traoré-Q114341246",
@@ -5534,7 +5583,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5556,7 +5605,8 @@
               ],
               "add": "Q114341246"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-ibrahim traoré-Q134717793",
@@ -5570,7 +5620,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5592,7 +5642,8 @@
               ],
               "add": "Q134717793"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-ibrahim traoré-Q140701331",
@@ -5606,7 +5657,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5628,7 +5679,8 @@
               ],
               "add": "Q140701331"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-sadio camara-Q100152366",
@@ -5642,7 +5694,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5664,7 +5716,8 @@
               ],
               "add": "Q100152366"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-cedeao-Q193272",
@@ -5678,7 +5731,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5700,7 +5753,8 @@
               ],
               "add": "Q193272"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-mikhail bogdanov-Q4089252",
@@ -5714,7 +5768,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5736,7 +5790,8 @@
               ],
               "add": "Q4089252"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-mikhail bogdanov-Q4089250",
@@ -5750,7 +5805,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5772,7 +5827,8 @@
               ],
               "add": "Q4089250"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-mikhail bogdanov-Q4089255",
@@ -5786,7 +5842,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5808,7 +5864,8 @@
               ],
               "add": "Q4089255"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-al-qaeda-Q34490",
@@ -5822,7 +5879,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5844,7 +5901,8 @@
               ],
               "add": "Q34490"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-adama ben diarra-Q135689078",
@@ -5858,7 +5916,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5880,7 +5938,8 @@
               ],
               "add": "Q135689078"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-orano-Q61585271",
@@ -5894,7 +5953,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5916,7 +5975,8 @@
               ],
               "add": "Q61585271"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-denis pavlov-Q5257456",
@@ -5930,7 +5990,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5952,7 +6012,8 @@
               ],
               "add": "Q5257456"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-denis pavlov-Q21857141",
@@ -5966,7 +6027,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -5988,7 +6049,8 @@
               ],
               "add": "Q21857141"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-denis pavlov-Q136619024",
@@ -6002,7 +6064,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6024,7 +6086,8 @@
               ],
               "add": "Q136619024"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-rostec-Q1840188",
@@ -6038,7 +6101,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6060,7 +6123,8 @@
               ],
               "add": "Q1840188"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-rosneft-Q113407999",
@@ -6074,7 +6138,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6096,7 +6160,8 @@
               ],
               "add": "Q113407999"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-rosneft-Q1141123",
@@ -6110,7 +6175,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6132,7 +6197,8 @@
               ],
               "add": "Q1141123"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-alexander zingman-Q106145090",
@@ -6146,7 +6212,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6168,7 +6234,8 @@
               ],
               "add": "Q106145090"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-michaël randrianirina-Q136500275",
@@ -6182,7 +6249,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6204,7 +6271,8 @@
               ],
               "add": "Q136500275"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-michaël randrianirina-Q138712568",
@@ -6218,7 +6286,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6240,7 +6308,8 @@
               ],
               "add": "Q138712568"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-siteny randrianasoloniaiko-Q110892169",
@@ -6254,7 +6323,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6276,7 +6345,8 @@
               ],
               "add": "Q110892169"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-rajaonarimampianina-Q15382355",
@@ -6290,7 +6360,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6312,7 +6382,8 @@
               ],
               "add": "Q15382355"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-bancroft-Q2460565",
@@ -6326,7 +6397,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6348,7 +6419,8 @@
               ],
               "add": "Q2460565"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-bancroft-Q623473",
@@ -6362,7 +6434,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6384,7 +6456,8 @@
               ],
               "add": "Q623473"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-abdoulaye maiga-Q113577661",
@@ -6398,7 +6471,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6420,7 +6493,8 @@
               ],
               "add": "Q113577661"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-abdoulaye maiga-Q1141137",
@@ -6434,7 +6508,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6456,7 +6530,8 @@
               ],
               "add": "Q1141137"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-abdoulaye maiga-Q56567157",
@@ -6470,7 +6545,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6492,7 +6567,8 @@
               ],
               "add": "Q56567157"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-abdourahamane tchiani-Q120965176",
@@ -6506,7 +6582,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6528,7 +6604,8 @@
               ],
               "add": "Q120965176"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-elhadj gamou-Q16011279",
@@ -6542,7 +6619,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6564,7 +6641,8 @@
               ],
               "add": "Q16011279"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-alexander ivanov-Q17198200",
@@ -6578,7 +6656,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6600,7 +6678,8 @@
               ],
               "add": "Q17198200"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-alexander ivanov-Q2118320",
@@ -6614,7 +6693,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6636,7 +6715,8 @@
               ],
               "add": "Q2118320"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-alexander ivanov-Q21518120",
@@ -6650,7 +6730,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6672,7 +6752,8 @@
               ],
               "add": "Q21518120"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-globus-Q71072288",
@@ -6686,7 +6767,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6708,7 +6789,8 @@
               ],
               "add": "Q71072288"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-globus-Q457503",
@@ -6722,7 +6804,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6744,7 +6826,8 @@
               ],
               "add": "Q457503"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-globus-Q683505",
@@ -6758,7 +6841,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6780,7 +6863,8 @@
               ],
               "add": "Q683505"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-omar bashir-Q57265",
@@ -6794,7 +6878,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6816,7 +6900,8 @@
               ],
               "add": "Q57265"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-mikhail khodorkovsky-Q152503",
@@ -6830,7 +6915,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6852,7 +6937,8 @@
               ],
               "add": "Q152503"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-dosaaf-Q1154782",
@@ -6866,7 +6952,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6888,7 +6974,8 @@
               ],
               "add": "Q1154782"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-dosaaf-Q5205886",
@@ -6902,7 +6989,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6924,7 +7011,8 @@
               ],
               "add": "Q5205886"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-capsat-Q136504957",
@@ -6938,7 +7026,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6960,7 +7048,8 @@
               ],
               "add": "Q136504957"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-capsat-Q114815018",
@@ -6974,7 +7063,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -6996,7 +7085,8 @@
               ],
               "add": "Q114815018"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-gafi-Q20462522",
@@ -7010,7 +7100,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7032,7 +7122,8 @@
               ],
               "add": "Q20462522"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-gafi-Q24313129",
@@ -7046,7 +7137,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7068,7 +7159,8 @@
               ],
               "add": "Q24313129"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-gafi-Q681487",
@@ -7082,7 +7174,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7104,7 +7196,8 @@
               ],
               "add": "Q681487"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-andrey andreev-Q501746",
@@ -7118,7 +7211,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7140,7 +7233,8 @@
               ],
               "add": "Q501746"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-andrey andreev-Q2846781",
@@ -7154,7 +7248,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7176,7 +7270,8 @@
               ],
               "add": "Q2846781"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-andrey andreev-Q104498463",
@@ -7190,7 +7285,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7212,7 +7307,8 @@
               ],
               "add": "Q104498463"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-mikhaïl prudnikov-Q104051046",
@@ -7226,7 +7322,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7248,7 +7344,8 @@
               ],
               "add": "Q104051046"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-mikhaïl prudnikov-Q49103765",
@@ -7262,7 +7359,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7284,7 +7381,8 @@
               ],
               "add": "Q49103765"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-mikhaïl prudnikov-Q4382465",
@@ -7298,7 +7396,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7320,7 +7418,8 @@
               ],
               "add": "Q4382465"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-patricia mahoney-Q61948280",
@@ -7334,7 +7433,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7356,7 +7455,8 @@
               ],
               "add": "Q61948280"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-oumar diallo-Q135411147",
@@ -7370,7 +7470,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7392,7 +7492,8 @@
               ],
               "add": "Q135411147"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-oumar diallo-Q2407869",
@@ -7406,7 +7507,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7428,7 +7529,8 @@
               ],
               "add": "Q2407869"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-oumar diallo-Q130300521",
@@ -7442,7 +7544,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7464,7 +7566,8 @@
               ],
               "add": "Q130300521"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-recep tayyip erdoğan-Q39259",
@@ -7478,7 +7581,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7500,7 +7603,8 @@
               ],
               "add": "Q39259"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-armée populaire de libération-Q200106",
@@ -7514,7 +7618,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7536,7 +7640,8 @@
               ],
               "add": "Q200106"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-armée populaire de libération-Q2732263",
@@ -7550,7 +7655,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7572,7 +7677,8 @@
               ],
               "add": "Q2732263"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-barrick gold-Q808908",
@@ -7586,7 +7692,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7608,7 +7714,8 @@
               ],
               "add": "Q808908"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-aeroflot-Q58707",
@@ -7622,7 +7729,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7644,7 +7751,8 @@
               ],
               "add": "Q58707"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-aeroflot-Q112632149",
@@ -7658,7 +7766,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7680,7 +7788,8 @@
               ],
               "add": "Q112632149"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-aeroflot-Q97659094",
@@ -7694,7 +7803,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7716,7 +7825,8 @@
               ],
               "add": "Q97659094"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-henri wanzet-linguissara-Q112080021",
@@ -7730,7 +7840,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7752,7 +7862,8 @@
               ],
               "add": "Q112080021"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-yana nikitina-Q18405867",
@@ -7766,7 +7877,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7788,7 +7899,8 @@
               ],
               "add": "Q18405867"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-lev dengov-Q96357556",
@@ -7802,7 +7914,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7824,7 +7936,8 @@
               ],
               "add": "Q96357556"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-ibrahim boubacar keïta-Q324108",
@@ -7838,7 +7951,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7860,7 +7973,8 @@
               ],
               "add": "Q324108"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-slavonic corps-Q18168371",
@@ -7874,7 +7988,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7896,7 +8010,8 @@
               ],
               "add": "Q18168371"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-aliou tounkara-Q109491890",
@@ -7910,7 +8025,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7932,7 +8047,8 @@
               ],
               "add": "Q109491890"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-pravda-Q124709119",
@@ -7946,7 +8062,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -7968,7 +8084,8 @@
               ],
               "add": "Q124709119"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-shahid kaveh-Q51846729",
@@ -7982,7 +8099,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8004,7 +8121,8 @@
               ],
               "add": "Q51846729"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-shahid kaveh-Q142097764",
@@ -8018,7 +8136,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8040,7 +8158,8 @@
               ],
               "add": "Q142097764"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-khatam al-anbiya central headquarters-Q27627591",
@@ -8054,7 +8173,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8076,7 +8195,8 @@
               ],
               "add": "Q27627591"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-manuel adorni-Q123752008",
@@ -8090,7 +8210,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8112,7 +8232,8 @@
               ],
               "add": "Q123752008"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-dmitry filatov-Q19957781",
@@ -8126,7 +8247,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8148,7 +8269,8 @@
               ],
               "add": "Q19957781"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-dmitry filatov-Q42161357",
@@ -8162,7 +8284,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8184,7 +8306,8 @@
               ],
               "add": "Q42161357"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-dmitry filatov-Q21142467",
@@ -8198,7 +8321,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8220,7 +8343,8 @@
               ],
               "add": "Q21142467"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-denis sassou nguesso-Q57418",
@@ -8234,7 +8358,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8256,7 +8380,8 @@
               ],
               "add": "Q57418"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-alice ndiaye-Q138792966",
@@ -8270,7 +8395,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8292,7 +8417,8 @@
               ],
               "add": "Q138792966"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-arus-Q12472564",
@@ -8306,7 +8432,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8328,7 +8454,8 @@
               ],
               "add": "Q12472564"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-arus-Q25637877",
@@ -8342,7 +8469,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8364,7 +8491,8 @@
               ],
               "add": "Q25637877"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-richard rakotonirina-Q89408569",
@@ -8378,7 +8506,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8400,7 +8528,8 @@
               ],
               "add": "Q89408569"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-mamitiana rajaonarison-Q138678989",
@@ -8414,7 +8543,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8436,7 +8565,8 @@
               ],
               "add": "Q138678989"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-marius vizer-Q11341013",
@@ -8450,7 +8580,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8472,7 +8602,8 @@
               ],
               "add": "Q11341013"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-marius vizer-Q105763561",
@@ -8486,7 +8617,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8508,7 +8639,8 @@
               ],
               "add": "Q105763561"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-samifin-Q7409430",
@@ -8522,7 +8654,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8544,7 +8676,8 @@
               ],
               "add": "Q7409430"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-hasina andriamanjato-Q7070753",
@@ -8558,7 +8691,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8580,7 +8713,8 @@
               ],
               "add": "Q7070753"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-roman medvedev-Q4287316",
@@ -8594,7 +8728,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8616,7 +8750,8 @@
               ],
               "add": "Q4287316"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-faure gnassingbé-Q4414",
@@ -8630,7 +8765,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8652,7 +8787,8 @@
               ],
               "add": "Q4414"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-robert dussey-Q27756289",
@@ -8666,7 +8802,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8688,7 +8824,8 @@
               ],
               "add": "Q27756289"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-vtb-Q1549389",
@@ -8702,7 +8839,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8724,7 +8861,8 @@
               ],
               "add": "Q1549389"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-vtb-Q1373250",
@@ -8738,7 +8876,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8760,7 +8898,8 @@
               ],
               "add": "Q1373250"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-oje parvaz mado nafar company-Q115804131",
@@ -8774,7 +8913,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8796,7 +8935,8 @@
               ],
               "add": "Q115804131"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-alabuga polytech-Q139736287",
@@ -8810,7 +8950,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8832,7 +8972,8 @@
               ],
               "add": "Q139736287"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-dmitry faddeev-Q1232555",
@@ -8846,7 +8987,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8868,7 +9009,8 @@
               ],
               "add": "Q1232555"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-ilya savelyev-Q6001505",
@@ -8882,7 +9024,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8904,7 +9046,8 @@
               ],
               "add": "Q6001505"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-svetlana petrova-Q98035706",
@@ -8918,7 +9061,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8940,7 +9083,8 @@
               ],
               "add": "Q98035706"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-svetlana petrova-Q27914357",
@@ -8954,7 +9098,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -8976,7 +9120,8 @@
               ],
               "add": "Q27914357"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-svetlana petrova-Q134382018",
@@ -8990,7 +9135,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9012,7 +9157,8 @@
               ],
               "add": "Q134382018"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-alexander prokhorov-Q83552",
@@ -9026,7 +9172,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9048,7 +9194,8 @@
               ],
               "add": "Q83552"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-alexander prokhorov-Q88019471",
@@ -9062,7 +9209,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9084,7 +9231,8 @@
               ],
               "add": "Q88019471"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-alexander prokhorov-Q4382122",
@@ -9098,7 +9246,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9120,7 +9268,8 @@
               ],
               "add": "Q4382122"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-guy marius sagna-Q105883759",
@@ -9134,7 +9283,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9156,7 +9305,8 @@
               ],
               "add": "Q105883759"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-independent patriots for change-Q98081326",
@@ -9170,7 +9320,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9192,7 +9342,8 @@
               ],
               "add": "Q98081326"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-enangue holding-Q134645445",
@@ -9206,7 +9357,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9228,7 +9379,8 @@
               ],
               "add": "Q134645445"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-emile parfait simb-Q106463630",
@@ -9242,7 +9394,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9264,7 +9416,8 @@
               ],
               "add": "Q106463630"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-duduzile zuma-sambudla-Q118259067",
@@ -9278,7 +9431,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9300,7 +9453,8 @@
               ],
               "add": "Q118259067"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-agence malagasy de presse-Q136562618",
@@ -9314,7 +9468,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9336,7 +9490,8 @@
               ],
               "add": "Q136562618"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-leonid isaev-Q12075017",
@@ -9350,7 +9505,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9372,7 +9527,8 @@
               ],
               "add": "Q12075017"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-leonid isaev-Q4203554",
@@ -9386,7 +9542,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9408,7 +9564,8 @@
               ],
               "add": "Q4203554"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-ahoua don mello-Q402598",
@@ -9422,7 +9579,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9444,7 +9601,8 @@
               ],
               "add": "Q402598"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-danon eric-Q3591062",
@@ -9458,7 +9616,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9480,7 +9638,8 @@
               ],
               "add": "Q3591062"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-tatiana rakitina-Q89744995",
@@ -9494,7 +9653,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9516,7 +9675,8 @@
               ],
               "add": "Q89744995"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-maria tikhonova-Q95966250",
@@ -9530,7 +9690,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9552,7 +9712,8 @@
               ],
               "add": "Q95966250"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-maria tikhonova-Q65203329",
@@ -9566,7 +9727,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9588,7 +9749,8 @@
               ],
               "add": "Q65203329"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-poly technologies inc-Q7226114",
@@ -9602,7 +9764,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9624,7 +9786,8 @@
               ],
               "add": "Q7226114"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-poly technologies inc-Q134670629",
@@ -9638,7 +9801,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9660,7 +9823,8 @@
               ],
               "add": "Q134670629"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-norinco-Q1538336",
@@ -9674,7 +9838,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9696,7 +9860,8 @@
               ],
               "add": "Q1538336"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-china poly group-Q5099859",
@@ -9710,7 +9875,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9732,7 +9897,8 @@
               ],
               "add": "Q5099859"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-xu peng xu peng-Q20063345",
@@ -9746,7 +9912,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9768,7 +9934,8 @@
               ],
               "add": "Q20063345"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-xu peng xu peng-Q27989794",
@@ -9782,7 +9949,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9804,7 +9971,8 @@
               ],
               "add": "Q27989794"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-xu peng xu peng-Q38800240",
@@ -9818,7 +9986,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9840,7 +10008,8 @@
               ],
               "add": "Q38800240"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-somair-Q3488158",
@@ -9854,7 +10023,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9876,7 +10045,8 @@
               ],
               "add": "Q3488158"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-dimtri muraviev-Q63895667",
@@ -9890,7 +10060,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9912,7 +10082,8 @@
               ],
               "add": "Q63895667"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-alexander zaytsev-Q901593",
@@ -9926,7 +10097,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9948,7 +10119,8 @@
               ],
               "add": "Q901593"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-oleg petrov-Q59702",
@@ -9962,7 +10134,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -9984,7 +10156,8 @@
               ],
               "add": "Q59702"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-oleg petrov-Q7086112",
@@ -9998,7 +10171,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10020,7 +10193,8 @@
               ],
               "add": "Q7086112"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-oleg petrov-Q79256628",
@@ -10034,7 +10208,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10056,7 +10230,8 @@
               ],
               "add": "Q79256628"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-oleg barabanov-Q4077569",
@@ -10070,7 +10245,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10092,7 +10267,8 @@
               ],
               "add": "Q4077569"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-andrey gromov-Q2783327",
@@ -10106,7 +10282,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10128,7 +10304,8 @@
               ],
               "add": "Q2783327"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-andrey gromov-Q4150189",
@@ -10142,7 +10319,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10164,7 +10341,8 @@
               ],
               "add": "Q4150189"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-andrey gromov-Q85350461",
@@ -10178,7 +10356,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10200,7 +10378,8 @@
               ],
               "add": "Q85350461"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-hezbollah-Q41053",
@@ -10214,7 +10393,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10236,7 +10415,8 @@
               ],
               "add": "Q41053"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-hezbollah-Q16126787",
@@ -10250,7 +10430,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10272,7 +10452,8 @@
               ],
               "add": "Q16126787"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-hezbollah-Q97223481",
@@ -10286,7 +10467,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10308,7 +10489,8 @@
               ],
               "add": "Q97223481"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-pavel korolev-Q12549877",
@@ -10322,7 +10504,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10344,7 +10526,8 @@
               ],
               "add": "Q12549877"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-pavel korolev-Q12269937",
@@ -10358,7 +10541,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10380,7 +10563,8 @@
               ],
               "add": "Q12269937"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-pavel korolev-Q133301680",
@@ -10394,7 +10578,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10416,7 +10600,8 @@
               ],
               "add": "Q133301680"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-hamas-Q38799",
@@ -10430,7 +10615,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10452,7 +10637,8 @@
               ],
               "add": "Q38799"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-hamas-Q22006558",
@@ -10466,7 +10652,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10488,7 +10674,8 @@
               ],
               "add": "Q22006558"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-dmitri efimov-Q4177379",
@@ -10502,7 +10689,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10524,7 +10711,8 @@
               ],
               "add": "Q4177379"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-dmitri efimov-Q19908916",
@@ -10538,7 +10726,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10560,7 +10748,8 @@
               ],
               "add": "Q19908916"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-anna sergeyeva-Q47471227",
@@ -10574,7 +10763,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10596,7 +10785,8 @@
               ],
               "add": "Q47471227"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-anna sergeyeva-Q4416861",
@@ -10610,7 +10800,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10632,7 +10822,8 @@
               ],
               "add": "Q4416861"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-anna sergeyeva-Q139470992",
@@ -10646,7 +10837,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10668,7 +10859,8 @@
               ],
               "add": "Q139470992"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-denis anatolevich dmitrov-Q120854945",
@@ -10682,7 +10874,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10704,7 +10896,8 @@
               ],
               "add": "Q120854945"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-valerian shuvaev-Q4527247",
@@ -10718,7 +10911,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10740,7 +10933,8 @@
               ],
               "add": "Q4527247"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-vladimir baibakov-Q124314082",
@@ -10754,7 +10948,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10776,7 +10970,8 @@
               ],
               "add": "Q124314082"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-alexandre zolotov-Q15067127",
@@ -10790,7 +10985,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10812,7 +11007,8 @@
               ],
               "add": "Q15067127"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-vladimir alekseev-Q4061637",
@@ -10826,7 +11022,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10848,7 +11044,8 @@
               ],
               "add": "Q4061637"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-vladimir alekseev-Q102379705",
@@ -10862,7 +11059,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10884,7 +11081,8 @@
               ],
               "add": "Q102379705"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-vladimir alekseev-Q126726918",
@@ -10898,7 +11096,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10920,7 +11118,8 @@
               ],
               "add": "Q126726918"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-bienvenu zokoué-Q141276721",
@@ -10934,7 +11133,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10956,7 +11155,8 @@
               ],
               "add": "Q141276721"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-bienvenu zokoué-Q139915818",
@@ -10970,7 +11170,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -10992,7 +11192,8 @@
               ],
               "add": "Q139915818"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-synthesia-Q117322900",
@@ -11006,7 +11207,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11028,7 +11229,8 @@
               ],
               "add": "Q117322900"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-synthesia-Q12057983",
@@ -11042,7 +11244,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11064,7 +11266,8 @@
               ],
               "add": "Q12057983"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-léopold mboli-fatran-Q112075014",
@@ -11078,7 +11281,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11100,7 +11303,8 @@
               ],
               "add": "Q112075014"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-viktor popov-Q4372441",
@@ -11114,7 +11318,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11136,7 +11340,8 @@
               ],
               "add": "Q4372441"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-viktor popov-Q104253068",
@@ -11150,7 +11355,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11172,7 +11377,8 @@
               ],
               "add": "Q104253068"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-viktor popov-Q4372438",
@@ -11186,7 +11392,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11208,7 +11414,8 @@
               ],
               "add": "Q4372438"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-souleymane dembelé-Q135677721",
@@ -11222,7 +11429,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11244,7 +11451,8 @@
               ],
               "add": "Q135677721"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-souleymane dembelé-Q3491651",
@@ -11258,7 +11466,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11280,7 +11488,8 @@
               ],
               "add": "Q3491651"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-souleymane dembelé-Q135360994",
@@ -11294,7 +11503,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11316,7 +11525,8 @@
               ],
               "add": "Q135360994"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-moran security group-Q140455369",
@@ -11330,7 +11540,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11352,7 +11562,8 @@
               ],
               "add": "Q140455369"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-stroytransgaz-Q4444191",
@@ -11366,7 +11577,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11388,7 +11599,8 @@
               ],
               "add": "Q4444191"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-melanie zimmerman-Q1919020",
@@ -11402,7 +11614,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11424,7 +11636,8 @@
               ],
               "add": "Q1919020"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-roman medvedev-Q3940517",
@@ -11438,7 +11651,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11460,7 +11673,8 @@
               ],
               "add": "Q3940517"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-sistema-Q1781702",
@@ -11474,7 +11688,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11496,7 +11710,8 @@
               ],
               "add": "Q1781702"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-sistema-Q128800330",
@@ -11510,7 +11725,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11532,7 +11747,8 @@
               ],
               "add": "Q128800330"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-sitronics-Q1022148",
@@ -11546,7 +11762,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11568,7 +11784,8 @@
               ],
               "add": "Q1022148"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-evgeny sidorov-Q107319655",
@@ -11582,7 +11799,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11604,7 +11821,8 @@
               ],
               "add": "Q107319655"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-evgeny sidorov-Q4418846",
@@ -11618,7 +11836,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11640,7 +11858,8 @@
               ],
               "add": "Q4418846"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-evgeny sidorov-Q102212492",
@@ -11654,7 +11873,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11676,7 +11895,8 @@
               ],
               "add": "Q102212492"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-vadim gusev-Q117425072",
@@ -11690,7 +11910,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11712,7 +11932,8 @@
               ],
               "add": "Q117425072"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-vadim gusev-Q133728548",
@@ -11726,7 +11947,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11748,7 +11969,8 @@
               ],
               "add": "Q133728548"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-vadim gusev-Q2507162",
@@ -11762,7 +11984,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11784,7 +12006,8 @@
               ],
               "add": "Q2507162"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-wikidata-filipe nyusi-Q5448556",
@@ -11798,7 +12021,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11820,7 +12043,8 @@
               ],
               "add": "Q5448556"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-sergey lavrov-12106176",
@@ -11834,7 +12058,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11856,7 +12080,8 @@
               ],
               "add": "12106176"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-russian house-55049165",
@@ -11870,7 +12095,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11892,7 +12117,8 @@
               ],
               "add": "55049165"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-nathalie yamb-240552481",
@@ -11906,7 +12132,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11928,7 +12154,8 @@
               ],
               "add": "240552481"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-valery zakharov-56025562",
@@ -11942,7 +12169,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -11964,7 +12191,8 @@
               ],
               "add": "56025562"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-midas resources-10214442",
@@ -11978,7 +12206,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12000,7 +12228,8 @@
               ],
               "add": "10214442"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-midas resources-20150083",
@@ -12014,7 +12243,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12036,7 +12265,8 @@
               ],
               "add": "20150083"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-bois rouge-200500875",
@@ -12050,7 +12280,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12072,7 +12302,8 @@
               ],
               "add": "200500875"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-m-invest-10041805",
@@ -12086,7 +12317,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12108,7 +12339,8 @@
               ],
               "add": "10041805"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-m-invest-55025339",
@@ -12122,7 +12354,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12144,7 +12376,8 @@
               ],
               "add": "55025339"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-m-invest-56080582",
@@ -12158,7 +12391,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12180,7 +12413,8 @@
               ],
               "add": "56080582"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-andrey ivanov-22997",
@@ -12194,7 +12428,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12216,7 +12450,8 @@
               ],
               "add": "22997"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-andrey ivanov-2220",
@@ -12230,7 +12465,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12252,7 +12487,8 @@
               ],
               "add": "2220"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-andrey ivanov-7296",
@@ -12266,7 +12502,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12288,7 +12524,8 @@
               ],
               "add": "7296"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-alexander lukashenko-41069",
@@ -12302,7 +12539,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12324,7 +12561,8 @@
               ],
               "add": "41069"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-concord management consulting llc-10062992",
@@ -12338,7 +12576,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12360,7 +12598,8 @@
               ],
               "add": "10062992"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-concord management consulting llc-12200016",
@@ -12374,7 +12613,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12396,7 +12635,8 @@
               ],
               "add": "12200016"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-alexander ivanov-56058019",
@@ -12410,7 +12650,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12432,7 +12672,8 @@
               ],
               "add": "56058019"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-alexander ivanov-240053545",
@@ -12446,7 +12687,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12468,7 +12709,8 @@
               ],
               "add": "240053545"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-alexander ivanov-240131836",
@@ -12482,7 +12724,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12504,7 +12746,8 @@
               ],
               "add": "240131836"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-omar bashir-56047342",
@@ -12518,7 +12761,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12540,7 +12783,8 @@
               ],
               "add": "56047342"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-sber-240104727",
@@ -12554,7 +12798,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12576,7 +12820,8 @@
               ],
               "add": "240104727"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-sber-240104731",
@@ -12590,7 +12835,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12612,7 +12857,8 @@
               ],
               "add": "240104731"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-andrey andreev-20723",
@@ -12626,7 +12872,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12648,7 +12894,8 @@
               ],
               "add": "20723"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-parade international-20043640",
@@ -12662,7 +12909,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12684,7 +12931,8 @@
               ],
               "add": "20043640"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-oleg deripaska-13003657",
@@ -12698,7 +12946,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12720,7 +12968,8 @@
               ],
               "add": "13003657"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-oleg deripaska-240220468",
@@ -12734,7 +12983,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12756,7 +13005,8 @@
               ],
               "add": "240220468"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-gennady timchenko-12154018",
@@ -12770,7 +13020,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12792,7 +13042,8 @@
               ],
               "add": "12154018"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-gennady timchenko-12197690",
@@ -12806,7 +13057,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12828,7 +13079,8 @@
               ],
               "add": "12197690"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-gennady timchenko-240057775",
@@ -12842,7 +13094,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12864,7 +13116,8 @@
               ],
               "add": "240057775"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-dmitry filatov-27886",
@@ -12878,7 +13131,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12900,7 +13153,8 @@
               ],
               "add": "27886"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-dmitry filatov-2552",
@@ -12914,7 +13168,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12936,7 +13190,8 @@
               ],
               "add": "2552"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-denis sassou nguesso-240045592",
@@ -12950,7 +13205,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -12972,7 +13227,8 @@
               ],
               "add": "240045592"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-svetlana petrova-240054661",
@@ -12986,7 +13242,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13008,7 +13264,8 @@
               ],
               "add": "240054661"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-konstantin malofeev-22079",
@@ -13022,7 +13279,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13044,7 +13301,8 @@
               ],
               "add": "22079"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-poly technologies inc-12158844",
@@ -13058,7 +13316,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13080,7 +13338,8 @@
               ],
               "add": "12158844"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-poly technologies inc-13005652",
@@ -13094,7 +13353,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13116,7 +13375,8 @@
               ],
               "add": "13005652"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-poly technologies inc-13009990",
@@ -13130,7 +13390,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13152,7 +13412,8 @@
               ],
               "add": "13009990"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-xu peng xu peng-12091577",
@@ -13166,7 +13427,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13188,7 +13449,8 @@
               ],
               "add": "12091577"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-xu peng xu peng-12186961",
@@ -13202,7 +13464,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13224,7 +13486,8 @@
               ],
               "add": "12186961"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-xu peng xu peng-12194436",
@@ -13238,7 +13501,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13260,7 +13523,8 @@
               ],
               "add": "12194436"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-nikolay vorobey-56077947",
@@ -13274,7 +13538,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13296,7 +13560,8 @@
               ],
               "add": "56077947"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-alexander zaytsev-240474992",
@@ -13310,7 +13575,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13332,7 +13597,8 @@
               ],
               "add": "240474992"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-alexander zaytsev-10762",
@@ -13346,7 +13612,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13368,7 +13634,8 @@
               ],
               "add": "10762"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-alexander zaytsev-56098766",
@@ -13382,7 +13649,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13404,7 +13671,8 @@
               ],
               "add": "56098766"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-oleg petrov-240104998",
@@ -13418,7 +13686,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13440,7 +13708,8 @@
               ],
               "add": "240104998"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-oleg petrov-56001057",
@@ -13454,7 +13723,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13476,7 +13745,8 @@
               ],
               "add": "56001057"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-oleg barabanov-31272",
@@ -13490,7 +13760,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13512,7 +13782,8 @@
               ],
               "add": "31272"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-gr group-10042217",
@@ -13526,7 +13797,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13548,7 +13819,8 @@
               ],
               "add": "10042217"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-andrey gromov-18604",
@@ -13562,7 +13834,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13584,7 +13856,8 @@
               ],
               "add": "18604"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-bss holding-20155769",
@@ -13598,7 +13871,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13620,7 +13893,8 @@
               ],
               "add": "20155769"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-mohamed abdulsalam-56065781",
@@ -13634,7 +13908,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13656,7 +13930,8 @@
               ],
               "add": "56065781"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-ahmed mohamed yahya hamed-12040074",
@@ -13670,7 +13945,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13692,7 +13967,8 @@
               ],
               "add": "12040074"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-ahmed mohamed yahya hamed-12128860",
@@ -13706,7 +13982,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13728,7 +14004,8 @@
               ],
               "add": "12128860"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-ahmed mohamed yahya hamed-12132983",
@@ -13742,7 +14019,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13764,7 +14041,8 @@
               ],
               "add": "12132983"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-viktor popov-56003678",
@@ -13778,7 +14056,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13800,7 +14078,8 @@
               ],
               "add": "56003678"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-viktor popov-240220723",
@@ -13814,7 +14093,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13836,7 +14115,8 @@
               ],
               "add": "240220723"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "ext-offshore-viktor popov-240220490",
@@ -13850,7 +14130,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -13872,7 +14152,8 @@
               ],
               "add": "240220490"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         }
       ]
     }

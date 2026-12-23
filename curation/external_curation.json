@@ -1,3 +1,755 @@
 {
-  "_doc": "Validation des correspondances avec d'autres bases (scripts/match_external.py, revue dans revue/external_review.md). Par entité puis par base — wikidata, war (War & Sanctions, renseignement militaire ukrainien), offshore (ICIJ Offshore Leaks) : 'confirm' = identifiants vérifiés, affichés dans l'index ; 'reject' = homonymes écartés, ne reviennent plus. Exemple : \"evgeny prigozhin\": { \"wikidata\": { \"confirm\": [\"Q20850503\"], \"reject\": [] } }. Les identifiants déjà confirmés comme sanctions (curation/sanctions_curation.json) sont confirmés d'office."
+  "_doc": "Validation des correspondances avec d'autres bases (scripts/match_external.py, revue dans revue/external_review.md). Par entité puis par base — wikidata, war (War & Sanctions, renseignement militaire ukrainien), offshore (ICIJ Offshore Leaks) : 'confirm' = identifiants vérifiés, affichés dans l'index ; 'reject' = homonymes écartés, ne reviennent plus. Exemple : \"evgeny prigozhin\": { \"wikidata\": { \"confirm\": [\"Q20850503\"], \"reject\": [] } }. Les identifiants déjà confirmés comme sanctions (curation/sanctions_curation.json) sont confirmés d'office.",
+  "africa corps": {
+    "wikidata": {
+      "confirm": [
+        "Q126097398"
+      ]
+    }
+  },
+  "kremlin": {
+    "wikidata": {
+      "confirm": [
+        "Q133274",
+        "Q263274"
+      ]
+    }
+  },
+  "haftar": {
+    "wikidata": {
+      "confirm": [
+        "Q2298768"
+      ]
+    }
+  },
+  "touadera": {
+    "wikidata": {
+      "confirm": [
+        "Q57758"
+      ]
+    }
+  },
+  "faca": {
+    "wikidata": {
+      "confirm": [
+        "Q2862862"
+      ]
+    }
+  },
+  "minusma": {
+    "wikidata": {
+      "confirm": [
+        "Q12525579"
+      ]
+    }
+  },
+  "africa initiative": {
+    "wikidata": {
+      "confirm": [
+        "Q141178820"
+      ]
+    }
+  },
+  "kemi seba": {
+    "wikidata": {
+      "confirm": [
+        "Q3201104"
+      ]
+    }
+  },
+  "assimi goita": {
+    "wikidata": {
+      "confirm": [
+        "Q98497406"
+      ]
+    }
+  },
+  "rossotrudnichestvo": {
+    "wikidata": {
+      "confirm": [
+        "Q2167813"
+      ]
+    }
+  },
+  "jnim": {
+    "wikidata": {
+      "confirm": [
+        "Q28877411"
+      ]
+    }
+  },
+  "ndassima": {
+    "wikidata": {
+      "confirm": [
+        "Q96395135"
+      ]
+    }
+  },
+  "task force rusich": {
+    "wikidata": {
+      "confirm": [
+        "Q113391513"
+      ]
+    }
+  },
+  "afrique media": {
+    "wikidata": {
+      "confirm": [
+        "Q125725987"
+      ]
+    }
+  },
+  "internet research agency": {
+    "wikidata": {
+      "confirm": [
+        "Q19842818"
+      ]
+    }
+  },
+  "kgb": {
+    "wikidata": {
+      "confirm": [
+        "Q1329608",
+        "Q80919"
+      ]
+    }
+  },
+  "yulia afanasyeva berg": {
+    "wikidata": {
+      "confirm": [
+        "Q111080021"
+      ]
+    }
+  },
+  "redut": {
+    "wikidata": {
+      "confirm": [
+        "Q114038008"
+      ]
+    }
+  },
+  "diamville": {
+    "wikidata": {
+      "confirm": [
+        "Q115917601"
+      ]
+    }
+  },
+  "donald trump": {
+    "wikidata": {
+      "confirm": [
+        "Q22686"
+      ]
+    }
+  },
+  "hassan bouba": {
+    "wikidata": {
+      "confirm": [
+        "Q112083123"
+      ]
+    }
+  },
+  "minusca": {
+    "wikidata": {
+      "confirm": [
+        "Q16664777"
+      ]
+    }
+  },
+  "barkhane": {
+    "wikidata": {
+      "confirm": [
+        "Q17354007"
+      ]
+    }
+  },
+  "saddam haftar": {
+    "wikidata": {
+      "confirm": [
+        "Q116754004"
+      ]
+    }
+  },
+  "rajoelina": {
+    "wikidata": {
+      "confirm": [
+        "Q57363"
+      ]
+    }
+  },
+  "taliban": {
+    "wikidata": {
+      "confirm": [
+        "Q42418"
+      ]
+    }
+  },
+  "ibrahim traoré": {
+    "wikidata": {
+      "confirm": [
+        "Q114341246",
+        "Q134717793"
+      ]
+    }
+  },
+  "sadio camara": {
+    "wikidata": {
+      "confirm": [
+        "Q100152366"
+      ]
+    }
+  },
+  "cedeao": {
+    "wikidata": {
+      "confirm": [
+        "Q193272"
+      ]
+    }
+  },
+  "mikhail bogdanov": {
+    "wikidata": {
+      "confirm": [
+        "Q4089252"
+      ]
+    }
+  },
+  "al-qaeda": {
+    "wikidata": {
+      "confirm": [
+        "Q34490"
+      ]
+    }
+  },
+  "adama ben diarra": {
+    "wikidata": {
+      "confirm": [
+        "Q135689078"
+      ]
+    }
+  },
+  "orano": {
+    "wikidata": {
+      "confirm": [
+        "Q61585271"
+      ]
+    }
+  },
+  "rostec": {
+    "wikidata": {
+      "confirm": [
+        "Q1840188"
+      ]
+    }
+  },
+  "rosneft": {
+    "wikidata": {
+      "confirm": [
+        "Q113407999",
+        "Q1141123"
+      ]
+    }
+  },
+  "alexander zingman": {
+    "wikidata": {
+      "confirm": [
+        "Q106145090"
+      ]
+    }
+  },
+  "michaël randrianirina": {
+    "wikidata": {
+      "confirm": [
+        "Q136500275",
+        "Q138712568"
+      ]
+    }
+  },
+  "siteny randrianasoloniaiko": {
+    "wikidata": {
+      "confirm": [
+        "Q110892169"
+      ]
+    }
+  },
+  "rajaonarimampianina": {
+    "wikidata": {
+      "confirm": [
+        "Q15382355"
+      ]
+    }
+  },
+  "abdoulaye maiga": {
+    "wikidata": {
+      "confirm": [
+        "Q113577661"
+      ]
+    }
+  },
+  "abdourahamane tchiani": {
+    "wikidata": {
+      "confirm": [
+        "Q120965176"
+      ]
+    }
+  },
+  "elhadj gamou": {
+    "wikidata": {
+      "confirm": [
+        "Q16011279"
+      ]
+    }
+  },
+  "omar bashir": {
+    "wikidata": {
+      "confirm": [
+        "Q57265"
+      ]
+    },
+    "offshore": {
+      "confirm": [
+        "56047342"
+      ]
+    }
+  },
+  "mikhail khodorkovsky": {
+    "wikidata": {
+      "confirm": [
+        "Q152503"
+      ]
+    }
+  },
+  "dosaaf": {
+    "wikidata": {
+      "confirm": [
+        "Q1154782",
+        "Q5205886"
+      ]
+    }
+  },
+  "capsat": {
+    "wikidata": {
+      "confirm": [
+        "Q136504957"
+      ]
+    }
+  },
+  "gafi": {
+    "wikidata": {
+      "confirm": [
+        "Q681487"
+      ]
+    }
+  },
+  "patricia mahoney": {
+    "wikidata": {
+      "confirm": [
+        "Q61948280"
+      ]
+    }
+  },
+  "oumar diallo": {
+    "wikidata": {
+      "confirm": [
+        "Q135411147"
+      ]
+    }
+  },
+  "recep tayyip erdoğan": {
+    "wikidata": {
+      "confirm": [
+        "Q39259"
+      ]
+    }
+  },
+  "armée populaire de libération": {
+    "wikidata": {
+      "confirm": [
+        "Q2732263"
+      ]
+    }
+  },
+  "barrick gold": {
+    "wikidata": {
+      "confirm": [
+        "Q808908"
+      ]
+    }
+  },
+  "aeroflot": {
+    "wikidata": {
+      "confirm": [
+        "Q58707",
+        "Q97659094"
+      ]
+    }
+  },
+  "henri wanzet-linguissara": {
+    "wikidata": {
+      "confirm": [
+        "Q112080021"
+      ]
+    }
+  },
+  "lev dengov": {
+    "wikidata": {
+      "confirm": [
+        "Q96357556"
+      ]
+    }
+  },
+  "ibrahim boubacar keïta": {
+    "wikidata": {
+      "confirm": [
+        "Q324108"
+      ]
+    }
+  },
+  "slavonic corps": {
+    "wikidata": {
+      "confirm": [
+        "Q18168371"
+      ]
+    }
+  },
+  "shahid kaveh": {
+    "wikidata": {
+      "confirm": [
+        "Q142097764"
+      ]
+    }
+  },
+  "khatam al-anbiya central headquarters": {
+    "wikidata": {
+      "confirm": [
+        "Q27627591"
+      ]
+    }
+  },
+  "manuel adorni": {
+    "wikidata": {
+      "confirm": [
+        "Q123752008"
+      ]
+    }
+  },
+  "denis sassou nguesso": {
+    "wikidata": {
+      "confirm": [
+        "Q57418"
+      ]
+    },
+    "offshore": {
+      "confirm": [
+        "240045592"
+      ]
+    }
+  },
+  "alice ndiaye": {
+    "wikidata": {
+      "confirm": [
+        "Q138792966"
+      ]
+    }
+  },
+  "richard rakotonirina": {
+    "wikidata": {
+      "confirm": [
+        "Q89408569"
+      ]
+    }
+  },
+  "mamitiana rajaonarison": {
+    "wikidata": {
+      "confirm": [
+        "Q138678989"
+      ]
+    }
+  },
+  "marius vizer": {
+    "wikidata": {
+      "confirm": [
+        "Q11341013"
+      ]
+    }
+  },
+  "hasina andriamanjato": {
+    "wikidata": {
+      "confirm": [
+        "Q7070753"
+      ]
+    }
+  },
+  "faure gnassingbé": {
+    "wikidata": {
+      "confirm": [
+        "Q4414"
+      ]
+    }
+  },
+  "robert dussey": {
+    "wikidata": {
+      "confirm": [
+        "Q27756289"
+      ]
+    }
+  },
+  "vtb": {
+    "wikidata": {
+      "confirm": [
+        "Q1549389"
+      ]
+    }
+  },
+  "oje parvaz mado nafar company": {
+    "wikidata": {
+      "confirm": [
+        "Q115804131"
+      ]
+    }
+  },
+  "alabuga polytech": {
+    "wikidata": {
+      "confirm": [
+        "Q139736287"
+      ]
+    }
+  },
+  "guy marius sagna": {
+    "wikidata": {
+      "confirm": [
+        "Q105883759"
+      ]
+    }
+  },
+  "independent patriots for change": {
+    "wikidata": {
+      "confirm": [
+        "Q98081326"
+      ]
+    }
+  },
+  "enangue holding": {
+    "wikidata": {
+      "confirm": [
+        "Q134645445"
+      ]
+    }
+  },
+  "emile parfait simb": {
+    "wikidata": {
+      "confirm": [
+        "Q106463630"
+      ]
+    }
+  },
+  "duduzile zuma-sambudla": {
+    "wikidata": {
+      "confirm": [
+        "Q118259067"
+      ]
+    }
+  },
+  "agence malagasy de presse": {
+    "wikidata": {
+      "confirm": [
+        "Q136562618"
+      ]
+    }
+  },
+  "ahoua don mello": {
+    "wikidata": {
+      "confirm": [
+        "Q402598"
+      ]
+    }
+  },
+  "poly technologies inc": {
+    "wikidata": {
+      "confirm": [
+        "Q7226114"
+      ]
+    },
+    "offshore": {
+      "confirm": [
+        "12158844",
+        "13005652",
+        "13009990"
+      ]
+    }
+  },
+  "china poly group": {
+    "wikidata": {
+      "confirm": [
+        "Q5099859"
+      ]
+    }
+  },
+  "somair": {
+    "wikidata": {
+      "confirm": [
+        "Q3488158"
+      ]
+    }
+  },
+  "hezbollah": {
+    "wikidata": {
+      "confirm": [
+        "Q41053"
+      ]
+    }
+  },
+  "hamas": {
+    "wikidata": {
+      "confirm": [
+        "Q38799"
+      ]
+    }
+  },
+  "denis anatolevich dmitrov": {
+    "wikidata": {
+      "confirm": [
+        "Q120854945"
+      ]
+    }
+  },
+  "valerian shuvaev": {
+    "wikidata": {
+      "confirm": [
+        "Q4527247"
+      ]
+    }
+  },
+  "bienvenu zokoué": {
+    "wikidata": {
+      "confirm": [
+        "Q141276721",
+        "Q139915818"
+      ]
+    }
+  },
+  "léopold mboli-fatran": {
+    "wikidata": {
+      "confirm": [
+        "Q112075014"
+      ]
+    }
+  },
+  "souleymane dembelé": {
+    "wikidata": {
+      "confirm": [
+        "Q135677721"
+      ]
+    }
+  },
+  "moran security group": {
+    "wikidata": {
+      "confirm": [
+        "Q140455369"
+      ]
+    }
+  },
+  "stroytransgaz": {
+    "wikidata": {
+      "confirm": [
+        "Q4444191"
+      ]
+    }
+  },
+  "sistema": {
+    "wikidata": {
+      "confirm": [
+        "Q1781702"
+      ]
+    }
+  },
+  "vadim gusev": {
+    "wikidata": {
+      "confirm": [
+        "Q117425072"
+      ]
+    }
+  },
+  "filipe nyusi": {
+    "wikidata": {
+      "confirm": [
+        "Q5448556"
+      ]
+    }
+  },
+  "nathalie yamb": {
+    "offshore": {
+      "confirm": [
+        "240552481"
+      ]
+    }
+  },
+  "bois rouge": {
+    "offshore": {
+      "confirm": [
+        "200500875"
+      ]
+    }
+  },
+  "alexander lukashenko": {
+    "offshore": {
+      "confirm": [
+        "41069"
+      ]
+    }
+  },
+  "sber": {
+    "offshore": {
+      "confirm": [
+        "240104727",
+        "240104731"
+      ]
+    }
+  },
+  "oleg deripaska": {
+    "offshore": {
+      "confirm": [
+        "13003657",
+        "240220468"
+      ]
+    }
+  },
+  "gennady timchenko": {
+    "offshore": {
+      "confirm": [
+        "12154018",
+        "12197690",
+        "240057775"
+      ]
+    }
+  },
+  "konstantin malofeev": {
+    "offshore": {
+      "confirm": [
+        "22079"
+      ]
+    }
+  },
+  "nikolay vorobey": {
+    "offshore": {
+      "confirm": [
+        "56077947"
+      ]
+    }
+  },
+  "alexander zaytsev": {
+    "offshore": {
+      "confirm": [
+        "240474992",
+        "10762",
+        "56098766"
+      ]
+    }
+  },
+  "oleg petrov": {
+    "offshore": {
+      "confirm": [
+        "56001057"
+      ]
+    }
+  }
 }
