@@ -31,22 +31,22 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `10120429` · KK SERVICES LIMITED · score 90.0 · Panama Papers · British Virgin Islands · entities · Gibraltar — https://offshoreleaks.icij.org/nodes/10120429
 - `10157635` · CSK SERVICE INC. · score 90.0 · Panama Papers · Panama · entities · Samoa — https://offshoreleaks.icij.org/nodes/10157635
 
+### Andreï Ivanov (« Kep ») (`andrey ivanov`, PERSON, 6 mentions)
+- `35852` · ANDREI IVANOV · score 100.0 · Offshore Leaks · officers · Not identified — https://offshoreleaks.icij.org/nodes/35852
+- `36051` · ANDREY IVANOV · score 100.0 · Offshore Leaks · officers · Not identified — https://offshoreleaks.icij.org/nodes/36051
+
 ### M-Invest (`m-invest`, ORG, 6 mentions)
 - `200136470` · MP INVEST LIMITED · score 94.1 · Paradise Papers - Nevis corporate registry · Saint Kitts and Nevis · entities — https://offshoreleaks.icij.org/nodes/200136470
 - `240023872` · MK Invest Limited · score 94.1 · Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal) · British Virgin Islands · entities · British Virgin Islands — https://offshoreleaks.icij.org/nodes/240023872
 
-### Andrey Ivanov (« Kep ») (`andrey ivanov`, PERSON, 5 mentions)
-- `35852` · ANDREI IVANOV · score 100.0 · Offshore Leaks · officers · Not identified — https://offshoreleaks.icij.org/nodes/35852
-- `36051` · ANDREY IVANOV · score 100.0 · Offshore Leaks · officers · Not identified — https://offshoreleaks.icij.org/nodes/36051
+### Alexandre Ivanov (`alexander ivanov`, PERSON, 5 mentions)
+- `240131277` · ALEKSANDR IVANOV · score 100.0 · Pandora Papers - Alpha Consulting · officers · Russia — https://offshoreleaks.icij.org/nodes/240131277
+- `12146434` · IVANOV ALEXANDR SEGEEVICH · score 97.1 · Panama Papers · officers · Russia — https://offshoreleaks.icij.org/nodes/12146434
 
 ### Concord Management & Consulting (`concord management consulting llc`, ORG, 4 mentions)
 - `20030153` · CONRAD MANAGEMENT LIMITED · score 91.4 · Bahamas Leaks · Bahamas · entities — https://offshoreleaks.icij.org/nodes/20030153
 - `20080880` · ACCORD MANAGEMENT LTD · score 91.4 · Bahamas Leaks · Bahamas · entities — https://offshoreleaks.icij.org/nodes/20080880
 - `200515327` · CONDOR MANAGEMENT LLC · score 91.4 · Paradise Papers - Nevis corporate registry · Saint Kitts and Nevis · entities — https://offshoreleaks.icij.org/nodes/200515327
-
-### Alexander Ivanov (`alexander ivanov`, PERSON, 4 mentions)
-- `240131277` · ALEKSANDR IVANOV · score 100.0 · Pandora Papers - Alpha Consulting · officers · Russia — https://offshoreleaks.icij.org/nodes/240131277
-- `12146434` · IVANOV ALEXANDR SEGEEVICH · score 97.1 · Panama Papers · officers · Russia — https://offshoreleaks.icij.org/nodes/12146434
 
 ### United World International (`united world international`, ORG, 3 mentions)
 - `149435` · UNITED WORLD INTERNATIONAL CORP. · score 91.2 · Offshore Leaks · British Virgin Islands · entities · British Virgin Islands — https://offshoreleaks.icij.org/nodes/149435
@@ -141,17 +141,17 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `12182230` · HAMED BIN AHMED AL HAMED · score 100.0 · Panama Papers · officers · United Arab Emirates — https://offshoreleaks.icij.org/nodes/12182230
 - `12196948` · SHEIKH AHMED AL-HAMED · score 100.0 · Panama Papers · officers · United Arab Emirates — https://offshoreleaks.icij.org/nodes/12196948
 
-### Alexander Kuznetsov (« Ratibor ») (`alexander kuznetov`, PERSON, 2 mentions)
+### Alexandre Kouznetsov (« Ratibor ») (`alexander kuznetov`, PERSON, 2 mentions)
 - `12093613` · KUZNETSOV ALEXANDER · score 97.1 · Panama Papers · officers — https://offshoreleaks.icij.org/nodes/12093613
 - `12145222` · KUZNETSOV ALEXANDER · score 97.1 · Panama Papers · officers · Ukraine — https://offshoreleaks.icij.org/nodes/12145222
 - `33617` · Mr. Kuznetsov Alexander · score 97.1 · Offshore Leaks · officers · Not identified — https://offshoreleaks.icij.org/nodes/33617
 - `24539` · Alexander Kuznetsov · score 97.1 · Offshore Leaks · officers · Russia — https://offshoreleaks.icij.org/nodes/24539
 - `240132344` · ALEXANDER KUZNETSOV · score 97.1 · Pandora Papers - Alpha Consulting · officers · Russia — https://offshoreleaks.icij.org/nodes/240132344
 
-### Anna Sergeyeva (`anna sergeyeva`, PERSON, 2 mentions)
+### Anna Sergueïeva (`anna sergeyeva`, PERSON, 2 mentions)
 - `57499` · ANNA SERGEEVA · score 97.1 · Offshore Leaks · officers · Russia — https://offshoreleaks.icij.org/nodes/57499
 
-### Serguey Nechaev (« Prud ») (`serguey nechaev`, PERSON, 2 mentions)
+### Sergueï Netchaïev (« Proud ») (`serguey nechaev`, PERSON, 2 mentions)
 - `240054428` · SERGEY SHEVCHENKO · score 96.2 · Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal) · officers · Russian Federation — https://offshoreleaks.icij.org/nodes/240054428
 
 ### Viktor Popov (`viktor popov`, PERSON, 2 mentions)
@@ -189,7 +189,7 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q4252226` · Sergey Lavrov · score 100.0 · politician (1844–1910) · 1844-06-04 — https://www.wikidata.org/wiki/Q4252226
 - `Q61126962` · S Lavrov · score 100.0 · researcher ORCID ID = 0000-0002-9432-860X — https://www.wikidata.org/wiki/Q61126962
 
-### Dmitri Utkin (`dmitri utkin`, PERSON, 12 mentions)
+### Dmitri Outkine (`dmitri utkin`, PERSON, 12 mentions)
 - `Q5285624` · Dmitri Utkin · score 100.0 · joueur de hockey sur glace russe · 1984-07-10 — https://www.wikidata.org/wiki/Q5285624
 - `Q91988710` · Dmitry Utkin · score 100.0 · researcher (ORCID 0000-0002-6620-2073) — https://www.wikidata.org/wiki/Q91988710
 
@@ -235,6 +235,10 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 ### Denis Pavlov (`denis pavlov`, PERSON, 5 mentions)
 - `Q71312946` · Denis Pavlov · score 100.0 · chess player · 1982 — https://www.wikidata.org/wiki/Q71312946
 
+### Alexandre Ivanov (`alexander ivanov`, PERSON, 5 mentions)
+- `Q2833146` · Alexander Ivanov · score 100.0 · joueur d'échecs américain · 1956-05-01 — https://www.wikidata.org/wiki/Q2833146
+- `Q76829` · Alexandre Ivanov · score 100.0 · peintre russe · 1806-07-16 — https://www.wikidata.org/wiki/Q76829
+
 ### Bancroft (`bancroft`, ORG, 4 mentions)
 - `Q1850051` · Bancroft · score 100.0 · localité canadienne — https://www.wikidata.org/wiki/Q1850051
 - `Q1833104` · Bancroft · score 100.0 · ville américaine de l'État de l'Iowa — https://www.wikidata.org/wiki/Q1833104
@@ -242,10 +246,6 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 
 ### Alexandre Loukachenko (`alexander lukashenko`, PERSON, 4 mentions)
 - `Q117348276` · Alexander Lukashenko · score 100.0 · Date of Birth: 28 APR 1976, Gender: male, Country: Belarus · 1976-04-28 — https://www.wikidata.org/wiki/Q117348276
-
-### Alexander Ivanov (`alexander ivanov`, PERSON, 4 mentions)
-- `Q2833146` · Alexander Ivanov · score 100.0 · joueur d'échecs américain · 1956-05-01 — https://www.wikidata.org/wiki/Q2833146
-- `Q76829` · Alexandre Ivanov · score 100.0 · peintre russe · 1806-07-16 — https://www.wikidata.org/wiki/Q76829
 
 ### GlobUS (`globus`, ORG, 4 mentions)
 - `Q1575927` · Globus · score 100.0 · groupe de rock symphonique américain, inspiré par la musique de bandes-annonces du studio Immediate Music qui a fondé Globus — https://www.wikidata.org/wiki/Q1575927
@@ -277,7 +277,7 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q61157737` · Svetlana Petrova · score 100.0 · chercheuse — https://www.wikidata.org/wiki/Q61157737
 - `Q126624829` · Svetlana Petrova · score 100.0 · 1952-07-30 — https://www.wikidata.org/wiki/Q126624829
 
-### Dmitry Savelyev (`dmitry savelyev`, PERSON, 2 mentions)
+### Dmitri Saveliev (`dmitry savelyev`, PERSON, 2 mentions)
 - `Q19818061` · Dmitry Savelyev · score 100.0 · personnalité politique russe · 1968-08-03 — https://www.wikidata.org/wiki/Q19818061
 - `Q4403803` · Dmitry Savelyev · score 100.0 · Russian bandy player · 1979-02-22 — https://www.wikidata.org/wiki/Q4403803
 - `Q85631602` · Dmitry A Savelyev · score 100.0 · researcher — https://www.wikidata.org/wiki/Q85631602
@@ -290,7 +290,7 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q76419674` · Boris Titov · score 100.0 · animator (fl. in the 1930s and 1940s) · 1915 — https://www.wikidata.org/wiki/Q76419674
 - `Q15071635` · Boris Titov · score 100.0 · 1903-12-20 — https://www.wikidata.org/wiki/Q15071635
 
-### Andrey Gromov (`andrey gromov`, PERSON, 2 mentions)
+### Andreï Gromov (`andrey gromov`, PERSON, 2 mentions)
 - `Q102303119` · Andrey L. Gromov · score 100.0 · Ph.D. St. Petersburg State University 1992 — https://www.wikidata.org/wiki/Q102303119
 - `Q16528536` · Andrey Valerevich Gromov · score 100.0 · 1970-02-24 — https://www.wikidata.org/wiki/Q16528536
 
@@ -298,14 +298,14 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 - `Q136217989` · Hezbollah · score 100.0 · monographie publiée par Pluto Press (2016) — https://www.wikidata.org/wiki/Q136217989
 - `Q136102639` · Hezbollah · score 100.0 · Arabic word meaning 'Party of God' — https://www.wikidata.org/wiki/Q136102639
 
-### Pavel Korolev (`pavel korolev`, PERSON, 2 mentions)
+### Pavel Koroliov (`pavel korolev`, PERSON, 2 mentions)
 - `Q131408615` · Pavel Korolev · score 100.0 · 1877 — https://www.wikidata.org/wiki/Q131408615
 
 ### Timour Ivanov (`timur ivanov`, PERSON, 2 mentions)
 - `Q27526020` · Timur Ivanov · score 100.0 · joueur d'échecs · 1969-03-18 — https://www.wikidata.org/wiki/Q27526020
 - `Q140368474` · Timur Ivanov · score 100.0 · Russian footballer · 2005-02-21 — https://www.wikidata.org/wiki/Q140368474
 
-### Vladimir Alekseev (`vladimir alekseev`, PERSON, 2 mentions)
+### Vladimir Alekseïev (`vladimir alekseev`, PERSON, 2 mentions)
 - `Q126620734` · Vladimir Alekseev · score 100.0 · 1954-03-01 — https://www.wikidata.org/wiki/Q126620734
 
 ### Synthesia (`synthesia`, ORG, 2 mentions)
