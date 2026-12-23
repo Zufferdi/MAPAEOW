@@ -26,3 +26,25 @@ Idées étudiées et mises de côté, avec ce qu'on en sait, pour ne pas reparti
 - **Difficulté** : relier chacun des ~1 500 navires de War & Sanctions à son identifiant GFW ;
   les escales sont détectées automatiquement et peuvent être fausses.
 - **Approche conseillée** : partir d'une enquête précise et d'une liste courte de navires.
+
+## Autres données ouvertes repérées (décembre 2026)
+
+Par ordre d'intérêt pour la carte. Licence et accès vérifiés en décembre 2026.
+
+- **UCDP GED (Uppsala)** : événements de violence armée géolocalisés et datés (au moins un mort),
+  avec les acteurs ; données gratuites, API avec jeton gratuit. Alternative ouverte à ACLED pour
+  une couche « Incidents » (Mali, Centrafrique, Libye, Soudan), sans attendre d'accord. À vérifier :
+  comment UCDP code Wagner / Africa Corps (acteur propre ou rattaché aux forces gouvernementales).
+- **Sites miniers artisanaux de l'ouest de la Centrafrique (IPIS, 2019)** : Open Data Commons
+  Attribution (ODC-By). Couche « Mines » à croiser avec Lobaye Invest, Midas Resources, Ndassima.
+- **Limites administratives (OCHA COD-AB, via HDX)** : régions et cercles du Mali, préfectures de
+  Centrafrique… pour les pages par pays et le regroupement des lieux par région.
+- **Feux actifs (NASA FIRMS)** : détections satellitaires de feux, clé gratuite. Utile pour
+  documenter des villages brûlés autour d'une enquête précise, pas en couche permanente (trop de
+  feux agricoles).
+- **GDELT** : base ouverte de la couverture médiatique mondiale, usage et republication libres avec
+  citation. Pour une courbe « couverture médiatique » par acteur ou par lieu.
+- **Imagerie Sentinel-2 sans nuages (EOX)** : fond satellite annuel ; seul le millésime 2016 est en
+  CC BY 4.0, les suivants sont non commerciaux (CC BY-NC-SA) : possible pour MAPAEOW, en citant EOX.
+- **OpenSky Network (vols)** : historique réservé aux chercheurs universitaires et administrations ;
+  les autres structures doivent demander une licence. Seulement via un partenaire universitaire.
