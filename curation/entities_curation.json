@@ -548,7 +548,7 @@
   "dimitri sytyi": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Dimitri Sytyi",
+    "canonical_name": "Dmitri Syty",
     "aliases": [
       "Dmitri Sytyi",
       "Dmitry Sytyi",
@@ -557,10 +557,12 @@
       "Wagner Dimitry Sytyi",
       "wagner dimitry sytyi",
       "Dmitri Syty",
-      "Syty"
+      "Syty",
+      "Dimitri Sytyi"
     ],
     "notes": "Cadre historique de l'écosystème Wagner en Centrafrique, directeur de la Maison russe de Bangui ; sanctionné par l'UE, le Royaume-Uni et les États-Unis.",
-    "verifie": "2026-12-23"
+    "verifie": "2026-12-23",
+    "name_en": "Dmitry Sytyi"
   },
   "mali": {
     "keep": false
@@ -1476,7 +1478,7 @@
   "yulia afanasyeva berg": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Yulia Afanasyeva Berg",
+    "canonical_name": "Ioulia Afanassieva Berg",
     "notes": "Cadre des opérations d'influence russes en Afrique liée à l'écosystème Prigojine.",
     "aliases": [
       "afanasyeva",
@@ -1484,22 +1486,25 @@
       "Ioulia Afanaseva",
       "Afanaseva",
       "Julia Afanasyeva"
-    ]
+    ],
+    "name_en": "Yulia Afanasyeva Berg"
   },
   "vitali perfilev": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Vitali Perfilev",
+    "canonical_name": "Vitali Perfiliev",
     "notes": "Conseiller à la sécurité du président centrafricain Touadéra, cadre Wagner / Africa Corps en RCA.",
     "aliases": [
       "perfilev",
-      "Perfilev"
-    ]
+      "Perfilev",
+      "Vitali Perfilev"
+    ],
+    "name_en": "Vitaly Perfilev"
   },
   "valery chekalov": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Valery Chekalov",
+    "canonical_name": "Valeri Tchekalov",
     "notes": "Cadre logistique de Wagner, mort dans le crash d'avion du 23 août 2023 avec Yevgeny Prigojine et Dmitri Utkin.",
     "aliases": [
       "Valery Chekalov",
@@ -1512,7 +1517,8 @@
       "Chekalov",
       "Tchekalov"
     ],
-    "deceased": "2023-08-23"
+    "deceased": "2023-08-23",
+    "name_en": "Valery Chekalov"
   },
   "ivan maslov": {
     "keep": true,
@@ -1528,7 +1534,7 @@
   "mikhail potepkin": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Mikhail Potepkin",
+    "canonical_name": "Mikhaïl Potepkine",
     "notes": "Cadre de l'écosystème Wagner / Prigojine au Soudan, a dirigé sur place M-Invest et Meroe Gold pour les opérations aurifères ; sanctionné par l'UE, le Royaume-Uni et les États-Unis.",
     "aliases": [
       "Mikhaïl Potepkine",
@@ -1539,7 +1545,8 @@
       "Potepkin",
       "Potepkine"
     ],
-    "verifie": "2026-12-23"
+    "verifie": "2026-12-23",
+    "name_en": "Mikhail Potepkin"
   },
   "evgeny primakov": {
     "keep": true,
@@ -1567,8 +1574,9 @@
   "artem kureev": {
     "keep": true,
     "type": "PERSON",
-    "canonical_name": "Artem Kureev",
-    "notes": "Cadre russe de l'écosystème Prigojine (Africa Politology) en Centrafrique ; présenté par l'UE, qui l'a sanctionné en décembre 2024, comme agent du FSB impliqué dans des campagnes de désinformation."
+    "canonical_name": "Artiom Koureïev",
+    "notes": "Cadre russe de l'écosystème Prigojine (Africa Politology) en Centrafrique ; présenté par l'UE, qui l'a sanctionné en décembre 2024, comme agent du FSB impliqué dans des campagnes de désinformation.",
+    "name_en": "Artem Kureev"
   },
   "afrique media": {
     "keep": true,
@@ -1843,13 +1851,15 @@
   },
   "viktor lukovenko": {
     "keep": true,
-    "canonical_name": "Viktor Lukovenko",
-    "notes": "Propagandiste de l'écosystème Prigojine, cadre d'Africa Politology. Ancien détenu (prison de Butyrka, colonie IK-8) ayant opéré sous le nom de Viktor Vasilev ; figure de proue d'African Initiative, il lance en avril 2023 la Central Asian Initiative depuis Bichkek et y est arrêté pour espionnage en 2025."
+    "canonical_name": "Viktor Loukovenko",
+    "notes": "Propagandiste de l'écosystème Prigojine, cadre d'Africa Politology. Ancien détenu (prison de Butyrka, colonie IK-8) ayant opéré sous le nom de Viktor Vasilev ; figure de proue d'African Initiative, il lance en avril 2023 la Central Asian Initiative depuis Bichkek et y est arrêté pour espionnage en 2025.",
+    "name_en": "Viktor Lukovenko"
   },
   "ksenia valeryevna soboleva": {
     "keep": true,
-    "canonical_name": "Ksenia Valeryevna Soboleva",
-    "notes": "Employée d'Africa Politology : en août 2024, elle commande la création de faux comptes Facebook et paie des chaînes Telegram pro-russes pour amplifier les récits de l'organisation."
+    "canonical_name": "Ksenia Valerievna Soboleva",
+    "notes": "Employée d'Africa Politology : en août 2024, elle commande la création de faux comptes Facebook et paie des chaînes Telegram pro-russes pour amplifier les récits de l'organisation.",
+    "name_en": "Ksenia Valeryevna Soboleva"
   },
   "dina trumm": {
     "keep": true,
@@ -1858,9 +1868,13 @@
   },
   "abbas djuma": {
     "keep": true,
-    "canonical_name": "Abbas Djuma",
+    "canonical_name": "Abbas Djouma",
     "notes": "Journaliste russe actif sur Telegram (61 000 abonnés en août 2024), rémunéré par Africa Politology selon les archives internes ; sanctionné par les États-Unis.",
-    "verifie": "2026-12-23"
+    "verifie": "2026-12-23",
+    "name_en": "Abbas Juma",
+    "aliases": [
+      "Abbas Djuma"
+    ]
   },
   "evgenya pavlova": {
     "keep": false,
@@ -1870,21 +1884,24 @@
   },
   "ilya savelyev": {
     "keep": true,
-    "canonical_name": "Ilya Savelyev",
-    "notes": "Officier assurant la liaison entre Africa Politology et le SVR, en contact régulier avec la direction de l'organisation ; passé par le département Monnaies et finances d'un ministère."
+    "canonical_name": "Ilia Saveliev",
+    "notes": "Officier assurant la liaison entre Africa Politology et le SVR, en contact régulier avec la direction de l'organisation ; passé par le département Monnaies et finances d'un ministère.",
+    "name_en": "Ilya Savelyev"
   },
   "dmitry faddeev": {
     "keep": true,
-    "canonical_name": "Dmitry Faddeev",
+    "canonical_name": "Dmitri Faddeïev",
     "notes": "Officier du SVR identifié dans l'enquête sur la prise de contrôle d'Africa Politology par le renseignement extérieur russe.",
     "aliases": [
       "Faddeev",
-      "faddeev"
-    ]
+      "faddeev",
+      "Dmitry Faddeev"
+    ],
+    "name_en": "Dmitry Faddeyev"
   },
   "artem vitalievich gorniy": {
     "keep": true,
-    "canonical_name": "Artem Vitalievich Gorniy",
+    "canonical_name": "Artiom Vitalievitch Gorny",
     "notes": "L'un des trois dirigeants du réseau Africa Politology, passé par le Soudan avec Wagner ; il gère notamment le déménagement des bureaux de l'organisation à Saint-Pétersbourg en 2024.",
     "aliases": [
       "Artem Gorniy",
@@ -1894,28 +1911,32 @@
       "Gorniy",
       "gorniy",
       "gornyi",
-      "Gornyi"
-    ]
+      "Gornyi",
+      "Artem Vitalievich Gorniy"
+    ],
+    "name_en": "Artyom Vitalyevich Gorny"
   },
   "sergey vasilyevich mashkevich": {
     "keep": true,
-    "canonical_name": "Sergey Vasilyevich Mashkevich",
+    "canonical_name": "Sergueï Vassilievitch Machkevitch",
     "notes": "Présenté comme le chef d'Africa Politology après la mort de Prigojine, interlocuteur du SVR ; ancien de Wagner au Soudan.",
     "aliases": [
       "Sergey Mashkevich",
       "sergey mashkevich",
       "mashkevich",
       "Mashkevich"
-    ]
+    ],
+    "name_en": "Sergey Vasilyevich Mashkevich"
   },
   "sergei sergeyevich klyukin": {
     "keep": true,
-    "canonical_name": "Sergei Sergeyevich Klyukin",
+    "canonical_name": "Sergueï Sergueïevitch Klioukine",
     "notes": "L'un des trois dirigeants du réseau Africa Politology, ancien de Wagner au Soudan.",
     "aliases": [
       "klyukin",
       "Klyukin"
-    ]
+    ],
+    "name_en": "Sergei Sergeyevich Klyukin"
   },
   "svetlana petrova": {
     "keep": true,
@@ -1924,8 +1945,9 @@
   },
   "alexander prokhorov": {
     "keep": true,
-    "canonical_name": "Alexander Prokhorov",
-    "notes": "Directeur d'Intertechtrade, sans aucune trace dans les bases de l'administration russe (passeport jamais utilisé) : profil typique de prête-nom."
+    "canonical_name": "Alexandre Prokhorov",
+    "notes": "Directeur d'Intertechtrade, sans aucune trace dans les bases de l'administration russe (passeport jamais utilisé) : profil typique de prête-nom.",
+    "name_en": "Alexander Prokhorov"
   },
   "intertechtrade": {
     "keep": true,
@@ -1935,13 +1957,18 @@
   },
   "lev lakshtanov": {
     "keep": true,
-    "canonical_name": "Lev Lakshtanov",
-    "notes": "Ressortissant russe arrêté en Angola en août 2025 avec Igor Ratchin pour « financement du terrorisme » et opération de déstabilisation, dans le cadre des activités d'Africa Politology."
+    "canonical_name": "Lev Lakchtanov",
+    "notes": "Ressortissant russe arrêté en Angola en août 2025 avec Igor Ratchin pour « financement du terrorisme » et opération de déstabilisation, dans le cadre des activités d'Africa Politology.",
+    "name_en": "Lev Lakshtanov"
   },
   "igor ratchin": {
     "keep": true,
-    "canonical_name": "Igor Ratchin",
-    "notes": "Ressortissant russe arrêté en Angola en août 2025 avec Lev Lakshtanov, dans le cadre des activités d'Africa Politology."
+    "canonical_name": "Igor Ratchine",
+    "notes": "Ressortissant russe arrêté en Angola en août 2025 avec Lev Lakshtanov, dans le cadre des activités d'Africa Politology.",
+    "name_en": "Igor Rachin",
+    "aliases": [
+      "Igor Ratchin"
+    ]
   },
   "samer sueifan": {
     "keep": true,
@@ -2019,12 +2046,13 @@
   },
   "andrey gromov": {
     "keep": true,
-    "canonical_name": "Andrey Gromov",
+    "canonical_name": "Andreï Gromov",
     "notes": "Fondateur en 2020 de GR Group, agence de relations publiques et de lobbying international au service d'intérêts russes en Afrique.",
     "aliases": [
       "gromov",
       "Gromov"
-    ]
+    ],
+    "name_en": "Andrey Gromov"
   },
   "gr group": {
     "keep": true,
@@ -2040,8 +2068,9 @@
   },
   "viktor boyarkin": {
     "keep": true,
-    "canonical_name": "Viktor Boyarkin",
-    "notes": "Officier du GRU, ancien bras droit d'Oleg Deripaska, impliqué dans l'ingérence au Monténégro ; présent au Mali dès septembre 2023, il pilote le Bureau Legint."
+    "canonical_name": "Viktor Boïarkine",
+    "notes": "Officier du GRU, ancien bras droit d'Oleg Deripaska, impliqué dans l'ingérence au Monténégro ; présent au Mali dès septembre 2023, il pilote le Bureau Legint.",
+    "name_en": "Viktor Boyarkin"
   },
   "anastasia samarkina": {
     "keep": true,
@@ -2050,8 +2079,9 @@
   },
   "yevgeny sosonkin": {
     "keep": true,
-    "canonical_name": "Yevgeny Sosonkin",
-    "notes": "Officier, directeur exécutif d'un conseil d'affaires pour la Libye créé dans l'écosystème des nouvelles structures d'influence russes."
+    "canonical_name": "Evgueni Sossonkine",
+    "notes": "Officier, directeur exécutif d'un conseil d'affaires pour la Libye créé dans l'écosystème des nouvelles structures d'influence russes.",
+    "name_en": "Yevgeny Sosonkin"
   },
   "afrin records": {
     "keep": true,
@@ -2061,8 +2091,9 @@
   },
   "denis shchukin": {
     "keep": true,
-    "canonical_name": "Denis Shchukin",
-    "notes": "Cofondateur avec Mikhaïl Zvintchouk de Rybar, chaîne Telegram devenue organisation médiatique militaire russe."
+    "canonical_name": "Denis Chtchoukine",
+    "notes": "Cofondateur avec Mikhaïl Zvintchouk de Rybar, chaîne Telegram devenue organisation médiatique militaire russe.",
+    "name_en": "Denis Shchukin"
   },
   "rybar africa": {
     "keep": true,
@@ -2072,7 +2103,7 @@
   },
   "alexander kuznetov": {
     "keep": true,
-    "canonical_name": "Alexander Kuznetsov (« Ratibor »)",
+    "canonical_name": "Alexandre Kouznetsov (« Ratibor »)",
     "name_en": "Alexander Kuznetsov (“Ratibor”)",
     "notes": "Vétéran du Wagner historique, commandant de Wagner Legion Istra (grade de lieutenant-colonel).",
     "aliases": [
@@ -2082,12 +2113,13 @@
   },
   "tatiana vitusheva": {
     "keep": true,
-    "canonical_name": "Tatiana Vitusheva",
-    "notes": "Administratrice citée dans l'enquête sur Wagner Legion Istra, révélatrice de la reprise de la marque Wagner par le ministère de la Défense."
+    "canonical_name": "Tatiana Vitoucheva",
+    "notes": "Administratrice citée dans l'enquête sur Wagner Legion Istra, révélatrice de la reprise de la marque Wagner par le ministère de la Défense.",
+    "name_en": "Tatiana Vitusheva"
   },
   "andrey ivanov": {
     "keep": true,
-    "canonical_name": "Andrey Ivanov (« Kep »)",
+    "canonical_name": "Andreï Ivanov (« Kep »)",
     "name_en": "Andrey Ivanov (“Kep”)",
     "notes": "Membre de l'équipe Wagner entrée au Mali en 2021, chargé de négocier l'accès aux mines d'or ; il prend la tête du bataillon au Mali après la défaite de Tin Zaouatine (2024). Sanctionné par le Trésor américain en juin 2023 pour ce rôle auprès de la junte.",
     "aliases": [
@@ -2098,13 +2130,18 @@
   },
   "nikita fedyanin": {
     "keep": true,
-    "canonical_name": "Nikita Fedyanin",
-    "notes": "Influenceur pro-guerre lié à une chaîne Telegram de la galaxie Wagner, tué lors de l'embuscade de Tin Zaouatine (juillet 2024)."
+    "canonical_name": "Nikita Fedianine",
+    "notes": "Influenceur pro-guerre lié à une chaîne Telegram de la galaxie Wagner, tué lors de l'embuscade de Tin Zaouatine (juillet 2024).",
+    "name_en": "Nikita Fedyanin"
   },
   "denis anatolevich dmitrov": {
     "keep": true,
-    "canonical_name": "Denis Anatolevich Dmitrov",
-    "notes": "Membre de Wagner (indicatifs Pekhota / Gurokhen) identifié par AEOW dans des documents confidentiels sur le Mali ; ancien fantassin passé par la Libye et la Syrie."
+    "canonical_name": "Denis Anatolievitch Dmitrov",
+    "notes": "Membre de Wagner (indicatifs Pekhota / Gurokhen) identifié par AEOW dans des documents confidentiels sur le Mali ; ancien fantassin passé par la Libye et la Syrie.",
+    "name_en": "Denis Anatolyevich Dmitrov",
+    "aliases": [
+      "Denis Anatolevich Dmitrov"
+    ]
   },
   "dmitry olegovich boud": {
     "keep": true,
@@ -2113,8 +2150,8 @@
   },
   "serguey nechaev": {
     "keep": true,
-    "canonical_name": "Serguey Nechaev (« Prud »)",
-    "name_en": "Serguey Nechaev (“Prud”)",
+    "canonical_name": "Sergueï Netchaïev (« Proud »)",
+    "name_en": "Sergey Nechayev (“Prud”)",
     "notes": "Ancien des forces spéciales SOBR, identifié par AEOW comme « Prud », chef de groupes du 13e détachement d'assaut au Mali (Anefis, Kidal, Aguelhok).",
     "aliases": [
       "Serguey Shevchenko",
@@ -2125,8 +2162,8 @@
   },
   "ruslan petrovich zaprudskiy": {
     "keep": true,
-    "canonical_name": "Ruslan Petrovich Zaprudskiy (« Rusich »)",
-    "name_en": "Ruslan Petrovich Zaprudskiy (“Rusich”)",
+    "canonical_name": "Rouslan Petrovitch Zaproudski (« Roussitch »)",
+    "name_en": "Ruslan Petrovich Zaprudsky (“Rusich”)",
     "notes": "Commandant de longue date du 13e détachement d'assaut de Wagner.",
     "aliases": [
       "Ruslan Petrovich Zaprudskiy (« Rusich »)",
@@ -2135,18 +2172,20 @@
   },
   "maxim kukol": {
     "keep": true,
-    "canonical_name": "Maxim Kukol",
+    "canonical_name": "Maxime Koukol",
     "notes": "Militaire russe identifié derrière le compte « Arkan », dans l'enquête sur le redéploiement d'Africa Corps en Méditerranée.",
     "aliases": [
       "Kukol",
       "kukol"
     ],
-    "verifie": "2026-12-23"
+    "verifie": "2026-12-23",
+    "name_en": "Maxim Kukol"
   },
   "alexander ivanov": {
     "keep": true,
-    "canonical_name": "Alexander Ivanov",
-    "notes": "Directeur de la Communauté des officiers pour la sécurité internationale (COSI), vitrine des « instructeurs » russes formant les forces centrafricaines."
+    "canonical_name": "Alexandre Ivanov",
+    "notes": "Directeur de la Communauté des officiers pour la sécurité internationale (COSI), vitrine des « instructeurs » russes formant les forces centrafricaines.",
+    "name_en": "Alexander Ivanov"
   },
   "communauté des officiers pour la sécurité internationale": {
     "keep": true,
@@ -2161,13 +2200,15 @@
   },
   "konstantin myrzoyants": {
     "keep": true,
-    "canonical_name": "Konstantin Myrzoyants",
-    "notes": "Lié à la société militaire Redut, photographié lors de rencontres officielles russo-centrafricaines."
+    "canonical_name": "Konstantin Myrzoïants",
+    "notes": "Lié à la société militaire Redut, photographié lors de rencontres officielles russo-centrafricaines.",
+    "name_en": "Konstantin Myrzoyants"
   },
   "valery golubsov": {
     "keep": true,
-    "canonical_name": "Valery Golubsov",
-    "notes": "Attaché militaire de l'ambassade de Russie au Soudan, présent lors des rencontres de défense russo-centrafricaines."
+    "canonical_name": "Valeri Goloubsov",
+    "notes": "Attaché militaire de l'ambassade de Russie au Soudan, présent lors des rencontres de défense russo-centrafricaines.",
+    "name_en": "Valery Golubsov"
   },
   "the united hearts movement": {
     "keep": true,
@@ -2213,8 +2254,12 @@
   },
   "svetlana troitskaia": {
     "keep": true,
-    "canonical_name": "Svetlana Troitskaia",
-    "notes": "Gemmologue russe active en Centrafrique dans le négoce de diamants lié à Wagner (Diamville), passée par l'Université russe de prospection géologique."
+    "canonical_name": "Svetlana Troïtskaïa",
+    "notes": "Gemmologue russe active en Centrafrique dans le négoce de diamants lié à Wagner (Diamville), passée par l'Université russe de prospection géologique.",
+    "name_en": "Svetlana Troitskaya",
+    "aliases": [
+      "Svetlana Troitskaia"
+    ]
   },
   "bienvenu patrick setem bonguende": {
     "keep": true,
@@ -2242,8 +2287,12 @@
   },
   "artem tolmachev": {
     "keep": true,
-    "canonical_name": "Artem Tolmachev",
-    "notes": "Premier directeur commercial de Bois Rouge, passé par deux sociétés de Prigojine (Service K, M-Finance)."
+    "canonical_name": "Artiom Tolmatchev",
+    "notes": "Premier directeur commercial de Bois Rouge, passé par deux sociétés de Prigojine (Service K, M-Finance).",
+    "name_en": "Artyom Tolmachev",
+    "aliases": [
+      "Artem Tolmachev"
+    ]
   },
   "concord management consulting llc": {
     "keep": true,
@@ -2323,37 +2372,43 @@
   },
   "andrey shokin": {
     "keep": true,
-    "canonical_name": "Andrey Shokin",
-    "notes": "Homme d'affaires dont le groupe RBE rachète en 2024 l'usine de Yanino et reprend les contrats de restauration de Concord."
+    "canonical_name": "Andreï Chokine",
+    "notes": "Homme d'affaires dont le groupe RBE rachète en 2024 l'usine de Yanino et reprend les contrats de restauration de Concord.",
+    "name_en": "Andrey Shokin"
   },
   "albert avdolyan": {
     "keep": true,
-    "canonical_name": "Albert Avdolyan",
-    "notes": "Milliardaire russe cité parmi les propriétaires de la zone où se trouvent des actifs de l'ex-empire Prigojine à Saint-Pétersbourg."
+    "canonical_name": "Albert Avdolian",
+    "notes": "Milliardaire russe cité parmi les propriétaires de la zone où se trouvent des actifs de l'ex-empire Prigojine à Saint-Pétersbourg.",
+    "name_en": "Albert Avdolyan"
   },
   "vladislav vladimirovich pisarenok": {
     "keep": true,
-    "canonical_name": "Vladislav Vladimirovich Pisarenok",
+    "canonical_name": "Vladislav Vladimirovitch Pissarenok",
     "notes": "Nommé directeur général de Concord Management & Consulting et de Concord Catering en décembre 2023 ; profil atypique, passé par une agence de détectives dirigée par un ancien du FSB.",
     "aliases": [
       "vladislav pisarenok",
       "Vladislav Pisarenok"
-    ]
+    ],
+    "name_en": "Vladislav Vladimirovich Pisarenok"
   },
   "dmitri efimov": {
     "keep": true,
     "canonical_name": "Dmitri Efimov",
-    "notes": "Ancien du FSB, dirige l'agence de détectives privés Vash Detektiv, où a travaillé le nouveau patron de Concord."
+    "notes": "Ancien du FSB, dirige l'agence de détectives privés Vash Detektiv, où a travaillé le nouveau patron de Concord.",
+    "name_en": "Dmitry Yefimov"
   },
   "denis larin": {
     "keep": true,
-    "canonical_name": "Denis Larin",
-    "notes": "Directeur de la société Neva depuis décembre 2023, ancien du ministère de l'Intérieur à Saint-Pétersbourg."
+    "canonical_name": "Denis Larine",
+    "notes": "Directeur de la société Neva depuis décembre 2023, ancien du ministère de l'Intérieur à Saint-Pétersbourg.",
+    "name_en": "Denis Larin"
   },
   "anna sergeyeva": {
     "keep": true,
-    "canonical_name": "Anna Sergeyeva",
-    "notes": "Reprend en juillet 2024 l'actionnariat de Mercury LLC (pétrole en Syrie, restauration pour l'armée)."
+    "canonical_name": "Anna Sergueïeva",
+    "notes": "Reprend en juillet 2024 l'actionnariat de Mercury LLC (pétrole en Syrie, restauration pour l'armée).",
+    "name_en": "Anna Sergeyeva"
   },
   "vladimir zlenko": {
     "keep": true,
@@ -2362,8 +2417,9 @@
   },
   "dmitry zelenkovsky": {
     "keep": true,
-    "canonical_name": "Dmitry Zelenkovsky",
-    "notes": "Nommé directeur d'Evro Polis en octobre 2023, venu d'une société pétrolière (Samotlorneftepromkhim)."
+    "canonical_name": "Dmitri Zelenkovski",
+    "notes": "Nommé directeur d'Evro Polis en octobre 2023, venu d'une société pétrolière (Samotlorneftepromkhim).",
+    "name_en": "Dmitry Zelenkovsky"
   },
   "general petroleum corp": {
     "keep": true,
@@ -2372,19 +2428,22 @@
   },
   "maxim yurevich grekhov": {
     "keep": true,
-    "canonical_name": "Maxim Yurevich Grekhov",
+    "canonical_name": "Maxime Iourievitch Grekhov",
     "notes": "Officier du GRU sous couverture, ancien chef de la représentation d'Aeroflot à Hong Kong ; crée en 2023 RPOST-M, impliquée dans la reprise des actifs pétroliers de Prigojine en Syrie.",
     "aliases": [
       "maxim grekhov",
       "Maxim Grekhov",
       "Grekhov",
-      "grekhov"
-    ]
+      "grekhov",
+      "Maxim Yurevich Grekhov"
+    ],
+    "name_en": "Maxim Yuryevich Grekhov"
   },
   "denis kazarin": {
     "keep": true,
-    "canonical_name": "Denis Kazarin",
-    "notes": "Prédécesseur de Maxim Grekhov à la tête de la représentation asiatique d'Aeroflot, également présenté comme agent du GRU par The Insider."
+    "canonical_name": "Denis Kazarine",
+    "notes": "Prédécesseur de Maxim Grekhov à la tête de la représentation asiatique d'Aeroflot, également présenté comme agent du GRU par The Insider.",
+    "name_en": "Denis Kazarin"
   },
   "aeroflot": {
     "keep": true,
@@ -2393,8 +2452,12 @@
   },
   "vladimir alekseev": {
     "keep": true,
-    "canonical_name": "Vladimir Alekseev",
-    "notes": "Général, premier chef adjoint du GRU, cité dans la reprise par le renseignement militaire des actifs de Prigojine en Syrie."
+    "canonical_name": "Vladimir Alekseïev",
+    "notes": "Général, premier chef adjoint du GRU, cité dans la reprise par le renseignement militaire des actifs de Prigojine en Syrie.",
+    "name_en": "Vladimir Alekseyev",
+    "aliases": [
+      "Vladimir Alekseev"
+    ]
   },
   "lev dengov": {
     "keep": true,
@@ -2419,8 +2482,12 @@
   },
   "timur shagivaleev": {
     "keep": true,
-    "canonical_name": "Timur Shagivaleev",
-    "notes": "Directeur général de la zone économique spéciale d'Alabuga, qui revendique la localisation de 90 % de la production de drones."
+    "canonical_name": "Timour Chaguivaleïev",
+    "notes": "Directeur général de la zone économique spéciale d'Alabuga, qui revendique la localisation de 90 % de la production de drones.",
+    "name_en": "Timur Shagivaleyev",
+    "aliases": [
+      "Timur Shagivaleev"
+    ]
   },
   "mehrabi": {
     "keep": true,
@@ -2458,12 +2525,13 @@
   },
   "mikhail lyapin": {
     "keep": true,
-    "canonical_name": "Mikhail Lyapin",
+    "canonical_name": "Mikhaïl Liapine",
     "notes": "Homme d'affaires russe installé à Nairobi, arrêté puis expulsé du Kenya après le démantèlement d'un réseau de recrutement pour l'armée russe ; sanctionné par le Royaume-Uni.",
     "aliases": [
       "mikhail lyapin46",
       "Mikhail Lyapin46"
-    ]
+    ],
+    "name_en": "Mikhail Lyapin"
   },
   "edward kamau gituku": {
     "keep": true,
@@ -2547,19 +2615,21 @@
   },
   "boris alexandrovich malikov": {
     "keep": true,
-    "canonical_name": "Boris Alexandrovich Malikov",
+    "canonical_name": "Boris Alexandrovitch Malikov",
     "notes": "Ressortissant russe publiant des offres d'engagement dans l'armée russe sur des groupes WhatsApp kényans ; se dit lié au FSB, ce qu'INPACT dément.",
     "aliases": [
       "Boris Malikov Malikov",
       "boris malikov malikov",
       "malikov",
       "Malikov"
-    ]
+    ],
+    "name_en": "Boris Alexandrovich Malikov"
   },
   "denis vladimirovich alexandrov": {
     "keep": true,
-    "canonical_name": "Denis Vladimirovich Alexandrov",
-    "notes": "Présenté comme instructeur du centre de formation, contact indiqué sur les lettres d'enrôlement des recrues africaines."
+    "canonical_name": "Denis Vladimirovitch Alexandrov",
+    "notes": "Présenté comme instructeur du centre de formation, contact indiqué sur les lettres d'enrôlement des recrues africaines.",
+    "name_en": "Denis Vladimirovich Alexandrov"
   },
   "duduzile zuma-sambudla": {
     "keep": true,
@@ -2627,33 +2697,44 @@
   },
   "natalia krasovskaya": {
     "keep": true,
-    "canonical_name": "Natalia Krasovskaya",
+    "canonical_name": "Natalia Krassovskaïa",
     "notes": "Docteure en psychologie à la Douma, codirige le Centre de diplomatie publique qui ouvre une Maison russe au Burkina Faso (2024).",
     "aliases": [
       "Natalia Krasosvkaya",
       "natalia krasosvkaya"
-    ]
+    ],
+    "name_en": "Natalia Krasovskaya"
   },
   "leonid isaev": {
     "keep": true,
-    "canonical_name": "Leonid Isaev",
-    "notes": "Universitaire (Haute École d'économie), codirige le Centre de diplomatie publique et la Maison russe du Burkina Faso."
+    "canonical_name": "Leonid Issaïev",
+    "notes": "Universitaire (Haute École d'économie), codirige le Centre de diplomatie publique et la Maison russe du Burkina Faso.",
+    "name_en": "Leonid Isaev"
   },
   "galina guerasimova": {
     "keep": true,
-    "canonical_name": "Galina Guerasimova",
-    "notes": "Codirige le Centre de diplomatie publique à l'origine de la Maison russe du Burkina Faso."
+    "canonical_name": "Galina Guerassimova",
+    "notes": "Codirige le Centre de diplomatie publique à l'origine de la Maison russe du Burkina Faso.",
+    "name_en": "Galina Gerasimova",
+    "aliases": [
+      "Galina Guerasimova"
+    ]
   },
   "eveguenya tikhonova": {
     "keep": true,
-    "canonical_name": "Eveguenya Tikhonova",
+    "canonical_name": "Evguenia Tikhonova",
     "type": "PERSON",
-    "notes": "Dirige la Maison russe intégrée au Centre de diplomatie publique au Burkina Faso."
+    "notes": "Dirige la Maison russe intégrée au Centre de diplomatie publique au Burkina Faso.",
+    "name_en": "Yevgenia Tikhonova",
+    "aliases": [
+      "Eveguenya Tikhonova"
+    ]
   },
   "dmitry savelyev": {
     "keep": true,
-    "canonical_name": "Dmitry Savelyev",
-    "notes": "Député à la Douma, présent à la signature de l'accord avec Rossotrudnichestvo pour ouvrir des Maisons russes partenaires (avril 2024)."
+    "canonical_name": "Dmitri Saveliev",
+    "notes": "Député à la Douma, présent à la signature de l'accord avec Rossotrudnichestvo pour ouvrir des Maisons russes partenaires (avril 2024).",
+    "name_en": "Dmitry Savelyev"
   },
   "sylvain takoué": {
     "keep": true,
@@ -2718,17 +2799,22 @@
   },
   "elena boychuk": {
     "keep": true,
-    "canonical_name": "Elena Boychuk",
+    "canonical_name": "Elena Boïtchouk",
     "notes": "Professeure de l'Université d'État de Iaroslavl, principale personne-ressource de la coopération universitaire russe en Côte d'Ivoire.",
     "aliases": [
       "boychuk",
       "Boychuk"
-    ]
+    ],
+    "name_en": "Elena Boychuk"
   },
   "larissa kryukova": {
     "keep": true,
-    "canonical_name": "Larissa Kryukova",
-    "notes": "Directrice officielle du centre culturel russe Kalinka à Dakar, épouse de l'ancien ambassadeur Sergueï Krioukov."
+    "canonical_name": "Larissa Krioukova",
+    "notes": "Directrice officielle du centre culturel russe Kalinka à Dakar, épouse de l'ancien ambassadeur Sergueï Krioukov.",
+    "name_en": "Larisa Kryukova",
+    "aliases": [
+      "Larissa Kryukova"
+    ]
   },
   "oumy sene": {
     "keep": true,
@@ -2998,8 +3084,9 @@
   },
   "pavel korolev": {
     "keep": true,
-    "canonical_name": "Pavel Korolev",
-    "notes": "Troisième secrétaire de l'ambassade de Russie au Yémen, membre de la délégation d'octobre 2024."
+    "canonical_name": "Pavel Koroliov",
+    "notes": "Troisième secrétaire de l'ambassade de Russie au Yémen, membre de la délégation d'octobre 2024.",
+    "name_en": "Pavel Korolev"
   },
   "mohamed abdulsalam": {
     "keep": true,
@@ -3048,8 +3135,9 @@
   },
   "pavel grinin": {
     "keep": true,
-    "canonical_name": "Pavel Grinin",
-    "notes": "Partenaire commercial russe de la famille Oleinikova dans le réseau Catrosa."
+    "canonical_name": "Pavel Grinine",
+    "notes": "Partenaire commercial russe de la famille Oleinikova dans le réseau Catrosa.",
+    "name_en": "Pavel Grinin"
   },
   "dennis volkoff": {
     "keep": true,
@@ -3159,8 +3247,9 @@
   },
   "dmitry zamulevich": {
     "keep": true,
-    "canonical_name": "Dmitry Zamulevich",
-    "notes": "Copropriétaire de Vlate Logistik ; sanctionné par l'UE."
+    "canonical_name": "Dmitri Zamoulevitch",
+    "notes": "Copropriétaire de Vlate Logistik ; sanctionné par l'UE.",
+    "name_en": "Dmitry Zamulevich"
   },
   "vladimir arkadyev": {
     "keep": true,
@@ -3174,7 +3263,7 @@
   "evegeniy krahotin": {
     "keep": true,
     "canonical_name": "Evgueni Krakhotine",
-    "name_en": "Evgeniy Krakhotin",
+    "name_en": "Yevgeny Krakhotin",
     "notes": "Copropriétaire de Vlate Logistik après 2020.",
     "aliases": [
       "Evgueni Krakhotine",
@@ -3225,8 +3314,9 @@
   },
   "igor dudukin": {
     "keep": true,
-    "canonical_name": "Igor Dudukin",
-    "notes": "Représentant de Rostec et chargé d'affaires de Rosoboronexport, présenté comme l'homme clé des transferts militaires Russie-Chine."
+    "canonical_name": "Igor Doudoukine",
+    "notes": "Représentant de Rostec et chargé d'affaires de Rosoboronexport, présenté comme l'homme clé des transferts militaires Russie-Chine.",
+    "name_en": "Igor Dudukin"
   },
   "armée populaire de libération": {
     "keep": true,
@@ -3309,23 +3399,27 @@
   },
   "yana nikitina": {
     "keep": true,
-    "canonical_name": "Yana Nikitina",
-    "notes": "Dirige une société de la galaxie Prigojine tout en étant employée de Mercury LLC, montage typique des structures de paiement de Wagner (Bois Rouge)."
+    "canonical_name": "Iana Nikitina",
+    "notes": "Dirige une société de la galaxie Prigojine tout en étant employée de Mercury LLC, montage typique des structures de paiement de Wagner (Bois Rouge).",
+    "name_en": "Yana Nikitina"
   },
   "evgeny kopot": {
     "keep": true,
-    "canonical_name": "Evgeny Kopot",
+    "canonical_name": "Evgueni Kopot",
     "notes": "Expert en communication politique, assistant et traducteur de Dimitri Sytyi en Centrafrique ; sanctionné par le Royaume-Uni (régime RCA).",
     "aliases": [
       "evgeny kopot18",
-      "Evgeny Kopot18"
-    ]
+      "Evgeny Kopot18",
+      "Evgeny Kopot"
+    ],
+    "name_en": "Yevgeny Kopot"
   },
   "valery zakharov": {
     "keep": true,
-    "canonical_name": "Valery Zakharov",
+    "canonical_name": "Valeri Zakharov",
     "notes": "Ancien officier russe, ancien conseiller du président Touadéra pour la sécurité, en contact direct avec les structures financières de Wagner en Centrafrique ; sanctionné par l'UE et les États-Unis.",
-    "verifie": "2026-12-23"
+    "verifie": "2026-12-23",
+    "name_en": "Valery Zakharov"
   },
   "m-invest": {
     "keep": true,
@@ -3350,7 +3444,7 @@
   },
   "dmitri utkin": {
     "keep": true,
-    "canonical_name": "Dmitri Utkin",
+    "canonical_name": "Dmitri Outkine",
     "notes": "Ancien officier du GRU, cofondateur et commandant militaire de Wagner ; mort avec Prigojine dans le crash d'avion du 23 août 2023.",
     "aliases": [
       "Dmitri Uktin",
@@ -3367,7 +3461,8 @@
       "Utkin",
       "Outkine"
     ],
-    "deceased": "2023-08-23"
+    "deceased": "2023-08-23",
+    "name_en": "Dmitry Utkin"
   },
   "saber jendoubi": {
     "keep": false,
@@ -3804,9 +3899,10 @@
   },
   "alexander zalichev": {
     "keep": true,
-    "canonical_name": "Alexander Zalichev",
+    "canonical_name": "Alexandre Zalitchev",
     "type": "PERSON",
-    "notes": "Champion de tir et tireur d'élite russe, listé comme mercenaire de Wagner en Centrafrique ; photographié aux côtés de Dimitri Sytyi et d'Evgeny Kopot."
+    "notes": "Champion de tir et tireur d'élite russe, listé comme mercenaire de Wagner en Centrafrique ; photographié aux côtés de Dimitri Sytyi et d'Evgeny Kopot.",
+    "name_en": "Alexander Zalichev"
   },
   "spetsagregat llc": {
     "keep": true,
@@ -5346,7 +5442,7 @@
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Alexeï Miltchakov",
-    "name_en": "Alexey Milchakov",
+    "name_en": "Alexei Milchakov",
     "notes": "Néonazi russe, cofondateur et commandant de la Task Force Rusich, unité engagée dans le Donbass dès 2014 puis aux côtés de Wagner ; sous sanctions.",
     "aliases": [
       "Alexey Milchakov",
@@ -5396,7 +5492,7 @@
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Evgueni Zoubarev",
-    "name_en": "Evgeny Zubarev",
+    "name_en": "Yevgeny Zubarev",
     "notes": "Ancien directeur de Patriot Media, la holding médiatique de Prigojine fermée en juillet 2023 ; a confirmé en 2023 l'existence de fermes à trolls depuis 2009.",
     "aliases": [
       "Evgueni Zoubarev",
@@ -5442,7 +5538,7 @@
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Evgueni Khodotov",
-    "name_en": "Evgeny Khodotov",
+    "name_en": "Yevgeny Khodotov",
     "notes": "Ancien policier, dirigeant de M-Finance et propriétaire de sociétés de la galaxie Prigojine en Centrafrique ; sous sanctions.",
     "aliases": [
       "Evgueni Khodotov",
@@ -5502,7 +5598,7 @@
     "keep": true,
     "type": "PERSON",
     "canonical_name": "Evgueni Sidorov",
-    "name_en": "Evgeny Sidorov",
+    "name_en": "Yevgeny Sidorov",
     "notes": "Ancien employé de Moran, dirigeant de Slavonic Corps à partir de 2012.",
     "aliases": [
       "Evgueni Sidorov",

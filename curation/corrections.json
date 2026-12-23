@@ -14166,7 +14166,7 @@
           "before": "FR : Dimitri Sytyi\nEN : Dmitri Sytyi",
           "after": "FR : Dmitri Syty\nEN : Dmitry Sytyi",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14202,7 +14202,8 @@
                 "Dimitri Sytyi"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-dmitri utkin",
@@ -14211,7 +14212,7 @@
           "before": "FR : Dmitri Utkin\nEN : Dmitri Utkin",
           "after": "FR : Dmitri Outkine\nEN : Dmitry Utkin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14229,7 +14230,8 @@
               ],
               "set": "Dmitry Utkin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-valery zakharov",
@@ -14238,7 +14240,7 @@
           "before": "FR : Valery Zakharov\nEN : Valery Zakharov",
           "after": "FR : Valeri Zakharov\nEN : Valery Zakharov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14256,7 +14258,8 @@
               ],
               "set": "Valery Zakharov"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-valery chekalov",
@@ -14265,7 +14268,7 @@
           "before": "FR : Valery Chekalov\nEN : Valery Chekalov",
           "after": "FR : Valeri Tchekalov\nEN : Valery Chekalov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14283,7 +14286,8 @@
               ],
               "set": "Valery Chekalov"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-yulia afanasyeva berg",
@@ -14292,7 +14296,7 @@
           "before": "FR : Yulia Afanasyeva Berg\nEN : Yulia Afanasyeva Berg",
           "after": "FR : Ioulia Afanassieva Berg\nEN : Yulia Afanasyeva Berg",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14310,7 +14314,8 @@
               ],
               "set": "Yulia Afanasyeva Berg"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-vitali perfilev",
@@ -14319,7 +14324,7 @@
           "before": "FR : Vitali Perfilev\nEN : Vitali Perfilev",
           "after": "FR : Vitali Perfiliev\nEN : Vitaly Perfilev",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14349,7 +14354,8 @@
                 "Vitali Perfilev"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-viktor lukovenko",
@@ -14358,7 +14364,7 @@
           "before": "FR : Viktor Lukovenko\nEN : Viktor Lukovenko",
           "after": "FR : Viktor Loukovenko\nEN : Viktor Lukovenko",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14376,7 +14382,8 @@
               ],
               "set": "Viktor Lukovenko"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-mikhail potepkin",
@@ -14385,7 +14392,7 @@
           "before": "FR : Mikhail Potepkin\nEN : Mikhail Potepkin",
           "after": "FR : Mikhaïl Potepkine\nEN : Mikhail Potepkin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14403,7 +14410,8 @@
               ],
               "set": "Mikhail Potepkin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-andrey ivanov",
@@ -14412,7 +14420,7 @@
           "before": "FR : Andrey Ivanov (« Kep »)\nEN : Andrey Ivanov (“Kep”)",
           "after": "FR : Andreï Ivanov (« Kep »)\nEN : Andrey Ivanov (“Kep”)",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14430,7 +14438,8 @@
               ],
               "set": "Andrey Ivanov (“Kep”)"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-boris alexandrovich malikov",
@@ -14439,7 +14448,7 @@
           "before": "FR : Boris Alexandrovich Malikov\nEN : Boris Alexandrovich Malikov",
           "after": "FR : Boris Alexandrovitch Malikov\nEN : Boris Alexandrovich Malikov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14457,7 +14466,8 @@
               ],
               "set": "Boris Alexandrovich Malikov"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-sergey vasilyevich mashkevich",
@@ -14466,7 +14476,7 @@
           "before": "FR : Sergey Vasilyevich Mashkevich\nEN : Sergey Vasilyevich Mashkevich",
           "after": "FR : Sergueï Vassilievitch Machkevitch\nEN : Sergey Vasilyevich Mashkevich",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14484,7 +14494,8 @@
               ],
               "set": "Sergey Vasilyevich Mashkevich"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-artem vitalievich gorniy",
@@ -14493,7 +14504,7 @@
           "before": "FR : Artem Vitalievich Gorniy\nEN : Artem Vitalievich Gorniy",
           "after": "FR : Artiom Vitalievitch Gorny\nEN : Artyom Vitalyevich Gorny",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14529,7 +14540,8 @@
                 "Artem Vitalievich Gorniy"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-ksenia valeryevna soboleva",
@@ -14538,7 +14550,7 @@
           "before": "FR : Ksenia Valeryevna Soboleva\nEN : Ksenia Valeryevna Soboleva",
           "after": "FR : Ksenia Valerievna Soboleva\nEN : Ksenia Valeryevna Soboleva",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14556,7 +14568,8 @@
               ],
               "set": "Ksenia Valeryevna Soboleva"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-alexander ivanov",
@@ -14565,7 +14578,7 @@
           "before": "FR : Alexander Ivanov\nEN : Alexander Ivanov",
           "after": "FR : Alexandre Ivanov\nEN : Alexander Ivanov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14583,7 +14596,8 @@
               ],
               "set": "Alexander Ivanov"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-svetlana troitskaia",
@@ -14592,7 +14606,7 @@
           "before": "FR : Svetlana Troitskaia\nEN : Svetlana Troitskaia",
           "after": "FR : Svetlana Troïtskaïa\nEN : Svetlana Troitskaya",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14620,7 +14634,8 @@
                 "Svetlana Troitskaia"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-abbas djuma",
@@ -14629,7 +14644,7 @@
           "before": "FR : Abbas Djuma\nEN : Abbas Djuma",
           "after": "FR : Abbas Djouma\nEN : Abbas Juma",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14657,7 +14672,8 @@
                 "Abbas Djuma"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-lev lakshtanov",
@@ -14666,7 +14682,7 @@
           "before": "FR : Lev Lakshtanov\nEN : Lev Lakshtanov",
           "after": "FR : Lev Lakchtanov\nEN : Lev Lakshtanov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14684,7 +14700,8 @@
               ],
               "set": "Lev Lakshtanov"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-igor ratchin",
@@ -14693,7 +14710,7 @@
           "before": "FR : Igor Ratchin\nEN : Igor Ratchin",
           "after": "FR : Igor Ratchine\nEN : Igor Rachin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14721,7 +14738,8 @@
                 "Igor Ratchin"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-nikita fedyanin",
@@ -14730,7 +14748,7 @@
           "before": "FR : Nikita Fedyanin\nEN : Nikita Fedyanin",
           "after": "FR : Nikita Fedianine\nEN : Nikita Fedyanin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14748,7 +14766,8 @@
               ],
               "set": "Nikita Fedyanin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-denis larin",
@@ -14757,7 +14776,7 @@
           "before": "FR : Denis Larin\nEN : Denis Larin",
           "after": "FR : Denis Larine\nEN : Denis Larin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14775,7 +14794,8 @@
               ],
               "set": "Denis Larin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-maxim yurevich grekhov",
@@ -14784,7 +14804,7 @@
           "before": "FR : Maxim Yurevich Grekhov\nEN : Maxim Yurevich Grekhov",
           "after": "FR : Maxime Iourievitch Grekhov\nEN : Maxim Yuryevich Grekhov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14816,7 +14836,8 @@
                 "Maxim Yurevich Grekhov"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-yana nikitina",
@@ -14825,7 +14846,7 @@
           "before": "FR : Yana Nikitina\nEN : Yana Nikitina",
           "after": "FR : Iana Nikitina\nEN : Yana Nikitina",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14843,7 +14864,8 @@
               ],
               "set": "Yana Nikitina"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-evgeny kopot",
@@ -14852,7 +14874,7 @@
           "before": "FR : Evgeny Kopot\nEN : Evgeny Kopot",
           "after": "FR : Evgueni Kopot\nEN : Yevgeny Kopot",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14882,7 +14904,8 @@
                 "Evgeny Kopot"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-artem kureev",
@@ -14891,7 +14914,7 @@
           "before": "FR : Artem Kureev\nEN : Artem Kureev",
           "after": "FR : Artiom Koureïev\nEN : Artem Kureev",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14909,7 +14932,8 @@
               ],
               "set": "Artem Kureev"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-denis vladimirovich alexandrov",
@@ -14918,7 +14942,7 @@
           "before": "FR : Denis Vladimirovich Alexandrov\nEN : Denis Vladimirovich Alexandrov",
           "after": "FR : Denis Vladimirovitch Alexandrov\nEN : Denis Vladimirovich Alexandrov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14936,7 +14960,8 @@
               ],
               "set": "Denis Vladimirovich Alexandrov"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-natalia krasovskaya",
@@ -14945,7 +14970,7 @@
           "before": "FR : Natalia Krasovskaya\nEN : Natalia Krasovskaya",
           "after": "FR : Natalia Krassovskaïa\nEN : Natalia Krasovskaya",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14963,7 +14988,8 @@
               ],
               "set": "Natalia Krasovskaya"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-leonid isaev",
@@ -14972,7 +14998,7 @@
           "before": "FR : Leonid Isaev\nEN : Leonid Isaev",
           "after": "FR : Leonid Issaïev\nEN : Leonid Isaev",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -14990,7 +15016,8 @@
               ],
               "set": "Leonid Isaev"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-galina guerasimova",
@@ -14999,7 +15026,7 @@
           "before": "FR : Galina Guerasimova\nEN : Galina Guerasimova",
           "after": "FR : Galina Guerassimova\nEN : Galina Gerasimova",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15027,7 +15054,8 @@
                 "Galina Guerasimova"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-dmitry savelyev",
@@ -15036,7 +15064,7 @@
           "before": "FR : Dmitry Savelyev\nEN : Dmitry Savelyev",
           "after": "FR : Dmitri Saveliev\nEN : Dmitry Savelyev",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15054,7 +15082,8 @@
               ],
               "set": "Dmitry Savelyev"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-ilya savelyev",
@@ -15063,7 +15092,7 @@
           "before": "FR : Ilya Savelyev\nEN : Ilya Savelyev",
           "after": "FR : Ilia Saveliev\nEN : Ilya Savelyev",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15081,7 +15110,8 @@
               ],
               "set": "Ilya Savelyev"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-dmitry faddeev",
@@ -15090,7 +15120,7 @@
           "before": "FR : Dmitry Faddeev\nEN : Dmitry Faddeev",
           "after": "FR : Dmitri Faddeïev\nEN : Dmitry Faddeyev",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15120,7 +15150,8 @@
                 "Dmitry Faddeev"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-alexander prokhorov",
@@ -15129,7 +15160,7 @@
           "before": "FR : Alexander Prokhorov\nEN : Alexander Prokhorov",
           "after": "FR : Alexandre Prokhorov\nEN : Alexander Prokhorov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15147,7 +15178,8 @@
               ],
               "set": "Alexander Prokhorov"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-sergei sergeyevich klyukin",
@@ -15156,7 +15188,7 @@
           "before": "FR : Sergei Sergeyevich Klyukin\nEN : Sergei Sergeyevich Klyukin",
           "after": "FR : Sergueï Sergueïevitch Klioukine\nEN : Sergei Sergeyevich Klyukin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15174,7 +15206,8 @@
               ],
               "set": "Sergei Sergeyevich Klyukin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-mikhail lyapin",
@@ -15183,7 +15216,7 @@
           "before": "FR : Mikhail Lyapin\nEN : Mikhail Lyapin",
           "after": "FR : Mikhaïl Liapine\nEN : Mikhail Lyapin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15201,7 +15234,8 @@
               ],
               "set": "Mikhail Lyapin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-larissa kryukova",
@@ -15210,7 +15244,7 @@
           "before": "FR : Larissa Kryukova\nEN : Larissa Kryukova",
           "after": "FR : Larissa Krioukova\nEN : Larisa Kryukova",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15238,7 +15272,8 @@
                 "Larissa Kryukova"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-eveguenya tikhonova",
@@ -15247,7 +15282,7 @@
           "before": "FR : Eveguenya Tikhonova\nEN : Eveguenya Tikhonova",
           "after": "FR : Evguenia Tikhonova\nEN : Yevgenia Tikhonova",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15275,7 +15310,8 @@
                 "Eveguenya Tikhonova"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-elena boychuk",
@@ -15284,7 +15320,7 @@
           "before": "FR : Elena Boychuk\nEN : Elena Boychuk",
           "after": "FR : Elena Boïtchouk\nEN : Elena Boychuk",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15302,7 +15338,8 @@
               ],
               "set": "Elena Boychuk"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-igor dudukin",
@@ -15311,7 +15348,7 @@
           "before": "FR : Igor Dudukin\nEN : Igor Dudukin",
           "after": "FR : Igor Doudoukine\nEN : Igor Dudukin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15329,7 +15366,8 @@
               ],
               "set": "Igor Dudukin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-pavel grinin",
@@ -15338,7 +15376,7 @@
           "before": "FR : Pavel Grinin\nEN : Pavel Grinin",
           "after": "FR : Pavel Grinine\nEN : Pavel Grinin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15356,7 +15394,8 @@
               ],
               "set": "Pavel Grinin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-evegeniy krahotin",
@@ -15365,7 +15404,7 @@
           "before": "FR : Evgueni Krakhotine\nEN : Evgeniy Krakhotin",
           "after": "FR : Evgueni Krakhotine\nEN : Yevgeny Krakhotin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15383,7 +15422,8 @@
               ],
               "set": "Yevgeny Krakhotin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-dmitry zamulevich",
@@ -15392,7 +15432,7 @@
           "before": "FR : Dmitry Zamulevich\nEN : Dmitry Zamulevich",
           "after": "FR : Dmitri Zamoulevitch\nEN : Dmitry Zamulevich",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15410,7 +15450,8 @@
               ],
               "set": "Dmitry Zamulevich"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-andrey gromov",
@@ -15419,7 +15460,7 @@
           "before": "FR : Andrey Gromov\nEN : Andrey Gromov",
           "after": "FR : Andreï Gromov\nEN : Andrey Gromov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15437,7 +15478,8 @@
               ],
               "set": "Andrey Gromov"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-viktor boyarkin",
@@ -15446,7 +15488,7 @@
           "before": "FR : Viktor Boyarkin\nEN : Viktor Boyarkin",
           "after": "FR : Viktor Boïarkine\nEN : Viktor Boyarkin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15464,7 +15506,8 @@
               ],
               "set": "Viktor Boyarkin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-yevgeny sosonkin",
@@ -15473,7 +15516,7 @@
           "before": "FR : Yevgeny Sosonkin\nEN : Yevgeny Sosonkin",
           "after": "FR : Evgueni Sossonkine\nEN : Yevgeny Sosonkin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15491,7 +15534,8 @@
               ],
               "set": "Yevgeny Sosonkin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-denis shchukin",
@@ -15500,7 +15544,7 @@
           "before": "FR : Denis Shchukin\nEN : Denis Shchukin",
           "after": "FR : Denis Chtchoukine\nEN : Denis Shchukin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15518,7 +15562,8 @@
               ],
               "set": "Denis Shchukin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-pavel korolev",
@@ -15527,7 +15572,7 @@
           "before": "FR : Pavel Korolev\nEN : Pavel Korolev",
           "after": "FR : Pavel Koroliov\nEN : Pavel Korolev",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15545,7 +15590,8 @@
               ],
               "set": "Pavel Korolev"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-alexander kuznetov",
@@ -15554,7 +15600,7 @@
           "before": "FR : Alexander Kuznetsov (« Ratibor »)\nEN : Alexander Kuznetsov (“Ratibor”)",
           "after": "FR : Alexandre Kouznetsov (« Ratibor »)\nEN : Alexander Kuznetsov (“Ratibor”)",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15572,7 +15618,8 @@
               ],
               "set": "Alexander Kuznetsov (“Ratibor”)"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-tatiana vitusheva",
@@ -15581,7 +15628,7 @@
           "before": "FR : Tatiana Vitusheva\nEN : Tatiana Vitusheva",
           "after": "FR : Tatiana Vitoucheva\nEN : Tatiana Vitusheva",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15599,7 +15646,8 @@
               ],
               "set": "Tatiana Vitusheva"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-vladislav vladimirovich pisarenok",
@@ -15608,7 +15656,7 @@
           "before": "FR : Vladislav Vladimirovich Pisarenok\nEN : Vladislav Vladimirovich Pisarenok",
           "after": "FR : Vladislav Vladimirovitch Pissarenok\nEN : Vladislav Vladimirovich Pisarenok",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15626,7 +15674,8 @@
               ],
               "set": "Vladislav Vladimirovich Pisarenok"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-dmitri efimov",
@@ -15635,7 +15684,7 @@
           "before": "FR : Dmitri Efimov\nEN : Dmitri Efimov",
           "after": "FR : Dmitri Efimov\nEN : Dmitry Yefimov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15653,7 +15702,8 @@
               ],
               "set": "Dmitry Yefimov"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-albert avdolyan",
@@ -15662,7 +15712,7 @@
           "before": "FR : Albert Avdolyan\nEN : Albert Avdolyan",
           "after": "FR : Albert Avdolian\nEN : Albert Avdolyan",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15680,7 +15730,8 @@
               ],
               "set": "Albert Avdolyan"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-andrey shokin",
@@ -15689,7 +15740,7 @@
           "before": "FR : Andrey Shokin\nEN : Andrey Shokin",
           "after": "FR : Andreï Chokine\nEN : Andrey Shokin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15707,7 +15758,8 @@
               ],
               "set": "Andrey Shokin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-anna sergeyeva",
@@ -15716,7 +15768,7 @@
           "before": "FR : Anna Sergeyeva\nEN : Anna Sergeyeva",
           "after": "FR : Anna Sergueïeva\nEN : Anna Sergeyeva",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15734,7 +15786,8 @@
               ],
               "set": "Anna Sergeyeva"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-ruslan petrovich zaprudskiy",
@@ -15743,7 +15796,7 @@
           "before": "FR : Ruslan Petrovich Zaprudskiy (« Rusich »)\nEN : Ruslan Petrovich Zaprudskiy (“Rusich”)",
           "after": "FR : Rouslan Petrovitch Zaproudski (« Roussitch »)\nEN : Ruslan Petrovich Zaprudsky (“Rusich”)",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15761,7 +15814,8 @@
               ],
               "set": "Ruslan Petrovich Zaprudsky (“Rusich”)"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-serguey nechaev",
@@ -15770,7 +15824,7 @@
           "before": "FR : Serguey Nechaev (« Prud »)\nEN : Serguey Nechaev (“Prud”)",
           "after": "FR : Sergueï Netchaïev (« Proud »)\nEN : Sergey Nechayev (“Prud”)",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15788,7 +15842,8 @@
               ],
               "set": "Sergey Nechayev (“Prud”)"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-denis anatolevich dmitrov",
@@ -15797,7 +15852,7 @@
           "before": "FR : Denis Anatolevich Dmitrov\nEN : Denis Anatolevich Dmitrov",
           "after": "FR : Denis Anatolievitch Dmitrov\nEN : Denis Anatolyevich Dmitrov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15825,7 +15880,8 @@
                 "Denis Anatolevich Dmitrov"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-maxim kukol",
@@ -15834,7 +15890,7 @@
           "before": "FR : Maxim Kukol\nEN : Maxim Kukol",
           "after": "FR : Maxime Koukol\nEN : Maxim Kukol",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15852,7 +15908,8 @@
               ],
               "set": "Maxim Kukol"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-dmitry zelenkovsky",
@@ -15861,7 +15918,7 @@
           "before": "FR : Dmitry Zelenkovsky\nEN : Dmitry Zelenkovsky",
           "after": "FR : Dmitri Zelenkovski\nEN : Dmitry Zelenkovsky",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15879,7 +15936,8 @@
               ],
               "set": "Dmitry Zelenkovsky"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-denis kazarin",
@@ -15888,7 +15946,7 @@
           "before": "FR : Denis Kazarin\nEN : Denis Kazarin",
           "after": "FR : Denis Kazarine\nEN : Denis Kazarin",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15906,7 +15964,8 @@
               ],
               "set": "Denis Kazarin"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-vladimir alekseev",
@@ -15915,7 +15974,7 @@
           "before": "FR : Vladimir Alekseev\nEN : Vladimir Alekseev",
           "after": "FR : Vladimir Alekseïev\nEN : Vladimir Alekseyev",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15943,7 +16002,8 @@
                 "Vladimir Alekseev"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-konstantin myrzoyants",
@@ -15952,7 +16012,7 @@
           "before": "FR : Konstantin Myrzoyants\nEN : Konstantin Myrzoyants",
           "after": "FR : Konstantin Myrzoïants\nEN : Konstantin Myrzoyants",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -15970,7 +16030,8 @@
               ],
               "set": "Konstantin Myrzoyants"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-artem tolmachev",
@@ -15979,7 +16040,7 @@
           "before": "FR : Artem Tolmachev\nEN : Artem Tolmachev",
           "after": "FR : Artiom Tolmatchev\nEN : Artyom Tolmachev",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -16007,7 +16068,8 @@
                 "Artem Tolmachev"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-alexander zalichev",
@@ -16016,7 +16078,7 @@
           "before": "FR : Alexander Zalichev\nEN : Alexander Zalichev",
           "after": "FR : Alexandre Zalitchev\nEN : Alexander Zalichev",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -16034,7 +16096,8 @@
               ],
               "set": "Alexander Zalichev"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-timur shagivaleev",
@@ -16043,7 +16106,7 @@
           "before": "FR : Timur Shagivaleev\nEN : Timur Shagivaleev",
           "after": "FR : Timour Chaguivaleïev\nEN : Timur Shagivaleyev",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -16071,7 +16134,8 @@
                 "Timur Shagivaleev"
               ]
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-evgeny khodotov",
@@ -16080,7 +16144,7 @@
           "before": "FR : Evgueni Khodotov\nEN : Evgeny Khodotov",
           "after": "FR : Evgueni Khodotov\nEN : Yevgeny Khodotov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -16098,7 +16162,8 @@
               ],
               "set": "Yevgeny Khodotov"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-valery golubsov",
@@ -16107,7 +16172,7 @@
           "before": "FR : Valery Golubsov\nEN : Valery Golubsov",
           "after": "FR : Valeri Goloubsov\nEN : Valery Golubsov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -16125,7 +16190,8 @@
               ],
               "set": "Valery Golubsov"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-evgeny sidorov",
@@ -16134,7 +16200,7 @@
           "before": "FR : Evgueni Sidorov\nEN : Evgeny Sidorov",
           "after": "FR : Evgueni Sidorov\nEN : Yevgeny Sidorov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -16152,7 +16218,8 @@
               ],
               "set": "Yevgeny Sidorov"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-evgeny zubarev",
@@ -16161,7 +16228,7 @@
           "before": "FR : Evgueni Zoubarev\nEN : Evgeny Zubarev",
           "after": "FR : Evgueni Zoubarev\nEN : Yevgeny Zubarev",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -16179,7 +16246,8 @@
               ],
               "set": "Yevgeny Zubarev"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "nom-alexey milchakov",
@@ -16188,7 +16256,7 @@
           "before": "FR : Alexeï Miltchakov\nEN : Alexey Milchakov",
           "after": "FR : Alexeï Miltchakov\nEN : Alexei Milchakov",
           "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
-          "status": "proposed",
+          "status": "accepted",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -16206,7 +16274,8 @@
               ],
               "set": "Alexei Milchakov"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         }
       ]
     }
