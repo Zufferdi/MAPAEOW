@@ -3484,7 +3484,7 @@
           "before": "Général russe du GRU, dirigeant présumé de l'unité 29155 et coordinateur de l'Africa Corps depuis 2023.",
           "after": "date de décès : 2025-12-19",
           "why": "Wikidata indique un décès le 2025-12-19 (https://www.wikidata.org/wiki/Q100742758). Pensez à relire la note.",
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/entities_curation.json",
@@ -3494,7 +3494,8 @@
               ],
               "set": "2025-12-19"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "suivi-ancienne-vladimir putin",
@@ -3503,7 +3504,7 @@
           "before": "Président de la Fédération de Russie depuis 2000 (à l'exception du mandat de Medvedev 2008-2012).",
           "after": "Président de la Fédération de Russie depuis 2000 (à l'exception du mandat de Medvedev 2008-2012).",
           "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (président, depuis).",
-          "status": "proposed",
+          "status": "accepted",
           "edit": {
             "file": "curation/entities_curation.json",
             "path": [
@@ -3520,7 +3521,8 @@
               ],
               "set": "__TODAY__"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "suivi-ancienne-gru",
@@ -3529,7 +3531,7 @@
           "before": "Direction principale du renseignement militaire russe (Главное управление). Coordonnateur des opérations Africa Corps depuis 2023.",
           "after": "Direction principale du renseignement militaire russe (Главное управление). Coordonnateur des opérations Africa Corps depuis 2023.",
           "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (depuis).",
-          "status": "proposed",
+          "status": "accepted",
           "edit": {
             "file": "curation/entities_curation.json",
             "path": [
@@ -3546,7 +3548,8 @@
               ],
               "set": "__TODAY__"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "suivi-ancienne-svr",
@@ -3555,7 +3558,7 @@
           "before": "Service des renseignements extérieurs de la Fédération de Russie (Служба внешней разведки), dirigé par Sergueï Narychkine. Il prend le contrôle de l'appareil d'influence de Wagner (Africa Politology) après la mort de Prigojine en 2023.",
           "after": "Service des renseignements extérieurs de la Fédération de Russie (Служба внешней разведки), dirigé par Sergueï Narychkine. Il prend le contrôle de l'appareil d'influence de Wagner (Africa Politology) après la mort de Prigojine en 2023.",
           "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (dirigé).",
-          "status": "proposed",
+          "status": "accepted",
           "edit": {
             "file": "curation/entities_curation.json",
             "path": [
@@ -3572,7 +3575,8 @@
               ],
               "set": "__TODAY__"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "suivi-ancienne-yunus bek yevkurov",
@@ -3581,7 +3585,7 @@
           "before": "Vice-ministre russe de la Défense, principal négociateur des opérations africaines post-Prigojine.",
           "after": "Vice-ministre russe de la Défense, principal négociateur des opérations africaines post-Prigojine.",
           "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (ministre).",
-          "status": "proposed",
+          "status": "accepted",
           "edit": {
             "file": "curation/entities_curation.json",
             "path": [
@@ -3598,7 +3602,8 @@
               ],
               "set": "__TODAY__"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "suivi-ancienne-touadera",
@@ -3607,7 +3612,7 @@
           "before": "Président de la République centrafricaine depuis 2016, allié majeur de Wagner / Africa Corps.",
           "after": "Président de la République centrafricaine depuis 2016, allié majeur de Wagner / Africa Corps.",
           "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (président, depuis).",
-          "status": "proposed",
+          "status": "accepted",
           "edit": {
             "file": "curation/entities_curation.json",
             "path": [
@@ -3624,7 +3629,8 @@
               ],
               "set": "__TODAY__"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "suivi-ancienne-faca",
@@ -3633,7 +3639,7 @@
           "before": "Forces armées centrafricaines, formées et encadrées par les instructeurs Wagner depuis 2018.",
           "after": "Forces armées centrafricaines, formées et encadrées par les instructeurs Wagner depuis 2018.",
           "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (depuis).",
-          "status": "proposed",
+          "status": "accepted",
           "edit": {
             "file": "curation/entities_curation.json",
             "path": [
@@ -3650,7 +3656,8 @@
               ],
               "set": "__TODAY__"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "suivi-ancienne-lna",
@@ -3659,7 +3666,7 @@
           "before": "Armée nationale libyenne dirigée par le maréchal Khalifa Haftar, basée en Cyrénaïque. Soutenue par la Russie via Wagner depuis 2018.",
           "after": "Armée nationale libyenne dirigée par le maréchal Khalifa Haftar, basée en Cyrénaïque. Soutenue par la Russie via Wagner depuis 2018.",
           "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (basée, depuis).",
-          "status": "proposed",
+          "status": "accepted",
           "edit": {
             "file": "curation/entities_curation.json",
             "path": [
@@ -3676,7 +3683,8 @@
               ],
               "set": "__TODAY__"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "suivi-ancienne-sergey lavrov",
@@ -3685,7 +3693,7 @@
           "before": "Ministre russe des Affaires étrangères depuis 2004. Architecte officiel de la diplomatie russe en Afrique post-Wagner.",
           "after": "Ministre russe des Affaires étrangères depuis 2004. Architecte officiel de la diplomatie russe en Afrique post-Wagner.",
           "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (ministre, depuis).",
-          "status": "proposed",
+          "status": "accepted",
           "edit": {
             "file": "curation/entities_curation.json",
             "path": [
@@ -3702,7 +3710,8 @@
               ],
               "set": "__TODAY__"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "suivi-ancienne-africa initiative",
@@ -3711,7 +3720,7 @@
           "before": "Agence de presse russe lancée en 2023, vitrine d'influence post-Wagner, basée à Moscou avec correspondants en Afrique.",
           "after": "Agence de presse russe lancée en 2023, vitrine d'influence post-Wagner, basée à Moscou avec correspondants en Afrique.",
           "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (basée).",
-          "status": "proposed",
+          "status": "accepted",
           "edit": {
             "file": "curation/entities_curation.json",
             "path": [
@@ -3728,7 +3737,8 @@
               ],
               "set": "__TODAY__"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         },
         {
           "id": "suivi-ancienne-dmitri utkin",
@@ -3737,7 +3747,7 @@
           "before": "Ancien officier du GRU, cofondateur et commandant militaire de Wagner ; mort avec Prigojine dans le crash d'avion du 23 août 2023.",
           "after": "Ancien officier du GRU, cofondateur et commandant militaire de Wagner ; mort avec Prigojine dans le crash d'avion du 23 août 2023.",
           "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (commandant).",
-          "status": "proposed",
+          "status": "accepted",
           "edit": {
             "file": "curation/entities_curation.json",
             "path": [
@@ -3754,7 +3764,8 @@
               ],
               "set": "__TODAY__"
             }
-          ]
+          ],
+          "decided": "2026-12-23"
         }
       ]
     },

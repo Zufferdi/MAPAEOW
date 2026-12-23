@@ -395,7 +395,8 @@
       "Путин"
     ],
     "notes": "Président de la Fédération de Russie depuis 2000 (à l'exception du mandat de Medvedev 2008-2012).",
-    "name_en": "Vladimir Putin"
+    "name_en": "Vladimir Putin",
+    "verifie": "2026-12-23"
   },
   "africa corps": {
     "keep": true,
@@ -512,7 +513,8 @@
       "Président Touadéra",
       "Faustin-Archange Touadéra"
     ],
-    "notes": "Président de la République centrafricaine depuis 2016, allié majeur de Wagner / Africa Corps."
+    "notes": "Président de la République centrafricaine depuis 2016, allié majeur de Wagner / Africa Corps.",
+    "verifie": "2026-12-23"
   },
   "yunus bek yevkurov": {
     "keep": true,
@@ -529,7 +531,8 @@
       "Iounous-bek Evkourov"
     ],
     "notes": "Vice-ministre russe de la Défense, principal négociateur des opérations africaines post-Prigojine.",
-    "name_en": "Yunus-Bek Yevkurov"
+    "name_en": "Yunus-Bek Yevkurov",
+    "verifie": "2026-12-23"
   },
   "haftar": {
     "keep": true,
@@ -594,7 +597,8 @@
       "African Initiative",
       "Africa Initiative"
     ],
-    "notes": "Agence de presse russe lancée en 2023, vitrine d'influence post-Wagner, basée à Moscou avec correspondants en Afrique."
+    "notes": "Agence de presse russe lancée en 2023, vitrine d'influence post-Wagner, basée à Moscou avec correspondants en Afrique.",
+    "verifie": "2026-12-23"
   },
   "rossotrudnichestvo": {
     "keep": true,
@@ -666,7 +670,8 @@
       "GRU (Russian military intelligence)"
     ],
     "notes": "Direction principale du renseignement militaire russe (Главное управление). Coordonnateur des opérations Africa Corps depuis 2023.",
-    "name_en": "GRU (Russian military intelligence)"
+    "name_en": "GRU (Russian military intelligence)",
+    "verifie": "2026-12-23"
   },
   "fsb": {
     "keep": true,
@@ -694,7 +699,8 @@
       "SVR (Foreign Intelligence Service)",
       "SVR (Service des renseignements extérieurs)",
       "the russian foreign intelligence service"
-    ]
+    ],
+    "verifie": "2026-12-23"
   },
   "excerpt": {
     "keep": false
@@ -836,7 +842,8 @@
     "keep": true,
     "type": "ORG",
     "canonical_name": "FACA",
-    "notes": "Forces armées centrafricaines, formées et encadrées par les instructeurs Wagner depuis 2018."
+    "notes": "Forces armées centrafricaines, formées et encadrées par les instructeurs Wagner depuis 2018.",
+    "verifie": "2026-12-23"
   },
   "kgb": {
     "keep": true,
@@ -1194,7 +1201,8 @@
       "Armée nationale libyenne (ANL)"
     ],
     "notes": "Armée nationale libyenne dirigée par le maréchal Khalifa Haftar, basée en Cyrénaïque. Soutenue par la Russie via Wagner depuis 2018.",
-    "name_en": "Libyan National Army (LNA)"
+    "name_en": "Libyan National Army (LNA)",
+    "verifie": "2026-12-23"
   },
   "eigs": {
     "keep": true,
@@ -1691,7 +1699,8 @@
       "Sergueï Lavrov"
     ],
     "notes": "Ministre russe des Affaires étrangères depuis 2004. Architecte officiel de la diplomatie russe en Afrique post-Wagner.",
-    "name_en": "Sergey Lavrov"
+    "name_en": "Sergey Lavrov",
+    "verifie": "2026-12-23"
   },
   "sergey naryshkin": {
     "keep": true,
@@ -3462,7 +3471,8 @@
       "Outkine"
     ],
     "deceased": "2023-08-23",
-    "name_en": "Dmitry Utkin"
+    "name_en": "Dmitry Utkin",
+    "verifie": "2026-12-23"
   },
   "saber jendoubi": {
     "keep": false,
