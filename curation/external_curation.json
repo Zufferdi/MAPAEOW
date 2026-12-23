@@ -33,6 +33,9 @@
     "wikidata": {
       "confirm": [
         "Q2862862"
+      ],
+      "reject": [
+        "Q5448115"
       ]
     }
   },
@@ -125,6 +128,9 @@
     "wikidata": {
       "confirm": [
         "Q114038008"
+      ],
+      "reject": [
+        "Q90754"
       ]
     }
   },
@@ -139,6 +145,10 @@
     "wikidata": {
       "confirm": [
         "Q22686"
+      ],
+      "reject": [
+        "Q27947481",
+        "Q3713655"
       ]
     }
   },
@@ -181,6 +191,10 @@
     "wikidata": {
       "confirm": [
         "Q42418"
+      ],
+      "reject": [
+        "Q20741368",
+        "Q122850546"
       ]
     }
   },
@@ -189,6 +203,9 @@
       "confirm": [
         "Q114341246",
         "Q134717793"
+      ],
+      "reject": [
+        "Q140701331"
       ]
     }
   },
@@ -210,6 +227,10 @@
     "wikidata": {
       "confirm": [
         "Q4089252"
+      ],
+      "reject": [
+        "Q4089250",
+        "Q4089255"
       ]
     }
   },
@@ -282,6 +303,10 @@
     "wikidata": {
       "confirm": [
         "Q113577661"
+      ],
+      "reject": [
+        "Q1141137",
+        "Q56567157"
       ]
     }
   },
@@ -330,6 +355,9 @@
     "wikidata": {
       "confirm": [
         "Q136504957"
+      ],
+      "reject": [
+        "Q114815018"
       ]
     }
   },
@@ -337,6 +365,10 @@
     "wikidata": {
       "confirm": [
         "Q681487"
+      ],
+      "reject": [
+        "Q20462522",
+        "Q24313129"
       ]
     }
   },
@@ -351,6 +383,10 @@
     "wikidata": {
       "confirm": [
         "Q135411147"
+      ],
+      "reject": [
+        "Q2407869",
+        "Q130300521"
       ]
     }
   },
@@ -365,6 +401,9 @@
     "wikidata": {
       "confirm": [
         "Q2732263"
+      ],
+      "reject": [
+        "Q200106"
       ]
     }
   },
@@ -380,6 +419,9 @@
       "confirm": [
         "Q58707",
         "Q97659094"
+      ],
+      "reject": [
+        "Q112632149"
       ]
     }
   },
@@ -415,6 +457,9 @@
     "wikidata": {
       "confirm": [
         "Q142097764"
+      ],
+      "reject": [
+        "Q51846729"
       ]
     }
   },
@@ -469,6 +514,9 @@
     "wikidata": {
       "confirm": [
         "Q11341013"
+      ],
+      "reject": [
+        "Q105763561"
       ]
     }
   },
@@ -497,6 +545,9 @@
     "wikidata": {
       "confirm": [
         "Q1549389"
+      ],
+      "reject": [
+        "Q1373250"
       ]
     }
   },
@@ -567,6 +618,9 @@
     "wikidata": {
       "confirm": [
         "Q7226114"
+      ],
+      "reject": [
+        "Q134670629"
       ]
     },
     "offshore": {
@@ -595,6 +649,10 @@
     "wikidata": {
       "confirm": [
         "Q41053"
+      ],
+      "reject": [
+        "Q16126787",
+        "Q97223481"
       ]
     }
   },
@@ -602,6 +660,9 @@
     "wikidata": {
       "confirm": [
         "Q38799"
+      ],
+      "reject": [
+        "Q22006558"
       ]
     }
   },
@@ -638,6 +699,10 @@
     "wikidata": {
       "confirm": [
         "Q135677721"
+      ],
+      "reject": [
+        "Q3491651",
+        "Q135360994"
       ]
     }
   },
@@ -659,6 +724,9 @@
     "wikidata": {
       "confirm": [
         "Q1781702"
+      ],
+      "reject": [
+        "Q128800330"
       ]
     }
   },
@@ -666,6 +734,10 @@
     "wikidata": {
       "confirm": [
         "Q117425072"
+      ],
+      "reject": [
+        "Q133728548",
+        "Q2507162"
       ]
     }
   },
@@ -743,12 +815,522 @@
         "10762",
         "56098766"
       ]
+    },
+    "wikidata": {
+      "reject": [
+        "Q901593"
+      ]
     }
   },
   "oleg petrov": {
     "offshore": {
       "confirm": [
         "56001057"
+      ],
+      "reject": [
+        "240104998"
+      ]
+    },
+    "wikidata": {
+      "reject": [
+        "Q59702",
+        "Q7086112",
+        "Q79256628"
+      ]
+    }
+  },
+  "service k llc": {
+    "war": {
+      "reject": [
+        "NK-gfdL2PPoAwnv9ySBvSiz77"
+      ]
+    }
+  },
+  "ritm llc": {
+    "war": {
+      "reject": [
+        "NK-jRkwXc54TgLALuhHovxEtp"
+      ]
+    }
+  },
+  "evgeny sidorov": {
+    "war": {
+      "reject": [
+        "NK-XWi7irxyvt7XnhMMax9s3t"
+      ]
+    },
+    "wikidata": {
+      "reject": [
+        "Q107319655",
+        "Q4418846",
+        "Q102212492"
+      ]
+    }
+  },
+  "russian house": {
+    "wikidata": {
+      "reject": [
+        "Q2177146",
+        "Q29890450"
+      ]
+    },
+    "offshore": {
+      "reject": [
+        "55049165"
+      ]
+    }
+  },
+  "valery zakharov": {
+    "wikidata": {
+      "reject": [
+        "Q29865097",
+        "Q86662276"
+      ]
+    },
+    "offshore": {
+      "reject": [
+        "56025562"
+      ]
+    }
+  },
+  "gatia": {
+    "wikidata": {
+      "reject": [
+        "Q17629446",
+        "Q60437475"
+      ]
+    }
+  },
+  "ivan maslov": {
+    "wikidata": {
+      "reject": [
+        "Q4177517",
+        "Q4284006",
+        "Q87721920"
+      ]
+    }
+  },
+  "alabuga start": {
+    "wikidata": {
+      "reject": [
+        "Q135413159"
+      ]
+    }
+  },
+  "m-invest": {
+    "wikidata": {
+      "reject": [
+        "Q134661735"
+      ]
+    },
+    "offshore": {
+      "reject": [
+        "10041805",
+        "55025339",
+        "56080582"
+      ]
+    }
+  },
+  "denis pavlov": {
+    "wikidata": {
+      "reject": [
+        "Q5257456",
+        "Q21857141",
+        "Q136619024"
+      ]
+    }
+  },
+  "bancroft": {
+    "wikidata": {
+      "reject": [
+        "Q2460565",
+        "Q623473"
+      ]
+    }
+  },
+  "alexander ivanov": {
+    "wikidata": {
+      "reject": [
+        "Q17198200",
+        "Q2118320",
+        "Q21518120"
+      ]
+    },
+    "offshore": {
+      "reject": [
+        "56058019",
+        "240053545",
+        "240131836"
+      ]
+    }
+  },
+  "globus": {
+    "wikidata": {
+      "reject": [
+        "Q71072288",
+        "Q457503",
+        "Q683505"
+      ]
+    }
+  },
+  "andrey andreev": {
+    "wikidata": {
+      "reject": [
+        "Q501746",
+        "Q2846781",
+        "Q104498463"
+      ]
+    },
+    "offshore": {
+      "reject": [
+        "20723"
+      ]
+    }
+  },
+  "mikhaïl prudnikov": {
+    "wikidata": {
+      "reject": [
+        "Q104051046",
+        "Q49103765",
+        "Q4382465"
+      ]
+    }
+  },
+  "yana nikitina": {
+    "wikidata": {
+      "reject": [
+        "Q18405867"
+      ]
+    }
+  },
+  "aliou tounkara": {
+    "wikidata": {
+      "reject": [
+        "Q109491890"
+      ]
+    }
+  },
+  "pravda": {
+    "wikidata": {
+      "reject": [
+        "Q124709119"
+      ]
+    }
+  },
+  "dmitry filatov": {
+    "wikidata": {
+      "reject": [
+        "Q19957781",
+        "Q42161357",
+        "Q21142467"
+      ]
+    },
+    "offshore": {
+      "reject": [
+        "27886",
+        "2552"
+      ]
+    }
+  },
+  "arus": {
+    "wikidata": {
+      "reject": [
+        "Q12472564",
+        "Q25637877"
+      ]
+    }
+  },
+  "samifin": {
+    "wikidata": {
+      "reject": [
+        "Q7409430"
+      ]
+    }
+  },
+  "roman medvedev": {
+    "wikidata": {
+      "reject": [
+        "Q4287316",
+        "Q3940517"
+      ]
+    }
+  },
+  "dmitry faddeev": {
+    "wikidata": {
+      "reject": [
+        "Q1232555"
+      ]
+    }
+  },
+  "ilya savelyev": {
+    "wikidata": {
+      "reject": [
+        "Q6001505"
+      ]
+    }
+  },
+  "svetlana petrova": {
+    "wikidata": {
+      "reject": [
+        "Q98035706",
+        "Q27914357",
+        "Q134382018"
+      ]
+    },
+    "offshore": {
+      "reject": [
+        "240054661"
+      ]
+    }
+  },
+  "alexander prokhorov": {
+    "wikidata": {
+      "reject": [
+        "Q83552",
+        "Q88019471",
+        "Q4382122"
+      ]
+    }
+  },
+  "leonid isaev": {
+    "wikidata": {
+      "reject": [
+        "Q12075017",
+        "Q4203554"
+      ]
+    }
+  },
+  "danon eric": {
+    "wikidata": {
+      "reject": [
+        "Q3591062"
+      ]
+    }
+  },
+  "tatiana rakitina": {
+    "wikidata": {
+      "reject": [
+        "Q89744995"
+      ]
+    }
+  },
+  "maria tikhonova": {
+    "wikidata": {
+      "reject": [
+        "Q95966250",
+        "Q65203329"
+      ]
+    }
+  },
+  "norinco": {
+    "wikidata": {
+      "reject": [
+        "Q1538336"
+      ]
+    }
+  },
+  "xu peng xu peng": {
+    "wikidata": {
+      "reject": [
+        "Q20063345",
+        "Q27989794",
+        "Q38800240"
+      ]
+    },
+    "offshore": {
+      "reject": [
+        "12091577",
+        "12186961",
+        "12194436"
+      ]
+    }
+  },
+  "dimtri muraviev": {
+    "wikidata": {
+      "reject": [
+        "Q63895667"
+      ]
+    }
+  },
+  "oleg barabanov": {
+    "wikidata": {
+      "reject": [
+        "Q4077569"
+      ]
+    },
+    "offshore": {
+      "reject": [
+        "31272"
+      ]
+    }
+  },
+  "andrey gromov": {
+    "wikidata": {
+      "reject": [
+        "Q2783327",
+        "Q4150189",
+        "Q85350461"
+      ]
+    },
+    "offshore": {
+      "reject": [
+        "18604"
+      ]
+    }
+  },
+  "pavel korolev": {
+    "wikidata": {
+      "reject": [
+        "Q12549877",
+        "Q12269937",
+        "Q133301680"
+      ]
+    }
+  },
+  "dmitri efimov": {
+    "wikidata": {
+      "reject": [
+        "Q4177379",
+        "Q19908916"
+      ]
+    }
+  },
+  "anna sergeyeva": {
+    "wikidata": {
+      "reject": [
+        "Q47471227",
+        "Q4416861",
+        "Q139470992"
+      ]
+    }
+  },
+  "vladimir baibakov": {
+    "wikidata": {
+      "reject": [
+        "Q124314082"
+      ]
+    }
+  },
+  "alexandre zolotov": {
+    "wikidata": {
+      "reject": [
+        "Q15067127"
+      ]
+    }
+  },
+  "vladimir alekseev": {
+    "wikidata": {
+      "reject": [
+        "Q4061637",
+        "Q102379705",
+        "Q126726918"
+      ]
+    }
+  },
+  "synthesia": {
+    "wikidata": {
+      "reject": [
+        "Q117322900",
+        "Q12057983"
+      ]
+    }
+  },
+  "viktor popov": {
+    "wikidata": {
+      "reject": [
+        "Q4372441",
+        "Q104253068",
+        "Q4372438"
+      ]
+    },
+    "offshore": {
+      "reject": [
+        "56003678",
+        "240220723",
+        "240220490"
+      ]
+    }
+  },
+  "melanie zimmerman": {
+    "wikidata": {
+      "reject": [
+        "Q1919020"
+      ]
+    }
+  },
+  "sitronics": {
+    "wikidata": {
+      "reject": [
+        "Q1022148"
+      ]
+    }
+  },
+  "sergey lavrov": {
+    "offshore": {
+      "reject": [
+        "12106176"
+      ]
+    }
+  },
+  "midas resources": {
+    "offshore": {
+      "reject": [
+        "10214442",
+        "20150083"
+      ]
+    }
+  },
+  "andrey ivanov": {
+    "offshore": {
+      "reject": [
+        "22997",
+        "2220",
+        "7296"
+      ]
+    }
+  },
+  "concord management consulting llc": {
+    "offshore": {
+      "reject": [
+        "10062992",
+        "12200016"
+      ]
+    }
+  },
+  "parade international": {
+    "offshore": {
+      "reject": [
+        "20043640"
+      ]
+    }
+  },
+  "gr group": {
+    "offshore": {
+      "reject": [
+        "10042217"
+      ]
+    }
+  },
+  "bss holding": {
+    "offshore": {
+      "reject": [
+        "20155769"
+      ]
+    }
+  },
+  "mohamed abdulsalam": {
+    "offshore": {
+      "reject": [
+        "56065781"
+      ]
+    }
+  },
+  "ahmed mohamed yahya hamed": {
+    "offshore": {
+      "reject": [
+        "12040074",
+        "12128860",
+        "12132983"
       ]
     }
   }

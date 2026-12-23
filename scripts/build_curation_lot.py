@@ -60,6 +60,30 @@ def describe(src, m):
     return " — ".join(b for b in bits if b)
 
 
+def reconcile(cor) -> int:
+    """Décisions déjà prises sur la page mais pas reportées dans la curation (page en cache,
+    enregistrement interrompu) : on reporte les ajouts « Même entité » / « Homonyme ».
+    Seules les opérations « add » (sans effet si déjà faites) sont rejouées."""
+    files, fixed = {}, 0
+    for lot in cor.get("lots", {}).values():
+        for p in lot.get("proposals", []):
+            ops = p.get("ops") if p.get("status") == "accepted" else p.get("ops_refuse") if p.get("status") == "refused" else None
+            for op in ops or []:
+                if "add" not in op:
+                    continue
+                doc = files.setdefault(op["file"], load(op["file"], {}))
+                node = doc
+                for k in op["path"][:-1]:
+                    node = node.setdefault(k, {})
+                lst = node.setdefault(op["path"][-1], [])
+                if op["add"] not in lst:
+                    lst.append(op["add"])
+                    fixed += 1
+    for path, doc in files.items():
+        Path(path).write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    return fixed
+
+
 def main() -> int:
     today = date.today().isoformat()
     ents = {e["key"]: e for e in load("data/entities.json", {}).get("entities", [])}
@@ -67,6 +91,9 @@ def main() -> int:
     sanc = load("data/sanctions.json", {}).get("entities", {})
     cor = load(CORRECTIONS, {"_doc": "", "lots": {}})
     known = {p["id"] for lot in cor.get("lots", {}).values() for p in lot.get("proposals", [])}
+    n_fixed = reconcile(cor)
+    if n_fixed:
+        print(f"[curation] {n_fixed} décision(s) de la page reportée(s) dans la curation")
 
     props = []
 

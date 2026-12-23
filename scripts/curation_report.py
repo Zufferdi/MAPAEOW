@@ -61,7 +61,7 @@ def main() -> int:
         old_ids = {p["id"] for p in previous.get("places", [])}
         new_places = [p for p in data.get("places", []) if p["id"] not in old_ids]
 
-    total = len(no_note) + n + len(unclassed) + n_rel + len(empty_pdfs)   # les nouveaux lieux vont en commentaire
+    total = None   # calculé plus bas (propositions en attente comprises)
     lines = [
         "Liste mise à jour automatiquement après chaque run de **Update map data**. "
         "Le ticket se ferme tout seul quand il n'y a plus rien à faire.",
@@ -85,14 +85,35 @@ def main() -> int:
         lines.append("Rien à faire.")
     lines.append("")
 
-    lines.append(f"## Correspondances de sanctions à vérifier ({n})")
-    if n:
-        lines.append(f"Détail dans [`revue/sanctions_review.md`]({REPO_URL}/blob/main/revue/sanctions_review.md). "
-                     "Après vérification (date de naissance, fonctions, pays), noter l'id dans "
-                     "`curation/sanctions_curation.json` → `confirm` ou `reject`. Une correspondance non confirmée "
-                     "n'est jamais affichée.")
+    # Propositions en attente sur corriger.html (corrections, correspondances, fiches à relire, noms)
+    cor = load("curation/corrections.json") or {}
+    pending = [(name, sum(1 for p in lot.get("proposals", []) if p.get("status") == "proposed"))
+               for name, lot in (cor.get("lots") or {}).items()]
+    pending = [(name, k) for name, k in pending if k]
+    n_pending = sum(k for _, k in pending)
+    KIND = {"verifier": "correspondances (sanctions, Wikidata, War & Sanctions, Offshore Leaks)",
+            "suivi": "fiches à relire", "noms": "noms français / anglais", "audit": "corrections d'audit"}
+    lines.append(f"## À trancher sur la page de correction ({n_pending})")
+    if pending:
+        lines.append(f"Sur [corriger.html]({SITE_URL}/corriger.html), choisir le lot, puis cliquer pour chaque "
+                     "proposition (un seul enregistrement à la fin).")
+        lines.append("")
+        for name, k in pending:
+            kind = next((v for pre, v in KIND.items() if name.startswith(pre)), "")
+            lines.append(f"- lot `{name}` : {k}" + (f" — {kind}" if kind else ""))
     else:
         lines.append("Rien à faire.")
+    # Ne compte que les correspondances pas encore tranchées dans la curation (le relevé du mardi
+    # met data/sanctions.json à jour ; entre-temps, une décision prise sur la page compte déjà)
+    scur = load("curation/sanctions_curation.json") or {}
+    decided = {i for v in scur.values() if isinstance(v, dict) for i in (v.get("confirm") or []) + (v.get("reject") or [])}
+    n = sum(1 for v in (sanctions.get("entities") or {}).values()
+            if isinstance(v, dict) and v.get("status") == "candidate"
+            for m in v.get("matches", []) if (m.get("os_id") or m.get("id")) not in decided)
+    if n:
+        lines.append("")
+        lines.append(f"{n} correspondance(s) de sanctions encore non tranchée(s) : elles arrivent dans le prochain lot "
+                     "« verifier-… » (une correspondance non confirmée n'est jamais affichée).")
     lines.append("")
 
     lines.append(f"## Relations à valider ({n_rel})")
@@ -150,6 +171,7 @@ def main() -> int:
                                 f"{', '.join(ch.get('lists', [])) or '—'}")
     Path(args.places_out).write_text("\n".join(places_lines), "utf-8")
 
+    total = len(no_note) + n_pending + len(unclassed) + n_rel + len(empty_pdfs)   # nouveaux lieux : en commentaire
     Path(args.out).write_text("\n".join(lines), "utf-8")
     print(f"{total} point(s) à traiter : {len(no_note)} entités sans note, {n} sanctions à vérifier, "
           f"{len(unclassed)} articles non classés, {n_rel} relations à valider ; {len(new_places)} nouveaux lieux")
