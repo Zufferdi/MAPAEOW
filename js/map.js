@@ -892,16 +892,28 @@ function renderGold() {
       color: '#f2c14e', weight: w, opacity: 0.75, className: 'gold-flow', interactive: true,
     });
     const tons = f.kg ? ` · ${(f.kg / 1000).toLocaleString(CURRENT_LANG === 'en' ? 'en-GB' : 'fr-FR', { maximumFractionDigits: 1 })} t` : '';
+    // Qualité de la déclaration : poids absent, ou prix au kilo hors de la fourchette plausible de l'or
+    const perKg = f.kg ? f.usd / f.kg : 0;
+    const warn = !f.kg ? t('gold_no_weight') : (perKg < 20000 || perKg > 150000) ? t('gold_odd_weight') : '';
     line.bindTooltip(`<strong>${escapeHtml(name(f.from))} → ${escapeHtml(name(f.to))}</strong>
       <div class="meta">${f.year} : ${fmtUsd(f.usd)}${tons}</div>
+      ${warn ? `<div class="meta gold-warn">⚠ ${escapeHtml(warn)}</div>` : ''}
       <div class="meta">${t(f.reported_by === 'exporter' ? 'gold_by_exporter' : 'gold_by_importer')}</div>`, { sticky: true });
     line.addTo(goldLayer);
   }
   if (legend) {
     legend.style.display = '';
     const total = flows.reduce((s, f) => s + f.usd, 0);
+    // Année incomplète : nettement moins de flux déclarés que d'habitude (déclarations en retard)
+    const counts = {};
+    GOLD.flows.forEach(f => { counts[f.year] = (counts[f.year] || 0) + 1; });
+    const ns = Object.values(counts).sort((x, y) => x - y);
+    const median = ns.length ? ns[Math.floor(ns.length / 2)] : 0;
+    const partial = median && (counts[year] || 0) < 0.6 * median;
     document.getElementById('legend-gold-text').innerHTML =
-      `${t('gold_year')} ${year} · ${fmtUsd(total)} ${t('gold_total')}<div class="legend-gold-note">${escapeHtml(t('gold_note'))}</div>`;
+      `${t('gold_year')} ${year} · ${fmtUsd(total)} ${t('gold_total')}`
+      + (partial ? `<div class="legend-gold-note gold-warn">⚠ ${escapeHtml(t('gold_partial'))}</div>` : '')
+      + `<div class="legend-gold-note">${escapeHtml(t('gold_note'))}</div>`;
   }
 }
 

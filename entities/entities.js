@@ -17,6 +17,17 @@ const state = {
   selectedKey: null,
 };
 
+// Listes reprises par OpenSanctions qui ne sont pas des sanctions au sens juridique
+const OTHER_LIST_RE = /Screening List|End User|Entity List|Commodities|Denied Persons|Military|ESMA|Disqualified|Kleptocracy|Visa Restrictions|Blacklist|Terror|Exclusion|Politically Exposed|FinCEN|Investment Bans|Sanctions Map|War and Sanctions/i;
+const isOtherList = d => OTHER_LIST_RE.test(d);
+function fmtDeathDate(iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  if (!m) return String(y);
+  try {
+    return new Date(Date.UTC(y, m - 1, d || 1)).toLocaleDateString(LANG === 'en' ? 'en-GB' : 'fr-FR',
+      d ? { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' } : { month: 'long', year: 'numeric', timeZone: 'UTC' });
+  } catch (_) { return iso; }
+}
 let sanctionsByKey = {};       // ../data/sanctions.json, uniquement status=confirmed
 let delistedByKey = {};        // status=delisted : plus sur aucune liste (sanction levée)
 let sanctionsMeta = {};
@@ -392,7 +403,7 @@ function renderList(entities) {
     return `<div class="entity-row${isSelected ? ' selected' : ''}" data-key="${escapeHtml(e.key)}">
       <div class="entity-type-badge ${typeClass}" title="${e.type}">${typeLetter}</div>
       <div class="entity-main">
-        <div class="entity-name">${escapeHtml(displayName(e))}</div>
+        <div class="entity-name">${escapeHtml(displayName(e))}${e.deceased ? ' <span class="deceased-mark" title="' + (LANG === 'en' ? 'Deceased' : 'Décédé(e)') + '">†</span>' : ''}</div>
         <div class="entity-meta">
           <span>${e.type === 'PERSON' ? u('person') : u('org')}</span>
           ${e.first_seen ? `<span>${e.first_seen.slice(0,4)}${e.last_seen && e.last_seen.slice(0,4) !== e.first_seen.slice(0,4) ? '–' + e.last_seen.slice(0,4) : ''}</span>` : ''}
@@ -454,6 +465,7 @@ function renderDetail() {
     <div class="detail-inner">
       <div class="detail-eyebrow">${ent.type === 'PERSON' ? u('person') : u('org')}</div>
       <h1 class="detail-name">${escapeHtml(displayName(ent))}</h1>
+      ${ent.deceased ? `<div class="detail-deceased">† ${LANG === 'en' ? 'Died' : 'Décédé(e) le'} ${escapeHtml(fmtDeathDate(ent.deceased))}</div>` : ''}
 
       <div class="detail-stats">
         <div>
@@ -523,7 +535,14 @@ function renderDetail() {
             ${sanc.matches.map(m => `
               <a class="sanction-card" href="${escapeHtml(m.url)}" target="_blank" rel="noopener">
                 <div class="sanction-card-name">${escapeHtml(m.name)}</div>
-                <div class="sanction-card-lists">${(m.datasets || []).map(escapeHtml).join('<br>')}</div>
+                ${(() => {
+                  // Listes de sanctions proprement dites, puis listes sans portée de sanction
+                  // (contrôle des exportations, filtrage, listes antiterroristes ou de vigilance)
+                  const ds = m.datasets || [];
+                  const off = ds.filter(d => !isOtherList(d)), oth = ds.filter(isOtherList);
+                  return `<div class="sanction-card-lists">${off.map(escapeHtml).join('<br>') || '—'}</div>`
+                    + (oth.length ? `<div class="sanction-card-other"><span>${en ? 'Other lists (export control, screening, watch lists)' : 'Autres listes (contrôle des exportations, filtrage, vigilance)'}</span>${oth.map(escapeHtml).join('<br>')}</div>` : '');
+                })()}
               </a>`).join('')}
           </div>
           ${sanc.note_public ? `<div class="sanction-note">${escapeHtml(sanc.note_public)}</div>` : ''}

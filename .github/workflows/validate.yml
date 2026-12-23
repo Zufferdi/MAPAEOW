@@ -45,8 +45,8 @@ jobs:
           python - <<'PY'
           import json, re, sys
           errs = []
-          for name, allowed in [("curation/entities_curation.json", {"keep", "aliases", "canonical_name", "name_en", "type", "notes", "_motif", "homonyms", "detect"}),
-                                ("curation/sanctions_curation.json", {"confirm", "reject", "note"})]:
+          for name, allowed in [("curation/entities_curation.json", {"keep", "aliases", "canonical_name", "name_en", "type", "notes", "_motif", "homonyms", "detect", "deceased", "note_retrait"}),
+                                ("curation/sanctions_curation.json", {"confirm", "reject", "note", "note_public"})]:
               data = json.load(open(name, encoding="utf-8"))
               for key, val in data.items():
                   if key.startswith("_"):
@@ -92,6 +92,19 @@ jobs:
                   errs.append(f"curation/relations.json › {rid} : start après end")
               if not r.get("evidence"):
                   errs.append(f"curation/relations.json › {rid} : passage (evidence) manquant")
+          # Corrections à valider (corriger.html) : fichiers visés existants, statuts connus
+          import os
+          cor = json.load(open("curation/corrections.json", encoding="utf-8")) if os.path.exists("curation/corrections.json") else {"lots": {}}
+          for lot, L in cor.get("lots", {}).items():
+              for p in L.get("proposals", []):
+                  if p.get("status") not in ("proposed", "accepted", "refused"):
+                      errs.append(f"curation/corrections.json › {lot}/{p.get('id')} : statut inconnu")
+                  for op in p.get("ops", []):
+                      if not os.path.exists(op.get("file", "")):
+                          errs.append(f"curation/corrections.json › {lot}/{p.get('id')} : fichier {op.get('file')!r} introuvable")
+          for k, v in json.load(open("curation/entities_curation.json", encoding="utf-8")).items():
+              if isinstance(v, dict) and v.get("deceased") and not re.match(r"^(19|20)\d\d(-\d\d(-\d\d)?)?$", str(v["deceased"])):
+                  errs.append(f"curation/entities_curation.json › {k!r} : deceased doit être AAAA, AAAA-MM ou AAAA-MM-JJ")
           print("\n".join(errs) or "Curation cohérente.")
           sys.exit(1 if errs else 0)
           PY
