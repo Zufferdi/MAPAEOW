@@ -147,7 +147,13 @@ versions sont regroupées sous « Autres versions ».
 
 ### Index des entités
 
-Le lien **Entités** ouvre l'index des personnes et organisations citées : note
+Le lien **Entités** ouvre l'index des personnes et organisations citées. Chaque fiche
+commence par une **fiche d'identité** : nom en français et en anglais, nom d'origine
+(cyrillique), alias connus ; pour les personnes publiques, naissance, nationalité,
+profession et fonctions ; pour les organisations, nature, création, siège, site web et
+logo (source Wikidata, indiquée à chaque ligne) ; puis les rôles établis par les enquêtes.
+Les sections suivantes se **déroulent d'un clic** (« Tout déplier » pour tout voir) :
+note
 éditoriale, enquêtes, lieux associés, sanctions vérifiées (source OpenSanctions,
 avec les sanctions levées), et **relations établies par les enquêtes**, chacune
 avec le passage qui la fonde et ses dates. Le menu « Situation en <année> »
@@ -156,8 +162,11 @@ la base au format FollowTheMoney (Aleph, OpenSanctions).
 
 - **Tri** : plus citées, alphabétique, plus récentes, sanctionnées d'abord, plus de
   relations ; filtre **« Avec relations »**.
-- **Imprimer / PDF** : la fiche s'imprime ou s'enregistre en PDF (passages sources
-  dépliés, adresse et date en pied de page).
+- **Imprimer / PDF** : la fiche s'imprime ou s'enregistre en PDF, toutes sections et
+  passages sources dépliés, adresse et date en pied de page.
+- **Langue** : en anglais, la fiche montre les versions anglaises des enquêtes (et les
+  noms sous leur forme anglaise : Dmitry Utkin) ; en français, les versions françaises
+  (Dmitri Outkine).
 - **Données (FtM)** : la fiche seule au format FollowTheMoney — l'acteur, ses
   relations validées, les entités et enquêtes liées — à importer dans Aleph.
 

@@ -30,7 +30,15 @@ MAPAEOW/
 │   ├── match_egrul.py          # Registre russe des sociétés (EGRUL, API OpenSanctions, clé requise)
 │   ├── build_un_sources.py     # Rapports des groupes d'experts de l'ONU → sources/onu-*.json
 │   ├── fetch_gold.py           # Flux d'or UN Comtrade → data/or.json (couche « Or »)
+│   ├── fetch_ucdp.py           # Incidents armés UCDP → data/ucdp.json (couche « Incidents »)
+│   ├── build_profiles.py       # Fiches d'identité Wikidata → data/profiles.json (en-tête des fiches)
+│   ├── build_curation_lot.py   # Correspondances à vérifier → lot « verifier-… » de corriger.html
+│   ├── check_freshness.py      # Fiches à relire (Wikidata, nouvelles enquêtes, notes anciennes) → lot « suivi-… »
+│   ├── propose_names.py        # Noms russes FR / EN des nouvelles personnes → lot « noms-… »
+│   ├── build_corrections.py    # Lot de corrections à partir de fichiers corrigés (audits)
+│   ├── check_data.py           # Contrôles de cohérence → revue/controles.md
 │   ├── curation_report.py      # Ticket GitHub « Curation à faire »
+│   ├── curation_reminder.py    # Rappel de curation toutes les deux semaines (corps du ticket)
 │   ├── build_share_pages.py    # partage/<lieu>.html (aperçu « Lieu — N enquêtes »)
 │   ├── build_status.py         # data/etat.json pour etat.html
 │   └── build_book_source.py    # Livre « La Méthode Wagner » → sources/ (sur un poste de l'équipe)
@@ -46,20 +54,24 @@ MAPAEOW/
 │   ├── translations.json       # Paires de traductions et republications imposées
 │   ├── article_categories.json # Catégorie des enquêtes restées « Non classé »
 │   ├── reports_skip.json       # Rapports PDF à ne pas lire (pas AEOW / INPACT)
+│   ├── corrections.json        # Lots de propositions à trancher sur corriger.html (avec leurs décisions)
 │   ├── reperes.json            # Repères de la frise (mutinerie, mort de Prigojine, coups d'État…)
 │   └── visites.json            # Visites guidées par thème (étapes et légendes FR / EN)
 │
 ├── data/                       # Généré par le workflow (ne pas éditer)
 │   ├── data.json, entities.json, place_summaries.json, entity_summaries.json
-│   ├── sanctions.json, sanctions_history.json
+│   ├── sanctions.json, sanctions_history.json, external.json, egrul.json
+│   ├── profiles.json, ucdp.json, or.json, pays.json
 │   └── etat.json               # Compteurs de la page etat.html
 ├── revue/                      # Listes de revue générées : relations_review.md, sanctions_review.md
 ├── export/                     # Export FollowTheMoney (Aleph, OpenSanctions)
 ├── sources/                    # Données dérivées du livre (sans son texte)
 ├── rapports/                   # PDF déposés à la main quand Drive refuse le téléchargement
-├── docs/                       # USAGE.md (mode d'emploi), ACTUALISER.md
+├── docs/                       # USAGE.md (mode d'emploi), ACTUALISER.md, TECHNIQUE.md, CHANTIERS.md
+├── tests/                      # smoke.py : chaque page s'ouvre sans erreur (lancé par validate.yml)
 ├── cache/                      # articles.json, reports.json (PDF), geocode.json, translations_en.json, archives.json
-└── .github/workflows/          # update-data.yml (lundi au jeudi, à la demande, après une modification), validate.yml (données + test des pages)
+└── .github/workflows/          # update-data.yml (lundi au jeudi, à la demande, après une modification),
+                                # validate.yml (données + test des pages), rappel-curation.yml (un jeudi sur deux)
 ```
 
 La carte reste volontairement **sans outil de build** (pas de bundler, pas de framework) :
@@ -494,4 +506,49 @@ provisoire (Candidate) pour les mois qu'elle ne couvre pas encore. Ne sont gard�
 forces russes. `data/ucdp.json` ne contient que les données d'événement (date, lieu, camps,
 morts estimés, type de violence), pas le texte des sources. Couche « Incidents » du menu
 Couches, filtrée par la frise ; jeton dans le secret `UCDP_TOKEN`.
+
+## Fiches de l'index
+
+En tête de chaque fiche, une fiche d'identité : nom dans l'autre langue, nom d'origine, alias,
+puis, pour les entités reliées à une fiche Wikidata confirmée à la main, naissance, décès,
+nationalité, profession, fonctions (personnes) ou nature, création, siège, site web, logo,
+fondateurs, dirigeants (organisations) — `scripts/build_profiles.py`, relevé du mardi, cache
+`cache/profiles_wd.json` de 30 jours. S'y ajoutent les rôles établis par les enquêtes (relations
+validées) et l'immatriculation (registre russe). Pas de photo de personne. Les autres sections
+(sanctions, chronologie, réseau, relations, lieux, entités, enquêtes) sont repliables ; le choix
+est retenu dans le navigateur, tout se déplie à l'impression. Les enquêtes s'affichent dans la
+langue de la page (une enquête et sa traduction ne comptent qu'une fois).
+
+## Page de correction et lots
+
+`corriger.html` lit `curation/corrections.json` : des lots de propositions (avant, après, raison,
+opérations à appliquer). Accepter applique les opérations ; un refus peut aussi en appliquer
+(`ops_refuse`, ex. homonyme écarté). Tout est enregistré en un seul commit (API Git de GitHub,
+clé du navigateur). Lots produits automatiquement :
+
+| Lot | Script | Quand |
+|---|---|---|
+| `verifier-…` | `build_curation_lot.py` (sanctions, Wikidata, War & Sanctions, registre russe, Offshore Leaks) | à chaque relevé |
+| `suivi-…` | `check_freshness.py` (décès / fonctions Wikidata, nouvelles enquêtes, notes anciennes) | jeudi |
+| `noms-…` | `propose_names.py` (formes françaises et anglaises des noms russes) | à chaque relevé |
+
+Un lot du même jour est complété, jamais remplacé ; une proposition déjà tranchée n'est jamais
+reproposée ; `build_curation_lot.py` rejoue les décisions qui n'auraient pas atteint la curation
+(page restée en cache). Les lots tranchés depuis plus de 60 jours partent dans
+`cache/corrections_archive.json`. Une note acceptée ou corrigée reçoit sa date de relecture
+(`verifie`), et son résumé IA est refait au passage suivant.
+
+## Rappel de curation
+
+`.github/workflows/rappel-curation.yml`, un jeudi sur deux à 05:17 UTC (jeudi soir aux Samoa) :
+ouvre un ticket « Curation du … » assigné au propriétaire du dépôt (e-mail GitHub) avec chaque
+lot en attente et son lien direct (`corriger.html?lot=…`), et ferme le rappel précédent. Rien à
+trancher → pas de ticket. Lancement manuel possible pour tester.
+
+## Publication
+
+Un relevé part du dernier état de `main`. Si `main` change pendant le relevé (décision
+enregistrée sur une page), le commit est rejoué par-dessus ; en cas de conflit, rien n'est
+poussé et le relevé lancé par ce changement republie tout. Relevés à 03:23 UTC, créneau de
+rattrapage à 15:41 UTC si celui du matin a manqué (`cache/releves.json`).
 
