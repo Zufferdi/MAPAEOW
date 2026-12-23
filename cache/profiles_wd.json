@@ -1,0 +1,8634 @@
+{
+"items": {
+"Q100152366": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Садио Камара"
+},
+"descr": {
+"fr": "militaire et homme politique malien",
+"en": "Malian military officer (1979—2026)"
+},
+"native": "Садио Камара",
+"born": "1979-03-22",
+"died": "2026-04-25",
+"refs": {
+"birth_place": [
+{
+"id": "Q771251"
+}
+],
+"death_place": [
+{
+"id": "Q771251"
+}
+],
+"citizenship": [
+{
+"id": "Q912"
+}
+],
+"occupation": [
+{
+"id": "Q189290"
+},
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q98915482",
+"start": "2020-10-05",
+"end": "2021-05-24"
+},
+{
+"id": "Q98915482",
+"start": "2021-06-11",
+"end": "2024-11-20"
+}
+],
+"party": [
+{
+"id": "Q98479245"
+}
+]
+}
+},
+"Q100742758": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Andrei Averianov",
+"ru": "Андрей Аверьянов",
+"fr": "Andreï Averianov"
+},
+"descr": {
+"fr": "militaire russe",
+"en": "Russian intelligence officer"
+},
+"native": "Андрей Аверьянов",
+"born": "1970",
+"died": "2025-12-19",
+"refs": {
+"birth_place": [
+{
+"id": "Q23438"
+}
+],
+"citizenship": [
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q189290"
+}
+],
+"employer": [
+{
+"id": "Q115782"
+}
+]
+}
+},
+"Q104419": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Joseph Kony",
+"en": "Joseph Kony",
+"ru": "Джозеф Кони"
+},
+"descr": {
+"fr": "chef de guerre ougandais",
+"en": "Ugandan Leader of the Lord's Resistance Army"
+},
+"native": "Джозеф Кони",
+"born": "1961",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q581379"
+}
+],
+"citizenship": [
+{
+"id": "Q1036"
+}
+],
+"occupation": [
+{
+"id": "Q12414919"
+},
+{
+"id": "Q220098"
+},
+{
+"id": "Q82955"
+},
+{
+"id": "Q47064"
+},
+{
+"id": "Q1780020"
+}
+]
+}
+},
+"Q105883759": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Guy Marius Sagna",
+"fr": "Guy Marius Sagna"
+},
+"descr": {
+"fr": "homme politique sénégalais",
+"en": "Senegalese politician"
+},
+"born": "1975-01-15",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q3718"
+}
+],
+"citizenship": [
+{
+"id": "Q1041"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q1055894"
+}
+],
+"party": [
+{
+"id": "Q105822525"
+}
+]
+}
+},
+"Q106145090": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Alexander Zingman",
+"ru": "Александр Владимирович Зингман"
+},
+"descr": {
+"fr": "",
+"en": ""
+},
+"native": "Александр Владимирович Зингман",
+"born": "1966-11-26",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q2280"
+}
+],
+"occupation": [
+{
+"id": "Q43845"
+}
+]
+}
+},
+"Q106463630": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Emile Parfait Simb",
+"fr": "Emile Parfait Simb"
+},
+"descr": {
+"fr": "informaticien, entrepreneur et crypto investisseur Camerounais",
+"en": ""
+},
+"born": "1983-03-01",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q1009"
+}
+],
+"occupation": [
+{
+"id": "Q131524"
+}
+]
+}
+},
+"Q107586452": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Yan Petrovsky",
+"ru": "Ян Игоревич Петровский",
+"fr": "Ian Petrovski"
+},
+"descr": {
+"fr": "néonazi russo-norvégien",
+"en": "Russian-Norwegian neo-Nazi war criminal"
+},
+"native": "Ян Игоревич Петровский",
+"born": "1987-01-01",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q6576"
+}
+],
+"citizenship": [
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q178197"
+}
+],
+"member_of": [
+{
+"id": "Q113391513"
+},
+{
+"id": "Q31886605"
+}
+]
+}
+},
+"Q110892169": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Siteny Randrianasoloniaiko",
+"en": "Siteny Randrianasoloniaiko",
+"ru": "Ситени Рандрианасулуниайку"
+},
+"descr": {
+"fr": "homme politique malgache",
+"en": "Malagasy politician"
+},
+"native": "Ситени Рандрианасулуниайку",
+"born": "1972-07-27",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q824043"
+}
+],
+"citizenship": [
+{
+"id": "Q1019"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+}
+],
+"employer": [
+{
+"id": "Q3606247"
+},
+{
+"id": "Q1191347"
+},
+{
+"id": "Q2985582"
+}
+]
+}
+},
+"Q111080021": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Yulia Afanasieva"
+},
+"descr": {
+"fr": "",
+"en": "Russian lobbyist"
+},
+"born": "1988-02-24",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q11986654"
+}
+]
+}
+},
+"Q112075014": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Léopold Mboli Fatran",
+"fr": "Léopold Mboli Fatran"
+},
+"descr": {
+"fr": "homme politique centrafricain",
+"en": "Central African politician"
+},
+"born": "",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q929"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q83307"
+}
+],
+"positions": [
+{
+"id": "Q112075015",
+"start": "",
+"end": ""
+},
+{
+"id": "Q112062121",
+"start": "",
+"end": ""
+},
+{
+"id": "Q112062121",
+"start": "",
+"end": ""
+},
+{
+"id": "Q112062121",
+"start": "",
+"end": ""
+}
+]
+}
+},
+"Q112080021": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Henri Wanzet Linguissara",
+"fr": "Henri Wanzet Linguissara"
+},
+"descr": {
+"fr": "homme politique centrafricain",
+"en": "Central African politician"
+},
+"born": "",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q929"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q83307"
+}
+],
+"positions": [
+{
+"id": "Q112062136",
+"start": "",
+"end": ""
+},
+{
+"id": "Q112062136",
+"start": "",
+"end": ""
+}
+]
+}
+},
+"Q112083123": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Hassan Bouba",
+"fr": "Hassan Bouba"
+},
+"descr": {
+"fr": "homme politique centrafricain",
+"en": "Central African politician"
+},
+"born": "",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q929"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q112062141",
+"start": "",
+"end": ""
+},
+{
+"id": "Q112062141",
+"start": "",
+"end": ""
+}
+]
+}
+},
+"Q113391513": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"fr": "Groupe Roussitch",
+"en": "Rusich",
+"ru": "ДШРГ «Русич»"
+},
+"descr": {
+"fr": "unité militaire russe d'extrême droite",
+"en": "Russian paramilitary group"
+},
+"native": "ДШРГ «Русич»",
+"inception": "2014",
+"dissolved": "",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Patch_of_the_DShRG_Rusich.svg?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:Patch_of_the_DShRG_Rusich.svg",
+"refs": {
+"nature": [
+{
+"id": "Q207320"
+},
+{
+"id": "Q1057214"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+],
+"founders": [
+{
+"id": "Q114267696"
+},
+{
+"id": "Q107586452"
+}
+]
+}
+},
+"Q11341013": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Marius Vizer",
+"ru": "Мариус Визер",
+"fr": "Marius Vizer"
+},
+"descr": {
+"fr": "judoka roumain",
+"en": "Romanian judoka"
+},
+"native": "Мариус Визер",
+"born": "1958-11-07",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q16425745"
+}
+],
+"citizenship": [
+{
+"id": "Q40"
+}
+],
+"occupation": [
+{
+"id": "Q6665249"
+},
+{
+"id": "Q43845"
+}
+],
+"positions": [
+{
+"id": "Q140686",
+"start": "2007",
+"end": ""
+}
+]
+}
+},
+"Q113577661": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Abdoulaye Maïga",
+"en": "Abdoulaye Maïga",
+"ru": "Абдулай Майга"
+},
+"descr": {
+"fr": "militaire et homme d'État malien",
+"en": "Interim Prime Minister of Mali"
+},
+"native": "Абдулай Майга",
+"born": "1981-05-12",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q3703"
+}
+],
+"citizenship": [
+{
+"id": "Q912"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q189290"
+}
+],
+"positions": [
+{
+"id": "Q30100640",
+"start": "2022-08-21",
+"end": "2022-12-05"
+},
+{
+"id": "Q3398872",
+"start": "2021-12-01",
+"end": ""
+},
+{
+"id": "Q113669399",
+"start": "2021-06",
+"end": ""
+},
+{
+"id": "Q30100640",
+"start": "2024-11-21",
+"end": ""
+}
+]
+}
+},
+"Q114038008": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Redut",
+"ru": "ЧВК «Редут»",
+"fr": "Redut (SMP)"
+},
+"descr": {
+"fr": "",
+"en": "Russian Private Military and Security Company"
+},
+"native": "ЧВК «Редут»",
+"inception": "2008",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q1057214"
+},
+{
+"id": "Q207320"
+},
+{
+"id": "Q17149090"
+}
+],
+"hq": [
+{
+"id": "Q4462999"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+],
+"founders": [
+{
+"id": "Q109491354"
+}
+]
+}
+},
+"Q1141123": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"ru": "Роснефть",
+"fr": "Rosneft",
+"en": "Rosneft"
+},
+"descr": {
+"fr": "entreprise pétrolière russe",
+"en": "Russian energy company"
+},
+"native": "Роснефть",
+"inception": "1993",
+"dissolved": "",
+"website": "https://www.rosneft.com/",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosneft_201x_logo.svg?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:Rosneft_201x_logo.svg",
+"refs": {
+"nature": [
+{
+"id": "Q270791"
+},
+{
+"id": "Q6881511"
+},
+{
+"id": "Q891723"
+},
+{
+"id": "Q65176929"
+}
+],
+"hq": [
+{
+"id": "Q70902699"
+},
+{
+"id": "Q649"
+},
+{
+"id": "Q3412663"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+],
+"founders": [
+{
+"id": "Q1140115"
+}
+],
+"leaders": [
+{
+"id": "Q2530"
+},
+{
+"id": "Q6893312"
+},
+{
+"id": "Q525666"
+}
+],
+"parent": [
+{
+"id": "Q1659060"
+},
+{
+"id": "Q4397843"
+}
+]
+}
+},
+"Q114267696": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Alexey Milchakov",
+"fr": "Alexeï Miltchakov",
+"ru": "Мильчаков, Алексей Юрьевич"
+},
+"descr": {
+"fr": "néonazi russe",
+"en": "Russian neo-Nazi"
+},
+"native": "Мильчаков, Алексей Юрьевич",
+"born": "1991-04-30",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q656"
+}
+],
+"citizenship": [
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q178197"
+}
+],
+"positions": [
+{
+"id": "Q11247470",
+"start": "",
+"end": ""
+}
+],
+"member_of": [
+{
+"id": "Q113391513"
+}
+]
+}
+},
+"Q114341246": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Ibrahim Traoré",
+"fr": "Ibrahim Traoré",
+"ru": "Ибраим Траоре"
+},
+"descr": {
+"fr": "militaire et homme d'État burkinabè",
+"en": "military leader of Burkina Faso since 2022"
+},
+"native": "Ибраим Траоре",
+"born": "1988-03-14",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q15067510"
+}
+],
+"citizenship": [
+{
+"id": "Q965"
+}
+],
+"occupation": [
+{
+"id": "Q189290"
+},
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q20995488",
+"start": "2022-09-30",
+"end": ""
+},
+{
+"id": "Q137762783",
+"start": "2025-12-24",
+"end": ""
+}
+]
+}
+},
+"Q1154782": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"ru": "ДОСААФ",
+"en": "DOSAAF",
+"fr": "DOSAAF"
+},
+"descr": {
+"fr": "organisation d'aviation sportive et paramilitaire en Russie",
+"en": "paramilitary aviation sport and education organization in the USSR"
+},
+"native": "ДОСААФ",
+"inception": "1927-01-23",
+"dissolved": "1992",
+"website": "http://dosaaf.ru",
+"refs": {
+"nature": [
+{
+"id": "Q207320"
+},
+{
+"id": "Q327333"
+},
+{
+"id": "Q79913"
+}
+],
+"hq": [
+{
+"id": "Q16631548"
+}
+],
+"country": [
+{
+"id": "Q159"
+},
+{
+"id": "Q15180"
+}
+],
+"leaders": [
+{
+"id": "Q4398633"
+},
+{
+"id": "Q544617"
+}
+]
+}
+},
+"Q115804131": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Oje Parvaz Mado Nafar Company"
+},
+"descr": {
+"fr": "",
+"en": "Iranian company"
+},
+"inception": "",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q936518"
+}
+],
+"country": [
+{
+"id": "Q794"
+}
+]
+}
+},
+"Q115917601": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Diamville"
+},
+"descr": {
+"fr": "",
+"en": "Central African Republic diamond company"
+},
+"inception": "",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q783794"
+}
+]
+}
+},
+"Q116754004": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Saddam Haftar",
+"fr": "Saddam Haftar",
+"ru": "Саддам Хафтар"
+},
+"descr": {
+"fr": "homme politique et militaire libyen",
+"en": "Libyan politician (born 1991)"
+},
+"native": "Саддам Хафтар",
+"born": "1991",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q40816"
+}
+],
+"citizenship": [
+{
+"id": "Q1016"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q47064"
+}
+],
+"positions": [
+{
+"id": "Q4967182",
+"start": "",
+"end": ""
+}
+]
+}
+},
+"Q117425072": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Vadim Gusev",
+"fr": "Vadim Gusev"
+},
+"descr": {
+"fr": "",
+"en": "Mercenary"
+},
+"born": "",
+"died": "",
+"refs": {
+"occupation": [
+{
+"id": "Q43845"
+}
+]
+}
+},
+"Q117874883": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Pavel Prigozhin",
+"ru": "Павел Евгеньевич Пригожин",
+"fr": "Pavel Prigojine"
+},
+"descr": {
+"fr": "",
+"en": "son of Yevgeny Prigozhin"
+},
+"native": "Павел Евгеньевич Пригожин",
+"born": "1998-06-18",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q656"
+}
+],
+"citizenship": [
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q131524"
+},
+{
+"id": "Q178197"
+},
+{
+"id": "Q5121444"
+}
+]
+}
+},
+"Q118259067": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Duduzile Zuma-Sambudla",
+"fr": "Duduzile Zuma-Sambudla"
+},
+"descr": {
+"fr": "femme politique sud-africaine",
+"en": "daughter of former South African president Jacob Zuma"
+},
+"born": "1982-05-20",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q3889"
+}
+],
+"citizenship": [
+{
+"id": "Q258"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+}
+]
+}
+},
+"Q120854945": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Дмитров Денис Анатольевич",
+"en": "Denis Anatolevich Dmitrov"
+},
+"descr": {
+"fr": "",
+"en": "member of the Wagner PMC 1990-07-25"
+},
+"native": "Дмитров Денис Анатольевич",
+"born": "1990-07-25",
+"died": "",
+"refs": {
+"member_of": [
+{
+"id": "Q36597284"
+}
+]
+}
+},
+"Q120965176": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Abdourahamane Tchiani",
+"ru": "Омар Чиани",
+"en": "Abdourahamane Tiani"
+},
+"descr": {
+"fr": "militaire et homme d'État nigérien",
+"en": "Nigerien army general and commander of the Nigerien presidential guard"
+},
+"native": "Омар Чиани",
+"born": "1961",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q105710059"
+}
+],
+"citizenship": [
+{
+"id": "Q1032"
+}
+],
+"occupation": [
+{
+"id": "Q47064"
+},
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q30461",
+"start": "2023-07-28",
+"end": ""
+}
+]
+}
+},
+"Q121832833": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Valery Chekalov",
+"fr": "Valery Chekalov",
+"ru": "Валерий Евгеньевич Чекалов"
+},
+"descr": {
+"fr": "",
+"en": "Wagner Group head of security and foreign logistics"
+},
+"native": "Валерий Евгеньевич Чекалов",
+"born": "1976-01-10",
+"died": "2023-08-23",
+"refs": {
+"birth_place": [
+{
+"id": "Q959"
+}
+],
+"death_place": [
+{
+"id": "Q4244707"
+},
+{
+"id": "Q4244708"
+}
+],
+"citizenship": [
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q131524"
+},
+{
+"id": "Q178197"
+}
+],
+"employer": [
+{
+"id": "Q49470109"
+}
+]
+}
+},
+"Q123752008": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Manuel Adorni",
+"fr": "Manuel Adorni",
+"ru": "Мануэль Адорни"
+},
+"descr": {
+"fr": "homme politique argentin",
+"en": "Argentinean politician"
+},
+"native": "Мануэль Адорни",
+"born": "1980-02-28",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q44059"
+}
+],
+"citizenship": [
+{
+"id": "Q414"
+}
+],
+"occupation": [
+{
+"id": "Q1930187"
+},
+{
+"id": "Q736415"
+},
+{
+"id": "Q1622272"
+},
+{
+"id": "Q82955"
+},
+{
+"id": "Q326653"
+},
+{
+"id": "Q1086863"
+}
+],
+"positions": [
+{
+"id": "Q736559",
+"start": "2024-04-17",
+"end": ""
+},
+{
+"id": "Q2602792",
+"start": "",
+"end": "2026-06"
+}
+],
+"employer": [
+{
+"id": "Q5858872"
+},
+{
+"id": "Q5838892"
+},
+{
+"id": "Q5915760"
+},
+{
+"id": "Q9065655"
+},
+{
+"id": "Q4749624"
+},
+{
+"id": "Q6011976"
+},
+{
+"id": "Q27478538"
+},
+{
+"id": "Q482247"
+},
+{
+"id": "Q16612423"
+},
+{
+"id": "Q5638061"
+}
+],
+"party": [
+{
+"id": "Q108454548"
+}
+]
+}
+},
+"Q12525579": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "United Nations Multidimensional Integrated Stabilization Mission in Mali",
+"fr": "mission multidimensionnelle intégrée des Nations unies pour la stabilisation au Mali"
+},
+"descr": {
+"fr": "opération de maintien de la paix",
+"en": "United Nations Multidimensional  Integrated Stabilization Mission in Mali"
+},
+"inception": "2013-04-25",
+"dissolved": "2023-06-30",
+"website": "https://minusma.unmissions.org/",
+"refs": {
+"nature": [
+{
+"id": "Q136762766"
+}
+],
+"hq": [
+{
+"id": "Q3703"
+}
+],
+"parent": [
+{
+"id": "Q1589437"
+}
+]
+}
+},
+"Q125725987": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"fr": "Afrique média"
+},
+"descr": {
+"fr": "média privé camerounais pro-Kremlin",
+"en": ""
+},
+"inception": "",
+"dissolved": "",
+"website": "https://afriquemedia.tv/",
+"refs": {
+"nature": [
+{
+"id": "Q340169"
+}
+]
+}
+},
+"Q126097398": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "African Corps",
+"ru": "Африканский корпус",
+"fr": "Africa Corps"
+},
+"descr": {
+"fr": "organisation paramilitaire russe qui assure en Afrique la défense des intérêts extérieurs de la Russie",
+"en": "Russian military corps"
+},
+"native": "Африканский корпус",
+"inception": "2023",
+"dissolved": "",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/African_Corps_Russia.svg?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:African_Corps_Russia.svg",
+"refs": {
+"nature": [
+{
+"id": "Q609269"
+},
+{
+"id": "Q106823225"
+}
+],
+"hq": [
+{
+"id": "Q3777"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+],
+"parent": [
+{
+"id": "Q1146492"
+}
+]
+}
+},
+"Q1329608": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"ru": "Комитет государственной безопасности Республики Беларусь",
+"fr": "KGB",
+"en": "State Security Committee of the Republic of Belarus"
+},
+"descr": {
+"fr": "service de renseignement extérieur biélorusse",
+"en": "National intelligence agency of Belarus"
+},
+"native": "Комитет государственной безопасности Республики Беларусь",
+"inception": "1991-10-23",
+"dissolved": "",
+"website": "http://www.kgb.by/",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/KGB_Belarus_crest.svg?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:KGB_Belarus_crest.svg",
+"refs": {
+"nature": [
+{
+"id": "Q939616"
+}
+],
+"hq": [
+{
+"id": "Q2280"
+}
+],
+"country": [
+{
+"id": "Q184"
+}
+],
+"leaders": [
+{
+"id": "Q846344"
+},
+{
+"id": "Q96435835"
+}
+]
+}
+},
+"Q133303535": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Шагивалеев, Тимур Наилевич"
+},
+"descr": {
+"fr": "",
+"en": ""
+},
+"native": "Шагивалеев, Тимур Наилевич",
+"born": "1978-01-28",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q133268355",
+"start": "",
+"end": ""
+}
+]
+}
+},
+"Q134645445": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"fr": "Enangue Holding"
+},
+"descr": {
+"fr": "",
+"en": ""
+},
+"inception": "2020-09-01",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q43229"
+}
+],
+"country": [
+{
+"id": "Q142"
+}
+]
+}
+},
+"Q135411147": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Oumar Diallo"
+},
+"descr": {
+"fr": "homme politique nigérien",
+"en": "Nigerien politician"
+},
+"born": "",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q1032"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q83307",
+"start": "",
+"end": ""
+}
+]
+}
+},
+"Q135677721": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Souleymane Dembele"
+},
+"descr": {
+"fr": "homme politique malien",
+"en": "Malian politician"
+},
+"born": "",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q912"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q83307",
+"start": "",
+"end": ""
+}
+]
+}
+},
+"Q135689078": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Adama Diarra",
+"en": "Adama Diarra"
+},
+"descr": {
+"fr": "activiste malien",
+"en": "Malian activist"
+},
+"born": "",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q771251"
+}
+],
+"citizenship": [
+{
+"id": "Q912"
+}
+],
+"occupation": [
+{
+"id": "Q15253558"
+}
+]
+}
+},
+"Q136500275": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Michael Randrianirina",
+"fr": "Michael Randrianirina",
+"ru": "Микаэль Рандрианирина"
+},
+"descr": {
+"fr": "militaire et homme d'État malgache",
+"en": "Malagasy military officer and president of Madagascar since 2025"
+},
+"native": "Микаэль Рандрианирина",
+"born": "1973-08-23",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q218981"
+}
+],
+"citizenship": [
+{
+"id": "Q1019"
+}
+],
+"occupation": [
+{
+"id": "Q47064"
+}
+],
+"positions": [
+{
+"id": "Q19161338",
+"start": "2025-10-14",
+"end": ""
+},
+{
+"id": "Q11247470",
+"start": "",
+"end": ""
+}
+]
+}
+},
+"Q136504957": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"ru": "АКАТПС",
+"en": "CAPSAT",
+"fr": "Corps d'administration du personnel des services administratifs et techniques"
+},
+"descr": {
+"fr": "corps des forces armées malgaches",
+"en": "elite unit of the Madagascar Armed Forces"
+},
+"native": "АКАТПС",
+"inception": "",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q176799"
+}
+],
+"country": [
+{
+"id": "Q1019"
+}
+]
+}
+},
+"Q136562618": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Agence Malagasy de Presse",
+"fr": "Agence Malagasy de Presse"
+},
+"descr": {
+"fr": "",
+"en": "digital news outlet in Madagascar"
+},
+"inception": "2020-02-07",
+"dissolved": "",
+"website": "https://www.agencemalagasydepresse.com",
+"refs": {
+"nature": [
+{
+"id": "Q1193236"
+}
+],
+"country": [
+{
+"id": "Q1019"
+}
+]
+}
+},
+"Q138678989": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Mamitiana Rajaonarison",
+"en": "Mamitiana Rajaonarison"
+},
+"descr": {
+"fr": "Premier ministre malgache",
+"en": "Malagasy military and stateperson"
+},
+"born": "1973",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q1019"
+}
+],
+"occupation": [
+{
+"id": "Q15973153"
+},
+{
+"id": "Q484876"
+},
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q14212",
+"start": "2026-03-15",
+"end": ""
+}
+]
+}
+},
+"Q138779798": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Ebrahim Zolfaghari",
+"ru": "Ибрагим Зульфакари"
+},
+"descr": {
+"fr": "",
+"en": "Iranian militar spokesperson"
+},
+"native": "Ибрагим Зульфакари",
+"born": "1986",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q794"
+}
+],
+"citizenship": [
+{
+"id": "Q794"
+}
+],
+"occupation": [
+{
+"id": "Q189290"
+},
+{
+"id": "Q17221"
+}
+],
+"positions": [
+{
+"id": "Q17221",
+"start": "",
+"end": ""
+}
+]
+}
+},
+"Q138792966": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Alice N'Diaye",
+"en": "Alice N'Diaye"
+},
+"descr": {
+"fr": "femme politique malgache",
+"en": "Malagasy politician"
+},
+"born": "",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q1019"
+}
+],
+"occupation": [
+{
+"id": "Q193391"
+}
+],
+"positions": [
+{
+"id": "Q7330070",
+"start": "2026-03-26",
+"end": ""
+}
+]
+}
+},
+"Q139736287": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"ru": "Алабуга Политех",
+"en": "Alabuga Polytech"
+},
+"descr": {
+"fr": "",
+"en": ""
+},
+"native": "Алабуга Политех",
+"inception": "",
+"dissolved": "",
+"website": "https://www.polytech.alabuga.ru/",
+"refs": {
+"nature": [
+{
+"id": "Q2385804"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+]
+}
+},
+"Q139915818": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Bienvenu Zokoué"
+},
+"descr": {
+"fr": "policier et homme politique centrafricain",
+"en": "Centrafrican policeman and politician"
+},
+"born": "1979",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q1210015"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q384593"
+}
+],
+"positions": [
+{
+"id": "Q112062136",
+"start": "2026-05-21",
+"end": ""
+}
+]
+}
+},
+"Q140455369": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Moran Security Group"
+},
+"descr": {
+"fr": "",
+"en": "Russian maritime security company"
+},
+"inception": "2011-01-18",
+"dissolved": "",
+"website": "https://moran-group.org/",
+"refs": {
+"nature": [
+{
+"id": "Q783794"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+]
+}
+},
+"Q141178820": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "African Initiative"
+},
+"descr": {
+"fr": "",
+"en": "Russian disinformation operation"
+},
+"inception": "2023-09",
+"dissolved": "",
+"website": "https://afrinz.ru/",
+"refs": {
+"nature": [
+{
+"id": "Q2324556"
+},
+{
+"id": "Q140397868"
+},
+{
+"id": "Q1470315"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+]
+}
+},
+"Q142097764": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"fr": "Shahid Kaveh",
+"en": "Shahid Kaveh"
+},
+"descr": {
+"fr": "",
+"en": "cyberware unit from Iran"
+},
+"inception": "",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q2801262"
+}
+]
+}
+},
+"Q1502398": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Тимченко, Геннадий Николаевич",
+"fr": "Guennadi Timtchenko",
+"en": "Gennady Timchenko"
+},
+"descr": {
+"fr": "homme d'affaires et milliardaire russe",
+"en": "Russian businessman and billionaire"
+},
+"native": "Тимченко, Геннадий Николаевич",
+"born": "1952-11-09",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q199500"
+}
+],
+"citizenship": [
+{
+"id": "Q159"
+},
+{
+"id": "Q33"
+},
+{
+"id": "Q399"
+}
+],
+"occupation": [
+{
+"id": "Q131524"
+},
+{
+"id": "Q43845"
+},
+{
+"id": "Q16919633"
+}
+],
+"member_of": [
+{
+"id": "Q110700815"
+}
+]
+}
+},
+"Q152503": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Mikhaïl Khodorkovski",
+"ru": "Михаил Борисович Ходорковский",
+"en": "Mikhail Khodorkovsky"
+},
+"descr": {
+"fr": "oligarque russe",
+"en": "Russian businessman, philanthropist and former oligarch"
+},
+"native": "Михаил Борисович Ходорковский",
+"born": "1963-06-26",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q649"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q131524"
+},
+{
+"id": "Q43845"
+},
+{
+"id": "Q12362622"
+},
+{
+"id": "Q82955"
+},
+{
+"id": "Q1930187"
+},
+{
+"id": "Q16919633"
+},
+{
+"id": "Q593644"
+},
+{
+"id": "Q6051619"
+}
+],
+"member_of": [
+{
+"id": "Q4339596"
+},
+{
+"id": "Q166073"
+},
+{
+"id": "Q137919791"
+}
+],
+"party": [
+{
+"id": "Q79854"
+}
+]
+}
+},
+"Q15382355": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Hery Rajaonarimampianina",
+"fr": "Hery Rajaonarimampianina",
+"ru": "Эри Радзаунаримампианина"
+},
+"descr": {
+"fr": "homme d'État malgache",
+"en": "5th President of Madagascar from 2014 to 2018"
+},
+"native": "Эри Радзаунаримампианина",
+"born": "1958-11-06",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q3915"
+}
+],
+"citizenship": [
+{
+"id": "Q1019"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q188094"
+}
+],
+"positions": [
+{
+"id": "Q19161338",
+"start": "2014-01-25",
+"end": "2018-09-07"
+}
+]
+}
+},
+"Q1549389": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"fr": "VTB",
+"ru": "Банк ВТБ",
+"en": "VTB Bank"
+},
+"descr": {
+"fr": "banque russe",
+"en": "Russian banking and financial services company"
+},
+"native": "Банк ВТБ",
+"inception": "1990-10",
+"dissolved": "",
+"website": "https://vtb.com",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/VTB_Logo_2018.svg?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:VTB_Logo_2018.svg",
+"refs": {
+"nature": [
+{
+"id": "Q4830453"
+},
+{
+"id": "Q6881511"
+},
+{
+"id": "Q730038"
+},
+{
+"id": "Q891723"
+}
+],
+"hq": [
+{
+"id": "Q649"
+},
+{
+"id": "Q656"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+],
+"parent": [
+{
+"id": "Q119567763"
+}
+]
+}
+},
+"Q16011279": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "El Hadj Ag Gamou",
+"en": "El Hadj Ag Gamou"
+},
+"descr": {
+"fr": "militaire touareg malien",
+"en": "Malian army officer and governor (born 1964)"
+},
+"born": "1964",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q2332512"
+}
+],
+"citizenship": [
+{
+"id": "Q912"
+}
+],
+"occupation": [
+{
+"id": "Q47064"
+}
+]
+}
+},
+"Q16664777": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"fr": "mission multidimensionnelle intégrée des Nations unies pour la stabilisation en Centrafrique",
+"en": "The United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic"
+},
+"descr": {
+"fr": "opération onusienne de maintien de la paix",
+"en": "UN peacekeeping mission"
+},
+"inception": "2014-04-10",
+"dissolved": "",
+"website": "https://minusca.unmissions.org/",
+"refs": {
+"nature": [
+{
+"id": "Q136762766"
+}
+],
+"hq": [
+{
+"id": "Q3832"
+}
+],
+"country": [
+{
+"id": "Q929"
+}
+],
+"parent": [
+{
+"id": "Q1589437"
+}
+]
+}
+},
+"Q17354007": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"fr": "opération Barkhane",
+"en": "Opération Barkhane",
+"ru": "Операция «Бархан»"
+},
+"descr": {
+"fr": "opération militaire française au Sahel",
+"en": "2014 French military operation"
+},
+"native": "Операция «Бархан»",
+"inception": "",
+"dissolved": "",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89cusson_de_l%27Op%C3%A9ration_Barkhane.svg?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:%C3%89cusson_de_l%27Op%C3%A9ration_Barkhane.svg",
+"refs": {
+"nature": [
+{
+"id": "Q645883"
+}
+],
+"country": [
+{
+"id": "Q142"
+}
+]
+}
+},
+"Q1781702": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"fr": "Sistema",
+"ru": "АФК «Система»",
+"en": "Sistema"
+},
+"descr": {
+"fr": "conglomérat russe",
+"en": "large Russian conglomerate company"
+},
+"native": "АФК «Система»",
+"inception": "1993",
+"dissolved": "",
+"website": "https://www.sistema.com/",
+"refs": {
+"nature": [
+{
+"id": "Q4830453"
+},
+{
+"id": "Q6881511"
+},
+{
+"id": "Q730038"
+},
+{
+"id": "Q891723"
+}
+],
+"hq": [
+{
+"id": "Q649"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+],
+"founders": [
+{
+"id": "Q2007053"
+}
+],
+"leaders": [
+{
+"id": "Q2007053"
+}
+]
+}
+},
+"Q18168371": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Slavonic Corps",
+"ru": "Славянский корпус",
+"fr": "Corps slave"
+},
+"descr": {
+"fr": "",
+"en": "Hong Kong military contractor"
+},
+"native": "Славянский корпус",
+"inception": "2013",
+"dissolved": "2014",
+"website": "http://slavcorps.org/",
+"refs": {
+"nature": [
+{
+"id": "Q1057214"
+}
+],
+"hq": [
+{
+"id": "Q8646"
+}
+],
+"country": [
+{
+"id": "Q148"
+}
+]
+}
+},
+"Q1840188": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"ru": "Ростех",
+"en": "Rostec",
+"fr": "Rostec"
+},
+"descr": {
+"fr": "entreprise d’État russe",
+"en": "Russian state corporation"
+},
+"native": "Ростех",
+"inception": "2007",
+"dissolved": "",
+"website": "http://www.rostec.ru/",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rostec_logo.svg?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:Rostec_logo.svg",
+"refs": {
+"nature": [
+{
+"id": "Q219577"
+},
+{
+"id": "Q270791"
+},
+{
+"id": "Q4830453"
+}
+],
+"hq": [
+{
+"id": "Q649"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+],
+"founders": [
+{
+"id": "Q7747"
+}
+],
+"leaders": [
+{
+"id": "Q7453960"
+}
+]
+}
+},
+"Q193272": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"fr": "communauté économique des États de l'Afrique de l'Ouest",
+"ru": "Экономическое сообщество стран Западной Африки",
+"en": "Economic Community of West African States"
+},
+"descr": {
+"fr": "organisation intergouvernementale ouest-africaine",
+"en": "intergovernmental economic union"
+},
+"native": "Экономическое сообщество стран Западной Африки",
+"inception": "1975-05-28",
+"dissolved": "",
+"website": "http://www.ecowas.int",
+"refs": {
+"nature": [
+{
+"id": "Q1122435"
+},
+{
+"id": "Q245065"
+}
+],
+"hq": [
+{
+"id": "Q3787"
+}
+],
+"country": [
+{
+"id": "Q1033"
+}
+],
+"leaders": [
+{
+"id": "Q155385"
+},
+{
+"id": "Q202006"
+},
+{
+"id": "Q154545"
+},
+{
+"id": "Q155385"
+},
+{
+"id": "Q515657"
+},
+{
+"id": "Q206719"
+},
+{
+"id": "Q155402"
+},
+{
+"id": "Q202582"
+},
+{
+"id": "Q361567"
+},
+{
+"id": "Q333415"
+},
+{
+"id": "Q312716"
+},
+{
+"id": "Q57324"
+},
+{
+"id": "Q312716"
+},
+{
+"id": "Q219728"
+},
+{
+"id": "Q336218"
+},
+{
+"id": "Q51002"
+},
+{
+"id": "Q207942"
+},
+{
+"id": "Q262346"
+},
+{
+"id": "Q155385"
+},
+{
+"id": "Q313239"
+},
+{
+"id": "Q106963"
+},
+{
+"id": "Q51005"
+},
+{
+"id": "Q220227"
+},
+{
+"id": "Q57324"
+},
+{
+"id": "Q104705"
+},
+{
+"id": "Q57380"
+},
+{
+"id": "Q57413"
+},
+{
+"id": "Q50678"
+},
+{
+"id": "Q57438"
+},
+{
+"id": "Q43179"
+},
+{
+"id": "Q4414"
+},
+{
+"id": "Q361567"
+},
+{
+"id": "Q57482"
+},
+{
+"id": "Q718601"
+},
+{
+"id": "Q354695"
+},
+{
+"id": "Q16855164"
+},
+{
+"id": "Q3510872"
+}
+]
+}
+},
+"Q19818062": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Савельев, Дмитрий Иванович",
+"en": "Dmitry Savelyev"
+},
+"descr": {
+"fr": "personnalité politique russe",
+"en": "Russian politician (born 1971)"
+},
+"native": "Савельев, Дмитрий Иванович",
+"born": "1971-05-25",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q883"
+}
+],
+"citizenship": [
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q17276321",
+"start": "",
+"end": ""
+},
+{
+"id": "Q17276321",
+"start": "",
+"end": ""
+},
+{
+"id": "Q17276321",
+"start": "2011-12-04",
+"end": "2016-10-05"
+}
+],
+"member_of": [
+{
+"id": "Q26708541"
+},
+{
+"id": "Q4146582"
+},
+{
+"id": "Q106638694"
+},
+{
+"id": "Q141525703"
+}
+],
+"party": [
+{
+"id": "Q212115"
+}
+]
+}
+},
+"Q19842818": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Internet Research Agency",
+"fr": "Internet Research Agency",
+"ru": "Агентство интернет-исследований"
+},
+"descr": {
+"fr": "organisation russe de diffusion de propagande et de manipulation sur Internet",
+"en": "Russian \"troll farm\" organization"
+},
+"native": "Агентство интернет-исследований",
+"inception": "2013-07-26",
+"dissolved": "2023-07-01",
+"refs": {
+"nature": [
+{
+"id": "Q43229"
+},
+{
+"id": "Q81891719"
+}
+],
+"hq": [
+{
+"id": "Q656"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+]
+}
+},
+"Q20850503": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Евгений Викторович Пригожин",
+"en": "Yevgeny Prigozhin",
+"fr": "Evgueni Prigojine"
+},
+"descr": {
+"fr": "oligarque russe et dirigeant du groupe Wagner (1961 – 2023)",
+"en": "Russian mercenary leader, oligarch, restaurateur, former owner of Wagner PVC (1961–2023)"
+},
+"native": "Евгений Викторович Пригожин",
+"born": "1961-06-01",
+"died": "2023-08-23",
+"refs": {
+"birth_place": [
+{
+"id": "Q656"
+}
+],
+"death_place": [
+{
+"id": "Q4244708"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q3427922"
+},
+{
+"id": "Q131524"
+},
+{
+"id": "Q273108"
+},
+{
+"id": "Q178197"
+},
+{
+"id": "Q16513769"
+},
+{
+"id": "Q644687"
+},
+{
+"id": "Q377117"
+},
+{
+"id": "Q25498281"
+}
+],
+"positions": [
+{
+"id": "Q126361127",
+"start": "2014-02-22",
+"end": "2023-08-23"
+},
+{
+"id": "Q11247470",
+"start": "",
+"end": ""
+}
+],
+"employer": [
+{
+"id": "Q36597284"
+},
+{
+"id": "Q49470109"
+}
+],
+"member_of": [
+{
+"id": "Q36597284"
+}
+]
+}
+},
+"Q21154033": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Примаков, Евгений Александрович",
+"en": "Yevgeny Primakov Jr."
+},
+"descr": {
+"fr": "homme politique russe",
+"en": "Russian politician"
+},
+"native": "Примаков, Евгений Александрович",
+"born": "1976-04-29",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q649"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q1930187"
+},
+{
+"id": "Q13590141"
+},
+{
+"id": "Q82955"
+},
+{
+"id": "Q947873"
+}
+],
+"positions": [
+{
+"id": "Q17276321",
+"start": "2018-09-09",
+"end": "2020-06-25"
+}
+],
+"member_of": [
+{
+"id": "Q26708541"
+},
+{
+"id": "Q106714385"
+}
+],
+"party": [
+{
+"id": "Q151469"
+}
+]
+}
+},
+"Q2167813": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"ru": "Россотрудничество",
+"en": "Rossotrudnichestvo",
+"fr": "Rossotroudnitchestvo"
+},
+"descr": {
+"fr": "",
+"en": "federal government agency of Russia"
+},
+"native": "Россотрудничество",
+"inception": "1925",
+"dissolved": "",
+"website": "https://rs.gov.ru",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rossotrudnichestvo.png?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:Rossotrudnichestvo.png",
+"refs": {
+"nature": [
+{
+"id": "Q327333"
+},
+{
+"id": "Q35798"
+},
+{
+"id": "Q14944295"
+}
+],
+"hq": [
+{
+"id": "Q4471691"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+],
+"founders": [
+{
+"id": "Q23530"
+}
+],
+"parent": [
+{
+"id": "Q789889"
+}
+]
+}
+},
+"Q22686": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Дональд Трамп",
+"en": "Donald Trump"
+},
+"descr": {
+"fr": "homme d'affaires et homme d'État américain",
+"en": "President of the United States (2017–2021; since 2025)"
+},
+"native": "Дональд Трамп",
+"born": "1946-06-14",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q97354861"
+}
+],
+"citizenship": [
+{
+"id": "Q30"
+}
+],
+"occupation": [
+{
+"id": "Q911554"
+},
+{
+"id": "Q557880"
+},
+{
+"id": "Q82955"
+},
+{
+"id": "Q22662561"
+},
+{
+"id": "Q7301138"
+},
+{
+"id": "Q578109"
+},
+{
+"id": "Q3282637"
+},
+{
+"id": "Q36180"
+},
+{
+"id": "Q33999"
+},
+{
+"id": "Q484876"
+},
+{
+"id": "Q215536"
+},
+{
+"id": "Q43845"
+},
+{
+"id": "Q131524"
+},
+{
+"id": "Q48352"
+}
+],
+"positions": [
+{
+"id": "Q484876",
+"start": "1971",
+"end": ""
+},
+{
+"id": "Q1255921",
+"start": "1971",
+"end": "2017"
+},
+{
+"id": "Q1162163",
+"start": "",
+"end": ""
+},
+{
+"id": "Q1467287",
+"start": "2016-11-09",
+"end": "2017-01-20"
+},
+{
+"id": "Q11696",
+"start": "2017-01-20",
+"end": "2021-01-20"
+},
+{
+"id": "Q1467287",
+"start": "2024-11-06",
+"end": "2025-01-20"
+},
+{
+"id": "Q11696",
+"start": "2025-01-20",
+"end": ""
+}
+],
+"employer": [
+{
+"id": "Q2462124"
+}
+],
+"member_of": [
+{
+"id": "Q493078"
+},
+{
+"id": "Q16781948"
+}
+],
+"party": [
+{
+"id": "Q29468"
+},
+{
+"id": "Q1893430"
+},
+{
+"id": "Q29552"
+},
+{
+"id": "Q29468"
+},
+{
+"id": "Q327591"
+},
+{
+"id": "Q29468"
+}
+]
+}
+},
+"Q2298768": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Khalifa Belqasim Haftar",
+"ru": "Халифа Хифтер",
+"en": "Khalifa Belqasim Haftar"
+},
+"descr": {
+"fr": "militaire libyen",
+"en": "Libyan war criminal"
+},
+"native": "Халифа Хифтер",
+"born": "1943-11-07",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q202991"
+}
+],
+"citizenship": [
+{
+"id": "Q1016"
+},
+{
+"id": "Q30"
+}
+],
+"occupation": [
+{
+"id": "Q189290"
+},
+{
+"id": "Q82955"
+},
+{
+"id": "Q220098"
+}
+],
+"party": [
+{
+"id": "Q303024"
+},
+{
+"id": "Q8897236"
+}
+]
+}
+},
+"Q25520": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Iyad ag Ghali",
+"en": "Iyad Ag Ghaly",
+"ru": "Ияд Аг Гали"
+},
+"descr": {
+"fr": "chef de guerre touareg",
+"en": "Malian Tuareg militant"
+},
+"native": "Ияд Аг Гали",
+"born": "1954",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q426417"
+}
+],
+"citizenship": [
+{
+"id": "Q43937"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q21512362"
+}
+],
+"member_of": [
+{
+"id": "Q262317"
+}
+]
+}
+},
+"Q263274": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "kremlin",
+"fr": "kremlin",
+"ru": "кремль"
+},
+"descr": {
+"fr": "citadelle de certaines villes anciennes russes",
+"en": "major fortified central complex found in historic Slavic cities"
+},
+"native": "кремль",
+"inception": "",
+"dissolved": "",
+"refs": {}
+},
+"Q2732263": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"fr": "Armée populaire de libération",
+"en": "Popular Liberation Army, Colombia"
+},
+"descr": {
+"fr": "",
+"en": "guerrilla movement and organization of Colombia"
+},
+"inception": "1967",
+"dissolved": "1991",
+"refs": {
+"nature": [
+{
+"id": "Q20642011"
+},
+{
+"id": "Q17149090"
+}
+],
+"country": [
+{
+"id": "Q739"
+}
+]
+}
+},
+"Q27627591": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Khatam al-Anbiya Central Headquarters",
+"fr": "Quartier général central de Khatam-al Anbiya",
+"ru": "Центральный штаб Хатам аль-Анбия"
+},
+"descr": {
+"fr": "base militaire en Iran",
+"en": "military unit"
+},
+"native": "Центральный штаб Хатам аль-Анбия",
+"inception": "2016",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q7540126"
+},
+{
+"id": "Q16831714"
+},
+{
+"id": "Q1021645"
+}
+],
+"country": [
+{
+"id": "Q794"
+}
+]
+}
+},
+"Q27756289": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Robert Dussey",
+"en": "Robert Dussey"
+},
+"descr": {
+"fr": "homme politique et ministre togolais",
+"en": "Togolese politician and minister"
+},
+"born": "1972-01-04",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q3832"
+}
+],
+"citizenship": [
+{
+"id": "Q945"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q83307"
+}
+],
+"positions": [
+{
+"id": "Q18204397",
+"start": "2015-06-28",
+"end": ""
+},
+{
+"id": "Q18204397",
+"start": "2013-09-17",
+"end": "2015-05-22"
+}
+]
+}
+},
+"Q2862862": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Central African Armed Forces",
+"fr": "Armée centrafricaine",
+"ru": "вооружённые силы Центральноафриканской Республики"
+},
+"descr": {
+"fr": "forces militaires de la République centrafricaine",
+"en": "combined military forces of the Central African Republic"
+},
+"native": "вооружённые силы Центральноафриканской Республики",
+"inception": "",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q772547"
+}
+],
+"country": [
+{
+"id": "Q929"
+}
+]
+}
+},
+"Q2866": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Alexander Lukashenka",
+"fr": "Alexandre Loukachenko",
+"ru": "Александр Григорьевич Лукашенко"
+},
+"descr": {
+"fr": "homme d'État biélorusse",
+"en": "President of the Republic of Belarus"
+},
+"native": "Александр Григорьевич Лукашенко",
+"born": "1954-08-30",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q981755"
+}
+],
+"citizenship": [
+{
+"id": "Q184"
+},
+{
+"id": "Q15180"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q1162163"
+},
+{
+"id": "Q168559"
+},
+{
+"id": "Q37226"
+},
+{
+"id": "Q188094"
+}
+],
+"positions": [
+{
+"id": "Q1049659",
+"start": "1994-07-20",
+"end": ""
+},
+{
+"id": "Q14324101",
+"start": "1990-03-18",
+"end": "1994-07-20"
+},
+{
+"id": "Q27494237",
+"start": "2021-01-01",
+"end": "2021-12-31"
+},
+{
+"id": "Q27494237",
+"start": "2014-04-04",
+"end": "2014-12-31"
+},
+{
+"id": "Q27494237",
+"start": "2013-01-01",
+"end": "2013-12-31"
+},
+{
+"id": "Q1255921",
+"start": "",
+"end": ""
+}
+],
+"party": [
+{
+"id": "Q79854"
+},
+{
+"id": "Q327591"
+}
+]
+}
+},
+"Q28877411": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Jama'at Nasr al-Islam wal Muslimin",
+"fr": "Groupe de soutien à l'islam et aux musulmans",
+"ru": "Джамаат Нусрат аль-Ислам валь-Муслимин"
+},
+"descr": {
+"fr": "organisation militaire et terroriste africaine, d'idéologie salafiste djihadiste",
+"en": "militant jihadist organisation"
+},
+"native": "Джамаат Нусрат аль-Ислам валь-Муслимин",
+"inception": "2017-03-01",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q17127659"
+}
+],
+"hq": [
+{
+"id": "Q2312553"
+}
+],
+"country": [
+{
+"id": "Q912"
+}
+],
+"leaders": [
+{
+"id": "Q25520"
+}
+]
+}
+},
+"Q314650": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Виктор Анатольевич Бут",
+"fr": "Viktor Bout",
+"en": "Viktor Bout"
+},
+"descr": {
+"fr": "trafiquant d'armes russe",
+"en": "Russian convicted illegal arms dealer"
+},
+"native": "Виктор Анатольевич Бут",
+"born": "1967-01-13",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q9365"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q863"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q20706626"
+},
+{
+"id": "Q47064"
+},
+{
+"id": "Q11085831"
+},
+{
+"id": "Q215536"
+},
+{
+"id": "Q131524"
+},
+{
+"id": "Q82955"
+}
+],
+"member_of": [
+{
+"id": "Q141525703"
+}
+],
+"party": [
+{
+"id": "Q212115"
+}
+]
+}
+},
+"Q315514": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Oleg Deripaska",
+"ru": "Олег Дерипаска",
+"en": "Oleg Deripaska"
+},
+"descr": {
+"fr": "homme d’affaires russe",
+"en": "Russian businessman"
+},
+"native": "Олег Дерипаска",
+"born": "1968-01-02",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q76493"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+},
+{
+"id": "Q229"
+}
+],
+"occupation": [
+{
+"id": "Q131524"
+},
+{
+"id": "Q557880"
+},
+{
+"id": "Q43845"
+},
+{
+"id": "Q15472169"
+},
+{
+"id": "Q169470"
+}
+],
+"member_of": [
+{
+"id": "Q110700815"
+}
+]
+}
+},
+"Q319464": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Iounous-bek Evkourov",
+"ru": "Юнус-бек Баматгиреевич Евкуров",
+"en": "Yunus-bek Yevkurov"
+},
+"descr": {
+"fr": "homme politique et militaire russe",
+"en": "Russian politician"
+},
+"native": "Юнус-бек Баматгиреевич Евкуров",
+"born": "1963-07-30",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q4452146"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q47064"
+},
+{
+"id": "Q152951"
+}
+],
+"positions": [
+{
+"id": "Q2030731",
+"start": "2008-10-31",
+"end": "2019-06-26"
+},
+{
+"id": "Q126013706",
+"start": "2019-07-08",
+"end": ""
+}
+],
+"party": [
+{
+"id": "Q151469"
+},
+{
+"id": "Q79854"
+}
+]
+}
+},
+"Q3201104": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Kémi Séba",
+"en": "Kémi Séba",
+"ru": "Кеми Себа"
+},
+"descr": {
+"fr": "activiste politique béninois, diplomate",
+"en": "Beninese political activist, diplomat"
+},
+"native": "Кеми Себа",
+"born": "1981-12-09",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q6602"
+}
+],
+"citizenship": [
+{
+"id": "Q962"
+},
+{
+"id": "Q142"
+}
+],
+"occupation": [
+{
+"id": "Q482980"
+},
+{
+"id": "Q15253558"
+},
+{
+"id": "Q61819312"
+},
+{
+"id": "Q2906862"
+},
+{
+"id": "Q193391"
+},
+{
+"id": "Q36180"
+},
+{
+"id": "Q1930187"
+}
+],
+"member_of": [
+{
+"id": "Q220222"
+},
+{
+"id": "Q213283"
+}
+],
+"party": [
+{
+"id": "Q2640783"
+}
+]
+}
+},
+"Q32024": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Сергей Кужугетович Шойгу",
+"fr": "Sergueï Choïgou",
+"en": "Sergei Shoigu"
+},
+"descr": {
+"fr": "homme politique russe",
+"en": "Secretary of the Security Council of the Russian Federation since 2024 and former Russian defense minister"
+},
+"native": "Сергей Кужугетович Шойгу",
+"born": "1955-05-21",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q197643"
+},
+{
+"id": "Q960"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q47064"
+},
+{
+"id": "Q188094"
+},
+{
+"id": "Q13582652"
+},
+{
+"id": "Q83307"
+}
+],
+"positions": [
+{
+"id": "Q17287317",
+"start": "2012-11-06",
+"end": "2024-05-12"
+},
+{
+"id": "Q4151339",
+"start": "2012-05-11",
+"end": "2012-11-06"
+},
+{
+"id": "Q17287320",
+"start": "2001-12-01",
+"end": "2005-04-15"
+},
+{
+"id": "Q17287321",
+"start": "1991-04-17",
+"end": "2012-05-11"
+},
+{
+"id": "Q38715304",
+"start": "2024-05-12",
+"end": ""
+},
+{
+"id": "Q17287317",
+"start": "2018-05-08",
+"end": "2018-05-18"
+},
+{
+"id": "Q17287317",
+"start": "2020-01-15",
+"end": "2020-01-21"
+},
+{
+"id": "Q17287317",
+"start": "2024-05-07",
+"end": "2024-05-12"
+}
+],
+"employer": [
+{
+"id": "Q726762"
+},
+{
+"id": "Q672108"
+}
+],
+"party": [
+{
+"id": "Q151469"
+},
+{
+"id": "Q79854"
+},
+{
+"id": "Q1957669"
+}
+]
+}
+},
+"Q324108": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Ibrahim Boubacar Keïta",
+"fr": "Ibrahim Boubacar Keïta",
+"ru": "Ибрагим Бубакар Кейта"
+},
+"descr": {
+"fr": "homme d'État malien",
+"en": "Malian politician"
+},
+"native": "Ибрагим Бубакар Кейта",
+"born": "1945-01-29",
+"died": "2022-01-16",
+"refs": {
+"birth_place": [
+{
+"id": "Q281000"
+}
+],
+"death_place": [
+{
+"id": "Q3703"
+}
+],
+"citizenship": [
+{
+"id": "Q912"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q30100640",
+"start": "1994-02-04",
+"end": "2000-02-15"
+},
+{
+"id": "Q47006779",
+"start": "2013-09-04",
+"end": "2020-08-18"
+},
+{
+"id": "Q110585485",
+"start": "2002-09-16",
+"end": "2007-09-03"
+},
+{
+"id": "Q1255921",
+"start": "",
+"end": ""
+}
+],
+"party": [
+{
+"id": "Q2838240"
+},
+{
+"id": "Q3419939"
+}
+]
+}
+},
+"Q34490": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"ru": "Аль-Каида",
+"fr": "Al-Qaïda",
+"en": "Al-Qaeda"
+},
+"descr": {
+"fr": "organisation terroriste internationale d'Afghanistan",
+"en": "Salafi jihadist organization founded in 1988"
+},
+"native": "Аль-Каида",
+"inception": "1988",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q17127659"
+},
+{
+"id": "Q17149090"
+}
+],
+"founders": [
+{
+"id": "Q1317"
+}
+],
+"leaders": [
+{
+"id": "Q929300"
+},
+{
+"id": "Q186316"
+},
+{
+"id": "Q1317"
+}
+]
+}
+},
+"Q3488158": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"fr": "Société des mines de l'Aïr",
+"en": "Société des Mines de l'Aïr",
+"ru": "SOMAIR"
+},
+"descr": {
+"fr": "compagnie minière nigérienne",
+"en": "mining company of Niger"
+},
+"inception": "1967-07-07",
+"dissolved": "",
+"website": "http://niger.areva.com/FR/niger-251/la-mine-a-ciel-ouvert-de-somar-certifiee-iso-14001-et-ohsas-18001.html",
+"refs": {
+"nature": [
+{
+"id": "Q4830453"
+}
+],
+"hq": [
+{
+"id": "Q3674"
+}
+],
+"country": [
+{
+"id": "Q1032"
+}
+],
+"parent": [
+{
+"id": "Q2860863"
+}
+]
+}
+},
+"Q36597284": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Wagner Group",
+"fr": "Groupe Wagner",
+"ru": "ЧВК «Вагнер»"
+},
+"descr": {
+"fr": "société paramilitaire privée russe",
+"en": "Russian mercenary"
+},
+"native": "ЧВК «Вагнер»",
+"inception": "2014-05-01",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q1057214"
+},
+{
+"id": "Q207320"
+},
+{
+"id": "Q17149090"
+},
+{
+"id": "Q1788992"
+},
+{
+"id": "Q17127659"
+}
+],
+"hq": [
+{
+"id": "Q656"
+},
+{
+"id": "Q5843899"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+],
+"founders": [
+{
+"id": "Q20850503"
+},
+{
+"id": "Q45666735"
+}
+],
+"leaders": [
+{
+"id": "Q45666735"
+},
+{
+"id": "Q84720447"
+},
+{
+"id": "Q20850503"
+},
+{
+"id": "Q117874883"
+}
+]
+}
+},
+"Q38799": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"ru": "ХАМАС",
+"en": "Hamas"
+},
+"descr": {
+"fr": "organisation armée islamiste palestinienne",
+"en": "Palestinian Islamist political and military organization"
+},
+"native": "ХАМАС",
+"inception": "1987-12-10",
+"dissolved": "",
+"website": "http://hamasinfo.info",
+"refs": {
+"nature": [
+{
+"id": "Q6762254"
+},
+{
+"id": "Q15627509"
+},
+{
+"id": "Q1530022"
+},
+{
+"id": "Q17127659"
+},
+{
+"id": "Q7210356"
+},
+{
+"id": "Q138796"
+}
+],
+"hq": [
+{
+"id": "Q47492"
+}
+],
+"country": [
+{
+"id": "Q23792"
+}
+],
+"founders": [
+{
+"id": "Q188653"
+},
+{
+"id": "Q307182"
+},
+{
+"id": "Q708854"
+},
+{
+"id": "Q3319064"
+},
+{
+"id": "Q7219932"
+},
+{
+"id": "Q12223147"
+},
+{
+"id": "Q962394"
+}
+],
+"leaders": [
+{
+"id": "Q46930"
+}
+]
+}
+},
+"Q39259": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Реджеп Таййип Эрдоган",
+"en": "Recep Tayyip Erdoğan"
+},
+"descr": {
+"fr": "homme d'État turc",
+"en": "President of Turkey since 2014"
+},
+"native": "Реджеп Таййип Эрдоган",
+"born": "1954-02-26",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q1775820"
+},
+{
+"id": "Q217411"
+},
+{
+"id": "Q406"
+}
+],
+"citizenship": [
+{
+"id": "Q43"
+}
+],
+"occupation": [
+{
+"id": "Q372436"
+},
+{
+"id": "Q82955"
+},
+{
+"id": "Q1553195"
+}
+],
+"positions": [
+{
+"id": "Q1922067",
+"start": "2014-08-28",
+"end": ""
+},
+{
+"id": "Q2430415",
+"start": "2003-03-14",
+"end": "2014-08-28"
+},
+{
+"id": "Q21030356",
+"start": "2003-03-09",
+"end": "2014-08-28"
+},
+{
+"id": "Q62925885",
+"start": "1994-03-27",
+"end": "1998-11-06"
+},
+{
+"id": "Q1255921",
+"start": "",
+"end": ""
+}
+],
+"party": [
+{
+"id": "Q1515927"
+},
+{
+"id": "Q920212"
+},
+{
+"id": "Q1399162"
+},
+{
+"id": "Q19077"
+}
+]
+}
+},
+"Q402598": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Ahoua Don Mello",
+"en": "Ahoua Don Mello"
+},
+"descr": {
+"fr": "homme politique ivoirien",
+"en": "Ivorian politician"
+},
+"born": "1958-06-23",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q2910064"
+}
+],
+"citizenship": [
+{
+"id": "Q1008"
+}
+],
+"occupation": [
+{
+"id": "Q1706722"
+},
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q83307",
+"start": "",
+"end": ""
+}
+]
+}
+},
+"Q4055562": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Альберт Аликович Авдолян",
+"en": "Albert Avdolyan",
+"fr": "Albert Avdolyan"
+},
+"descr": {
+"fr": "",
+"en": "Russian businessman"
+},
+"native": "Альберт Аликович Авдолян",
+"born": "1970-11-08",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q3646"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q43845"
+}
+]
+}
+},
+"Q4089252": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Михаил Леонидович Богданов",
+"fr": "Mikhaïl Bogdanov",
+"en": "Mikhail Bogdanov"
+},
+"descr": {
+"fr": "diplomate russe",
+"en": "Deputy Minister of Foreign Affairs of the Russian Federation"
+},
+"native": "Михаил Леонидович Богданов",
+"born": "1952-03-02",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q649"
+}
+],
+"citizenship": [
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q193391"
+}
+],
+"positions": [
+{
+"id": "Q28038712",
+"start": "",
+"end": ""
+},
+{
+"id": "Q110636115",
+"start": "",
+"end": ""
+}
+]
+}
+},
+"Q41053": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"ru": "Хезболла",
+"fr": "Hezbollah",
+"en": "Hezbollah"
+},
+"descr": {
+"fr": "parti politique et organisation armée islamiste chiite soutenu par l'Iran au Liban",
+"en": "Iranian-backed Shia Islamist political party and terrorist organization in Lebanon"
+},
+"native": "Хезболла",
+"inception": "1982",
+"dissolved": "",
+"website": "https://www.moqawama.org.lb",
+"refs": {
+"nature": [
+{
+"id": "Q7278"
+},
+{
+"id": "Q17149090"
+},
+{
+"id": "Q17127659"
+},
+{
+"id": "Q7049045"
+},
+{
+"id": "Q138796"
+}
+],
+"hq": [
+{
+"id": "Q3820"
+}
+],
+"country": [
+{
+"id": "Q822"
+}
+],
+"founders": [
+{
+"id": "Q328786"
+},
+{
+"id": "Q1770882"
+},
+{
+"id": "Q381970"
+}
+]
+}
+},
+"Q4196341": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Тимур Вадимович Иванов",
+"en": "Timur Ivanov",
+"fr": "Timour Ivanov"
+},
+"descr": {
+"fr": "vice-ministre russe de la Défense (2016-)",
+"en": "Russian military officer"
+},
+"native": "Тимур Вадимович Иванов",
+"born": "1975-08-15",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q649"
+}
+],
+"citizenship": [
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q170790"
+}
+],
+"positions": [
+{
+"id": "Q126013706",
+"start": "2016-05-23",
+"end": "2024-04-24"
+}
+]
+}
+},
+"Q42418": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"ru": "Талибан",
+"fr": "taliban",
+"en": "Taliban"
+},
+"descr": {
+"fr": "faction armée afghane fondamentaliste islamique majoritaire pashtoune",
+"en": "Afghan islamist organization"
+},
+"native": "Талибан",
+"inception": "1994",
+"dissolved": "",
+"website": "https://alemarahenglish.af/",
+"refs": {
+"nature": [
+{
+"id": "Q17127659"
+},
+{
+"id": "Q2738074"
+},
+{
+"id": "Q15627509"
+},
+{
+"id": "Q1530022"
+},
+{
+"id": "Q7210356"
+}
+],
+"hq": [
+{
+"id": "Q889"
+},
+{
+"id": "Q843"
+},
+{
+"id": "Q846"
+}
+],
+"country": [
+{
+"id": "Q889"
+}
+],
+"founders": [
+{
+"id": "Q193968"
+},
+{
+"id": "Q317219"
+}
+],
+"leaders": [
+{
+"id": "Q193968"
+},
+{
+"id": "Q2829007"
+},
+{
+"id": "Q24237654"
+}
+]
+}
+},
+"Q4278463": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Константин Валерьевич Малофеев",
+"en": "Konstantin Malofeyev",
+"fr": "Konstantin Malofeïev"
+},
+"descr": {
+"fr": "oligarque russe",
+"en": "Russian businessman (born 1974)"
+},
+"native": "Константин Валерьевич Малофеев",
+"born": "1974-07-03",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q184346"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q2462658"
+},
+{
+"id": "Q131524"
+},
+{
+"id": "Q557880"
+}
+],
+"employer": [
+{
+"id": "Q64086835"
+}
+],
+"member_of": [
+{
+"id": "Q136416303"
+}
+],
+"party": [
+{
+"id": "Q210692"
+}
+]
+}
+},
+"Q4279423": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Малькевич Александр Александрович",
+"en": "Alexander Malkevich",
+"fr": "Alexander Malkevich"
+},
+"descr": {
+"fr": "journaliste russe",
+"en": "Russian journalist"
+},
+"native": "Малькевич Александр Александрович",
+"born": "1975-06-14",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q656"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q1930187"
+},
+{
+"id": "Q947873"
+},
+{
+"id": "Q876864"
+},
+{
+"id": "Q589298"
+}
+],
+"member_of": [
+{
+"id": "Q1518687"
+}
+]
+}
+},
+"Q4321847": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Александр Валентинович Новак",
+"en": "Alexander Novak",
+"fr": "Alexandre Novak"
+},
+"descr": {
+"fr": "homme politique russe",
+"en": "Deputy Prime Minister of Russian Federation for Fuel Energy Complex"
+},
+"native": "Александр Валентинович Новак",
+"born": "1971-08-23",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q791673"
+}
+],
+"citizenship": [
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q14805701",
+"start": "2020-11-10",
+"end": ""
+},
+{
+"id": "Q107724562",
+"start": "2012-05-21",
+"end": "2020-11-10"
+}
+],
+"employer": [
+{
+"id": "Q1140115"
+}
+],
+"party": [
+{
+"id": "Q151469"
+},
+{
+"id": "Q327591"
+}
+]
+}
+},
+"Q438839": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Александр Гельевич Дугин",
+"fr": "Alexandre Douguine",
+"en": "Alexander Dugin"
+},
+"descr": {
+"fr": "théoricien politique russe",
+"en": "Russian political activist and philosopher (born 1962)"
+},
+"native": "Александр Гельевич Дугин",
+"born": "1962-01-07",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q649"
+}
+],
+"citizenship": [
+{
+"id": "Q159"
+},
+{
+"id": "Q15180"
+}
+],
+"occupation": [
+{
+"id": "Q1685363"
+},
+{
+"id": "Q4964182"
+},
+{
+"id": "Q16947320"
+},
+{
+"id": "Q1238570"
+},
+{
+"id": "Q121594"
+},
+{
+"id": "Q2306091"
+},
+{
+"id": "Q36180"
+},
+{
+"id": "Q82955"
+},
+{
+"id": "Q488205"
+},
+{
+"id": "Q177220"
+},
+{
+"id": "Q753110"
+},
+{
+"id": "Q6051619"
+},
+{
+"id": "Q1622272"
+}
+],
+"employer": [
+{
+"id": "Q13164"
+},
+{
+"id": "Q4288523"
+},
+{
+"id": "Q127745"
+},
+{
+"id": "Q737835"
+},
+{
+"id": "Q2065921"
+},
+{
+"id": "Q495015"
+},
+{
+"id": "Q1756312"
+},
+{
+"id": "Q125869093"
+}
+],
+"member_of": [
+{
+"id": "Q4198339"
+},
+{
+"id": "Q136416303"
+}
+],
+"party": [
+{
+"id": "Q321022"
+},
+{
+"id": "Q18159431"
+},
+{
+"id": "Q2152544"
+}
+]
+}
+},
+"Q4414": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Faure Essozimna Gnassingbé",
+"fr": "Faure Essozimna Gnassingbé",
+"ru": "Фор Эссозимна Гнассингбе"
+},
+"descr": {
+"fr": "homme d'État togolais",
+"en": "Togolese politician"
+},
+"native": "Фор Эссозимна Гнассингбе",
+"born": "1966-06-06",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q30744809"
+}
+],
+"citizenship": [
+{
+"id": "Q945"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q188094"
+}
+],
+"positions": [
+{
+"id": "Q28015471",
+"start": "2005-05-04",
+"end": "2025-05-03"
+},
+{
+"id": "Q21296004",
+"start": "",
+"end": ""
+},
+{
+"id": "Q28015471",
+"start": "2005-02-05",
+"end": "2005-02-25"
+},
+{
+"id": "Q113946320",
+"start": "2005-02-05",
+"end": "2005-02-24"
+},
+{
+"id": "Q30100661",
+"start": "2025-05-03",
+"end": ""
+},
+{
+"id": "Q137757782",
+"start": "2017-06-04",
+"end": "2018-07-31"
+},
+{
+"id": "Q1255921",
+"start": "",
+"end": ""
+}
+],
+"party": [
+{
+"id": "Q1514253"
+},
+{
+"id": "Q22080618"
+}
+]
+}
+},
+"Q44329": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Башар Асад",
+"fr": "Bachar el-Assad",
+"en": "Bashar al-Assad"
+},
+"descr": {
+"fr": "homme d'État syrien",
+"en": "Syrian convicted fugitive and former President of Syria from 2000 to 2024"
+},
+"native": "Башар Асад",
+"born": "1965-09-11",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q2611794"
+}
+],
+"citizenship": [
+{
+"id": "Q858"
+}
+],
+"occupation": [
+{
+"id": "Q372436"
+},
+{
+"id": "Q12013238"
+},
+{
+"id": "Q1402561"
+},
+{
+"id": "Q82955"
+},
+{
+"id": "Q4002666"
+},
+{
+"id": "Q2159907"
+},
+{
+"id": "Q2917380"
+}
+],
+"positions": [
+{
+"id": "Q648464",
+"start": "2000-07-17",
+"end": "2024-12-08"
+},
+{
+"id": "Q11247470",
+"start": "2000-07-17",
+"end": "2024-12-08"
+}
+],
+"employer": [
+{
+"id": "Q7987822"
+}
+],
+"party": [
+{
+"id": "Q16243030"
+}
+]
+}
+},
+"Q4444191": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"ru": "Стройтрансгаз",
+"en": "Stroytransgaz",
+"fr": "Stroytransgaz"
+},
+"descr": {
+"fr": "",
+"en": "Russian petroleum, natural gas, & engineering construction company"
+},
+"native": "Стройтрансгаз",
+"inception": "1990",
+"dissolved": "",
+"website": "http://www.stroytransgaz.ru",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/STG_Logo.svg?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:STG_Logo.svg",
+"refs": {
+"nature": [
+{
+"id": "Q4830453"
+},
+{
+"id": "Q891723"
+}
+],
+"hq": [
+{
+"id": "Q649"
+}
+],
+"parent": [
+{
+"id": "Q102673"
+}
+]
+}
+},
+"Q4458247": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Борис Юрьевич Титов",
+"en": "Boris Titov",
+"fr": "Boris Titov"
+},
+"descr": {
+"fr": "entrepreneur et homme politique russe",
+"en": "Russian politician and businessman"
+},
+"native": "Борис Юрьевич Титов",
+"born": "1960-12-24",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q649"
+}
+],
+"citizenship": [
+{
+"id": "Q159"
+},
+{
+"id": "Q15180"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q662729"
+},
+{
+"id": "Q43845"
+}
+],
+"member_of": [
+{
+"id": "Q88379315"
+},
+{
+"id": "Q4330218"
+},
+{
+"id": "Q4330217"
+}
+],
+"party": [
+{
+"id": "Q24930044"
+},
+{
+"id": "Q1513573"
+},
+{
+"id": "Q1021156"
+},
+{
+"id": "Q151469"
+},
+{
+"id": "Q98842815"
+}
+]
+}
+},
+"Q4526147": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Илан Миронович Шор",
+"en": "Ilan Shor",
+"fr": "Ilan Șor"
+},
+"descr": {
+"fr": "entrepreneur, homme politique et escroc moldave-israélien condamné",
+"en": "Moldovan-Israeli entrepreneur, politician and convicted fraudster"
+},
+"native": "Илан Миронович Шор",
+"born": "1987-03-06",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q33935"
+}
+],
+"citizenship": [
+{
+"id": "Q217"
+},
+{
+"id": "Q801"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q131524"
+},
+{
+"id": "Q3738156"
+},
+{
+"id": "Q2006045"
+},
+{
+"id": "Q43845"
+},
+{
+"id": "Q105044610"
+},
+{
+"id": "Q30185"
+}
+],
+"positions": [
+{
+"id": "Q18390049",
+"start": "2019-03-09",
+"end": "2021-07-22"
+},
+{
+"id": "Q18390049",
+"start": "2021-07-23",
+"end": "2023-04-27"
+},
+{
+"id": "Q108113609",
+"start": "2015-07-01",
+"end": "2019-04-09"
+},
+{
+"id": "Q140686",
+"start": "",
+"end": "2014-11-28"
+}
+],
+"party": [
+{
+"id": "Q3624010"
+}
+]
+}
+},
+"Q4527247": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Шуваев, Валерьян Владимирович",
+"en": "Valerian Shuvaev",
+"fr": "Valériane Chouvaïev"
+},
+"descr": {
+"fr": "diplomate russe",
+"en": "Russian diplomat (1955-2024)"
+},
+"native": "Шуваев, Валерьян Владимирович",
+"born": "1955-03-16",
+"died": "2024-07-03",
+"refs": {
+"birth_place": [
+{
+"id": "Q6014"
+}
+],
+"death_place": [
+{
+"id": "Q3561"
+}
+],
+"citizenship": [
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q193391"
+}
+]
+}
+},
+"Q45666735": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Dmitry Utkin",
+"fr": "Dmitri Outkine",
+"ru": "Дмитрий Уткин"
+},
+"descr": {
+"fr": "militaire russe et fondateur du groupe Wagner",
+"en": "Russian military officer, founder of Wagner Group (1970–2023)"
+},
+"native": "Дмитрий Уткин",
+"born": "1970-06-11",
+"died": "2023-08-23",
+"refs": {
+"birth_place": [
+{
+"id": "Q104059"
+}
+],
+"death_place": [
+{
+"id": "Q4244708"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q38239859"
+}
+]
+}
+},
+"Q5099859": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "China Poly Group Corporation",
+"fr": "China Poly Group Corporation",
+"ru": "China Poly Group"
+},
+"descr": {
+"fr": "",
+"en": "Chinese company"
+},
+"inception": "1993",
+"dissolved": "",
+"website": "http://www.poly.com.cn/",
+"refs": {
+"nature": [
+{
+"id": "Q4830453"
+}
+],
+"hq": [
+{
+"id": "Q956"
+}
+],
+"country": [
+{
+"id": "Q148"
+}
+]
+}
+},
+"Q5448556": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Filipe Nyusi",
+"fr": "Filipe Nyusi",
+"ru": "Филипе Ниуссе"
+},
+"descr": {
+"fr": "homme d'État mozambicain",
+"en": "President of Mozambique, 2015-2025"
+},
+"native": "Филипе Ниуссе",
+"born": "1959-02-09",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q2444671"
+}
+],
+"citizenship": [
+{
+"id": "Q1029"
+}
+],
+"occupation": [
+{
+"id": "Q81096"
+},
+{
+"id": "Q131524"
+},
+{
+"id": "Q82955"
+},
+{
+"id": "Q83307"
+}
+],
+"positions": [
+{
+"id": "Q98755271",
+"start": "2008-03-27",
+"end": "2014-03-14"
+},
+{
+"id": "Q18565665",
+"start": "2015-01-15",
+"end": "2025-01-15"
+}
+],
+"employer": [
+{
+"id": "Q177262"
+}
+],
+"party": [
+{
+"id": "Q504564"
+}
+]
+}
+},
+"Q57265": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Омар аль-Башир",
+"fr": "Omar el-Béchir",
+"en": "Omar al-Bashir"
+},
+"descr": {
+"fr": "militaire et homme d'État soudanais",
+"en": "President of Sudan from 1989 to 2019"
+},
+"native": "Омар аль-Башир",
+"born": "1944-01-01",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q5907949"
+}
+],
+"citizenship": [
+{
+"id": "Q1049"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q14948193",
+"start": "1989-06-30",
+"end": "2019-04-11"
+},
+{
+"id": "Q30100623",
+"start": "1993-10-30",
+"end": "2002-08-19"
+}
+],
+"party": [
+{
+"id": "Q1471945"
+}
+]
+}
+},
+"Q57363": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Andry Rajoelina",
+"ru": "Андри Радзуэлина",
+"en": "Andry Rajoelina"
+},
+"descr": {
+"fr": "homme d'État malgache",
+"en": "President of Madagascar (2009–2014; 2019–2023; 2023–2025)"
+},
+"native": "Андри Радзуэлина",
+"born": "1974-05-30",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q583184"
+}
+],
+"citizenship": [
+{
+"id": "Q1019"
+},
+{
+"id": "Q142"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q130857"
+}
+],
+"positions": [
+{
+"id": "Q19161338",
+"start": "2009-03-17",
+"end": "2014-01-25"
+},
+{
+"id": "Q19161338",
+"start": "2019-01-19",
+"end": "2023-09-09"
+},
+{
+"id": "Q19161338",
+"start": "2023-12-16",
+"end": "2025-10-14"
+}
+],
+"party": [
+{
+"id": "Q8058262"
+}
+]
+}
+},
+"Q57418": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Denis Sassou-Nguesso",
+"ru": "Дени Сассу-Нгессо",
+"en": "Denis Sassou-Nguesso"
+},
+"descr": {
+"fr": "militaire et homme d'État congolais",
+"en": "President of the Republic of the Congo (1979–1992; 1997–present)"
+},
+"native": "Дени Сассу-Нгессо",
+"born": "1943-11-23",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q3048212"
+}
+],
+"citizenship": [
+{
+"id": "Q1152126"
+},
+{
+"id": "Q971"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q83307"
+}
+],
+"positions": [
+{
+"id": "Q946339",
+"start": "2006-01-24",
+"end": "2007-01-24"
+},
+{
+"id": "Q19161632",
+"start": "1986-07-28",
+"end": "1987-07-27"
+},
+{
+"id": "Q10353660",
+"start": "1997-10-25",
+"end": ""
+},
+{
+"id": "Q49001219",
+"start": "",
+"end": ""
+},
+{
+"id": "Q1255921",
+"start": "",
+"end": ""
+},
+{
+"id": "Q10353660",
+"start": "1979-02-08",
+"end": "1992-08-31"
+}
+],
+"party": [
+{
+"id": "Q1785816"
+}
+]
+}
+},
+"Q57452": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "François Bozizé",
+"ru": "Франсуа Бозизе",
+"en": "François Bozizé"
+},
+"descr": {
+"fr": "homme d'État centrafricain",
+"en": "6th President of the Central African Republic"
+},
+"native": "Франсуа Бозизе",
+"born": "1946-10-14",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q746670"
+}
+],
+"citizenship": [
+{
+"id": "Q929"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q220098"
+},
+{
+"id": "Q83307"
+}
+],
+"positions": [
+{
+"id": "Q15710848",
+"start": "2003-03-15",
+"end": "2013-03-24"
+}
+]
+}
+},
+"Q57758": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Faustin-Archange Touadéra",
+"fr": "Faustin-Archange Touadéra",
+"ru": "Фостен-Аршанж Туадера"
+},
+"descr": {
+"fr": "homme d’État centrafricain",
+"en": "President of the Central African Republic since 2016"
+},
+"native": "Фостен-Аршанж Туадера",
+"born": "1957-04-21",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q3832"
+}
+],
+"citizenship": [
+{
+"id": "Q929"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q1622272"
+},
+{
+"id": "Q83307"
+},
+{
+"id": "Q170790"
+}
+],
+"positions": [
+{
+"id": "Q16773091",
+"start": "2008-01-22",
+"end": "2013-01-17"
+},
+{
+"id": "Q15710848",
+"start": "2016-03-30",
+"end": ""
+},
+{
+"id": "Q21295977",
+"start": "",
+"end": ""
+}
+],
+"party": [
+{
+"id": "Q1968085"
+},
+{
+"id": "Q104581386"
+}
+]
+}
+},
+"Q58217": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Sergueï Lavrov",
+"ru": "Сергей Викторович Лавров",
+"en": "Sergey Lavrov"
+},
+"descr": {
+"fr": "personnalité politique russe",
+"en": "Russian politician of Armenian origin, Minister of Foreign Affairs"
+},
+"native": "Сергей Викторович Лавров",
+"born": "1950-03-21",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q649"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q193391"
+},
+{
+"id": "Q82955"
+},
+{
+"id": "Q83307"
+},
+{
+"id": "Q7330070"
+}
+],
+"positions": [
+{
+"id": "Q1418873",
+"start": "2004-03-09",
+"end": ""
+},
+{
+"id": "Q4374313",
+"start": "1994-09-22",
+"end": "2004-07-12"
+},
+{
+"id": "Q111032465",
+"start": "1992-04-03",
+"end": "1994-11-03"
+},
+{
+"id": "Q1418873",
+"start": "2004-05-07",
+"end": "2004-05-12"
+},
+{
+"id": "Q1418873",
+"start": "2008-05-08",
+"end": "2008-05-12"
+},
+{
+"id": "Q1418873",
+"start": "2012-05-07",
+"end": "2012-05-21"
+},
+{
+"id": "Q1418873",
+"start": "2018-05-08",
+"end": "2018-05-18"
+},
+{
+"id": "Q1418873",
+"start": "2020-01-15",
+"end": "2020-01-21"
+},
+{
+"id": "Q1418873",
+"start": "2024-05-07",
+"end": "2024-05-14"
+}
+],
+"employer": [
+{
+"id": "Q789889"
+}
+],
+"member_of": [
+{
+"id": "Q3488410"
+}
+],
+"party": [
+{
+"id": "Q79854"
+},
+{
+"id": "Q151469"
+}
+]
+}
+},
+"Q58707": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"fr": "Aeroflot",
+"ru": "Аэрофлот",
+"en": "Aeroflot"
+},
+"descr": {
+"fr": "compagnie aérienne nationale russe",
+"en": "flag carrier of Russia"
+},
+"native": "Аэрофлот",
+"inception": "1923-02-03",
+"dissolved": "",
+"website": "https://www.aeroflot.ru",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Aeroflot_Russian_Airlines_logo_%28ru%29.svg?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:Aeroflot_Russian_Airlines_logo_%28ru%29.svg",
+"refs": {
+"nature": [
+{
+"id": "Q46970"
+},
+{
+"id": "Q270791"
+},
+{
+"id": "Q891723"
+}
+],
+"hq": [
+{
+"id": "Q649"
+}
+],
+"country": [
+{
+"id": "Q159"
+}
+],
+"leaders": [
+{
+"id": "Q4448394"
+},
+{
+"id": "Q109492715"
+}
+],
+"parent": [
+{
+"id": "Q1140115"
+}
+]
+}
+},
+"Q61585271": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Orano",
+"fr": "Orano",
+"ru": "Orano"
+},
+"descr": {
+"fr": "multinationale française",
+"en": "multinational company based in Paris"
+},
+"inception": "1984",
+"dissolved": "",
+"website": "http://www.orano.group/",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Orano.png?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:Logo_Orano.png",
+"refs": {
+"nature": [
+{
+"id": "Q43229"
+}
+],
+"hq": [
+{
+"id": "Q212947"
+}
+],
+"country": [
+{
+"id": "Q142"
+}
+],
+"founders": [
+{
+"id": "Q469310"
+}
+]
+}
+},
+"Q61948280": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Patricia Mahoney",
+"ru": "Патрисия Махони"
+},
+"descr": {
+"fr": "diplomate américaine",
+"en": "American diplomat"
+},
+"native": "Патрисия Махони",
+"born": "1959",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q30"
+}
+],
+"occupation": [
+{
+"id": "Q193391"
+}
+],
+"positions": [
+{
+"id": "Q7889404",
+"start": "2022-04-08",
+"end": ""
+},
+{
+"id": "Q7889265",
+"start": "2019-07-04",
+"end": "2022-02"
+}
+]
+}
+},
+"Q681487": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Financial Action Task Force",
+"fr": "Groupe d'action financière",
+"ru": "Группа разработки финансовых мер борьбы с отмыванием денег"
+},
+"descr": {
+"fr": "organisation intergouvernementale",
+"en": "intergovernmental organization to combat money laundering and terrorism financing"
+},
+"native": "Группа разработки финансовых мер борьбы с отмыванием денег",
+"inception": "1989-07",
+"dissolved": "",
+"website": "https://www.fatf-gafi.org",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logotype%D0%A4%D0%90%D0%A2%D0%A4.jpg?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:Logotype%D0%A4%D0%90%D0%A2%D0%A4.jpg",
+"refs": {
+"nature": [
+{
+"id": "Q245065"
+}
+],
+"hq": [
+{
+"id": "Q90"
+}
+],
+"country": [
+{
+"id": "Q142"
+}
+]
+}
+},
+"Q7070753": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Ny Hasina Andriamanjato"
+},
+"descr": {
+"fr": "homme politique malgache",
+"en": "Malagasy politician"
+},
+"born": "",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q1019"
+}
+],
+"occupation": [
+{
+"id": "Q193391"
+},
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q18204377",
+"start": "2009",
+"end": "2010"
+}
+],
+"party": [
+{
+"id": "Q4345993"
+}
+]
+}
+},
+"Q7226114": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Poly Technologies",
+"fr": "Poly Technologies"
+},
+"descr": {
+"fr": "entreprise d’État chinoise de matériels et équipements civils et surtout militaires",
+"en": "Chinese defense manufacturer"
+},
+"inception": "1984",
+"dissolved": "",
+"website": "http://polytechnologiesinc.com/",
+"refs": {
+"nature": [
+{
+"id": "Q4830453"
+},
+{
+"id": "Q270791"
+}
+],
+"parent": [
+{
+"id": "Q5099859"
+}
+]
+}
+},
+"Q76009895": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Воробей, Николай Николаевич",
+"en": "Mikalai Varabei"
+},
+"descr": {
+"fr": "",
+"en": "Belarusian businessman"
+},
+"native": "Воробей, Николай Николаевич",
+"born": "1963-05-04",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q133356"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q184"
+}
+],
+"occupation": [
+{
+"id": "Q43845"
+}
+]
+}
+},
+"Q7747": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Владимир Владимирович Путин",
+"fr": "Vladimir Poutine",
+"en": "Vladimir Putin"
+},
+"descr": {
+"fr": "homme d'État russe",
+"en": "President of the Russian Federation"
+},
+"native": "Владимир Владимирович Путин",
+"born": "1952-10-07",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q28133957"
+},
+{
+"id": "Q656"
+},
+{
+"id": "Q27899309"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q6665249"
+},
+{
+"id": "Q392651"
+},
+{
+"id": "Q9352089"
+},
+{
+"id": "Q465501"
+},
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q218295",
+"start": "2012-05-07",
+"end": ""
+},
+{
+"id": "Q218295",
+"start": "2000-05-07",
+"end": "2008-05-07"
+},
+{
+"id": "Q4399975",
+"start": "1998-07-25",
+"end": "1999-08-09"
+},
+{
+"id": "Q842386",
+"start": "2008-05-08",
+"end": "2012-05-07"
+},
+{
+"id": "Q842386",
+"start": "1999-08-16",
+"end": "2000-05-07"
+},
+{
+"id": "Q842386",
+"start": "1999-08-09",
+"end": "1999-08-16"
+},
+{
+"id": "Q1965788",
+"start": "1999-08-09",
+"end": "1999-08-16"
+},
+{
+"id": "Q38715304",
+"start": "1999-03-29",
+"end": "1999-08-09"
+},
+{
+"id": "Q4109060",
+"start": "2000-05-07",
+"end": "2008-05-07"
+},
+{
+"id": "Q4109060",
+"start": "2012-05-07",
+"end": ""
+},
+{
+"id": "Q27494237",
+"start": "2000-01-25",
+"end": "2003-01-29"
+},
+{
+"id": "Q27494237",
+"start": "2004-09-16",
+"end": "2006-05-20"
+},
+{
+"id": "Q140686",
+"start": "2012-07-16",
+"end": ""
+},
+{
+"id": "Q140686",
+"start": "",
+"end": ""
+},
+{
+"id": "Q4127082",
+"start": "1999-12-31",
+"end": "2000-05-07"
+},
+{
+"id": "Q27494237",
+"start": "2017-01-01",
+"end": "2017-12-31"
+},
+{
+"id": "Q38715670",
+"start": "",
+"end": ""
+},
+{
+"id": "Q38715852",
+"start": "",
+"end": ""
+},
+{
+"id": "Q1553195",
+"start": "2008-05-07",
+"end": "2012-05-26"
+},
+{
+"id": "Q2350808",
+"start": "",
+"end": ""
+},
+{
+"id": "Q2072298",
+"start": "",
+"end": ""
+},
+{
+"id": "Q27494237",
+"start": "2024-01-01",
+"end": "2024-12-31"
+},
+{
+"id": "Q4109060",
+"start": "1999-12-31",
+"end": "2000-05-07"
+},
+{
+"id": "Q140788044",
+"start": "2012-05-07",
+"end": ""
+},
+{
+"id": "Q140788044",
+"start": "2000-11-22",
+"end": "2008-05-07"
+}
+],
+"employer": [
+{
+"id": "Q80919"
+},
+{
+"id": "Q2031025"
+},
+{
+"id": "Q4476368"
+},
+{
+"id": "Q2060629"
+}
+],
+"member_of": [
+{
+"id": "Q730786"
+},
+{
+"id": "Q4332090"
+},
+{
+"id": "Q4397946"
+}
+],
+"party": [
+{
+"id": "Q79854"
+},
+{
+"id": "Q4488786"
+},
+{
+"id": "Q1957669"
+}
+]
+}
+},
+"Q79076564": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Nathalie Yamb",
+"ru": "Натали Яамб",
+"fr": "Nathalie Yamb"
+},
+"descr": {
+"fr": "militante politique helvético-camerounaise",
+"en": "Cameroonian-Swiss panafrican activist"
+},
+"native": "Натали Яамб",
+"born": "1969-07-22",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q68124"
+}
+],
+"citizenship": [
+{
+"id": "Q39"
+},
+{
+"id": "Q1009"
+}
+],
+"occupation": [
+{
+"id": "Q11499147"
+},
+{
+"id": "Q43845"
+},
+{
+"id": "Q4110598"
+}
+],
+"employer": [
+{
+"id": "Q18224"
+},
+{
+"id": "Q1813361"
+}
+],
+"party": [
+{
+"id": "Q15985238"
+}
+]
+}
+},
+"Q808908": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"ru": "Barrick Gold",
+"fr": "Société minière Barrick",
+"en": "Barrick Mining Corporation"
+},
+"descr": {
+"fr": "entreprise d'exploitation minière canadienne",
+"en": "company"
+},
+"inception": "1983",
+"dissolved": "",
+"website": "https://www.barrick.com",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Barrick_Gold_logo.svg?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:Barrick_Gold_logo.svg",
+"refs": {
+"nature": [
+{
+"id": "Q4830453"
+},
+{
+"id": "Q6881511"
+},
+{
+"id": "Q891723"
+}
+],
+"country": [
+{
+"id": "Q16"
+}
+],
+"founders": [
+{
+"id": "Q2158383"
+}
+]
+}
+},
+"Q89408569": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"fr": "Richard Rakotonirina",
+"en": "Richard Rakotonirina"
+},
+"descr": {
+"fr": "général et homme politique malgache",
+"en": "Malagasy general and politician"
+},
+"born": "1963-04-09",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q1006566"
+}
+],
+"citizenship": [
+{
+"id": "Q1019"
+}
+],
+"occupation": [
+{
+"id": "Q4991371"
+},
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q114798282",
+"start": "2019-01-24",
+"end": "2023-02-20"
+},
+{
+"id": "Q18204377",
+"start": "2022-10-18",
+"end": "2023-02-20"
+}
+],
+"member_of": [
+{
+"id": "Q89269309"
+}
+]
+}
+},
+"Q96357556": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Lev Dengov",
+"ru": "Деньгов, Лев Леонидович"
+},
+"descr": {
+"fr": "",
+"en": "Russian politician and businessman"
+},
+"native": "Деньгов, Лев Леонидович",
+"born": "1984-06-06",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q2280"
+}
+]
+}
+},
+"Q96395135": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Ndassima",
+"fr": "Ndassima"
+},
+"descr": {
+"fr": "mine d'or en république centrafricaine",
+"en": "gold mine in Ouaka preferecture, Central African Republic"
+},
+"inception": "",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q820477"
+}
+],
+"country": [
+{
+"id": "Q929"
+}
+]
+}
+},
+"Q98081326": {
+"checked": "2026-12-23",
+"kind": "ORG",
+"label": {
+"en": "Independent Patriots for Change",
+"fr": "Patriotes indépendants pour le changement"
+},
+"descr": {
+"fr": "parti politique namibien",
+"en": "political party in Namibia"
+},
+"inception": "",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q7278"
+}
+],
+"country": [
+{
+"id": "Q1030"
+}
+]
+}
+},
+"Q983654": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"ru": "Сергей Евгеньевич Нарышкин",
+"fr": "Sergueï Narychkine",
+"en": "Sergei Naryshkin"
+},
+"descr": {
+"fr": "personnalité politique russe",
+"en": "Director of the Foreign Intelligence Service of Russian Federation"
+},
+"native": "Сергей Евгеньевич Нарышкин",
+"born": "1954-10-27",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q656"
+}
+],
+"citizenship": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+},
+{
+"id": "Q188094"
+},
+{
+"id": "Q43845"
+}
+],
+"positions": [
+{
+"id": "Q4488944",
+"start": "2008-05-12",
+"end": "2011-12-20"
+},
+{
+"id": "Q14805701",
+"start": "2004-09-13",
+"end": "2008-05-12"
+},
+{
+"id": "Q17276321",
+"start": "",
+"end": ""
+},
+{
+"id": "Q65494714",
+"start": "2015-01-26",
+"end": "2016-01-24"
+},
+{
+"id": "Q19891837",
+"start": "2016-10-05",
+"end": ""
+},
+{
+"id": "Q4376663",
+"start": "2011-12-21",
+"end": "2016-10-05"
+},
+{
+"id": "Q17276321",
+"start": "",
+"end": ""
+},
+{
+"id": "Q38715670",
+"start": "2016-10-05",
+"end": ""
+}
+],
+"member_of": [
+{
+"id": "Q26708541"
+},
+{
+"id": "Q4146582"
+}
+],
+"party": [
+{
+"id": "Q151469"
+},
+{
+"id": "Q79854"
+}
+]
+}
+},
+"Q98497406": {
+"checked": "2026-12-23",
+"kind": "PERSON",
+"label": {
+"en": "Assimi Goïta",
+"fr": "Assimi Goïta",
+"ru": "Ассими Гоита"
+},
+"descr": {
+"fr": "militaire et homme d'État malien",
+"en": "Mali's president and military officer"
+},
+"native": "Ассими Гоита",
+"born": "1983-11-09",
+"died": "",
+"refs": {
+"birth_place": [
+{
+"id": "Q3703"
+}
+],
+"citizenship": [
+{
+"id": "Q912"
+}
+],
+"occupation": [
+{
+"id": "Q189290"
+},
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q113669206",
+"start": "2020-08-19",
+"end": "2020-09-25"
+},
+{
+"id": "Q47006779",
+"start": "2021-05-24",
+"end": ""
+},
+{
+"id": "Q104858893",
+"start": "2020-09-25",
+"end": "2021-05-25"
+},
+{
+"id": "Q137762783",
+"start": "2024-07-06",
+"end": "2025-12-24"
+}
+]
+}
+}
+},
+"labels": {
+"Q1006566": {
+"fr": "Farafangana",
+"en": "Farafangana"
+},
+"Q1008": {
+"fr": "Côte d'Ivoire",
+"en": "Ivory Coast"
+},
+"Q1009": {
+"fr": "Cameroun",
+"en": "Cameroon"
+},
+"Q1016": {
+"fr": "Libye",
+"en": "Libya"
+},
+"Q1019": {
+"fr": "Madagascar",
+"en": "Madagascar"
+},
+"Q1021156": {
+"fr": "Pouvoir civil",
+"en": "Civilian Power"
+},
+"Q1021645": {
+"fr": "immeuble de bureaux",
+"en": "office building"
+},
+"Q102673": {
+"fr": "Gazprom",
+"en": "Gazprom"
+},
+"Q1029": {
+"fr": "Mozambique",
+"en": "Mozambique"
+},
+"Q1030": {
+"fr": "Namibie",
+"en": "Namibia"
+},
+"Q1032": {
+"fr": "Niger",
+"en": "Niger"
+},
+"Q1033": {
+"fr": "Nigeria",
+"en": "Nigeria"
+},
+"Q10353660": {
+"fr": "président de la république du Congo",
+"en": "President of the Republic of the Congo"
+},
+"Q1036": {
+"fr": "Ouganda",
+"en": "Uganda"
+},
+"Q104059": {
+"fr": "Asbest",
+"en": "Asbest"
+},
+"Q1041": {
+"fr": "Sénégal",
+"en": "Senegal"
+},
+"Q104581386": {
+"fr": "Mouvement Cœurs Unis",
+"en": "United Hearts Movement"
+},
+"Q104705": {
+"fr": "Umaru Yar'Adua",
+"en": "Umaru Musa Yar'Adua"
+},
+"Q104858893": {
+"fr": "Vice President of Mali",
+"en": "Vice President of Mali"
+},
+"Q1049": {
+"fr": "Soudan",
+"en": "Sudan"
+},
+"Q1049659": {
+"fr": "président de la république de Biélorussie",
+"en": "President of Belarus"
+},
+"Q105044610": {
+"fr": "agent du FSB",
+"en": "FSB agent"
+},
+"Q1055894": {
+"fr": "député ou députée",
+"en": "deputy"
+},
+"Q105710059": {
+"fr": "Toukounous",
+"en": "Toukounous"
+},
+"Q1057214": {
+"fr": "société militaire privée",
+"en": "private military company"
+},
+"Q105822525": {
+"fr": "FRAPP France dégage",
+"en": "FRAPP-France Dégage"
+},
+"Q106638694": {
+"fr": "8e Douma d'État de la fédération de Russie",
+"en": "8th State Duma of the Russian Federation"
+},
+"Q106714385": {
+"fr": "sixième Chambre civique de la fédération de Russie",
+"en": "Sixth Civic Chamber of the Russian Federation (2017–2020)"
+},
+"Q106823225": {
+"fr": "force expéditionnaire",
+"en": "expeditionary force"
+},
+"Q106963": {
+"fr": "Abdoulaye Wade",
+"en": "Abdoulaye Wade"
+},
+"Q107586452": {
+"fr": "Ian Petrovski",
+"en": "Yan Petrovsky"
+},
+"Q107724562": {
+"fr": "ministre de l'Énergie",
+"en": "Minister of Energy"
+},
+"Q108113609": {
+"fr": "mayor of Orhei",
+"en": "mayor of Orhei"
+},
+"Q108454548": {
+"fr": "La Libertad Avanza",
+"en": "Freedom Advances"
+},
+"Q1086863": {
+"fr": "chroniqueur ou chroniqueuse de presse",
+"en": "columnist"
+},
+"Q109491354": {
+"fr": "Vladimir Alekseïev",
+"en": "Vladimir Alekseyev"
+},
+"Q109492715": {
+"fr": "Mikhail Poluboyarinov",
+"en": "Mikhail Poluboyarinov"
+},
+"Q110585485": {
+"fr": "président de l'Assemblée nationale du Mali",
+"en": "President of the National Assembly"
+},
+"Q110636115": {
+"fr": "ambassadeur de la fédération de Russie en Israël",
+"en": "ambassador of the Russian Federation to Israel"
+},
+"Q110700815": {
+"fr": "35 de Navalny",
+"en": "Navalny 35"
+},
+"Q11085831": {
+"fr": "interprète",
+"en": "interpreter"
+},
+"Q111032465": {
+"fr": "Vice-Ministre des Affaires étrangères de Russie",
+"en": "Deputy Minister of Foreign Affairs (Russia)"
+},
+"Q112062121": {
+"fr": "ministre de l'Énergie et des Mines",
+"en": "Minister of Energy and Mines"
+},
+"Q112062136": {
+"fr": "ministre de l'Intérieur et de la Sécurité publique",
+"en": "Minister of Interior and Public Security"
+},
+"Q112062141": {
+"fr": "Ministre de l'Élevage et de la Santé animale",
+"en": "Minister of Livestock Development"
+},
+"Q112075015": {
+"fr": "ministre de l'Énergie et de l'Hydraulique",
+"en": "Minister of Energy and Hydraulics"
+},
+"Q1122435": {
+"fr": "Communautés économiques régionales en Afrique",
+"en": "Regional Economic Communities"
+},
+"Q11247470": {
+"fr": "commandant",
+"en": "commanding officer"
+},
+"Q113391513": {
+"fr": "Groupe Roussitch",
+"en": "Rusich"
+},
+"Q113669206": {
+"fr": "Président du Comité national pour le salut du peuple",
+"en": "Chairman of the National Committee for the Salvation of the People"
+},
+"Q113669399": {
+"fr": "Ministre de l'Administration territoriale et de la Décentralisation (Mali)",
+"en": "Minister of Territorial Administration and Decentralisation of Mali"
+},
+"Q113946320": {
+"fr": "Président de l'Assemblée nationale",
+"en": "President of the National Assembly of Togo"
+},
+"Q1140115": {
+"fr": "gouvernement de la fédération de Russie",
+"en": "Government of Russia"
+},
+"Q114267696": {
+"fr": "Alexeï Miltchakov",
+"en": "Alexey Milchakov"
+},
+"Q1146492": {
+"fr": "Ministère de la Défense de la Fédération de Russie",
+"en": "Ministry of Defence of the Russian Federation"
+},
+"Q114798282": {
+"fr": "Minister of Defence",
+"en": "Minister of Defence"
+},
+"Q11499147": {
+"fr": "militant ou militante politique",
+"en": "political activist"
+},
+"Q1152126": {
+"fr": "république populaire du Congo",
+"en": "People's Republic of the Congo"
+},
+"Q115782": {
+"fr": "Direction générale des renseignements de l'État-major des forces armées russes et soviétiques",
+"en": "GRU"
+},
+"Q1162163": {
+"fr": "directeur ou directrice",
+"en": "director"
+},
+"Q11696": {
+"fr": "président des États-Unis",
+"en": "President of the United States"
+},
+"Q117874883": {
+"fr": "Pavel Prigojine",
+"en": "Pavel Prigozhin"
+},
+"Q1191347": {
+"fr": "Fédération internationale de judo",
+"en": "International Judo Federation"
+},
+"Q1193236": {
+"fr": "média d'information",
+"en": "news media"
+},
+"Q119567763": {
+"fr": "VTB Group",
+"en": "VTB Group"
+},
+"Q11986654": {
+"fr": "lobbyiste",
+"en": "lobbyist"
+},
+"Q12013238": {
+"fr": "ophtalmologue",
+"en": "ophthalmologist"
+},
+"Q1210015": {
+"fr": "Kaga-Bandoro",
+"en": "Kaga-Bandoro"
+},
+"Q121594": {
+"fr": "professeur",
+"en": "professor"
+},
+"Q12223147": {
+"fr": "Abdul Fatah Dukhan",
+"en": "Abdul Fatah Dukhan"
+},
+"Q12362622": {
+"fr": "philanthrope",
+"en": "philanthropist"
+},
+"Q1238570": {
+"fr": "politologue",
+"en": "political scientist"
+},
+"Q12414919": {
+"fr": "terroriste",
+"en": "terrorist"
+},
+"Q1255921": {
+"fr": "président ou présidente",
+"en": "president"
+},
+"Q125869093": {
+"fr": "Ivan Ilyin Higher School of Politics",
+"en": "Ivan Ilyin Higher School of Politics"
+},
+"Q126013706": {
+"fr": "vice-ministre de la Défense",
+"en": "Russian Deputy Minister of Defence"
+},
+"Q126361127": {
+"fr": "chef du groupe Wagner",
+"en": "Leader of the Wagner Group"
+},
+"Q127745": {
+"fr": "université nationale d'Eurasie",
+"en": "L. N. Gumilyov Eurasian National University"
+},
+"Q130857": {
+"fr": "disc jockey",
+"en": "disc jockey"
+},
+"Q131524": {
+"fr": "entrepreneur ou entrepreneuse",
+"en": "entrepreneur"
+},
+"Q13164": {
+"fr": "université d'État de Moscou",
+"en": "Lomonosov Moscow State University"
+},
+"Q1317": {
+"fr": "Oussama ben Laden",
+"en": "Osama bin Laden"
+},
+"Q133268355": {
+"fr": "Member of the State Council of the Republic of Tatarstan",
+"en": "Member of the State Council of the Republic of Tatarstan"
+},
+"Q133356": {
+"fr": "république socialiste soviétique d'Ukraine",
+"en": "Ukrainian Soviet Socialist Republic"
+},
+"Q13582652": {
+"fr": "ingénieur civil",
+"en": "civil engineer"
+},
+"Q13590141": {
+"fr": "animateur ou animatrice",
+"en": "presenter"
+},
+"Q136416303": {
+"fr": "ISL Paladins",
+"en": "ISL Paladins"
+},
+"Q136762766": {
+"fr": "UN peacekeeping mission",
+"en": "UN peacekeeping mission"
+},
+"Q137757782": {
+"fr": "Chairperson of ECOWAS",
+"en": "Chairperson of ECOWAS"
+},
+"Q137762783": {
+"fr": "President of the Alliance of Sahel States",
+"en": "President of the Alliance of Sahel States"
+},
+"Q137919791": {
+"fr": "The Platform of Russian Democratic Forces under PACE",
+"en": "The Platform of Russian Democratic Forces under PACE"
+},
+"Q138796": {
+"fr": "mouvement de résistance",
+"en": "resistance movement"
+},
+"Q1399162": {
+"fr": "Parti de la vertu",
+"en": "Virtue Party"
+},
+"Q1402561": {
+"fr": "chef militaire",
+"en": "military leader"
+},
+"Q140397868": {
+"fr": "news organization, media",
+"en": "news organization, media"
+},
+"Q140686": {
+"fr": "président ou présidente",
+"en": "chairperson"
+},
+"Q140788044": {
+"fr": "",
+"en": ""
+},
+"Q141525703": {
+"fr": "9th State Duma of the Russian Federation",
+"en": "9th State Duma of the Russian Federation"
+},
+"Q1418873": {
+"fr": "ministre des Affaires étrangères",
+"en": "Minister of Foreign Affairs"
+},
+"Q142": {
+"fr": "France",
+"en": "France"
+},
+"Q14212": {
+"fr": "premier ou première ministre",
+"en": "prime minister"
+},
+"Q14324101": {
+"fr": "membre du Soviet suprême de Biélorussie",
+"en": "member of the Supreme Soviet of Belarus"
+},
+"Q1467287": {
+"fr": "président élu des États-Unis",
+"en": "President-elect of the United States"
+},
+"Q1470315": {
+"fr": "organisation de façade",
+"en": "front organization"
+},
+"Q1471945": {
+"fr": "Congrès national",
+"en": "National Congress Party"
+},
+"Q148": {
+"fr": "République populaire de Chine",
+"en": "People's Republic of China"
+},
+"Q14805701": {
+"fr": "vice-président du gouvernement",
+"en": "Deputy Chairman of the Government of the Russian Federation"
+},
+"Q14944295": {
+"fr": "agence fédérale de Russie",
+"en": "Federal Agency"
+},
+"Q14948193": {
+"fr": "président du Soudan",
+"en": "President of Sudan"
+},
+"Q15067510": {
+"fr": "Bondokuy",
+"en": "Bondokuy"
+},
+"Q1513573": {
+"fr": "Juste Cause",
+"en": "Party of Growth"
+},
+"Q1514253": {
+"fr": "Rassemblement du peuple togolais",
+"en": "Rally of the Togolese People"
+},
+"Q151469": {
+"fr": "Russie unie",
+"en": "United Russia"
+},
+"Q1515927": {
+"fr": "Parti du salut national",
+"en": "National Salvation Party"
+},
+"Q15180": {
+"fr": "Union soviétique",
+"en": "Soviet Union"
+},
+"Q1518687": {
+"fr": "Chambre civique de la fédération de Russie",
+"en": "Civic Chamber of the Russian Federation"
+},
+"Q15253558": {
+"fr": "militant ou militante",
+"en": "activist"
+},
+"Q152951": {
+"fr": "lieutenant général",
+"en": "lieutenant general"
+},
+"Q1530022": {
+"fr": "organisation religieuse",
+"en": "religious organization"
+},
+"Q154545": {
+"fr": "Léopold Sédar Senghor",
+"en": "Léopold Sédar Senghor"
+},
+"Q15472169": {
+"fr": "mécène",
+"en": "patron of the arts"
+},
+"Q1553195": {
+"fr": "dirigeant de parti politique",
+"en": "party leader"
+},
+"Q155385": {
+"fr": "Gnassingbé Eyadema",
+"en": "Étienne Gnassingbé Eyadéma"
+},
+"Q155402": {
+"fr": "Ahmed Sékou Touré",
+"en": "Ahmed Sékou Touré"
+},
+"Q15627509": {
+"fr": "organisation militaire",
+"en": "military organization"
+},
+"Q15710848": {
+"fr": "président de la République centrafricaine",
+"en": "President of the Central African Republic"
+},
+"Q1589437": {
+"fr": "Département des opérations de maintien de la paix",
+"en": "United Nations Department of Peace Operations"
+},
+"Q159": {
+"fr": "Russie",
+"en": "Russia"
+},
+"Q15973153": {
+"fr": "administrateur civil",
+"en": "administrateur civil (France)"
+},
+"Q15985238": {
+"fr": "Liberté et démocratie pour la République",
+"en": "Liberty and Democracy for the Republic Party"
+},
+"Q16": {
+"fr": "Canada",
+"en": "Canada"
+},
+"Q1622272": {
+"fr": "professeur d'université",
+"en": "university teacher"
+},
+"Q16243030": {
+"fr": "Parti Baas syrien",
+"en": "Arab Socialist Ba'ath Party – Syria Region"
+},
+"Q16425745": {
+"fr": "Tinca",
+"en": "Tinca"
+},
+"Q16513769": {
+"fr": "aubergiste",
+"en": "innkeeper"
+},
+"Q1659060": {
+"fr": "Federal Agency for State Property Management",
+"en": "Federal Agency for State Property Management"
+},
+"Q166073": {
+"fr": "Komsomol",
+"en": "All-Union Leninist Young Communist League"
+},
+"Q16612423": {
+"fr": "Noticias Argentinas",
+"en": "Noticias Argentinas"
+},
+"Q16631548": {
+"fr": "Volokolamskoye Highway",
+"en": "Volokolamskoye Highway"
+},
+"Q16773091": {
+"fr": "Premier ministre de la République centrafricaine",
+"en": "Prime Minister of the Central African Republic"
+},
+"Q16781948": {
+"fr": "SAG-AFTRA",
+"en": "SAG-AFTRA"
+},
+"Q16831714": {
+"fr": "bâtiment gouvernemental",
+"en": "government building"
+},
+"Q1685363": {
+"fr": "propagandiste",
+"en": "propagandist"
+},
+"Q16855164": {
+"fr": "Umaro Sissoco Embaló",
+"en": "Umaro Sissoco Embaló"
+},
+"Q168559": {
+"fr": "commissaire politique",
+"en": "political commissar"
+},
+"Q16919633": {
+"fr": "oligarque russe",
+"en": "Russian oligarch"
+},
+"Q169470": {
+"fr": "physicien ou physicienne",
+"en": "physicist"
+},
+"Q16947320": {
+"fr": "géopolitologue",
+"en": "geopolitical analyst"
+},
+"Q1706722": {
+"fr": "enseignant-chercheur ou enseignante-chercheuse",
+"en": "research fellow"
+},
+"Q170790": {
+"fr": "mathématicien ou mathématicienne",
+"en": "mathematician"
+},
+"Q17127659": {
+"fr": "organisation terroriste",
+"en": "terrorist organization"
+},
+"Q17149090": {
+"fr": "organisation armée",
+"en": "armed organization"
+},
+"Q17221": {
+"fr": "porte-parole",
+"en": "spokesperson"
+},
+"Q17276321": {
+"fr": "député à la Douma",
+"en": "member of the State Duma"
+},
+"Q17287317": {
+"fr": "ministre de la Défense",
+"en": "Minister of Defence of Russia"
+},
+"Q17287320": {
+"fr": "Chairman of United Russia",
+"en": "Chairman of United Russia"
+},
+"Q17287321": {
+"fr": "ministre des Situations d'urgence",
+"en": "Minister of Emergency Situations"
+},
+"Q1756312": {
+"fr": "Guennadi Selezniov",
+"en": "Gennady Seleznyov"
+},
+"Q176799": {
+"fr": "unité militaire",
+"en": "military unit"
+},
+"Q1770882": {
+"fr": "Ali Akbar Mohtashamipur",
+"en": "Ali Akbar Mohtashamipur"
+},
+"Q177220": {
+"fr": "chanteur ou chanteuse",
+"en": "singer"
+},
+"Q177262": {
+"fr": "Portos e Caminhos de Ferro de Moçambique",
+"en": "Mozambique Ports and Railways"
+},
+"Q1775820": {
+"fr": "Kasımpaşa",
+"en": "Kasımpaşa"
+},
+"Q1780020": {
+"fr": "Commander",
+"en": "Commander"
+},
+"Q178197": {
+"fr": "mercenaire",
+"en": "mercenary"
+},
+"Q1785816": {
+"fr": "Parti congolais du travail",
+"en": "Congolese Party of Labour"
+},
+"Q1788992": {
+"fr": "organisation criminelle",
+"en": "criminal organization"
+},
+"Q1813361": {
+"fr": "MTN Group",
+"en": "MTN Group"
+},
+"Q18159431": {
+"fr": "Parti Eurasie",
+"en": "Eurasia Party"
+},
+"Q18204377": {
+"fr": "ministre des Affaires étrangères",
+"en": "Minister of Foreign Affairs"
+},
+"Q18204397": {
+"fr": "Ministère des Affaires étrangères du Togo",
+"en": "Minister of Foreign Affairs"
+},
+"Q18224": {
+"fr": "A.P. Møller-Mærsk",
+"en": "Maersk"
+},
+"Q18390049": {
+"fr": "membre du Parlement de la Moldavie",
+"en": "member of the Parliament of Moldova"
+},
+"Q184": {
+"fr": "Biélorussie",
+"en": "Belarus"
+},
+"Q184346": {
+"fr": "Pouchtchino",
+"en": "Pushchino"
+},
+"Q18565665": {
+"fr": "président de la république du Mozambique",
+"en": "President of Mozambique"
+},
+"Q186316": {
+"fr": "Ayman Al-Zaouahiri",
+"en": "Ayman al-Zawahiri"
+},
+"Q188094": {
+"fr": "économiste",
+"en": "economist"
+},
+"Q188653": {
+"fr": "Ahmed Yassine",
+"en": "Ahmad Yasin"
+},
+"Q189290": {
+"fr": "officier",
+"en": "military officer"
+},
+"Q1893430": {
+"fr": "Parti réformateur des États-Unis d'Amérique",
+"en": "Reform Party of the United States of America"
+},
+"Q19077": {
+"fr": "Parti de la justice et du développement",
+"en": "Justice and Development Party"
+},
+"Q19161338": {
+"fr": "Président de la république de Madagascar",
+"en": "President of Madagascar"
+},
+"Q19161632": {
+"fr": "président de l'Organisation de l'unité africaine",
+"en": "chairperson of the Organisation of African Unity"
+},
+"Q1922067": {
+"fr": "président de la république de Turquie",
+"en": "President of Turkey"
+},
+"Q1930187": {
+"fr": "journaliste",
+"en": "journalist"
+},
+"Q193391": {
+"fr": "diplomate",
+"en": "diplomat"
+},
+"Q193968": {
+"fr": "Mohammad Omar",
+"en": "Mohammed Omar"
+},
+"Q1957669": {
+"fr": "Unité",
+"en": "Unity"
+},
+"Q1965788": {
+"fr": "Premier vice-Premier ministre",
+"en": "First Deputy Chairman of the Government of the Russian Federation"
+},
+"Q1968085": {
+"fr": "Convergence nationale Kwa Na Kwa",
+"en": "National Convergence \"Kwa Na Kwa\""
+},
+"Q197643": {
+"fr": "Tchadan",
+"en": "Chadan"
+},
+"Q19891837": {
+"fr": "directeur du SVR",
+"en": "Director of SVR"
+},
+"Q199500": {
+"fr": "Gyumri",
+"en": "Gyumri"
+},
+"Q2006045": {
+"fr": "oligarque",
+"en": "business oligarch"
+},
+"Q2007053": {
+"fr": "Vladimir Ievtouchenkov",
+"en": "Vladimir Yevtushenkov"
+},
+"Q202006": {
+"fr": "Olusegun Obasanjo",
+"en": "Olusegun Obasanjo"
+},
+"Q202582": {
+"fr": "Lansana Conté",
+"en": "Lansana Conté"
+},
+"Q202991": {
+"fr": "Ajdabiya",
+"en": "Ajdabiya"
+},
+"Q2030731": {
+"fr": "chef de la république d'Ingouchie",
+"en": "Head of the Republic of Ingushetia"
+},
+"Q2031025": {
+"fr": "Première direction générale du KGB",
+"en": "First Chief Directorate"
+},
+"Q2060629": {
+"fr": "administration du président de Russie",
+"en": "Presidential Administration of Russia"
+},
+"Q20642011": {
+"fr": "mouvement guérillero",
+"en": "guerrilla organization"
+},
+"Q2065921": {
+"fr": "université fédérale du Sud",
+"en": "Southern Federal University"
+},
+"Q206719": {
+"fr": "Mathieu Kérékou",
+"en": "Mathieu Kérékou"
+},
+"Q20706626": {
+"fr": "trafiquant d'armes",
+"en": "arms trafficker"
+},
+"Q2072298": {
+"fr": "recruteur ou recruteuse",
+"en": "recruiter"
+},
+"Q207320": {
+"fr": "organisation paramilitaire",
+"en": "paramilitary organization"
+},
+"Q207942": {
+"fr": "Sani Abacha",
+"en": "Sani Abacha"
+},
+"Q20850503": {
+"fr": "Evgueni Prigojine",
+"en": "Yevgeny Prigozhin"
+},
+"Q20995488": {
+"fr": "président du Burkina Faso",
+"en": "president of Burkina Faso"
+},
+"Q21030356": {
+"fr": "député turc",
+"en": "member of the Grand National Assembly of Turkey"
+},
+"Q210692": {
+"fr": "Russie juste",
+"en": "A Just Russia"
+},
+"Q212115": {
+"fr": "Parti libéral-démocrate de Russie",
+"en": "Liberal Democratic Party of Russia"
+},
+"Q212947": {
+"fr": "Châtillon",
+"en": "Châtillon"
+},
+"Q21295977": {
+"fr": "député",
+"en": "Member of the National Assembly of the Central African Republic"
+},
+"Q21296004": {
+"fr": "député à l'Assemblée nationale du Togo",
+"en": "Member of the National Assembly of Togo"
+},
+"Q213283": {
+"fr": "mission diplomatique",
+"en": "diplomatic mission"
+},
+"Q21512362": {
+"fr": "djihadiste",
+"en": "jihadist"
+},
+"Q2152544": {
+"fr": "Mouvement international eurasiatique",
+"en": "Eurasian Movement"
+},
+"Q215536": {
+"fr": "marchand ou marchande",
+"en": "merchant"
+},
+"Q2158383": {
+"fr": "Peter Munk",
+"en": "Peter Munk"
+},
+"Q2159907": {
+"fr": "criminel ou criminelle",
+"en": "criminal"
+},
+"Q217": {
+"fr": "Moldavie",
+"en": "Moldova"
+},
+"Q217411": {
+"fr": "Beyoğlu",
+"en": "Beyoğlu"
+},
+"Q218295": {
+"fr": "président de la fédération de Russie",
+"en": "President of Russia"
+},
+"Q218981": {
+"fr": "Androy",
+"en": "Androy"
+},
+"Q219577": {
+"fr": "holding",
+"en": "holding company"
+},
+"Q219728": {
+"fr": "Abdou Diouf",
+"en": "Abdou Diouf"
+},
+"Q220098": {
+"fr": "seigneur de guerre",
+"en": "warlord"
+},
+"Q220222": {
+"fr": "Nation of Islam",
+"en": "Nation of Islam"
+},
+"Q220227": {
+"fr": "Mamadou Tandja",
+"en": "Mamadou Tandja"
+},
+"Q22080618": {
+"fr": "Union pour la République",
+"en": "Union for the Republic"
+},
+"Q22662561": {
+"fr": "animateur de jeu télévisé",
+"en": "game show host"
+},
+"Q2280": {
+"fr": "Minsk",
+"en": "Minsk"
+},
+"Q229": {
+"fr": "Chypre",
+"en": "Cyprus"
+},
+"Q2306091": {
+"fr": "sociologue",
+"en": "sociologist"
+},
+"Q2312553": {
+"fr": "Tinzawatène",
+"en": "Tinzaouaten"
+},
+"Q2324556": {
+"fr": "média d'État",
+"en": "state media"
+},
+"Q2332512": {
+"fr": "Tidermène",
+"en": "Tidermène"
+},
+"Q23438": {
+"fr": "Achgabat",
+"en": "Ashgabat"
+},
+"Q2350808": {
+"fr": "président à vie",
+"en": "president for life"
+},
+"Q23530": {
+"fr": "Dmitri Medvedev",
+"en": "Dmitry Medvedev"
+},
+"Q23792": {
+"fr": "Palestine",
+"en": "Palestine"
+},
+"Q2385804": {
+"fr": "institution de formation",
+"en": "educational institution"
+},
+"Q24237654": {
+"fr": "Haibatullah Akhundzada",
+"en": "Hibatullah Akhundzada"
+},
+"Q2430415": {
+"fr": "Premier ministre de Turquie",
+"en": "Prime Minister of Turkey"
+},
+"Q2444671": {
+"fr": "district de Mueda",
+"en": "Mueda District"
+},
+"Q245065": {
+"fr": "organisation intergouvernementale",
+"en": "intergovernmental organization"
+},
+"Q2462124": {
+"fr": "The Trump Organization",
+"en": "The Trump Organization"
+},
+"Q2462658": {
+"fr": "manager ou manageuse",
+"en": "manager"
+},
+"Q24930044": {
+"fr": "Juste cause",
+"en": "Right Cause"
+},
+"Q2530": {
+"fr": "Gerhard Schröder",
+"en": "Gerhard Schröder"
+},
+"Q25498281": {
+"fr": "vendeuse ou vendeur de hot-dogs",
+"en": "hot dog vendor"
+},
+"Q25520": {
+"fr": "Iyad ag Ghali",
+"en": "Iyad Ag Ghaly"
+},
+"Q258": {
+"fr": "Afrique du Sud",
+"en": "South Africa"
+},
+"Q2602792": {
+"fr": "chef de cabinet des ministres d'Argentine",
+"en": "Chief of the Cabinet of Ministers of Argentina"
+},
+"Q2611794": {
+"fr": "Qardaha District",
+"en": "Qardaha District"
+},
+"Q262317": {
+"fr": "Tinariwen",
+"en": "Tinariwen"
+},
+"Q262346": {
+"fr": "Abdulsalami Abubakar",
+"en": "Abdulsalami Abubakar"
+},
+"Q2640783": {
+"fr": "New Black Panther Party",
+"en": "New Black Panther Party"
+},
+"Q26708541": {
+"fr": "7e Douma d'État de la fédération de Russie",
+"en": "7th State Duma of the Russian Federation"
+},
+"Q270791": {
+"fr": "entreprise d'État",
+"en": "state-owned enterprise"
+},
+"Q273108": {
+"fr": "condottiere",
+"en": "condottiero"
+},
+"Q2738074": {
+"fr": "mouvement politique",
+"en": "political movement"
+},
+"Q27478538": {
+"fr": "La Nación +",
+"en": "La Nación +"
+},
+"Q27494237": {
+"fr": "Chairman of the Council of CIS Heads of State",
+"en": "Chairman of the Council of CIS Heads of State"
+},
+"Q27899309": {
+"fr": "Léningrad",
+"en": "Leningrad"
+},
+"Q2801262": {
+"fr": "groupe de hackers",
+"en": "hacker group"
+},
+"Q28015471": {
+"fr": "Président de la République du togolaise",
+"en": "President of Togo"
+},
+"Q28038712": {
+"fr": "ambassadeur de la fédération de Russie",
+"en": "ambassador of the Russian Federation"
+},
+"Q281000": {
+"fr": "Koutiala",
+"en": "Koutiala"
+},
+"Q28133957": {
+"fr": "V.F. Snegiryov Maternity Hospital No.6",
+"en": "V.F. Snegiryov Maternity Hospital No.6"
+},
+"Q2829007": {
+"fr": "Akhtar Mohammad Mansour",
+"en": "Akhtar Mansour"
+},
+"Q2838240": {
+"fr": "Alliance pour la démocratie au Mali-Parti africain pour la solidarité et la justice",
+"en": "Alliance for Democracy in Mali"
+},
+"Q2860863": {
+"fr": "Orano Niger",
+"en": "Orano Niger"
+},
+"Q2906862": {
+"fr": "influenceur ou influenceuse numérique",
+"en": "influencer"
+},
+"Q2910064": {
+"fr": "Bongouanou",
+"en": "Bongouanou"
+},
+"Q2917380": {
+"fr": "fugitif",
+"en": "fugitive"
+},
+"Q29468": {
+"fr": "Parti républicain",
+"en": "Republican Party"
+},
+"Q29552": {
+"fr": "Parti démocrate",
+"en": "Democratic Party"
+},
+"Q2985582": {
+"fr": "Comité olympique malgache",
+"en": "Olympic Committee"
+},
+"Q30": {
+"fr": "États-Unis",
+"en": "United States"
+},
+"Q30100623": {
+"fr": "Premier ministre du Soudan",
+"en": "Prime Minister of Sudan"
+},
+"Q30100640": {
+"fr": "Premier ministre du Mali",
+"en": "Prime Minister of Mali"
+},
+"Q30100661": {
+"fr": "Premier ministre du Togo",
+"en": "President of the Council of Ministers of Togo"
+},
+"Q30185": {
+"fr": "maire",
+"en": "mayor"
+},
+"Q303024": {
+"fr": "Front de salut national libyen",
+"en": "National Front for the Salvation of Libya"
+},
+"Q30461": {
+"fr": "président ou présidente",
+"en": "president"
+},
+"Q3048212": {
+"fr": "Edou",
+"en": "Edou"
+},
+"Q307182": {
+"fr": "Abdel Aziz al-Rantissi",
+"en": "Abdel Aziz al-Rantissi"
+},
+"Q30744809": {
+"fr": "Afagnan",
+"en": "Afagnan"
+},
+"Q312716": {
+"fr": "Dawda Jawara",
+"en": "Dawda Kairaba Jawara"
+},
+"Q313239": {
+"fr": "Alpha Oumar Konaré",
+"en": "Alpha Oumar Konaré"
+},
+"Q317219": {
+"fr": "Abdul Ghani Baradar",
+"en": "Abdul Ghani Baradar"
+},
+"Q31886605": {
+"fr": "Mouvement impérial russe",
+"en": "Russian Imperial Movement"
+},
+"Q321022": {
+"fr": "Parti national-bolchévique",
+"en": "National Bolshevik Party"
+},
+"Q326653": {
+"fr": "comptable",
+"en": "accountant"
+},
+"Q327333": {
+"fr": "agence publique",
+"en": "government agency"
+},
+"Q327591": {
+"fr": "indépendant",
+"en": "independent politician"
+},
+"Q3282637": {
+"fr": "producteur ou productrice de cinéma",
+"en": "film producer"
+},
+"Q328786": {
+"fr": "Mohammad Hussein Fadlallah",
+"en": "Mohammad Hussein Fadlallah"
+},
+"Q33": {
+"fr": "Finlande",
+"en": "Finland"
+},
+"Q3319064": {
+"fr": "Mohammed Taha",
+"en": "Mohammad Taha"
+},
+"Q333415": {
+"fr": "Ibrahim Babangida",
+"en": "Ibrahim Babangida"
+},
+"Q336218": {
+"fr": "Nicéphore Soglo",
+"en": "Nicéphore Soglo"
+},
+"Q33935": {
+"fr": "Tel Aviv",
+"en": "Tel Aviv"
+},
+"Q3398872": {
+"fr": "porte-parole de gouvernement",
+"en": "government speaker"
+},
+"Q33999": {
+"fr": "acteur ou actrice",
+"en": "actor"
+},
+"Q340169": {
+"fr": "média",
+"en": "communications media"
+},
+"Q3412663": {
+"fr": "quai Sainte-Sophie",
+"en": "Sofiyskaya Embankment"
+},
+"Q3419939": {
+"fr": "Rassemblement pour le Mali",
+"en": "Rally for Mali"
+},
+"Q3427922": {
+"fr": "restaurateur ou restauratrice",
+"en": "restaurateur"
+},
+"Q3488410": {
+"fr": "Société impériale orthodoxe de Palestine",
+"en": "Imperial Orthodox Palestine Society"
+},
+"Q3510872": {
+"fr": "Bola Tinubu",
+"en": "Bola Tinubu"
+},
+"Q354695": {
+"fr": "Yakubu Gowon",
+"en": "Yakubu Gowon"
+},
+"Q3561": {
+"fr": "Alger",
+"en": "Algiers"
+},
+"Q35798": {
+"fr": "pouvoir exécutif",
+"en": "executive branch"
+},
+"Q3606247": {
+"fr": "Union africaine de judo",
+"en": "African Judo Union"
+},
+"Q361567": {
+"fr": "Muhammadu Buhari",
+"en": "Muhammadu Buhari"
+},
+"Q36180": {
+"fr": "écrivain ou écrivaine",
+"en": "writer"
+},
+"Q3624010": {
+"fr": "Parti Șor",
+"en": "Șor Party"
+},
+"Q3646": {
+"fr": "Krasnodar",
+"en": "Krasnodar"
+},
+"Q36597284": {
+"fr": "Groupe Wagner",
+"en": "Wagner Group"
+},
+"Q3674": {
+"fr": "Niamey",
+"en": "Niamey"
+},
+"Q3703": {
+"fr": "Bamako",
+"en": "Bamako"
+},
+"Q3718": {
+"fr": "Dakar",
+"en": "Dakar"
+},
+"Q37226": {
+"fr": "enseignant ou enseignante",
+"en": "teacher"
+},
+"Q372436": {
+"fr": "personne d'État",
+"en": "statesperson"
+},
+"Q3738156": {
+"fr": "arnaqueur",
+"en": "deceiver"
+},
+"Q377117": {
+"fr": "traiteur",
+"en": "traiteur"
+},
+"Q3777": {
+"fr": "Ouagadougou",
+"en": "Ouagadougou"
+},
+"Q3787": {
+"fr": "Abuja",
+"en": "Abuja"
+},
+"Q381970": {
+"fr": "Imad Moughniyah",
+"en": "Imad Mughniyah"
+},
+"Q3820": {
+"fr": "Beyrouth",
+"en": "Beirut"
+},
+"Q38239859": {
+"fr": "officier d'armée de terre",
+"en": "army officer"
+},
+"Q3832": {
+"fr": "Bangui",
+"en": "Bangui"
+},
+"Q384593": {
+"fr": "policier ou policière",
+"en": "police officer"
+},
+"Q38715304": {
+"fr": "Secretary of the Security Council of Russia",
+"en": "Secretary of the Security Council of Russia"
+},
+"Q38715670": {
+"fr": "Permanent member of the Security Council of Russia",
+"en": "Permanent member of the Security Council of Russia"
+},
+"Q38715852": {
+"fr": "",
+"en": ""
+},
+"Q3889": {
+"fr": "Maputo",
+"en": "Maputo"
+},
+"Q39": {
+"fr": "Suisse",
+"en": "Switzerland"
+},
+"Q3915": {
+"fr": "Antananarivo",
+"en": "Antananarivo"
+},
+"Q392651": {
+"fr": "agent de renseignement",
+"en": "intelligence agent"
+},
+"Q399": {
+"fr": "Arménie",
+"en": "Armenia"
+},
+"Q40": {
+"fr": "Autriche",
+"en": "Austria"
+},
+"Q4002666": {
+"fr": "médecin militaire",
+"en": "military physician"
+},
+"Q406": {
+"fr": "Istanbul",
+"en": "Istanbul"
+},
+"Q40816": {
+"fr": "Benghazi",
+"en": "Benghazi"
+},
+"Q4109060": {
+"fr": "commandeur-en-chef suprême des forces armées de la fédération de Russie",
+"en": "Supreme Commander-in-Chief of the Armed Forces of the Russian Federation"
+},
+"Q4110598": {
+"fr": "vlogueur ou vlogueuse",
+"en": "vlogger"
+},
+"Q4127082": {
+"fr": "président de la Russie par intérim",
+"en": "Acting President of Russia"
+},
+"Q414": {
+"fr": "Argentine",
+"en": "Argentina"
+},
+"Q4146582": {
+"fr": "6e Douma d'État de la fédération de Russie",
+"en": "6th State Duma of the Russian Federation"
+},
+"Q4151339": {
+"fr": "gouverneur de l'oblast de Moscou",
+"en": "governor of Moscow Oblast"
+},
+"Q4198339": {
+"fr": "Club d'Izborsk",
+"en": "Izborsk Club"
+},
+"Q4244707": {
+"fr": "Koujenkino",
+"en": "Kuzhenkino"
+},
+"Q4244708": {
+"fr": "Kuschenkino",
+"en": "Kuzhenkino"
+},
+"Q426417": {
+"fr": "Boghassa",
+"en": "Boghassa"
+},
+"Q4288523": {
+"fr": "université internationale indépendante d'écologie et de sciences politiques",
+"en": "International Independent University of Environmental and Political Sciences"
+},
+"Q43": {
+"fr": "Turquie",
+"en": "Turkey"
+},
+"Q43179": {
+"fr": "Ellen Johnson Sirleaf",
+"en": "Ellen Johnson Sirleaf"
+},
+"Q43229": {
+"fr": "organisation",
+"en": "organization"
+},
+"Q4330217": {
+"fr": "deuxième Chambre civique de la fédération de Russie",
+"en": "second Civic Chamber of the Russian Federation"
+},
+"Q4330218": {
+"fr": "première Chambre civique de la fédération de Russie",
+"en": "first Civic Chamber of the Russian Federation"
+},
+"Q4332090": {
+"fr": "Ozero",
+"en": "Ozero"
+},
+"Q4339596": {
+"fr": "Russie ouverte",
+"en": "Open Russia"
+},
+"Q4345993": {
+"fr": "Parti du congrès de l'indépendance de Madagascar",
+"en": "Congress Party for the Independence of Madagascar"
+},
+"Q4374313": {
+"fr": "représentant permanent de la Russie au conseil de sécurité de l'ONU",
+"en": "Permanent Representative of Russia to the United Nations"
+},
+"Q4376663": {
+"fr": "président de la Douma d'État",
+"en": "Chairman of the State Duma"
+},
+"Q43845": {
+"fr": "personnalité du monde des affaires",
+"en": "businessperson"
+},
+"Q43937": {
+"fr": "Azawad",
+"en": "Azawad"
+},
+"Q4397843": {
+"fr": "Rosneftegaz",
+"en": "Rosneftegaz"
+},
+"Q4397946": {
+"fr": "Académie russe des arts",
+"en": "Russian Academy of Arts"
+},
+"Q4398633": {
+"fr": "Arkadi Rotenberg",
+"en": "Arkady Rotenberg"
+},
+"Q4399975": {
+"fr": "directeur du Service fédéral de sécurité de la fédération de Russie",
+"en": "Director of the Federal Security Service"
+},
+"Q44059": {
+"fr": "La Plata",
+"en": "La Plata"
+},
+"Q4414": {
+"fr": "Faure Essozimna Gnassingbé",
+"en": "Faure Essozimna Gnassingbé"
+},
+"Q4448394": {
+"fr": "Sergei Alexandrovsky",
+"en": "Sergei Alexandrovsky"
+},
+"Q4452146": {
+"fr": "Tarskoye",
+"en": "Tarskoye"
+},
+"Q4462999": {
+"fr": "Trigulyaj",
+"en": "Trigulyaj"
+},
+"Q4471691": {
+"fr": "rue Vozdvijenka",
+"en": "Vozdvizhenka Street"
+},
+"Q4476368": {
+"fr": "Direction administrative du président de la fédération de Russie",
+"en": "Administrative Directorate of the President of the Russian Federation"
+},
+"Q4488786": {
+"fr": "Notre maison la Russie",
+"en": "Our Home – Russia"
+},
+"Q4488944": {
+"fr": "chef de l'administration présidentielle de la fédération de Russie",
+"en": "Kremlin Chief of Staff"
+},
+"Q45666735": {
+"fr": "Dmitri Outkine",
+"en": "Dmitry Utkin"
+},
+"Q465501": {
+"fr": "cascadeur ou cascadeuse",
+"en": "stunt performer"
+},
+"Q46930": {
+"fr": "Khaled Mechaal",
+"en": "Khaled Mashal"
+},
+"Q469310": {
+"fr": "Anne Lauvergeon",
+"en": "Anne Lauvergeon"
+},
+"Q46970": {
+"fr": "compagnie aérienne",
+"en": "airline"
+},
+"Q47006779": {
+"fr": "président de la république du Mali",
+"en": "President of Mali"
+},
+"Q47064": {
+"fr": "militaire",
+"en": "military personnel"
+},
+"Q47492": {
+"fr": "Gaza",
+"en": "Gaza City"
+},
+"Q4749624": {
+"fr": "A24",
+"en": "A24"
+},
+"Q482247": {
+"fr": "América TV",
+"en": "América TV"
+},
+"Q482980": {
+"fr": "auteur ou autrice",
+"en": "author"
+},
+"Q4830453": {
+"fr": "entreprise",
+"en": "business"
+},
+"Q48352": {
+"fr": "chef d'État",
+"en": "head of state"
+},
+"Q484876": {
+"fr": "directeur général ou directrice générale",
+"en": "chief executive officer"
+},
+"Q488205": {
+"fr": "auteur-compositeur-interprète ou auteure-compositrice-interprète",
+"en": "singer-songwriter"
+},
+"Q49001219": {
+"fr": "Vice-président de la République du Congo",
+"en": "Vice President of the Republic of the Congo"
+},
+"Q493078": {
+"fr": "liste des milliardaires du monde",
+"en": "The World's Billionaires"
+},
+"Q49470109": {
+"fr": "Concord Management and Consulting",
+"en": "Concord Management and Consulting"
+},
+"Q495015": {
+"fr": "université Fudan",
+"en": "Fudan University"
+},
+"Q4964182": {
+"fr": "philosophe",
+"en": "philosopher"
+},
+"Q4967182": {
+"fr": "général de brigade",
+"en": "brigadier"
+},
+"Q4991371": {
+"fr": "soldat",
+"en": "soldier"
+},
+"Q504564": {
+"fr": "Front de libération du Mozambique",
+"en": "FRELIMO"
+},
+"Q50678": {
+"fr": "John Dramani Mahama",
+"en": "John Mahama"
+},
+"Q5099859": {
+"fr": "China Poly Group Corporation",
+"en": "China Poly Group Corporation"
+},
+"Q51002": {
+"fr": "Jerry Rawlings",
+"en": "Jerry Rawlings"
+},
+"Q51005": {
+"fr": "John Kufuor",
+"en": "John Kufuor"
+},
+"Q5121444": {
+"fr": "officier de renseignement",
+"en": "intelligence officer"
+},
+"Q515657": {
+"fr": "Siaka Stevens",
+"en": "Siaka Stevens"
+},
+"Q525666": {
+"fr": "Igor Setchine",
+"en": "Igor Sechin"
+},
+"Q544617": {
+"fr": "Alexander Kolmakov",
+"en": "Alexander Kolmakov"
+},
+"Q557880": {
+"fr": "investisseur ou investisseuse",
+"en": "investor"
+},
+"Q5638061": {
+"fr": "General Secretariat of the Presidency of the Argentine Nation",
+"en": "General Secretariat of the Presidency of the Argentine Nation"
+},
+"Q57324": {
+"fr": "Blaise Compaoré",
+"en": "Blaise Compaoré"
+},
+"Q57380": {
+"fr": "Goodluck Jonathan",
+"en": "Goodluck Jonathan"
+},
+"Q57413": {
+"fr": "Alassane Ouattara",
+"en": "Alassane Ouattara"
+},
+"Q57438": {
+"fr": "Macky Sall",
+"en": "Macky Sall"
+},
+"Q57482": {
+"fr": "Mahamadou Issoufou",
+"en": "Mahamadou Issoufou"
+},
+"Q578109": {
+"fr": "producteur ou productrice de télévision",
+"en": "television producer"
+},
+"Q581379": {
+"fr": "Gulu",
+"en": "Gulu City"
+},
+"Q583184": {
+"fr": "Antsirabe",
+"en": "Antsirabe"
+},
+"Q5838892": {
+"fr": "School of Economics and Business Administration",
+"en": "School of Economics and Business Administration"
+},
+"Q5843899": {
+"fr": "Molkine",
+"en": "Molkin"
+},
+"Q5858872": {
+"fr": "Interamerican Open University",
+"en": "Interamerican Open University"
+},
+"Q589298": {
+"fr": "rédacteur ou rédactrice en chef",
+"en": "editor-in-chief"
+},
+"Q5907949": {
+"fr": "Hosh Bannaga",
+"en": "Hosh Bannaga"
+},
+"Q5915760": {
+"fr": "infobae.com",
+"en": "infobae"
+},
+"Q593644": {
+"fr": "chimiste",
+"en": "chemist"
+},
+"Q6011976": {
+"fr": "Metro",
+"en": "Metro"
+},
+"Q6014": {
+"fr": "Barnaoul",
+"en": "Barnaul"
+},
+"Q6051619": {
+"fr": "publiciste",
+"en": "publicist"
+},
+"Q609269": {
+"fr": "corps de l'Armée russe",
+"en": "army corps"
+},
+"Q61819312": {
+"fr": "directeur d'ONG",
+"en": "NGO director"
+},
+"Q62925885": {
+"fr": "maire d'Istanbul",
+"en": "mayor of Istanbul"
+},
+"Q64086835": {
+"fr": "Marshall Capital Partners",
+"en": "Marshall Capital Partners"
+},
+"Q644687": {
+"fr": "illustrateur ou illustratrice",
+"en": "illustrator"
+},
+"Q645883": {
+"fr": "opération militaire",
+"en": "military operation"
+},
+"Q648464": {
+"fr": "président de la République arabe syrienne",
+"en": "President of Syria"
+},
+"Q649": {
+"fr": "Moscou",
+"en": "Moscow"
+},
+"Q65176929": {
+"fr": "public joint-stock company",
+"en": "public joint-stock company"
+},
+"Q65494714": {
+"fr": "représentant à l'Assemblée parlementaire du Conseil de l'Europe",
+"en": "Representative of the Parliamentary Assembly of the Council of Europe"
+},
+"Q656": {
+"fr": "Saint-Pétersbourg",
+"en": "Saint Petersburg"
+},
+"Q6576": {
+"fr": "Irkoutsk",
+"en": "Irkutsk"
+},
+"Q6602": {
+"fr": "Strasbourg",
+"en": "Strasbourg"
+},
+"Q662729": {
+"fr": "personnalité",
+"en": "public figure"
+},
+"Q6665249": {
+"fr": "judoka",
+"en": "judoka"
+},
+"Q672108": {
+"fr": "Conseil de sécurité de la fédération de Russie",
+"en": "Security Council of Russia"
+},
+"Q6762254": {
+"fr": "Islamist movement",
+"en": "Islamist movement"
+},
+"Q68124": {
+"fr": "La Chaux-de-Fonds",
+"en": "La Chaux-de-Fonds"
+},
+"Q6881511": {
+"fr": "entreprise",
+"en": "enterprise"
+},
+"Q6893312": {
+"fr": "Mohammed Saleh Al Sada",
+"en": "Mohammed Saleh Al Sada"
+},
+"Q7049045": {
+"fr": "acteur non étatique",
+"en": "non-state actor"
+},
+"Q708854": {
+"fr": "Mahmoud al-Zahar",
+"en": "Mahmoud al-Zahar"
+},
+"Q70902699": {
+"fr": "Rosneft headquarter",
+"en": "Rosneft headquarter"
+},
+"Q718601": {
+"fr": "Nana Addo Dankwa Akufo-Addo",
+"en": "Nana Akufo-Addo"
+},
+"Q7210356": {
+"fr": "organisation politique",
+"en": "political organization"
+},
+"Q7219932": {
+"fr": "Imad al-Alami",
+"en": "Imad al-Alami"
+},
+"Q726762": {
+"fr": "Société russe de géographie",
+"en": "Russian Geographical Society"
+},
+"Q7278": {
+"fr": "parti politique",
+"en": "political party"
+},
+"Q730038": {
+"fr": "établissement de crédit",
+"en": "credit institution"
+},
+"Q7301138": {
+"fr": "investisseur immobilier",
+"en": "real estate entrepreneur"
+},
+"Q730786": {
+"fr": "Front populaire panrusse",
+"en": "All-Russia People's Front"
+},
+"Q7330070": {
+"fr": "ministre des Affaires étrangères",
+"en": "foreign minister"
+},
+"Q736415": {
+"fr": "conférencier ou conférencière",
+"en": "conferencier"
+},
+"Q736559": {
+"fr": "secrétaire d'État",
+"en": "secretary of state"
+},
+"Q737835": {
+"fr": "université de Téhéran",
+"en": "University of Tehran"
+},
+"Q739": {
+"fr": "Colombie",
+"en": "Colombia"
+},
+"Q7453960": {
+"fr": "Kasimirovich Borislav",
+"en": "Kasimirovich Borislav"
+},
+"Q746670": {
+"fr": "Mouila",
+"en": "Mouila"
+},
+"Q753110": {
+"fr": "auteur-compositeur ou autrice-compositrice",
+"en": "songwriter"
+},
+"Q7540126": {
+"fr": "quartier général",
+"en": "headquarters"
+},
+"Q76493": {
+"fr": "Dzerjinsk",
+"en": "Dzerzhinsk"
+},
+"Q771251": {
+"fr": "Kati",
+"en": "Kati"
+},
+"Q772547": {
+"fr": "forces armées",
+"en": "armed forces"
+},
+"Q7747": {
+"fr": "Vladimir Poutine",
+"en": "Vladimir Putin"
+},
+"Q783794": {
+"fr": "compagnie",
+"en": "company"
+},
+"Q7889265": {
+"fr": "ambassadeur des États-Unis au Bénin",
+"en": "United States Ambassador to Benin"
+},
+"Q7889404": {
+"fr": "ambassadeur des États-Unis en République centrafricaine",
+"en": "United States Ambassador to the Central African Republic"
+},
+"Q789889": {
+"fr": "ministère des Affaires étrangères de la fédération de Russie",
+"en": "Ministry of Foreign Affairs of the Russian Federation"
+},
+"Q791673": {
+"fr": "Avdiïvka",
+"en": "Avdiivka"
+},
+"Q794": {
+"fr": "Iran",
+"en": "Iran"
+},
+"Q79854": {
+"fr": "Parti communiste de l'Union soviétique",
+"en": "Communist Party of the Soviet Union"
+},
+"Q7987822": {
+"fr": "Western Eye Hospital",
+"en": "Western Eye Hospital"
+},
+"Q79913": {
+"fr": "organisation non gouvernementale",
+"en": "non-governmental organization"
+},
+"Q801": {
+"fr": "Israël",
+"en": "Israel"
+},
+"Q8058262": {
+"fr": "Tanora MalaGasy Vonona",
+"en": "Young Malagasies Determined"
+},
+"Q80919": {
+"fr": "KGB",
+"en": "KGB"
+},
+"Q81096": {
+"fr": "ingénieur ou ingénieure",
+"en": "engineer"
+},
+"Q81891719": {
+"fr": "Usine à trolls",
+"en": "troll farm"
+},
+"Q820477": {
+"fr": "mine",
+"en": "mine"
+},
+"Q822": {
+"fr": "Liban",
+"en": "Lebanon"
+},
+"Q824043": {
+"fr": "",
+"en": ""
+},
+"Q82955": {
+"fr": "personnalité politique",
+"en": "politician"
+},
+"Q83307": {
+"fr": "ministre",
+"en": "minister"
+},
+"Q842386": {
+"fr": "président du gouvernement de la fédération de Russie",
+"en": "Prime Minister of Russia"
+},
+"Q843": {
+"fr": "Pakistan",
+"en": "Pakistan"
+},
+"Q846": {
+"fr": "Qatar",
+"en": "Qatar"
+},
+"Q846344": {
+"fr": "Vadzim Zajcaw",
+"en": "Vadzim Zajcaw"
+},
+"Q84720447": {
+"fr": "Andreï Trochev",
+"en": "Andrey Troshev"
+},
+"Q858": {
+"fr": "Syrie",
+"en": "Syria"
+},
+"Q863": {
+"fr": "Tadjikistan",
+"en": "Tajikistan"
+},
+"Q8646": {
+"fr": "Hong Kong",
+"en": "Hong Kong"
+},
+"Q876864": {
+"fr": "éditeur associé",
+"en": "editing staff"
+},
+"Q883": {
+"fr": "Novossibirsk",
+"en": "Novosibirsk"
+},
+"Q88379315": {
+"fr": "Fondation pour le développement des initiatives historiques franco-russes",
+"en": "The Foundation for the Development of Russian-French Historical Initiatives"
+},
+"Q889": {
+"fr": "Afghanistan",
+"en": "Afghanistan"
+},
+"Q8897236": {
+"fr": "Union socialiste arabe",
+"en": "Libyan Arab Socialist Union"
+},
+"Q891723": {
+"fr": "société anonyme avec appel public à l'épargne",
+"en": "public company"
+},
+"Q89269309": {
+"fr": "gouvernement Ntsay I",
+"en": "Ntsay Cabinet"
+},
+"Q90": {
+"fr": "Paris",
+"en": "Paris"
+},
+"Q9065655": {
+"fr": "Radio Rivadavia",
+"en": "Radio Rivadavia"
+},
+"Q911554": {
+"fr": "magnat des affaires",
+"en": "business magnate"
+},
+"Q912": {
+"fr": "Mali",
+"en": "Mali"
+},
+"Q920212": {
+"fr": "Parti de la prospérité",
+"en": "Welfare Party"
+},
+"Q929": {
+"fr": "République centrafricaine",
+"en": "Central African Republic"
+},
+"Q929300": {
+"fr": "Saif al-Adel",
+"en": "Saif al-Adel"
+},
+"Q9352089": {
+"fr": "espion ou espionne",
+"en": "spy"
+},
+"Q9365": {
+"fr": "Douchanbé",
+"en": "Dushanbe"
+},
+"Q936518": {
+"fr": "fabricant aéronautique et spatial",
+"en": "aerospace manufacturer"
+},
+"Q939616": {
+"fr": "service secret",
+"en": "secret service"
+},
+"Q945": {
+"fr": "Togo",
+"en": "Togo"
+},
+"Q946339": {
+"fr": "président de l'Union africaine",
+"en": "Chairperson of the African Union"
+},
+"Q947873": {
+"fr": "animateur ou animatrice de télévision",
+"en": "television presenter"
+},
+"Q956": {
+"fr": "Pékin",
+"en": "Beijing"
+},
+"Q959": {
+"fr": "Vladivostok",
+"en": "Vladivostok"
+},
+"Q960": {
+"fr": "Touva",
+"en": "Tuva"
+},
+"Q962": {
+"fr": "Bénin",
+"en": "Benin"
+},
+"Q962394": {
+"fr": "Hassan Youssef",
+"en": "Hassan Yousef"
+},
+"Q96435835": {
+"fr": "Ivan Tertel",
+"en": "Ivan Tertel"
+},
+"Q965": {
+"fr": "Burkina Faso",
+"en": "Burkina Faso"
+},
+"Q971": {
+"fr": "République du Congo",
+"en": "Republic of the Congo"
+},
+"Q97354861": {
+"fr": "Jamaica Hospital",
+"en": "Jamaica Hospital Medical Center"
+},
+"Q981755": {
+"fr": "Kopys",
+"en": "Kopyś"
+},
+"Q98479245": {
+"fr": "Comité national pour le salut du peuple",
+"en": "National Committee for the Salvation of the People"
+},
+"Q98755271": {
+"fr": "Ministre de la défense du Mozambique",
+"en": "Defence Minister of Mozambique"
+},
+"Q98842815": {
+"fr": "Nouvelles Personnes",
+"en": "New People"
+},
+"Q98915482": {
+"fr": "ministre malien de la Défense",
+"en": "Minister of Defence of Mali"
+}
+}
+}

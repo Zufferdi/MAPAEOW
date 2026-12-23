@@ -3556,18 +3556,20 @@
       "en": "Islamic State in the Sahel appears in investigations as a rival militant actor competing for territorial control in Mali alongside JNIM and other groups. The investigations document its tactical capacity and presence during Wagner's deployment in Mali (2022–2023), noting clashes at locations such as Labbezzanga as it sought to exploit operational shifts, and earlier its control of territories in Syria where Russian security contractors secured oil infrastructure against ISIS positions (2016)."
     },
     "dmitri utkin": {
-      "fr": "Dmitri Utkin apparaît comme cofondateur et commandant en chef du groupe Wagner dans les enquêtes. Il est documenté aux postes clés de la structuration de Wagner : création de structures de couverture comme la Ligue pour la protection des intérêts des vétérans (2016), participation aux acquisitions asiatiques d'armements, et déploiement au Mali où il délègue le commandement opérationnel à Ivan Maslov. Les enquêtes le situent également en Biélorussie en 2023 lors de la remobilisation post-mutinerie avant le crash fatal du 23 août.",
+      "fr": "Dmitri Outkine apparaît en tant que commandant en chef du groupe Wagner, impliqué dans la structuration de ses opérations notamment au Mali où il délègue le commandement à Ivan Maslov. Les enquêtes le documentent aussi comme cofondateur de Wagner, participant à la création de structures connexes comme la Ligue pour la protection des intérêts des vétérans en 2016, et intervenant dans la remobilisation des troupes en Biélorussie après le retrait d'Ukraine en 2023.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-23",
         "articles_count": 12,
-        "input_tokens": 2338,
-        "output_tokens": 92,
-        "articles_count_fr": 10,
+        "input_tokens": 2606,
+        "output_tokens": 130,
+        "articles_count_fr": 12,
         "generated_legacy": "2026-12-22",
         "generated_en": "2026-12-23",
         "articles_count_en": 12,
-        "notes_hash_en": "296bfd290413"
+        "notes_hash_en": "296bfd290413",
+        "generated_fr": "2026-12-23",
+        "notes_hash_fr": "296bfd290413"
       },
       "en": "Dmitri Utkin served as military commander of Wagner Group, entrusted by Prigozhin with strategic operations including Mali deployment and coordination of acquisition networks for weapons and satellite capabilities. The investigations document his role in Wagner's operational structure from the Donbass testing ground through Mali's deployment, and his presence at Asipovichski base during post-Ukraine reorganization before his death in August 2023."
     },

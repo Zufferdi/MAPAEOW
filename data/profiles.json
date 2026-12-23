@@ -1,0 +1,6706 @@
+{
+ "_meta": {
+  "generated": "2026-12-23",
+  "source": "Wikidata (CC0)",
+  "count": 128
+ },
+ "profiles": {
+  "wagner group": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "société paramilitaire privée russe",
+    "en": "Russian mercenary"
+   },
+   "native": "ЧВК «Вагнер»",
+   "inception": "2014-05-01",
+   "nature": [
+    {
+     "fr": "société militaire privée",
+     "en": "private military company",
+     "id": "Q1057214"
+    },
+    {
+     "fr": "organisation paramilitaire",
+     "en": "paramilitary organization",
+     "id": "Q207320"
+    },
+    {
+     "fr": "organisation armée",
+     "en": "armed organization",
+     "id": "Q17149090"
+    },
+    {
+     "fr": "organisation criminelle",
+     "en": "criminal organization",
+     "id": "Q1788992"
+    },
+    {
+     "fr": "organisation terroriste",
+     "en": "terrorist organization",
+     "id": "Q17127659"
+    }
+   ],
+   "hq": {
+    "fr": "Saint-Pétersbourg",
+    "en": "Saint Petersburg",
+    "id": "Q656"
+   },
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "founders": [
+    {
+     "fr": "Evgueni Prigojine",
+     "en": "Yevgeny Prigozhin",
+     "id": "Q20850503"
+    },
+    {
+     "fr": "Dmitri Outkine",
+     "en": "Dmitry Utkin",
+     "id": "Q45666735"
+    }
+   ],
+   "leaders": [
+    {
+     "fr": "Dmitri Outkine",
+     "en": "Dmitry Utkin",
+     "id": "Q45666735"
+    },
+    {
+     "fr": "Andreï Trochev",
+     "en": "Andrey Troshev",
+     "id": "Q84720447"
+    },
+    {
+     "fr": "Evgueni Prigojine",
+     "en": "Yevgeny Prigozhin",
+     "id": "Q20850503"
+    },
+    {
+     "fr": "Pavel Prigojine",
+     "en": "Pavel Prigozhin",
+     "id": "Q117874883"
+    }
+   ],
+   "wikidata": "Q36597284"
+  },
+  "evgeny prigozhin": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "oligarque russe et dirigeant du groupe Wagner (1961 – 2023)",
+    "en": "Russian mercenary leader, oligarch, restaurateur, former owner of Wagner PVC (1961–2023)"
+   },
+   "native": "Евгений Викторович Пригожин",
+   "born": "1961-06-01",
+   "died": "2023-08-23",
+   "birth_place": {
+    "fr": "Saint-Pétersbourg",
+    "en": "Saint Petersburg",
+    "id": "Q656"
+   },
+   "death_place": {
+    "fr": "Kuschenkino",
+    "en": "Kuzhenkino",
+    "id": "Q4244708"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "restaurateur ou restauratrice",
+     "en": "restaurateur",
+     "id": "Q3427922"
+    },
+    {
+     "fr": "entrepreneur ou entrepreneuse",
+     "en": "entrepreneur",
+     "id": "Q131524"
+    },
+    {
+     "fr": "condottiere",
+     "en": "condottiero",
+     "id": "Q273108"
+    },
+    {
+     "fr": "mercenaire",
+     "en": "mercenary",
+     "id": "Q178197"
+    },
+    {
+     "fr": "aubergiste",
+     "en": "innkeeper",
+     "id": "Q16513769"
+    },
+    {
+     "fr": "illustrateur ou illustratrice",
+     "en": "illustrator",
+     "id": "Q644687"
+    },
+    {
+     "fr": "traiteur",
+     "en": "traiteur",
+     "id": "Q377117"
+    },
+    {
+     "fr": "vendeuse ou vendeur de hot-dogs",
+     "en": "hot dog vendor",
+     "id": "Q25498281"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "chef du groupe Wagner",
+     "en": "Leader of the Wagner Group",
+     "id": "Q126361127",
+     "start": "2014-02-22",
+     "end": "2023-08-23"
+    },
+    {
+     "fr": "commandant",
+     "en": "commanding officer",
+     "id": "Q11247470"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "Groupe Wagner",
+     "en": "Wagner Group",
+     "id": "Q36597284"
+    },
+    {
+     "fr": "Concord Management and Consulting",
+     "en": "Concord Management and Consulting",
+     "id": "Q49470109"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "Groupe Wagner",
+     "en": "Wagner Group",
+     "id": "Q36597284"
+    }
+   ],
+   "wikidata": "Q20850503"
+  },
+  "vladimir putin": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d'État russe",
+    "en": "President of the Russian Federation"
+   },
+   "native": "Владимир Владимирович Путин",
+   "born": "1952-10-07",
+   "birth_place": {
+    "fr": "V.F. Snegiryov Maternity Hospital No.6",
+    "en": "V.F. Snegiryov Maternity Hospital No.6",
+    "id": "Q28133957"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "judoka",
+     "en": "judoka",
+     "id": "Q6665249"
+    },
+    {
+     "fr": "agent de renseignement",
+     "en": "intelligence agent",
+     "id": "Q392651"
+    },
+    {
+     "fr": "espion ou espionne",
+     "en": "spy",
+     "id": "Q9352089"
+    },
+    {
+     "fr": "cascadeur ou cascadeuse",
+     "en": "stunt performer",
+     "id": "Q465501"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "président de la fédération de Russie",
+     "en": "President of Russia",
+     "id": "Q218295",
+     "start": "2012-05-07",
+     "end": ""
+    },
+    {
+     "fr": "président du gouvernement de la fédération de Russie",
+     "en": "Prime Minister of Russia",
+     "id": "Q842386",
+     "start": "2008-05-08",
+     "end": "2012-05-07"
+    },
+    {
+     "fr": "président de la fédération de Russie",
+     "en": "President of Russia",
+     "id": "Q218295",
+     "start": "2000-05-07",
+     "end": "2008-05-07"
+    },
+    {
+     "fr": "président du gouvernement de la fédération de Russie",
+     "en": "Prime Minister of Russia",
+     "id": "Q842386",
+     "start": "1999-08-16",
+     "end": "2000-05-07"
+    },
+    {
+     "fr": "président du gouvernement de la fédération de Russie",
+     "en": "Prime Minister of Russia",
+     "id": "Q842386",
+     "start": "1999-08-09",
+     "end": "1999-08-16"
+    },
+    {
+     "fr": "Premier vice-Premier ministre",
+     "en": "First Deputy Chairman of the Government of the Russian Federation",
+     "id": "Q1965788",
+     "start": "1999-08-09",
+     "end": "1999-08-16"
+    },
+    {
+     "fr": "Secretary of the Security Council of Russia",
+     "en": "Secretary of the Security Council of Russia",
+     "id": "Q38715304",
+     "start": "1999-03-29",
+     "end": "1999-08-09"
+    },
+    {
+     "fr": "directeur du Service fédéral de sécurité de la fédération de Russie",
+     "en": "Director of the Federal Security Service",
+     "id": "Q4399975",
+     "start": "1998-07-25",
+     "end": "1999-08-09"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "KGB",
+     "en": "KGB",
+     "id": "Q80919"
+    },
+    {
+     "fr": "Première direction générale du KGB",
+     "en": "First Chief Directorate",
+     "id": "Q2031025"
+    },
+    {
+     "fr": "Direction administrative du président de la fédération de Russie",
+     "en": "Administrative Directorate of the President of the Russian Federation",
+     "id": "Q4476368"
+    },
+    {
+     "fr": "administration du président de Russie",
+     "en": "Presidential Administration of Russia",
+     "id": "Q2060629"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "Front populaire panrusse",
+     "en": "All-Russia People's Front",
+     "id": "Q730786"
+    },
+    {
+     "fr": "Ozero",
+     "en": "Ozero",
+     "id": "Q4332090"
+    },
+    {
+     "fr": "Académie russe des arts",
+     "en": "Russian Academy of Arts",
+     "id": "Q4397946"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Parti communiste de l'Union soviétique",
+     "en": "Communist Party of the Soviet Union",
+     "id": "Q79854"
+    },
+    {
+     "fr": "Notre maison la Russie",
+     "en": "Our Home – Russia",
+     "id": "Q4488786"
+    },
+    {
+     "fr": "Unité",
+     "en": "Unity",
+     "id": "Q1957669"
+    }
+   ],
+   "wikidata": "Q7747"
+  },
+  "africa corps": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "organisation paramilitaire russe qui assure en Afrique la défense des intérêts extérieurs de la Russie",
+    "en": "Russian military corps"
+   },
+   "native": "Африканский корпус",
+   "inception": "2023",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/African_Corps_Russia.svg?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:African_Corps_Russia.svg",
+   "nature": [
+    {
+     "fr": "corps de l'Armée russe",
+     "en": "army corps",
+     "id": "Q609269"
+    },
+    {
+     "fr": "force expéditionnaire",
+     "en": "expeditionary force",
+     "id": "Q106823225"
+    }
+   ],
+   "hq": {
+    "fr": "Ouagadougou",
+    "en": "Ouagadougou",
+    "id": "Q3777"
+   },
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "parent": [
+    {
+     "fr": "Ministère de la Défense de la Fédération de Russie",
+     "en": "Ministry of Defence of the Russian Federation",
+     "id": "Q1146492"
+    }
+   ],
+   "wikidata": "Q126097398"
+  },
+  "kremlin": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "citadelle de certaines villes anciennes russes",
+    "en": "major fortified central complex found in historic Slavic cities"
+   },
+   "native": "кремль",
+   "wikidata": "Q263274"
+  },
+  "haftar": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "militaire libyen",
+    "en": "Libyan war criminal"
+   },
+   "native": "Халифа Хифтер",
+   "born": "1943-11-07",
+   "birth_place": {
+    "fr": "Ajdabiya",
+    "en": "Ajdabiya",
+    "id": "Q202991"
+   },
+   "citizenship": [
+    {
+     "fr": "Libye",
+     "en": "Libya",
+     "id": "Q1016"
+    },
+    {
+     "fr": "États-Unis",
+     "en": "United States",
+     "id": "Q30"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "officier",
+     "en": "military officer",
+     "id": "Q189290"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "seigneur de guerre",
+     "en": "warlord",
+     "id": "Q220098"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Front de salut national libyen",
+     "en": "National Front for the Salvation of Libya",
+     "id": "Q303024"
+    },
+    {
+     "fr": "Union socialiste arabe",
+     "en": "Libyan Arab Socialist Union",
+     "id": "Q8897236"
+    }
+   ],
+   "wikidata": "Q2298768"
+  },
+  "yunus bek yevkurov": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique et militaire russe",
+    "en": "Russian politician"
+   },
+   "native": "Юнус-бек Баматгиреевич Евкуров",
+   "born": "1963-07-30",
+   "birth_place": {
+    "fr": "Tarskoye",
+    "en": "Tarskoye",
+    "id": "Q4452146"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "militaire",
+     "en": "military personnel",
+     "id": "Q47064"
+    },
+    {
+     "fr": "lieutenant général",
+     "en": "lieutenant general",
+     "id": "Q152951"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "vice-ministre de la Défense",
+     "en": "Russian Deputy Minister of Defence",
+     "id": "Q126013706",
+     "start": "2019-07-08",
+     "end": ""
+    },
+    {
+     "fr": "chef de la république d'Ingouchie",
+     "en": "Head of the Republic of Ingushetia",
+     "id": "Q2030731",
+     "start": "2008-10-31",
+     "end": "2019-06-26"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Russie unie",
+     "en": "United Russia",
+     "id": "Q151469"
+    },
+    {
+     "fr": "Parti communiste de l'Union soviétique",
+     "en": "Communist Party of the Soviet Union",
+     "id": "Q79854"
+    }
+   ],
+   "wikidata": "Q319464"
+  },
+  "touadera": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d’État centrafricain",
+    "en": "President of the Central African Republic since 2016"
+   },
+   "native": "Фостен-Аршанж Туадера",
+   "born": "1957-04-21",
+   "birth_place": {
+    "fr": "Bangui",
+    "en": "Bangui",
+    "id": "Q3832"
+   },
+   "citizenship": [
+    {
+     "fr": "République centrafricaine",
+     "en": "Central African Republic",
+     "id": "Q929"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "professeur d'université",
+     "en": "university teacher",
+     "id": "Q1622272"
+    },
+    {
+     "fr": "ministre",
+     "en": "minister",
+     "id": "Q83307"
+    },
+    {
+     "fr": "mathématicien ou mathématicienne",
+     "en": "mathematician",
+     "id": "Q170790"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "président de la République centrafricaine",
+     "en": "President of the Central African Republic",
+     "id": "Q15710848",
+     "start": "2016-03-30",
+     "end": ""
+    },
+    {
+     "fr": "Premier ministre de la République centrafricaine",
+     "en": "Prime Minister of the Central African Republic",
+     "id": "Q16773091",
+     "start": "2008-01-22",
+     "end": "2013-01-17"
+    },
+    {
+     "fr": "député",
+     "en": "Member of the National Assembly of the Central African Republic",
+     "id": "Q21295977"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Convergence nationale Kwa Na Kwa",
+     "en": "National Convergence \"Kwa Na Kwa\"",
+     "id": "Q1968085"
+    },
+    {
+     "fr": "Mouvement Cœurs Unis",
+     "en": "United Hearts Movement",
+     "id": "Q104581386"
+    }
+   ],
+   "wikidata": "Q57758"
+  },
+  "andrey averyanov": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "militaire russe",
+    "en": "Russian intelligence officer"
+   },
+   "native": "Андрей Аверьянов",
+   "born": "1970",
+   "died": "2025-12-19",
+   "birth_place": {
+    "fr": "Achgabat",
+    "en": "Ashgabat",
+    "id": "Q23438"
+   },
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "officier",
+     "en": "military officer",
+     "id": "Q189290"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "Direction générale des renseignements de l'État-major des forces armées russes et soviétiques",
+     "en": "GRU",
+     "id": "Q115782"
+    }
+   ],
+   "wikidata": "Q100742758"
+  },
+  "faca": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "forces militaires de la République centrafricaine",
+    "en": "combined military forces of the Central African Republic"
+   },
+   "native": "вооружённые силы Центральноафриканской Республики",
+   "nature": [
+    {
+     "fr": "forces armées",
+     "en": "armed forces",
+     "id": "Q772547"
+    }
+   ],
+   "country": [
+    {
+     "fr": "République centrafricaine",
+     "en": "Central African Republic",
+     "id": "Q929"
+    }
+   ],
+   "wikidata": "Q2862862"
+  },
+  "minusma": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "opération de maintien de la paix",
+    "en": "United Nations Multidimensional  Integrated Stabilization Mission in Mali"
+   },
+   "inception": "2013-04-25",
+   "dissolved": "2023-06-30",
+   "website": "https://minusma.unmissions.org/",
+   "nature": [
+    {
+     "fr": "UN peacekeeping mission",
+     "en": "UN peacekeeping mission",
+     "id": "Q136762766"
+    }
+   ],
+   "hq": {
+    "fr": "Bamako",
+    "en": "Bamako",
+    "id": "Q3703"
+   },
+   "parent": [
+    {
+     "fr": "Département des opérations de maintien de la paix",
+     "en": "United Nations Department of Peace Operations",
+     "id": "Q1589437"
+    }
+   ],
+   "wikidata": "Q12525579"
+  },
+  "sergey lavrov": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "personnalité politique russe",
+    "en": "Russian politician of Armenian origin, Minister of Foreign Affairs"
+   },
+   "native": "Сергей Викторович Лавров",
+   "born": "1950-03-21",
+   "birth_place": {
+    "fr": "Moscou",
+    "en": "Moscow",
+    "id": "Q649"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "diplomate",
+     "en": "diplomat",
+     "id": "Q193391"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "ministre",
+     "en": "minister",
+     "id": "Q83307"
+    },
+    {
+     "fr": "ministre des Affaires étrangères",
+     "en": "foreign minister",
+     "id": "Q7330070"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "ministre des Affaires étrangères",
+     "en": "Minister of Foreign Affairs",
+     "id": "Q1418873",
+     "start": "2020-01-15",
+     "end": "2020-01-21"
+    },
+    {
+     "fr": "ministre des Affaires étrangères",
+     "en": "Minister of Foreign Affairs",
+     "id": "Q1418873",
+     "start": "2018-05-08",
+     "end": "2018-05-18"
+    },
+    {
+     "fr": "ministre des Affaires étrangères",
+     "en": "Minister of Foreign Affairs",
+     "id": "Q1418873",
+     "start": "2012-05-07",
+     "end": "2012-05-21"
+    },
+    {
+     "fr": "ministre des Affaires étrangères",
+     "en": "Minister of Foreign Affairs",
+     "id": "Q1418873",
+     "start": "2008-05-08",
+     "end": "2008-05-12"
+    },
+    {
+     "fr": "ministre des Affaires étrangères",
+     "en": "Minister of Foreign Affairs",
+     "id": "Q1418873",
+     "start": "2004-05-07",
+     "end": "2004-05-12"
+    },
+    {
+     "fr": "ministre des Affaires étrangères",
+     "en": "Minister of Foreign Affairs",
+     "id": "Q1418873",
+     "start": "2004-03-09",
+     "end": ""
+    },
+    {
+     "fr": "représentant permanent de la Russie au conseil de sécurité de l'ONU",
+     "en": "Permanent Representative of Russia to the United Nations",
+     "id": "Q4374313",
+     "start": "1994-09-22",
+     "end": "2004-07-12"
+    },
+    {
+     "fr": "Vice-Ministre des Affaires étrangères de Russie",
+     "en": "Deputy Minister of Foreign Affairs (Russia)",
+     "id": "Q111032465",
+     "start": "1992-04-03",
+     "end": "1994-11-03"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "ministère des Affaires étrangères de la fédération de Russie",
+     "en": "Ministry of Foreign Affairs of the Russian Federation",
+     "id": "Q789889"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "Société impériale orthodoxe de Palestine",
+     "en": "Imperial Orthodox Palestine Society",
+     "id": "Q3488410"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Parti communiste de l'Union soviétique",
+     "en": "Communist Party of the Soviet Union",
+     "id": "Q79854"
+    },
+    {
+     "fr": "Russie unie",
+     "en": "United Russia",
+     "id": "Q151469"
+    }
+   ],
+   "wikidata": "Q58217"
+  },
+  "africa initiative": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": "Russian disinformation operation"
+   },
+   "inception": "2023-09",
+   "website": "https://afrinz.ru/",
+   "nature": [
+    {
+     "fr": "média d'État",
+     "en": "state media",
+     "id": "Q2324556"
+    },
+    {
+     "fr": "news organization, media",
+     "en": "news organization, media",
+     "id": "Q140397868"
+    },
+    {
+     "fr": "organisation de façade",
+     "en": "front organization",
+     "id": "Q1470315"
+    }
+   ],
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "wikidata": "Q141178820"
+  },
+  "kemi seba": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "activiste politique béninois, diplomate",
+    "en": "Beninese political activist, diplomat"
+   },
+   "native": "Кеми Себа",
+   "born": "1981-12-09",
+   "birth_place": {
+    "fr": "Strasbourg",
+    "en": "Strasbourg",
+    "id": "Q6602"
+   },
+   "citizenship": [
+    {
+     "fr": "Bénin",
+     "en": "Benin",
+     "id": "Q962"
+    },
+    {
+     "fr": "France",
+     "en": "France",
+     "id": "Q142"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "auteur ou autrice",
+     "en": "author",
+     "id": "Q482980"
+    },
+    {
+     "fr": "militant ou militante",
+     "en": "activist",
+     "id": "Q15253558"
+    },
+    {
+     "fr": "directeur d'ONG",
+     "en": "NGO director",
+     "id": "Q61819312"
+    },
+    {
+     "fr": "influenceur ou influenceuse numérique",
+     "en": "influencer",
+     "id": "Q2906862"
+    },
+    {
+     "fr": "diplomate",
+     "en": "diplomat",
+     "id": "Q193391"
+    },
+    {
+     "fr": "écrivain ou écrivaine",
+     "en": "writer",
+     "id": "Q36180"
+    },
+    {
+     "fr": "journaliste",
+     "en": "journalist",
+     "id": "Q1930187"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "Nation of Islam",
+     "en": "Nation of Islam",
+     "id": "Q220222"
+    },
+    {
+     "fr": "mission diplomatique",
+     "en": "diplomatic mission",
+     "id": "Q213283"
+    }
+   ],
+   "party": [
+    {
+     "fr": "New Black Panther Party",
+     "en": "New Black Panther Party",
+     "id": "Q2640783"
+    }
+   ],
+   "wikidata": "Q3201104"
+  },
+  "assimi goita": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "militaire et homme d'État malien",
+    "en": "Mali's president and military officer"
+   },
+   "native": "Ассими Гоита",
+   "born": "1983-11-09",
+   "birth_place": {
+    "fr": "Bamako",
+    "en": "Bamako",
+    "id": "Q3703"
+   },
+   "citizenship": [
+    {
+     "fr": "Mali",
+     "en": "Mali",
+     "id": "Q912"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "officier",
+     "en": "military officer",
+     "id": "Q189290"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "President of the Alliance of Sahel States",
+     "en": "President of the Alliance of Sahel States",
+     "id": "Q137762783",
+     "start": "2024-07-06",
+     "end": "2025-12-24"
+    },
+    {
+     "fr": "président de la république du Mali",
+     "en": "President of Mali",
+     "id": "Q47006779",
+     "start": "2021-05-24",
+     "end": ""
+    },
+    {
+     "fr": "Vice President of Mali",
+     "en": "Vice President of Mali",
+     "id": "Q104858893",
+     "start": "2020-09-25",
+     "end": "2021-05-25"
+    },
+    {
+     "fr": "Président du Comité national pour le salut du peuple",
+     "en": "Chairman of the National Committee for the Salvation of the People",
+     "id": "Q113669206",
+     "start": "2020-08-19",
+     "end": "2020-09-25"
+    }
+   ],
+   "wikidata": "Q98497406"
+  },
+  "dmitri utkin": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "militaire russe et fondateur du groupe Wagner",
+    "en": "Russian military officer, founder of Wagner Group (1970–2023)"
+   },
+   "native": "Дмитрий Уткин",
+   "born": "1970-06-11",
+   "died": "2023-08-23",
+   "birth_place": {
+    "fr": "Asbest",
+    "en": "Asbest",
+    "id": "Q104059"
+   },
+   "death_place": {
+    "fr": "Kuschenkino",
+    "en": "Kuzhenkino",
+    "id": "Q4244708"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "officier d'armée de terre",
+     "en": "army officer",
+     "id": "Q38239859"
+    }
+   ],
+   "wikidata": "Q45666735"
+  },
+  "rossotrudnichestvo": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": "federal government agency of Russia"
+   },
+   "native": "Россотрудничество",
+   "inception": "1925",
+   "website": "https://rs.gov.ru",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rossotrudnichestvo.png?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:Rossotrudnichestvo.png",
+   "nature": [
+    {
+     "fr": "agence publique",
+     "en": "government agency",
+     "id": "Q327333"
+    },
+    {
+     "fr": "pouvoir exécutif",
+     "en": "executive branch",
+     "id": "Q35798"
+    },
+    {
+     "fr": "agence fédérale de Russie",
+     "en": "Federal Agency",
+     "id": "Q14944295"
+    }
+   ],
+   "hq": {
+    "fr": "rue Vozdvijenka",
+    "en": "Vozdvizhenka Street",
+    "id": "Q4471691"
+   },
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "founders": [
+    {
+     "fr": "Dmitri Medvedev",
+     "en": "Dmitry Medvedev",
+     "id": "Q23530"
+    }
+   ],
+   "parent": [
+    {
+     "fr": "ministère des Affaires étrangères de la fédération de Russie",
+     "en": "Ministry of Foreign Affairs of the Russian Federation",
+     "id": "Q789889"
+    }
+   ],
+   "wikidata": "Q2167813"
+  },
+  "jnim": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "organisation militaire et terroriste africaine, d'idéologie salafiste djihadiste",
+    "en": "militant jihadist organisation"
+   },
+   "native": "Джамаат Нусрат аль-Ислам валь-Муслимин",
+   "inception": "2017-03-01",
+   "nature": [
+    {
+     "fr": "organisation terroriste",
+     "en": "terrorist organization",
+     "id": "Q17127659"
+    }
+   ],
+   "hq": {
+    "fr": "Tinzawatène",
+    "en": "Tinzaouaten",
+    "id": "Q2312553"
+   },
+   "country": [
+    {
+     "fr": "Mali",
+     "en": "Mali",
+     "id": "Q912"
+    }
+   ],
+   "leaders": [
+    {
+     "fr": "Iyad ag Ghali",
+     "en": "Iyad Ag Ghaly",
+     "id": "Q25520"
+    }
+   ],
+   "wikidata": "Q28877411"
+  },
+  "nathalie yamb": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "militante politique helvético-camerounaise",
+    "en": "Cameroonian-Swiss panafrican activist"
+   },
+   "native": "Натали Яамб",
+   "born": "1969-07-22",
+   "birth_place": {
+    "fr": "La Chaux-de-Fonds",
+    "en": "La Chaux-de-Fonds",
+    "id": "Q68124"
+   },
+   "citizenship": [
+    {
+     "fr": "Suisse",
+     "en": "Switzerland",
+     "id": "Q39"
+    },
+    {
+     "fr": "Cameroun",
+     "en": "Cameroon",
+     "id": "Q1009"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "militant ou militante politique",
+     "en": "political activist",
+     "id": "Q11499147"
+    },
+    {
+     "fr": "personnalité du monde des affaires",
+     "en": "businessperson",
+     "id": "Q43845"
+    },
+    {
+     "fr": "vlogueur ou vlogueuse",
+     "en": "vlogger",
+     "id": "Q4110598"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "A.P. Møller-Mærsk",
+     "en": "Maersk",
+     "id": "Q18224"
+    },
+    {
+     "fr": "MTN Group",
+     "en": "MTN Group",
+     "id": "Q1813361"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Liberté et démocratie pour la République",
+     "en": "Liberty and Democracy for the Republic Party",
+     "id": "Q15985238"
+    }
+   ],
+   "wikidata": "Q79076564"
+  },
+  "ndassima": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "mine d'or en république centrafricaine",
+    "en": "gold mine in Ouaka preferecture, Central African Republic"
+   },
+   "nature": [
+    {
+     "fr": "mine",
+     "en": "mine",
+     "id": "Q820477"
+    }
+   ],
+   "country": [
+    {
+     "fr": "République centrafricaine",
+     "en": "Central African Republic",
+     "id": "Q929"
+    }
+   ],
+   "wikidata": "Q96395135"
+  },
+  "task force rusich": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "unité militaire russe d'extrême droite",
+    "en": "Russian paramilitary group"
+   },
+   "native": "ДШРГ «Русич»",
+   "inception": "2014",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Patch_of_the_DShRG_Rusich.svg?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:Patch_of_the_DShRG_Rusich.svg",
+   "nature": [
+    {
+     "fr": "organisation paramilitaire",
+     "en": "paramilitary organization",
+     "id": "Q207320"
+    },
+    {
+     "fr": "société militaire privée",
+     "en": "private military company",
+     "id": "Q1057214"
+    }
+   ],
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "founders": [
+    {
+     "fr": "Alexeï Miltchakov",
+     "en": "Alexey Milchakov",
+     "id": "Q114267696"
+    },
+    {
+     "fr": "Ian Petrovski",
+     "en": "Yan Petrovsky",
+     "id": "Q107586452"
+    }
+   ],
+   "wikidata": "Q113391513"
+  },
+  "sergei shoigu": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique russe",
+    "en": "Secretary of the Security Council of the Russian Federation since 2024 and former Russian defense minister"
+   },
+   "native": "Сергей Кужугетович Шойгу",
+   "born": "1955-05-21",
+   "birth_place": {
+    "fr": "Tchadan",
+    "en": "Chadan",
+    "id": "Q197643"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "militaire",
+     "en": "military personnel",
+     "id": "Q47064"
+    },
+    {
+     "fr": "économiste",
+     "en": "economist",
+     "id": "Q188094"
+    },
+    {
+     "fr": "ingénieur civil",
+     "en": "civil engineer",
+     "id": "Q13582652"
+    },
+    {
+     "fr": "ministre",
+     "en": "minister",
+     "id": "Q83307"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "Secretary of the Security Council of Russia",
+     "en": "Secretary of the Security Council of Russia",
+     "id": "Q38715304",
+     "start": "2024-05-12",
+     "end": ""
+    },
+    {
+     "fr": "ministre de la Défense",
+     "en": "Minister of Defence of Russia",
+     "id": "Q17287317",
+     "start": "2024-05-07",
+     "end": "2024-05-12"
+    },
+    {
+     "fr": "ministre de la Défense",
+     "en": "Minister of Defence of Russia",
+     "id": "Q17287317",
+     "start": "2020-01-15",
+     "end": "2020-01-21"
+    },
+    {
+     "fr": "ministre de la Défense",
+     "en": "Minister of Defence of Russia",
+     "id": "Q17287317",
+     "start": "2018-05-08",
+     "end": "2018-05-18"
+    },
+    {
+     "fr": "ministre de la Défense",
+     "en": "Minister of Defence of Russia",
+     "id": "Q17287317",
+     "start": "2012-11-06",
+     "end": "2024-05-12"
+    },
+    {
+     "fr": "gouverneur de l'oblast de Moscou",
+     "en": "governor of Moscow Oblast",
+     "id": "Q4151339",
+     "start": "2012-05-11",
+     "end": "2012-11-06"
+    },
+    {
+     "fr": "Chairman of United Russia",
+     "en": "Chairman of United Russia",
+     "id": "Q17287320",
+     "start": "2001-12-01",
+     "end": "2005-04-15"
+    },
+    {
+     "fr": "ministre des Situations d'urgence",
+     "en": "Minister of Emergency Situations",
+     "id": "Q17287321",
+     "start": "1991-04-17",
+     "end": "2012-05-11"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "Société russe de géographie",
+     "en": "Russian Geographical Society",
+     "id": "Q726762"
+    },
+    {
+     "fr": "Conseil de sécurité de la fédération de Russie",
+     "en": "Security Council of Russia",
+     "id": "Q672108"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Russie unie",
+     "en": "United Russia",
+     "id": "Q151469"
+    },
+    {
+     "fr": "Parti communiste de l'Union soviétique",
+     "en": "Communist Party of the Soviet Union",
+     "id": "Q79854"
+    },
+    {
+     "fr": "Unité",
+     "en": "Unity",
+     "id": "Q1957669"
+    }
+   ],
+   "wikidata": "Q32024"
+  },
+  "francois bozize": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d'État centrafricain",
+    "en": "6th President of the Central African Republic"
+   },
+   "native": "Франсуа Бозизе",
+   "born": "1946-10-14",
+   "birth_place": {
+    "fr": "Mouila",
+    "en": "Mouila",
+    "id": "Q746670"
+   },
+   "citizenship": [
+    {
+     "fr": "République centrafricaine",
+     "en": "Central African Republic",
+     "id": "Q929"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "seigneur de guerre",
+     "en": "warlord",
+     "id": "Q220098"
+    },
+    {
+     "fr": "ministre",
+     "en": "minister",
+     "id": "Q83307"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "président de la République centrafricaine",
+     "en": "President of the Central African Republic",
+     "id": "Q15710848",
+     "start": "2003-03-15",
+     "end": "2013-03-24"
+    }
+   ],
+   "wikidata": "Q57452"
+  },
+  "afrique media": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "média privé camerounais pro-Kremlin",
+    "en": ""
+   },
+   "website": "https://afriquemedia.tv/",
+   "nature": [
+    {
+     "fr": "média",
+     "en": "communications media",
+     "id": "Q340169"
+    }
+   ],
+   "wikidata": "Q125725987"
+  },
+  "internet research agency": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "organisation russe de diffusion de propagande et de manipulation sur Internet",
+    "en": "Russian \"troll farm\" organization"
+   },
+   "native": "Агентство интернет-исследований",
+   "inception": "2013-07-26",
+   "dissolved": "2023-07-01",
+   "nature": [
+    {
+     "fr": "organisation",
+     "en": "organization",
+     "id": "Q43229"
+    },
+    {
+     "fr": "Usine à trolls",
+     "en": "troll farm",
+     "id": "Q81891719"
+    }
+   ],
+   "hq": {
+    "fr": "Saint-Pétersbourg",
+    "en": "Saint Petersburg",
+    "id": "Q656"
+   },
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "wikidata": "Q19842818"
+  },
+  "kgb": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "service de renseignement extérieur biélorusse",
+    "en": "National intelligence agency of Belarus"
+   },
+   "native": "Комитет государственной безопасности Республики Беларусь",
+   "inception": "1991-10-23",
+   "website": "http://www.kgb.by/",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/KGB_Belarus_crest.svg?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:KGB_Belarus_crest.svg",
+   "nature": [
+    {
+     "fr": "service secret",
+     "en": "secret service",
+     "id": "Q939616"
+    }
+   ],
+   "hq": {
+    "fr": "Minsk",
+    "en": "Minsk",
+    "id": "Q2280"
+   },
+   "country": [
+    {
+     "fr": "Biélorussie",
+     "en": "Belarus",
+     "id": "Q184"
+    }
+   ],
+   "leaders": [
+    {
+     "fr": "Vadzim Zajcaw",
+     "en": "Vadzim Zajcaw",
+     "id": "Q846344"
+    },
+    {
+     "fr": "Ivan Tertel",
+     "en": "Ivan Tertel",
+     "id": "Q96435835"
+    }
+   ],
+   "wikidata": "Q1329608"
+  },
+  "yulia afanasyeva berg": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "",
+    "en": "Russian lobbyist"
+   },
+   "born": "1988-02-24",
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "lobbyiste",
+     "en": "lobbyist",
+     "id": "Q11986654"
+    }
+   ],
+   "wikidata": "Q111080021"
+  },
+  "redut": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": "Russian Private Military and Security Company"
+   },
+   "native": "ЧВК «Редут»",
+   "inception": "2008",
+   "nature": [
+    {
+     "fr": "société militaire privée",
+     "en": "private military company",
+     "id": "Q1057214"
+    },
+    {
+     "fr": "organisation paramilitaire",
+     "en": "paramilitary organization",
+     "id": "Q207320"
+    },
+    {
+     "fr": "organisation armée",
+     "en": "armed organization",
+     "id": "Q17149090"
+    }
+   ],
+   "hq": {
+    "fr": "Trigulyaj",
+    "en": "Trigulyaj",
+    "id": "Q4462999"
+   },
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "founders": [
+    {
+     "fr": "Vladimir Alekseïev",
+     "en": "Vladimir Alekseyev",
+     "id": "Q109491354"
+    }
+   ],
+   "wikidata": "Q114038008"
+  },
+  "diamville": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": "Central African Republic diamond company"
+   },
+   "nature": [
+    {
+     "fr": "compagnie",
+     "en": "company",
+     "id": "Q783794"
+    }
+   ],
+   "wikidata": "Q115917601"
+  },
+  "pavel prigozhin": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "",
+    "en": "son of Yevgeny Prigozhin"
+   },
+   "native": "Павел Евгеньевич Пригожин",
+   "born": "1998-06-18",
+   "birth_place": {
+    "fr": "Saint-Pétersbourg",
+    "en": "Saint Petersburg",
+    "id": "Q656"
+   },
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "entrepreneur ou entrepreneuse",
+     "en": "entrepreneur",
+     "id": "Q131524"
+    },
+    {
+     "fr": "mercenaire",
+     "en": "mercenary",
+     "id": "Q178197"
+    },
+    {
+     "fr": "officier de renseignement",
+     "en": "intelligence officer",
+     "id": "Q5121444"
+    }
+   ],
+   "wikidata": "Q117874883"
+  },
+  "valery chekalov": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "",
+    "en": "Wagner Group head of security and foreign logistics"
+   },
+   "native": "Валерий Евгеньевич Чекалов",
+   "born": "1976-01-10",
+   "died": "2023-08-23",
+   "birth_place": {
+    "fr": "Vladivostok",
+    "en": "Vladivostok",
+    "id": "Q959"
+   },
+   "death_place": {
+    "fr": "Koujenkino",
+    "en": "Kuzhenkino",
+    "id": "Q4244707"
+   },
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "entrepreneur ou entrepreneuse",
+     "en": "entrepreneur",
+     "id": "Q131524"
+    },
+    {
+     "fr": "mercenaire",
+     "en": "mercenary",
+     "id": "Q178197"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "Concord Management and Consulting",
+     "en": "Concord Management and Consulting",
+     "id": "Q49470109"
+    }
+   ],
+   "wikidata": "Q121832833"
+  },
+  "donald trump": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d'affaires et homme d'État américain",
+    "en": "President of the United States (2017–2021; since 2025)"
+   },
+   "native": "Дональд Трамп",
+   "born": "1946-06-14",
+   "birth_place": {
+    "fr": "Jamaica Hospital",
+    "en": "Jamaica Hospital Medical Center",
+    "id": "Q97354861"
+   },
+   "citizenship": [
+    {
+     "fr": "États-Unis",
+     "en": "United States",
+     "id": "Q30"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "magnat des affaires",
+     "en": "business magnate",
+     "id": "Q911554"
+    },
+    {
+     "fr": "investisseur ou investisseuse",
+     "en": "investor",
+     "id": "Q557880"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "animateur de jeu télévisé",
+     "en": "game show host",
+     "id": "Q22662561"
+    },
+    {
+     "fr": "investisseur immobilier",
+     "en": "real estate entrepreneur",
+     "id": "Q7301138"
+    },
+    {
+     "fr": "producteur ou productrice de télévision",
+     "en": "television producer",
+     "id": "Q578109"
+    },
+    {
+     "fr": "producteur ou productrice de cinéma",
+     "en": "film producer",
+     "id": "Q3282637"
+    },
+    {
+     "fr": "écrivain ou écrivaine",
+     "en": "writer",
+     "id": "Q36180"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "président des États-Unis",
+     "en": "President of the United States",
+     "id": "Q11696",
+     "start": "2025-01-20",
+     "end": ""
+    },
+    {
+     "fr": "président élu des États-Unis",
+     "en": "President-elect of the United States",
+     "id": "Q1467287",
+     "start": "2024-11-06",
+     "end": "2025-01-20"
+    },
+    {
+     "fr": "président des États-Unis",
+     "en": "President of the United States",
+     "id": "Q11696",
+     "start": "2017-01-20",
+     "end": "2021-01-20"
+    },
+    {
+     "fr": "président élu des États-Unis",
+     "en": "President-elect of the United States",
+     "id": "Q1467287",
+     "start": "2016-11-09",
+     "end": "2017-01-20"
+    },
+    {
+     "fr": "directeur général ou directrice générale",
+     "en": "chief executive officer",
+     "id": "Q484876",
+     "start": "1971",
+     "end": ""
+    },
+    {
+     "fr": "président ou présidente",
+     "en": "president",
+     "id": "Q1255921",
+     "start": "1971",
+     "end": "2017"
+    },
+    {
+     "fr": "directeur ou directrice",
+     "en": "director",
+     "id": "Q1162163"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "The Trump Organization",
+     "en": "The Trump Organization",
+     "id": "Q2462124"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "liste des milliardaires du monde",
+     "en": "The World's Billionaires",
+     "id": "Q493078"
+    },
+    {
+     "fr": "SAG-AFTRA",
+     "en": "SAG-AFTRA",
+     "id": "Q16781948"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Parti républicain",
+     "en": "Republican Party",
+     "id": "Q29468"
+    },
+    {
+     "fr": "Parti réformateur des États-Unis d'Amérique",
+     "en": "Reform Party of the United States of America",
+     "id": "Q1893430"
+    },
+    {
+     "fr": "Parti démocrate",
+     "en": "Democratic Party",
+     "id": "Q29552"
+    },
+    {
+     "fr": "indépendant",
+     "en": "independent politician",
+     "id": "Q327591"
+    }
+   ],
+   "wikidata": "Q22686"
+  },
+  "hassan bouba": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique centrafricain",
+    "en": "Central African politician"
+   },
+   "citizenship": [
+    {
+     "fr": "République centrafricaine",
+     "en": "Central African Republic",
+     "id": "Q929"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "Ministre de l'Élevage et de la Santé animale",
+     "en": "Minister of Livestock Development",
+     "id": "Q112062141"
+    }
+   ],
+   "wikidata": "Q112083123"
+  },
+  "minusca": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "opération onusienne de maintien de la paix",
+    "en": "UN peacekeeping mission"
+   },
+   "inception": "2014-04-10",
+   "website": "https://minusca.unmissions.org/",
+   "nature": [
+    {
+     "fr": "UN peacekeeping mission",
+     "en": "UN peacekeeping mission",
+     "id": "Q136762766"
+    }
+   ],
+   "hq": {
+    "fr": "Bangui",
+    "en": "Bangui",
+    "id": "Q3832"
+   },
+   "country": [
+    {
+     "fr": "République centrafricaine",
+     "en": "Central African Republic",
+     "id": "Q929"
+    }
+   ],
+   "parent": [
+    {
+     "fr": "Département des opérations de maintien de la paix",
+     "en": "United Nations Department of Peace Operations",
+     "id": "Q1589437"
+    }
+   ],
+   "wikidata": "Q16664777"
+  },
+  "barkhane": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "opération militaire française au Sahel",
+    "en": "2014 French military operation"
+   },
+   "native": "Операция «Бархан»",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89cusson_de_l%27Op%C3%A9ration_Barkhane.svg?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:%C3%89cusson_de_l%27Op%C3%A9ration_Barkhane.svg",
+   "nature": [
+    {
+     "fr": "opération militaire",
+     "en": "military operation",
+     "id": "Q645883"
+    }
+   ],
+   "country": [
+    {
+     "fr": "France",
+     "en": "France",
+     "id": "Q142"
+    }
+   ],
+   "wikidata": "Q17354007"
+  },
+  "saddam haftar": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique et militaire libyen",
+    "en": "Libyan politician (born 1991)"
+   },
+   "native": "Саддам Хафтар",
+   "born": "1991",
+   "birth_place": {
+    "fr": "Benghazi",
+    "en": "Benghazi",
+    "id": "Q40816"
+   },
+   "citizenship": [
+    {
+     "fr": "Libye",
+     "en": "Libya",
+     "id": "Q1016"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "militaire",
+     "en": "military personnel",
+     "id": "Q47064"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "général de brigade",
+     "en": "brigadier",
+     "id": "Q4967182"
+    }
+   ],
+   "wikidata": "Q116754004"
+  },
+  "rajoelina": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d'État malgache",
+    "en": "President of Madagascar (2009–2014; 2019–2023; 2023–2025)"
+   },
+   "native": "Андри Радзуэлина",
+   "born": "1974-05-30",
+   "birth_place": {
+    "fr": "Antsirabe",
+    "en": "Antsirabe",
+    "id": "Q583184"
+   },
+   "citizenship": [
+    {
+     "fr": "Madagascar",
+     "en": "Madagascar",
+     "id": "Q1019"
+    },
+    {
+     "fr": "France",
+     "en": "France",
+     "id": "Q142"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "disc jockey",
+     "en": "disc jockey",
+     "id": "Q130857"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "Président de la république de Madagascar",
+     "en": "President of Madagascar",
+     "id": "Q19161338",
+     "start": "2023-12-16",
+     "end": "2025-10-14"
+    },
+    {
+     "fr": "Président de la république de Madagascar",
+     "en": "President of Madagascar",
+     "id": "Q19161338",
+     "start": "2019-01-19",
+     "end": "2023-09-09"
+    },
+    {
+     "fr": "Président de la république de Madagascar",
+     "en": "President of Madagascar",
+     "id": "Q19161338",
+     "start": "2009-03-17",
+     "end": "2014-01-25"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Tanora MalaGasy Vonona",
+     "en": "Young Malagasies Determined",
+     "id": "Q8058262"
+    }
+   ],
+   "wikidata": "Q57363"
+  },
+  "taliban": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "faction armée afghane fondamentaliste islamique majoritaire pashtoune",
+    "en": "Afghan islamist organization"
+   },
+   "native": "Талибан",
+   "inception": "1994",
+   "website": "https://alemarahenglish.af/",
+   "nature": [
+    {
+     "fr": "organisation terroriste",
+     "en": "terrorist organization",
+     "id": "Q17127659"
+    },
+    {
+     "fr": "mouvement politique",
+     "en": "political movement",
+     "id": "Q2738074"
+    },
+    {
+     "fr": "organisation militaire",
+     "en": "military organization",
+     "id": "Q15627509"
+    },
+    {
+     "fr": "organisation religieuse",
+     "en": "religious organization",
+     "id": "Q1530022"
+    },
+    {
+     "fr": "organisation politique",
+     "en": "political organization",
+     "id": "Q7210356"
+    }
+   ],
+   "hq": {
+    "fr": "Afghanistan",
+    "en": "Afghanistan",
+    "id": "Q889"
+   },
+   "country": [
+    {
+     "fr": "Afghanistan",
+     "en": "Afghanistan",
+     "id": "Q889"
+    }
+   ],
+   "founders": [
+    {
+     "fr": "Mohammad Omar",
+     "en": "Mohammed Omar",
+     "id": "Q193968"
+    },
+    {
+     "fr": "Abdul Ghani Baradar",
+     "en": "Abdul Ghani Baradar",
+     "id": "Q317219"
+    }
+   ],
+   "leaders": [
+    {
+     "fr": "Mohammad Omar",
+     "en": "Mohammed Omar",
+     "id": "Q193968"
+    },
+    {
+     "fr": "Akhtar Mohammad Mansour",
+     "en": "Akhtar Mansour",
+     "id": "Q2829007"
+    },
+    {
+     "fr": "Haibatullah Akhundzada",
+     "en": "Hibatullah Akhundzada",
+     "id": "Q24237654"
+    }
+   ],
+   "wikidata": "Q42418"
+  },
+  "bashar al-assad": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d'État syrien",
+    "en": "Syrian convicted fugitive and former President of Syria from 2000 to 2024"
+   },
+   "native": "Башар Асад",
+   "born": "1965-09-11",
+   "birth_place": {
+    "fr": "Qardaha District",
+    "en": "Qardaha District",
+    "id": "Q2611794"
+   },
+   "citizenship": [
+    {
+     "fr": "Syrie",
+     "en": "Syria",
+     "id": "Q858"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personne d'État",
+     "en": "statesperson",
+     "id": "Q372436"
+    },
+    {
+     "fr": "ophtalmologue",
+     "en": "ophthalmologist",
+     "id": "Q12013238"
+    },
+    {
+     "fr": "chef militaire",
+     "en": "military leader",
+     "id": "Q1402561"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "médecin militaire",
+     "en": "military physician",
+     "id": "Q4002666"
+    },
+    {
+     "fr": "criminel ou criminelle",
+     "en": "criminal",
+     "id": "Q2159907"
+    },
+    {
+     "fr": "fugitif",
+     "en": "fugitive",
+     "id": "Q2917380"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "président de la République arabe syrienne",
+     "en": "President of Syria",
+     "id": "Q648464",
+     "start": "2000-07-17",
+     "end": "2024-12-08"
+    },
+    {
+     "fr": "commandant",
+     "en": "commanding officer",
+     "id": "Q11247470",
+     "start": "2000-07-17",
+     "end": "2024-12-08"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "Western Eye Hospital",
+     "en": "Western Eye Hospital",
+     "id": "Q7987822"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Parti Baas syrien",
+     "en": "Arab Socialist Ba'ath Party – Syria Region",
+     "id": "Q16243030"
+    }
+   ],
+   "wikidata": "Q44329"
+  },
+  "ibrahim traoré": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "militaire et homme d'État burkinabè",
+    "en": "military leader of Burkina Faso since 2022"
+   },
+   "native": "Ибраим Траоре",
+   "born": "1988-03-14",
+   "birth_place": {
+    "fr": "Bondokuy",
+    "en": "Bondokuy",
+    "id": "Q15067510"
+   },
+   "citizenship": [
+    {
+     "fr": "Burkina Faso",
+     "en": "Burkina Faso",
+     "id": "Q965"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "officier",
+     "en": "military officer",
+     "id": "Q189290"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "President of the Alliance of Sahel States",
+     "en": "President of the Alliance of Sahel States",
+     "id": "Q137762783",
+     "start": "2025-12-24",
+     "end": ""
+    },
+    {
+     "fr": "président du Burkina Faso",
+     "en": "president of Burkina Faso",
+     "id": "Q20995488",
+     "start": "2022-09-30",
+     "end": ""
+    }
+   ],
+   "wikidata": "Q114341246"
+  },
+  "evgeny primakov": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique russe",
+    "en": "Russian politician"
+   },
+   "native": "Примаков, Евгений Александрович",
+   "born": "1976-04-29",
+   "birth_place": {
+    "fr": "Moscou",
+    "en": "Moscow",
+    "id": "Q649"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "journaliste",
+     "en": "journalist",
+     "id": "Q1930187"
+    },
+    {
+     "fr": "animateur ou animatrice",
+     "en": "presenter",
+     "id": "Q13590141"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "animateur ou animatrice de télévision",
+     "en": "television presenter",
+     "id": "Q947873"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "député à la Douma",
+     "en": "member of the State Duma",
+     "id": "Q17276321",
+     "start": "2018-09-09",
+     "end": "2020-06-25"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "7e Douma d'État de la fédération de Russie",
+     "en": "7th State Duma of the Russian Federation",
+     "id": "Q26708541"
+    },
+    {
+     "fr": "sixième Chambre civique de la fédération de Russie",
+     "en": "Sixth Civic Chamber of the Russian Federation (2017–2020)",
+     "id": "Q106714385"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Russie unie",
+     "en": "United Russia",
+     "id": "Q151469"
+    }
+   ],
+   "wikidata": "Q21154033"
+  },
+  "sadio camara": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "militaire et homme politique malien",
+    "en": "Malian military officer (1979—2026)"
+   },
+   "native": "Садио Камара",
+   "born": "1979-03-22",
+   "died": "2026-04-25",
+   "birth_place": {
+    "fr": "Kati",
+    "en": "Kati",
+    "id": "Q771251"
+   },
+   "death_place": {
+    "fr": "Kati",
+    "en": "Kati",
+    "id": "Q771251"
+   },
+   "citizenship": [
+    {
+     "fr": "Mali",
+     "en": "Mali",
+     "id": "Q912"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "officier",
+     "en": "military officer",
+     "id": "Q189290"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "ministre malien de la Défense",
+     "en": "Minister of Defence of Mali",
+     "id": "Q98915482",
+     "start": "2021-06-11",
+     "end": "2024-11-20"
+    },
+    {
+     "fr": "ministre malien de la Défense",
+     "en": "Minister of Defence of Mali",
+     "id": "Q98915482",
+     "start": "2020-10-05",
+     "end": "2021-05-24"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Comité national pour le salut du peuple",
+     "en": "National Committee for the Salvation of the People",
+     "id": "Q98479245"
+    }
+   ],
+   "wikidata": "Q100152366"
+  },
+  "cedeao": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "organisation intergouvernementale ouest-africaine",
+    "en": "intergovernmental economic union"
+   },
+   "native": "Экономическое сообщество стран Западной Африки",
+   "inception": "1975-05-28",
+   "website": "http://www.ecowas.int",
+   "nature": [
+    {
+     "fr": "Communautés économiques régionales en Afrique",
+     "en": "Regional Economic Communities",
+     "id": "Q1122435"
+    },
+    {
+     "fr": "organisation intergouvernementale",
+     "en": "intergovernmental organization",
+     "id": "Q245065"
+    }
+   ],
+   "hq": {
+    "fr": "Abuja",
+    "en": "Abuja",
+    "id": "Q3787"
+   },
+   "country": [
+    {
+     "fr": "Nigeria",
+     "en": "Nigeria",
+     "id": "Q1033"
+    }
+   ],
+   "leaders": [
+    {
+     "fr": "Gnassingbé Eyadema",
+     "en": "Étienne Gnassingbé Eyadéma",
+     "id": "Q155385"
+    },
+    {
+     "fr": "Olusegun Obasanjo",
+     "en": "Olusegun Obasanjo",
+     "id": "Q202006"
+    },
+    {
+     "fr": "Léopold Sédar Senghor",
+     "en": "Léopold Sédar Senghor",
+     "id": "Q154545"
+    },
+    {
+     "fr": "Siaka Stevens",
+     "en": "Siaka Stevens",
+     "id": "Q515657"
+    },
+    {
+     "fr": "Mathieu Kérékou",
+     "en": "Mathieu Kérékou",
+     "id": "Q206719"
+    },
+    {
+     "fr": "Ahmed Sékou Touré",
+     "en": "Ahmed Sékou Touré",
+     "id": "Q155402"
+    },
+    {
+     "fr": "Lansana Conté",
+     "en": "Lansana Conté",
+     "id": "Q202582"
+    },
+    {
+     "fr": "Muhammadu Buhari",
+     "en": "Muhammadu Buhari",
+     "id": "Q361567"
+    }
+   ],
+   "wikidata": "Q193272"
+  },
+  "mikhail bogdanov": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "diplomate russe",
+    "en": "Deputy Minister of Foreign Affairs of the Russian Federation"
+   },
+   "native": "Михаил Леонидович Богданов",
+   "born": "1952-03-02",
+   "birth_place": {
+    "fr": "Moscou",
+    "en": "Moscow",
+    "id": "Q649"
+   },
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "diplomate",
+     "en": "diplomat",
+     "id": "Q193391"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "ambassadeur de la fédération de Russie",
+     "en": "ambassador of the Russian Federation",
+     "id": "Q28038712"
+    },
+    {
+     "fr": "ambassadeur de la fédération de Russie en Israël",
+     "en": "ambassador of the Russian Federation to Israel",
+     "id": "Q110636115"
+    }
+   ],
+   "wikidata": "Q4089252"
+  },
+  "al-qaeda": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "organisation terroriste internationale d'Afghanistan",
+    "en": "Salafi jihadist organization founded in 1988"
+   },
+   "native": "Аль-Каида",
+   "inception": "1988",
+   "nature": [
+    {
+     "fr": "organisation terroriste",
+     "en": "terrorist organization",
+     "id": "Q17127659"
+    },
+    {
+     "fr": "organisation armée",
+     "en": "armed organization",
+     "id": "Q17149090"
+    }
+   ],
+   "founders": [
+    {
+     "fr": "Oussama ben Laden",
+     "en": "Osama bin Laden",
+     "id": "Q1317"
+    }
+   ],
+   "leaders": [
+    {
+     "fr": "Saif al-Adel",
+     "en": "Saif al-Adel",
+     "id": "Q929300"
+    },
+    {
+     "fr": "Ayman Al-Zaouahiri",
+     "en": "Ayman al-Zawahiri",
+     "id": "Q186316"
+    },
+    {
+     "fr": "Oussama ben Laden",
+     "en": "Osama bin Laden",
+     "id": "Q1317"
+    }
+   ],
+   "wikidata": "Q34490"
+  },
+  "joseph kony": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "chef de guerre ougandais",
+    "en": "Ugandan Leader of the Lord's Resistance Army"
+   },
+   "native": "Джозеф Кони",
+   "born": "1961",
+   "birth_place": {
+    "fr": "Gulu",
+    "en": "Gulu City",
+    "id": "Q581379"
+   },
+   "citizenship": [
+    {
+     "fr": "Ouganda",
+     "en": "Uganda",
+     "id": "Q1036"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "terroriste",
+     "en": "terrorist",
+     "id": "Q12414919"
+    },
+    {
+     "fr": "seigneur de guerre",
+     "en": "warlord",
+     "id": "Q220098"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "militaire",
+     "en": "military personnel",
+     "id": "Q47064"
+    },
+    {
+     "fr": "Commander",
+     "en": "Commander",
+     "id": "Q1780020"
+    }
+   ],
+   "wikidata": "Q104419"
+  },
+  "alexander dugin": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "théoricien politique russe",
+    "en": "Russian political activist and philosopher (born 1962)"
+   },
+   "native": "Александр Гельевич Дугин",
+   "born": "1962-01-07",
+   "birth_place": {
+    "fr": "Moscou",
+    "en": "Moscow",
+    "id": "Q649"
+   },
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    },
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "propagandiste",
+     "en": "propagandist",
+     "id": "Q1685363"
+    },
+    {
+     "fr": "philosophe",
+     "en": "philosopher",
+     "id": "Q4964182"
+    },
+    {
+     "fr": "géopolitologue",
+     "en": "geopolitical analyst",
+     "id": "Q16947320"
+    },
+    {
+     "fr": "politologue",
+     "en": "political scientist",
+     "id": "Q1238570"
+    },
+    {
+     "fr": "professeur",
+     "en": "professor",
+     "id": "Q121594"
+    },
+    {
+     "fr": "sociologue",
+     "en": "sociologist",
+     "id": "Q2306091"
+    },
+    {
+     "fr": "écrivain ou écrivaine",
+     "en": "writer",
+     "id": "Q36180"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "université d'État de Moscou",
+     "en": "Lomonosov Moscow State University",
+     "id": "Q13164"
+    },
+    {
+     "fr": "université internationale indépendante d'écologie et de sciences politiques",
+     "en": "International Independent University of Environmental and Political Sciences",
+     "id": "Q4288523"
+    },
+    {
+     "fr": "université nationale d'Eurasie",
+     "en": "L. N. Gumilyov Eurasian National University",
+     "id": "Q127745"
+    },
+    {
+     "fr": "université de Téhéran",
+     "en": "University of Tehran",
+     "id": "Q737835"
+    },
+    {
+     "fr": "université fédérale du Sud",
+     "en": "Southern Federal University",
+     "id": "Q2065921"
+    },
+    {
+     "fr": "université Fudan",
+     "en": "Fudan University",
+     "id": "Q495015"
+    },
+    {
+     "fr": "Guennadi Selezniov",
+     "en": "Gennady Seleznyov",
+     "id": "Q1756312"
+    },
+    {
+     "fr": "Ivan Ilyin Higher School of Politics",
+     "en": "Ivan Ilyin Higher School of Politics",
+     "id": "Q125869093"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "Club d'Izborsk",
+     "en": "Izborsk Club",
+     "id": "Q4198339"
+    },
+    {
+     "fr": "ISL Paladins",
+     "en": "ISL Paladins",
+     "id": "Q136416303"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Parti national-bolchévique",
+     "en": "National Bolshevik Party",
+     "id": "Q321022"
+    },
+    {
+     "fr": "Parti Eurasie",
+     "en": "Eurasia Party",
+     "id": "Q18159431"
+    },
+    {
+     "fr": "Mouvement international eurasiatique",
+     "en": "Eurasian Movement",
+     "id": "Q2152544"
+    }
+   ],
+   "wikidata": "Q438839"
+  },
+  "adama ben diarra": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "activiste malien",
+    "en": "Malian activist"
+   },
+   "birth_place": {
+    "fr": "Kati",
+    "en": "Kati",
+    "id": "Q771251"
+   },
+   "citizenship": [
+    {
+     "fr": "Mali",
+     "en": "Mali",
+     "id": "Q912"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "militant ou militante",
+     "en": "activist",
+     "id": "Q15253558"
+    }
+   ],
+   "wikidata": "Q135689078"
+  },
+  "orano": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "multinationale française",
+    "en": "multinational company based in Paris"
+   },
+   "inception": "1984",
+   "website": "http://www.orano.group/",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Orano.png?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:Logo_Orano.png",
+   "nature": [
+    {
+     "fr": "organisation",
+     "en": "organization",
+     "id": "Q43229"
+    }
+   ],
+   "hq": {
+    "fr": "Châtillon",
+    "en": "Châtillon",
+    "id": "Q212947"
+   },
+   "country": [
+    {
+     "fr": "France",
+     "en": "France",
+     "id": "Q142"
+    }
+   ],
+   "founders": [
+    {
+     "fr": "Anne Lauvergeon",
+     "en": "Anne Lauvergeon",
+     "id": "Q469310"
+    }
+   ],
+   "wikidata": "Q61585271"
+  },
+  "rostec": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "entreprise d’État russe",
+    "en": "Russian state corporation"
+   },
+   "native": "Ростех",
+   "inception": "2007",
+   "website": "http://www.rostec.ru/",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rostec_logo.svg?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:Rostec_logo.svg",
+   "nature": [
+    {
+     "fr": "holding",
+     "en": "holding company",
+     "id": "Q219577"
+    },
+    {
+     "fr": "entreprise d'État",
+     "en": "state-owned enterprise",
+     "id": "Q270791"
+    },
+    {
+     "fr": "entreprise",
+     "en": "business",
+     "id": "Q4830453"
+    }
+   ],
+   "hq": {
+    "fr": "Moscou",
+    "en": "Moscow",
+    "id": "Q649"
+   },
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "founders": [
+    {
+     "fr": "Vladimir Poutine",
+     "en": "Vladimir Putin",
+     "id": "Q7747"
+    }
+   ],
+   "leaders": [
+    {
+     "fr": "Kasimirovich Borislav",
+     "en": "Kasimirovich Borislav",
+     "id": "Q7453960"
+    }
+   ],
+   "wikidata": "Q1840188"
+  },
+  "rosneft": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "entreprise pétrolière russe",
+    "en": "Russian energy company"
+   },
+   "native": "Роснефть",
+   "inception": "1993",
+   "website": "https://www.rosneft.com/",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosneft_201x_logo.svg?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:Rosneft_201x_logo.svg",
+   "nature": [
+    {
+     "fr": "entreprise d'État",
+     "en": "state-owned enterprise",
+     "id": "Q270791"
+    },
+    {
+     "fr": "entreprise",
+     "en": "enterprise",
+     "id": "Q6881511"
+    },
+    {
+     "fr": "société anonyme avec appel public à l'épargne",
+     "en": "public company",
+     "id": "Q891723"
+    },
+    {
+     "fr": "public joint-stock company",
+     "en": "public joint-stock company",
+     "id": "Q65176929"
+    }
+   ],
+   "hq": {
+    "fr": "Rosneft headquarter",
+    "en": "Rosneft headquarter",
+    "id": "Q70902699"
+   },
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "founders": [
+    {
+     "fr": "gouvernement de la fédération de Russie",
+     "en": "Government of Russia",
+     "id": "Q1140115"
+    }
+   ],
+   "leaders": [
+    {
+     "fr": "Gerhard Schröder",
+     "en": "Gerhard Schröder",
+     "id": "Q2530"
+    },
+    {
+     "fr": "Mohammed Saleh Al Sada",
+     "en": "Mohammed Saleh Al Sada",
+     "id": "Q6893312"
+    },
+    {
+     "fr": "Igor Setchine",
+     "en": "Igor Sechin",
+     "id": "Q525666"
+    }
+   ],
+   "parent": [
+    {
+     "fr": "Federal Agency for State Property Management",
+     "en": "Federal Agency for State Property Management",
+     "id": "Q1659060"
+    },
+    {
+     "fr": "Rosneftegaz",
+     "en": "Rosneftegaz",
+     "id": "Q4397843"
+    }
+   ],
+   "wikidata": "Q1141123"
+  },
+  "alexander zingman": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "",
+    "en": ""
+   },
+   "native": "Александр Владимирович Зингман",
+   "born": "1966-11-26",
+   "birth_place": {
+    "fr": "Minsk",
+    "en": "Minsk",
+    "id": "Q2280"
+   },
+   "occupation": [
+    {
+     "fr": "personnalité du monde des affaires",
+     "en": "businessperson",
+     "id": "Q43845"
+    }
+   ],
+   "wikidata": "Q106145090"
+  },
+  "michaël randrianirina": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "militaire et homme d'État malgache",
+    "en": "Malagasy military officer and president of Madagascar since 2025"
+   },
+   "native": "Микаэль Рандрианирина",
+   "born": "1973-08-23",
+   "birth_place": {
+    "fr": "Androy",
+    "en": "Androy",
+    "id": "Q218981"
+   },
+   "citizenship": [
+    {
+     "fr": "Madagascar",
+     "en": "Madagascar",
+     "id": "Q1019"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "militaire",
+     "en": "military personnel",
+     "id": "Q47064"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "Président de la république de Madagascar",
+     "en": "President of Madagascar",
+     "id": "Q19161338",
+     "start": "2025-10-14",
+     "end": ""
+    },
+    {
+     "fr": "commandant",
+     "en": "commanding officer",
+     "id": "Q11247470"
+    }
+   ],
+   "wikidata": "Q136500275"
+  },
+  "siteny randrianasoloniaiko": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique malgache",
+    "en": "Malagasy politician"
+   },
+   "native": "Ситени Рандрианасулуниайку",
+   "born": "1972-07-27",
+   "citizenship": [
+    {
+     "fr": "Madagascar",
+     "en": "Madagascar",
+     "id": "Q1019"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "Union africaine de judo",
+     "en": "African Judo Union",
+     "id": "Q3606247"
+    },
+    {
+     "fr": "Fédération internationale de judo",
+     "en": "International Judo Federation",
+     "id": "Q1191347"
+    },
+    {
+     "fr": "Comité olympique malgache",
+     "en": "Olympic Committee",
+     "id": "Q2985582"
+    }
+   ],
+   "wikidata": "Q110892169"
+  },
+  "rajaonarimampianina": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d'État malgache",
+    "en": "5th President of Madagascar from 2014 to 2018"
+   },
+   "native": "Эри Радзаунаримампианина",
+   "born": "1958-11-06",
+   "birth_place": {
+    "fr": "Antananarivo",
+    "en": "Antananarivo",
+    "id": "Q3915"
+   },
+   "citizenship": [
+    {
+     "fr": "Madagascar",
+     "en": "Madagascar",
+     "id": "Q1019"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "économiste",
+     "en": "economist",
+     "id": "Q188094"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "Président de la république de Madagascar",
+     "en": "President of Madagascar",
+     "id": "Q19161338",
+     "start": "2014-01-25",
+     "end": "2018-09-07"
+    }
+   ],
+   "wikidata": "Q15382355"
+  },
+  "abdoulaye maiga": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "militaire et homme d'État malien",
+    "en": "Interim Prime Minister of Mali"
+   },
+   "native": "Абдулай Майга",
+   "born": "1981-05-12",
+   "birth_place": {
+    "fr": "Bamako",
+    "en": "Bamako",
+    "id": "Q3703"
+   },
+   "citizenship": [
+    {
+     "fr": "Mali",
+     "en": "Mali",
+     "id": "Q912"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "officier",
+     "en": "military officer",
+     "id": "Q189290"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "Premier ministre du Mali",
+     "en": "Prime Minister of Mali",
+     "id": "Q30100640",
+     "start": "2024-11-21",
+     "end": ""
+    },
+    {
+     "fr": "Premier ministre du Mali",
+     "en": "Prime Minister of Mali",
+     "id": "Q30100640",
+     "start": "2022-08-21",
+     "end": "2022-12-05"
+    },
+    {
+     "fr": "porte-parole de gouvernement",
+     "en": "government speaker",
+     "id": "Q3398872",
+     "start": "2021-12-01",
+     "end": ""
+    },
+    {
+     "fr": "Ministre de l'Administration territoriale et de la Décentralisation (Mali)",
+     "en": "Minister of Territorial Administration and Decentralisation of Mali",
+     "id": "Q113669399",
+     "start": "2021-06",
+     "end": ""
+    }
+   ],
+   "wikidata": "Q113577661"
+  },
+  "abdourahamane tchiani": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "militaire et homme d'État nigérien",
+    "en": "Nigerien army general and commander of the Nigerien presidential guard"
+   },
+   "native": "Омар Чиани",
+   "born": "1961",
+   "birth_place": {
+    "fr": "Toukounous",
+    "en": "Toukounous",
+    "id": "Q105710059"
+   },
+   "citizenship": [
+    {
+     "fr": "Niger",
+     "en": "Niger",
+     "id": "Q1032"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "militaire",
+     "en": "military personnel",
+     "id": "Q47064"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "président ou présidente",
+     "en": "president",
+     "id": "Q30461",
+     "start": "2023-07-28",
+     "end": ""
+    }
+   ],
+   "wikidata": "Q120965176"
+  },
+  "alexander lukashenko": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d'État biélorusse",
+    "en": "President of the Republic of Belarus"
+   },
+   "native": "Александр Григорьевич Лукашенко",
+   "born": "1954-08-30",
+   "birth_place": {
+    "fr": "Kopys",
+    "en": "Kopyś",
+    "id": "Q981755"
+   },
+   "citizenship": [
+    {
+     "fr": "Biélorussie",
+     "en": "Belarus",
+     "id": "Q184"
+    },
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "directeur ou directrice",
+     "en": "director",
+     "id": "Q1162163"
+    },
+    {
+     "fr": "commissaire politique",
+     "en": "political commissar",
+     "id": "Q168559"
+    },
+    {
+     "fr": "enseignant ou enseignante",
+     "en": "teacher",
+     "id": "Q37226"
+    },
+    {
+     "fr": "économiste",
+     "en": "economist",
+     "id": "Q188094"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "Chairman of the Council of CIS Heads of State",
+     "en": "Chairman of the Council of CIS Heads of State",
+     "id": "Q27494237",
+     "start": "2021-01-01",
+     "end": "2021-12-31"
+    },
+    {
+     "fr": "Chairman of the Council of CIS Heads of State",
+     "en": "Chairman of the Council of CIS Heads of State",
+     "id": "Q27494237",
+     "start": "2014-04-04",
+     "end": "2014-12-31"
+    },
+    {
+     "fr": "Chairman of the Council of CIS Heads of State",
+     "en": "Chairman of the Council of CIS Heads of State",
+     "id": "Q27494237",
+     "start": "2013-01-01",
+     "end": "2013-12-31"
+    },
+    {
+     "fr": "président de la république de Biélorussie",
+     "en": "President of Belarus",
+     "id": "Q1049659",
+     "start": "1994-07-20",
+     "end": ""
+    },
+    {
+     "fr": "membre du Soviet suprême de Biélorussie",
+     "en": "member of the Supreme Soviet of Belarus",
+     "id": "Q14324101",
+     "start": "1990-03-18",
+     "end": "1994-07-20"
+    },
+    {
+     "fr": "président ou présidente",
+     "en": "president",
+     "id": "Q1255921"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Parti communiste de l'Union soviétique",
+     "en": "Communist Party of the Soviet Union",
+     "id": "Q79854"
+    },
+    {
+     "fr": "indépendant",
+     "en": "independent politician",
+     "id": "Q327591"
+    }
+   ],
+   "wikidata": "Q2866"
+  },
+  "elhadj gamou": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "militaire touareg malien",
+    "en": "Malian army officer and governor (born 1964)"
+   },
+   "born": "1964",
+   "birth_place": {
+    "fr": "Tidermène",
+    "en": "Tidermène",
+    "id": "Q2332512"
+   },
+   "citizenship": [
+    {
+     "fr": "Mali",
+     "en": "Mali",
+     "id": "Q912"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "militaire",
+     "en": "military personnel",
+     "id": "Q47064"
+    }
+   ],
+   "wikidata": "Q16011279"
+  },
+  "omar bashir": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "militaire et homme d'État soudanais",
+    "en": "President of Sudan from 1989 to 2019"
+   },
+   "native": "Омар аль-Башир",
+   "born": "1944-01-01",
+   "birth_place": {
+    "fr": "Hosh Bannaga",
+    "en": "Hosh Bannaga",
+    "id": "Q5907949"
+   },
+   "citizenship": [
+    {
+     "fr": "Soudan",
+     "en": "Sudan",
+     "id": "Q1049"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "Premier ministre du Soudan",
+     "en": "Prime Minister of Sudan",
+     "id": "Q30100623",
+     "start": "1993-10-30",
+     "end": "2002-08-19"
+    },
+    {
+     "fr": "président du Soudan",
+     "en": "President of Sudan",
+     "id": "Q14948193",
+     "start": "1989-06-30",
+     "end": "2019-04-11"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Congrès national",
+     "en": "National Congress Party",
+     "id": "Q1471945"
+    }
+   ],
+   "wikidata": "Q57265"
+  },
+  "mikhail khodorkovsky": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "oligarque russe",
+    "en": "Russian businessman, philanthropist and former oligarch"
+   },
+   "native": "Михаил Борисович Ходорковский",
+   "born": "1963-06-26",
+   "birth_place": {
+    "fr": "Moscou",
+    "en": "Moscow",
+    "id": "Q649"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "entrepreneur ou entrepreneuse",
+     "en": "entrepreneur",
+     "id": "Q131524"
+    },
+    {
+     "fr": "personnalité du monde des affaires",
+     "en": "businessperson",
+     "id": "Q43845"
+    },
+    {
+     "fr": "philanthrope",
+     "en": "philanthropist",
+     "id": "Q12362622"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "journaliste",
+     "en": "journalist",
+     "id": "Q1930187"
+    },
+    {
+     "fr": "oligarque russe",
+     "en": "Russian oligarch",
+     "id": "Q16919633"
+    },
+    {
+     "fr": "chimiste",
+     "en": "chemist",
+     "id": "Q593644"
+    },
+    {
+     "fr": "publiciste",
+     "en": "publicist",
+     "id": "Q6051619"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "Russie ouverte",
+     "en": "Open Russia",
+     "id": "Q4339596"
+    },
+    {
+     "fr": "Komsomol",
+     "en": "All-Union Leninist Young Communist League",
+     "id": "Q166073"
+    },
+    {
+     "fr": "The Platform of Russian Democratic Forces under PACE",
+     "en": "The Platform of Russian Democratic Forces under PACE",
+     "id": "Q137919791"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Parti communiste de l'Union soviétique",
+     "en": "Communist Party of the Soviet Union",
+     "id": "Q79854"
+    }
+   ],
+   "wikidata": "Q152503"
+  },
+  "dosaaf": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "organisation d'aviation sportive et paramilitaire en Russie",
+    "en": "paramilitary aviation sport and education organization in the USSR"
+   },
+   "native": "ДОСААФ",
+   "inception": "1927-01-23",
+   "dissolved": "1992",
+   "website": "http://dosaaf.ru",
+   "nature": [
+    {
+     "fr": "organisation paramilitaire",
+     "en": "paramilitary organization",
+     "id": "Q207320"
+    },
+    {
+     "fr": "agence publique",
+     "en": "government agency",
+     "id": "Q327333"
+    },
+    {
+     "fr": "organisation non gouvernementale",
+     "en": "non-governmental organization",
+     "id": "Q79913"
+    }
+   ],
+   "hq": {
+    "fr": "Volokolamskoye Highway",
+    "en": "Volokolamskoye Highway",
+    "id": "Q16631548"
+   },
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    },
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    }
+   ],
+   "leaders": [
+    {
+     "fr": "Arkadi Rotenberg",
+     "en": "Arkady Rotenberg",
+     "id": "Q4398633"
+    },
+    {
+     "fr": "Alexander Kolmakov",
+     "en": "Alexander Kolmakov",
+     "id": "Q544617"
+    }
+   ],
+   "wikidata": "Q1154782"
+  },
+  "capsat": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "corps des forces armées malgaches",
+    "en": "elite unit of the Madagascar Armed Forces"
+   },
+   "native": "АКАТПС",
+   "nature": [
+    {
+     "fr": "unité militaire",
+     "en": "military unit",
+     "id": "Q176799"
+    }
+   ],
+   "country": [
+    {
+     "fr": "Madagascar",
+     "en": "Madagascar",
+     "id": "Q1019"
+    }
+   ],
+   "wikidata": "Q136504957"
+  },
+  "gafi": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "organisation intergouvernementale",
+    "en": "intergovernmental organization to combat money laundering and terrorism financing"
+   },
+   "native": "Группа разработки финансовых мер борьбы с отмыванием денег",
+   "inception": "1989-07",
+   "website": "https://www.fatf-gafi.org",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logotype%D0%A4%D0%90%D0%A2%D0%A4.jpg?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:Logotype%D0%A4%D0%90%D0%A2%D0%A4.jpg",
+   "nature": [
+    {
+     "fr": "organisation intergouvernementale",
+     "en": "intergovernmental organization",
+     "id": "Q245065"
+    }
+   ],
+   "hq": {
+    "fr": "Paris",
+    "en": "Paris",
+    "id": "Q90"
+   },
+   "country": [
+    {
+     "fr": "France",
+     "en": "France",
+     "id": "Q142"
+    }
+   ],
+   "wikidata": "Q681487"
+  },
+  "iyad ag ghali": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "chef de guerre touareg",
+    "en": "Malian Tuareg militant"
+   },
+   "native": "Ияд Аг Гали",
+   "born": "1954",
+   "birth_place": {
+    "fr": "Boghassa",
+    "en": "Boghassa",
+    "id": "Q426417"
+   },
+   "citizenship": [
+    {
+     "fr": "Azawad",
+     "en": "Azawad",
+     "id": "Q43937"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "djihadiste",
+     "en": "jihadist",
+     "id": "Q21512362"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "Tinariwen",
+     "en": "Tinariwen",
+     "id": "Q262317"
+    }
+   ],
+   "wikidata": "Q25520"
+  },
+  "patricia mahoney": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "diplomate américaine",
+    "en": "American diplomat"
+   },
+   "native": "Патрисия Махони",
+   "born": "1959",
+   "citizenship": [
+    {
+     "fr": "États-Unis",
+     "en": "United States",
+     "id": "Q30"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "diplomate",
+     "en": "diplomat",
+     "id": "Q193391"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "ambassadeur des États-Unis en République centrafricaine",
+     "en": "United States Ambassador to the Central African Republic",
+     "id": "Q7889404",
+     "start": "2022-04-08",
+     "end": ""
+    },
+    {
+     "fr": "ambassadeur des États-Unis au Bénin",
+     "en": "United States Ambassador to Benin",
+     "id": "Q7889265",
+     "start": "2019-07-04",
+     "end": "2022-02"
+    }
+   ],
+   "wikidata": "Q61948280"
+  },
+  "oumar diallo": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique nigérien",
+    "en": "Nigerien politician"
+   },
+   "citizenship": [
+    {
+     "fr": "Niger",
+     "en": "Niger",
+     "id": "Q1032"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "ministre",
+     "en": "minister",
+     "id": "Q83307"
+    }
+   ],
+   "wikidata": "Q135411147"
+  },
+  "recep tayyip erdoğan": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d'État turc",
+    "en": "President of Turkey since 2014"
+   },
+   "native": "Реджеп Таййип Эрдоган",
+   "born": "1954-02-26",
+   "birth_place": {
+    "fr": "Kasımpaşa",
+    "en": "Kasımpaşa",
+    "id": "Q1775820"
+   },
+   "citizenship": [
+    {
+     "fr": "Turquie",
+     "en": "Turkey",
+     "id": "Q43"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personne d'État",
+     "en": "statesperson",
+     "id": "Q372436"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "dirigeant de parti politique",
+     "en": "party leader",
+     "id": "Q1553195"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "président de la république de Turquie",
+     "en": "President of Turkey",
+     "id": "Q1922067",
+     "start": "2014-08-28",
+     "end": ""
+    },
+    {
+     "fr": "Premier ministre de Turquie",
+     "en": "Prime Minister of Turkey",
+     "id": "Q2430415",
+     "start": "2003-03-14",
+     "end": "2014-08-28"
+    },
+    {
+     "fr": "député turc",
+     "en": "member of the Grand National Assembly of Turkey",
+     "id": "Q21030356",
+     "start": "2003-03-09",
+     "end": "2014-08-28"
+    },
+    {
+     "fr": "maire d'Istanbul",
+     "en": "mayor of Istanbul",
+     "id": "Q62925885",
+     "start": "1994-03-27",
+     "end": "1998-11-06"
+    },
+    {
+     "fr": "président ou présidente",
+     "en": "president",
+     "id": "Q1255921"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Parti du salut national",
+     "en": "National Salvation Party",
+     "id": "Q1515927"
+    },
+    {
+     "fr": "Parti de la prospérité",
+     "en": "Welfare Party",
+     "id": "Q920212"
+    },
+    {
+     "fr": "Parti de la vertu",
+     "en": "Virtue Party",
+     "id": "Q1399162"
+    },
+    {
+     "fr": "Parti de la justice et du développement",
+     "en": "Justice and Development Party",
+     "id": "Q19077"
+    }
+   ],
+   "wikidata": "Q39259"
+  },
+  "sergey naryshkin": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "personnalité politique russe",
+    "en": "Director of the Foreign Intelligence Service of Russian Federation"
+   },
+   "native": "Сергей Евгеньевич Нарышкин",
+   "born": "1954-10-27",
+   "birth_place": {
+    "fr": "Saint-Pétersbourg",
+    "en": "Saint Petersburg",
+    "id": "Q656"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "économiste",
+     "en": "economist",
+     "id": "Q188094"
+    },
+    {
+     "fr": "personnalité du monde des affaires",
+     "en": "businessperson",
+     "id": "Q43845"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "directeur du SVR",
+     "en": "Director of SVR",
+     "id": "Q19891837",
+     "start": "2016-10-05",
+     "end": ""
+    },
+    {
+     "fr": "Permanent member of the Security Council of Russia",
+     "en": "Permanent member of the Security Council of Russia",
+     "id": "Q38715670",
+     "start": "2016-10-05",
+     "end": ""
+    },
+    {
+     "fr": "représentant à l'Assemblée parlementaire du Conseil de l'Europe",
+     "en": "Representative of the Parliamentary Assembly of the Council of Europe",
+     "id": "Q65494714",
+     "start": "2015-01-26",
+     "end": "2016-01-24"
+    },
+    {
+     "fr": "président de la Douma d'État",
+     "en": "Chairman of the State Duma",
+     "id": "Q4376663",
+     "start": "2011-12-21",
+     "end": "2016-10-05"
+    },
+    {
+     "fr": "chef de l'administration présidentielle de la fédération de Russie",
+     "en": "Kremlin Chief of Staff",
+     "id": "Q4488944",
+     "start": "2008-05-12",
+     "end": "2011-12-20"
+    },
+    {
+     "fr": "vice-président du gouvernement",
+     "en": "Deputy Chairman of the Government of the Russian Federation",
+     "id": "Q14805701",
+     "start": "2004-09-13",
+     "end": "2008-05-12"
+    },
+    {
+     "fr": "député à la Douma",
+     "en": "member of the State Duma",
+     "id": "Q17276321"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "7e Douma d'État de la fédération de Russie",
+     "en": "7th State Duma of the Russian Federation",
+     "id": "Q26708541"
+    },
+    {
+     "fr": "6e Douma d'État de la fédération de Russie",
+     "en": "6th State Duma of the Russian Federation",
+     "id": "Q4146582"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Russie unie",
+     "en": "United Russia",
+     "id": "Q151469"
+    },
+    {
+     "fr": "Parti communiste de l'Union soviétique",
+     "en": "Communist Party of the Soviet Union",
+     "id": "Q79854"
+    }
+   ],
+   "wikidata": "Q983654"
+  },
+  "armée populaire de libération": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": "guerrilla movement and organization of Colombia"
+   },
+   "inception": "1967",
+   "dissolved": "1991",
+   "nature": [
+    {
+     "fr": "mouvement guérillero",
+     "en": "guerrilla organization",
+     "id": "Q20642011"
+    },
+    {
+     "fr": "organisation armée",
+     "en": "armed organization",
+     "id": "Q17149090"
+    }
+   ],
+   "country": [
+    {
+     "fr": "Colombie",
+     "en": "Colombia",
+     "id": "Q739"
+    }
+   ],
+   "wikidata": "Q2732263"
+  },
+  "oleg deripaska": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d’affaires russe",
+    "en": "Russian businessman"
+   },
+   "native": "Олег Дерипаска",
+   "born": "1968-01-02",
+   "birth_place": {
+    "fr": "Dzerjinsk",
+    "en": "Dzerzhinsk",
+    "id": "Q76493"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    },
+    {
+     "fr": "Chypre",
+     "en": "Cyprus",
+     "id": "Q229"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "entrepreneur ou entrepreneuse",
+     "en": "entrepreneur",
+     "id": "Q131524"
+    },
+    {
+     "fr": "investisseur ou investisseuse",
+     "en": "investor",
+     "id": "Q557880"
+    },
+    {
+     "fr": "personnalité du monde des affaires",
+     "en": "businessperson",
+     "id": "Q43845"
+    },
+    {
+     "fr": "mécène",
+     "en": "patron of the arts",
+     "id": "Q15472169"
+    },
+    {
+     "fr": "physicien ou physicienne",
+     "en": "physicist",
+     "id": "Q169470"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "35 de Navalny",
+     "en": "Navalny 35",
+     "id": "Q110700815"
+    }
+   ],
+   "wikidata": "Q315514"
+  },
+  "barrick gold": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "entreprise d'exploitation minière canadienne",
+    "en": "company"
+   },
+   "inception": "1983",
+   "website": "https://www.barrick.com",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Barrick_Gold_logo.svg?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:Barrick_Gold_logo.svg",
+   "nature": [
+    {
+     "fr": "entreprise",
+     "en": "business",
+     "id": "Q4830453"
+    },
+    {
+     "fr": "société anonyme avec appel public à l'épargne",
+     "en": "public company",
+     "id": "Q891723"
+    }
+   ],
+   "country": [
+    {
+     "fr": "Canada",
+     "en": "Canada",
+     "id": "Q16"
+    }
+   ],
+   "founders": [
+    {
+     "fr": "Peter Munk",
+     "en": "Peter Munk",
+     "id": "Q2158383"
+    }
+   ],
+   "wikidata": "Q808908"
+  },
+  "aeroflot": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "compagnie aérienne nationale russe",
+    "en": "flag carrier of Russia"
+   },
+   "native": "Аэрофлот",
+   "inception": "1923-02-03",
+   "website": "https://www.aeroflot.ru",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Aeroflot_Russian_Airlines_logo_%28ru%29.svg?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:Aeroflot_Russian_Airlines_logo_%28ru%29.svg",
+   "nature": [
+    {
+     "fr": "compagnie aérienne",
+     "en": "airline",
+     "id": "Q46970"
+    },
+    {
+     "fr": "entreprise d'État",
+     "en": "state-owned enterprise",
+     "id": "Q270791"
+    },
+    {
+     "fr": "société anonyme avec appel public à l'épargne",
+     "en": "public company",
+     "id": "Q891723"
+    }
+   ],
+   "hq": {
+    "fr": "Moscou",
+    "en": "Moscow",
+    "id": "Q649"
+   },
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "leaders": [
+    {
+     "fr": "Sergei Alexandrovsky",
+     "en": "Sergei Alexandrovsky",
+     "id": "Q4448394"
+    },
+    {
+     "fr": "Mikhail Poluboyarinov",
+     "en": "Mikhail Poluboyarinov",
+     "id": "Q109492715"
+    }
+   ],
+   "parent": [
+    {
+     "fr": "gouvernement de la fédération de Russie",
+     "en": "Government of Russia",
+     "id": "Q1140115"
+    }
+   ],
+   "wikidata": "Q58707"
+  },
+  "henri wanzet-linguissara": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique centrafricain",
+    "en": "Central African politician"
+   },
+   "citizenship": [
+    {
+     "fr": "République centrafricaine",
+     "en": "Central African Republic",
+     "id": "Q929"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "ministre",
+     "en": "minister",
+     "id": "Q83307"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "ministre de l'Intérieur et de la Sécurité publique",
+     "en": "Minister of Interior and Public Security",
+     "id": "Q112062136"
+    }
+   ],
+   "wikidata": "Q112080021"
+  },
+  "lev dengov": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "",
+    "en": "Russian politician and businessman"
+   },
+   "native": "Деньгов, Лев Леонидович",
+   "born": "1984-06-06",
+   "birth_place": {
+    "fr": "Minsk",
+    "en": "Minsk",
+    "id": "Q2280"
+   },
+   "wikidata": "Q96357556"
+  },
+  "ibrahim boubacar keïta": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d'État malien",
+    "en": "Malian politician"
+   },
+   "native": "Ибрагим Бубакар Кейта",
+   "born": "1945-01-29",
+   "died": "2022-01-16",
+   "birth_place": {
+    "fr": "Koutiala",
+    "en": "Koutiala",
+    "id": "Q281000"
+   },
+   "death_place": {
+    "fr": "Bamako",
+    "en": "Bamako",
+    "id": "Q3703"
+   },
+   "citizenship": [
+    {
+     "fr": "Mali",
+     "en": "Mali",
+     "id": "Q912"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "président de la république du Mali",
+     "en": "President of Mali",
+     "id": "Q47006779",
+     "start": "2013-09-04",
+     "end": "2020-08-18"
+    },
+    {
+     "fr": "président de l'Assemblée nationale du Mali",
+     "en": "President of the National Assembly",
+     "id": "Q110585485",
+     "start": "2002-09-16",
+     "end": "2007-09-03"
+    },
+    {
+     "fr": "Premier ministre du Mali",
+     "en": "Prime Minister of Mali",
+     "id": "Q30100640",
+     "start": "1994-02-04",
+     "end": "2000-02-15"
+    },
+    {
+     "fr": "président ou présidente",
+     "en": "president",
+     "id": "Q1255921"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Alliance pour la démocratie au Mali-Parti africain pour la solidarité et la justice",
+     "en": "Alliance for Democracy in Mali",
+     "id": "Q2838240"
+    },
+    {
+     "fr": "Rassemblement pour le Mali",
+     "en": "Rally for Mali",
+     "id": "Q3419939"
+    }
+   ],
+   "wikidata": "Q324108"
+  },
+  "gennady timchenko": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d'affaires et milliardaire russe",
+    "en": "Russian businessman and billionaire"
+   },
+   "native": "Тимченко, Геннадий Николаевич",
+   "born": "1952-11-09",
+   "birth_place": {
+    "fr": "Gyumri",
+    "en": "Gyumri",
+    "id": "Q199500"
+   },
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    },
+    {
+     "fr": "Finlande",
+     "en": "Finland",
+     "id": "Q33"
+    },
+    {
+     "fr": "Arménie",
+     "en": "Armenia",
+     "id": "Q399"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "entrepreneur ou entrepreneuse",
+     "en": "entrepreneur",
+     "id": "Q131524"
+    },
+    {
+     "fr": "personnalité du monde des affaires",
+     "en": "businessperson",
+     "id": "Q43845"
+    },
+    {
+     "fr": "oligarque russe",
+     "en": "Russian oligarch",
+     "id": "Q16919633"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "35 de Navalny",
+     "en": "Navalny 35",
+     "id": "Q110700815"
+    }
+   ],
+   "wikidata": "Q1502398"
+  },
+  "slavonic corps": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": "Hong Kong military contractor"
+   },
+   "native": "Славянский корпус",
+   "inception": "2013",
+   "dissolved": "2014",
+   "website": "http://slavcorps.org/",
+   "nature": [
+    {
+     "fr": "société militaire privée",
+     "en": "private military company",
+     "id": "Q1057214"
+    }
+   ],
+   "hq": {
+    "fr": "Hong Kong",
+    "en": "Hong Kong",
+    "id": "Q8646"
+   },
+   "country": [
+    {
+     "fr": "République populaire de Chine",
+     "en": "People's Republic of China",
+     "id": "Q148"
+    }
+   ],
+   "wikidata": "Q18168371"
+  },
+  "shahid kaveh": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": "cyberware unit from Iran"
+   },
+   "nature": [
+    {
+     "fr": "groupe de hackers",
+     "en": "hacker group",
+     "id": "Q2801262"
+    }
+   ],
+   "wikidata": "Q142097764"
+  },
+  "ibrahim zolfaghari": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "",
+    "en": "Iranian militar spokesperson"
+   },
+   "native": "Ибрагим Зульфакари",
+   "born": "1986",
+   "birth_place": {
+    "fr": "Iran",
+    "en": "Iran",
+    "id": "Q794"
+   },
+   "citizenship": [
+    {
+     "fr": "Iran",
+     "en": "Iran",
+     "id": "Q794"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "officier",
+     "en": "military officer",
+     "id": "Q189290"
+    },
+    {
+     "fr": "porte-parole",
+     "en": "spokesperson",
+     "id": "Q17221"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "porte-parole",
+     "en": "spokesperson",
+     "id": "Q17221"
+    }
+   ],
+   "wikidata": "Q138779798"
+  },
+  "khatam al-anbiya central headquarters": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "base militaire en Iran",
+    "en": "military unit"
+   },
+   "native": "Центральный штаб Хатам аль-Анбия",
+   "inception": "2016",
+   "nature": [
+    {
+     "fr": "quartier général",
+     "en": "headquarters",
+     "id": "Q7540126"
+    },
+    {
+     "fr": "bâtiment gouvernemental",
+     "en": "government building",
+     "id": "Q16831714"
+    },
+    {
+     "fr": "immeuble de bureaux",
+     "en": "office building",
+     "id": "Q1021645"
+    }
+   ],
+   "country": [
+    {
+     "fr": "Iran",
+     "en": "Iran",
+     "id": "Q794"
+    }
+   ],
+   "wikidata": "Q27627591"
+  },
+  "manuel adorni": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique argentin",
+    "en": "Argentinean politician"
+   },
+   "native": "Мануэль Адорни",
+   "born": "1980-02-28",
+   "birth_place": {
+    "fr": "La Plata",
+    "en": "La Plata",
+    "id": "Q44059"
+   },
+   "citizenship": [
+    {
+     "fr": "Argentine",
+     "en": "Argentina",
+     "id": "Q414"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "journaliste",
+     "en": "journalist",
+     "id": "Q1930187"
+    },
+    {
+     "fr": "conférencier ou conférencière",
+     "en": "conferencier",
+     "id": "Q736415"
+    },
+    {
+     "fr": "professeur d'université",
+     "en": "university teacher",
+     "id": "Q1622272"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "comptable",
+     "en": "accountant",
+     "id": "Q326653"
+    },
+    {
+     "fr": "chroniqueur ou chroniqueuse de presse",
+     "en": "columnist",
+     "id": "Q1086863"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "secrétaire d'État",
+     "en": "secretary of state",
+     "id": "Q736559",
+     "start": "2024-04-17",
+     "end": ""
+    },
+    {
+     "fr": "chef de cabinet des ministres d'Argentine",
+     "en": "Chief of the Cabinet of Ministers of Argentina",
+     "id": "Q2602792",
+     "start": "",
+     "end": "2026-06"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "Interamerican Open University",
+     "en": "Interamerican Open University",
+     "id": "Q5858872"
+    },
+    {
+     "fr": "School of Economics and Business Administration",
+     "en": "School of Economics and Business Administration",
+     "id": "Q5838892"
+    },
+    {
+     "fr": "infobae.com",
+     "en": "infobae",
+     "id": "Q5915760"
+    },
+    {
+     "fr": "Radio Rivadavia",
+     "en": "Radio Rivadavia",
+     "id": "Q9065655"
+    },
+    {
+     "fr": "A24",
+     "en": "A24",
+     "id": "Q4749624"
+    },
+    {
+     "fr": "Metro",
+     "en": "Metro",
+     "id": "Q6011976"
+    },
+    {
+     "fr": "La Nación +",
+     "en": "La Nación +",
+     "id": "Q27478538"
+    },
+    {
+     "fr": "América TV",
+     "en": "América TV",
+     "id": "Q482247"
+    }
+   ],
+   "party": [
+    {
+     "fr": "La Libertad Avanza",
+     "en": "Freedom Advances",
+     "id": "Q108454548"
+    }
+   ],
+   "wikidata": "Q123752008"
+  },
+  "denis sassou nguesso": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "militaire et homme d'État congolais",
+    "en": "President of the Republic of the Congo (1979–1992; 1997–present)"
+   },
+   "native": "Дени Сассу-Нгессо",
+   "born": "1943-11-23",
+   "birth_place": {
+    "fr": "Edou",
+    "en": "Edou",
+    "id": "Q3048212"
+   },
+   "citizenship": [
+    {
+     "fr": "république populaire du Congo",
+     "en": "People's Republic of the Congo",
+     "id": "Q1152126"
+    },
+    {
+     "fr": "République du Congo",
+     "en": "Republic of the Congo",
+     "id": "Q971"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "ministre",
+     "en": "minister",
+     "id": "Q83307"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "président de l'Union africaine",
+     "en": "Chairperson of the African Union",
+     "id": "Q946339",
+     "start": "2006-01-24",
+     "end": "2007-01-24"
+    },
+    {
+     "fr": "président de la république du Congo",
+     "en": "President of the Republic of the Congo",
+     "id": "Q10353660",
+     "start": "1997-10-25",
+     "end": ""
+    },
+    {
+     "fr": "président de l'Organisation de l'unité africaine",
+     "en": "chairperson of the Organisation of African Unity",
+     "id": "Q19161632",
+     "start": "1986-07-28",
+     "end": "1987-07-27"
+    },
+    {
+     "fr": "président de la république du Congo",
+     "en": "President of the Republic of the Congo",
+     "id": "Q10353660",
+     "start": "1979-02-08",
+     "end": "1992-08-31"
+    },
+    {
+     "fr": "Vice-président de la République du Congo",
+     "en": "Vice President of the Republic of the Congo",
+     "id": "Q49001219"
+    },
+    {
+     "fr": "président ou présidente",
+     "en": "president",
+     "id": "Q1255921"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Parti congolais du travail",
+     "en": "Congolese Party of Labour",
+     "id": "Q1785816"
+    }
+   ],
+   "wikidata": "Q57418"
+  },
+  "alexander novak": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique russe",
+    "en": "Deputy Prime Minister of Russian Federation for Fuel Energy Complex"
+   },
+   "native": "Александр Валентинович Новак",
+   "born": "1971-08-23",
+   "birth_place": {
+    "fr": "Avdiïvka",
+    "en": "Avdiivka",
+    "id": "Q791673"
+   },
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "vice-président du gouvernement",
+     "en": "Deputy Chairman of the Government of the Russian Federation",
+     "id": "Q14805701",
+     "start": "2020-11-10",
+     "end": ""
+    },
+    {
+     "fr": "ministre de l'Énergie",
+     "en": "Minister of Energy",
+     "id": "Q107724562",
+     "start": "2012-05-21",
+     "end": "2020-11-10"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "gouvernement de la fédération de Russie",
+     "en": "Government of Russia",
+     "id": "Q1140115"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Russie unie",
+     "en": "United Russia",
+     "id": "Q151469"
+    },
+    {
+     "fr": "indépendant",
+     "en": "independent politician",
+     "id": "Q327591"
+    }
+   ],
+   "wikidata": "Q4321847"
+  },
+  "alice ndiaye": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "femme politique malgache",
+    "en": "Malagasy politician"
+   },
+   "citizenship": [
+    {
+     "fr": "Madagascar",
+     "en": "Madagascar",
+     "id": "Q1019"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "diplomate",
+     "en": "diplomat",
+     "id": "Q193391"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "ministre des Affaires étrangères",
+     "en": "foreign minister",
+     "id": "Q7330070",
+     "start": "2026-03-26",
+     "end": ""
+    }
+   ],
+   "wikidata": "Q138792966"
+  },
+  "richard rakotonirina": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "général et homme politique malgache",
+    "en": "Malagasy general and politician"
+   },
+   "born": "1963-04-09",
+   "birth_place": {
+    "fr": "Farafangana",
+    "en": "Farafangana",
+    "id": "Q1006566"
+   },
+   "citizenship": [
+    {
+     "fr": "Madagascar",
+     "en": "Madagascar",
+     "id": "Q1019"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "soldat",
+     "en": "soldier",
+     "id": "Q4991371"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "ministre des Affaires étrangères",
+     "en": "Minister of Foreign Affairs",
+     "id": "Q18204377",
+     "start": "2022-10-18",
+     "end": "2023-02-20"
+    },
+    {
+     "fr": "Minister of Defence",
+     "en": "Minister of Defence",
+     "id": "Q114798282",
+     "start": "2019-01-24",
+     "end": "2023-02-20"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "gouvernement Ntsay I",
+     "en": "Ntsay Cabinet",
+     "id": "Q89269309"
+    }
+   ],
+   "wikidata": "Q89408569"
+  },
+  "mamitiana rajaonarison": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "Premier ministre malgache",
+    "en": "Malagasy military and stateperson"
+   },
+   "born": "1973",
+   "citizenship": [
+    {
+     "fr": "Madagascar",
+     "en": "Madagascar",
+     "id": "Q1019"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "administrateur civil",
+     "en": "administrateur civil (France)",
+     "id": "Q15973153"
+    },
+    {
+     "fr": "directeur général ou directrice générale",
+     "en": "chief executive officer",
+     "id": "Q484876"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "premier ou première ministre",
+     "en": "prime minister",
+     "id": "Q14212",
+     "start": "2026-03-15",
+     "end": ""
+    }
+   ],
+   "wikidata": "Q138678989"
+  },
+  "marius vizer": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "judoka roumain",
+    "en": "Romanian judoka"
+   },
+   "native": "Мариус Визер",
+   "born": "1958-11-07",
+   "birth_place": {
+    "fr": "Tinca",
+    "en": "Tinca",
+    "id": "Q16425745"
+   },
+   "citizenship": [
+    {
+     "fr": "Autriche",
+     "en": "Austria",
+     "id": "Q40"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "judoka",
+     "en": "judoka",
+     "id": "Q6665249"
+    },
+    {
+     "fr": "personnalité du monde des affaires",
+     "en": "businessperson",
+     "id": "Q43845"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "président ou présidente",
+     "en": "chairperson",
+     "id": "Q140686",
+     "start": "2007",
+     "end": ""
+    }
+   ],
+   "wikidata": "Q11341013"
+  },
+  "hasina andriamanjato": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique malgache",
+    "en": "Malagasy politician"
+   },
+   "citizenship": [
+    {
+     "fr": "Madagascar",
+     "en": "Madagascar",
+     "id": "Q1019"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "diplomate",
+     "en": "diplomat",
+     "id": "Q193391"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "ministre des Affaires étrangères",
+     "en": "Minister of Foreign Affairs",
+     "id": "Q18204377",
+     "start": "2009",
+     "end": "2010"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Parti du congrès de l'indépendance de Madagascar",
+     "en": "Congress Party for the Independence of Madagascar",
+     "id": "Q4345993"
+    }
+   ],
+   "wikidata": "Q7070753"
+  },
+  "ilan shor": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "entrepreneur, homme politique et escroc moldave-israélien condamné",
+    "en": "Moldovan-Israeli entrepreneur, politician and convicted fraudster"
+   },
+   "native": "Илан Миронович Шор",
+   "born": "1987-03-06",
+   "birth_place": {
+    "fr": "Tel Aviv",
+    "en": "Tel Aviv",
+    "id": "Q33935"
+   },
+   "citizenship": [
+    {
+     "fr": "Moldavie",
+     "en": "Moldova",
+     "id": "Q217"
+    },
+    {
+     "fr": "Israël",
+     "en": "Israel",
+     "id": "Q801"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "entrepreneur ou entrepreneuse",
+     "en": "entrepreneur",
+     "id": "Q131524"
+    },
+    {
+     "fr": "arnaqueur",
+     "en": "deceiver",
+     "id": "Q3738156"
+    },
+    {
+     "fr": "oligarque",
+     "en": "business oligarch",
+     "id": "Q2006045"
+    },
+    {
+     "fr": "personnalité du monde des affaires",
+     "en": "businessperson",
+     "id": "Q43845"
+    },
+    {
+     "fr": "agent du FSB",
+     "en": "FSB agent",
+     "id": "Q105044610"
+    },
+    {
+     "fr": "maire",
+     "en": "mayor",
+     "id": "Q30185"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "membre du Parlement de la Moldavie",
+     "en": "member of the Parliament of Moldova",
+     "id": "Q18390049",
+     "start": "2021-07-23",
+     "end": "2023-04-27"
+    },
+    {
+     "fr": "membre du Parlement de la Moldavie",
+     "en": "member of the Parliament of Moldova",
+     "id": "Q18390049",
+     "start": "2019-03-09",
+     "end": "2021-07-22"
+    },
+    {
+     "fr": "mayor of Orhei",
+     "en": "mayor of Orhei",
+     "id": "Q108113609",
+     "start": "2015-07-01",
+     "end": "2019-04-09"
+    },
+    {
+     "fr": "président ou présidente",
+     "en": "chairperson",
+     "id": "Q140686",
+     "start": "",
+     "end": "2014-11-28"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Parti Șor",
+     "en": "Șor Party",
+     "id": "Q3624010"
+    }
+   ],
+   "wikidata": "Q4526147"
+  },
+  "faure gnassingbé": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d'État togolais",
+    "en": "Togolese politician"
+   },
+   "native": "Фор Эссозимна Гнассингбе",
+   "born": "1966-06-06",
+   "birth_place": {
+    "fr": "Afagnan",
+    "en": "Afagnan",
+    "id": "Q30744809"
+   },
+   "citizenship": [
+    {
+     "fr": "Togo",
+     "en": "Togo",
+     "id": "Q945"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "économiste",
+     "en": "economist",
+     "id": "Q188094"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "Premier ministre du Togo",
+     "en": "President of the Council of Ministers of Togo",
+     "id": "Q30100661",
+     "start": "2025-05-03",
+     "end": ""
+    },
+    {
+     "fr": "Chairperson of ECOWAS",
+     "en": "Chairperson of ECOWAS",
+     "id": "Q137757782",
+     "start": "2017-06-04",
+     "end": "2018-07-31"
+    },
+    {
+     "fr": "Président de la République du togolaise",
+     "en": "President of Togo",
+     "id": "Q28015471",
+     "start": "2005-05-04",
+     "end": "2025-05-03"
+    },
+    {
+     "fr": "Président de la République du togolaise",
+     "en": "President of Togo",
+     "id": "Q28015471",
+     "start": "2005-02-05",
+     "end": "2005-02-25"
+    },
+    {
+     "fr": "Président de l'Assemblée nationale",
+     "en": "President of the National Assembly of Togo",
+     "id": "Q113946320",
+     "start": "2005-02-05",
+     "end": "2005-02-24"
+    },
+    {
+     "fr": "député à l'Assemblée nationale du Togo",
+     "en": "Member of the National Assembly of Togo",
+     "id": "Q21296004"
+    },
+    {
+     "fr": "président ou présidente",
+     "en": "president",
+     "id": "Q1255921"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Rassemblement du peuple togolais",
+     "en": "Rally of the Togolese People",
+     "id": "Q1514253"
+    },
+    {
+     "fr": "Union pour la République",
+     "en": "Union for the Republic",
+     "id": "Q22080618"
+    }
+   ],
+   "wikidata": "Q4414"
+  },
+  "robert dussey": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique et ministre togolais",
+    "en": "Togolese politician and minister"
+   },
+   "born": "1972-01-04",
+   "birth_place": {
+    "fr": "Bangui",
+    "en": "Bangui",
+    "id": "Q3832"
+   },
+   "citizenship": [
+    {
+     "fr": "Togo",
+     "en": "Togo",
+     "id": "Q945"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "ministre",
+     "en": "minister",
+     "id": "Q83307"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "Ministère des Affaires étrangères du Togo",
+     "en": "Minister of Foreign Affairs",
+     "id": "Q18204397",
+     "start": "2015-06-28",
+     "end": ""
+    },
+    {
+     "fr": "Ministère des Affaires étrangères du Togo",
+     "en": "Minister of Foreign Affairs",
+     "id": "Q18204397",
+     "start": "2013-09-17",
+     "end": "2015-05-22"
+    }
+   ],
+   "wikidata": "Q27756289"
+  },
+  "timur shagivaleev": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "",
+    "en": ""
+   },
+   "native": "Шагивалеев, Тимур Наилевич",
+   "born": "1978-01-28",
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "Member of the State Council of the Republic of Tatarstan",
+     "en": "Member of the State Council of the Republic of Tatarstan",
+     "id": "Q133268355"
+    }
+   ],
+   "wikidata": "Q133303535"
+  },
+  "vtb": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "banque russe",
+    "en": "Russian banking and financial services company"
+   },
+   "native": "Банк ВТБ",
+   "inception": "1990-10",
+   "website": "https://vtb.com",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/VTB_Logo_2018.svg?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:VTB_Logo_2018.svg",
+   "nature": [
+    {
+     "fr": "entreprise",
+     "en": "business",
+     "id": "Q4830453"
+    },
+    {
+     "fr": "établissement de crédit",
+     "en": "credit institution",
+     "id": "Q730038"
+    },
+    {
+     "fr": "société anonyme avec appel public à l'épargne",
+     "en": "public company",
+     "id": "Q891723"
+    }
+   ],
+   "hq": {
+    "fr": "Moscou",
+    "en": "Moscow",
+    "id": "Q649"
+   },
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "parent": [
+    {
+     "fr": "VTB Group",
+     "en": "VTB Group",
+     "id": "Q119567763"
+    }
+   ],
+   "wikidata": "Q1549389"
+  },
+  "oje parvaz mado nafar company": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": "Iranian company"
+   },
+   "nature": [
+    {
+     "fr": "fabricant aéronautique et spatial",
+     "en": "aerospace manufacturer",
+     "id": "Q936518"
+    }
+   ],
+   "country": [
+    {
+     "fr": "Iran",
+     "en": "Iran",
+     "id": "Q794"
+    }
+   ],
+   "wikidata": "Q115804131"
+  },
+  "alabuga polytech": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": ""
+   },
+   "native": "Алабуга Политех",
+   "website": "https://www.polytech.alabuga.ru/",
+   "nature": [
+    {
+     "fr": "institution de formation",
+     "en": "educational institution",
+     "id": "Q2385804"
+    }
+   ],
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "wikidata": "Q139736287"
+  },
+  "guy marius sagna": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique sénégalais",
+    "en": "Senegalese politician"
+   },
+   "born": "1975-01-15",
+   "birth_place": {
+    "fr": "Dakar",
+    "en": "Dakar",
+    "id": "Q3718"
+   },
+   "citizenship": [
+    {
+     "fr": "Sénégal",
+     "en": "Senegal",
+     "id": "Q1041"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "député ou députée",
+     "en": "deputy",
+     "id": "Q1055894"
+    }
+   ],
+   "party": [
+    {
+     "fr": "FRAPP France dégage",
+     "en": "FRAPP-France Dégage",
+     "id": "Q105822525"
+    }
+   ],
+   "wikidata": "Q105883759"
+  },
+  "independent patriots for change": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "parti politique namibien",
+    "en": "political party in Namibia"
+   },
+   "nature": [
+    {
+     "fr": "parti politique",
+     "en": "political party",
+     "id": "Q7278"
+    }
+   ],
+   "country": [
+    {
+     "fr": "Namibie",
+     "en": "Namibia",
+     "id": "Q1030"
+    }
+   ],
+   "wikidata": "Q98081326"
+  },
+  "enangue holding": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": ""
+   },
+   "inception": "2020-09-01",
+   "nature": [
+    {
+     "fr": "organisation",
+     "en": "organization",
+     "id": "Q43229"
+    }
+   ],
+   "country": [
+    {
+     "fr": "France",
+     "en": "France",
+     "id": "Q142"
+    }
+   ],
+   "wikidata": "Q134645445"
+  },
+  "emile parfait simb": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "informaticien, entrepreneur et crypto investisseur Camerounais",
+    "en": ""
+   },
+   "born": "1983-03-01",
+   "citizenship": [
+    {
+     "fr": "Cameroun",
+     "en": "Cameroon",
+     "id": "Q1009"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "entrepreneur ou entrepreneuse",
+     "en": "entrepreneur",
+     "id": "Q131524"
+    }
+   ],
+   "wikidata": "Q106463630"
+  },
+  "duduzile zuma-sambudla": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "femme politique sud-africaine",
+    "en": "daughter of former South African president Jacob Zuma"
+   },
+   "born": "1982-05-20",
+   "birth_place": {
+    "fr": "Maputo",
+    "en": "Maputo",
+    "id": "Q3889"
+   },
+   "citizenship": [
+    {
+     "fr": "Afrique du Sud",
+     "en": "South Africa",
+     "id": "Q258"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "wikidata": "Q118259067"
+  },
+  "agence malagasy de presse": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": "digital news outlet in Madagascar"
+   },
+   "inception": "2020-02-07",
+   "website": "https://www.agencemalagasydepresse.com",
+   "nature": [
+    {
+     "fr": "média d'information",
+     "en": "news media",
+     "id": "Q1193236"
+    }
+   ],
+   "country": [
+    {
+     "fr": "Madagascar",
+     "en": "Madagascar",
+     "id": "Q1019"
+    }
+   ],
+   "wikidata": "Q136562618"
+  },
+  "konstantin malofeev": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "oligarque russe",
+    "en": "Russian businessman (born 1974)"
+   },
+   "native": "Константин Валерьевич Малофеев",
+   "born": "1974-07-03",
+   "birth_place": {
+    "fr": "Pouchtchino",
+    "en": "Pushchino",
+    "id": "Q184346"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "manager ou manageuse",
+     "en": "manager",
+     "id": "Q2462658"
+    },
+    {
+     "fr": "entrepreneur ou entrepreneuse",
+     "en": "entrepreneur",
+     "id": "Q131524"
+    },
+    {
+     "fr": "investisseur ou investisseuse",
+     "en": "investor",
+     "id": "Q557880"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "Marshall Capital Partners",
+     "en": "Marshall Capital Partners",
+     "id": "Q64086835"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "ISL Paladins",
+     "en": "ISL Paladins",
+     "id": "Q136416303"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Russie juste",
+     "en": "A Just Russia",
+     "id": "Q210692"
+    }
+   ],
+   "wikidata": "Q4278463"
+  },
+  "dmitry savelyev": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "personnalité politique russe",
+    "en": "Russian politician (born 1971)"
+   },
+   "native": "Савельев, Дмитрий Иванович",
+   "born": "1971-05-25",
+   "birth_place": {
+    "fr": "Novossibirsk",
+    "en": "Novosibirsk",
+    "id": "Q883"
+   },
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "député à la Douma",
+     "en": "member of the State Duma",
+     "id": "Q17276321",
+     "start": "2011-12-04",
+     "end": "2016-10-05"
+    },
+    {
+     "fr": "député à la Douma",
+     "en": "member of the State Duma",
+     "id": "Q17276321"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "7e Douma d'État de la fédération de Russie",
+     "en": "7th State Duma of the Russian Federation",
+     "id": "Q26708541"
+    },
+    {
+     "fr": "6e Douma d'État de la fédération de Russie",
+     "en": "6th State Duma of the Russian Federation",
+     "id": "Q4146582"
+    },
+    {
+     "fr": "8e Douma d'État de la fédération de Russie",
+     "en": "8th State Duma of the Russian Federation",
+     "id": "Q106638694"
+    },
+    {
+     "fr": "9th State Duma of the Russian Federation",
+     "en": "9th State Duma of the Russian Federation",
+     "id": "Q141525703"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Parti libéral-démocrate de Russie",
+     "en": "Liberal Democratic Party of Russia",
+     "id": "Q212115"
+    }
+   ],
+   "wikidata": "Q19818062"
+  },
+  "ahoua don mello": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique ivoirien",
+    "en": "Ivorian politician"
+   },
+   "born": "1958-06-23",
+   "birth_place": {
+    "fr": "Bongouanou",
+    "en": "Bongouanou",
+    "id": "Q2910064"
+   },
+   "citizenship": [
+    {
+     "fr": "Côte d'Ivoire",
+     "en": "Ivory Coast",
+     "id": "Q1008"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "enseignant-chercheur ou enseignante-chercheuse",
+     "en": "research fellow",
+     "id": "Q1706722"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "ministre",
+     "en": "minister",
+     "id": "Q83307"
+    }
+   ],
+   "wikidata": "Q402598"
+  },
+  "poly technologies inc": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "entreprise d’État chinoise de matériels et équipements civils et surtout militaires",
+    "en": "Chinese defense manufacturer"
+   },
+   "inception": "1984",
+   "website": "http://polytechnologiesinc.com/",
+   "nature": [
+    {
+     "fr": "entreprise",
+     "en": "business",
+     "id": "Q4830453"
+    },
+    {
+     "fr": "entreprise d'État",
+     "en": "state-owned enterprise",
+     "id": "Q270791"
+    }
+   ],
+   "parent": [
+    {
+     "fr": "China Poly Group Corporation",
+     "en": "China Poly Group Corporation",
+     "id": "Q5099859"
+    }
+   ],
+   "wikidata": "Q7226114"
+  },
+  "china poly group": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": "Chinese company"
+   },
+   "inception": "1993",
+   "website": "http://www.poly.com.cn/",
+   "nature": [
+    {
+     "fr": "entreprise",
+     "en": "business",
+     "id": "Q4830453"
+    }
+   ],
+   "hq": {
+    "fr": "Pékin",
+    "en": "Beijing",
+    "id": "Q956"
+   },
+   "country": [
+    {
+     "fr": "République populaire de Chine",
+     "en": "People's Republic of China",
+     "id": "Q148"
+    }
+   ],
+   "wikidata": "Q5099859"
+  },
+  "boris titov": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "entrepreneur et homme politique russe",
+    "en": "Russian politician and businessman"
+   },
+   "native": "Борис Юрьевич Титов",
+   "born": "1960-12-24",
+   "birth_place": {
+    "fr": "Moscou",
+    "en": "Moscow",
+    "id": "Q649"
+   },
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    },
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "personnalité",
+     "en": "public figure",
+     "id": "Q662729"
+    },
+    {
+     "fr": "personnalité du monde des affaires",
+     "en": "businessperson",
+     "id": "Q43845"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "Fondation pour le développement des initiatives historiques franco-russes",
+     "en": "The Foundation for the Development of Russian-French Historical Initiatives",
+     "id": "Q88379315"
+    },
+    {
+     "fr": "première Chambre civique de la fédération de Russie",
+     "en": "first Civic Chamber of the Russian Federation",
+     "id": "Q4330218"
+    },
+    {
+     "fr": "deuxième Chambre civique de la fédération de Russie",
+     "en": "second Civic Chamber of the Russian Federation",
+     "id": "Q4330217"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Juste cause",
+     "en": "Right Cause",
+     "id": "Q24930044"
+    },
+    {
+     "fr": "Juste Cause",
+     "en": "Party of Growth",
+     "id": "Q1513573"
+    },
+    {
+     "fr": "Pouvoir civil",
+     "en": "Civilian Power",
+     "id": "Q1021156"
+    },
+    {
+     "fr": "Russie unie",
+     "en": "United Russia",
+     "id": "Q151469"
+    },
+    {
+     "fr": "Nouvelles Personnes",
+     "en": "New People",
+     "id": "Q98842815"
+    }
+   ],
+   "wikidata": "Q4458247"
+  },
+  "somair": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "compagnie minière nigérienne",
+    "en": "mining company of Niger"
+   },
+   "inception": "1967-07-07",
+   "website": "http://niger.areva.com/FR/niger-251/la-mine-a-ciel-ouvert-de-somar-certifiee-iso-14001-et-ohsas-18001.html",
+   "nature": [
+    {
+     "fr": "entreprise",
+     "en": "business",
+     "id": "Q4830453"
+    }
+   ],
+   "hq": {
+    "fr": "Niamey",
+    "en": "Niamey",
+    "id": "Q3674"
+   },
+   "country": [
+    {
+     "fr": "Niger",
+     "en": "Niger",
+     "id": "Q1032"
+    }
+   ],
+   "parent": [
+    {
+     "fr": "Orano Niger",
+     "en": "Orano Niger",
+     "id": "Q2860863"
+    }
+   ],
+   "wikidata": "Q3488158"
+  },
+  "nikolay vorobey": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "",
+    "en": "Belarusian businessman"
+   },
+   "native": "Воробей, Николай Николаевич",
+   "born": "1963-05-04",
+   "birth_place": {
+    "fr": "république socialiste soviétique d'Ukraine",
+    "en": "Ukrainian Soviet Socialist Republic",
+    "id": "Q133356"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Biélorussie",
+     "en": "Belarus",
+     "id": "Q184"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité du monde des affaires",
+     "en": "businessperson",
+     "id": "Q43845"
+    }
+   ],
+   "wikidata": "Q76009895"
+  },
+  "hezbollah": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "parti politique et organisation armée islamiste chiite soutenu par l'Iran au Liban",
+    "en": "Iranian-backed Shia Islamist political party and terrorist organization in Lebanon"
+   },
+   "native": "Хезболла",
+   "inception": "1982",
+   "website": "https://www.moqawama.org.lb",
+   "nature": [
+    {
+     "fr": "parti politique",
+     "en": "political party",
+     "id": "Q7278"
+    },
+    {
+     "fr": "organisation armée",
+     "en": "armed organization",
+     "id": "Q17149090"
+    },
+    {
+     "fr": "organisation terroriste",
+     "en": "terrorist organization",
+     "id": "Q17127659"
+    },
+    {
+     "fr": "acteur non étatique",
+     "en": "non-state actor",
+     "id": "Q7049045"
+    },
+    {
+     "fr": "mouvement de résistance",
+     "en": "resistance movement",
+     "id": "Q138796"
+    }
+   ],
+   "hq": {
+    "fr": "Beyrouth",
+    "en": "Beirut",
+    "id": "Q3820"
+   },
+   "country": [
+    {
+     "fr": "Liban",
+     "en": "Lebanon",
+     "id": "Q822"
+    }
+   ],
+   "founders": [
+    {
+     "fr": "Mohammad Hussein Fadlallah",
+     "en": "Mohammad Hussein Fadlallah",
+     "id": "Q328786"
+    },
+    {
+     "fr": "Ali Akbar Mohtashamipur",
+     "en": "Ali Akbar Mohtashamipur",
+     "id": "Q1770882"
+    },
+    {
+     "fr": "Imad Moughniyah",
+     "en": "Imad Mughniyah",
+     "id": "Q381970"
+    }
+   ],
+   "wikidata": "Q41053"
+  },
+  "viktor bout": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "trafiquant d'armes russe",
+    "en": "Russian convicted illegal arms dealer"
+   },
+   "native": "Виктор Анатольевич Бут",
+   "born": "1967-01-13",
+   "birth_place": {
+    "fr": "Douchanbé",
+    "en": "Dushanbe",
+    "id": "Q9365"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Tadjikistan",
+     "en": "Tajikistan",
+     "id": "Q863"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "trafiquant d'armes",
+     "en": "arms trafficker",
+     "id": "Q20706626"
+    },
+    {
+     "fr": "militaire",
+     "en": "military personnel",
+     "id": "Q47064"
+    },
+    {
+     "fr": "interprète",
+     "en": "interpreter",
+     "id": "Q11085831"
+    },
+    {
+     "fr": "marchand ou marchande",
+     "en": "merchant",
+     "id": "Q215536"
+    },
+    {
+     "fr": "entrepreneur ou entrepreneuse",
+     "en": "entrepreneur",
+     "id": "Q131524"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "9th State Duma of the Russian Federation",
+     "en": "9th State Duma of the Russian Federation",
+     "id": "Q141525703"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Parti libéral-démocrate de Russie",
+     "en": "Liberal Democratic Party of Russia",
+     "id": "Q212115"
+    }
+   ],
+   "wikidata": "Q314650"
+  },
+  "hamas": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "organisation armée islamiste palestinienne",
+    "en": "Palestinian Islamist political and military organization"
+   },
+   "native": "ХАМАС",
+   "inception": "1987-12-10",
+   "website": "http://hamasinfo.info",
+   "nature": [
+    {
+     "fr": "Islamist movement",
+     "en": "Islamist movement",
+     "id": "Q6762254"
+    },
+    {
+     "fr": "organisation militaire",
+     "en": "military organization",
+     "id": "Q15627509"
+    },
+    {
+     "fr": "organisation religieuse",
+     "en": "religious organization",
+     "id": "Q1530022"
+    },
+    {
+     "fr": "organisation terroriste",
+     "en": "terrorist organization",
+     "id": "Q17127659"
+    },
+    {
+     "fr": "organisation politique",
+     "en": "political organization",
+     "id": "Q7210356"
+    },
+    {
+     "fr": "mouvement de résistance",
+     "en": "resistance movement",
+     "id": "Q138796"
+    }
+   ],
+   "hq": {
+    "fr": "Gaza",
+    "en": "Gaza City",
+    "id": "Q47492"
+   },
+   "country": [
+    {
+     "fr": "Palestine",
+     "en": "Palestine",
+     "id": "Q23792"
+    }
+   ],
+   "founders": [
+    {
+     "fr": "Ahmed Yassine",
+     "en": "Ahmad Yasin",
+     "id": "Q188653"
+    },
+    {
+     "fr": "Abdel Aziz al-Rantissi",
+     "en": "Abdel Aziz al-Rantissi",
+     "id": "Q307182"
+    },
+    {
+     "fr": "Mahmoud al-Zahar",
+     "en": "Mahmoud al-Zahar",
+     "id": "Q708854"
+    },
+    {
+     "fr": "Mohammed Taha",
+     "en": "Mohammad Taha",
+     "id": "Q3319064"
+    },
+    {
+     "fr": "Imad al-Alami",
+     "en": "Imad al-Alami",
+     "id": "Q7219932"
+    },
+    {
+     "fr": "Abdul Fatah Dukhan",
+     "en": "Abdul Fatah Dukhan",
+     "id": "Q12223147"
+    },
+    {
+     "fr": "Hassan Youssef",
+     "en": "Hassan Yousef",
+     "id": "Q962394"
+    }
+   ],
+   "leaders": [
+    {
+     "fr": "Khaled Mechaal",
+     "en": "Khaled Mashal",
+     "id": "Q46930"
+    }
+   ],
+   "wikidata": "Q38799"
+  },
+  "albert avdolyan": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "",
+    "en": "Russian businessman"
+   },
+   "native": "Альберт Аликович Авдолян",
+   "born": "1970-11-08",
+   "birth_place": {
+    "fr": "Krasnodar",
+    "en": "Krasnodar",
+    "id": "Q3646"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité du monde des affaires",
+     "en": "businessperson",
+     "id": "Q43845"
+    }
+   ],
+   "wikidata": "Q4055562"
+  },
+  "denis anatolevich dmitrov": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "",
+    "en": "member of the Wagner PMC 1990-07-25"
+   },
+   "native": "Дмитров Денис Анатольевич",
+   "born": "1990-07-25",
+   "member_of": [
+    {
+     "fr": "Groupe Wagner",
+     "en": "Wagner Group",
+     "id": "Q36597284"
+    }
+   ],
+   "wikidata": "Q120854945"
+  },
+  "valerian shuvaev": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "diplomate russe",
+    "en": "Russian diplomat (1955-2024)"
+   },
+   "native": "Шуваев, Валерьян Владимирович",
+   "born": "1955-03-16",
+   "died": "2024-07-03",
+   "birth_place": {
+    "fr": "Barnaoul",
+    "en": "Barnaul",
+    "id": "Q6014"
+   },
+   "death_place": {
+    "fr": "Alger",
+    "en": "Algiers",
+    "id": "Q3561"
+   },
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "diplomate",
+     "en": "diplomat",
+     "id": "Q193391"
+    }
+   ],
+   "wikidata": "Q4527247"
+  },
+  "timur ivanov": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "vice-ministre russe de la Défense (2016-)",
+    "en": "Russian military officer"
+   },
+   "native": "Тимур Вадимович Иванов",
+   "born": "1975-08-15",
+   "birth_place": {
+    "fr": "Moscou",
+    "en": "Moscow",
+    "id": "Q649"
+   },
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "mathématicien ou mathématicienne",
+     "en": "mathematician",
+     "id": "Q170790"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "vice-ministre de la Défense",
+     "en": "Russian Deputy Minister of Defence",
+     "id": "Q126013706",
+     "start": "2016-05-23",
+     "end": "2024-04-24"
+    }
+   ],
+   "wikidata": "Q4196341"
+  },
+  "bienvenu zokoué": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "policier et homme politique centrafricain",
+    "en": "Centrafrican policeman and politician"
+   },
+   "born": "1979",
+   "birth_place": {
+    "fr": "Kaga-Bandoro",
+    "en": "Kaga-Bandoro",
+    "id": "Q1210015"
+   },
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "policier ou policière",
+     "en": "police officer",
+     "id": "Q384593"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "ministre de l'Intérieur et de la Sécurité publique",
+     "en": "Minister of Interior and Public Security",
+     "id": "Q112062136",
+     "start": "2026-05-21",
+     "end": ""
+    }
+   ],
+   "wikidata": "Q139915818"
+  },
+  "léopold mboli-fatran": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique centrafricain",
+    "en": "Central African politician"
+   },
+   "citizenship": [
+    {
+     "fr": "République centrafricaine",
+     "en": "Central African Republic",
+     "id": "Q929"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "ministre",
+     "en": "minister",
+     "id": "Q83307"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "ministre de l'Énergie et de l'Hydraulique",
+     "en": "Minister of Energy and Hydraulics",
+     "id": "Q112075015"
+    },
+    {
+     "fr": "ministre de l'Énergie et des Mines",
+     "en": "Minister of Energy and Mines",
+     "id": "Q112062121"
+    }
+   ],
+   "wikidata": "Q112075014"
+  },
+  "souleymane dembelé": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme politique malien",
+    "en": "Malian politician"
+   },
+   "citizenship": [
+    {
+     "fr": "Mali",
+     "en": "Mali",
+     "id": "Q912"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "ministre",
+     "en": "minister",
+     "id": "Q83307"
+    }
+   ],
+   "wikidata": "Q135677721"
+  },
+  "moran security group": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": "Russian maritime security company"
+   },
+   "inception": "2011-01-18",
+   "website": "https://moran-group.org/",
+   "nature": [
+    {
+     "fr": "compagnie",
+     "en": "company",
+     "id": "Q783794"
+    }
+   ],
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "wikidata": "Q140455369"
+  },
+  "stroytransgaz": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "",
+    "en": "Russian petroleum, natural gas, & engineering construction company"
+   },
+   "native": "Стройтрансгаз",
+   "inception": "1990",
+   "website": "http://www.stroytransgaz.ru",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/STG_Logo.svg?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:STG_Logo.svg",
+   "nature": [
+    {
+     "fr": "entreprise",
+     "en": "business",
+     "id": "Q4830453"
+    },
+    {
+     "fr": "société anonyme avec appel public à l'épargne",
+     "en": "public company",
+     "id": "Q891723"
+    }
+   ],
+   "hq": {
+    "fr": "Moscou",
+    "en": "Moscow",
+    "id": "Q649"
+   },
+   "parent": [
+    {
+     "fr": "Gazprom",
+     "en": "Gazprom",
+     "id": "Q102673"
+    }
+   ],
+   "wikidata": "Q4444191"
+  },
+  "alexander malkevich": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "journaliste russe",
+    "en": "Russian journalist"
+   },
+   "native": "Малькевич Александр Александрович",
+   "born": "1975-06-14",
+   "birth_place": {
+    "fr": "Saint-Pétersbourg",
+    "en": "Saint Petersburg",
+    "id": "Q656"
+   },
+   "citizenship": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "journaliste",
+     "en": "journalist",
+     "id": "Q1930187"
+    },
+    {
+     "fr": "animateur ou animatrice de télévision",
+     "en": "television presenter",
+     "id": "Q947873"
+    },
+    {
+     "fr": "éditeur associé",
+     "en": "editing staff",
+     "id": "Q876864"
+    },
+    {
+     "fr": "rédacteur ou rédactrice en chef",
+     "en": "editor-in-chief",
+     "id": "Q589298"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "Chambre civique de la fédération de Russie",
+     "en": "Civic Chamber of the Russian Federation",
+     "id": "Q1518687"
+    }
+   ],
+   "wikidata": "Q4279423"
+  },
+  "sistema": {
+   "kind": "ORG",
+   "descr": {
+    "fr": "conglomérat russe",
+    "en": "large Russian conglomerate company"
+   },
+   "native": "АФК «Система»",
+   "inception": "1993",
+   "website": "https://www.sistema.com/",
+   "nature": [
+    {
+     "fr": "entreprise",
+     "en": "business",
+     "id": "Q4830453"
+    },
+    {
+     "fr": "établissement de crédit",
+     "en": "credit institution",
+     "id": "Q730038"
+    },
+    {
+     "fr": "société anonyme avec appel public à l'épargne",
+     "en": "public company",
+     "id": "Q891723"
+    }
+   ],
+   "hq": {
+    "fr": "Moscou",
+    "en": "Moscow",
+    "id": "Q649"
+   },
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "founders": [
+    {
+     "fr": "Vladimir Ievtouchenkov",
+     "en": "Vladimir Yevtushenkov",
+     "id": "Q2007053"
+    }
+   ],
+   "leaders": [
+    {
+     "fr": "Vladimir Ievtouchenkov",
+     "en": "Vladimir Yevtushenkov",
+     "id": "Q2007053"
+    }
+   ],
+   "wikidata": "Q1781702"
+  },
+  "vadim gusev": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "",
+    "en": "Mercenary"
+   },
+   "occupation": [
+    {
+     "fr": "personnalité du monde des affaires",
+     "en": "businessperson",
+     "id": "Q43845"
+    }
+   ],
+   "wikidata": "Q117425072"
+  },
+  "alexey milchakov": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "néonazi russe",
+    "en": "Russian neo-Nazi"
+   },
+   "native": "Мильчаков, Алексей Юрьевич",
+   "born": "1991-04-30",
+   "birth_place": {
+    "fr": "Saint-Pétersbourg",
+    "en": "Saint Petersburg",
+    "id": "Q656"
+   },
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "mercenaire",
+     "en": "mercenary",
+     "id": "Q178197"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "commandant",
+     "en": "commanding officer",
+     "id": "Q11247470"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "Groupe Roussitch",
+     "en": "Rusich",
+     "id": "Q113391513"
+    }
+   ],
+   "wikidata": "Q114267696"
+  },
+  "yan petrovsky": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "néonazi russo-norvégien",
+    "en": "Russian-Norwegian neo-Nazi war criminal"
+   },
+   "native": "Ян Игоревич Петровский",
+   "born": "1987-01-01",
+   "birth_place": {
+    "fr": "Irkoutsk",
+    "en": "Irkutsk",
+    "id": "Q6576"
+   },
+   "citizenship": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "mercenaire",
+     "en": "mercenary",
+     "id": "Q178197"
+    }
+   ],
+   "member_of": [
+    {
+     "fr": "Groupe Roussitch",
+     "en": "Rusich",
+     "id": "Q113391513"
+    },
+    {
+     "fr": "Mouvement impérial russe",
+     "en": "Russian Imperial Movement",
+     "id": "Q31886605"
+    }
+   ],
+   "wikidata": "Q107586452"
+  },
+  "filipe nyusi": {
+   "kind": "PERSON",
+   "descr": {
+    "fr": "homme d'État mozambicain",
+    "en": "President of Mozambique, 2015-2025"
+   },
+   "native": "Филипе Ниуссе",
+   "born": "1959-02-09",
+   "birth_place": {
+    "fr": "district de Mueda",
+    "en": "Mueda District",
+    "id": "Q2444671"
+   },
+   "citizenship": [
+    {
+     "fr": "Mozambique",
+     "en": "Mozambique",
+     "id": "Q1029"
+    }
+   ],
+   "occupation": [
+    {
+     "fr": "ingénieur ou ingénieure",
+     "en": "engineer",
+     "id": "Q81096"
+    },
+    {
+     "fr": "entrepreneur ou entrepreneuse",
+     "en": "entrepreneur",
+     "id": "Q131524"
+    },
+    {
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
+    },
+    {
+     "fr": "ministre",
+     "en": "minister",
+     "id": "Q83307"
+    }
+   ],
+   "positions": [
+    {
+     "fr": "président de la république du Mozambique",
+     "en": "President of Mozambique",
+     "id": "Q18565665",
+     "start": "2015-01-15",
+     "end": "2025-01-15"
+    },
+    {
+     "fr": "Ministre de la défense du Mozambique",
+     "en": "Defence Minister of Mozambique",
+     "id": "Q98755271",
+     "start": "2008-03-27",
+     "end": "2014-03-14"
+    }
+   ],
+   "employer": [
+    {
+     "fr": "Portos e Caminhos de Ferro de Moçambique",
+     "en": "Mozambique Ports and Railways",
+     "id": "Q177262"
+    }
+   ],
+   "party": [
+    {
+     "fr": "Front de libération du Mozambique",
+     "en": "FRELIMO",
+     "id": "Q504564"
+    }
+   ],
+   "wikidata": "Q5448556"
+  }
+ }
+}
