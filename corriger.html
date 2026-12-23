@@ -49,6 +49,7 @@
   .diff .after { border-left: 2px solid rgba(154,255,138,.6); }
   .diff .lab { display: block; font-family: var(--mono); font-size: 10.5px; color: var(--text-faint); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 2px; }
   @media (max-width: 640px) { .diff { grid-template-columns: 1fr; } }
+  textarea { width: 100%; background: transparent; color: var(--text); border: 1px solid var(--border); border-radius: 4px; padding: 6px 8px; font: inherit; font-size: 13.5px; resize: vertical; }
   .why { font-size: 13px; color: var(--text-dim); margin: 4px 0 8px; }
   .p-foot { display: flex; gap: 8px; justify-content: flex-end; }
   .b-ok.on { background: rgba(154,255,138,0.15); border-color: var(--ok); color: var(--ok); }
@@ -63,7 +64,7 @@
 <body>
 <main>
   <h1>Valider les corrections</h1>
-  <p class="sub">Corrections proposées après vérification des données (relations, notes, sanctions, lieux, visites).
+  <p class="sub">Corrections proposées après vérification des données (relations, notes, sanctions, lieux, visites), et chaque semaine les fiches à relire (décès ou nouvelle fonction signalés par Wikidata, nouvelle enquête, note ancienne) : corrigez la note dans la case, ou confirmez qu'elle est toujours exacte.
     Acceptez ou refusez chacune : seules les corrections <strong>acceptées</strong> sont appliquées, en un seul
     enregistrement, et la carte est mise à jour au passage suivant. Les relations se valident toujours dans
     <a href="./valider.html">Valider les relations</a>.</p>
@@ -135,6 +136,7 @@
 
   let doc = null;
   const decisions = new Map();   // id -> 'accepted' | 'refused' | 'proposed'
+  const texts = new Map();       // id -> note modifiée dans la page (propositions « à relire »)
 
   function status(msg, cls) { const s = $('status'); s.textContent = msg || ''; s.className = 'status' + (cls ? ' ' + cls : ''); }
   const lot = () => (doc.lots[$('f-lot').value] || { proposals: [] }).proposals;
@@ -169,19 +171,21 @@
     shown.forEach(p => {
       if (p.cat !== last) {
         last = p.cat;
-        html += `<h3>${esc(p.cat)} <button data-all="accepted" data-cat="${esc(p.cat)}">✓ tout accepter</button><button data-all="refused" data-cat="${esc(p.cat)}">✗ tout refuser</button></h3>`;
+        html += `<h3>${esc(p.cat)} <button data-all="accepted" data-cat="${esc(p.cat)}">✓ ${p.edit ? 'toutes exactes' : 'tout accepter'}</button><button data-all="refused" data-cat="${esc(p.cat)}">✗ tout refuser</button></h3>`;
       }
       const st = cur(p);
       html += `<div class="prop ${st}${decisions.has(p.id) ? ' changed' : ''}" data-id="${esc(p.id)}">
         <div class="p-head"><span class="p-title">${esc(p.title)}</span><span class="p-id">${esc(p.id)}</span></div>
         <div class="diff">
           <div class="before"><span class="lab">Avant</span>${esc(p.before || '—')}</div>
-          <div class="after"><span class="lab">Après</span>${esc(p.after || '—')}</div>
+          ${p.edit && st === 'proposed'
+            ? `<div class="after"><span class="lab">Après (modifiable)</span><textarea data-edit="${esc(p.id)}" rows="4" aria-label="Note corrigée">${esc(texts.has(p.id) ? texts.get(p.id) : p.after)}</textarea></div>`
+            : `<div class="after"><span class="lab">Après</span>${esc(texts.has(p.id) ? texts.get(p.id) : p.after || '—')}</div>`}
         </div>
         ${p.why ? `<div class="why">Pourquoi : ${esc(p.why)}</div>` : ''}
         <div class="p-foot">
-          <button class="b-ok ${st === 'accepted' ? 'on' : ''}" data-a="accepted">✓ Accepter</button>
-          <button class="b-no ${st === 'refused' ? 'on' : ''}" data-a="refused">✗ Refuser</button>
+          <button class="b-ok ${st === 'accepted' ? 'on' : ''}" data-a="accepted">✓ ${p.edit ? (texts.has(p.id) && texts.get(p.id) !== p.before ? 'Enregistrer la note' : 'Note toujours exacte') : 'Accepter'}</button>
+          <button class="b-no ${st === 'refused' ? 'on' : ''}" data-a="refused">✗ ${p.edit ? 'Plus tard' : 'Refuser'}</button>
           ${st !== 'proposed' ? '<button data-a="proposed" title="Remettre à trancher">↺</button>' : ''}
         </div>
       </div>`;
@@ -206,6 +210,13 @@
     }
     const b = e.target.closest('button[data-a]'); if (!b) return;
     decide(b.closest('.prop').dataset.id, b.dataset.a); render();
+  });
+  $('list').addEventListener('input', e => {
+    const id = e.target.dataset.edit; if (!id) return;
+    texts.set(id, e.target.value);
+    const btn = e.target.closest('.prop').querySelector('.b-ok');
+    const p = lot().find(x => x.id === id);
+    btn.textContent = '✓ ' + (e.target.value.trim() !== (p.before || '').trim() ? 'Enregistrer la note' : 'Note toujours exacte');
   });
   ['f-lot', 'f-status', 'f-cat'].forEach(id => $(id).addEventListener('change', render));
   $('f-q').addEventListener('input', render);
@@ -256,7 +267,7 @@
         const props = cdoc.lots[$('f-lot').value].proposals;
         const accepted = props.filter(p => decisions.get(p.id) === 'accepted' && p.status !== 'accepted');
         const files = {}, errors = [];
-        for (const path of new Set(accepted.flatMap(p => p.ops.map(o => o.file)))) {
+        for (const path of new Set(accepted.flatMap(p => [...p.ops.map(o => o.file), ...(p.edit ? [p.edit.file] : [])]))) {
           const raw = await readFile(path, head);
           files[path] = FORMAT[path] && FORMAT[path].text ? { raw } : { json: JSON.parse(raw) };
         }
@@ -264,7 +275,15 @@
         props.forEach(p => {
           const d = decisions.get(p.id); if (!d) return;
           if (d === 'accepted' && p.status !== 'accepted') {
-            try { p.ops.forEach(o => applyOp(files[o.file], o)); } catch (err) { errors.push(`${p.id} : ${err.message}`); return; }
+            const today = new Date().toISOString().slice(0, 10);
+            const ops = p.ops.map(o => o.set === '__TODAY__' ? { ...o, set: today } : o);
+            const txt = texts.has(p.id) ? texts.get(p.id).trim() : null;
+            if (p.edit && txt !== null && txt !== (p.before || '').trim()) { ops.push({ ...p.edit, set: txt }); p.after = txt; }
+            // Une note d'entité acceptée ou corrigée est datée (« Note vérifiée le… » dans l'index ;
+            // son résumé IA, écrit à partir de l'ancienne note, est refait au passage suivant)
+            ops.filter(o => o.file === 'curation/entities_curation.json' && o.path.length === 2 && o.path[1] === 'notes')
+              .forEach(o => { if (!ops.some(x => x.path[0] === o.path[0] && x.path[1] === 'verifie')) ops.push({ file: o.file, path: [o.path[0], 'verifie'], set: today }); });
+            try { ops.forEach(o => applyOp(files[o.file], o)); } catch (err) { errors.push(`${p.id} : ${err.message}`); return; }
           }
           p.status = d; p.decided = new Date().toISOString().slice(0, 10);
           if (d === 'accepted') na++; else if (d === 'refused') nr++;
@@ -280,7 +299,7 @@
           if (err.code === 422 && attempt === 0) continue;          // quelqu'un a enregistré entre-temps : on recommence
           throw err;
         }
-        doc = cdoc; decisions.clear(); render();
+        doc = cdoc; decisions.clear(); texts.clear(); render();
         s.textContent = '';
         status(`✓ ${na} correction(s) appliquée(s), ${nr} refusée(s). La carte sera mise à jour dans une dizaine de minutes.` +
           (errors.length ? `\n⚠ Non appliquées (déjà modifiées ailleurs ?) :\n${errors.join('\n')}` : ''), errors.length ? 'err' : 'ok');

@@ -24,6 +24,7 @@ Coût indicatif : 0.50 - 1.50 USD pour 750 entités avec Haiku.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import sys
@@ -186,6 +187,21 @@ def save_summaries(summaries: dict) -> None:
     )
 
 
+def notes_hash(notes: str) -> str:
+    return hashlib.sha1((notes or "").encode("utf-8")).hexdigest()[:12]
+
+
+def notes_changed(entry: dict, entity: dict, verifie: str, lang: str) -> bool:
+    """La note éditoriale (donnée au modèle comme contexte) a changé depuis le résumé :
+    empreinte différente, ou, pour les anciens résumés sans empreinte, note relue après."""
+    meta = entry.get("meta") or {}
+    h = meta.get(f"notes_hash_{lang}")
+    if h:
+        return h != notes_hash(entity.get("notes", ""))
+    when = meta.get(f"generated_{lang}") or meta.get("generated_legacy") or meta.get("generated", "")
+    return bool(verifie) and verifie > when
+
+
 def is_stale(entry: dict, lang: str, current: int) -> bool:
     """Le résumé a été écrit quand l'entrée comptait beaucoup moins d'enquêtes."""
     meta = entry.get("meta") or {}
@@ -260,8 +276,12 @@ def main() -> None:
     if args.only_missing:
         # Résumé absent, ou devenu trop ancien : l'entrée est citée dans nettement plus
         # d'enquêtes qu'au moment où son résumé a été écrit (au moins +3 et +50 %)
+        cur_all = json.loads(Path("curation/entities_curation.json").read_text("utf-8")) \
+            if Path("curation/entities_curation.json").exists() else {}
+        ver = lambda k: (cur_all.get(k) or {}).get("verifie", "") if isinstance(cur_all.get(k), dict) else ""
         entities = [e for e in entities if not summaries.get(e["key"], {}).get(args.lang)
-                 or is_stale(summaries.get(e["key"], {}), args.lang, e["count"])]
+                 or is_stale(summaries.get(e["key"], {}), args.lang, e["count"])
+                 or notes_changed(summaries.get(e["key"], {}), e, ver(e["key"]), args.lang)]
     if args.limit:
         entities = entities[:args.limit]
 
@@ -327,12 +347,18 @@ def main() -> None:
 
             entry = summaries.get(entity["key"], {})
             entry[args.lang] = summary_text
+            old_meta = entry.get("meta", {})
             entry["meta"] = {
-                **entry.get("meta", {}),
+                **old_meta,
+                # Date des résumés écrits avant le suivi par langue (sert à notes_changed)
+                **({"generated_legacy": old_meta["generated"]} if old_meta.get("generated") and
+                   "generated_legacy" not in old_meta and not any(k.startswith("generated_") for k in old_meta) else {}),
+                f"generated_{args.lang}": time.strftime("%Y-%m-%d"),
                 "model": model,
                 "generated": time.strftime("%Y-%m-%d"),
                 "articles_count": len(articles),
                 f"articles_count_{args.lang}": len(articles),
+                f"notes_hash_{args.lang}": notes_hash(entity.get("notes", "")),
                 "input_tokens": in_t,
                 "output_tokens": out_t,
             }

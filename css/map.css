@@ -2370,3 +2370,8 @@ a.share-btn { text-decoration: none; }
 .country-page { color: var(--accent); text-decoration: none; text-transform: none; letter-spacing: 0; } .country-page:hover { text-decoration: underline; }
 
 .gold-warn { color: #f2c14e; }
+
+/* Animations réduites si le système le demande */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

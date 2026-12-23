@@ -44,6 +44,16 @@ SYSTEM = {
         "Russian names (Evgueni Prigojine -> Yevgeny Prigozhin). "
         "Answer with a JSON object mapping each input key to its English translation, and nothing else."
     ),
+    "entities": (
+        "You give the English name of people and organisations for an investigative-journalism index about "
+        "Russian influence (Wagner Group, Africa Corps) in Africa. Return the name English-language media use: "
+        "standard transliteration for Russian names (Evgueni Prigojine -> Yevgeny Prigozhin), the usual English "
+        "name of institutions (Ministère de la Défense (Russie) -> Ministry of Defence (Russia), Forces armées "
+        "maliennes -> Malian Armed Forces). Keep proper names of companies, media and parties unchanged "
+        "(Lobaye Invest, Afrique Media), and keep acronyms. If the name is already English or unchanged in "
+        "English, return it unchanged. Never add explanations. "
+        "Answer with a JSON object mapping each input key to the English name, and nothing else."
+    ),
 }
 
 
@@ -87,6 +97,7 @@ def main() -> int:
     cache = json.loads(CACHE.read_text("utf-8")) if CACHE.exists() else {}
     names = cache.setdefault("names", {})   # nom FR (lieu ou pays) -> nom EN
     notes = cache.setdefault("notes", {})   # clé d'entité -> {"fr": note, "en": traduction}
+    enames = cache.setdefault("entity_names", {})   # clé d'entité -> {"fr": nom, "en": nom anglais}
 
     wanted_names = set()
     for p in data.get("places", []):
@@ -99,13 +110,23 @@ def main() -> int:
     missing_names = sorted(n for n in wanted_names if n not in names)
     missing_notes = [e["key"] for e in entities
                      if e.get("notes") and notes.get(e["key"], {}).get("fr") != e["notes"]]
+    # Noms d'entités sans nom anglais curé (name_en de curation/entities_curation.json)
+    missing_enames = [e["key"] for e in entities
+                      if not e.get("name_en") and enames.get(e["key"], {}).get("fr") != e["name"]]
 
     api_key = os.environ.get("ANTHROPIC_API_KEY", "")
-    print(f"[en] à traduire : {len(missing_names)} noms, {len(missing_notes)} notes")
-    if (missing_names or missing_notes) and (args.dry_run or not api_key):
+    print(f"[en] à traduire : {len(missing_names)} noms, {len(missing_notes)} notes, {len(missing_enames)} noms d'entités")
+    if (missing_names or missing_notes or missing_enames) and (args.dry_run or not api_key):
         print("[en] pas d'appel API (" + ("--dry-run" if args.dry_run else "ANTHROPIC_API_KEY absente")
               + ") : seul le cache est appliqué")
-    elif missing_names or missing_notes:
+    elif missing_names or missing_notes or missing_enames:
+        by_key_n = {e["key"]: e for e in entities}
+        for chunk in batched(missing_enames, BATCH * 2):
+            res = call(api_key, SYSTEM["entities"], {k: by_key_n[k]["name"] for k in chunk})
+            for k in chunk:
+                v = res.get(k)
+                if isinstance(v, str) and v.strip():
+                    enames[k] = {"fr": by_key_n[k]["name"], "en": v.strip()}
         for chunk in batched(missing_names, BATCH * 2):
             res = call(api_key, SYSTEM["names"], {n: n for n in chunk})
             for n in chunk:
@@ -137,6 +158,9 @@ def main() -> int:
             e.pop("notes_en", None)
         for cp in e.get("co_places", []):
             cp["place_en"] = names.get(cp["place"], cp["place"])
+        tn = enames.get(e["key"])
+        if not e.get("name_en") and tn and tn.get("fr") == e["name"] and tn["en"] != e["name"]:
+            e["name_en"] = tn["en"]
     Path("data/data.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), "utf-8")
     Path("data/entities.json").write_text(json.dumps(ents_doc, ensure_ascii=False, indent=2), "utf-8")
     left_names = sum(1 for n in wanted_names if n not in names)

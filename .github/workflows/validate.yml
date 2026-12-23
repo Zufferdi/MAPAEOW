@@ -4,9 +4,9 @@ name: Validate data files
 # pour éviter qu'une virgule oubliée fasse échouer la mise à jour du lundi.
 on:
   push:
-    paths: ["**.json", "**.py", ".github/workflows/**"]
+    paths: ["**.json", "**.py", "**.js", "**.html", "**.css", ".github/workflows/**"]
   pull_request:
-    paths: ["**.json", "**.py", ".github/workflows/**"]
+    paths: ["**.json", "**.py", "**.js", "**.html", "**.css", ".github/workflows/**"]
   workflow_dispatch:
 
 permissions:
@@ -45,7 +45,7 @@ jobs:
           python - <<'PY'
           import json, re, sys
           errs = []
-          for name, allowed in [("curation/entities_curation.json", {"keep", "aliases", "canonical_name", "name_en", "type", "notes", "_motif", "homonyms", "detect", "deceased", "note_retrait"}),
+          for name, allowed in [("curation/entities_curation.json", {"keep", "aliases", "canonical_name", "name_en", "type", "notes", "_motif", "homonyms", "detect", "deceased", "note_retrait", "verifie"}),
                                 ("curation/sanctions_curation.json", {"confirm", "reject", "note", "note_public"})]:
               data = json.load(open(name, encoding="utf-8"))
               for key, val in data.items():
@@ -110,3 +110,19 @@ jobs:
           PY
       - name: Scripts Python compilables
         run: python -m py_compile scripts/*.py
+
+  # Chaque page du site s'ouvre sans erreur JavaScript (carte, index, chemin, validation…)
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Playwright
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Test de fumée des pages
+        run: python tests/smoke.py

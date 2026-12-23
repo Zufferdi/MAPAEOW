@@ -105,7 +105,7 @@ function setupLangSwitch() {
 // ============================================================
 async function loadData() {
   try {
-    const res = await fetch('./data/data.json', { cache: 'no-store' });
+    const res = await fetch('./data/data.json', { cache: 'no-cache' });
     if (res.ok) {
       const data = await res.json();
       if (data && Array.isArray(data.articles) && Array.isArray(data.places)) return data;
@@ -134,7 +134,7 @@ function showLoadError() {
 
 async function loadEntities() {
   try {
-    const res = await fetch('./data/entities.json', { cache: 'no-store' });
+    const res = await fetch('./data/entities.json', { cache: 'no-cache' });
     if (res.ok) return await res.json();
   } catch (e) {}
   return null;  // data/entities.json optionnel : la carte marche sans
@@ -142,7 +142,7 @@ async function loadEntities() {
 
 async function loadSummaries() {
   try {
-    const res = await fetch('./data/place_summaries.json', { cache: 'no-store' });
+    const res = await fetch('./data/place_summaries.json', { cache: 'no-cache' });
     if (res.ok) return await res.json();
   } catch (e) {}
   return null;  // data/place_summaries.json optionnel

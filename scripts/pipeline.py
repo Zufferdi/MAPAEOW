@@ -1541,6 +1541,12 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
         info = entity_curation.get(key)
         if isinstance(info, dict) and info.get("deceased"):
             ent["deceased"] = info["deceased"]
+        # Date de la dernière relecture de la note (curation, champ « verifie » : AAAA-MM-JJ)
+        if isinstance(info, dict) and info.get("verifie"):
+            ent["verifie"] = info["verifie"]
+        # Variantes du nom (liens approchés et recherche dans l'index)
+        if isinstance(info, dict) and info.get("aliases"):
+            ent["aliases"] = sorted({a.strip(" -–'’") for a in info["aliases"] if len(a.strip()) >= 3})
 
     # Écriture data/entities.json
     entities_out = {

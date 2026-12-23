@@ -183,6 +183,8 @@ enquêtes publiées : chacune cite l'enquête et le passage qui la fonde. Claude
 l'équipe les **valide** ; seules les relations validées apparaissent dans l'index.
 
 - **Corrections : page [corriger.html](https://zufferdi.github.io/MAPAEOW/corriger.html)** — corrections proposées (notes, lieux, sanctions, relations, visites) avec l'avant, l'après et la raison ; Accepter / Refuser, puis un seul enregistrement qui modifie les fichiers de curation. Les propositions sont produites par `scripts/build_corrections.py`.
+- **Suivi des fiches (chaque jeudi)** : `scripts/check_freshness.py` propose sur `corriger.html` les notes à relire — décès, dissolution ou nouvelle fonction signalés par Wikidata, entité citée dans une enquête plus récente que sa dernière relecture, note ancienne qui parle d'une fonction (10 par semaine). On corrige la note dans la case ou on confirme qu'elle est exacte ; la date de relecture (`verifie`) s'affiche dans l'index et le résumé IA est refait quand la note change. Une proposition reportée (« Plus tard ») revient après 90 jours.
+- **Tests de fumée** : `python tests/smoke.py` ouvre chaque page du site et échoue à la moindre erreur JavaScript ; lancé à chaque modification par la vérification GitHub.
 - **Validation : page [valider.html](https://zufferdi.github.io/MAPAEOW/valider.html)** — chaque proposition avec son passage, boutons Valider / Écarter, type et sens modifiables, enregistrement direct (même clé GitHub que la page Actualiser).
 - Revue : `revue/relations_review.md` (régénéré à chaque run) liste les propositions, groupées par
   enquête, avec le passage. Dans `curation/relations.json`, passer `status` à `validated` ou `rejected`

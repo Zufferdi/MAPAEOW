@@ -14,10 +14,10 @@
     loadData(),
     loadEntities(),
     loadSummaries(),
-    fetch('./curation/reperes.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null),
-    fetch('./curation/visites.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null),
-    fetch('./data/or.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null),
-    fetch('./data/pays.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null),
+    fetch('./curation/reperes.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null),
+    fetch('./curation/visites.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null),
+    fetch('./data/or.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null),
+    fetch('./data/pays.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null),
   ]);
   // Repères de la frise et visites guidées par thème (fichiers de curation, optionnels)
   REPERES = (reperes && reperes.reperes) || [];
