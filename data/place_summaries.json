@@ -2104,18 +2104,6 @@
       },
       "en": "Rosatom appears in investigations regarding Russian strategic interests in Africa beyond Wagner's military presence. The first article documents Russia's shift toward information operations and political influence networks, while the second tracks uranium transport from Niger to Togo through insecure territories, with Russian entities identified as potential purchasers of the commodity."
     },
-    "rostov": {
-      "fr": "Rostov est identifié comme base territoriale du 102e Régiment d'infanterie motorisée de la 150e Division mécanisée russe. Des soldats portant les insignes de cette unité basée à Rostov ont été localisés à la base aérienne libyenne d'Al Khadim, illustrant le déploiement de forces régulières russes dans les opérations africaines menées en coordination avec les structures de Wagner.",
-      "meta": {
-        "model": "claude-haiku-4-5-20251001",
-        "generated": "2026-12-22",
-        "articles_count": 6,
-        "input_tokens": 1502,
-        "output_tokens": 112,
-        "articles_count_fr": 6
-      },
-      "en": "Rostov is identified as the base location of the 102nd Motorised Infantry Regiment of the 150th Mechanised Division, whose unit patches were worn by a Russian military personnel identified on social media as being stationed at al Khadim airbase in Libya. This connection links Russian military units from Rostov to Russian operations and resource extraction activities in Libya."
-    },
     "sanaa": {
       "fr": "Sanaa est le siège administratif du Centre de Coordination des Opérations Humanitaires (HOCC), créé par décret et directement affilié au commandement suprême des forces armées. Cette institution joue un rôle de coordination officielle dans le contexte des opérations militaires menées en Mer Rouge et dans le détroit de Bab el Mandeb depuis octobre 2023.",
       "meta": {
@@ -3009,6 +2997,19 @@
         "output_tokens": 67
       },
       "en": "Seria appears in investigations examining the corporate structure and licensing records of entities connected to Wagner Group and the Concord holding company. The location is cited in administrative documentation showing business registration and licensing details related to Prigozhin's commercial operations, particularly regarding industrial and hazardous materials handling permits issued in Belarus."
+    },
+    "ouzbekistan": {
+      "fr": "L'Ouzbékistan figure dans ces enquêtes comme zone cible d'expansion de l'école Rybar, plateforme russe de formation en OSINT et création de contenu lancée en 2023. Ce pays d'Asie centrale fait partie des régions clés où Moscou déploie ses réseaux d'influence et ses capacités de communication, aux côtés du Kazakhstan et du Kirghizistan, en complément de ses opérations en Afrique.",
+      "meta": {
+        "model": "claude-haiku-4-5-20251001",
+        "generated": "2026-12-23",
+        "articles_count": 5,
+        "articles_count_fr": 5,
+        "input_tokens": 1157,
+        "output_tokens": 75,
+        "articles_count_en": 5
+      },
+      "en": "Uzbekistan appears as a target location for Russian influence operations expansion. Rybar, a Russian communications platform, expanded its OSINT training curriculum to Uzbekistan alongside Kazakhstan, Kyrgyzstan and the Balkans as part of broader efforts to build content creation and information warfare capabilities in key zones aligned with Russian strategic interests in Central Asia."
     }
   }
 }

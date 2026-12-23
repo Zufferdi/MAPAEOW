@@ -15,7 +15,7 @@
       "type_filter": true
     },
     "filter_stats": {
-      "dropped_by_frequency": 1190,
+      "dropped_by_frequency": 1185,
       "dropped_by_type": 52
     },
     "reports": {
@@ -249,7 +249,7 @@
       "title": "The SVR Arms Politology with ChatGPT and Claude in the Central African Republic",
       "url": "https://alleyesonwagner.org/2026/07/07/the-svr-arms-politology-with-chatgpt-and-claude-in-the-central-african-republic/",
       "date": "2026-07-07",
-      "category": "AEOW",
+      "category": "Strategic arms and Disruptive Tech",
       "lang": "en",
       "excerpt": "The address of a residential apartment in the heart of Madrid’s tourist district. Two invoices for ChatGPT and Claude. A Western name. At first glance, it could be any digital nomad. Yet, behind these documents lies Artur “Mirzoian” Tevosyan, one of the key figures of Politology ",
       "group": "le-svr-arme-politology-avec-chat-gpt-et-claude-en-centrafrique",
@@ -8651,7 +8651,6 @@
         "denis-pavlov-the-man-in-bangui",
         "dimitri-sytyi-cadre-de-wagner-en-centrafrique",
         "from-dostoevsky-to-drone-strikes-the-double-life-of-russian-houses",
-        "la-chasse-continue",
         "la-fabrication-des-ennemis-la-guerre-de-politology-contre-la-societe-civile-en-rca",
         "la-methode-wagner-ch01",
         "la-methode-wagner-ch06",
@@ -8681,7 +8680,6 @@
       ],
       "core": [
         "car-prigozhins-blood-diamonds",
-        "come-follow-the-redwood-trees-tracking-wagners-forestry-business-in-car",
         "denis-pavlov-lhomme-de-bangui",
         "denis-pavlov-the-man-in-bangui",
         "la-fabrication-des-ennemis-la-guerre-de-politology-contre-la-societe-civile-en-rca",
@@ -8690,8 +8688,7 @@
         "la-methode-wagner-ch17",
         "manufacturing-enemies-politologys-war-on-civil-society-in-car",
         "rca-les-diamants-de-sang-de-prigojine",
-        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin",
-        "wood-for-mercenaries-on-the-road-to-international-markets"
+        "une-influence-pas-si-orthodoxe-la-religion-comme-arme-du-kremlin"
       ],
       "name_en": "Bangui",
       "country_en": "Central African Republic"
@@ -11614,8 +11611,8 @@
       "id": "menaka",
       "name": "Ménaka",
       "country": "Mali",
-      "lat": 16.6516783,
-      "lng": 2.8263136,
+      "lat": 15.92,
+      "lng": 2.4,
       "articles": [
         "africa-flop",
         "la-methode-wagner-ch15",
@@ -11936,24 +11933,6 @@
       "core": [],
       "name_en": "Mumbai",
       "country_en": "India"
-    },
-    {
-      "id": "rostov",
-      "name": "Rostov",
-      "country": "Russie",
-      "lat": 47.2222596,
-      "lng": 39.7198736,
-      "articles": [
-        "al-khadim-airbase-an-essential-russian-outpost-in-libya",
-        "al-khadim-airbase-an-essential-russian-outpost-in-libya-2",
-        "la-base-aerienne-dal-khadim-un-avant-poste-russe-incontournable-en-libye",
-        "la-methode-wagner-ch10",
-        "la-methode-wagner-ch18",
-        "la-methode-wagner-ch21"
-      ],
-      "core": [],
-      "name_en": "Rostov",
-      "country_en": "Russia"
     },
     {
       "id": "segou",
@@ -12299,6 +12278,23 @@
       "country_en": "Mali"
     },
     {
+      "id": "ouzbekistan",
+      "name": "Ouzbékistan",
+      "country": "Ouzbékistan",
+      "lat": 41.32,
+      "lng": 63.95,
+      "articles": [
+        "after-wagner-russias-spin-doctors-take-over-in-africa",
+        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
+        "apres-wagner-les-spin-doctors-russes-prennent-le-relai-en-afrique",
+        "russian-recruitment-same-tactics-same-denials-new-countries",
+        "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert"
+      ],
+      "core": [],
+      "name_en": "Uzbekistan",
+      "country_en": "Uzbekistan"
+    },
+    {
       "id": "sierra-leone",
       "name": "Sierra Leone",
       "country": "Sierra Leone",
@@ -12589,8 +12585,8 @@
       "id": "moura",
       "name": "Moura",
       "country": "Mali",
-      "lat": 14.65,
-      "lng": -4.68,
+      "lat": 14.33,
+      "lng": -4.6,
       "articles": [
         "la-methode-wagner-ch20",
         "one-year-of-wagner-in-mali",
@@ -12636,6 +12632,22 @@
       "core": [],
       "name_en": "Poland",
       "country_en": "Poland"
+    },
+    {
+      "id": "qardabiyah",
+      "name": "Qardabiyah",
+      "country": "Libye",
+      "lat": 31.06,
+      "lng": 16.61,
+      "articles": [
+        "libya-wagner-groups-logistics-platform",
+        "libye-plateforme-logistique-du-groupe-wagner",
+        "mediterranean-sea-objective-for-the-african-corps",
+        "objectif-mediterranee-pour-african-corps"
+      ],
+      "core": [],
+      "name_en": "Qardabiyah",
+      "country_en": "Libya"
     },
     {
       "id": "sebha",
@@ -12742,18 +12754,19 @@
     },
     {
       "id": "taiwan",
-      "name": "Taiwan",
+      "name": "Taïwan",
       "country": "Taïwan",
-      "lat": 23.9739374,
-      "lng": 120.9820179,
+      "lat": 23.97,
+      "lng": 120.98,
       "articles": [
         "china-gets-nvidia-gpu-for-the-ai-race-through-vietnam-and-malaysia",
         "global-kombat",
-        "onu-s-2021-229",
-        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan"
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan"
       ],
       "core": [
-        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan"
+        "poly-technologies-inc-africas-arms-dealer-hand-in-hand-with-russias-rostec-dress-rehearsal-before-taiwan",
+        "poly-technologies-inc-le-marchand-darmes-de-lafrique-main-dans-la-main-avec-le-russe-rostec-repetition-generale-avant-taiwan"
       ],
       "name_en": "Taiwan",
       "country_en": "Taiwan"
@@ -12775,20 +12788,23 @@
       "country_en": "Chad"
     },
     {
-      "id": "uzbekistan",
-      "name": "Uzbekistan",
-      "country": "Ouzbékistan",
-      "lat": 41.32373,
-      "lng": 63.9528098,
+      "id": "tin-zaouatine",
+      "name": "Tin Zaouatine",
+      "country": "Mali",
+      "lat": 19.96,
+      "lng": 2.92,
       "articles": [
-        "after-wagner-russias-spin-doctors-take-over-in-africa",
-        "alabuga-the-central-hub-of-the-russian-hybrid-threat",
-        "russian-recruitment-same-tactics-same-denials-new-countries",
-        "smile-and-wave-at-viktor-lukovenko-from-convict-to-african-political-strategist-and-expert"
+        "la-methode-wagner-ch15",
+        "lazawad-caillou-dans-la-botte-russe",
+        "ordre-de-debandade-en-azawad",
+        "wagner-legion-istra-le-retour-des-veterans-en-concert"
       ],
-      "core": [],
-      "name_en": "Uzbekistan",
-      "country_en": "Uzbekistan"
+      "core": [
+        "lazawad-caillou-dans-la-botte-russe",
+        "ordre-de-debandade-en-azawad"
+      ],
+      "name_en": "Tin Zaouatine",
+      "country_en": "Mali"
     },
     {
       "id": "amachach",
@@ -12887,8 +12903,8 @@
       "id": "jufra",
       "name": "Jufra",
       "country": "Libye",
-      "lat": 28.0055724,
-      "lng": 16.7430292,
+      "lat": 29.2,
+      "lng": 16.0,
       "articles": [
         "libye-plateforme-logistique-du-groupe-wagner",
         "mediterranean-sea-objective-for-the-african-corps",
@@ -12925,7 +12941,7 @@
         "wood-for-mercenaries-on-the-road-to-international-markets"
       ],
       "core": [],
-      "name_en": "Kasai",
+      "name_en": "Kassai Camp",
       "country_en": "Central African Republic"
     },
     {
@@ -13052,6 +13068,36 @@
       "core": [],
       "name_en": "Pyongyang",
       "country_en": "North Korea"
+    },
+    {
+      "id": "rostov",
+      "name": "Rostov",
+      "country": "Russie",
+      "lat": 47.2222596,
+      "lng": 39.7198736,
+      "articles": [
+        "la-methode-wagner-ch10",
+        "la-methode-wagner-ch18",
+        "la-methode-wagner-ch21"
+      ],
+      "core": [],
+      "name_en": "Rostov",
+      "country_en": "Russia"
+    },
+    {
+      "id": "rostov-sur-le-don",
+      "name": "Rostov-sur-le-Don",
+      "country": "Russie",
+      "lat": 47.22,
+      "lng": 39.72,
+      "articles": [
+        "al-khadim-airbase-an-essential-russian-outpost-in-libya",
+        "al-khadim-airbase-an-essential-russian-outpost-in-libya-2",
+        "la-base-aerienne-dal-khadim-un-avant-poste-russe-incontournable-en-libye"
+      ],
+      "core": [],
+      "name_en": "Rostov-on-Don",
+      "country_en": "Russia"
     },
     {
       "id": "salisbury",
@@ -13359,19 +13405,6 @@
       "country_en": "Chad"
     },
     {
-      "id": "golfe",
-      "name": "Golfe",
-      "country": "—",
-      "lat": 26.5,
-      "lng": 51.5,
-      "articles": [
-        "le-business-du-desespoir",
-        "satellites-missiles-drones-les-dessous-du-soutien-russe-a-liran"
-      ],
-      "core": [],
-      "name_en": "Gulf"
-    },
-    {
       "id": "grimari",
       "name": "Grimari",
       "country": "République centrafricaine",
@@ -13420,8 +13453,8 @@
       "id": "ivato",
       "name": "Ivato",
       "country": "Madagascar",
-      "lat": -20.625248,
-      "lng": 47.200216,
+      "lat": -18.8,
+      "lng": 47.48,
       "articles": [
         "a-madagascar-la-russie-relance-son-operation-seduction-armes-drones-culture-et-offres-financieres-orchestrees-par-ses-emissaires",
         "madagascar-loffensive-tous-azimuts-du-gru-pour-acceder-a-locean-indien"
@@ -13649,8 +13682,8 @@
       "id": "nampala",
       "name": "Nampala",
       "country": "Mali",
-      "lat": 14.86,
-      "lng": -5.69,
+      "lat": 15.28,
+      "lng": -5.55,
       "articles": [
         "one-year-of-wagner-in-mali",
         "un-an-de-wagner-au-mali"
@@ -13774,20 +13807,6 @@
       "country_en": "South Africa"
     },
     {
-      "id": "qardabiyah",
-      "name": "Qardabiyah",
-      "country": "Libye",
-      "lat": 31.16,
-      "lng": 16.68,
-      "articles": [
-        "libya-wagner-groups-logistics-platform",
-        "libye-plateforme-logistique-du-groupe-wagner"
-      ],
-      "core": [],
-      "name_en": "Qardabiyah",
-      "country_en": "Libya"
-    },
-    {
       "id": "sanaa",
       "name": "Sanaa",
       "country": "Yémen",
@@ -13805,8 +13824,8 @@
       "id": "serma",
       "name": "Serma",
       "country": "Mali",
-      "lat": 14.5,
-      "lng": -1.4,
+      "lat": 14.86,
+      "lng": -2.26,
       "articles": [
         "the-serma-yirma-killings-why-documenting-is-important",
         "un-an-de-wagner-au-mali"
@@ -13887,20 +13906,6 @@
       "core": [],
       "name_en": "Tenkodogo",
       "country_en": "Burkina Faso"
-    },
-    {
-      "id": "tin-zaouatine",
-      "name": "Tin Zaouatine",
-      "country": "Tin Zaouatine",
-      "lat": 19.9583647,
-      "lng": 2.9208947,
-      "articles": [
-        "la-methode-wagner-ch15",
-        "ordre-de-debandade-en-azawad"
-      ],
-      "core": [],
-      "name_en": "Tin Zaouatine",
-      "country_en": "Tin Zaouatine"
     },
     {
       "id": "urumqi",

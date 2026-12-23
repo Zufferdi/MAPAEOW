@@ -32,7 +32,7 @@
    },
    "offshore": {
     "confirmed": 0,
-    "candidate": 53
+    "candidate": 52
    }
   },
   "_doc": "Par entité et par base : matches = fiches confirmées (affichées dans l'index) ; candidates = correspondances de nom NON vérifiées (jamais affichées). Validation : curation/external_curation.json."
@@ -7288,27 +7288,6 @@
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q141276721",
       "score": 100.0
-     }
-    ]
-   }
-  },
-  "evgenya pavlova": {
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "56058075",
-      "name": "EVGENI GEORGIEV PAVLOV",
-      "role": "officers",
-      "leak": "Paradise Papers - Malta corporate registry",
-      "countries": [
-       "Bulgaria"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/56058075",
-      "score": 92.3
      }
     ]
    }

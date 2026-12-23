@@ -248,9 +248,6 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 ### Serguey Nechaev (« Prud ») (`serguey nechaev`, PERSON, 2 mentions)
 - `240054428` · SERGEY SHEVCHENKO · score 96.2 · Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal) · officers · Russian Federation — https://offshoreleaks.icij.org/nodes/240054428
 
-### Evgenya Pavlova (`evgenya pavlova`, PERSON, 2 mentions)
-- `56058075` · EVGENI GEORGIEV PAVLOV · score 92.3 · Paradise Papers - Malta corporate registry · officers · Bulgaria — https://offshoreleaks.icij.org/nodes/56058075
-
 ### Viktor Popov (`viktor popov`, PERSON, 2 mentions)
 - `56003678` · VIKTOR POPOV · score 100.0 · Paradise Papers - Malta corporate registry · officers — https://offshoreleaks.icij.org/nodes/56003678
 - `240220723` · VIKTOR POPOV · score 100.0 · Pandora Papers - CILTrust International · officers · Ukraine — https://offshoreleaks.icij.org/nodes/240220723

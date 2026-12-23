@@ -14,22 +14,22 @@
  },
  "places": {
   "total": 282,
-  "with_summary": 235
+  "with_summary": 233
  },
  "entities": {
-  "total": 452,
-  "persons": 246,
+  "total": 450,
+  "persons": 244,
   "orgs": 206,
-  "with_notes": 452,
-  "with_summary": 436,
-  "with_relations": 272
+  "with_notes": 450,
+  "with_summary": 434,
+  "with_relations": 269
  },
  "relations": {
-  "validated": 369,
+  "validated": 361,
   "proposed": 0,
   "to_review": 0,
-  "rejected": 4,
-  "published": 369
+  "rejected": 12,
+  "published": 360
  },
  "sanctions": {
   "confirmed": 128,
@@ -57,7 +57,7 @@
   },
   "offshore": {
    "confirmed": 0,
-   "candidate": 53
+   "candidate": 52
   }
  },
  "un_reports": {
