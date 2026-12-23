@@ -13875,6 +13875,2059 @@
           ]
         }
       ]
+    },
+    "noms-2026-12-23": {
+      "proposals": [
+        {
+          "id": "nom-dimitri sytyi",
+          "cat": "Noms",
+          "title": "Dimitri Sytyi",
+          "before": "FR : Dimitri Sytyi\nEN : Dmitri Sytyi",
+          "after": "FR : Dmitri Syty\nEN : Dmitry Sytyi",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dimitri sytyi",
+                "canonical_name"
+              ],
+              "set": "Dmitri Syty"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dimitri sytyi",
+                "name_en"
+              ],
+              "set": "Dmitry Sytyi"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dimitri sytyi",
+                "aliases"
+              ],
+              "set": [
+                "Dmitri Sytyi",
+                "Dmitry Sytyi",
+                "Sytyi",
+                "Dimitry Sytyi",
+                "Wagner Dimitry Sytyi",
+                "wagner dimitry sytyi",
+                "Dmitri Syty",
+                "Syty",
+                "Dimitri Sytyi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-dmitri utkin",
+          "cat": "Noms",
+          "title": "Dmitri Utkin",
+          "before": "FR : Dmitri Utkin\nEN : Dmitri Utkin",
+          "after": "FR : Dmitri Outkine\nEN : Dmitry Utkin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitri utkin",
+                "canonical_name"
+              ],
+              "set": "Dmitri Outkine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitri utkin",
+                "name_en"
+              ],
+              "set": "Dmitry Utkin"
+            }
+          ]
+        },
+        {
+          "id": "nom-valery zakharov",
+          "cat": "Noms",
+          "title": "Valery Zakharov",
+          "before": "FR : Valery Zakharov\nEN : Valery Zakharov",
+          "after": "FR : Valeri Zakharov\nEN : Valery Zakharov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "valery zakharov",
+                "canonical_name"
+              ],
+              "set": "Valeri Zakharov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "valery zakharov",
+                "name_en"
+              ],
+              "set": "Valery Zakharov"
+            }
+          ]
+        },
+        {
+          "id": "nom-valery chekalov",
+          "cat": "Noms",
+          "title": "Valery Chekalov",
+          "before": "FR : Valery Chekalov\nEN : Valery Chekalov",
+          "after": "FR : Valeri Tchekalov\nEN : Valery Chekalov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "valery chekalov",
+                "canonical_name"
+              ],
+              "set": "Valeri Tchekalov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "valery chekalov",
+                "name_en"
+              ],
+              "set": "Valery Chekalov"
+            }
+          ]
+        },
+        {
+          "id": "nom-yulia afanasyeva berg",
+          "cat": "Noms",
+          "title": "Yulia Afanasyeva Berg",
+          "before": "FR : Yulia Afanasyeva Berg\nEN : Yulia Afanasyeva Berg",
+          "after": "FR : Ioulia Afanassieva Berg\nEN : Yulia Afanasyeva Berg",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "yulia afanasyeva berg",
+                "canonical_name"
+              ],
+              "set": "Ioulia Afanassieva Berg"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "yulia afanasyeva berg",
+                "name_en"
+              ],
+              "set": "Yulia Afanasyeva Berg"
+            }
+          ]
+        },
+        {
+          "id": "nom-vitali perfilev",
+          "cat": "Noms",
+          "title": "Vitali Perfilev",
+          "before": "FR : Vitali Perfilev\nEN : Vitali Perfilev",
+          "after": "FR : Vitali Perfiliev\nEN : Vitaly Perfilev",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "vitali perfilev",
+                "canonical_name"
+              ],
+              "set": "Vitali Perfiliev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "vitali perfilev",
+                "name_en"
+              ],
+              "set": "Vitaly Perfilev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "vitali perfilev",
+                "aliases"
+              ],
+              "set": [
+                "perfilev",
+                "Perfilev",
+                "Vitali Perfilev"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-viktor lukovenko",
+          "cat": "Noms",
+          "title": "Viktor Lukovenko",
+          "before": "FR : Viktor Lukovenko\nEN : Viktor Lukovenko",
+          "after": "FR : Viktor Loukovenko\nEN : Viktor Lukovenko",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "viktor lukovenko",
+                "canonical_name"
+              ],
+              "set": "Viktor Loukovenko"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "viktor lukovenko",
+                "name_en"
+              ],
+              "set": "Viktor Lukovenko"
+            }
+          ]
+        },
+        {
+          "id": "nom-mikhail potepkin",
+          "cat": "Noms",
+          "title": "Mikhail Potepkin",
+          "before": "FR : Mikhail Potepkin\nEN : Mikhail Potepkin",
+          "after": "FR : Mikhaïl Potepkine\nEN : Mikhail Potepkin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "mikhail potepkin",
+                "canonical_name"
+              ],
+              "set": "Mikhaïl Potepkine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "mikhail potepkin",
+                "name_en"
+              ],
+              "set": "Mikhail Potepkin"
+            }
+          ]
+        },
+        {
+          "id": "nom-andrey ivanov",
+          "cat": "Noms",
+          "title": "Andrey Ivanov (« Kep »)",
+          "before": "FR : Andrey Ivanov (« Kep »)\nEN : Andrey Ivanov (“Kep”)",
+          "after": "FR : Andreï Ivanov (« Kep »)\nEN : Andrey Ivanov (“Kep”)",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "andrey ivanov",
+                "canonical_name"
+              ],
+              "set": "Andreï Ivanov (« Kep »)"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "andrey ivanov",
+                "name_en"
+              ],
+              "set": "Andrey Ivanov (“Kep”)"
+            }
+          ]
+        },
+        {
+          "id": "nom-boris alexandrovich malikov",
+          "cat": "Noms",
+          "title": "Boris Alexandrovich Malikov",
+          "before": "FR : Boris Alexandrovich Malikov\nEN : Boris Alexandrovich Malikov",
+          "after": "FR : Boris Alexandrovitch Malikov\nEN : Boris Alexandrovich Malikov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "boris alexandrovich malikov",
+                "canonical_name"
+              ],
+              "set": "Boris Alexandrovitch Malikov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "boris alexandrovich malikov",
+                "name_en"
+              ],
+              "set": "Boris Alexandrovich Malikov"
+            }
+          ]
+        },
+        {
+          "id": "nom-sergey vasilyevich mashkevich",
+          "cat": "Noms",
+          "title": "Sergey Vasilyevich Mashkevich",
+          "before": "FR : Sergey Vasilyevich Mashkevich\nEN : Sergey Vasilyevich Mashkevich",
+          "after": "FR : Sergueï Vassilievitch Machkevitch\nEN : Sergey Vasilyevich Mashkevich",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "sergey vasilyevich mashkevich",
+                "canonical_name"
+              ],
+              "set": "Sergueï Vassilievitch Machkevitch"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "sergey vasilyevich mashkevich",
+                "name_en"
+              ],
+              "set": "Sergey Vasilyevich Mashkevich"
+            }
+          ]
+        },
+        {
+          "id": "nom-artem vitalievich gorniy",
+          "cat": "Noms",
+          "title": "Artem Vitalievich Gorniy",
+          "before": "FR : Artem Vitalievich Gorniy\nEN : Artem Vitalievich Gorniy",
+          "after": "FR : Artiom Vitalievitch Gorny\nEN : Artyom Vitalyevich Gorny",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "artem vitalievich gorniy",
+                "canonical_name"
+              ],
+              "set": "Artiom Vitalievitch Gorny"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "artem vitalievich gorniy",
+                "name_en"
+              ],
+              "set": "Artyom Vitalyevich Gorny"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "artem vitalievich gorniy",
+                "aliases"
+              ],
+              "set": [
+                "Artem Gorniy",
+                "artem gorniy",
+                "artem vitalievich gorny",
+                "Artem Vitalievich Gorny",
+                "Gorniy",
+                "gorniy",
+                "gornyi",
+                "Gornyi",
+                "Artem Vitalievich Gorniy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-ksenia valeryevna soboleva",
+          "cat": "Noms",
+          "title": "Ksenia Valeryevna Soboleva",
+          "before": "FR : Ksenia Valeryevna Soboleva\nEN : Ksenia Valeryevna Soboleva",
+          "after": "FR : Ksenia Valerievna Soboleva\nEN : Ksenia Valeryevna Soboleva",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "ksenia valeryevna soboleva",
+                "canonical_name"
+              ],
+              "set": "Ksenia Valerievna Soboleva"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "ksenia valeryevna soboleva",
+                "name_en"
+              ],
+              "set": "Ksenia Valeryevna Soboleva"
+            }
+          ]
+        },
+        {
+          "id": "nom-alexander ivanov",
+          "cat": "Noms",
+          "title": "Alexander Ivanov",
+          "before": "FR : Alexander Ivanov\nEN : Alexander Ivanov",
+          "after": "FR : Alexandre Ivanov\nEN : Alexander Ivanov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "alexander ivanov",
+                "canonical_name"
+              ],
+              "set": "Alexandre Ivanov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "alexander ivanov",
+                "name_en"
+              ],
+              "set": "Alexander Ivanov"
+            }
+          ]
+        },
+        {
+          "id": "nom-svetlana troitskaia",
+          "cat": "Noms",
+          "title": "Svetlana Troitskaia",
+          "before": "FR : Svetlana Troitskaia\nEN : Svetlana Troitskaia",
+          "after": "FR : Svetlana Troïtskaïa\nEN : Svetlana Troitskaya",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "svetlana troitskaia",
+                "canonical_name"
+              ],
+              "set": "Svetlana Troïtskaïa"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "svetlana troitskaia",
+                "name_en"
+              ],
+              "set": "Svetlana Troitskaya"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "svetlana troitskaia",
+                "aliases"
+              ],
+              "set": [
+                "Svetlana Troitskaia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-abbas djuma",
+          "cat": "Noms",
+          "title": "Abbas Djuma",
+          "before": "FR : Abbas Djuma\nEN : Abbas Djuma",
+          "after": "FR : Abbas Djouma\nEN : Abbas Juma",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "abbas djuma",
+                "canonical_name"
+              ],
+              "set": "Abbas Djouma"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "abbas djuma",
+                "name_en"
+              ],
+              "set": "Abbas Juma"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "abbas djuma",
+                "aliases"
+              ],
+              "set": [
+                "Abbas Djuma"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-lev lakshtanov",
+          "cat": "Noms",
+          "title": "Lev Lakshtanov",
+          "before": "FR : Lev Lakshtanov\nEN : Lev Lakshtanov",
+          "after": "FR : Lev Lakchtanov\nEN : Lev Lakshtanov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "lev lakshtanov",
+                "canonical_name"
+              ],
+              "set": "Lev Lakchtanov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "lev lakshtanov",
+                "name_en"
+              ],
+              "set": "Lev Lakshtanov"
+            }
+          ]
+        },
+        {
+          "id": "nom-igor ratchin",
+          "cat": "Noms",
+          "title": "Igor Ratchin",
+          "before": "FR : Igor Ratchin\nEN : Igor Ratchin",
+          "after": "FR : Igor Ratchine\nEN : Igor Rachin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "igor ratchin",
+                "canonical_name"
+              ],
+              "set": "Igor Ratchine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "igor ratchin",
+                "name_en"
+              ],
+              "set": "Igor Rachin"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "igor ratchin",
+                "aliases"
+              ],
+              "set": [
+                "Igor Ratchin"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-nikita fedyanin",
+          "cat": "Noms",
+          "title": "Nikita Fedyanin",
+          "before": "FR : Nikita Fedyanin\nEN : Nikita Fedyanin",
+          "after": "FR : Nikita Fedianine\nEN : Nikita Fedyanin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "nikita fedyanin",
+                "canonical_name"
+              ],
+              "set": "Nikita Fedianine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "nikita fedyanin",
+                "name_en"
+              ],
+              "set": "Nikita Fedyanin"
+            }
+          ]
+        },
+        {
+          "id": "nom-denis larin",
+          "cat": "Noms",
+          "title": "Denis Larin",
+          "before": "FR : Denis Larin\nEN : Denis Larin",
+          "after": "FR : Denis Larine\nEN : Denis Larin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "denis larin",
+                "canonical_name"
+              ],
+              "set": "Denis Larine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "denis larin",
+                "name_en"
+              ],
+              "set": "Denis Larin"
+            }
+          ]
+        },
+        {
+          "id": "nom-maxim yurevich grekhov",
+          "cat": "Noms",
+          "title": "Maxim Yurevich Grekhov",
+          "before": "FR : Maxim Yurevich Grekhov\nEN : Maxim Yurevich Grekhov",
+          "after": "FR : Maxime Iourievitch Grekhov\nEN : Maxim Yuryevich Grekhov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "maxim yurevich grekhov",
+                "canonical_name"
+              ],
+              "set": "Maxime Iourievitch Grekhov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "maxim yurevich grekhov",
+                "name_en"
+              ],
+              "set": "Maxim Yuryevich Grekhov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "maxim yurevich grekhov",
+                "aliases"
+              ],
+              "set": [
+                "maxim grekhov",
+                "Maxim Grekhov",
+                "Grekhov",
+                "grekhov",
+                "Maxim Yurevich Grekhov"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-yana nikitina",
+          "cat": "Noms",
+          "title": "Yana Nikitina",
+          "before": "FR : Yana Nikitina\nEN : Yana Nikitina",
+          "after": "FR : Iana Nikitina\nEN : Yana Nikitina",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "yana nikitina",
+                "canonical_name"
+              ],
+              "set": "Iana Nikitina"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "yana nikitina",
+                "name_en"
+              ],
+              "set": "Yana Nikitina"
+            }
+          ]
+        },
+        {
+          "id": "nom-evgeny kopot",
+          "cat": "Noms",
+          "title": "Evgeny Kopot",
+          "before": "FR : Evgeny Kopot\nEN : Evgeny Kopot",
+          "after": "FR : Evgueni Kopot\nEN : Yevgeny Kopot",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgeny kopot",
+                "canonical_name"
+              ],
+              "set": "Evgueni Kopot"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgeny kopot",
+                "name_en"
+              ],
+              "set": "Yevgeny Kopot"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgeny kopot",
+                "aliases"
+              ],
+              "set": [
+                "evgeny kopot18",
+                "Evgeny Kopot18",
+                "Evgeny Kopot"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-artem kureev",
+          "cat": "Noms",
+          "title": "Artem Kureev",
+          "before": "FR : Artem Kureev\nEN : Artem Kureev",
+          "after": "FR : Artiom Koureïev\nEN : Artem Kureev",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "artem kureev",
+                "canonical_name"
+              ],
+              "set": "Artiom Koureïev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "artem kureev",
+                "name_en"
+              ],
+              "set": "Artem Kureev"
+            }
+          ]
+        },
+        {
+          "id": "nom-denis vladimirovich alexandrov",
+          "cat": "Noms",
+          "title": "Denis Vladimirovich Alexandrov",
+          "before": "FR : Denis Vladimirovich Alexandrov\nEN : Denis Vladimirovich Alexandrov",
+          "after": "FR : Denis Vladimirovitch Alexandrov\nEN : Denis Vladimirovich Alexandrov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "denis vladimirovich alexandrov",
+                "canonical_name"
+              ],
+              "set": "Denis Vladimirovitch Alexandrov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "denis vladimirovich alexandrov",
+                "name_en"
+              ],
+              "set": "Denis Vladimirovich Alexandrov"
+            }
+          ]
+        },
+        {
+          "id": "nom-natalia krasovskaya",
+          "cat": "Noms",
+          "title": "Natalia Krasovskaya",
+          "before": "FR : Natalia Krasovskaya\nEN : Natalia Krasovskaya",
+          "after": "FR : Natalia Krassovskaïa\nEN : Natalia Krasovskaya",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "natalia krasovskaya",
+                "canonical_name"
+              ],
+              "set": "Natalia Krassovskaïa"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "natalia krasovskaya",
+                "name_en"
+              ],
+              "set": "Natalia Krasovskaya"
+            }
+          ]
+        },
+        {
+          "id": "nom-leonid isaev",
+          "cat": "Noms",
+          "title": "Leonid Isaev",
+          "before": "FR : Leonid Isaev\nEN : Leonid Isaev",
+          "after": "FR : Leonid Issaïev\nEN : Leonid Isaev",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "leonid isaev",
+                "canonical_name"
+              ],
+              "set": "Leonid Issaïev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "leonid isaev",
+                "name_en"
+              ],
+              "set": "Leonid Isaev"
+            }
+          ]
+        },
+        {
+          "id": "nom-galina guerasimova",
+          "cat": "Noms",
+          "title": "Galina Guerasimova",
+          "before": "FR : Galina Guerasimova\nEN : Galina Guerasimova",
+          "after": "FR : Galina Guerassimova\nEN : Galina Gerasimova",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "galina guerasimova",
+                "canonical_name"
+              ],
+              "set": "Galina Guerassimova"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "galina guerasimova",
+                "name_en"
+              ],
+              "set": "Galina Gerasimova"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "galina guerasimova",
+                "aliases"
+              ],
+              "set": [
+                "Galina Guerasimova"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-dmitry savelyev",
+          "cat": "Noms",
+          "title": "Dmitry Savelyev",
+          "before": "FR : Dmitry Savelyev\nEN : Dmitry Savelyev",
+          "after": "FR : Dmitri Saveliev\nEN : Dmitry Savelyev",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitry savelyev",
+                "canonical_name"
+              ],
+              "set": "Dmitri Saveliev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitry savelyev",
+                "name_en"
+              ],
+              "set": "Dmitry Savelyev"
+            }
+          ]
+        },
+        {
+          "id": "nom-ilya savelyev",
+          "cat": "Noms",
+          "title": "Ilya Savelyev",
+          "before": "FR : Ilya Savelyev\nEN : Ilya Savelyev",
+          "after": "FR : Ilia Saveliev\nEN : Ilya Savelyev",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "ilya savelyev",
+                "canonical_name"
+              ],
+              "set": "Ilia Saveliev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "ilya savelyev",
+                "name_en"
+              ],
+              "set": "Ilya Savelyev"
+            }
+          ]
+        },
+        {
+          "id": "nom-dmitry faddeev",
+          "cat": "Noms",
+          "title": "Dmitry Faddeev",
+          "before": "FR : Dmitry Faddeev\nEN : Dmitry Faddeev",
+          "after": "FR : Dmitri Faddeïev\nEN : Dmitry Faddeyev",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitry faddeev",
+                "canonical_name"
+              ],
+              "set": "Dmitri Faddeïev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitry faddeev",
+                "name_en"
+              ],
+              "set": "Dmitry Faddeyev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitry faddeev",
+                "aliases"
+              ],
+              "set": [
+                "Faddeev",
+                "faddeev",
+                "Dmitry Faddeev"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-alexander prokhorov",
+          "cat": "Noms",
+          "title": "Alexander Prokhorov",
+          "before": "FR : Alexander Prokhorov\nEN : Alexander Prokhorov",
+          "after": "FR : Alexandre Prokhorov\nEN : Alexander Prokhorov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "alexander prokhorov",
+                "canonical_name"
+              ],
+              "set": "Alexandre Prokhorov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "alexander prokhorov",
+                "name_en"
+              ],
+              "set": "Alexander Prokhorov"
+            }
+          ]
+        },
+        {
+          "id": "nom-sergei sergeyevich klyukin",
+          "cat": "Noms",
+          "title": "Sergei Sergeyevich Klyukin",
+          "before": "FR : Sergei Sergeyevich Klyukin\nEN : Sergei Sergeyevich Klyukin",
+          "after": "FR : Sergueï Sergueïevitch Klioukine\nEN : Sergei Sergeyevich Klyukin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "sergei sergeyevich klyukin",
+                "canonical_name"
+              ],
+              "set": "Sergueï Sergueïevitch Klioukine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "sergei sergeyevich klyukin",
+                "name_en"
+              ],
+              "set": "Sergei Sergeyevich Klyukin"
+            }
+          ]
+        },
+        {
+          "id": "nom-mikhail lyapin",
+          "cat": "Noms",
+          "title": "Mikhail Lyapin",
+          "before": "FR : Mikhail Lyapin\nEN : Mikhail Lyapin",
+          "after": "FR : Mikhaïl Liapine\nEN : Mikhail Lyapin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "mikhail lyapin",
+                "canonical_name"
+              ],
+              "set": "Mikhaïl Liapine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "mikhail lyapin",
+                "name_en"
+              ],
+              "set": "Mikhail Lyapin"
+            }
+          ]
+        },
+        {
+          "id": "nom-larissa kryukova",
+          "cat": "Noms",
+          "title": "Larissa Kryukova",
+          "before": "FR : Larissa Kryukova\nEN : Larissa Kryukova",
+          "after": "FR : Larissa Krioukova\nEN : Larisa Kryukova",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "larissa kryukova",
+                "canonical_name"
+              ],
+              "set": "Larissa Krioukova"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "larissa kryukova",
+                "name_en"
+              ],
+              "set": "Larisa Kryukova"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "larissa kryukova",
+                "aliases"
+              ],
+              "set": [
+                "Larissa Kryukova"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-eveguenya tikhonova",
+          "cat": "Noms",
+          "title": "Eveguenya Tikhonova",
+          "before": "FR : Eveguenya Tikhonova\nEN : Eveguenya Tikhonova",
+          "after": "FR : Evguenia Tikhonova\nEN : Yevgenia Tikhonova",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "eveguenya tikhonova",
+                "canonical_name"
+              ],
+              "set": "Evguenia Tikhonova"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "eveguenya tikhonova",
+                "name_en"
+              ],
+              "set": "Yevgenia Tikhonova"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "eveguenya tikhonova",
+                "aliases"
+              ],
+              "set": [
+                "Eveguenya Tikhonova"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-elena boychuk",
+          "cat": "Noms",
+          "title": "Elena Boychuk",
+          "before": "FR : Elena Boychuk\nEN : Elena Boychuk",
+          "after": "FR : Elena Boïtchouk\nEN : Elena Boychuk",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "elena boychuk",
+                "canonical_name"
+              ],
+              "set": "Elena Boïtchouk"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "elena boychuk",
+                "name_en"
+              ],
+              "set": "Elena Boychuk"
+            }
+          ]
+        },
+        {
+          "id": "nom-igor dudukin",
+          "cat": "Noms",
+          "title": "Igor Dudukin",
+          "before": "FR : Igor Dudukin\nEN : Igor Dudukin",
+          "after": "FR : Igor Doudoukine\nEN : Igor Dudukin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "igor dudukin",
+                "canonical_name"
+              ],
+              "set": "Igor Doudoukine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "igor dudukin",
+                "name_en"
+              ],
+              "set": "Igor Dudukin"
+            }
+          ]
+        },
+        {
+          "id": "nom-pavel grinin",
+          "cat": "Noms",
+          "title": "Pavel Grinin",
+          "before": "FR : Pavel Grinin\nEN : Pavel Grinin",
+          "after": "FR : Pavel Grinine\nEN : Pavel Grinin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "pavel grinin",
+                "canonical_name"
+              ],
+              "set": "Pavel Grinine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "pavel grinin",
+                "name_en"
+              ],
+              "set": "Pavel Grinin"
+            }
+          ]
+        },
+        {
+          "id": "nom-evegeniy krahotin",
+          "cat": "Noms",
+          "title": "Evgueni Krakhotine",
+          "before": "FR : Evgueni Krakhotine\nEN : Evgeniy Krakhotin",
+          "after": "FR : Evgueni Krakhotine\nEN : Yevgeny Krakhotin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evegeniy krahotin",
+                "canonical_name"
+              ],
+              "set": "Evgueni Krakhotine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evegeniy krahotin",
+                "name_en"
+              ],
+              "set": "Yevgeny Krakhotin"
+            }
+          ]
+        },
+        {
+          "id": "nom-dmitry zamulevich",
+          "cat": "Noms",
+          "title": "Dmitry Zamulevich",
+          "before": "FR : Dmitry Zamulevich\nEN : Dmitry Zamulevich",
+          "after": "FR : Dmitri Zamoulevitch\nEN : Dmitry Zamulevich",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitry zamulevich",
+                "canonical_name"
+              ],
+              "set": "Dmitri Zamoulevitch"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitry zamulevich",
+                "name_en"
+              ],
+              "set": "Dmitry Zamulevich"
+            }
+          ]
+        },
+        {
+          "id": "nom-andrey gromov",
+          "cat": "Noms",
+          "title": "Andrey Gromov",
+          "before": "FR : Andrey Gromov\nEN : Andrey Gromov",
+          "after": "FR : Andreï Gromov\nEN : Andrey Gromov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "andrey gromov",
+                "canonical_name"
+              ],
+              "set": "Andreï Gromov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "andrey gromov",
+                "name_en"
+              ],
+              "set": "Andrey Gromov"
+            }
+          ]
+        },
+        {
+          "id": "nom-viktor boyarkin",
+          "cat": "Noms",
+          "title": "Viktor Boyarkin",
+          "before": "FR : Viktor Boyarkin\nEN : Viktor Boyarkin",
+          "after": "FR : Viktor Boïarkine\nEN : Viktor Boyarkin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "viktor boyarkin",
+                "canonical_name"
+              ],
+              "set": "Viktor Boïarkine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "viktor boyarkin",
+                "name_en"
+              ],
+              "set": "Viktor Boyarkin"
+            }
+          ]
+        },
+        {
+          "id": "nom-yevgeny sosonkin",
+          "cat": "Noms",
+          "title": "Yevgeny Sosonkin",
+          "before": "FR : Yevgeny Sosonkin\nEN : Yevgeny Sosonkin",
+          "after": "FR : Evgueni Sossonkine\nEN : Yevgeny Sosonkin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "yevgeny sosonkin",
+                "canonical_name"
+              ],
+              "set": "Evgueni Sossonkine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "yevgeny sosonkin",
+                "name_en"
+              ],
+              "set": "Yevgeny Sosonkin"
+            }
+          ]
+        },
+        {
+          "id": "nom-denis shchukin",
+          "cat": "Noms",
+          "title": "Denis Shchukin",
+          "before": "FR : Denis Shchukin\nEN : Denis Shchukin",
+          "after": "FR : Denis Chtchoukine\nEN : Denis Shchukin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "denis shchukin",
+                "canonical_name"
+              ],
+              "set": "Denis Chtchoukine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "denis shchukin",
+                "name_en"
+              ],
+              "set": "Denis Shchukin"
+            }
+          ]
+        },
+        {
+          "id": "nom-pavel korolev",
+          "cat": "Noms",
+          "title": "Pavel Korolev",
+          "before": "FR : Pavel Korolev\nEN : Pavel Korolev",
+          "after": "FR : Pavel Koroliov\nEN : Pavel Korolev",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "pavel korolev",
+                "canonical_name"
+              ],
+              "set": "Pavel Koroliov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "pavel korolev",
+                "name_en"
+              ],
+              "set": "Pavel Korolev"
+            }
+          ]
+        },
+        {
+          "id": "nom-alexander kuznetov",
+          "cat": "Noms",
+          "title": "Alexander Kuznetsov (« Ratibor »)",
+          "before": "FR : Alexander Kuznetsov (« Ratibor »)\nEN : Alexander Kuznetsov (“Ratibor”)",
+          "after": "FR : Alexandre Kouznetsov (« Ratibor »)\nEN : Alexander Kuznetsov (“Ratibor”)",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "alexander kuznetov",
+                "canonical_name"
+              ],
+              "set": "Alexandre Kouznetsov (« Ratibor »)"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "alexander kuznetov",
+                "name_en"
+              ],
+              "set": "Alexander Kuznetsov (“Ratibor”)"
+            }
+          ]
+        },
+        {
+          "id": "nom-tatiana vitusheva",
+          "cat": "Noms",
+          "title": "Tatiana Vitusheva",
+          "before": "FR : Tatiana Vitusheva\nEN : Tatiana Vitusheva",
+          "after": "FR : Tatiana Vitoucheva\nEN : Tatiana Vitusheva",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "tatiana vitusheva",
+                "canonical_name"
+              ],
+              "set": "Tatiana Vitoucheva"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "tatiana vitusheva",
+                "name_en"
+              ],
+              "set": "Tatiana Vitusheva"
+            }
+          ]
+        },
+        {
+          "id": "nom-vladislav vladimirovich pisarenok",
+          "cat": "Noms",
+          "title": "Vladislav Vladimirovich Pisarenok",
+          "before": "FR : Vladislav Vladimirovich Pisarenok\nEN : Vladislav Vladimirovich Pisarenok",
+          "after": "FR : Vladislav Vladimirovitch Pissarenok\nEN : Vladislav Vladimirovich Pisarenok",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "vladislav vladimirovich pisarenok",
+                "canonical_name"
+              ],
+              "set": "Vladislav Vladimirovitch Pissarenok"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "vladislav vladimirovich pisarenok",
+                "name_en"
+              ],
+              "set": "Vladislav Vladimirovich Pisarenok"
+            }
+          ]
+        },
+        {
+          "id": "nom-dmitri efimov",
+          "cat": "Noms",
+          "title": "Dmitri Efimov",
+          "before": "FR : Dmitri Efimov\nEN : Dmitri Efimov",
+          "after": "FR : Dmitri Efimov\nEN : Dmitry Yefimov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitri efimov",
+                "canonical_name"
+              ],
+              "set": "Dmitri Efimov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitri efimov",
+                "name_en"
+              ],
+              "set": "Dmitry Yefimov"
+            }
+          ]
+        },
+        {
+          "id": "nom-albert avdolyan",
+          "cat": "Noms",
+          "title": "Albert Avdolyan",
+          "before": "FR : Albert Avdolyan\nEN : Albert Avdolyan",
+          "after": "FR : Albert Avdolian\nEN : Albert Avdolyan",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "albert avdolyan",
+                "canonical_name"
+              ],
+              "set": "Albert Avdolian"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "albert avdolyan",
+                "name_en"
+              ],
+              "set": "Albert Avdolyan"
+            }
+          ]
+        },
+        {
+          "id": "nom-andrey shokin",
+          "cat": "Noms",
+          "title": "Andrey Shokin",
+          "before": "FR : Andrey Shokin\nEN : Andrey Shokin",
+          "after": "FR : Andreï Chokine\nEN : Andrey Shokin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "andrey shokin",
+                "canonical_name"
+              ],
+              "set": "Andreï Chokine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "andrey shokin",
+                "name_en"
+              ],
+              "set": "Andrey Shokin"
+            }
+          ]
+        },
+        {
+          "id": "nom-anna sergeyeva",
+          "cat": "Noms",
+          "title": "Anna Sergeyeva",
+          "before": "FR : Anna Sergeyeva\nEN : Anna Sergeyeva",
+          "after": "FR : Anna Sergueïeva\nEN : Anna Sergeyeva",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "anna sergeyeva",
+                "canonical_name"
+              ],
+              "set": "Anna Sergueïeva"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "anna sergeyeva",
+                "name_en"
+              ],
+              "set": "Anna Sergeyeva"
+            }
+          ]
+        },
+        {
+          "id": "nom-ruslan petrovich zaprudskiy",
+          "cat": "Noms",
+          "title": "Ruslan Petrovich Zaprudskiy (« Rusich »)",
+          "before": "FR : Ruslan Petrovich Zaprudskiy (« Rusich »)\nEN : Ruslan Petrovich Zaprudskiy (“Rusich”)",
+          "after": "FR : Rouslan Petrovitch Zaproudski (« Roussitch »)\nEN : Ruslan Petrovich Zaprudsky (“Rusich”)",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "ruslan petrovich zaprudskiy",
+                "canonical_name"
+              ],
+              "set": "Rouslan Petrovitch Zaproudski (« Roussitch »)"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "ruslan petrovich zaprudskiy",
+                "name_en"
+              ],
+              "set": "Ruslan Petrovich Zaprudsky (“Rusich”)"
+            }
+          ]
+        },
+        {
+          "id": "nom-serguey nechaev",
+          "cat": "Noms",
+          "title": "Serguey Nechaev (« Prud »)",
+          "before": "FR : Serguey Nechaev (« Prud »)\nEN : Serguey Nechaev (“Prud”)",
+          "after": "FR : Sergueï Netchaïev (« Proud »)\nEN : Sergey Nechayev (“Prud”)",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "serguey nechaev",
+                "canonical_name"
+              ],
+              "set": "Sergueï Netchaïev (« Proud »)"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "serguey nechaev",
+                "name_en"
+              ],
+              "set": "Sergey Nechayev (“Prud”)"
+            }
+          ]
+        },
+        {
+          "id": "nom-denis anatolevich dmitrov",
+          "cat": "Noms",
+          "title": "Denis Anatolevich Dmitrov",
+          "before": "FR : Denis Anatolevich Dmitrov\nEN : Denis Anatolevich Dmitrov",
+          "after": "FR : Denis Anatolievitch Dmitrov\nEN : Denis Anatolyevich Dmitrov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "denis anatolevich dmitrov",
+                "canonical_name"
+              ],
+              "set": "Denis Anatolievitch Dmitrov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "denis anatolevich dmitrov",
+                "name_en"
+              ],
+              "set": "Denis Anatolyevich Dmitrov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "denis anatolevich dmitrov",
+                "aliases"
+              ],
+              "set": [
+                "Denis Anatolevich Dmitrov"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-maxim kukol",
+          "cat": "Noms",
+          "title": "Maxim Kukol",
+          "before": "FR : Maxim Kukol\nEN : Maxim Kukol",
+          "after": "FR : Maxime Koukol\nEN : Maxim Kukol",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "maxim kukol",
+                "canonical_name"
+              ],
+              "set": "Maxime Koukol"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "maxim kukol",
+                "name_en"
+              ],
+              "set": "Maxim Kukol"
+            }
+          ]
+        },
+        {
+          "id": "nom-dmitry zelenkovsky",
+          "cat": "Noms",
+          "title": "Dmitry Zelenkovsky",
+          "before": "FR : Dmitry Zelenkovsky\nEN : Dmitry Zelenkovsky",
+          "after": "FR : Dmitri Zelenkovski\nEN : Dmitry Zelenkovsky",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitry zelenkovsky",
+                "canonical_name"
+              ],
+              "set": "Dmitri Zelenkovski"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitry zelenkovsky",
+                "name_en"
+              ],
+              "set": "Dmitry Zelenkovsky"
+            }
+          ]
+        },
+        {
+          "id": "nom-denis kazarin",
+          "cat": "Noms",
+          "title": "Denis Kazarin",
+          "before": "FR : Denis Kazarin\nEN : Denis Kazarin",
+          "after": "FR : Denis Kazarine\nEN : Denis Kazarin",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "denis kazarin",
+                "canonical_name"
+              ],
+              "set": "Denis Kazarine"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "denis kazarin",
+                "name_en"
+              ],
+              "set": "Denis Kazarin"
+            }
+          ]
+        },
+        {
+          "id": "nom-vladimir alekseev",
+          "cat": "Noms",
+          "title": "Vladimir Alekseev",
+          "before": "FR : Vladimir Alekseev\nEN : Vladimir Alekseev",
+          "after": "FR : Vladimir Alekseïev\nEN : Vladimir Alekseyev",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "vladimir alekseev",
+                "canonical_name"
+              ],
+              "set": "Vladimir Alekseïev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "vladimir alekseev",
+                "name_en"
+              ],
+              "set": "Vladimir Alekseyev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "vladimir alekseev",
+                "aliases"
+              ],
+              "set": [
+                "Vladimir Alekseev"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-konstantin myrzoyants",
+          "cat": "Noms",
+          "title": "Konstantin Myrzoyants",
+          "before": "FR : Konstantin Myrzoyants\nEN : Konstantin Myrzoyants",
+          "after": "FR : Konstantin Myrzoïants\nEN : Konstantin Myrzoyants",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "konstantin myrzoyants",
+                "canonical_name"
+              ],
+              "set": "Konstantin Myrzoïants"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "konstantin myrzoyants",
+                "name_en"
+              ],
+              "set": "Konstantin Myrzoyants"
+            }
+          ]
+        },
+        {
+          "id": "nom-artem tolmachev",
+          "cat": "Noms",
+          "title": "Artem Tolmachev",
+          "before": "FR : Artem Tolmachev\nEN : Artem Tolmachev",
+          "after": "FR : Artiom Tolmatchev\nEN : Artyom Tolmachev",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "artem tolmachev",
+                "canonical_name"
+              ],
+              "set": "Artiom Tolmatchev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "artem tolmachev",
+                "name_en"
+              ],
+              "set": "Artyom Tolmachev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "artem tolmachev",
+                "aliases"
+              ],
+              "set": [
+                "Artem Tolmachev"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-alexander zalichev",
+          "cat": "Noms",
+          "title": "Alexander Zalichev",
+          "before": "FR : Alexander Zalichev\nEN : Alexander Zalichev",
+          "after": "FR : Alexandre Zalitchev\nEN : Alexander Zalichev",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "alexander zalichev",
+                "canonical_name"
+              ],
+              "set": "Alexandre Zalitchev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "alexander zalichev",
+                "name_en"
+              ],
+              "set": "Alexander Zalichev"
+            }
+          ]
+        },
+        {
+          "id": "nom-timur shagivaleev",
+          "cat": "Noms",
+          "title": "Timur Shagivaleev",
+          "before": "FR : Timur Shagivaleev\nEN : Timur Shagivaleev",
+          "after": "FR : Timour Chaguivaleïev\nEN : Timur Shagivaleyev",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "timur shagivaleev",
+                "canonical_name"
+              ],
+              "set": "Timour Chaguivaleïev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "timur shagivaleev",
+                "name_en"
+              ],
+              "set": "Timur Shagivaleyev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "timur shagivaleev",
+                "aliases"
+              ],
+              "set": [
+                "Timur Shagivaleev"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nom-evgeny khodotov",
+          "cat": "Noms",
+          "title": "Evgueni Khodotov",
+          "before": "FR : Evgueni Khodotov\nEN : Evgeny Khodotov",
+          "after": "FR : Evgueni Khodotov\nEN : Yevgeny Khodotov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgeny khodotov",
+                "canonical_name"
+              ],
+              "set": "Evgueni Khodotov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgeny khodotov",
+                "name_en"
+              ],
+              "set": "Yevgeny Khodotov"
+            }
+          ]
+        },
+        {
+          "id": "nom-valery golubsov",
+          "cat": "Noms",
+          "title": "Valery Golubsov",
+          "before": "FR : Valery Golubsov\nEN : Valery Golubsov",
+          "after": "FR : Valeri Goloubsov\nEN : Valery Golubsov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "valery golubsov",
+                "canonical_name"
+              ],
+              "set": "Valeri Goloubsov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "valery golubsov",
+                "name_en"
+              ],
+              "set": "Valery Golubsov"
+            }
+          ]
+        },
+        {
+          "id": "nom-evgeny sidorov",
+          "cat": "Noms",
+          "title": "Evgueni Sidorov",
+          "before": "FR : Evgueni Sidorov\nEN : Evgeny Sidorov",
+          "after": "FR : Evgueni Sidorov\nEN : Yevgeny Sidorov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgeny sidorov",
+                "canonical_name"
+              ],
+              "set": "Evgueni Sidorov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgeny sidorov",
+                "name_en"
+              ],
+              "set": "Yevgeny Sidorov"
+            }
+          ]
+        },
+        {
+          "id": "nom-evgeny zubarev",
+          "cat": "Noms",
+          "title": "Evgueni Zoubarev",
+          "before": "FR : Evgueni Zoubarev\nEN : Evgeny Zubarev",
+          "after": "FR : Evgueni Zoubarev\nEN : Yevgeny Zubarev",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgeny zubarev",
+                "canonical_name"
+              ],
+              "set": "Evgueni Zoubarev"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgeny zubarev",
+                "name_en"
+              ],
+              "set": "Yevgeny Zubarev"
+            }
+          ]
+        },
+        {
+          "id": "nom-alexey milchakov",
+          "cat": "Noms",
+          "title": "Alexeï Miltchakov",
+          "before": "FR : Alexeï Miltchakov\nEN : Alexey Milchakov",
+          "after": "FR : Alexeï Miltchakov\nEN : Alexei Milchakov",
+          "why": "Translittération usuelle en français (presse française) et en anglais (presse anglophone). L'ancien nom reste reconnu dans les enquêtes.",
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "alexey milchakov",
+                "canonical_name"
+              ],
+              "set": "Alexeï Miltchakov"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "alexey milchakov",
+                "name_en"
+              ],
+              "set": "Alexei Milchakov"
+            }
+          ]
+        }
+      ]
     }
   }
 }

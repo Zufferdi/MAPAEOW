@@ -275,6 +275,14 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -u scripts/translate_en.py
 
+
+      - name: Noms des nouvelles personnes (translittération FR / EN → corriger.html)
+        # Pour chaque personne pas encore vue : forme française et forme anglaise usuelles
+        # (noms écrits en cyrillique), proposées en lot « noms-… ». Sans clé API : rien. Non bloquant.
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -u scripts/propose_names.py
       - name: Proposer des relations (Claude API, sur demande)
         if: github.event.inputs.relations_series != ''
         continue-on-error: true
