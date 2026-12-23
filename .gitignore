@@ -25,3 +25,7 @@ cache/*.part
 # Bases croisées (scripts/match_external.py) : téléchargées à chaque run, jamais commitées
 cache/ua_war_sanctions.csv
 cache/offshoreleaks.zip
+
+# Rapports de l'ONU (PDF de 5 à 40 Mo) : relus une seule fois, puis seul le résultat
+# (sources/onu-*.json) est gardé ; le lien public pointe vers documents.un.org
+cache/onu/*.pdf

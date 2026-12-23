@@ -34,6 +34,7 @@ EXTERNAL = Path("data/external.json")
 CURATION = Path("curation/entities_curation.json")
 CORRECTIONS = Path("curation/corrections.json")
 STATE = Path("cache/freshness.json")
+ARCHIVE = Path("cache/corrections_archive.json")
 WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 UA = "MAPAEOW/1.0 (https://github.com/Zufferdi/MAPAEOW; suivi des fiches)"
 
@@ -128,6 +129,20 @@ def main() -> int:
     ext = load(EXTERNAL, {}).get("entities", {})
     state = load(STATE, {"baseline": {}, "wikidata": {}})
     cor = load(CORRECTIONS, {"_doc": "", "lots": {}})
+
+    # Lots entièrement tranchés depuis plus de 60 jours : archivés (la page reste légère)
+    archived = []
+    old_limit = (today - timedelta(days=60)).isoformat()
+    for name, lot in list(cor.get("lots", {}).items()):
+        ps = lot.get("proposals", [])
+        if ps and all(p.get("status") != "proposed" for p in ps) \
+                and max(p.get("decided", "") for p in ps) < old_limit:
+            arch = load(ARCHIVE, {"lots": {}})
+            arch["lots"][name] = cor["lots"].pop(name)
+            ARCHIVE.write_text(json.dumps(arch, ensure_ascii=False, indent=1), "utf-8")
+            archived.append(name)
+    if archived:
+        print(f"lots archivés dans {ARCHIVE} : {', '.join(archived)}")
 
     # Date de référence d'une note : sa relecture, sinon la première fois que ce suivi l'a vue
     baseline = state.setdefault("baseline", {})
@@ -249,9 +264,10 @@ def main() -> int:
 
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True), "utf-8")
-    if props:
+    if props or archived:
         lot = f"suivi-{today.isoformat()}"
-        cor.setdefault("lots", {})[lot] = {"proposals": props}
+        if props:
+            cor.setdefault("lots", {})[lot] = {"proposals": props}
         CORRECTIONS.write_text(json.dumps(cor, ensure_ascii=False, indent=2) + "\n", "utf-8")
     print(f"✓ suivi des fiches : {len(props)} proposition(s) "
           f"(Wikidata {n_wd}, nouvelles enquêtes {n_new}, notes anciennes {n_old})")
