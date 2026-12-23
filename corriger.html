@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Valider les corrections · MAPAEOW</title>
+<style>
+  :root {
+    --bg: #0a0b0e; --bg-elev: #13151a; --bg-elev-2: #1a1d24;
+    --border: #262932; --text: #e6e7ea; --text-dim: #a3a7b1; --text-faint: #80848f;
+    --accent: #ff8a3d; --accent-soft: rgba(255,138,61,0.12);
+    --ok: #9aff8a; --err: #ff6b6b;
+    --sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+  main { max-width: 920px; margin: 0 auto; padding: 40px 24px 120px; }
+  h1 { font-size: 28px; font-weight: 500; margin: 0 0 6px; }
+  .sub { color: var(--text-dim); margin: 0 0 24px; }
+  a { color: var(--accent); }
+  .card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 8px; padding: 18px 20px; margin-bottom: 16px; }
+  .card h2 { font-size: 12px; font-family: var(--mono); font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 10px; }
+  input, select { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 7px 10px; font: inherit; font-size: 14px; }
+  input[type=password] { width: 100%; font-family: var(--mono); font-size: 13px; }
+  input:focus, select:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button { background: var(--bg-elev-2); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 7px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+  button:hover { border-color: var(--text-dim); }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #111; font-weight: 600; }
+  button:disabled { opacity: 0.45; cursor: not-allowed; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .status { font-family: var(--mono); font-size: 13px; color: var(--text-dim); white-space: pre-wrap; min-height: 1.4em; }
+  .status.ok { color: var(--ok); } .status.err { color: var(--err); }
+  .filters { position: sticky; top: 0; z-index: 5; background: rgba(10,11,14,0.96); padding: 12px 0; border-bottom: 1px solid var(--border); margin-bottom: 16px; backdrop-filter: blur(4px); }
+  .counts { font-family: var(--mono); font-size: 12px; color: var(--text-faint); margin-left: auto; }
+  h3 { font-size: 13px; font-family: var(--mono); font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--text-dim); margin: 28px 0 10px; display: flex; gap: 10px; align-items: center; }
+  h3 button { font-size: 12px; padding: 2px 8px; font-family: var(--sans); text-transform: none; letter-spacing: 0; }
+  .prop { background: var(--bg-elev); border: 1px solid var(--border); border-left: 3px solid var(--border); border-radius: 6px; padding: 12px 16px; margin-bottom: 10px; }
+  .prop.accepted { border-left-color: var(--ok); }
+  .prop.refused { border-left-color: var(--err); opacity: 0.6; }
+  .prop.changed { box-shadow: 0 0 0 1px var(--accent); }
+  .p-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  .p-title { font-weight: 600; }
+  .p-id { font-family: var(--mono); font-size: 11px; color: var(--text-faint); margin-left: auto; }
+  .diff { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 8px 0; font-size: 13.5px; }
+  .diff > div { padding: 8px 10px; border-radius: 4px; background: var(--bg); white-space: pre-wrap; }
+  .diff .before { color: var(--text-dim); border-left: 2px solid rgba(255,107,107,.5); }
+  .diff .after { border-left: 2px solid rgba(154,255,138,.6); }
+  .diff .lab { display: block; font-family: var(--mono); font-size: 10.5px; color: var(--text-faint); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 2px; }
+  @media (max-width: 640px) { .diff { grid-template-columns: 1fr; } }
+  .why { font-size: 13px; color: var(--text-dim); margin: 4px 0 8px; }
+  .p-foot { display: flex; gap: 8px; justify-content: flex-end; }
+  .b-ok.on { background: rgba(154,255,138,0.15); border-color: var(--ok); color: var(--ok); }
+  .b-no.on { background: rgba(255,107,107,0.12); border-color: var(--err); color: var(--err); }
+  .savebar { position: fixed; left: 0; right: 0; bottom: 0; background: var(--bg-elev); border-top: 1px solid var(--accent); padding: 12px 24px; display: none; }
+  .savebar.show { display: block; }
+  .savebar .inner { max-width: 920px; margin: 0 auto; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .hint { color: var(--text-faint); font-size: 13px; }
+  details summary { cursor: pointer; color: var(--text-dim); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Valider les corrections</h1>
+  <p class="sub">Corrections proposées après vérification des données (relations, notes, sanctions, lieux, visites).
+    Acceptez ou refusez chacune : seules les corrections <strong>acceptées</strong> sont appliquées, en un seul
+    enregistrement, et la carte est mise à jour au passage suivant. Les relations se valident toujours dans
+    <a href="./valider.html">Valider les relations</a>.</p>
+
+  <div class="card" id="token-card">
+    <h2>Clé GitHub</h2>
+    <div id="token-state" class="hint"></div>
+    <details id="token-form">
+      <summary>Ajouter ou changer la clé</summary>
+      <p class="hint">La même clé que pour les pages <a href="./actualiser.html">Actualiser</a> et
+        <a href="./valider.html">Valider</a> (droit « Contents : Read and write » sur Zufferdi/MAPAEOW). Elle reste dans ce navigateur uniquement.</p>
+      <div class="row"><input type="password" id="token" placeholder="github_pat_…" autocomplete="off" style="flex:1">
+        <button id="token-save">Enregistrer</button><button id="token-del">Effacer</button></div>
+    </details>
+  </div>
+
+  <div class="filters">
+    <div class="row">
+      <select id="f-lot" aria-label="Lot de corrections"></select>
+      <select id="f-status" aria-label="Statut">
+        <option value="proposed">À trancher</option>
+        <option value="accepted">Acceptées</option>
+        <option value="refused">Refusées</option>
+        <option value="">Toutes</option>
+      </select>
+      <select id="f-cat" aria-label="Catégorie"><option value="">Toutes les catégories</option></select>
+      <input id="f-q" type="search" placeholder="Filtrer…">
+      <span class="counts" id="counts"></span>
+    </div>
+  </div>
+
+  <div id="status" class="status"></div>
+  <div id="list"></div>
+</main>
+
+<div class="savebar" id="savebar">
+  <div class="inner">
+    <strong id="pending"></strong>
+    <button class="primary" id="save">Appliquer dans le dépôt</button>
+    <button id="discard">Annuler</button>
+    <span class="status" id="save-status"></span>
+  </div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+  const REPO = 'Zufferdi/MAPAEOW', BRANCH = 'main', PATH = 'curation/corrections.json', GH = 'https://api.github.com';
+  const TOKEN_KEY = 'mapaeow_gh_token';
+  // Mise en forme de chaque fichier, identique à celle des scripts Python (diffs propres)
+  const FORMAT = {
+    'curation/article_categories.json': { indent: 2, nl: '' },
+    'cache/translations_en.json': { indent: 1, nl: '', sort: true },
+    'curation/visites.json': { text: true },
+  };
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const getToken = () => { try { return localStorage.getItem(TOKEN_KEY) || ''; } catch (e) { return ''; } };
+  const setToken = v => { try { v ? localStorage.setItem(TOKEN_KEY, v) : localStorage.removeItem(TOKEN_KEY); } catch (e) {} };
+  const b64dec = b64 => { const bin = atob(b64.replace(/\s/g, '')); const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new TextDecoder('utf-8').decode(u); };
+  const ghH = extra => ({ 'X-GitHub-Api-Version': '2022-11-28', Authorization: `Bearer ${getToken()}`, Accept: 'application/vnd.github+json', ...extra });
+  const ghErr = code => new Error({ 401: 'clé GitHub invalide ou expirée.', 403: 'la clé n\'a pas le droit d\'écrire (Contents : Read and write).', 404: 'fichier ou dépôt introuvable avec cette clé.' }[code] || `GitHub a répondu ${code}.`);
+  async function gh(path, opts = {}) {
+    const r = await fetch(GH + path, { cache: 'no-store', credentials: 'omit', ...opts, headers: ghH(opts.body ? { 'Content-Type': 'application/json' } : {}) });
+    if (!r.ok) { const e = ghErr(r.status); e.code = r.status; throw e; }
+    return r.json();
+  }
+  const readFile = async (path, ref) => b64dec((await gh(`/repos/${REPO}/contents/${encodeURI(path)}?ref=${ref}`)).content);
+
+  let doc = null;
+  const decisions = new Map();   // id -> 'accepted' | 'refused' | 'proposed'
+
+  function status(msg, cls) { const s = $('status'); s.textContent = msg || ''; s.className = 'status' + (cls ? ' ' + cls : ''); }
+  const lot = () => (doc.lots[$('f-lot').value] || { proposals: [] }).proposals;
+  const cur = p => decisions.get(p.id) || p.status;
+
+  async function load() {
+    status('Chargement…');
+    try {
+      doc = getToken() ? JSON.parse(await readFile(PATH, BRANCH)) : await fetch('./' + PATH, { cache: 'no-store' }).then(r => r.json());
+    } catch (err) {
+      status('Lecture via GitHub impossible (' + err.message + ') : version publiée affichée.', 'err');
+      doc = await fetch('./' + PATH, { cache: 'no-store' }).then(r => r.json());
+    }
+    const lots = Object.keys(doc.lots || {});
+    const prev = $('f-lot').value;
+    $('f-lot').innerHTML = lots.map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join('');
+    $('f-lot').value = lots.includes(prev) ? prev : lots[lots.length - 1];
+    const cats = [...new Set(lots.flatMap(l => doc.lots[l].proposals.map(p => p.cat)))];
+    $('f-cat').innerHTML = '<option value="">Toutes les catégories</option>' + cats.map(c => `<option>${esc(c)}</option>`).join('');
+    status('');
+    render();
+  }
+
+  function render() {
+    const fs = $('f-status').value, fc = $('f-cat').value, q = $('f-q').value.trim().toLowerCase();
+    const all = lot();
+    const shown = all.filter(p => (!fs || cur(p) === fs) && (!fc || p.cat === fc) &&
+      (!q || [p.title, p.before, p.after, p.why, p.id].join(' ').toLowerCase().includes(q)));
+    const n = s => all.filter(p => cur(p) === s).length;
+    $('counts').textContent = `${n('proposed')} à trancher · ${n('accepted')} acceptées · ${n('refused')} refusées`;
+    let html = '', last = null;
+    shown.forEach(p => {
+      if (p.cat !== last) {
+        last = p.cat;
+        html += `<h3>${esc(p.cat)} <button data-all="accepted" data-cat="${esc(p.cat)}">✓ tout accepter</button><button data-all="refused" data-cat="${esc(p.cat)}">✗ tout refuser</button></h3>`;
+      }
+      const st = cur(p);
+      html += `<div class="prop ${st}${decisions.has(p.id) ? ' changed' : ''}" data-id="${esc(p.id)}">
+        <div class="p-head"><span class="p-title">${esc(p.title)}</span><span class="p-id">${esc(p.id)}</span></div>
+        <div class="diff">
+          <div class="before"><span class="lab">Avant</span>${esc(p.before || '—')}</div>
+          <div class="after"><span class="lab">Après</span>${esc(p.after || '—')}</div>
+        </div>
+        ${p.why ? `<div class="why">Pourquoi : ${esc(p.why)}</div>` : ''}
+        <div class="p-foot">
+          <button class="b-ok ${st === 'accepted' ? 'on' : ''}" data-a="accepted">✓ Accepter</button>
+          <button class="b-no ${st === 'refused' ? 'on' : ''}" data-a="refused">✗ Refuser</button>
+          ${st !== 'proposed' ? '<button data-a="proposed" title="Remettre à trancher">↺</button>' : ''}
+        </div>
+      </div>`;
+    });
+    $('list').innerHTML = html || '<p class="hint">Aucune correction pour ces filtres.</p>';
+    const k = decisions.size;
+    $('savebar').classList.toggle('show', k > 0);
+    $('pending').textContent = `${k} décision${k > 1 ? 's' : ''} non enregistrée${k > 1 ? 's' : ''}`;
+    $('save').disabled = !getToken();
+    $('save').title = getToken() ? '' : 'Ajoutez d\'abord la clé GitHub (en haut de la page)';
+  }
+
+  function decide(id, st) {
+    const p = lot().find(x => x.id === id);
+    st === p.status ? decisions.delete(id) : decisions.set(id, st);
+  }
+  $('list').addEventListener('click', e => {
+    const all = e.target.closest('button[data-all]');
+    if (all) {
+      lot().filter(p => p.cat === all.dataset.cat && (!$('f-status').value || cur(p) === $('f-status').value)).forEach(p => decide(p.id, all.dataset.all));
+      return render();
+    }
+    const b = e.target.closest('button[data-a]'); if (!b) return;
+    decide(b.closest('.prop').dataset.id, b.dataset.a); render();
+  });
+  ['f-lot', 'f-status', 'f-cat'].forEach(id => $(id).addEventListener('change', render));
+  $('f-q').addEventListener('input', render);
+  $('discard').addEventListener('click', () => { if (!decisions.size || confirm('Annuler les décisions non enregistrées ?')) { decisions.clear(); render(); } });
+
+  // ── Application des opérations ─────────────────────────────
+  function walk(root, path) {
+    let node = root;
+    for (const k of path.slice(0, -1)) {
+      const next = (k && typeof k === 'object') ? (Array.isArray(node) ? node.find(x => x && x.id === k.id) : undefined) : node[k];
+      if (next === undefined) { if (typeof k === 'object') throw new Error('élément introuvable : ' + k.id); node[k] = {}; node = node[k]; }
+      else node = next;
+    }
+    return node;
+  }
+  function applyOp(state, op) {
+    if (op.text) {
+      const [a, b] = op.text;
+      const raw = state.raw;
+      if (raw.includes(b) && !raw.includes(a)) return;            // déjà appliquée
+      if (raw.split(a).length !== 2) throw new Error(`texte à remplacer introuvable dans ${op.file}`);
+      state.raw = raw.replace(a, () => b);
+      return;
+    }
+    const parent = walk(state.json, op.path), key = op.path[op.path.length - 1];
+    if (op.del) { Array.isArray(parent) ? parent.splice(key, 1) : delete parent[key]; }
+    else if ('add' in op) { const list = parent[key] || (parent[key] = []); if (!list.includes(op.add)) list.push(op.add); }
+    else parent[key] = op.set;
+  }
+  const sortKeys = v => Array.isArray(v) ? v.map(sortKeys) : (v && typeof v === 'object')
+    ? Object.keys(v).sort().reduce((o, k) => (o[k] = sortKeys(v[k]), o), {}) : v;
+  function serialize(path, state) {
+    const f = FORMAT[path] || { indent: 2, nl: '\n' };
+    if (f.text) return state.raw;
+    return JSON.stringify(f.sort ? sortKeys(state.json) : state.json, null, f.indent) + f.nl;
+  }
+
+  $('save').addEventListener('click', async () => {
+    const s = $('save-status'); s.className = 'status'; s.textContent = 'Application…';
+    $('save').disabled = true;
+    try {
+      for (let attempt = 0; attempt < 2; attempt++) {
+        const ref = await gh(`/repos/${REPO}/git/ref/heads/${BRANCH}`);
+        const head = ref.object.sha;
+        const commit = await gh(`/repos/${REPO}/git/commits/${head}`);
+        // Dernière version des propositions, puis des fichiers visés par les corrections acceptées
+        const cdoc = JSON.parse(await readFile(PATH, head));
+        const props = cdoc.lots[$('f-lot').value].proposals;
+        const accepted = props.filter(p => decisions.get(p.id) === 'accepted' && p.status !== 'accepted');
+        const files = {}, errors = [];
+        for (const path of new Set(accepted.flatMap(p => p.ops.map(o => o.file)))) {
+          const raw = await readFile(path, head);
+          files[path] = FORMAT[path] && FORMAT[path].text ? { raw } : { json: JSON.parse(raw) };
+        }
+        let na = 0, nr = 0;
+        props.forEach(p => {
+          const d = decisions.get(p.id); if (!d) return;
+          if (d === 'accepted' && p.status !== 'accepted') {
+            try { p.ops.forEach(o => applyOp(files[o.file], o)); } catch (err) { errors.push(`${p.id} : ${err.message}`); return; }
+          }
+          p.status = d; p.decided = new Date().toISOString().slice(0, 10);
+          if (d === 'accepted') na++; else if (d === 'refused') nr++;
+        });
+        const tree = Object.entries(files).map(([path, st]) => ({ path, mode: '100644', type: 'blob', content: serialize(path, st) }));
+        tree.push({ path: PATH, mode: '100644', type: 'blob', content: JSON.stringify(cdoc, null, 2) + '\n' });
+        const t = await gh(`/repos/${REPO}/git/trees`, { method: 'POST', body: JSON.stringify({ base_tree: commit.tree.sha, tree }) });
+        const msg = `Corrections ${$('f-lot').value} : ${na} acceptée(s), ${nr} refusée(s) (page de correction)`;
+        const c = await gh(`/repos/${REPO}/git/commits`, { method: 'POST', body: JSON.stringify({ message: msg, tree: t.sha, parents: [head] }) });
+        try {
+          await gh(`/repos/${REPO}/git/refs/heads/${BRANCH}`, { method: 'PATCH', body: JSON.stringify({ sha: c.sha }) });
+        } catch (err) {
+          if (err.code === 422 && attempt === 0) continue;          // quelqu'un a enregistré entre-temps : on recommence
+          throw err;
+        }
+        doc = cdoc; decisions.clear(); render();
+        s.textContent = '';
+        status(`✓ ${na} correction(s) appliquée(s), ${nr} refusée(s). La carte sera mise à jour dans une dizaine de minutes.` +
+          (errors.length ? `\n⚠ Non appliquées (déjà modifiées ailleurs ?) :\n${errors.join('\n')}` : ''), errors.length ? 'err' : 'ok');
+        return;
+      }
+    } catch (err) {
+      s.className = 'status err'; s.textContent = '✗ ' + err.message;
+    } finally { $('save').disabled = !getToken(); }
+  });
+
+  window.addEventListener('beforeunload', e => { if (decisions.size) { e.preventDefault(); e.returnValue = ''; } });
+
+  function showToken() {
+    const t = getToken();
+    $('token-state').textContent = t ? 'Clé présente dans ce navigateur : les décisions peuvent être enregistrées.' : 'Pas de clé : consultation seulement.';
+    $('token-form').open = !t;
+  }
+  $('token-save').addEventListener('click', () => { const v = $('token').value.trim(); if (v) { setToken(v); $('token').value = ''; showToken(); load(); } });
+  $('token-del').addEventListener('click', () => { setToken(''); showToken(); render(); });
+  showToken();
+  load().catch(err => status('✗ ' + err.message, 'err'));
+})();
+</script>
+</body>
+</html>

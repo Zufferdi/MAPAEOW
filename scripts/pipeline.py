@@ -1536,6 +1536,12 @@ def run(refresh_articles: bool, regeocode: bool, min_mentions: int,
             {"key": k, "name": n, "count": c} for k, n, c in cooc_e[:10]
         ]
 
+    # Date de décès (curation, champ « deceased » : AAAA-MM-JJ), affichée dans l'index
+    for key, ent in filtered_entities.items():
+        info = entity_curation.get(key)
+        if isinstance(info, dict) and info.get("deceased"):
+            ent["deceased"] = info["deceased"]
+
     # Écriture data/entities.json
     entities_out = {
         "_meta": {

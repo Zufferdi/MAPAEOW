@@ -2368,3 +2368,5 @@ html.embed .embed-bar:hover { border-color: var(--accent); color: var(--accent);
 a.share-btn { text-decoration: none; }
 .share-btn.report-link { border-style: dashed; }
 .country-page { color: var(--accent); text-decoration: none; text-transform: none; letter-spacing: 0; } .country-page:hover { text-decoration: underline; }
+
+.gold-warn { color: #f2c14e; }

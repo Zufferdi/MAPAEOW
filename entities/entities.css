@@ -412,6 +412,28 @@ main {
   color: var(--text-dim);
   line-height: 1.5;
 }
+.sanction-card-other {
+  margin-top: 6px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--text-faint);
+  line-height: 1.5;
+}
+.sanction-card-other span {
+  display: block;
+  font-family: var(--sans, inherit);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  margin-bottom: 2px;
+}
+.detail-deceased {
+  margin: -4px 0 10px;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text-dim);
+}
+.deceased-mark { color: var(--text-faint); font-weight: 400; }
 .sanction-source {
   margin-top: 8px;
   font-family: var(--mono);

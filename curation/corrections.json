@@ -1,0 +1,3366 @@
+{
+  "_doc": "Propositions de correction à accepter ou refuser dans corriger.html. Une proposition acceptée applique ses opérations (ops) aux fichiers indiqués, en un seul commit.",
+  "lots": {
+    "audit-2026-12": {
+      "proposals": [
+        {
+          "id": "rel-pol-002",
+          "cat": "Relations",
+          "title": "Evgueni Prigojine — controle → Africa Politology",
+          "before": "period : jusqu'en 2023",
+          "after": "period : jusqu'en août 2023",
+          "why": "Jusqu'à la mort de Prigojine (23 août 2023).",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-002"
+                },
+                "period_note"
+              ],
+              "set": "Jusqu'à la mort de Prigojine (23 août 2023)."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-002"
+                },
+                "period"
+              ],
+              "set": "jusqu'en août 2023"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-pol-003",
+          "cat": "Relations",
+          "title": "Africa Politology — associe_a → Groupe Wagner",
+          "before": "type : associe_a · period : jusqu'en 2023",
+          "after": "type : membre_de · period : jusqu'en août 2023",
+          "why": "Branche d'influence de Wagner jusqu'à la mort de Prigojine (août 2023) ; reprise ensuite par le SVR.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-003"
+                },
+                "period_note"
+              ],
+              "set": "Branche d'influence de Wagner jusqu'à la mort de Prigojine (août 2023) ; reprise ensuite par le SVR."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-003"
+                },
+                "type"
+              ],
+              "set": "membre_de"
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-003"
+                },
+                "period"
+              ],
+              "set": "jusqu'en août 2023"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-pol-004",
+          "cat": "Relations",
+          "title": "Sergey Vasilyevich Mashkevich — dirige → Africa Politology",
+          "before": "period : 2024",
+          "after": "period : depuis décembre 2023",
+          "why": "Prend la tête de la structure en décembre 2023, après la reprise par le SVR.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-004"
+                },
+                "period_note"
+              ],
+              "set": "Prend la tête de la structure en décembre 2023, après la reprise par le SVR."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-004"
+                },
+                "period"
+              ],
+              "set": "depuis décembre 2023"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-pol-007",
+          "cat": "Relations",
+          "title": "Dmitry Faddeev — associe_a → Africa Politology",
+          "before": "period : 2023",
+          "after": "period : depuis décembre 2023",
+          "why": "Après la reprise de la structure par le SVR (fin 2023).",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-007"
+                },
+                "period_note"
+              ],
+              "set": "Après la reprise de la structure par le SVR (fin 2023)."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-007"
+                },
+                "period"
+              ],
+              "set": "depuis décembre 2023"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-pol-012",
+          "cat": "Relations",
+          "title": "Écarter : Dina Trumm — finance → Abbas Djuma",
+          "before": "Soboleva, like a woman named Dina Trumm, also makes payments to pro-Russian Telegram accounts, including Russian journalist Abbas Djuma, who had 61,175 followers in August 2024 and was sanctioned by the United States.",
+          "after": "Relation écartée",
+          "why": "Dans la phrase, c'est Soboleva qui rémunère Djuma ; lien déjà couvert par pol-011 (audit).",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-012"
+                },
+                "note_audit"
+              ],
+              "set": "Dans la phrase, c'est Soboleva qui rémunère Djuma ; lien déjà couvert par pol-011 (audit)."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-012"
+                },
+                "doute"
+              ],
+              "set": ""
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-012"
+                },
+                "status"
+              ],
+              "set": "rejected"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-pol-030",
+          "cat": "Relations",
+          "title": "Groupe Wagner — finance → Lengo Songo",
+          "before": "period : depuis 2017",
+          "after": "period : 2017–2023",
+          "why": "Activité documentée de 2017 à 2023.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-030"
+                },
+                "period_note"
+              ],
+              "set": "Activité documentée de 2017 à 2023."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-030"
+                },
+                "period"
+              ],
+              "set": "2017–2023"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-pol-041",
+          "cat": "Relations",
+          "title": "Evgueni Prigojine — finance → Rybar",
+          "before": "period : à l'origine (2018)",
+          "after": "period : 2019 – août 2023",
+          "why": "Africa Politology fonctionne dans l'écosystème Prigojine de 2019 à sa mort (août 2023).",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-041"
+                },
+                "period_note"
+              ],
+              "set": "Africa Politology fonctionne dans l'écosystème Prigojine de 2019 à sa mort (août 2023)."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "pol-041"
+                },
+                "period"
+              ],
+              "set": "2019 – août 2023"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-mdg-012",
+          "cat": "Relations",
+          "title": "Michaël Randrianirina — dirige → CAPSAT",
+          "before": "period : 2025",
+          "after": "period : jusqu'en octobre 2025",
+          "why": "Jusqu'au changement de régime d'octobre 2025.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mdg-012"
+                },
+                "period_note"
+              ],
+              "set": "Jusqu'au changement de régime d'octobre 2025."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mdg-012"
+                },
+                "period"
+              ],
+              "set": "jusqu'en octobre 2025"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-mli-001",
+          "cat": "Relations",
+          "title": "Alghabass Ag Intallah — dirige → Front de libération de l'Azawad (FLA)",
+          "before": "period : 2026",
+          "after": "period : depuis novembre 2024",
+          "why": "Depuis la nomination de novembre 2024.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mli-001"
+                },
+                "period_note"
+              ],
+              "set": "Depuis la nomination de novembre 2024."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mli-001"
+                },
+                "period"
+              ],
+              "set": "depuis novembre 2024"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-mli-002",
+          "cat": "Relations",
+          "title": "Iyad Ag Ghaly — dirige → JNIM",
+          "before": "period : 2026",
+          "after": "period : depuis mars 2017",
+          "why": "Création de l'organisation en mars 2017.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mli-002"
+                },
+                "period_note"
+              ],
+              "set": "Création de l'organisation en mars 2017."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mli-002"
+                },
+                "period"
+              ],
+              "set": "depuis mars 2017"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-mli-013",
+          "cat": "Relations",
+          "title": "Kemi Seba — soutient → Yerewolo Debout sur les remparts",
+          "before": "evidence : Camara, Hari Moussa Maïga, “Retrait des forces françaises du Mali: Le collectif » Yèrèwolo Débout sur les remparts » appelle à un rassemblement demain à la Place de L’Indépendance”, in Abamako.com, January 19 2021, [URL, archive]. 8 [Wikipedia], “Mouvement du 5 Juin - Rassemblement des forces patriotiques”, in Wikipedia.org, [URL, archive]. 9 M.A.D., “Conférence de presse: Yerewolo debout sur les remparts avec…",
+          "after": "evidence : The organisation is supported by Kemi Seba, a prominent pan-African figure who has documented close ties with the Russian government.",
+          "why": "Le passage cité ne parlait pas de Kemi Seba ; remplacé par la phrase du rapport qui établit le soutien.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mli-013"
+                },
+                "evidence"
+              ],
+              "set": "The organisation is supported by Kemi Seba, a prominent pan-African figure who has documented close ties with the Russian government."
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-add-028",
+          "cat": "Relations",
+          "title": "Alexandre Malkevitch — membre_de → Africa Politology",
+          "before": "period : jusqu'en 2023 (époque Prigojine)",
+          "after": "period : jusqu'en août 2023",
+          "why": "Jusqu'à la mort de Prigojine (23 août 2023).",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "add-028"
+                },
+                "period_note"
+              ],
+              "set": "Jusqu'à la mort de Prigojine (23 août 2023)."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "add-028"
+                },
+                "period"
+              ],
+              "set": "jusqu'en août 2023"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-auto-014",
+          "cat": "Relations",
+          "title": "Écarter : Poly Technologies — associe_a → NORINCO",
+          "before": "The arms company Poly Technologies Inc. (保利科技有限公司) was created in 1984 by the People’s Liberation Army to export weapons abroad and create a competitor to NORINCO.",
+          "after": "Relation écartée",
+          "why": "Le passage dit que Poly Technologies a été créée pour concurrencer NORINCO, pas qu'elle lui est associée (audit).",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-014"
+                },
+                "note_audit"
+              ],
+              "set": "Le passage dit que Poly Technologies a été créée pour concurrencer NORINCO, pas qu'elle lui est associée (audit)."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-014"
+                },
+                "doute"
+              ],
+              "set": ""
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-014"
+                },
+                "status"
+              ],
+              "set": "rejected"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-auto-023",
+          "cat": "Relations",
+          "title": "Pavel Grinin — associe_a → Catrosa Reactiv",
+          "before": "type : associe_a",
+          "after": "type : a_cree",
+          "why": "Le passage décrit une création, pas une simple association.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-023"
+                },
+                "period_note"
+              ],
+              "set": "Le passage décrit une création, pas une simple association."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-023"
+                },
+                "type"
+              ],
+              "set": "a_cree"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-auto-024",
+          "cat": "Relations",
+          "title": "Pavel Grinin — associe_a → Lavarsan LLC",
+          "before": "type : associe_a",
+          "after": "type : a_cree",
+          "why": "Le passage décrit une création, pas une simple association.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-024"
+                },
+                "period_note"
+              ],
+              "set": "Le passage décrit une création, pas une simple association."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-024"
+                },
+                "type"
+              ],
+              "set": "a_cree"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-auto-027",
+          "cat": "Relations",
+          "title": "Écarter : Catrosa Reactiv — associe_a → NK Muras",
+          "before": "According to import records, Catrosa Reactiv received one shipment of the sanctioned chemical NMP in 2023 that originated in Spain, but was routed via a Kyrgyz company, NK Muras LLC.",
+          "after": "Relation écartée",
+          "why": "Doublon de auto-028 (Catrosa Reactiv – NK Muras) (audit).",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-027"
+                },
+                "note_audit"
+              ],
+              "set": "Doublon de auto-028 (Catrosa Reactiv – NK Muras) (audit)."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-027"
+                },
+                "doute"
+              ],
+              "set": ""
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-027"
+                },
+                "status"
+              ],
+              "set": "rejected"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-auto-038",
+          "cat": "Relations",
+          "title": "Écarter : Africa Politology — associe_a → Groupe Wagner",
+          "before": "Le terme Africa Politology apparaît via le Trésor Américain en plein effort pour lutter contre le groupe Wagner en Janvier 2023.",
+          "after": "Relation écartée",
+          "why": "Doublon de pol-003 (même paire, même type) ; « 2023 » était la date de désignation OFAC (audit).",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-038"
+                },
+                "note_audit"
+              ],
+              "set": "Doublon de pol-003 (même paire, même type) ; « 2023 » était la date de désignation OFAC (audit)."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-038"
+                },
+                "doute"
+              ],
+              "set": ""
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-038"
+                },
+                "status"
+              ],
+              "set": "rejected"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-auto-064",
+          "cat": "Relations",
+          "title": "Abdelmalek al-Ejri — associe_a → Kremlin",
+          "before": "period : 2022",
+          "after": "period : depuis 2022",
+          "why": "Déplacements à Moscou documentés depuis 2022.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-064"
+                },
+                "period_note"
+              ],
+              "set": "Déplacements à Moscou documentés depuis 2022."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-064"
+                },
+                "period"
+              ],
+              "set": "depuis 2022"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-auto-070",
+          "cat": "Relations",
+          "title": "Ahmed Mohamed Yahya Hamed (« Abu Mahfouz ») — dirige → SCMCHA",
+          "before": "period : 2019",
+          "after": "period : depuis 2019",
+          "why": "À la tête du SCMCHA depuis 2019.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-070"
+                },
+                "period_note"
+              ],
+              "set": "À la tête du SCMCHA depuis 2019."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-070"
+                },
+                "period"
+              ],
+              "set": "depuis 2019"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-auto-071",
+          "cat": "Relations",
+          "title": "Écarter : Ahmed Mohamed Yahya Hamed (« Abu Mahfouz ») — a_cree → SCMCHA",
+          "before": "Ahmed Mohamed Yahya Hamed — Left Photo / Right Photo Ahmed Mohamed Yahya Hamed — photo The Supreme Council for Coordination and Management of Humanitarian Affairs and International Cooperation (SCMCHA), of which he is president, was created in 2019 to replace the National Authority for Management and Coordination of Humanitarian Affairs and Disaster Recovery that he already headed.",
+          "after": "Relation écartée",
+          "why": "Le texte dit qu'il préside le SCMCHA, pas qu'il l'a créé ; auto-070 suffit (audit).",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-071"
+                },
+                "note_audit"
+              ],
+              "set": "Le texte dit qu'il préside le SCMCHA, pas qu'il l'a créé ; auto-070 suffit (audit)."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-071"
+                },
+                "doute"
+              ],
+              "set": ""
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-071"
+                },
+                "status"
+              ],
+              "set": "rejected"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-auto-127",
+          "cat": "Relations",
+          "title": "Groupe Wagner — soutient → Armée nationale libyenne (ANL)",
+          "before": "period : 2018",
+          "after": "period : depuis octobre 2018",
+          "why": "Arrivée des premiers éléments russes auprès de l'ANL en octobre 2018.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-127"
+                },
+                "period_note"
+              ],
+              "set": "Arrivée des premiers éléments russes auprès de l'ANL en octobre 2018."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-127"
+                },
+                "period"
+              ],
+              "set": "depuis octobre 2018"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-auto-128",
+          "cat": "Relations",
+          "title": "Écarter : Groupe Wagner — associe_a → Armée nationale libyenne (ANL)",
+          "before": "The Wagner Group took part in the LNA offensive on Tripoli in April 2019 and suffered casualties and injuries.",
+          "after": "Relation écartée",
+          "why": "Doublon de auto-127 (Wagner soutient l'ANL) (audit).",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-128"
+                },
+                "note_audit"
+              ],
+              "set": "Doublon de auto-127 (Wagner soutient l'ANL) (audit)."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-128"
+                },
+                "doute"
+              ],
+              "set": ""
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-128"
+                },
+                "status"
+              ],
+              "set": "rejected"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-auto-141",
+          "cat": "Relations",
+          "title": "Faustin-Archange Touadéra — associe_a → Mouvement Cœurs unis (MCU)",
+          "before": "type : associe_a · period : 2021",
+          "after": "type : a_cree · period : depuis novembre 2018",
+          "why": "Le MCU est fondé en novembre 2018.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-141"
+                },
+                "period_note"
+              ],
+              "set": "Le MCU est fondé en novembre 2018."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-141"
+                },
+                "type"
+              ],
+              "set": "a_cree"
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "auto-141"
+                },
+                "period"
+              ],
+              "set": "depuis novembre 2018"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-lec-005",
+          "cat": "Relations",
+          "title": "Groupe Wagner — soutient → Forces armées maliennes (FAMa)",
+          "before": "period : févr. 2024",
+          "after": "period : décembre 2021 – juin 2025",
+          "why": "Déploiement de Wagner au Mali de décembre 2021 au retrait annoncé en juin 2025.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "lec-005"
+                },
+                "period_note"
+              ],
+              "set": "Déploiement de Wagner au Mali de décembre 2021 au retrait annoncé en juin 2025."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "lec-005"
+                },
+                "period"
+              ],
+              "set": "décembre 2021 – juin 2025"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-lec-014",
+          "cat": "Relations",
+          "title": "Écarter : Groupe Wagner — associe_a → Forces armées maliennes (FAMa)",
+          "before": "A new large civilian massacre on the occasion of a joint FAMA/Wagner counter-terrorist operation in Mali in September 2022.",
+          "after": "Relation écartée",
+          "why": "Doublon de lec-005 (Wagner soutient les FAMa) (audit).",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "lec-014"
+                },
+                "note_audit"
+              ],
+              "set": "Doublon de lec-005 (Wagner soutient les FAMa) (audit)."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "lec-014"
+                },
+                "doute"
+              ],
+              "set": ""
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "lec-014"
+                },
+                "status"
+              ],
+              "set": "rejected"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-mw-007",
+          "cat": "Relations",
+          "title": "Dmitri Utkin — dirige → Groupe Wagner",
+          "before": "period : depuis 2014",
+          "after": "period : 2014 – août 2023",
+          "why": "Wagner apparaît en 2014 ; Prigojine meurt le 23 août 2023.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mw-007"
+                },
+                "period_note"
+              ],
+              "set": "Wagner apparaît en 2014 ; Prigojine meurt le 23 août 2023."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mw-007"
+                },
+                "period"
+              ],
+              "set": "2014 – août 2023"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-mw-008",
+          "cat": "Relations",
+          "title": "Écarter : Dmitri Utkin — dirige → Concord Management & Consulting",
+          "before": "Ce n’est qu’en 2017 que le lien entre Prigojine et Outkine devient officiel, lorsque la presse russe rapporte que Dmitri Outkine est un cadre de Concord. En effet, […] une personne portant le nom complet d’Outkine est nommée PDG de Concord Management.",
+          "after": "Relation écartée",
+          "why": "Homonymie probable : selon Bellingcat, le Dmitri Utkin de Concord n'est pas le commandant de Wagner (audit).",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mw-008"
+                },
+                "note_audit"
+              ],
+              "set": "Homonymie probable : selon Bellingcat, le Dmitri Utkin de Concord n'est pas le commandant de Wagner (audit)."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mw-008"
+                },
+                "doute"
+              ],
+              "set": ""
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mw-008"
+                },
+                "status"
+              ],
+              "set": "rejected"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-mw-009",
+          "cat": "Relations",
+          "title": "Evgueni Prigojine — dirige → Patriot Media",
+          "before": "period : depuis 2019",
+          "after": "period : 2019 – juin 2023",
+          "why": "Concord / Wagner de 2019 jusqu'à la mutinerie de juin 2023.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mw-009"
+                },
+                "period_note"
+              ],
+              "set": "Concord / Wagner de 2019 jusqu'à la mutinerie de juin 2023."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mw-009"
+                },
+                "period"
+              ],
+              "set": "2019 – juin 2023"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "rel-mw-010",
+          "cat": "Relations",
+          "title": "Evgueni Zoubarev — dirige → Patriot Media",
+          "before": "period : 2023",
+          "after": "period : jusqu'en juin 2023",
+          "why": "Jusqu'à la mutinerie de juin 2023.",
+          "ops": [
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mw-010"
+                },
+                "period_note"
+              ],
+              "set": "Jusqu'à la mutinerie de juin 2023."
+            },
+            {
+              "file": "curation/relations.json",
+              "path": [
+                "relations",
+                {
+                  "id": "mw-010"
+                },
+                "period"
+              ],
+              "set": "jusqu'en juin 2023"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-wagner group",
+          "cat": "Entités",
+          "title": "Groupe Wagner",
+          "before": "Groupe paramilitaire russe fondé par Yevgeny Prigojine, actif en Syrie, Libye, Mali, Centrafrique, Soudan, Ukraine. Officiellement dissous après la mort de Prigojine en 2023, ses éléments ont été réorganisés sous l'Africa Corps.",
+          "after": "Groupe paramilitaire russe fondé par Evgueni Prigojine, actif en Syrie, en Libye, au Mali, en Centrafrique, au Soudan et en Ukraine. Après la mutinerie et la mort de Prigojine en 2023, ses activités africaines sont reprises en grande partie par l'Africa Corps ; il quitte le Mali en juin 2025 mais reste présent en Centrafrique.",
+          "why": "Wagner n'a jamais été « officiellement dissous » ; il a quitté le Mali en juin 2025 et reste en Centrafrique.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "wagner group",
+                "notes"
+              ],
+              "set": "Groupe paramilitaire russe fondé par Evgueni Prigojine, actif en Syrie, en Libye, au Mali, en Centrafrique, au Soudan et en Ukraine. Après la mutinerie et la mort de Prigojine en 2023, ses activités africaines sont reprises en grande partie par l'Africa Corps ; il quitte le Mali en juin 2025 mais reste présent en Centrafrique."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "wagner group"
+              ],
+              "set": {
+                "en": "Russian paramilitary group founded by Yevgeny Prigozhin, active in Syria, Libya, Mali, the Central African Republic, Sudan and Ukraine. After Prigozhin's mutiny and death in 2023, most of its African operations were taken over by Africa Corps; it left Mali in June 2025 but remains present in the Central African Republic.",
+                "fr": "Groupe paramilitaire russe fondé par Evgueni Prigojine, actif en Syrie, en Libye, au Mali, en Centrafrique, au Soudan et en Ukraine. Après la mutinerie et la mort de Prigojine en 2023, ses activités africaines sont reprises en grande partie par l'Africa Corps ; il quitte le Mali en juin 2025 mais reste présent en Centrafrique."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-evgeny prigozhin",
+          "cat": "Entités",
+          "title": "Evgueni Prigojine : date de décès",
+          "before": "",
+          "after": "date de décès : 2023-08-23",
+          "why": "Affiche † et la date de décès dans l'index.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgeny prigozhin",
+                "deceased"
+              ],
+              "set": "2023-08-23"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-africa corps",
+          "cat": "Entités",
+          "title": "Africa Corps",
+          "before": "Force paramilitaire russe créée fin 2023 sous la tutelle du ministère de la Défense et du GRU pour reprendre les opérations africaines de Wagner (Mali, Burkina Faso, Niger, Centrafrique, Libye).",
+          "after": "Force expéditionnaire russe créée fin 2023 sous la tutelle du ministère de la Défense et du GRU pour reprendre les opérations africaines de Wagner (Mali, Burkina Faso, Niger, Centrafrique, Libye). Sanctionnée par le Royaume-Uni en novembre 2024.",
+          "why": "Précision : sanction britannique de novembre 2024 ; « force expéditionnaire » plutôt que paramilitaire.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "africa corps",
+                "notes"
+              ],
+              "set": "Force expéditionnaire russe créée fin 2023 sous la tutelle du ministère de la Défense et du GRU pour reprendre les opérations africaines de Wagner (Mali, Burkina Faso, Niger, Centrafrique, Libye). Sanctionnée par le Royaume-Uni en novembre 2024."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "africa corps"
+              ],
+              "set": {
+                "en": "Russian expeditionary force created in late 2023 under the Ministry of Defence and the GRU to take over Wagner's African operations (Mali, Burkina Faso, Niger, Central African Republic, Libya). Sanctioned by the United Kingdom in November 2024.",
+                "fr": "Force expéditionnaire russe créée fin 2023 sous la tutelle du ministère de la Défense et du GRU pour reprendre les opérations africaines de Wagner (Mali, Burkina Faso, Niger, Centrafrique, Libye). Sanctionnée par le Royaume-Uni en novembre 2024."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-africa politology",
+          "cat": "Entités",
+          "title": "Africa Politology",
+          "before": "Société écran liée à l'écosystème Prigojine / Concord, active en Centrafrique et au Mali pour des opérations d'influence.",
+          "after": "Structure d'influence née dans l'écosystème Prigojine, active en Centrafrique, au Mali et dans une trentaine de pays ; passée sous le contrôle du SVR après 2023. Sanctionnée par le Trésor américain.",
+          "why": "Passée sous contrôle du SVR après 2023 et active dans une trentaine de pays ; sanction OFAC.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "africa politology",
+                "notes"
+              ],
+              "set": "Structure d'influence née dans l'écosystème Prigojine, active en Centrafrique, au Mali et dans une trentaine de pays ; passée sous le contrôle du SVR après 2023. Sanctionnée par le Trésor américain."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "africa politology"
+              ],
+              "set": {
+                "en": "Influence structure born in the Prigozhin ecosystem, active in the Central African Republic, Mali and some thirty countries; placed under SVR control after 2023. Sanctioned by the US Treasury.",
+                "fr": "Structure d'influence née dans l'écosystème Prigojine, active en Centrafrique, au Mali et dans une trentaine de pays ; passée sous le contrôle du SVR après 2023. Sanctionnée par le Trésor américain."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-assimi goita",
+          "cat": "Entités",
+          "title": "Assimi Goïta",
+          "before": "Chef de la junte militaire malienne issue du coup d'État de 2020, président de la transition.",
+          "after": "Chef de la junte militaire malienne issue du coup d'État de 2020, président de la transition ; cumule le portefeuille de la Défense depuis avril 2026.",
+          "why": "Cumule la Défense depuis la mort de Sadio Camara (avril 2026).",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "assimi goita",
+                "notes"
+              ],
+              "set": "Chef de la junte militaire malienne issue du coup d'État de 2020, président de la transition ; cumule le portefeuille de la Défense depuis avril 2026."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "assimi goita"
+              ],
+              "set": {
+                "en": "Head of the Malian military junta that came out of the 2020 coup, transition president; has also held the Defence portfolio since April 2026.",
+                "fr": "Chef de la junte militaire malienne issue du coup d'État de 2020, président de la transition ; cumule le portefeuille de la Défense depuis avril 2026."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-haftar",
+          "cat": "Entités",
+          "title": "Khalifa Haftar",
+          "before": "Maréchal libyen, commandant de l'Armée nationale libyenne (LNA) basée en Cyrénaïque, allié des forces russes en Libye.",
+          "after": "Maréchal libyen, commandant de l'Armée nationale libyenne (ANL) basée en Cyrénaïque, allié des forces russes en Libye ; délègue progressivement le commandement à son fils Saddam depuis 2025.",
+          "why": "Abréviation française (ANL) et passage progressif du commandement à son fils.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "haftar",
+                "notes"
+              ],
+              "set": "Maréchal libyen, commandant de l'Armée nationale libyenne (ANL) basée en Cyrénaïque, allié des forces russes en Libye ; délègue progressivement le commandement à son fils Saddam depuis 2025."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "haftar"
+              ],
+              "set": {
+                "en": "Libyan field marshal, commander of the Libyan National Army (LNA) based in Cyrenaica, ally of the Russian forces in Libya; has been gradually handing command to his son Saddam since 2025.",
+                "fr": "Maréchal libyen, commandant de l'Armée nationale libyenne (ANL) basée en Cyrénaïque, allié des forces russes en Libye ; délègue progressivement le commandement à son fils Saddam depuis 2025."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-dimitri sytyi",
+          "cat": "Entités",
+          "title": "Dimitri Sytyi",
+          "before": "Cadre de l'écosystème Prigojine en Centrafrique, responsable d'Africa Politology et de la Russian House à Bangui.",
+          "after": "Cadre historique de l'écosystème Wagner en Centrafrique, directeur de la Maison russe de Bangui ; sanctionné par l'UE, le Royaume-Uni et les États-Unis.",
+          "why": "Il dirige la Maison russe de Bangui ; le lien direct avec Africa Politology n'est pas établi par les enquêtes.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dimitri sytyi",
+                "notes"
+              ],
+              "set": "Cadre historique de l'écosystème Wagner en Centrafrique, directeur de la Maison russe de Bangui ; sanctionné par l'UE, le Royaume-Uni et les États-Unis."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "dimitri sytyi"
+              ],
+              "set": {
+                "en": "Long-standing figure of the Wagner ecosystem in the Central African Republic, director of the Russian House in Bangui; sanctioned by the EU, the United Kingdom and the United States.",
+                "fr": "Cadre historique de l'écosystème Wagner en Centrafrique, directeur de la Maison russe de Bangui ; sanctionné par l'UE, le Royaume-Uni et les États-Unis."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-kemi seba",
+          "cat": "Entités",
+          "title": "Kemi Seba",
+          "before": "Activiste panafricaniste pro-russe, conseiller de plusieurs juntes ouest-africaines, basé à Moscou depuis 2024.",
+          "after": "Activiste panafricaniste pro-russe, proche de plusieurs juntes ouest-africaines ; déchu de la nationalité française en 2024, visé par un mandat d'arrêt du Bénin (décembre 2025) et arrêté en Afrique du Sud en avril 2026.",
+          "why": "Il n'est pas « basé à Moscou » ; faits récents : nationalité retirée (2024), mandat béninois (déc. 2025), arrestation à Pretoria (avr. 2026).",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "kemi seba",
+                "notes"
+              ],
+              "set": "Activiste panafricaniste pro-russe, proche de plusieurs juntes ouest-africaines ; déchu de la nationalité française en 2024, visé par un mandat d'arrêt du Bénin (décembre 2025) et arrêté en Afrique du Sud en avril 2026."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "kemi seba"
+              ],
+              "set": {
+                "en": "Pro-Russian pan-Africanist activist close to several West African juntas; stripped of French nationality in 2024, targeted by a Beninese arrest warrant (December 2025) and arrested in South Africa in April 2026.",
+                "fr": "Activiste panafricaniste pro-russe, proche de plusieurs juntes ouest-africaines ; déchu de la nationalité française en 2024, visé par un mandat d'arrêt du Bénin (décembre 2025) et arrêté en Afrique du Sud en avril 2026."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-rybar",
+          "cat": "Entités",
+          "title": "Rybar",
+          "before": "Chaîne Telegram pro-russe d'analyses militaires (700 000+ abonnés). Reflète et amplifie les positions du ministère de la Défense et des forces Wagner.",
+          "after": "Chaîne Telegram pro-russe d'analyses militaires, qui reflète et amplifie les positions du ministère de la Défense et des forces Wagner ; sanctionnée par le Royaume-Uni.",
+          "why": "Le nombre d'abonnés n'était pas daté ; ajout de la sanction britannique.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "rybar",
+                "notes"
+              ],
+              "set": "Chaîne Telegram pro-russe d'analyses militaires, qui reflète et amplifie les positions du ministère de la Défense et des forces Wagner ; sanctionnée par le Royaume-Uni."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "rybar"
+              ],
+              "set": {
+                "en": "Pro-Russian Telegram channel of military analysis that mirrors and amplifies the positions of the Ministry of Defence and the Wagner forces; sanctioned by the United Kingdom.",
+                "fr": "Chaîne Telegram pro-russe d'analyses militaires, qui reflète et amplifie les positions du ministère de la Défense et des forces Wagner ; sanctionnée par le Royaume-Uni."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-fla",
+          "cat": "Entités",
+          "title": "Front de libération de l'Azawad (FLA)",
+          "before": "Coalition séparatiste touarègue du nord du Mali, dirigée par Alghabass Ag Intallah, en conflit ouvert avec la junte et ses partenaires russes ; elle inflige à Wagner la défaite de Tin Zaouatine (juillet 2024) et mène avec le JNIM les attaques d'avril 2026.",
+          "after": "Coalition séparatiste touarègue du nord du Mali, dirigée par Alghabass Ag Intallah, issue en novembre 2024 du CSP-DPA, qui avait infligé à Wagner la défaite de Tin Zaouatine (juillet 2024) ; mène avec le JNIM les attaques d'avril 2026.",
+          "why": "Le FLA est créé en novembre 2024 ; la bataille de Tinzaouaten (juillet 2024) est le fait du CSP-DPA dont il est issu.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "fla",
+                "notes"
+              ],
+              "set": "Coalition séparatiste touarègue du nord du Mali, dirigée par Alghabass Ag Intallah, issue en novembre 2024 du CSP-DPA, qui avait infligé à Wagner la défaite de Tin Zaouatine (juillet 2024) ; mène avec le JNIM les attaques d'avril 2026."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "fla"
+              ],
+              "set": {
+                "en": "Tuareg separatist coalition in northern Mali led by Alghabass Ag Intallah, formed in November 2024 out of the CSP-DPA, which had inflicted the Tinzaouaten defeat on Wagner (July 2024); led the April 2026 attacks together with JNIM.",
+                "fr": "Coalition séparatiste touarègue du nord du Mali, dirigée par Alghabass Ag Intallah, issue en novembre 2024 du CSP-DPA, qui avait infligé à Wagner la défaite de Tin Zaouatine (juillet 2024) ; mène avec le JNIM les attaques d'avril 2026."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-valery chekalov",
+          "cat": "Entités",
+          "title": "Valery Chekalov : date de décès",
+          "before": "",
+          "after": "date de décès : 2023-08-23",
+          "why": "Affiche † et la date de décès dans l'index.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "valery chekalov",
+                "deceased"
+              ],
+              "set": "2023-08-23"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-ivan maslov",
+          "cat": "Entités",
+          "title": "Ivan Maslov",
+          "before": "Commandant de Wagner au Mali à partir de 2021 ; sanctionné par l'UE (février 2023) et par le Trésor américain (2023).",
+          "after": "Commandant de Wagner au Mali à partir de 2021 ; sanctionné par l'UE (2023, puis 2025), le Royaume-Uni et les États-Unis.",
+          "why": "Listes complètes : UE, Royaume-Uni, États-Unis.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "ivan maslov",
+                "notes"
+              ],
+              "set": "Commandant de Wagner au Mali à partir de 2021 ; sanctionné par l'UE (2023, puis 2025), le Royaume-Uni et les États-Unis."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "ivan maslov"
+              ],
+              "set": {
+                "en": "Wagner commander in Mali from 2021; sanctioned by the EU (2023, then 2025), the United Kingdom and the United States.",
+                "fr": "Commandant de Wagner au Mali à partir de 2021 ; sanctionné par l'UE (2023, puis 2025), le Royaume-Uni et les États-Unis."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-mikhail potepkin",
+          "cat": "Entités",
+          "title": "Mikhail Potepkin",
+          "before": "Cadre Wagner / Prigojine au Soudan, géré M-Invest pour les opérations aurifères.",
+          "after": "Cadre de l'écosystème Wagner / Prigojine au Soudan, a dirigé sur place M-Invest et Meroe Gold pour les opérations aurifères ; sanctionné par l'UE, le Royaume-Uni et les États-Unis.",
+          "why": "Il a dirigé M-Invest / Meroe Gold sur place ; la détention à 99 % n'est pas établie.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "mikhail potepkin",
+                "notes"
+              ],
+              "set": "Cadre de l'écosystème Wagner / Prigojine au Soudan, a dirigé sur place M-Invest et Meroe Gold pour les opérations aurifères ; sanctionné par l'UE, le Royaume-Uni et les États-Unis."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "mikhail potepkin"
+              ],
+              "set": {
+                "en": "Figure of the Wagner / Prigozhin ecosystem in Sudan, ran M-Invest and Meroe Gold locally for the gold operations; sanctioned by the EU, the United Kingdom and the United States.",
+                "fr": "Cadre de l'écosystème Wagner / Prigojine au Soudan, a dirigé sur place M-Invest et Meroe Gold pour les opérations aurifères ; sanctionné par l'UE, le Royaume-Uni et les États-Unis."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-evgeny primakov",
+          "cat": "Entités",
+          "title": "Evgueni Primakov",
+          "before": "Petit-fils de l'ancien Premier ministre russe Evgueni Primakov ; a dirigé Rossotrudnichestvo à partir de 2020 (présenté comme ancien chef de l'agence par l'UE en septembre 2026).",
+          "after": "Petit-fils de l'ancien Premier ministre Evgueni Primakov ; a dirigé Rossotrudnichestvo de 2020 à son limogeage en avril 2026.",
+          "why": "Limogé en avril 2026.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgeny primakov",
+                "notes"
+              ],
+              "set": "Petit-fils de l'ancien Premier ministre Evgueni Primakov ; a dirigé Rossotrudnichestvo de 2020 à son limogeage en avril 2026."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "evgeny primakov"
+              ],
+              "set": {
+                "en": "Grandson of former Prime Minister Yevgeny Primakov; headed Rossotrudnichestvo from 2020 until his dismissal in April 2026.",
+                "fr": "Petit-fils de l'ancien Premier ministre Evgueni Primakov ; a dirigé Rossotrudnichestvo de 2020 à son limogeage en avril 2026."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-patriot media",
+          "cat": "Entités",
+          "title": "Patriot Media",
+          "before": "Holding média de Yevgeny Prigojine, regroupant RIA FAN ('Federal News Agency') et plusieurs sites de désinformation. Fermé après la mort de Prigojine en 2023.",
+          "after": "Holding média d'Evgueni Prigojine, regroupant RIA FAN (Agence fédérale d'information) et plusieurs sites de désinformation ; sa dissolution a été annoncée le 30 juin 2023, après la mutinerie.",
+          "why": "La dissolution a été annoncée le 30 juin 2023, après la mutinerie, et non après la mort de Prigojine.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "patriot media",
+                "notes"
+              ],
+              "set": "Holding média d'Evgueni Prigojine, regroupant RIA FAN (Agence fédérale d'information) et plusieurs sites de désinformation ; sa dissolution a été annoncée le 30 juin 2023, après la mutinerie."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "patriot media"
+              ],
+              "set": {
+                "en": "Yevgeny Prigozhin's media holding, which grouped RIA FAN (Federal News Agency) and several disinformation sites; its dissolution was announced on 30 June 2023, after the mutiny.",
+                "fr": "Holding média d'Evgueni Prigojine, regroupant RIA FAN (Agence fédérale d'information) et plusieurs sites de désinformation ; sa dissolution a été annoncée le 30 juin 2023, après la mutinerie."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-sana news",
+          "cat": "Entités",
+          "title": "SANA News",
+          "before": "Agence de presse officielle syrienne (Syrian Arab News Agency), propriété de l'État, principal canal de communication du régime Assad.",
+          "after": "Agence de presse officielle syrienne (Syrian Arab News Agency), propriété de l'État, principal canal de communication du régime Assad jusqu'à sa chute en décembre 2024.",
+          "why": "Le régime Assad est tombé en décembre 2024.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "sana news",
+                "notes"
+              ],
+              "set": "Agence de presse officielle syrienne (Syrian Arab News Agency), propriété de l'État, principal canal de communication du régime Assad jusqu'à sa chute en décembre 2024."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "sana news"
+              ],
+              "set": {
+                "en": "Syria's official news agency (Syrian Arab News Agency), state-owned, the main communication channel of the Assad regime until its fall in December 2024.",
+                "fr": "Agence de presse officielle syrienne (Syrian Arab News Agency), propriété de l'État, principal canal de communication du régime Assad jusqu'à sa chute en décembre 2024."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-boris titov",
+          "cat": "Entités",
+          "title": "Boris Titov",
+          "before": "Ombudsman des entrepreneurs russes auprès du Kremlin, lien entre milieux d'affaires russes et coopération économique avec les juntes africaines.",
+          "after": "Ombudsman des entrepreneurs russes auprès du Kremlin de 2012 à 2024, puis représentant spécial ; à la tête du comité d'amitié russo-chinois, il reçoit Xu Niansha en 2015.",
+          "why": "Ombudsman de 2012 à 2024 seulement.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "boris titov",
+                "notes"
+              ],
+              "set": "Ombudsman des entrepreneurs russes auprès du Kremlin de 2012 à 2024, puis représentant spécial ; à la tête du comité d'amitié russo-chinois, il reçoit Xu Niansha en 2015."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "boris titov"
+              ],
+              "set": {
+                "en": "Kremlin business ombudsman from 2012 to 2024, then special representative; as head of the Russian-Chinese friendship committee he received Xu Niansha in 2015.",
+                "fr": "Ombudsman des entrepreneurs russes auprès du Kremlin de 2012 à 2024, puis représentant spécial ; à la tête du comité d'amitié russo-chinois, il reçoit Xu Niansha en 2015."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-oleg deripaska",
+          "cat": "Entités",
+          "title": "Oleg Deripaska",
+          "before": "Oligarque russe, propriétaire de Rusal et En+. Sanctionné par l'OFAC en 2018, identifié dans plusieurs montages liés à Wagner et aux opérations d'influence russes.",
+          "after": "Oligarque russe, fondateur de Rusal et d'En+ (participation réduite en 2019) ; sanctionné par l'OFAC en 2018 ; présenté comme financeur présumé de la SMP Redut.",
+          "why": "Participation dans En+ réduite en 2019 ; le lien à Wagner n'est pas établi, celui à Redut est présenté comme présumé.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "oleg deripaska",
+                "notes"
+              ],
+              "set": "Oligarque russe, fondateur de Rusal et d'En+ (participation réduite en 2019) ; sanctionné par l'OFAC en 2018 ; présenté comme financeur présumé de la SMP Redut."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "oleg deripaska"
+              ],
+              "set": {
+                "en": "Russian oligarch, founder of Rusal and En+ (stake reduced in 2019); sanctioned by OFAC in 2018; presented as the alleged financier of the Redut private military company.",
+                "fr": "Oligarque russe, fondateur de Rusal et d'En+ (participation réduite en 2019) ; sanctionné par l'OFAC en 2018 ; présenté comme financeur présumé de la SMP Redut."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-abdourahamane tchiani",
+          "cat": "Entités",
+          "title": "Abdourahamane Tchiani",
+          "before": "Général nigérien, chef de la junte militaire issue du coup d'État du 26 juillet 2023, président du Conseil National pour la Sauvegarde de la Patrie (CNSP).",
+          "after": "Général nigérien, chef de la junte issue du coup d'État du 26 juillet 2023 (CNSP), investi président de la transition le 26 mars 2025.",
+          "why": "Investi président de la transition le 26 mars 2025.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "abdourahamane tchiani",
+                "notes"
+              ],
+              "set": "Général nigérien, chef de la junte issue du coup d'État du 26 juillet 2023 (CNSP), investi président de la transition le 26 mars 2025."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "abdourahamane tchiani"
+              ],
+              "set": {
+                "en": "Nigerien general, head of the junta that came out of the 26 July 2023 coup (CNSP), sworn in as transition president on 26 March 2025.",
+                "fr": "Général nigérien, chef de la junte issue du coup d'État du 26 juillet 2023 (CNSP), investi président de la transition le 26 mars 2025."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-abbas djuma",
+          "cat": "Entités",
+          "title": "Abbas Djuma",
+          "before": "Journaliste russe active sur Telegram (61 000 abonnés en août 2024), rémunérée par Africa Politology selon les archives internes ; sanctionnée par les États-Unis.",
+          "after": "Journaliste russe actif sur Telegram (61 000 abonnés en août 2024), rémunéré par Africa Politology selon les archives internes ; sanctionné par les États-Unis.",
+          "why": "Accords au masculin.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "abbas djuma",
+                "notes"
+              ],
+              "set": "Journaliste russe actif sur Telegram (61 000 abonnés en août 2024), rémunéré par Africa Politology selon les archives internes ; sanctionné par les États-Unis."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "abbas djuma"
+              ],
+              "set": {
+                "en": "Russian journalist active on Telegram (61,000 subscribers in August 2024), paid by Africa Politology according to internal archives; sanctioned by the United States.",
+                "fr": "Journaliste russe actif sur Telegram (61 000 abonnés en août 2024), rémunéré par Africa Politology selon les archives internes ; sanctionné par les États-Unis."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-evgenya pavlova",
+          "cat": "Entités",
+          "title": "Retirer de l'index : Evgenya Pavlova",
+          "before": "Épouse de Denis Pavlov (née Merinova), a travaillé avec lui à Genève et occupé des fonctions administratives au sein de l'unité 35690 du FSB selon des bases de données russes.",
+          "after": "Entité retirée de l'index public",
+          "why": "Membre de la famille d'un acteur : retrait de l'index (règle du projet).",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgenya pavlova",
+                "keep"
+              ],
+              "set": false
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgenya pavlova",
+                "note_retrait"
+              ],
+              "set": "Retiré de l'index public après l'audit : particulier (épouse de Denis Pavlov)."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "evgenya pavlova"
+              ],
+              "del": true
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-independent patriots for change",
+          "cat": "Entités",
+          "title": "Independent Patriots for Change",
+          "before": "Parti d'opposition zambien, visé par une allégation de financement britannique diffusée dans le cadre des opérations d'influence étudiées : cité comme cible.",
+          "after": "Parti d'opposition namibien, visé par une allégation de financement britannique diffusée dans le cadre des opérations d'influence étudiées : cité comme cible.",
+          "why": "Parti namibien, pas zambien.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "independent patriots for change",
+                "notes"
+              ],
+              "set": "Parti d'opposition namibien, visé par une allégation de financement britannique diffusée dans le cadre des opérations d'influence étudiées : cité comme cible."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "independent patriots for change"
+              ],
+              "set": {
+                "en": "Namibian opposition party, targeted by an allegation of British funding spread as part of the influence operations studied: cited as a target.",
+                "fr": "Parti d'opposition namibien, visé par une allégation de financement britannique diffusée dans le cadre des opérations d'influence étudiées : cité comme cible."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-maxim kukol",
+          "cat": "Entités",
+          "title": "Maxim Kukol",
+          "before": "Militaire russe de 28 ans identifié derrière le compte « Arkan », dans l'enquête sur le redéploiement d'Africa Corps en Méditerranée.",
+          "after": "Militaire russe identifié derrière le compte « Arkan », dans l'enquête sur le redéploiement d'Africa Corps en Méditerranée.",
+          "why": "Retrait de l'âge : détail personnel sans utilité pour l'enquête.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "maxim kukol",
+                "notes"
+              ],
+              "set": "Militaire russe identifié derrière le compte « Arkan », dans l'enquête sur le redéploiement d'Africa Corps en Méditerranée."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "maxim kukol"
+              ],
+              "set": {
+                "en": "Russian serviceman identified behind the “Arkan” account, in the investigation into the redeployment of Africa Corps to the Mediterranean.",
+                "fr": "Militaire russe identifié derrière le compte « Arkan », dans l'enquête sur le redéploiement d'Africa Corps en Méditerranée."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-bienvenu zokoué",
+          "cat": "Entités",
+          "title": "Bienvenu Zokoué",
+          "before": "Directeur général de la police centrafricaine, interlocuteur régulier de Vitali Perfilev selon Jeune Afrique.",
+          "after": "Ancien directeur général de la police centrafricaine, interlocuteur régulier de Vitali Perfilev selon Jeune Afrique ; ministre de l'Intérieur en 2026.",
+          "why": "Devenu ministre de l'Intérieur en 2026.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "bienvenu zokoué",
+                "notes"
+              ],
+              "set": "Ancien directeur général de la police centrafricaine, interlocuteur régulier de Vitali Perfilev selon Jeune Afrique ; ministre de l'Intérieur en 2026."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "bienvenu zokoué"
+              ],
+              "set": {
+                "en": "Former director general of the Central African police, a regular contact of Vitaly Perfilev according to Jeune Afrique; Minister of the Interior in 2026.",
+                "fr": "Ancien directeur général de la police centrafricaine, interlocuteur régulier de Vitali Perfilev selon Jeune Afrique ; ministre de l'Intérieur en 2026."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-anastasie naneth yakoïma",
+          "cat": "Entités",
+          "title": "Retirer de l'index : Anastasie Naneth Yakoïma",
+          "before": "Directrice d'une société enregistrée le même jour que Diamville au registre centrafricain (mars 2019).",
+          "after": "Entité retirée de l'index public",
+          "why": "Particulier sans rôle public établi : retrait de l'index (règle du projet).",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "anastasie naneth yakoïma",
+                "keep"
+              ],
+              "set": false
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "anastasie naneth yakoïma",
+                "note_retrait"
+              ],
+              "set": "Retiré de l'index public après l'audit : particulier (seul lien : une société enregistrée le même jour que Diamville)."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "anastasie naneth yakoïma"
+              ],
+              "del": true
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-ahoua don mello",
+          "cat": "Entités",
+          "title": "Ahoua Don Mello",
+          "before": "Personnalité politique ivoirienne proche de Laurent Gbagbo, présentée comme vice-président des BRICS, soutien de réseaux pro-russes en Côte d'Ivoire.",
+          "after": "Personnalité politique ivoirienne, longtemps proche de Laurent Gbagbo (démis de ses fonctions au PPA-CI en juillet 2025), présentée comme vice-président des BRICS, soutien de réseaux pro-russes en Côte d'Ivoire.",
+          "why": "Écarté du PPA-CI en juillet 2025.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "ahoua don mello",
+                "notes"
+              ],
+              "set": "Personnalité politique ivoirienne, longtemps proche de Laurent Gbagbo (démis de ses fonctions au PPA-CI en juillet 2025), présentée comme vice-président des BRICS, soutien de réseaux pro-russes en Côte d'Ivoire."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "ahoua don mello"
+              ],
+              "set": {
+                "en": "Ivorian politician, long close to Laurent Gbagbo (removed from his PPA-CI posts in July 2025), presented as a BRICS vice-president, supporter of pro-Russian networks in Côte d'Ivoire.",
+                "fr": "Personnalité politique ivoirienne, longtemps proche de Laurent Gbagbo (démis de ses fonctions au PPA-CI en juillet 2025), présentée comme vice-président des BRICS, soutien de réseaux pro-russes en Côte d'Ivoire."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-elena branson",
+          "cat": "Entités",
+          "title": "Elena Branson",
+          "before": "Russo-Américaine, fondatrice du réseau de compatriotes dont la branche américaine a fermé en 2021 ; accusée par le FBI en 2022 de travailler pour le GRU.",
+          "after": "Russo-Américaine, fondatrice du réseau de compatriotes dont la branche américaine a fermé en 2021 ; inculpée en mars 2022 aux États-Unis comme agente non déclarée du gouvernement russe (le rapport AEOW évoque le GRU).",
+          "why": "Inculpation du DOJ : agente non déclarée du gouvernement russe (le GRU vient du rapport AEOW).",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "elena branson",
+                "notes"
+              ],
+              "set": "Russo-Américaine, fondatrice du réseau de compatriotes dont la branche américaine a fermé en 2021 ; inculpée en mars 2022 aux États-Unis comme agente non déclarée du gouvernement russe (le rapport AEOW évoque le GRU)."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "elena branson"
+              ],
+              "set": {
+                "en": "Russian-American founder of the compatriots network whose US branch closed in 2021; charged in the United States in March 2022 as an undeclared agent of the Russian government (the AEOW report mentions the GRU).",
+                "fr": "Russo-Américaine, fondatrice du réseau de compatriotes dont la branche américaine a fermé en 2021 ; inculpée en mars 2022 aux États-Unis comme agente non déclarée du gouvernement russe (le rapport AEOW évoque le GRU)."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-groupe panafricain",
+          "cat": "Entités",
+          "title": "GPCI (Groupe panafricain pour le commerce et l'investissement)",
+          "before": "Important réseau d'influence médiatique russe en Afrique identifié par AEOW en février 2023 (sites coordonnés, mêmes adresses IP).",
+          "after": "Groupe panafricain pour le commerce et l'investissement (GPCI), réseau d'influence médiatique pro-russe dirigé par Harouna Douamba, identifié par AEOW en février 2023 (sites coordonnés, mêmes adresses IP) ; sanctionné par l'UE.",
+          "why": "Nom complet (GPCI), dirigeant et sanction de l'UE ; corrige la version anglaise « Pan-African group: Important… ».",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "groupe panafricain",
+                "notes"
+              ],
+              "set": "Groupe panafricain pour le commerce et l'investissement (GPCI), réseau d'influence médiatique pro-russe dirigé par Harouna Douamba, identifié par AEOW en février 2023 (sites coordonnés, mêmes adresses IP) ; sanctionné par l'UE."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "groupe panafricain"
+              ],
+              "set": {
+                "en": "Pan-African Group for Trade and Investment (GPCI), a pro-Russian media influence network led by Harouna Douamba, identified by AEOW in February 2023 (coordinated sites, same IP addresses); sanctioned by the EU.",
+                "fr": "Groupe panafricain pour le commerce et l'investissement (GPCI), réseau d'influence médiatique pro-russe dirigé par Harouna Douamba, identifié par AEOW en février 2023 (sites coordonnés, mêmes adresses IP) ; sanctionné par l'UE."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-saddam haftar",
+          "cat": "Entités",
+          "title": "Saddam Haftar",
+          "before": "Fils du maréchal Khalifa Haftar, commandant d'une partie des forces de l'Armée nationale libyenne, partenaire de la présence russe.",
+          "after": "Fils du maréchal Khalifa Haftar ; nommé commandant en chef adjoint de l'Armée nationale libyenne en août 2025, il en devient la figure de commandement ; partenaire de la présence russe.",
+          "why": "Nommé commandant en chef adjoint de l'ANL en août 2025.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "saddam haftar",
+                "notes"
+              ],
+              "set": "Fils du maréchal Khalifa Haftar ; nommé commandant en chef adjoint de l'Armée nationale libyenne en août 2025, il en devient la figure de commandement ; partenaire de la présence russe."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "saddam haftar"
+              ],
+              "set": {
+                "en": "Son of Field Marshal Khalifa Haftar; appointed deputy commander-in-chief of the Libyan National Army in August 2025, he has become its leading commander; partner of the Russian presence.",
+                "fr": "Fils du maréchal Khalifa Haftar ; nommé commandant en chef adjoint de l'Armée nationale libyenne en août 2025, il en devient la figure de commandement ; partenaire de la présence russe."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-valerian shuvaev",
+          "cat": "Entités",
+          "title": "Valerian Chouvaev",
+          "before": "Ambassadeur de Russie en Algérie, ancien numéro 2 au Yémen, en Irak, en Libye et au Maroc.",
+          "after": "Ambassadeur de Russie en Algérie (2022-2024), mort en fonctions le 3 juillet 2024 ; auparavant ambassadeur au Maroc (2018-2022) et diplomate au Yémen, en Irak et en Libye.\ndate de décès : 2024-07-03",
+          "why": "Mort en fonctions le 3 juillet 2024 ; affiche †.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "valerian shuvaev",
+                "deceased"
+              ],
+              "set": "2024-07-03"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "valerian shuvaev",
+                "notes"
+              ],
+              "set": "Ambassadeur de Russie en Algérie (2022-2024), mort en fonctions le 3 juillet 2024 ; auparavant ambassadeur au Maroc (2018-2022) et diplomate au Yémen, en Irak et en Libye."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "valerian shuvaev"
+              ],
+              "set": {
+                "en": "Russian ambassador to Algeria (2022-2024), died in office on 3 July 2024; previously ambassador to Morocco (2018-2022) and a diplomat in Yemen, Iraq and Libya.",
+                "fr": "Ambassadeur de Russie en Algérie (2022-2024), mort en fonctions le 3 juillet 2024 ; auparavant ambassadeur au Maroc (2018-2022) et diplomate au Yémen, en Irak et en Libye."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-hemetti",
+          "cat": "Entités",
+          "title": "Hemetti (Mohamed Hamdan Dagalo) : variantes du nom",
+          "before": "",
+          "after": "variantes du nom : Hemedti (Mohamed Hamdan Dagalo), Hemetti (Mohamed Hamdan Dagalo), Mohamed Hamdan Dagalo, Mohammad Hamdan Daglo Mousa",
+          "why": "Nom tel qu'il figure sur la liste OFAC, pour que la vérification des sanctions le retrouve.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "hemetti",
+                "aliases"
+              ],
+              "set": [
+                "Hemedti (Mohamed Hamdan Dagalo)",
+                "Hemetti (Mohamed Hamdan Dagalo)",
+                "Mohamed Hamdan Dagalo",
+                "Mohammad Hamdan Daglo Mousa"
+              ]
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-xiu niansha",
+          "cat": "Entités",
+          "title": "Xiu Niansha",
+          "before": "Président du conseil d'administration de China Poly Group, reçu à Pékin par Boris Titov en 2015.",
+          "after": "Alors président du conseil d'administration de China Poly Group, reçu à Pékin par Boris Titov en 2015.\nnom affiché : Xu Niansha",
+          "why": "Le dirigeant de China Poly Group s'appelle Xu Niansha ; il ne l'est plus aujourd'hui.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "xiu niansha",
+                "canonical_name"
+              ],
+              "set": "Xu Niansha"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "xiu niansha",
+                "notes"
+              ],
+              "set": "Alors président du conseil d'administration de China Poly Group, reçu à Pékin par Boris Titov en 2015."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "xiu niansha"
+              ],
+              "set": {
+                "en": "Then chairman of the board of China Poly Group, received in Beijing by Boris Titov in 2015.",
+                "fr": "Alors président du conseil d'administration de China Poly Group, reçu à Pékin par Boris Titov en 2015."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-valery zakharov",
+          "cat": "Entités",
+          "title": "Valery Zakharov",
+          "before": "Ancien officier russe, conseiller du président Touadéra pour la sécurité intérieure, en contact direct avec les structures financières de Wagner en Centrafrique ; sanctionné par l'UE.",
+          "after": "Ancien officier russe, ancien conseiller du président Touadéra pour la sécurité, en contact direct avec les structures financières de Wagner en Centrafrique ; sanctionné par l'UE et les États-Unis.",
+          "why": "Ancien conseiller ; sanctionné aussi par les États-Unis.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "valery zakharov",
+                "notes"
+              ],
+              "set": "Ancien officier russe, ancien conseiller du président Touadéra pour la sécurité, en contact direct avec les structures financières de Wagner en Centrafrique ; sanctionné par l'UE et les États-Unis."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "valery zakharov"
+              ],
+              "set": {
+                "en": "Former Russian officer and former security adviser to President Touadéra, in direct contact with Wagner's financial structures in the Central African Republic; sanctioned by the EU and the United States.",
+                "fr": "Ancien officier russe, ancien conseiller du président Touadéra pour la sécurité, en contact direct avec les structures financières de Wagner en Centrafrique ; sanctionné par l'UE et les États-Unis."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-dmitri utkin",
+          "cat": "Entités",
+          "title": "Dmitri Utkin : date de décès",
+          "before": "",
+          "after": "date de décès : 2023-08-23",
+          "why": "Affiche † et la date de décès dans l'index.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitri utkin",
+                "deceased"
+              ],
+              "set": "2023-08-23"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-ibrahim boubacar keïta",
+          "cat": "Entités",
+          "title": "Ibrahim Boubacar Keïta",
+          "before": "Président du Mali de 2013 à 2020, renversé par le coup d'État militaire d'août 2020.",
+          "after": "Président du Mali de 2013 à 2020, renversé par le coup d'État militaire d'août 2020 ; mort en janvier 2022.\ndate de décès : 2022-01-16",
+          "why": "Mort en janvier 2022 ; affiche †.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "ibrahim boubacar keïta",
+                "deceased"
+              ],
+              "set": "2022-01-16"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "ibrahim boubacar keïta",
+                "notes"
+              ],
+              "set": "Président du Mali de 2013 à 2020, renversé par le coup d'État militaire d'août 2020 ; mort en janvier 2022."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "ibrahim boubacar keïta"
+              ],
+              "set": {
+                "en": "President of Mali from 2013 to 2020, overthrown by the August 2020 military coup; died in January 2022.",
+                "fr": "Président du Mali de 2013 à 2020, renversé par le coup d'État militaire d'août 2020 ; mort en janvier 2022."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-mohamed abdulsalam ash-shukri",
+          "cat": "Entités",
+          "title": "Mohamed Abdulsalam ash-Shukri",
+          "before": "Gouverneur de la Banque centrale de Libye, sujet d'un mémo d'analyse rédigé par Africa Politology en octobre 2024 : cité comme cible d'étude, pas comme membre du réseau.",
+          "after": "Ancien vice-gouverneur de la Banque centrale de Libye, désigné gouverneur en 2024 dans une nomination contestée ; sujet d'un mémo d'analyse d'Africa Politology (octobre 2024) : cité comme cible d'étude, pas comme membre du réseau.",
+          "why": "Désigné gouverneur en 2024 dans une nomination contestée ; « gouverneur » sans nuance était inexact.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "mohamed abdulsalam ash-shukri",
+                "notes"
+              ],
+              "set": "Ancien vice-gouverneur de la Banque centrale de Libye, désigné gouverneur en 2024 dans une nomination contestée ; sujet d'un mémo d'analyse d'Africa Politology (octobre 2024) : cité comme cible d'étude, pas comme membre du réseau."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "mohamed abdulsalam ash-shukri"
+              ],
+              "set": {
+                "en": "Former deputy governor of the Central Bank of Libya, named governor in 2024 in a disputed appointment; subject of an Africa Politology analysis memo (October 2024): cited as a subject of study, not as a member of the network.",
+                "fr": "Ancien vice-gouverneur de la Banque centrale de Libye, désigné gouverneur en 2024 dans une nomination contestée ; sujet d'un mémo d'analyse d'Africa Politology (octobre 2024) : cité comme cible d'étude, pas comme membre du réseau."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-sadio camara",
+          "cat": "Entités",
+          "title": "Sadio Camara",
+          "before": "Ministre malien de la Défense, interlocuteur clé de Moscou. Tué lors de l'offensive FLA/JNIM du 25 avril 2026.",
+          "after": "Ministre malien de la Défense (2020-2026), interlocuteur clé de Moscou ; tué lors de l'offensive FLA/JNIM du 25 avril 2026.\ndate de décès : 2026-04-25",
+          "why": "Dates de fonctions ; affiche † et la date de décès.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "sadio camara",
+                "deceased"
+              ],
+              "set": "2026-04-25"
+            },
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "sadio camara",
+                "notes"
+              ],
+              "set": "Ministre malien de la Défense (2020-2026), interlocuteur clé de Moscou ; tué lors de l'offensive FLA/JNIM du 25 avril 2026."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "sadio camara"
+              ],
+              "set": {
+                "en": "Malian Defence Minister (2020-2026), a key contact for Moscow; killed during the FLA/JNIM offensive of 25 April 2026.",
+                "fr": "Ministre malien de la Défense (2020-2026), interlocuteur clé de Moscou ; tué lors de l'offensive FLA/JNIM du 25 avril 2026."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-artur tevosyan",
+          "cat": "Entités",
+          "title": "Artur « Mirzoian » Tevosyan",
+          "before": "Coordinateur de Politology en Centrafrique, chargé des médias. Né en 1998, a vécu en France ; utilise plusieurs identités (Arthur Mirzoian, Arthur Miroy, « Arthur Nerimbaud »).",
+          "after": "Coordinateur de Politology en Centrafrique, chargé des médias ; utilise plusieurs identités (Arthur Mirzoian, Arthur Miroy, « Arthur Nerimbaud »).",
+          "why": "Retrait de l'année de naissance et du lieu de vie passé : détails personnels sans utilité pour l'enquête.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "artur tevosyan",
+                "notes"
+              ],
+              "set": "Coordinateur de Politology en Centrafrique, chargé des médias ; utilise plusieurs identités (Arthur Mirzoian, Arthur Miroy, « Arthur Nerimbaud »)."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "artur tevosyan"
+              ],
+              "set": {
+                "en": "Politology coordinator in the Central African Republic, in charge of media; uses several identities (Arthur Mirzoian, Arthur Miroy, “Arthur Nerimbaud”).",
+                "fr": "Coordinateur de Politology en Centrafrique, chargé des médias ; utilise plusieurs identités (Arthur Mirzoian, Arthur Miroy, « Arthur Nerimbaud »)."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-manuel adorni",
+          "cat": "Entités",
+          "title": "Manuel Adorni",
+          "before": "Porte-parole de la présidence argentine ; a annoncé en juin 2025 le démantèlement d'un réseau lié à Politology.",
+          "after": "Porte-parole de la présidence argentine, puis chef de cabinet des ministres (novembre 2025 – juin 2026) ; a annoncé en juin 2025 le démantèlement d'un réseau lié à Politology.",
+          "why": "Devenu chef de cabinet des ministres en novembre 2025 (jusqu'en juin 2026).",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "manuel adorni",
+                "notes"
+              ],
+              "set": "Porte-parole de la présidence argentine, puis chef de cabinet des ministres (novembre 2025 – juin 2026) ; a annoncé en juin 2025 le démantèlement d'un réseau lié à Politology."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "manuel adorni"
+              ],
+              "set": {
+                "en": "Spokesman of the Argentine presidency, then Chief of the Cabinet of Ministers (November 2025 – June 2026); announced in June 2025 the dismantling of a network linked to Politology.",
+                "fr": "Porte-parole de la présidence argentine, puis chef de cabinet des ministres (novembre 2025 – juin 2026) ; a annoncé en juin 2025 le démantèlement d'un réseau lié à Politology."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-dmitry filatov",
+          "cat": "Entités",
+          "title": "Dmitri Filatov",
+          "before": "Cadre de Politology (analyste de projets spéciaux en 2025), soupçonné en interne d'être à l'origine de la fuite de documents.",
+          "after": "Cadre de Politology (analyste de projets spéciaux en 2025).",
+          "why": "Retrait du soupçon interne de fuite : non publié comme fait établi et risqué pour la personne.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dmitry filatov",
+                "notes"
+              ],
+              "set": "Cadre de Politology (analyste de projets spéciaux en 2025)."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "dmitry filatov"
+              ],
+              "set": {
+                "en": "Politology staff member (special projects analyst in 2025).",
+                "fr": "Cadre de Politology (analyste de projets spéciaux en 2025)."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-alexander molodiakov",
+          "cat": "Entités",
+          "title": "Alexandre Molodiakov",
+          "before": "Directeur de projet chez Politology, soupçonné en interne d'être à l'origine de la fuite de documents.",
+          "after": "Directeur de projet chez Politology.",
+          "why": "Retrait du soupçon interne de fuite : non publié comme fait établi et risqué pour la personne.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "alexander molodiakov",
+                "notes"
+              ],
+              "set": "Directeur de projet chez Politology."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "alexander molodiakov"
+              ],
+              "set": {
+                "en": "Project director at Politology.",
+                "fr": "Directeur de projet chez Politology."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-hasina andriamanjato",
+          "cat": "Entités",
+          "title": "Ny Hasina Andriamanjato",
+          "before": "Ancien ministre malgache des Affaires étrangères, proche de l'ex-président Rajoelina, favorable au rapprochement avec la Russie.",
+          "after": "Ancien ministre malgache des Affaires étrangères, proche de l'ex-président Rajoelina ; nommé ambassadeur de Madagascar en Russie en mai 2026.",
+          "why": "Nommé ambassadeur en Russie en mai 2026.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "hasina andriamanjato",
+                "notes"
+              ],
+              "set": "Ancien ministre malgache des Affaires étrangères, proche de l'ex-président Rajoelina ; nommé ambassadeur de Madagascar en Russie en mai 2026."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "hasina andriamanjato"
+              ],
+              "set": {
+                "en": "Former Malagasy foreign minister, close to former president Rajoelina; appointed Madagascar's ambassador to Russia in May 2026.",
+                "fr": "Ancien ministre malgache des Affaires étrangères, proche de l'ex-président Rajoelina ; nommé ambassadeur de Madagascar en Russie en mai 2026."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-faure gnassingbé",
+          "cat": "Entités",
+          "title": "Faure Gnassingbé",
+          "before": "Président du Togo depuis 2005 ; visite d'État à Moscou en novembre 2025, tournant du rapprochement avec la Russie.",
+          "after": "Chef de l'État togolais de 2005 à 2025, puis Président du Conseil des ministres depuis mai 2025 ; visite d'État à Moscou en novembre 2025, tournant du rapprochement avec la Russie.",
+          "why": "Changement de fonction en mai 2025 (Président du Conseil des ministres).",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "faure gnassingbé",
+                "notes"
+              ],
+              "set": "Chef de l'État togolais de 2005 à 2025, puis Président du Conseil des ministres depuis mai 2025 ; visite d'État à Moscou en novembre 2025, tournant du rapprochement avec la Russie."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "faure gnassingbé"
+              ],
+              "set": {
+                "en": "Togolese head of state from 2005 to 2025, then President of the Council of Ministers since May 2025; state visit to Moscow in November 2025, a turning point in the rapprochement with Russia.",
+                "fr": "Chef de l'État togolais de 2005 à 2025, puis Président du Conseil des ministres depuis mai 2025 ; visite d'État à Moscou en novembre 2025, tournant du rapprochement avec la Russie."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-upc",
+          "cat": "Entités",
+          "title": "UPC (Unité pour la paix en Centrafrique)",
+          "before": "Groupe armé centrafricain dont Hassan Bouba a été le numéro deux.",
+          "after": "Union pour la paix en Centrafrique, groupe armé dont Hassan Bouba a été le numéro deux ; ses chefs ont annoncé sa dissolution en juillet 2025.",
+          "why": "Nom complet et dissolution annoncée en juillet 2025.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "upc",
+                "notes"
+              ],
+              "set": "Union pour la paix en Centrafrique, groupe armé dont Hassan Bouba a été le numéro deux ; ses chefs ont annoncé sa dissolution en juillet 2025."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "upc"
+              ],
+              "set": {
+                "en": "Union for Peace in the Central African Republic, an armed group in which Hassan Bouba was number two; its leaders announced its dissolution in July 2025.",
+                "fr": "Union pour la paix en Centrafrique, groupe armé dont Hassan Bouba a été le numéro deux ; ses chefs ont annoncé sa dissolution en juillet 2025."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-gennady timchenko",
+          "cat": "Entités",
+          "title": "Guennadi Timtchenko",
+          "before": "Milliardaire russe proche de Vladimir Poutine, sous sanctions ; présenté dans « La Méthode Wagner » comme financeur de la SMP Redut, et à la tête de Stroytransgaz.",
+          "after": "Milliardaire russe proche de Vladimir Poutine, sous sanctions ; principal actionnaire de Stroytransgaz (via Volga Group) ; présenté dans « La Méthode Wagner » comme financeur de la SMP Redut.",
+          "why": "Principal actionnaire (via Volga Group) plutôt que « à la tête ».",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "gennady timchenko",
+                "notes"
+              ],
+              "set": "Milliardaire russe proche de Vladimir Poutine, sous sanctions ; principal actionnaire de Stroytransgaz (via Volga Group) ; présenté dans « La Méthode Wagner » comme financeur de la SMP Redut."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "gennady timchenko"
+              ],
+              "set": {
+                "en": "Russian billionaire close to Vladimir Putin, under sanctions; main shareholder of Stroytransgaz (through Volga Group); presented in « La Méthode Wagner » as a financier of the Redut private military company.",
+                "fr": "Milliardaire russe proche de Vladimir Poutine, sous sanctions ; principal actionnaire de Stroytransgaz (via Volga Group) ; présenté dans « La Méthode Wagner » comme financeur de la SMP Redut."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-evgeny zubarev",
+          "cat": "Entités",
+          "title": "Evgueni Zoubarev",
+          "before": "Directeur de Patriot Media, la holding médiatique de Prigojine ; a confirmé en 2023 l'existence de fermes à trolls depuis 2009.",
+          "after": "Ancien directeur de Patriot Media, la holding médiatique de Prigojine fermée en juillet 2023 ; a confirmé en 2023 l'existence de fermes à trolls depuis 2009.",
+          "why": "Ancien directeur ; Patriot Media fermée en juillet 2023.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "evgeny zubarev",
+                "notes"
+              ],
+              "set": "Ancien directeur de Patriot Media, la holding médiatique de Prigojine fermée en juillet 2023 ; a confirmé en 2023 l'existence de fermes à trolls depuis 2009."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "evgeny zubarev"
+              ],
+              "set": {
+                "en": "Former director of Patriot Media, Prigozhin's media holding closed in July 2023; confirmed in 2023 the existence of troll farms since 2009.",
+                "fr": "Ancien directeur de Patriot Media, la holding médiatique de Prigojine fermée en juillet 2023 ; a confirmé en 2023 l'existence de fermes à trolls depuis 2009."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "ent-stroytransgaz",
+          "cat": "Entités",
+          "title": "Stroytransgaz",
+          "before": "Société russe d'ingénierie des hydrocarbures dirigée par Guennadi Timtchenko, partenaire d'accords pétroliers et gaziers avec Damas.",
+          "after": "Société russe d'ingénierie des hydrocarbures contrôlée par Guennadi Timtchenko (Volga Group), partenaire d'accords pétroliers et gaziers avec Damas.",
+          "why": "Contrôlée par Timchenko via Volga Group.",
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "stroytransgaz",
+                "notes"
+              ],
+              "set": "Société russe d'ingénierie des hydrocarbures contrôlée par Guennadi Timtchenko (Volga Group), partenaire d'accords pétroliers et gaziers avec Damas."
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "stroytransgaz"
+              ],
+              "set": {
+                "en": "Russian hydrocarbon engineering company controlled by Gennady Timchenko (Volga Group), partner in oil and gas agreements with Damascus.",
+                "fr": "Société russe d'ingénierie des hydrocarbures contrôlée par Guennadi Timtchenko (Volga Group), partenaire d'accords pétroliers et gaziers avec Damas."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "san-yana nikitina",
+          "cat": "Sanctions",
+          "title": "Yana Nikitina",
+          "before": "confirmées : —",
+          "after": "Confirmer NK-VFaA32M24mpM6vuyPTMyHr",
+          "why": "Registre ukrainien ; propriétaire et directrice de Servis K (audit).",
+          "ops": [
+            {
+              "file": "curation/sanctions_curation.json",
+              "path": [
+                "yana nikitina"
+              ],
+              "set": {
+                "confirm": [
+                  "NK-VFaA32M24mpM6vuyPTMyHr"
+                ],
+                "reject": [],
+                "note": "Registre ukrainien ; propriétaire et directrice de Servis K (audit)."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "san-andrey andreev",
+          "cat": "Sanctions",
+          "title": "Andreï Andreïev",
+          "before": "confirmées : —",
+          "after": "Écarter NK-Rsm3jBXrZ7NTaLShCSP8aZ, Q4065431",
+          "why": "Deux homonymes (ancien député né en 1976 ; personne née en 1962) : aucun n'est l'ambassadeur à Madagascar (audit).",
+          "ops": [
+            {
+              "file": "curation/sanctions_curation.json",
+              "path": [
+                "andrey andreev"
+              ],
+              "set": {
+                "confirm": [],
+                "reject": [
+                  "NK-Rsm3jBXrZ7NTaLShCSP8aZ",
+                  "Q4065431"
+                ],
+                "note": "Deux homonymes (ancien député né en 1976 ; personne née en 1962) : aucun n'est l'ambassadeur à Madagascar (audit)."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "san-evgeny zubarev",
+          "cat": "Sanctions",
+          "title": "Evgueni Zoubarev",
+          "before": "confirmées : —",
+          "after": "Confirmer NK-e5aj2ew5motKq69gJepPP8",
+          "why": "Registre ukrainien ; ancien directeur général de RIA FAN (audit).",
+          "ops": [
+            {
+              "file": "curation/sanctions_curation.json",
+              "path": [
+                "evgeny zubarev"
+              ],
+              "set": {
+                "confirm": [
+                  "NK-e5aj2ew5motKq69gJepPP8"
+                ],
+                "reject": [],
+                "note": "Registre ukrainien ; ancien directeur général de RIA FAN (audit)."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "san-yulia afanasyeva berg",
+          "cat": "Sanctions",
+          "title": "Yulia Afanasyeva Berg",
+          "before": "confirmées : —",
+          "after": "Confirmer NK-UiwDqYmgBEQRSWT8Phb25F",
+          "why": "OFAC 15 avril 2021 (jy0126), employée de l'« Africa Back Office », a dirigé AFRIC ; registre ukrainien (audit).",
+          "ops": [
+            {
+              "file": "curation/sanctions_curation.json",
+              "path": [
+                "yulia afanasyeva berg"
+              ],
+              "set": {
+                "confirm": [
+                  "NK-UiwDqYmgBEQRSWT8Phb25F"
+                ],
+                "reject": [],
+                "note": "OFAC 15 avril 2021 (jy0126), employée de l'« Africa Back Office », a dirigé AFRIC ; registre ukrainien (audit)."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "san-cour pénale internationale",
+          "cat": "Sanctions",
+          "title": "Cour pénale internationale (CPI)",
+          "before": "confirmées : —",
+          "after": "Confirmer NK-9Jzh8ePUVqcjLfLQNUHqbd\nNote publique : Sanction américaine unilatérale visant la Cour elle-même (décret présidentiel 14203), dénoncée par l'UE et de nombreux États ; elle ne relève pas de l'influence russe.",
+          "why": "Correspondance exacte ; désignation américaine (E.O. 14203) (audit).",
+          "ops": [
+            {
+              "file": "curation/sanctions_curation.json",
+              "path": [
+                "cour pénale internationale"
+              ],
+              "set": {
+                "confirm": [
+                  "NK-9Jzh8ePUVqcjLfLQNUHqbd"
+                ],
+                "reject": [],
+                "note": "Correspondance exacte ; désignation américaine (E.O. 14203) (audit).",
+                "note_public": "Sanction américaine unilatérale visant la Cour elle-même (décret présidentiel 14203), dénoncée par l'UE et de nombreux États ; elle ne relève pas de l'influence russe."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "san-hemetti",
+          "cat": "Sanctions",
+          "title": "Hemetti (Mohamed Hamdan Dagalo)",
+          "before": "",
+          "after": "Confirmer Q63145660",
+          "why": "Sanction OFAC du 7 janvier 2025 manquante : la fiche OpenSanctions est celle de Mohammad Hamdan Daglo Mousa.",
+          "ops": [
+            {
+              "file": "curation/sanctions_curation.json",
+              "path": [
+                "hemetti"
+              ],
+              "set": {
+                "confirm": [
+                  "Q63145660"
+                ],
+                "reject": [],
+                "note": "Mohammad Hamdan Daglo Mousa, chef des FSR ; OFAC 7 janvier 2025 (communiqué jy2789) (audit)."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "san-a7 llc",
+          "cat": "Sanctions",
+          "title": "A7 LLC",
+          "before": "",
+          "after": "Confirmer NK-ZoBhzZv7NdLLmjMYu9QXxg",
+          "why": "Sanction OFAC du 14 août 2025 manquante.",
+          "ops": [
+            {
+              "file": "curation/sanctions_curation.json",
+              "path": [
+                "a7 llc"
+              ],
+              "set": {
+                "confirm": [
+                  "NK-ZoBhzZv7NdLLmjMYu9QXxg"
+                ],
+                "reject": [],
+                "note": "A7 Limited Liability Company ; OFAC 14 août 2025 (communiqué sb0225), détenue par Shor et PSB (audit)."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "san-michel ateba",
+          "cat": "Sanctions",
+          "title": "Michel Ateba",
+          "before": "",
+          "after": "Confirmer NK-Wx3RyUxdmKeWxHSRo2SmQJ",
+          "why": "Sanction britannique du 5 mai 2026 manquante (fiche « Michel Guy France Awana ATEBA »).",
+          "ops": [
+            {
+              "file": "curation/sanctions_curation.json",
+              "path": [
+                "michel ateba"
+              ],
+              "set": {
+                "confirm": [
+                  "NK-Wx3RyUxdmKeWxHSRo2SmQJ"
+                ],
+                "reject": [],
+                "note": "Michel Guy France Awana ATEBA ; Royaume-Uni, avis du 5 mai 2026, même jour qu'Enangue Holding (audit)."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "lieu-Qardabiyah",
+          "cat": "Lieux",
+          "title": "Qardabiyah",
+          "before": "31.16, 16.68 (Libye)",
+          "after": "31.06, 16.61 (Libye) · variantes : Ghardabiya, Gardabya",
+          "why": "La base aérienne d'Al-Qardabiya, au sud de Syrte, est vers 31,06° N, 16,61° E ; ajout des graphies Ghardabiya / Gardabya.",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "overrides",
+                "Qardabiyah"
+              ],
+              "set": {
+                "lat": 31.06,
+                "lng": 16.61,
+                "country": "Libye"
+              }
+            },
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "Ghardabiya"
+              ],
+              "set": "Qardabiyah"
+            },
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "Gardabya"
+              ],
+              "set": "Qardabiyah"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "lieu-Nampala",
+          "cat": "Lieux",
+          "title": "Nampala",
+          "before": "14.86, -5.69 (Mali)",
+          "after": "15.28, -5.55 (Mali)",
+          "why": "Nampala (cercle de Niono) est vers 15,28° N, 5,55° O.",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "overrides",
+                "Nampala"
+              ],
+              "set": {
+                "lat": 15.28,
+                "lng": -5.55,
+                "country": "Mali"
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "lieu-Serma",
+          "cat": "Lieux",
+          "title": "Serma",
+          "before": "14.5, -1.4 (Mali)",
+          "after": "14.86, -2.26 (Mali)",
+          "why": "La forêt de Serma (cercle de Douentza) est vers 14,86° N, 2,26° O ; le point actuel est à plus de 100 km.",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "overrides",
+                "Serma"
+              ],
+              "set": {
+                "lat": 14.86,
+                "lng": -2.26,
+                "country": "Mali"
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "lieu-Moura",
+          "cat": "Lieux",
+          "title": "Moura",
+          "before": "14.65, -4.68 (Mali)",
+          "after": "14.33, -4.6 (Mali)",
+          "why": "Moura (cercle de Djenné, massacre de mars 2022) est vers 14,33° N, 4,60° O.",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "overrides",
+                "Moura"
+              ],
+              "set": {
+                "lat": 14.33,
+                "lng": -4.6,
+                "country": "Mali"
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "lieu-Jufra",
+          "cat": "Lieux",
+          "title": "Jufra",
+          "before": "28.01, 16.74 (Libye)",
+          "after": "29.2, 16.0 (Libye)",
+          "why": "La base d'Al-Jufra (Houn) est vers 29,20° N, 16,00° E ; le point actuel tombe dans le désert, 130 km trop au sud.",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "overrides",
+                "Jufra"
+              ],
+              "set": {
+                "lat": 29.2,
+                "lng": 16.0,
+                "country": "Libye"
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "lieu-Ménaka",
+          "cat": "Lieux",
+          "title": "Ménaka",
+          "before": "16.65, 2.83 (Mali)",
+          "after": "15.92, 2.4 (Mali)",
+          "why": "La ville de Ménaka est vers 15,92° N, 2,40° E ; le point actuel est 140 km trop au sud.",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "overrides",
+                "Ménaka"
+              ],
+              "set": {
+                "lat": 15.92,
+                "lng": 2.4,
+                "country": "Mali"
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "lieu-Ivato",
+          "cat": "Lieux",
+          "title": "Ivato",
+          "before": "-20.63, 47.2 (Madagascar)",
+          "after": "-18.8, 47.48 (Madagascar)",
+          "why": "L'aéroport d'Ivato (Antananarivo) est vers 18,80° S, 47,48° E ; le point actuel tombe dans le sud de Madagascar (autre Ivato).",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "overrides",
+                "Ivato"
+              ],
+              "set": {
+                "lat": -18.8,
+                "lng": 47.48,
+                "country": "Madagascar"
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "lieu-Tin Zaouatine",
+          "cat": "Lieux",
+          "title": "Tin Zaouatine",
+          "before": "19.96, 2.92 (Tin Zaouatine)",
+          "after": "19.96, 2.92 (Mali) · variantes : Tin-Zaouatene, Tin Zaouatene, Tin Zaouaten, Tin Za Ouatine, Tinzaouaten",
+          "why": "Tinzaouaten (bataille de juillet 2024) est au Mali, vers 19,96° N, 2,92° E ; le pays était mal renseigné et les graphies étaient dispersées sur deux points.",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "overrides",
+                "Tin Zaouatine"
+              ],
+              "set": {
+                "lat": 19.96,
+                "lng": 2.92,
+                "country": "Mali"
+              }
+            },
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "Tin-Zaouatene"
+              ],
+              "set": "Tin Zaouatine"
+            },
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "Tin Zaouatene"
+              ],
+              "set": "Tin Zaouatine"
+            },
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "Tin Zaouaten"
+              ],
+              "set": "Tin Zaouatine"
+            },
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "Tin Za Ouatine"
+              ],
+              "set": "Tin Zaouatine"
+            },
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "Tinzaouaten"
+              ],
+              "set": "Tin Zaouatine"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "lieu-Rostov-sur-le-Don",
+          "cat": "Lieux",
+          "title": "Rostov-sur-le-Don",
+          "before": "absent de la carte sous ce nom",
+          "after": "47.22, 39.72 (Russie) · variantes : Rostov",
+          "why": "Nom français complet et position de la ville (47,22° N, 39,72° E).",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "overrides",
+                "Rostov-sur-le-Don"
+              ],
+              "set": {
+                "lat": 47.22,
+                "lng": 39.72,
+                "country": "Russie"
+              }
+            },
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "Rostov"
+              ],
+              "set": "Rostov-sur-le-Don"
+            },
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "names",
+                "Rostov-sur-le-Don"
+              ],
+              "set": "Rostov-on-Don"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "lieu-Ouzbékistan",
+          "cat": "Lieux",
+          "title": "Ouzbékistan",
+          "before": "absent de la carte sous ce nom",
+          "after": "41.32, 63.95 (Ouzbékistan) · variantes : Uzbekistan",
+          "why": "Nom français du pays (était resté en anglais).",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "overrides",
+                "Ouzbékistan"
+              ],
+              "set": {
+                "lat": 41.32,
+                "lng": 63.95,
+                "country": "Ouzbékistan"
+              }
+            },
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "Uzbekistan"
+              ],
+              "set": "Ouzbékistan"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "lieu-Taïwan",
+          "cat": "Lieux",
+          "title": "Taïwan",
+          "before": "absent de la carte sous ce nom",
+          "after": "23.97, 120.98 (Taïwan) · variantes : Taiwan",
+          "why": "Nom français (était resté en anglais).",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "overrides",
+                "Taïwan"
+              ],
+              "set": {
+                "lat": 23.97,
+                "lng": 120.98,
+                "country": "Taïwan"
+              }
+            },
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "Taiwan"
+              ],
+              "set": "Taïwan"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "alias-Goni Habé",
+          "cat": "Lieux",
+          "title": "Variante « Goni Habé »",
+          "before": "—",
+          "after": "→ Gouni-Habé",
+          "why": "Graphie de Gouni-Habé trouvée dans les enquêtes.",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "Goni Habé"
+              ],
+              "set": "Gouni-Habé"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "alias-Goni-Habé",
+          "cat": "Lieux",
+          "title": "Variante « Goni-Habé »",
+          "before": "—",
+          "after": "→ Gouni-Habé",
+          "why": "Graphie de Gouni-Habé trouvée dans les enquêtes.",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "Goni-Habé"
+              ],
+              "set": "Gouni-Habé"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "alias-Bois Rouge",
+          "cat": "Lieux",
+          "title": "Variante « Bois Rouge »",
+          "before": "→ Bangui",
+          "after": "Variante supprimée",
+          "why": "Bois Rouge est un site minier de la région de Bambari, pas Bangui : mieux vaut ne pas le placer que le placer à Bangui.",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "Bois Rouge"
+              ],
+              "del": true
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "alias-bois rouge",
+          "cat": "Lieux",
+          "title": "Variante « bois rouge »",
+          "before": "→ Bangui",
+          "after": "Variante supprimée",
+          "why": "Idem : Bois Rouge n'est pas Bangui.",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "aliases",
+                "bois rouge"
+              ],
+              "del": true
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "noir-bois rouge",
+          "cat": "Lieux",
+          "title": "Ignorer « bois rouge »",
+          "before": "lieu placé sur la carte",
+          "after": "ne plus placer ce nom",
+          "why": "Faute de coordonnées sûres, Bois Rouge n'est plus placé sur la carte.",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "blacklist"
+              ],
+              "add": "bois rouge"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "noir-golfe",
+          "cat": "Lieux",
+          "title": "Ignorer « golfe »",
+          "before": "lieu placé sur la carte",
+          "after": "ne plus placer ce nom",
+          "why": "« Golfe » désigne tantôt le golfe Persique, tantôt le golfe de Guinée : point unique trompeur.",
+          "ops": [
+            {
+              "file": "curation/place_aliases.json",
+              "path": [
+                "blacklist"
+              ],
+              "add": "golfe"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "nom-Kassai",
+          "cat": "Lieux",
+          "title": "Nom anglais : Kassai",
+          "before": "Kasai",
+          "after": "Kassai Camp",
+          "why": "Le camp de Kassai (Bangui) n'est pas la région du Kasaï (RDC).",
+          "ops": [
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "names",
+                "Kassai"
+              ],
+              "set": "Kassai Camp"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "visite-khartoum",
+          "cat": "Visites guidées",
+          "title": "Étape khartoum",
+          "before": "Soudan : Meroe Gold, détenue à 99 % par Mikhaïl Potepkine (M-Invest), vitrine de l'or russe.",
+          "after": "Soudan : Meroe Gold, filiale de M-Invest (Prigojine), dirigée sur place par Mikhaïl Potepkine, vitrine de l'or russe.",
+          "why": "La détention à 99 % par Potepkine n'est pas établie : Meroe Gold est une filiale de M-Invest qu'il dirigeait sur place.",
+          "ops": [
+            {
+              "file": "curation/visites.json",
+              "text": [
+                "{\"place\": \"khartoum\", \"fr\": \"Soudan : Meroe Gold, détenue à 99 % par Mikhaïl Potepkine (M-Invest), vitrine de l'or russe.\", \"en\": \"Sudan: Meroe Gold, 99% owned by Mikhail Potepkin (M-Invest), the showcase of Russian gold.\"}",
+                "{\"place\": \"khartoum\", \"fr\": \"Soudan : Meroe Gold, filiale de M-Invest (Prigojine), dirigée sur place par Mikhaïl Potepkine, vitrine de l'or russe.\", \"en\": \"Sudan: Meroe Gold, a subsidiary of Prigozhin's M-Invest run locally by Mikhail Potepkin, the showcase of Russian gold.\"}"
+              ]
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "visite-gao",
+          "cat": "Visites guidées",
+          "title": "Étape gao",
+          "before": "Nord du Mali : en février 2024, Wagner et les FAMa prennent la mine d'or d'Intahaka, à 80 km de Gao.",
+          "after": "Nord du Mali : en février 2024, Wagner et les FAMa prennent la mine d'or d'Intahaka, dans la région de Gao.",
+          "why": "Intahaka est à environ 150 km de Gao, dans sa région ; « 80 km » était faux.",
+          "ops": [
+            {
+              "file": "curation/visites.json",
+              "text": [
+                "{\"place\": \"gao\", \"fr\": \"Nord du Mali : en février 2024, Wagner et les FAMa prennent la mine d'or d'Intahaka, à 80 km de Gao.\", \"en\": \"Northern Mali: in February 2024, Wagner and the FAMa seize the Intahaka gold mine, 80 km from Gao.\"}",
+                "{\"place\": \"gao\", \"fr\": \"Nord du Mali : en février 2024, Wagner et les FAMa prennent la mine d'or d'Intahaka, dans la région de Gao.\", \"en\": \"Northern Mali: in February 2024, Wagner and the FAMa seize the Intahaka gold mine in the Gao region.\"}"
+              ]
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "visite-bamako",
+          "cat": "Visites guidées",
+          "title": "Étape bamako",
+          "before": "Mali : Africa Corps, environ 2 500 hommes, prend le relais auprès de la junte.",
+          "after": "Mali : Africa Corps, environ 2 000 à 2 500 hommes, prend le relais auprès de la junte.",
+          "why": "Les estimations publiques vont de 2 000 à 2 500 hommes.",
+          "ops": [
+            {
+              "file": "curation/visites.json",
+              "text": [
+                "{\"place\": \"bamako\", \"fr\": \"Mali : Africa Corps, environ 2 500 hommes, prend le relais auprès de la junte.\", \"en\": \"Mali: Africa Corps, about 2,500 men, takes over alongside the junta.\"}",
+                "{\"place\": \"bamako\", \"fr\": \"Mali : Africa Corps, environ 2 000 à 2 500 hommes, prend le relais auprès de la junte.\", \"en\": \"Mali: Africa Corps, about 2,000 to 2,500 men, takes over alongside the junta.\"}"
+              ]
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "visite-tripoli",
+          "cat": "Visites guidées",
+          "title": "Étape tripoli",
+          "before": "Avril 2019 : Wagner participe à l'offensive de l'ANL du maréchal Haftar sur Tripoli.",
+          "after": "Avril 2019 : offensive de l'ANL du maréchal Haftar sur Tripoli ; Wagner rejoint le front à l'automne 2019.",
+          "why": "L'offensive commence en avril 2019 ; Wagner n'est attesté sur le front qu'à l'automne 2019.",
+          "ops": [
+            {
+              "file": "curation/visites.json",
+              "text": [
+                "{\"place\": \"tripoli\", \"fr\": \"Avril 2019 : Wagner participe à l'offensive de l'ANL du maréchal Haftar sur Tripoli.\", \"en\": \"April 2019: Wagner takes part in Marshal Haftar's LNA offensive on Tripoli.\"}",
+                "{\"place\": \"tripoli\", \"fr\": \"Avril 2019 : offensive de l'ANL du maréchal Haftar sur Tripoli ; Wagner rejoint le front à l'automne 2019.\", \"en\": \"April 2019: Marshal Haftar's LNA launches its offensive on Tripoli; Wagner joins the front in autumn 2019.\"}"
+              ]
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "cat-the-svr-arms-politology-with-chatgpt-and-claude-in-the-central-african-republic",
+          "cat": "Articles",
+          "title": "the-svr-arms-politology-with-chatgpt-and-claude-in-the-central-african-republic",
+          "before": "catégorie du site",
+          "after": "Strategic arms and Disruptive Tech",
+          "why": "Même catégorie que la version française de l'enquête.",
+          "ops": [
+            {
+              "file": "curation/article_categories.json",
+              "path": [
+                "the-svr-arms-politology-with-chatgpt-and-claude-in-the-central-african-republic"
+              ],
+              "set": "Strategic arms and Disruptive Tech"
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "en-arouna nikiéma",
+          "cat": "Traductions",
+          "title": "Version anglaise : Harouna Nikiéma",
+          "before": "Burkinabè businessman heading BSS Holding.",
+          "after": "Burkinabè businessman at the head of BSS Holding.",
+          "why": "La version anglaise écrivait « Arouna » ; le prénom est Harouna.",
+          "ops": [
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "arouna nikiéma"
+              ],
+              "set": {
+                "en": "Burkinabè businessman at the head of BSS Holding.",
+                "fr": "Homme d'affaires burkinabè à la tête de BSS Holding."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "en-bss holding",
+          "cat": "Traductions",
+          "title": "Version anglaise : BSS Holding",
+          "before": "Burkinabè conglomerate of security services directed by Arouna Nikiéma, suspected of serving as a support office for GPCI.",
+          "after": "Burkinabè security services conglomerate headed by Harouna Nikiéma, suspected of having served as a support office for GPCI.",
+          "why": "Version anglaise alignée sur la note française (Harouna Nikiéma).",
+          "ops": [
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "bss holding"
+              ],
+              "set": {
+                "en": "Burkinabè security services conglomerate headed by Harouna Nikiéma, suspected of having served as a support office for GPCI.",
+                "fr": "Conglomérat burkinabè de services de sécurité dirigé par Harouna Nikiéma, soupçonné d'avoir servi de bureau de soutien au GPCI."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "en-capsat",
+          "cat": "Traductions",
+          "title": "Version anglaise : CAPSAT",
+          "before": "Malayan elite military unit, led by Michaël Randrianirina, which seized power in October 2025 after Rajoelina's departure.",
+          "after": "Malagasy elite military unit, led by Michaël Randrianirina, which seized power in October 2025 after Rajoelina's departure.",
+          "why": "« Malayan » (Malaisie) au lieu de « Malagasy » (Madagascar).",
+          "ops": [
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "capsat"
+              ],
+              "set": {
+                "en": "Malagasy elite military unit, led by Michaël Randrianirina, which seized power in October 2025 after Rajoelina's departure.",
+                "fr": "Unité militaire d'élite malgache, dirigée par Michaël Randrianirina, qui a pris le pouvoir en octobre 2025 après le départ de Rajoelina."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "en-somair",
+          "cat": "Traductions",
+          "title": "Version anglaise : SOMAIR",
+          "before": "Society of Mines of the Air, uranium exploitation in Niger that the junta announced it would nationalize in June 2025.",
+          "after": "Aïr Mining Company (Société des mines de l'Aïr), a uranium operation in Niger that the junta announced it would nationalise in June 2025.",
+          "why": "« Society of Mines of the Air » : traduction mot à mot du nom propre ; Aïr est un massif.",
+          "ops": [
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "somair"
+              ],
+              "set": {
+                "en": "Aïr Mining Company (Société des mines de l'Aïr), a uranium operation in Niger that the junta announced it would nationalise in June 2025.",
+                "fr": "Société des mines de l'Aïr, exploitation d'uranium au Niger que la junte annonce nationaliser en juin 2025."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "en-the information and communication office",
+          "cat": "Traductions",
+          "title": "Version anglaise : Bureau d'information et de communication (BIC, RCA)",
+          "before": "Influence center established by Wagner within the Central African presidency, where Arouna Douamba worked.",
+          "after": "Influence centre set up by Wagner within the Central African presidency, where Harouna Douamba worked.",
+          "why": "La version anglaise écrivait « Arouna Douamba » ; le prénom est Harouna.",
+          "ops": [
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "the information and communication office"
+              ],
+              "set": {
+                "en": "Influence centre set up by Wagner within the Central African presidency, where Harouna Douamba worked.",
+                "fr": "Centre d'influence installé par Wagner au sein de la présidence centrafricaine, où a travaillé Harouna Douamba."
+              }
+            }
+          ],
+          "status": "proposed"
+        },
+        {
+          "id": "en-the united hearts movement",
+          "cat": "Traductions",
+          "title": "Version anglaise : Mouvement Cœurs unis (MCU)",
+          "before": "Party of Central African President Touadéra, whose digital campaign was directed by Arouna Douamba in 2021.",
+          "after": "Party of Central African President Touadéra, whose digital campaign was run by Harouna Douamba in 2021.",
+          "why": "La version anglaise écrivait « Arouna Douamba » ; le prénom est Harouna.",
+          "ops": [
+            {
+              "file": "cache/translations_en.json",
+              "path": [
+                "notes",
+                "the united hearts movement"
+              ],
+              "set": {
+                "en": "Party of Central African President Touadéra, whose digital campaign was run by Harouna Douamba in 2021.",
+                "fr": "Parti du président centrafricain Touadéra, dont Harouna Douamba a dirigé la campagne numérique en 2021."
+              }
+            }
+          ],
+          "status": "proposed"
+        }
+      ]
+    }
+  }
+}

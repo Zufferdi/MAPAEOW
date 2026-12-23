@@ -23,6 +23,7 @@ Voir [`docs/USAGE.md`](./docs/USAGE.md) pour le mode d'emploi.
 MAPAEOW/
 ├── index.html                  # La carte (servie par GitHub Pages)
 ├── valider.html                # Validation des relations (écrit curation/relations.json)
+├── corriger.html               # Corrections à accepter en un clic (curation/corrections.json)
 ├── etat.html                   # État de la base : compteurs, relations à revoir, sanctions à vérifier
 ├── actualiser.html             # Clé GitHub + bouton favori de secours (docs/ACTUALISER.md)
 ├── js/, css/                   # Code de la carte (Leaflet) : map.js, controls.js, timeline.js, i18n.js, boot.js, analytics.js
@@ -181,6 +182,7 @@ Les relations (« dirige », « finance », « membre de », « cible »…) son
 enquêtes publiées : chacune cite l'enquête et le passage qui la fonde. Claude les **propose**,
 l'équipe les **valide** ; seules les relations validées apparaissent dans l'index.
 
+- **Corrections : page [corriger.html](https://zufferdi.github.io/MAPAEOW/corriger.html)** — corrections proposées (notes, lieux, sanctions, relations, visites) avec l'avant, l'après et la raison ; Accepter / Refuser, puis un seul enregistrement qui modifie les fichiers de curation. Les propositions sont produites par `scripts/build_corrections.py`.
 - **Validation : page [valider.html](https://zufferdi.github.io/MAPAEOW/valider.html)** — chaque proposition avec son passage, boutons Valider / Écarter, type et sens modifiables, enregistrement direct (même clé GitHub que la page Actualiser).
 - Revue : `revue/relations_review.md` (régénéré à chaque run) liste les propositions, groupées par
   enquête, avec le passage. Dans `curation/relations.json`, passer `status` à `validated` ou `rejected`
