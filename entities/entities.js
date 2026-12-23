@@ -603,8 +603,9 @@ function renderDetail() {
                   // (contrôle des exportations, filtrage, listes antiterroristes ou de vigilance)
                   const ds = m.datasets || [];
                   const off = ds.filter(d => !isOtherList(d)), oth = ds.filter(isOtherList);
-                  return `<div class="sanction-card-lists">${off.map(escapeHtml).join('<br>') || '—'}</div>`
-                    + (oth.length ? `<div class="sanction-card-other"><span>${en ? 'Other lists (export control, screening, watch lists)' : 'Autres listes (contrôle des exportations, filtrage, vigilance)'}</span>${oth.map(escapeHtml).join('<br>')}</div>` : '');
+                  const li = l => `<span class="sl">${escapeHtml(l)}</span>`;
+                  return `<div class="sanction-card-lists">${off.map(li).join('') || '—'}</div>`
+                    + (oth.length ? `<div class="sanction-card-other"><span class="sco-label">${en ? 'Other lists (export control, screening, watch lists)' : 'Autres listes (contrôle des exportations, filtrage, vigilance)'}</span>${oth.map(li).join('')}</div>` : '');
                 })()}
               </a>`).join('')}
           </div>
@@ -838,13 +839,14 @@ function escapeHtml(s) {
     .replace(/'/g, '&#39;');
 }
 
+const monthsEN = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEPT', 'OCT', 'NOV', 'DEC'];
 const monthsFR = ['JAN', 'FÉV', 'MAR', 'AVR', 'MAI', 'JUIN', 'JUIL', 'AOÛT', 'SEPT', 'OCT', 'NOV', 'DÉC'];
 function formatDate(iso) {
   if (!iso) return '—';
   const [y, m, d] = iso.split('-');
   if (!y || !m) return iso;
   const monthIdx = parseInt(m, 10) - 1;
-  const month = monthsFR[monthIdx] || m;
+  const month = (LANG === 'en' ? monthsEN : monthsFR)[monthIdx] || m;
   return `${parseInt(d || '1', 10)} ${month} ${y}`;
 }
 

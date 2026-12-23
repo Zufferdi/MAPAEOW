@@ -419,7 +419,7 @@ main {
   color: var(--text-faint);
   line-height: 1.5;
 }
-.sanction-card-other span {
+.sanction-card-other .sco-label {
   display: block;
   font-family: var(--sans, inherit);
   font-size: 10.5px;
@@ -1019,4 +1019,5 @@ details.fold[open] > summary { margin-bottom: 10px; }
 .fold-all:hover { color: var(--text); border-color: var(--text-dim); }
 @media print { .fold-bar { display: none; } details.fold > summary .detail-section-title::before { display: none; } }
 
-@media (min-width: 1100px) { .sanction-card-lists, .sanction-card-other { column-count: 2; column-gap: 28px; } .sanction-card-other span { column-span: all; } }
+@media (min-width: 1100px) { .sanction-card-lists, .sanction-card-other { column-count: 2; column-gap: 28px; } .sanction-card-other .sco-label { column-span: all; } }
+.sanction-card-lists .sl, .sanction-card-other .sl { display: block; break-inside: avoid; }
