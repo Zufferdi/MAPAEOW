@@ -16289,6 +16289,400 @@
           "decided": "2026-12-23"
         }
       ]
+    },
+    "suivi-2026-12-24": {
+      "proposals": [
+        {
+          "id": "suivi-wikidata-dosaaf",
+          "cat": "Fiches à relire",
+          "title": "DOSAAF",
+          "before": "Société volontaire d'assistance à l'armée, à l'aviation et à la flotte (Russie) ; sa branche du Tatarstan est la principale source de revenus du recruteur Ramsar LLC.",
+          "after": "Société volontaire d'assistance à l'armée, à l'aviation et à la flotte (Russie) ; sa branche du Tatarstan est la principale source de revenus du recruteur Ramsar LLC.",
+          "why": "Wikidata indique une dissolution (1992) : https://www.wikidata.org/wiki/Q1154782",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "dosaaf",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "dosaaf",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-wikidata-minusma",
+          "cat": "Fiches à relire",
+          "title": "MINUSMA",
+          "before": "Mission multidimensionnelle intégrée des Nations unies pour la stabilisation au Mali, retirée fin 2023 sous pression de la junte malienne.",
+          "after": "Mission multidimensionnelle intégrée des Nations unies pour la stabilisation au Mali, retirée fin 2023 sous pression de la junte malienne.",
+          "why": "Wikidata indique une dissolution (2023-06-30) : https://www.wikidata.org/wiki/Q12525579",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "minusma",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "minusma",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-wikidata-slavonic corps",
+          "cat": "Fiches à relire",
+          "title": "Slavonic Corps",
+          "before": "Société enregistrée à Hong Kong, filiale de Moran, qui recrute en 2013 d'anciens militaires russes pour la Syrie ; préfiguration directe du groupe Wagner.",
+          "after": "Société enregistrée à Hong Kong, filiale de Moran, qui recrute en 2013 d'anciens militaires russes pour la Syrie ; préfiguration directe du groupe Wagner.",
+          "why": "Wikidata indique une dissolution (2014) : https://www.wikidata.org/wiki/Q18168371",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "slavonic corps",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "slavonic corps",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-wikidata-internet research agency",
+          "cat": "Fiches à relire",
+          "title": "Internet Research Agency",
+          "before": "« Usine à trolls » de Prigojine à Saint-Pétersbourg ; ses réseaux de comptes soutenant les Forces de soutien rapide soudanaises ont été supprimés par Facebook en 2021.",
+          "after": "« Usine à trolls » de Prigojine à Saint-Pétersbourg ; ses réseaux de comptes soutenant les Forces de soutien rapide soudanaises ont été supprimés par Facebook en 2021.",
+          "why": "Wikidata indique une dissolution (2023-07-01) : https://www.wikidata.org/wiki/Q19842818",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "internet research agency",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "internet research agency",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-wikidata-armée populaire de libération",
+          "cat": "Fiches à relire",
+          "title": "Armée populaire de libération",
+          "before": "Armée chinoise, fondatrice de Poly Technologies, qui achète du transfert de technologie militaire en Russie.",
+          "after": "Armée chinoise, fondatrice de Poly Technologies, qui achète du transfert de technologie militaire en Russie.",
+          "why": "Wikidata indique une dissolution (1991) : https://www.wikidata.org/wiki/Q2732263",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "armée populaire de libération",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "armée populaire de libération",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-andrey averyanov",
+          "cat": "Fiches à relire",
+          "title": "Andreï Averianov",
+          "before": "Général russe du GRU, dirigeant présumé de l'unité 29155 et coordinateur de l'Africa Corps depuis 2023.",
+          "after": "Général russe du GRU, dirigeant présumé de l'unité 29155 et coordinateur de l'Africa Corps depuis 2023.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (depuis).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "andrey averyanov",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "andrey averyanov",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-fama",
+          "cat": "Fiches à relire",
+          "title": "Forces armées maliennes (FAMa)",
+          "before": "Armée malienne, partenaire de Wagner depuis fin 2021 puis d'Africa Corps.",
+          "after": "Armée malienne, partenaire de Wagner depuis fin 2021 puis d'Africa Corps.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (depuis).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "fama",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "fama",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-jnim",
+          "cat": "Fiches à relire",
+          "title": "JNIM",
+          "before": "Jamaat Nusrat al-Islam wal-Muslimin (Groupe de soutien à l'islam et aux musulmans), coalition djihadiste affiliée à Al-Qaïda active au Sahel depuis 2017.",
+          "after": "Jamaat Nusrat al-Islam wal-Muslimin (Groupe de soutien à l'islam et aux musulmans), coalition djihadiste affiliée à Al-Qaïda active au Sahel depuis 2017.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (depuis).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "jnim",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "jnim",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-sergei shoigu",
+          "cat": "Fiches à relire",
+          "title": "Sergueï Choïgou",
+          "before": "Ministre russe de la Défense de 2012 à mai 2024, puis secrétaire du Conseil de sécurité ; cible des attaques publiques de Prigojine pendant la bataille de Bakhmout et la mutinerie de juin 2023.",
+          "after": "Ministre russe de la Défense de 2012 à mai 2024, puis secrétaire du Conseil de sécurité ; cible des attaques publiques de Prigojine pendant la bataille de Bakhmout et la mutinerie de juin 2023.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (ministre, secrétaire).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "sergei shoigu",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "sergei shoigu",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-francois bozize",
+          "cat": "Fiches à relire",
+          "title": "François Bozizé",
+          "before": "Président de la République centrafricaine de 2003 à 2013, renversé par la Séléka. Chef de la coalition rebelle CPC depuis 2020, il vit en exil.",
+          "after": "Président de la République centrafricaine de 2003 à 2013, renversé par la Séléka. Chef de la coalition rebelle CPC depuis 2020, il vit en exil.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (président, chef, depuis).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "francois bozize",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "francois bozize",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-afrique media",
+          "cat": "Fiches à relire",
+          "title": "Afrique Media",
+          "before": "Chaîne TV pan-africaine basée à Yaoundé (Cameroun), reconnue pour ses positions pro-russes et anti-occidentales. Principal relais audiovisuel du discours pro-Wagner en Afrique francophone.",
+          "after": "Chaîne TV pan-africaine basée à Yaoundé (Cameroun), reconnue pour ses positions pro-russes et anti-occidentales. Principal relais audiovisuel du discours pro-Wagner en Afrique francophone.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (basée).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "afrique media",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "afrique media",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-afric",
+          "cat": "Fiches à relire",
+          "title": "AFRIC",
+          "before": "Association of Free Research and International Cooperation : think tank pro-russe basé à Bruxelles, lié à l'écosystème Prigojine, actif dans la production de discours pseudo-académiques pro-Wagner en Afrique.",
+          "after": "Association of Free Research and International Cooperation : think tank pro-russe basé à Bruxelles, lié à l'écosystème Prigojine, actif dans la production de discours pseudo-académiques pro-Wagner en Afrique.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (basé).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "afric",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "afric",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-donald trump",
+          "cat": "Fiches à relire",
+          "title": "Donald Trump",
+          "before": "47e président des États-Unis, investi en janvier 2025 ; cité dans le contexte des relations entre Washington et Moscou.",
+          "after": "47e président des États-Unis, investi en janvier 2025 ; cité dans le contexte des relations entre Washington et Moscou.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (président).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "donald trump",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "donald trump",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-hassan bouba",
+          "cat": "Fiches à relire",
+          "title": "Hassan Bouba",
+          "before": "Ancien numéro deux de l'UPC devenu ministre centrafricain, présenté comme agent du groupe Wagner dans l'affaire Figueira.",
+          "after": "Ancien numéro deux de l'UPC devenu ministre centrafricain, présenté comme agent du groupe Wagner dans l'affaire Figueira.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (ministre).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "hassan bouba",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "hassan bouba",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-vitali perfilev",
+          "cat": "Fiches à relire",
+          "title": "Vitali Perfiliev",
+          "before": "Conseiller à la sécurité du président centrafricain Touadéra, cadre Wagner / Africa Corps en RCA.",
+          "after": "Conseiller à la sécurité du président centrafricain Touadéra, cadre Wagner / Africa Corps en RCA.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (conseiller, président).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "vitali perfilev",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "vitali perfilev",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        }
+      ]
     }
   }
 }

@@ -1,6 +1,6 @@
 # Contrôles de cohérence
 
-_Généré le 2026-12-23 par `scripts/check_data.py`. 14 point(s) à regarder._
+_Généré le 2026-12-24 par `scripts/check_data.py`. 14 point(s) à regarder._
 
 ## Relations en double (2)
 

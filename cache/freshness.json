@@ -452,6 +452,26 @@
   "zw today": "2026-12-23"
  },
  "wikidata": {
+  "Q100152366": {
+   "death": "2026-04-25",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2021-05-24",
+     "id": "Q98915482",
+     "label": "ministre malien de la Défense",
+     "prop": "P39",
+     "start": "2020-10-05"
+    },
+    {
+     "end": "2024-11-20",
+     "id": "Q98915482",
+     "label": "ministre malien de la Défense",
+     "prop": "P39",
+     "start": "2021-06-11"
+    }
+   ]
+  },
   "Q100742758": {
    "death": "2025-12-19",
    "dissolved": "",
@@ -462,7 +482,168 @@
    "dissolved": "",
    "roles": []
   },
+  "Q105883759": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q106145090": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q106463630": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
   "Q107586452": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q110892169": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q111080021": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q112075014": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q112075015",
+     "label": "ministre de l'Énergie et de l'Hydraulique",
+     "prop": "P39",
+     "start": ""
+    },
+    {
+     "end": "",
+     "id": "Q112062121",
+     "label": "ministre de l'Énergie et des Mines",
+     "prop": "P39",
+     "start": ""
+    },
+    {
+     "end": "",
+     "id": "Q112062121",
+     "label": "ministre de l'Énergie et des Mines",
+     "prop": "P39",
+     "start": ""
+    },
+    {
+     "end": "",
+     "id": "Q112062121",
+     "label": "ministre de l'Énergie et des Mines",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
+  "Q112080021": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q112062136",
+     "label": "ministre de l'Intérieur et de la Sécurité publique",
+     "prop": "P39",
+     "start": ""
+    },
+    {
+     "end": "",
+     "id": "Q112062136",
+     "label": "ministre de l'Intérieur et de la Sécurité publique",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
+  "Q112083123": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q112062141",
+     "label": "Ministre de l'Élevage et de la Santé animale",
+     "prop": "P39",
+     "start": ""
+    },
+    {
+     "end": "",
+     "id": "Q112062141",
+     "label": "Ministre de l'Élevage et de la Santé animale",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
+  "Q113391513": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q113407999": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q11341013": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q140686",
+     "label": "président ou présidente",
+     "prop": "P39",
+     "start": "2007"
+    }
+   ]
+  },
+  "Q113577661": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2022-12-05",
+     "id": "Q30100640",
+     "label": "Premier ministre du Mali",
+     "prop": "P39",
+     "start": "2022-08-21"
+    },
+    {
+     "end": "",
+     "id": "Q3398872",
+     "label": "porte-parole de gouvernement",
+     "prop": "P39",
+     "start": "2021-12-01"
+    },
+    {
+     "end": "",
+     "id": "Q113669399",
+     "label": "Ministre de l'Administration territoriale et de la Décentralisation (Mali)",
+     "prop": "P39",
+     "start": "2021-06"
+    },
+    {
+     "end": "",
+     "id": "Q30100640",
+     "label": "Premier ministre du Mali",
+     "prop": "P39",
+     "start": "2024-11-21"
+    }
+   ]
+  },
+  "Q114038008": {
    "death": "",
    "dissolved": "",
    "roles": []
@@ -480,15 +661,161 @@
     }
    ]
   },
+  "Q114341246": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q20995488",
+     "label": "président du Burkina Faso",
+     "prop": "P39",
+     "start": "2022-09-30"
+    },
+    {
+     "end": "",
+     "id": "Q137762783",
+     "label": "President of the Alliance of Sahel States",
+     "prop": "P39",
+     "start": "2025-12-24"
+    }
+   ]
+  },
+  "Q1154782": {
+   "death": "",
+   "dissolved": "1992",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q4398633",
+     "label": "Arkadi Rotenberg",
+     "prop": "P488",
+     "start": ""
+    },
+    {
+     "end": "",
+     "id": "Q544617",
+     "label": "Alexander Kolmakov",
+     "prop": "P488",
+     "start": ""
+    }
+   ]
+  },
+  "Q115804131": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q115917601": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q116754004": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q4967182",
+     "label": "général de brigade",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
+  "Q117425072": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
   "Q117874883": {
    "death": "",
    "dissolved": "",
    "roles": []
   },
+  "Q118259067": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q120854945": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q120965176": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q30461",
+     "label": "président ou présidente",
+     "prop": "P39",
+     "start": "2023-07-28"
+    }
+   ]
+  },
   "Q121832833": {
    "death": "2023-08-23",
    "dissolved": "",
    "roles": []
+  },
+  "Q123752008": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q736559",
+     "label": "secrétaire d'État",
+     "prop": "P39",
+     "start": "2024-04-17"
+    },
+    {
+     "end": "2026-06",
+     "id": "Q2602792",
+     "label": "chef de cabinet des ministres d'Argentine",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
+  "Q12525579": {
+   "death": "",
+   "dissolved": "2023-06-30",
+   "roles": []
+  },
+  "Q125725987": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q126097398": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q1329608": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2012",
+     "id": "Q846344",
+     "label": "Vadzim Zajcaw",
+     "prop": "P488",
+     "start": "2008"
+    },
+    {
+     "end": "",
+     "id": "Q96435835",
+     "label": "Ivan Tertel",
+     "prop": "P488",
+     "start": "2020"
+    }
+   ]
   },
   "Q133303535": {
    "death": "",
@@ -500,6 +827,85 @@
      "label": "Member of the State Council of the Republic of Tatarstan",
      "prop": "P39",
      "start": ""
+    }
+   ]
+  },
+  "Q134645445": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q135411147": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q83307",
+     "label": "ministre",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
+  "Q135677721": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q83307",
+     "label": "ministre",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
+  "Q135689078": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q136500275": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q19161338",
+     "label": "Président de la république de Madagascar",
+     "prop": "P39",
+     "start": "2025-10-14"
+    },
+    {
+     "end": "",
+     "id": "Q11247470",
+     "label": "commandant",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
+  "Q136504957": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q136562618": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q138678989": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q14212",
+     "label": "premier ou première ministre",
+     "prop": "P39",
+     "start": "2026-03-15"
     }
    ]
   },
@@ -516,10 +922,390 @@
     }
    ]
   },
+  "Q138792966": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q7330070",
+     "label": "ministre des Affaires étrangères",
+     "prop": "P39",
+     "start": "2026-03-26"
+    }
+   ]
+  },
+  "Q139736287": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q139915818": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q112062136",
+     "label": "ministre de l'Intérieur et de la Sécurité publique",
+     "prop": "P39",
+     "start": "2026-05-21"
+    }
+   ]
+  },
+  "Q140455369": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q141178820": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q142097764": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
   "Q1502398": {
    "death": "",
    "dissolved": "",
    "roles": []
+  },
+  "Q152503": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q15382355": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2018-09-07",
+     "id": "Q19161338",
+     "label": "Président de la république de Madagascar",
+     "prop": "P39",
+     "start": "2014-01-25"
+    }
+   ]
+  },
+  "Q1549389": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q16011279": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q16664777": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q17354007": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q1781702": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q2007053",
+     "label": "Vladimir Ievtouchenkov",
+     "prop": "P1037",
+     "start": ""
+    }
+   ]
+  },
+  "Q18168371": {
+   "death": "",
+   "dissolved": "2014",
+   "roles": []
+  },
+  "Q1840188": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q7453960",
+     "label": "Kasimirovich Borislav",
+     "prop": "P1037",
+     "start": "2007"
+    }
+   ]
+  },
+  "Q193272": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "1977-09-13",
+     "id": "Q155385",
+     "label": "Gnassingbé Eyadema",
+     "prop": "P488",
+     "start": "1975-07-29"
+    },
+    {
+     "end": "1979-09-30",
+     "id": "Q202006",
+     "label": "Olusegun Obasanjo",
+     "prop": "P488",
+     "start": "1977-09-13"
+    },
+    {
+     "end": "1980-12-31",
+     "id": "Q154545",
+     "label": "Léopold Sédar Senghor",
+     "prop": "P488",
+     "start": "1979-09-30"
+    },
+    {
+     "end": "1981",
+     "id": "Q155385",
+     "label": "Gnassingbé Eyadema",
+     "prop": "P488",
+     "start": "1980"
+    },
+    {
+     "end": "1982",
+     "id": "Q515657",
+     "label": "Siaka Stevens",
+     "prop": "P488",
+     "start": "1981"
+    },
+    {
+     "end": "1983",
+     "id": "Q206719",
+     "label": "Mathieu Kérékou",
+     "prop": "P488",
+     "start": "1982"
+    },
+    {
+     "end": "1984",
+     "id": "Q155402",
+     "label": "Ahmed Sékou Touré",
+     "prop": "P488",
+     "start": "1983"
+    },
+    {
+     "end": "1985",
+     "id": "Q202582",
+     "label": "Lansana Conté",
+     "prop": "P488",
+     "start": "1984"
+    },
+    {
+     "end": "1985-08-27",
+     "id": "Q361567",
+     "label": "Muhammadu Buhari",
+     "prop": "P488",
+     "start": "1985"
+    },
+    {
+     "end": "1989",
+     "id": "Q333415",
+     "label": "Ibrahim Babangida",
+     "prop": "P488",
+     "start": "1985-08-27"
+    },
+    {
+     "end": "1990",
+     "id": "Q312716",
+     "label": "Dawda Jawara",
+     "prop": "P488",
+     "start": "1989"
+    },
+    {
+     "end": "1991",
+     "id": "Q57324",
+     "label": "Blaise Compaoré",
+     "prop": "P488",
+     "start": "1990"
+    },
+    {
+     "end": "1992",
+     "id": "Q312716",
+     "label": "Dawda Jawara",
+     "prop": "P488",
+     "start": "1991"
+    },
+    {
+     "end": "1993",
+     "id": "Q219728",
+     "label": "Abdou Diouf",
+     "prop": "P488",
+     "start": "1992"
+    },
+    {
+     "end": "1994",
+     "id": "Q336218",
+     "label": "Nicéphore Soglo",
+     "prop": "P488",
+     "start": "1993"
+    },
+    {
+     "end": "1996-07-27",
+     "id": "Q51002",
+     "label": "Jerry Rawlings",
+     "prop": "P488",
+     "start": "1994"
+    },
+    {
+     "end": "1998-06-08",
+     "id": "Q207942",
+     "label": "Sani Abacha",
+     "prop": "P488",
+     "start": "1996-07-27"
+    },
+    {
+     "end": "1999",
+     "id": "Q262346",
+     "label": "Abdulsalami Abubakar",
+     "prop": "P488",
+     "start": "1998-06-09"
+    },
+    {
+     "end": "1999",
+     "id": "Q155385",
+     "label": "Gnassingbé Eyadema",
+     "prop": "P488",
+     "start": "1999"
+    },
+    {
+     "end": "2001-12-21",
+     "id": "Q313239",
+     "label": "Alpha Oumar Konaré",
+     "prop": "P488",
+     "start": "1999"
+    },
+    {
+     "end": "2003-01-31",
+     "id": "Q106963",
+     "label": "Abdoulaye Wade",
+     "prop": "P488",
+     "start": "2001-12-21"
+    },
+    {
+     "end": "2005-01-19",
+     "id": "Q51005",
+     "label": "John Kufuor",
+     "prop": "P488",
+     "start": "2003-01-31"
+    },
+    {
+     "end": "2007-01-19",
+     "id": "Q220227",
+     "label": "Mamadou Tandja",
+     "prop": "P488",
+     "start": "2005-01-19"
+    },
+    {
+     "end": "2008-12-19",
+     "id": "Q57324",
+     "label": "Blaise Compaoré",
+     "prop": "P488",
+     "start": "2007-01-19"
+    },
+    {
+     "end": "2010-02-18",
+     "id": "Q104705",
+     "label": "Umaru Yar'Adua",
+     "prop": "P488",
+     "start": "2008-12-19"
+    },
+    {
+     "end": "2012-02-16",
+     "id": "Q57380",
+     "label": "Goodluck Jonathan",
+     "prop": "P488",
+     "start": "2010-02-18"
+    },
+    {
+     "end": "2013-02-17",
+     "id": "Q57413",
+     "label": "Alassane Ouattara",
+     "prop": "P488",
+     "start": "2012-02-17"
+    },
+    {
+     "end": "2015-05-19",
+     "id": "Q50678",
+     "label": "John Dramani Mahama",
+     "prop": "P488",
+     "start": "2013-02-17"
+    },
+    {
+     "end": "2016-06-04",
+     "id": "Q57438",
+     "label": "Macky Sall",
+     "prop": "P488",
+     "start": "2015-05-19"
+    },
+    {
+     "end": "2017-06-04",
+     "id": "Q43179",
+     "label": "Ellen Johnson Sirleaf",
+     "prop": "P488",
+     "start": "2016-06-04"
+    },
+    {
+     "end": "2018-07-31",
+     "id": "Q4414",
+     "label": "Faure Essozimna Gnassingbé",
+     "prop": "P488",
+     "start": "2017-06-04"
+    },
+    {
+     "end": "2019-06-29",
+     "id": "Q361567",
+     "label": "Muhammadu Buhari",
+     "prop": "P488",
+     "start": "2018-07-31"
+    },
+    {
+     "end": "2020-06-02",
+     "id": "Q57482",
+     "label": "Mahamadou Issoufou",
+     "prop": "P488",
+     "start": "2019-06-29"
+    },
+    {
+     "end": "2022-07-03",
+     "id": "Q718601",
+     "label": "Nana Addo Dankwa Akufo-Addo",
+     "prop": "P488",
+     "start": "2020-06-02"
+    },
+    {
+     "end": "1975-07-29",
+     "id": "Q354695",
+     "label": "Yakubu Gowon",
+     "prop": "P488",
+     "start": "1975-05-28"
+    },
+    {
+     "end": "2023-07-09",
+     "id": "Q16855164",
+     "label": "Umaro Sissoco Embaló",
+     "prop": "P488",
+     "start": "2022-07-03"
+    },
+    {
+     "end": "",
+     "id": "Q3510872",
+     "label": "Bola Tinubu",
+     "prop": "P488",
+     "start": "2023-07-09"
+    }
+   ]
   },
   "Q19818062": {
    "death": "",
@@ -547,6 +1333,11 @@
      "start": "2011-12-04"
     }
    ]
+  },
+  "Q19842818": {
+   "death": "",
+   "dissolved": "2023-07-01",
+   "roles": []
   },
   "Q20850503": {
    "death": "2023-08-23",
@@ -581,7 +1372,112 @@
     }
    ]
   },
+  "Q2167813": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q22686": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q484876",
+     "label": "directeur général ou directrice générale",
+     "prop": "P39",
+     "start": "1971"
+    },
+    {
+     "end": "2017",
+     "id": "Q1255921",
+     "label": "président ou présidente",
+     "prop": "P39",
+     "start": "1971"
+    },
+    {
+     "end": "",
+     "id": "Q1162163",
+     "label": "directeur ou directrice",
+     "prop": "P39",
+     "start": ""
+    },
+    {
+     "end": "2017-01-20",
+     "id": "Q1467287",
+     "label": "président élu des États-Unis",
+     "prop": "P39",
+     "start": "2016-11-09"
+    },
+    {
+     "end": "2021-01-20",
+     "id": "Q11696",
+     "label": "président des États-Unis",
+     "prop": "P39",
+     "start": "2017-01-20"
+    },
+    {
+     "end": "2025-01-20",
+     "id": "Q1467287",
+     "label": "président élu des États-Unis",
+     "prop": "P39",
+     "start": "2024-11-06"
+    },
+    {
+     "end": "",
+     "id": "Q11696",
+     "label": "président des États-Unis",
+     "prop": "P39",
+     "start": "2025-01-20"
+    }
+   ]
+  },
+  "Q2298768": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
   "Q25520": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q263274": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q2732263": {
+   "death": "",
+   "dissolved": "1991",
+   "roles": []
+  },
+  "Q27627591": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q27756289": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q18204397",
+     "label": "Ministère des Affaires étrangères du Togo",
+     "prop": "P39",
+     "start": "2015-06-28"
+    },
+    {
+     "end": "2015-05-22",
+     "id": "Q18204397",
+     "label": "Ministère des Affaires étrangères du Togo",
+     "prop": "P39",
+     "start": "2013-09-17"
+    }
+   ]
+  },
+  "Q2862862": {
    "death": "",
    "dissolved": "",
    "roles": []
@@ -634,6 +1530,19 @@
     }
    ]
   },
+  "Q28877411": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q25520",
+     "label": "Iyad ag Ghali",
+     "prop": "P488",
+     "start": "2017-03-01"
+    }
+   ]
+  },
   "Q314650": {
    "death": "",
    "dissolved": "",
@@ -663,6 +1572,11 @@
      "start": "2019-07-08"
     }
    ]
+  },
+  "Q3201104": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
   },
   "Q32024": {
    "death": "",
@@ -726,6 +1640,72 @@
     }
    ]
   },
+  "Q324108": {
+   "death": "2022-01-16",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2000-02-15",
+     "id": "Q30100640",
+     "label": "Premier ministre du Mali",
+     "prop": "P39",
+     "start": "1994-02-04"
+    },
+    {
+     "end": "2020-08-18",
+     "id": "Q47006779",
+     "label": "président de la république du Mali",
+     "prop": "P39",
+     "start": "2013-09-04"
+    },
+    {
+     "end": "2007-09-03",
+     "id": "Q110585485",
+     "label": "président de l'Assemblée nationale du Mali",
+     "prop": "P39",
+     "start": "2002-09-16"
+    },
+    {
+     "end": "",
+     "id": "Q1255921",
+     "label": "président ou présidente",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
+  "Q34490": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q929300",
+     "label": "Saif al-Adel",
+     "prop": "P488",
+     "start": "2022"
+    },
+    {
+     "end": "2022",
+     "id": "Q186316",
+     "label": "Ayman Al-Zaouahiri",
+     "prop": "P488",
+     "start": "2011"
+    },
+    {
+     "end": "2011",
+     "id": "Q1317",
+     "label": "Oussama ben Laden",
+     "prop": "P488",
+     "start": "1988"
+    }
+   ]
+  },
+  "Q3488158": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
   "Q36597284": {
    "death": "",
    "dissolved": "",
@@ -760,7 +1740,99 @@
     }
    ]
   },
+  "Q38799": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q46930",
+     "label": "Khaled Mechaal",
+     "prop": "P488",
+     "start": "2024-10-16"
+    }
+   ]
+  },
+  "Q39259": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q1922067",
+     "label": "président de la république de Turquie",
+     "prop": "P39",
+     "start": "2014-08-28"
+    },
+    {
+     "end": "2014-08-28",
+     "id": "Q2430415",
+     "label": "Premier ministre de Turquie",
+     "prop": "P39",
+     "start": "2003-03-14"
+    },
+    {
+     "end": "2014-08-28",
+     "id": "Q21030356",
+     "label": "député turc",
+     "prop": "P39",
+     "start": "2003-03-09"
+    },
+    {
+     "end": "1998-11-06",
+     "id": "Q62925885",
+     "label": "maire d'Istanbul",
+     "prop": "P39",
+     "start": "1994-03-27"
+    },
+    {
+     "end": "",
+     "id": "Q1255921",
+     "label": "président ou présidente",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
+  "Q402598": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q83307",
+     "label": "ministre",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
   "Q4055562": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q4089252": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q28038712",
+     "label": "ambassadeur de la fédération de Russie",
+     "prop": "P39",
+     "start": ""
+    },
+    {
+     "end": "",
+     "id": "Q110636115",
+     "label": "ambassadeur de la fédération de Russie en Israël",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
+  "Q41053": {
    "death": "",
    "dissolved": "",
    "roles": []
@@ -775,6 +1847,33 @@
      "label": "vice-ministre de la Défense",
      "prop": "P39",
      "start": "2016-05-23"
+    }
+   ]
+  },
+  "Q42418": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2013",
+     "id": "Q193968",
+     "label": "Mohammad Omar",
+     "prop": "P488",
+     "start": "1994"
+    },
+    {
+     "end": "2016",
+     "id": "Q2829007",
+     "label": "Akhtar Mohammad Mansour",
+     "prop": "P488",
+     "start": "2015"
+    },
+    {
+     "end": "",
+     "id": "Q24237654",
+     "label": "Haibatullah Akhundzada",
+     "prop": "P488",
+     "start": "2016"
     }
    ]
   },
@@ -813,6 +1912,61 @@
    "dissolved": "",
    "roles": []
   },
+  "Q4414": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2025-05-03",
+     "id": "Q28015471",
+     "label": "Président de la République du togolaise",
+     "prop": "P39",
+     "start": "2005-05-04"
+    },
+    {
+     "end": "",
+     "id": "Q21296004",
+     "label": "député à l'Assemblée nationale du Togo",
+     "prop": "P39",
+     "start": ""
+    },
+    {
+     "end": "2005-02-25",
+     "id": "Q28015471",
+     "label": "Président de la République du togolaise",
+     "prop": "P39",
+     "start": "2005-02-05"
+    },
+    {
+     "end": "2005-02-24",
+     "id": "Q113946320",
+     "label": "Président de l'Assemblée nationale",
+     "prop": "P39",
+     "start": "2005-02-05"
+    },
+    {
+     "end": "",
+     "id": "Q30100661",
+     "label": "Premier ministre du Togo",
+     "prop": "P39",
+     "start": "2025-05-03"
+    },
+    {
+     "end": "2018-07-31",
+     "id": "Q137757782",
+     "label": "Chairperson of ECOWAS",
+     "prop": "P39",
+     "start": "2017-06-04"
+    },
+    {
+     "end": "",
+     "id": "Q1255921",
+     "label": "président ou présidente",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
   "Q44329": {
    "death": "",
    "dissolved": "",
@@ -832,6 +1986,11 @@
      "start": "2000-07-17"
     }
    ]
+  },
+  "Q4444191": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
   },
   "Q4458247": {
    "death": "",
@@ -872,10 +2031,135 @@
     }
    ]
   },
+  "Q4527247": {
+   "death": "2024-07-03",
+   "dissolved": "",
+   "roles": []
+  },
   "Q45666735": {
    "death": "2023-08-23",
    "dissolved": "",
    "roles": []
+  },
+  "Q5099859": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q5448556": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2014-03-14",
+     "id": "Q98755271",
+     "label": "Ministre de la défense du Mozambique",
+     "prop": "P39",
+     "start": "2008-03-27"
+    },
+    {
+     "end": "2025-01-15",
+     "id": "Q18565665",
+     "label": "président de la république du Mozambique",
+     "prop": "P39",
+     "start": "2015-01-15"
+    }
+   ]
+  },
+  "Q57265": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2019-04-11",
+     "id": "Q14948193",
+     "label": "président du Soudan",
+     "prop": "P39",
+     "start": "1989-06-30"
+    },
+    {
+     "end": "2002-08-19",
+     "id": "Q30100623",
+     "label": "Premier ministre du Soudan",
+     "prop": "P39",
+     "start": "1993-10-30"
+    }
+   ]
+  },
+  "Q57363": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2014-01-25",
+     "id": "Q19161338",
+     "label": "Président de la république de Madagascar",
+     "prop": "P39",
+     "start": "2009-03-17"
+    },
+    {
+     "end": "2023-09-09",
+     "id": "Q19161338",
+     "label": "Président de la république de Madagascar",
+     "prop": "P39",
+     "start": "2019-01-19"
+    },
+    {
+     "end": "2025-10-14",
+     "id": "Q19161338",
+     "label": "Président de la république de Madagascar",
+     "prop": "P39",
+     "start": "2023-12-16"
+    }
+   ]
+  },
+  "Q57418": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2007-01-24",
+     "id": "Q946339",
+     "label": "président de l'Union africaine",
+     "prop": "P39",
+     "start": "2006-01-24"
+    },
+    {
+     "end": "1987-07-27",
+     "id": "Q19161632",
+     "label": "président de l'Organisation de l'unité africaine",
+     "prop": "P39",
+     "start": "1986-07-28"
+    },
+    {
+     "end": "",
+     "id": "Q10353660",
+     "label": "président de la république du Congo",
+     "prop": "P39",
+     "start": "1997-10-25"
+    },
+    {
+     "end": "",
+     "id": "Q49001219",
+     "label": "Vice-président de la République du Congo",
+     "prop": "P39",
+     "start": ""
+    },
+    {
+     "end": "",
+     "id": "Q1255921",
+     "label": "président ou présidente",
+     "prop": "P39",
+     "start": ""
+    },
+    {
+     "end": "1992-08-31",
+     "id": "Q10353660",
+     "label": "président de la république du Congo",
+     "prop": "P39",
+     "start": "1979-02-08"
+    }
+   ]
   },
   "Q57452": {
    "death": "",
@@ -887,6 +2171,33 @@
      "label": "président de la République centrafricaine",
      "prop": "P39",
      "start": "2003-03-15"
+    }
+   ]
+  },
+  "Q57758": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2013-01-17",
+     "id": "Q16773091",
+     "label": "Premier ministre de la République centrafricaine",
+     "prop": "P39",
+     "start": "2008-01-22"
+    },
+    {
+     "end": "",
+     "id": "Q15710848",
+     "label": "président de la République centrafricaine",
+     "prop": "P39",
+     "start": "2016-03-30"
+    },
+    {
+     "end": "",
+     "id": "Q21295977",
+     "label": "député",
+     "prop": "P39",
+     "start": ""
     }
    ]
   },
@@ -958,6 +2269,74 @@
      "start": "2024-05-07"
     }
    ]
+  },
+  "Q58707": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q4448394",
+     "label": "Sergei Alexandrovsky",
+     "prop": "P169",
+     "start": "2022-04-08"
+    },
+    {
+     "end": "2022",
+     "id": "Q109492715",
+     "label": "Mikhail Poluboyarinov",
+     "prop": "P169",
+     "start": "2020"
+    }
+   ]
+  },
+  "Q61585271": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q61948280": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q7889404",
+     "label": "ambassadeur des États-Unis en République centrafricaine",
+     "prop": "P39",
+     "start": "2022-04-08"
+    },
+    {
+     "end": "2022-02",
+     "id": "Q7889265",
+     "label": "ambassadeur des États-Unis au Bénin",
+     "prop": "P39",
+     "start": "2019-07-04"
+    }
+   ]
+  },
+  "Q681487": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q7070753": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2010",
+     "id": "Q18204377",
+     "label": "ministre des Affaires étrangères",
+     "prop": "P39",
+     "start": "2009"
+    }
+   ]
+  },
+  "Q7226114": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
   },
   "Q76009895": {
    "death": "",
@@ -1150,6 +2529,46 @@
    "dissolved": "",
    "roles": []
   },
+  "Q808908": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q89408569": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2023-02-20",
+     "id": "Q114798282",
+     "label": "Minister of Defence",
+     "prop": "P39",
+     "start": "2019-01-24"
+    },
+    {
+     "end": "2023-02-20",
+     "id": "Q18204377",
+     "label": "ministre des Affaires étrangères",
+     "prop": "P39",
+     "start": "2022-10-18"
+    }
+   ]
+  },
+  "Q96357556": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q96395135": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q98081326": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
   "Q983654": {
    "death": "",
    "dissolved": "",
@@ -1209,6 +2628,40 @@
      "label": "Permanent member of the Security Council of Russia",
      "prop": "P39",
      "start": "2016-10-05"
+    }
+   ]
+  },
+  "Q98497406": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2020-09-25",
+     "id": "Q113669206",
+     "label": "Président du Comité national pour le salut du peuple",
+     "prop": "P39",
+     "start": "2020-08-19"
+    },
+    {
+     "end": "",
+     "id": "Q47006779",
+     "label": "président de la république du Mali",
+     "prop": "P39",
+     "start": "2021-05-24"
+    },
+    {
+     "end": "2021-05-25",
+     "id": "Q104858893",
+     "label": "Vice President of Mali",
+     "prop": "P39",
+     "start": "2020-09-25"
+    },
+    {
+     "end": "2025-12-24",
+     "id": "Q137762783",
+     "label": "President of the Alliance of Sahel States",
+     "prop": "P39",
+     "start": "2024-07-06"
     }
    ]
   }
