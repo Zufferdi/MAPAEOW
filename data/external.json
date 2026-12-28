@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "generated": "2026-12-24",
+  "generated": "2026-12-28",
   "sources": {
    "wikidata": {
     "label": "Wikidata",
@@ -2042,18 +2042,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q113407999",
-      "label": "Institute of Geology for the Development of Fossil Fuels",
-      "description": "Joint stock company in Moscow",
-      "description_en": "Joint stock company in Moscow",
-      "birth": "",
-      "inception": "1934",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q113407999",
-      "score": 100.0
-     },
-     {
       "id": "Q1141123",
       "label": "Rosneft",
       "description": "entreprise pétrolière russe",
@@ -2063,6 +2051,18 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Rosneft",
       "wiki_en": "https://en.wikipedia.org/wiki/Rosneft",
       "url": "https://www.wikidata.org/wiki/Q1141123",
+      "score": 100.0
+     },
+     {
+      "id": "Q113407999",
+      "label": "Institute of Geology for the Development of Fossil Fuels",
+      "description": "Joint stock company in Moscow",
+      "description_en": "Joint stock company in Moscow",
+      "birth": "",
+      "inception": "1934",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q113407999",
       "score": 100.0
      }
     ],
@@ -2094,18 +2094,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q136500275",
-      "label": "Michael Randrianirina",
-      "description": "militaire et homme d'État malgache",
-      "description_en": "Malagasy military officer and president of Madagascar since 2025",
-      "birth": "1973-08-23",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Michaël_Randrianirina",
-      "wiki_en": "https://en.wikipedia.org/wiki/Michael_Randrianirina",
-      "url": "https://www.wikidata.org/wiki/Q136500275",
-      "score": 100.0
-     },
-     {
       "id": "Q138712568",
       "label": "Michaêl RANDRIANIRINA",
       "description": "Président de la Réfondation de la république de Madagascar",
@@ -2115,6 +2103,18 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q138712568",
+      "score": 100.0
+     },
+     {
+      "id": "Q136500275",
+      "label": "Michael Randrianirina",
+      "description": "militaire et homme d'État malgache",
+      "description_en": "Malagasy military officer and president of Madagascar since 2025",
+      "birth": "1973-08-23",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Michaël_Randrianirina",
+      "wiki_en": "https://en.wikipedia.org/wiki/Michael_Randrianirina",
+      "url": "https://www.wikidata.org/wiki/Q136500275",
       "score": 100.0
      }
     ],
@@ -2967,19 +2967,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "13003657",
-      "name": "Oleg Deripaska",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/13003657",
-      "score": 100.0
-     },
-     {
       "id": "240220468",
       "name": "OLEG V. DERIPASKA",
       "role": "officers",
@@ -2990,6 +2977,19 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/240220468",
+      "score": 100.0
+     },
+     {
+      "id": "13003657",
+      "name": "Oleg Deripaska",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/13003657",
       "score": 100.0
      }
     ],
@@ -3040,18 +3040,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q58707",
-      "label": "Aeroflot",
-      "description": "compagnie aérienne nationale russe",
-      "description_en": "flag carrier of Russia",
-      "birth": "",
-      "inception": "1923-02-03",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Aeroflot",
-      "wiki_en": "https://en.wikipedia.org/wiki/Aeroflot",
-      "url": "https://www.wikidata.org/wiki/Q58707",
-      "score": 100.0
-     },
-     {
       "id": "Q97659094",
       "label": "Aeroflot",
       "description": "compagnie aérienne nationale de l'URSS",
@@ -3061,6 +3049,18 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q97659094",
+      "score": 100.0
+     },
+     {
+      "id": "Q58707",
+      "label": "Aeroflot",
+      "description": "compagnie aérienne nationale russe",
+      "description_en": "flag carrier of Russia",
+      "birth": "",
+      "inception": "1923-02-03",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Aeroflot",
+      "wiki_en": "https://en.wikipedia.org/wiki/Aeroflot",
+      "url": "https://www.wikidata.org/wiki/Q58707",
       "score": 100.0
      }
     ],
@@ -4237,6 +4237,19 @@
     "status": "confirmed",
     "matches": [
      {
+      "id": "13005652",
+      "name": "POLY TECHNOLOGIES INC",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "China"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/13005652",
+      "score": 100.0
+     },
+     {
       "id": "12158844",
       "name": "POLY TECHNOLOGIES, INC.",
       "role": "officers",
@@ -4260,19 +4273,6 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/13009990",
-      "score": 100.0
-     },
-     {
-      "id": "13005652",
-      "name": "POLY TECHNOLOGIES INC",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "China"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/13005652",
       "score": 100.0
      }
     ],
