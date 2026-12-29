@@ -1,6 +1,6 @@
 {
  "_doc": "Généré par scripts/build_status.py. Lu par etat.html.",
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "last_article": "2026-12-15",
  "articles": {
   "investigations": 80,
@@ -33,9 +33,9 @@
  },
  "sanctions": {
   "confirmed": 135,
-  "to_verify": 1,
+  "to_verify": 0,
   "delisted": 0,
-  "checked": "2026-12-23"
+  "checked": "2026-12-29"
  },
  "reports": {
   "indexed": 24,
@@ -57,7 +57,7 @@
   },
   "offshore": {
    "confirmed": 13,
-   "candidate": 30
+   "candidate": 31
   }
  },
  "un_reports": {
@@ -70,12 +70,7 @@
  },
  "lists": {
   "relations_to_review": [],
-  "sanctions_to_verify": [
-   {
-    "key": "dmitry filatov",
-    "name": "Dmitri Filatov"
-   }
-  ],
+  "sanctions_to_verify": [],
   "reports_without_text": [
    {
     "id": "https://alleyesonwagner.org/wp-content/uploads/2026/12/Recruitment_Organizations.pdf",

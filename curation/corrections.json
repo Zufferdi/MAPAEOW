@@ -16683,6 +16683,82 @@
           ]
         }
       ]
+    },
+    "verifier-2026-12-29": {
+      "proposals": [
+        {
+          "id": "ext-offshore-ilya savelyev-297788",
+          "cat": "Offshore Leaks",
+          "title": "Ilia Saveliev",
+          "before": "Officier assurant la liaison entre Africa Politology et le SVR, en contact régulier avec la direction de l'organisation ; passé par le département Monnaies et finances d'un ministère.",
+          "after": "Ilia Saveliev — intermediaries — Offshore Leaks — Russia",
+          "why": "Offshore Leaks : nom proche (score 100). Même personne ou organisation ?",
+          "link": "https://offshoreleaks.icij.org/nodes/297788",
+          "labels": [
+            "Même entité",
+            "Homonyme"
+          ],
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/external_curation.json",
+              "path": [
+                "ilya savelyev",
+                "offshore",
+                "confirm"
+              ],
+              "add": "297788"
+            }
+          ],
+          "ops_refuse": [
+            {
+              "file": "curation/external_curation.json",
+              "path": [
+                "ilya savelyev",
+                "offshore",
+                "reject"
+              ],
+              "add": "297788"
+            }
+          ]
+        },
+        {
+          "id": "ext-offshore-ilya savelyev-20944",
+          "cat": "Offshore Leaks",
+          "title": "Ilia Saveliev",
+          "before": "Officier assurant la liaison entre Africa Politology et le SVR, en contact régulier avec la direction de l'organisation ; passé par le département Monnaies et finances d'un ministère.",
+          "after": "Mr. ILia Saveliev — officers — Offshore Leaks — Russia",
+          "why": "Offshore Leaks : nom proche (score 100). Même personne ou organisation ?",
+          "link": "https://offshoreleaks.icij.org/nodes/20944",
+          "labels": [
+            "Même entité",
+            "Homonyme"
+          ],
+          "status": "proposed",
+          "ops": [
+            {
+              "file": "curation/external_curation.json",
+              "path": [
+                "ilya savelyev",
+                "offshore",
+                "confirm"
+              ],
+              "add": "20944"
+            }
+          ],
+          "ops_refuse": [
+            {
+              "file": "curation/external_curation.json",
+              "path": [
+                "ilya savelyev",
+                "offshore",
+                "reject"
+              ],
+              "add": "20944"
+            }
+          ]
+        }
+      ]
     }
   }
 }

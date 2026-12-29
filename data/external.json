@@ -1,23 +1,23 @@
 {
  "_meta": {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "sources": {
    "wikidata": {
     "label": "Wikidata",
     "license": "CC0",
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "queried_this_run": 0
    },
    "war": {
     "label": "War & Sanctions (GUR, Ukraine) via OpenSanctions",
     "license": "CC BY-NC 4.0",
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "source": "https://data.opensanctions.org/datasets/latest/ua_war_sanctions/targets.simple.csv"
    },
    "offshore": {
     "label": "ICIJ Offshore Leaks",
     "license": "ODbL / CC BY-SA — citer l'ICIJ",
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "source": "https://offshoreleaks-data.icij.org/offshoreleaks/csv/full-oldb.LATEST.zip"
    }
   },
@@ -32,7 +32,7 @@
    },
    "offshore": {
     "confirmed": 13,
-    "candidate": 30
+    "candidate": 31
    }
   },
   "_doc": "Par entité et par base : matches = fiches confirmées (affichées dans l'index) ; candidates = correspondances de nom NON vérifiées (jamais affichées). Validation : curation/external_curation.json."
@@ -178,18 +178,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q263274",
-      "label": "kremlin",
-      "description": "citadelle de certaines villes anciennes russes",
-      "description_en": "major fortified central complex found in historic Slavic cities",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin",
-      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin_(fortification)",
-      "url": "https://www.wikidata.org/wiki/Q263274",
-      "score": 100.0
-     },
-     {
       "id": "Q133274",
       "label": "Kremlin",
       "description": "grande forteresse située au cœur de Moscou, Russie",
@@ -199,6 +187,18 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin_de_Moscou",
       "wiki_en": "https://en.wikipedia.org/wiki/Kremlin",
       "url": "https://www.wikidata.org/wiki/Q133274",
+      "score": 100.0
+     },
+     {
+      "id": "Q263274",
+      "label": "kremlin",
+      "description": "citadelle de certaines villes anciennes russes",
+      "description_en": "major fortified central complex found in historic Slavic cities",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin",
+      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin_(fortification)",
+      "url": "https://www.wikidata.org/wiki/Q263274",
       "score": 100.0
      }
     ],
@@ -238,6 +238,30 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Le_Kremlin-Bicêtre",
       "url": "https://www.wikidata.org/wiki/Q135104",
       "score": 100.0
+     },
+     {
+      "id": "Q15824400",
+      "label": "Kremlin",
+      "description": "établissement humain en Allemagne",
+      "description_en": "human settlement in Germany",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q15824400",
+      "score": 100.0
+     },
+     {
+      "id": "Q124300360",
+      "label": "Kremlin",
+      "description": "jeu vidéo de 1986",
+      "description_en": "video game from 1986",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q124300360",
+      "score": 100.0
      }
     ]
    }
@@ -254,7 +278,8 @@
        "ru"
       ],
       "notes": [
-       "\"He is one of the key representatives of russian information campaigns in Africa, closely linked to the activities of the wagner group and kremlin structures. His activities include spreading disinformation, propaganda and control of pro-russian media in the Central African Republic (CAR). - In 2023, at a meeting with CAR President Faustin-Arcange Touadera, putin emphasized the importance of the russian house's activities in promoting russian interests in the region. - Under Sytyi's leadership, fake contests and initiatives are organized under the guise of cultural projects, but in fact promote pro-russian ideas. His activities are accompanied by accusations of war crimes, such as torture, extrajudicial executions, and forced displacement of the population, committed by wagner's group in the CAR. - He is the head of the \"\"russian house\"\" in Bangui, which is formally engaged in cultural and educational activities, but in fact is a cover for the activities of the wagner group. He organizes disinformation campaigns through social networks, radio and print media. - He cooperates with the CAR authorities to legitimize the wagner group's activities, coordinates local media resources and spreads pro-russian narratives. His campaigns are aimed at discrediting international organizations such as the UN, the EU, and the US and shaping a positive image of russia in Africa. - He is also the founder of Lobaye Invest, a company engaged in diamond and gold mining in the CAR. Both structures serve as the financial basis for the wagner group's operations and also promote russian propaganda in the region. - On March 02, 2025, he took part in a meeting of the Deputy Minister of Defense of russia in charge of operations in Africa, Yunus-Bek Yevkurov, with the President of the Central African Republic, Faustin-Arcange Touadera, and the Minister of National Defense and Army Reconstruction of the Central African Republic, Claude Ramo Biro, in Bangui, during which the parties agreed to expand cooperation in the defense and economic spheres.\""
+       "\"He is the head of the \"\"russian house\"\" in Bangui, which is formally engaged in cultural and educational activities, but in fact is a cover for the activities of the wagner group. He organizes disinformation campaigns through social networks, radio and print media. - In 2023, at a meeting with CAR President Faustin-Arcange Touadera, putin emphasized the importance of the russian house's activities in promoting russian interests in the region. - He cooperates with the CAR authorities to legitimize the wagner group's activities, coordinates local media resources and spreads pro-russian narratives. His campaigns are aimed at discrediting international organizations such as the UN, the EU, and the US and shaping a positive image of russia in Africa. - He is one of the key representatives of russian information campaigns in Africa, closely linked to the activities of the wagner group and kremlin structures. His activities include spreading disinformation, propaganda and control of pro-russian media in the Central African Republic (CAR). - Under Sytyi's leadership, fake contests and initiatives are organized under the guise of cultural projects, but in fact promote pro-russian ideas. His activities are accompanied by accusations of war crimes, such as torture, extrajudicial executions, and forced displacement of the population, committed by wagner's group in the CAR. - He is also the founder of Lobaye Invest, a company engaged in diamond and gold mining in the CAR. Both structures serve as the financial basis for the wagner group's operations and also promote russian propaganda in the region. - On March 02, 2025, he took part in a meeting of the Deputy Minister of Defense of russia in charge of operations in Africa, Yunus-Bek Yevkurov, with the President of the Central African Republic, Faustin-Arcange Touadera, and the Minister of National Defense and Army Reconstruction of the Central African Republic, Claude Ramo Biro, in Bangui, during which the parties agreed to expand cooperation in the defense and economic spheres.\"",
+       "\"In 2023, at a meeting with CAR President Faustin-Arcange Touadera, putin emphasized the importance of the russian house's activities in promoting russian interests in the region. - He is the head of the \"\"russian house\"\" in Bangui, which is formally engaged in cultural and educational activities, but in fact is a cover for the activities of the wagner group. He organizes disinformation campaigns through social networks, radio and print media. - He cooperates with the CAR authorities to legitimize the wagner group's activities, coordinates local media resources and spreads pro-russian narratives. His campaigns are aimed at discrediting international organizations such as the UN, the EU, and the US and shaping a positive image of russia in Africa. - He is one of the key representatives of russian information campaigns in Africa, closely linked to the activities of the wagner group and kremlin structures. His activities include spreading disinformation, propaganda and control of pro-russian media in the Central African Republic (CAR). - Under Sytyi's leadership, fake contests and initiatives are organized under the guise of cultural projects, but in fact promote pro-russian ideas. His activities are accompanied by accusations of war crimes, such as torture, extrajudicial executions, and forced displacement of the population, committed by wagner's group in the CAR. - He is also the founder of Lobaye Invest, a company engaged in diamond and gold mining in the CAR. Both structures serve as the financial basis for the wagner group's operations and also promote russian propaganda in the region. - On March 02, 2025, he took part in a meeting of the Deputy Minister of Defense of russia in charge of operations in Africa, Yunus-Bek Yevkurov, with the President of the Central African Republic, Faustin-Arcange Touadera, and the Minister of National Defense and Army Reconstruction of the Central African Republic, Claude Ramo Biro, in Bangui, during which the parties agreed to expand cooperation in the defense and economic spheres.\""
       ],
       "url": "https://www.opensanctions.org/entities/Q120851950/",
       "score": 100.0
@@ -549,7 +574,7 @@
        "ru"
       ],
       "notes": [
-       "\"He has close ties to the founder of the FPNV, Alexander Malkevich. It was Malkevich who supervised Shugaley's activities in Libya, organized the campaign for his release, and initiated the creation of films about Shugaley. After Shugaley's return from captivity, Malkevich facilitated his political integration, including his nomination to the State Council of the Komi Republic and his participation in the elections in St. Petersburg. Both defendants are public faces of russia's soft power and coordinate their activities within the state system of information influence. Cooperation with Malkevich indicates the existence of a centralized system of information expansion that serves the strategic interests of the aggressor state. - In 2024, Shugaley was detained in Chad, where he was part of the so-called \"\"russian House\"\", which is actually a cover for influence operations. He was again charged with election interference and espionage. After a short period of detention, he was released and returned to Moscow. - He is one of the key figures in the russian propaganda system with a special focus on the African continent and the Middle East and one of the important instruments of the russian federation's external influence, combining participation in international missions, media operations and domestic political processes. Within the framework of its activities, it is closely connected with the Foundation for the Protection of National Values (FPNV), which it has been heading since 2021, as well as with structures that were under the control of Yevgeny Prigozhin, in particular the so-called Wagner Group. Acting as a public mouthpiece for the foreign policy information operations of the aggressor state, Shuhaley positions himself as a \"\"sociologist\"\" and \"\"expert on international relations,\"\" which allows him to disguise propaganda activities as pseudo-analytical work. - He is actively involved in the information support of russia's armed aggression against Ukraine. In his Telegram channel with an audience of over 18 thousand subscribers, he systematically disseminates propaganda materials in support of the so-called \"\"special military operation,\"\" promotes anti-Western narratives and emphasizes his presence in combat zones. Such actions are aimed at legitimizing the foreign policy of the aggressor state and creating the image of a \"\"field expert\"\". - In 2019, Shugaley was detained in Libya on suspicion of election interference and espionage. After 18 months of detention, Shugaley was released and reportedly received a monetary compensation from Prigozhin in the amount of 18 million rubles. His return to russia was accompanied by a large-scale information campaign, including the creation of the films \"\"Shugaley\"\", \"\"Shugaley-2\"\" and \"\"Shugaley-3\"\", which shaped the image of a \"\"hero\"\" and at the same time strengthened the public image of the Wagner Group.\""
+       "\"In 2019, Shugaley was detained in Libya on suspicion of election interference and espionage. After 18 months of detention, Shugaley was released and reportedly received a monetary compensation from Prigozhin in the amount of 18 million rubles. His return to russia was accompanied by a large-scale information campaign, including the creation of the films \"\"Shugaley\"\", \"\"Shugaley-2\"\" and \"\"Shugaley-3\"\", which shaped the image of a \"\"hero\"\" and at the same time strengthened the public image of the Wagner Group. - He is one of the key figures in the russian propaganda system with a special focus on the African continent and the Middle East and one of the important instruments of the russian federation's external influence, combining participation in international missions, media operations and domestic political processes. Within the framework of its activities, it is closely connected with the Foundation for the Protection of National Values (FPNV), which it has been heading since 2021, as well as with structures that were under the control of Yevgeny Prigozhin, in particular the so-called Wagner Group. Acting as a public mouthpiece for the foreign policy information operations of the aggressor state, Shuhaley positions himself as a \"\"sociologist\"\" and \"\"expert on international relations,\"\" which allows him to disguise propaganda activities as pseudo-analytical work. - In 2024, Shugaley was detained in Chad, where he was part of the so-called \"\"russian House\"\", which is actually a cover for influence operations. He was again charged with election interference and espionage. After a short period of detention, he was released and returned to Moscow. - He is actively involved in the information support of russia's armed aggression against Ukraine. In his Telegram channel with an audience of over 18 thousand subscribers, he systematically disseminates propaganda materials in support of the so-called \"\"special military operation,\"\" promotes anti-Western narratives and emphasizes his presence in combat zones. Such actions are aimed at legitimizing the foreign policy of the aggressor state and creating the image of a \"\"field expert\"\". - He has close ties to the founder of the FPNV, Alexander Malkevich. It was Malkevich who supervised Shugaley's activities in Libya, organized the campaign for his release, and initiated the creation of films about Shugaley. After Shugaley's return from captivity, Malkevich facilitated his political integration, including his nomination to the State Council of the Komi Republic and his participation in the elections in St. Petersburg. Both defendants are public faces of russia's soft power and coordinate their activities within the state system of information influence. Cooperation with Malkevich indicates the existence of a centralized system of information expansion that serves the strategic interests of the aggressor state.\""
       ],
       "url": "https://www.opensanctions.org/entities/Q106574308/",
       "score": 100.0,
@@ -772,7 +797,8 @@
        "\"\""
       ],
       "url": "https://www.opensanctions.org/entities/Q32024/",
-      "score": 100.0
+      "score": 100.0,
+      "name_main": "ШОЙГУ Сергей Кужугетович"
      }
     ],
     "candidates": []
@@ -902,6 +928,30 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q1718628",
+      "score": 100.0
+     },
+     {
+      "id": "Q925638",
+      "label": "KGB",
+      "description": "station de radio américaine",
+      "description_en": "radio station in San Diego, California",
+      "birth": "",
+      "inception": "1941",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/KGB_(AM)",
+      "url": "https://www.wikidata.org/wiki/Q925638",
+      "score": 100.0
+     },
+     {
+      "id": "Q1103042",
+      "label": "KGB",
+      "description": "single d'Adéla, sorti en 2026",
+      "description_en": "2026 single by Adéla",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB_(chanson)",
+      "wiki_en": "https://en.wikipedia.org/wiki/KGB_(song)",
+      "url": "https://www.wikidata.org/wiki/Q1103042",
       "score": 100.0
      }
     ]
@@ -1116,6 +1166,17 @@
       "jurisdiction": "Bahamas",
       "incorporation": "06-JAN-1997",
       "url": "https://offshoreleaks.icij.org/nodes/10186131",
+      "score": 94.4
+     },
+     {
+      "id": "20051800",
+      "name": "ROOD INTERNATIONAL LTD.",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "06-JAN-1997",
+      "url": "https://offshoreleaks.icij.org/nodes/20051800",
       "score": 94.4
      }
     ]
@@ -1423,6 +1484,30 @@
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q140578105",
       "score": 100.0
+     },
+     {
+      "id": "Q15072103",
+      "label": "Ivan Maslov",
+      "description": "",
+      "description_en": "",
+      "birth": "1912-11-25",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q15072103",
+      "score": 100.0
+     },
+     {
+      "id": "Q131305486",
+      "label": "Ivan Maslov",
+      "description": "",
+      "description_en": "",
+      "birth": "1925-09-13",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q131305486",
+      "score": 100.0
      }
     ]
    }
@@ -1542,6 +1627,45 @@
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/36051",
       "score": 100.0
+     },
+     {
+      "id": "67934",
+      "name": "Ivanov Andrei",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/67934",
+      "score": 100.0
+     },
+     {
+      "id": "25945",
+      "name": "MR ANDREY IVANOV",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/25945",
+      "score": 100.0
+     },
+     {
+      "id": "240045242",
+      "name": "ANDRII IVANOV",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [
+       "Cyprus"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240045242",
+      "score": 100.0
      }
     ]
    }
@@ -1574,6 +1698,20 @@
       "incorporation": "27-OCT-2014",
       "url": "https://offshoreleaks.icij.org/nodes/240023872",
       "score": 94.1
+     },
+     {
+      "id": "56081045",
+      "name": "MP INVEST LIMITED",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "United States",
+       "Saint Kitts and Nevis"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56081045",
+      "score": 94.1
      }
     ]
    }
@@ -1582,18 +1720,6 @@
    "wikidata": {
     "status": "confirmed",
     "matches": [
-     {
-      "id": "Q114341246",
-      "label": "Ibrahim Traoré",
-      "description": "militaire et homme d'État burkinabè",
-      "description_en": "military leader of Burkina Faso since 2022",
-      "birth": "1988-03-14",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Ibrahim_Traoré",
-      "wiki_en": "https://en.wikipedia.org/wiki/Ibrahim_Traoré",
-      "url": "https://www.wikidata.org/wiki/Q114341246",
-      "score": 100.0
-     },
      {
       "id": "Q134717793",
       "label": "Ibrahim Traore",
@@ -1604,6 +1730,18 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q134717793",
+      "score": 100.0
+     },
+     {
+      "id": "Q114341246",
+      "label": "Ibrahim Traoré",
+      "description": "militaire et homme d'État burkinabè",
+      "description_en": "military leader of Burkina Faso since 2022",
+      "birth": "1988-03-14",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Ibrahim_Traoré",
+      "wiki_en": "https://en.wikipedia.org/wiki/Ibrahim_Traoré",
+      "url": "https://www.wikidata.org/wiki/Q114341246",
       "score": 100.0
      }
     ],
@@ -1678,9 +1816,9 @@
        "ru"
       ],
       "notes": [
-       "\"As part of his work as an advisor to the \"\"Eurasia\"\" ANO, he serves as a leading expert on international relations, regularly conducts workshops for students, moderates discussion forums, and participates in specialized media projects and podcasts, where he analyzes the geopolitical agenda. - On September 3, 2026, he published an op-ed for RT titled \"\"Property as a Weapon,\"\" in which he proposed using the property of foreign states to finance russian armaments. Commenting on the closure of the \"\"russian house\"\" in Berlin and the corresponding restrictions on German cultural institutions in russia, he called for treating the state assets of countries he termed \"\"hostile\"\" as a potential source of funding for the production of russian drones, shells, ammunition, missiles, tanks, and aircraft. - Additionally, while heading \"\"rossotrudnichestvo,\"\" Primakov supported information campaigns aimed at portraying russian military personnel as defenders of the Ukrainian population. In particular, on November 3, 2023, he promoted a trip by Serbian blogger Milan Janković to russian military positions in the Donetsk region and announced the screening of a documentary film about this trip at the \"\"russian house\"\" in Belgrade. - After resigning on April 27, 2026, he assumed the position of senior advisor at the \"\"Eurasia\"\" ANO and continued his media work, particularly on Sputnik Radio. - In April 2025, Primakov spoke of the need to engage with Ukrainian citizens who had emigrated to European countries. In particular, in an interview with the publication \"\"Soyuznoe veche,\"\" he emphasized the importance of maintaining contact, through russian cultural centers abroad, with Ukrainians who are critical of the current Ukrainian government. According to Primakov, some Ukrainian citizens attend events at \"\"russian houses,\"\" use their libraries, and bring their children to classes. - On February 28, 2025, Primakov accused the Ukrainian leadership of allegedly seeking to organize \"\"bloody provocations\"\" resulting in mass civilian casualties, for which russia would supposedly be held responsible. - On September 29, 2023, Primakov spoke out in support of the criminal prosecution of a Kazakhstani citizen against whom a case had been opened for participating in hostilities on the side of Ukraine. He called it an allied duty to assist in \"\"dealing with various kinds of criminals who have sided with the Kyiv nazi regime.\"\" - On April 7, 2026, he publicly confirmed rossotrudnichestvo’s support for the russian invasion of Ukraine. In his statement announcing his resignation, he noted that the agency is subject to EU sanctions due to its \"\"unreserved support for russia’s foreign policy and the special military operation.\"\" According to Primakov, due to international restrictions, some of the overseas \"\"russian houses\"\" were closed or suspended, but during his tenure, the agency opened more than 20 partner offices and expanded its presence in Africa, Asia, and Latin America. - On his Telegram channel, Primakov systematically spread accusations against Ukraine and its military and political leadership. In particular, on April 26, 2023, commenting on the arson attack on the \"\"russian house\"\" building in Nicosia, Cyprus, he claimed—without providing any evidence—that the attackers, in his opinion, were supporters of the Ukrainian government, most likely Ukrainians. At the same time, he drew a parallel with the events of May 2, 2014, in Odesa, exploiting the tragedy to level accusations against Ukrainians. - On November 10, 2023, Primakov called on Ukrainians to resist mobilization into the Ukrainian Defense Forces. In his post, he claimed that the war had allegedly been started by \"\"Nazis and thieves in Kyiv,\"\" shifting the blame for russian aggression onto the Ukrainian leadership. The post was intended to discredit Ukraine’s mobilization policy and spread the narrative that the Ukrainian government’s actions were allegedly illegitimate. - A russian journalist, government official, and politician who headed the federal agency \"\"rossotrudnichestvo\"\" from 2020 to 2026. He previously served as a state duma deputy for the \"\"United russia\"\" party and as putin's authorized representative in the 2018 presidential election. - In November 2024, Primakov received the \"\"10 Years of Crimea’s reunification with russia\"\" medal from the russian occupation administration of temporarily occupied Crimea. The award ceremony took place during the Yalta International Forum in Moscow, organized with the participation of russian government officials. - In addition, he works closely with the federal agency \"\"rossotrudnichestvo,\"\" particularly on issues related to russian elections in the context of foreign policy. - He is a member of the presidium of the russian public association \"\"Council on Foreign and Defense Policy,\"\" which promotes the development and implementation of strategic concepts for russia’s development, as well as its foreign and defense policies",
-       "one of its many projects is the Valdai international discussion club. - In January 2026, Primakov announced that rossotrudnichestvo was collaborating with entities linked to a russian private military company that had previously established \"\"russian houses\"\" in Mali and the Central African Republic. In an interview with the Vedomosti, he stated that several employees of that organization had moved to work for \"\"rossotrudnichestvo\"\". - In July 2025, in an interview with RBC, Primakov admitted to using the agency he heads to deliberately spread provocative claims about Ukrainian history and culture. According to him, on the eve of the closure of the \"\"rossotrudnichestvo\"\" office in Kyiv, the agency organized an event marking the anniversary of Taras Shevchenko’s death, during which he was presented as a russian writer. Primakov claimed that Shevchenko allegedly wrote all his works in russian, but admitted that such a statement was intended to provoke the Ukrainian audience.\"",
-       "\"On September 3, 2026, he published an op-ed for RT titled \"\"Property as a Weapon,\"\" in which he proposed using the property of foreign states to finance russian armaments. Commenting on the closure of the \"\"russian house\"\" in Berlin and the corresponding restrictions on German cultural institutions in russia, he called for treating the state assets of countries he termed \"\"hostile\"\" as a potential source of funding for the production of russian drones, shells, ammunition, missiles, tanks, and aircraft. - Additionally, while heading \"\"rossotrudnichestvo,\"\" Primakov supported information campaigns aimed at portraying russian military personnel as defenders of the Ukrainian population. In particular, on November 3, 2023, he promoted a trip by Serbian blogger Milan Janković to russian military positions in the Donetsk region and announced the screening of a documentary film about this trip at the \"\"russian house\"\" in Belgrade. - In January 2026, Primakov announced that rossotrudnichestvo was collaborating with entities linked to a russian private military company that had previously established \"\"russian houses\"\" in Mali and the Central African Republic. In an interview with the Vedomosti, he stated that several employees of that organization had moved to work for \"\"rossotrudnichestvo\"\". - After resigning on April 27, 2026, he assumed the position of senior advisor at the \"\"Eurasia\"\" ANO and continued his media work, particularly on Sputnik Radio. - In April 2025, Primakov spoke of the need to engage with Ukrainian citizens who had emigrated to European countries. In particular, in an interview with the publication \"\"Soyuznoe veche,\"\" he emphasized the importance of maintaining contact, through russian cultural centers abroad, with Ukrainians who are critical of the current Ukrainian government. According to Primakov, some Ukrainian citizens attend events at \"\"russian houses,\"\" use their libraries, and bring their children to classes. - On September 29, 2023, Primakov spoke out in support of the criminal prosecution of a Kazakhstani citizen against whom a case had been opened for participating in hostilities on the side of Ukraine. He called it an allied duty to assist in \"\"dealing with various kinds of criminals who have sided with the Kyiv nazi regime.\"\" - On April 7, 2026, he publicly confirmed rossotrudnichestvo’s support for the russian invasion of Ukraine. In his statement announcing his resignation, he noted that the agency is subject to EU sanctions due to its \"\"unreserved support for russia’s foreign policy and the special military operation.\"\" According to Primakov, due to international restrictions, some of the overseas \"\"russian houses\"\" were closed or suspended, but during his tenure, the agency opened more than 20 partner offices and expanded its presence in Africa, Asia, and Latin America. - On his Telegram channel, Primakov systematically spread accusations against Ukraine and its military and political leadership. In particular, on April 26, 2023, commenting on the arson attack on the \"\"russian house\"\" building in Nicosia, Cyprus, he claimed—without providing any evidence—that the attackers, in his opinion, were supporters of the Ukrainian government, most likely Ukrainians. At the same time, he drew a parallel with the events of May 2, 2014, in Odesa, exploiting the tragedy to level accusations against Ukrainians. - On November 10, 2023, Primakov called on Ukrainians to resist mobilization into the Ukrainian Defense Forces. In his post, he claimed that the war had allegedly been started by \"\"Nazis and thieves in Kyiv,\"\" shifting the blame for russian aggression onto the Ukrainian leadership. The post was intended to discredit Ukraine’s mobilization policy and spread the narrative that the Ukrainian government’s actions were allegedly illegitimate. - He is a member of the presidium of the russian public association \"\"Council on Foreign and Defense Policy,\"\" which promotes the development and implementation of strategic concepts for russia’s development, as well as its foreign and defense policies"
+       "\"He is a member of the presidium of the russian public association \"\"Council on Foreign and Defense Policy,\"\" which promotes the development and implementation of strategic concepts for russia’s development, as well as its foreign and defense policies",
+       "one of its many projects is the Valdai international discussion club. - In April 2025, Primakov spoke of the need to engage with Ukrainian citizens who had emigrated to European countries. In particular, in an interview with the publication \"\"Soyuznoe veche,\"\" he emphasized the importance of maintaining contact, through russian cultural centers abroad, with Ukrainians who are critical of the current Ukrainian government. According to Primakov, some Ukrainian citizens attend events at \"\"russian houses,\"\" use their libraries, and bring their children to classes. - On April 7, 2026, he publicly confirmed rossotrudnichestvo’s support for the russian invasion of Ukraine. In his statement announcing his resignation, he noted that the agency is subject to EU sanctions due to its \"\"unreserved support for russia’s foreign policy and the special military operation.\"\" According to Primakov, due to international restrictions, some of the overseas \"\"russian houses\"\" were closed or suspended, but during his tenure, the agency opened more than 20 partner offices and expanded its presence in Africa, Asia, and Latin America. - On September 29, 2023, Primakov spoke out in support of the criminal prosecution of a Kazakhstani citizen against whom a case had been opened for participating in hostilities on the side of Ukraine. He called it an allied duty to assist in \"\"dealing with various kinds of criminals who have sided with the Kyiv nazi regime.\"\" - On September 3, 2026, he published an op-ed for RT titled \"\"Property as a Weapon,\"\" in which he proposed using the property of foreign states to finance russian armaments. Commenting on the closure of the \"\"russian house\"\" in Berlin and the corresponding restrictions on German cultural institutions in russia, he called for treating the state assets of countries he termed \"\"hostile\"\" as a potential source of funding for the production of russian drones, shells, ammunition, missiles, tanks, and aircraft. - On November 10, 2023, Primakov called on Ukrainians to resist mobilization into the Ukrainian Defense Forces. In his post, he claimed that the war had allegedly been started by \"\"Nazis and thieves in Kyiv,\"\" shifting the blame for russian aggression onto the Ukrainian leadership. The post was intended to discredit Ukraine’s mobilization policy and spread the narrative that the Ukrainian government’s actions were allegedly illegitimate. - A russian journalist, government official, and politician who headed the federal agency \"\"rossotrudnichestvo\"\" from 2020 to 2026. He previously served as a state duma deputy for the \"\"United russia\"\" party and as putin's authorized representative in the 2018 presidential election. - As part of his work as an advisor to the \"\"Eurasia\"\" ANO, he serves as a leading expert on international relations, regularly conducts workshops for students, moderates discussion forums, and participates in specialized media projects and podcasts, where he analyzes the geopolitical agenda. - In July 2025, in an interview with RBC, Primakov admitted to using the agency he heads to deliberately spread provocative claims about Ukrainian history and culture. According to him, on the eve of the closure of the \"\"rossotrudnichestvo\"\" office in Kyiv, the agency organized an event marking the anniversary of Taras Shevchenko’s death, during which he was presented as a russian writer. Primakov claimed that Shevchenko allegedly wrote all his works in russian, but admitted that such a statement was intended to provoke the Ukrainian audience. - In January 2026, Primakov announced that rossotrudnichestvo was collaborating with entities linked to a russian private military company that had previously established \"\"russian houses\"\" in Mali and the Central African Republic. In an interview with the Vedomosti, he stated that several employees of that organization had moved to work for \"\"rossotrudnichestvo\"\". - In addition, he works closely with the federal agency \"\"rossotrudnichestvo,\"\" particularly on issues related to russian elections in the context of foreign policy. - On his Telegram channel, Primakov systematically spread accusations against Ukraine and its military and political leadership. In particular, on April 26, 2023, commenting on the arson attack on the \"\"russian house\"\" building in Nicosia, Cyprus, he claimed—without providing any evidence—that the attackers, in his opinion, were supporters of the Ukrainian government, most likely Ukrainians. At the same time, he drew a parallel with the events of May 2, 2014, in Odesa, exploiting the tragedy to level accusations against Ukrainians. - After resigning on April 27, 2026, he assumed the position of senior advisor at the \"\"Eurasia\"\" ANO and continued his media work, particularly on Sputnik Radio. - On February 28, 2025, Primakov accused the Ukrainian leadership of allegedly seeking to organize \"\"bloody provocations\"\" resulting in mass civilian casualties, for which russia would supposedly be held responsible. - In November 2024, Primakov received the \"\"10 Years of Crimea’s reunification with russia\"\" medal from the russian occupation administration of temporarily occupied Crimea. The award ceremony took place during the Yalta International Forum in Moscow, organized with the participation of russian government officials. - Additionally, while heading \"\"rossotrudnichestvo,\"\" Primakov supported information campaigns aimed at portraying russian military personnel as defenders of the Ukrainian population. In particular, on November 3, 2023, he promoted a trip by Serbian blogger Milan Janković to russian military positions in the Donetsk region and announced the screening of a documentary film about this trip at the \"\"russian house\"\" in Belgrade.\"",
+       "\"He is a member of the presidium of the russian public association \"\"Council on Foreign and Defense Policy,\"\" which promotes the development and implementation of strategic concepts for russia’s development, as well as its foreign and defense policies"
       ],
       "url": "https://www.opensanctions.org/entities/Q21154033/",
       "score": 100.0
@@ -1769,6 +1907,30 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q4297107",
+      "score": 100.0
+     },
+     {
+      "id": "Q4089251",
+      "label": "Mikhail Bogdanov",
+      "description": "Russian military leader (1898-1969)",
+      "description_en": "Russian military leader (1898-1969)",
+      "birth": "1898-12-08",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4089251",
+      "score": 100.0
+     },
+     {
+      "id": "Q91892841",
+      "label": "Mikhail Bogdanov",
+      "description": "researcher (ORCID 0000-0002-7176-8127)",
+      "description_en": "researcher (ORCID 0000-0002-7176-8127)",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q91892841",
       "score": 100.0
      }
     ]
@@ -1864,7 +2026,8 @@
        "ru"
       ],
       "notes": [
-       "\"He is the founder and leader of the public organization \"\"International Eurasian Movement\"\", which has branches in 29 countries, including the CIS countries, in the EU countries (Germany, France, Italy, the United Kingdom), in America (USA, Venezuela, Chile), in the Middle East (Lebanon), in Muslim countries (Syria, Egypt, Turkey, Iran, Pakistan), in the Far East (India, Japan, Vietnam). - Dugin's activities are aimed at creating a Eurasian superpower through the integration of russia with the former Soviet republics into the new Eurasian Union (EAU). - He is associated with many right-wing radical politicians in the EU and the USA. Western media call him the \"\"gray cardinal\"\" of the russian dictator, and his book on geopolitics is a blueprint for putin's foreign policy. - In early December 2024, Dugin spoke online at the opening of the \"\"Days of Daria Dugina\"\" in Serbia, co-organized and attended by representatives from Italy, France, and the Czech Republic. - Systematically supports the armed aggression of the russian federation against Ukraine, the annexation of the Ukrainian Crimea by russia, putin's policy and the kremlin regime. - He is the director of the Institute of Constantinople, a russian scientific and expert center specializing in the development of development strategies in key areas and branches of management. - Spreads kremlin propaganda narratives about the \"\"Kyiv junta\"\" and the need to \"\"protect the south-east of Ukraine from neo-Nazis\"\", promotes his ideology with the help of public organizations and think tanks under his control. - In March 2025, on the air of the program \"\"Escalation of Alexander Dugin\"\" on Sputnik radio, he called for a \"\"Oreshnik\"\" ballistic missile strike on the center of Kyiv, Kharkiv and Odesa and \"\"destroy everything and everyone!\"\". - Since 2012, he has regularly called for the killing of Ukrainians, the invasion of Ukraine and opposed the existence of Ukraine as an independent state. He had an influence on pro-russian protests in the eastern cities of Ukraine in 2014. He called the annexation of the Ukrainian Crimea by russia \"\"the beginning of land grabbing\"\", and the so-called \"\"SMO\"\" - a challenge to the unipolar world, the results of which will establish a \"\"new world order\"\". - Known as the main ideologist of \"\"russian World\"\" and the author of the book \"\"Ukraine. My War. Geopolitical Diary\"\". - He is a permanent member of the Izbor Club, a community of experts studying the foreign and domestic policies of russia, one of whose key tasks is \"\"to promote the formation of a powerful political and ideological coalition of patriot statesmen, an imperial front that opposes the manipulations carried out in russian politics by foreign centers of influence and the \"\"fifth column\"\" from within the country\"\".\""
+       "\"He is associated with many right-wing radical politicians in the EU and the USA. Western media call him the \"\"gray cardinal\"\" of the russian dictator, and his book on geopolitics is a blueprint for putin's foreign policy. - Dugin's activities are aimed at creating a Eurasian superpower through the integration of russia with the former Soviet republics into the new Eurasian Union (EAU). - In early December 2024, Dugin spoke online at the opening of the \"\"Days of Daria Dugina\"\" in Serbia, co-organized and attended by representatives from Italy, France, and the Czech Republic. - Known as the main ideologist of \"\"russian World\"\" and the author of the book \"\"Ukraine. My War. Geopolitical Diary\"\". - Since 2012, he has regularly called for the killing of Ukrainians, the invasion of Ukraine and opposed the existence of Ukraine as an independent state. He had an influence on pro-russian protests in the eastern cities of Ukraine in 2014. He called the annexation of the Ukrainian Crimea by russia \"\"the beginning of land grabbing\"\", and the so-called \"\"SMO\"\" - a challenge to the unipolar world, the results of which will establish a \"\"new world order\"\". - He is the director of the Institute of Constantinople, a russian scientific and expert center specializing in the development of development strategies in key areas and branches of management. - He is the founder and leader of the public organization \"\"International Eurasian Movement\"\", which has branches in 29 countries, including the CIS countries, in the EU countries (Germany, France, Italy, the United Kingdom), in America (USA, Venezuela, Chile), in the Middle East (Lebanon), in Muslim countries (Syria, Egypt, Turkey, Iran, Pakistan), in the Far East (India, Japan, Vietnam). - Systematically supports the armed aggression of the russian federation against Ukraine, the annexation of the Ukrainian Crimea by russia, putin's policy and the kremlin regime. - In March 2025, on the air of the program \"\"Escalation of Alexander Dugin\"\" on Sputnik radio, he called for a \"\"Oreshnik\"\" ballistic missile strike on the center of Kyiv, Kharkiv and Odesa and \"\"destroy everything and everyone!\"\". - He is a permanent member of the Izbor Club, a community of experts studying the foreign and domestic policies of russia, one of whose key tasks is \"\"to promote the formation of a powerful political and ideological coalition of patriot statesmen, an imperial front that opposes the manipulations carried out in russian politics by foreign centers of influence and the \"\"fifth column\"\" from within the country\"\". - Spreads kremlin propaganda narratives about the \"\"Kyiv junta\"\" and the need to \"\"protect the south-east of Ukraine from neo-Nazis\"\", promotes his ideology with the help of public organizations and think tanks under his control.\"",
+       "\"He is associated with many right-wing radical politicians in the EU and the USA. Western media call him the \"\"gray cardinal\"\" of the russian dictator, and his book on geopolitics is a blueprint for putin's foreign policy. - Spreads kremlin propaganda narratives about the \"\"Kyiv junta\"\" and the need to \"\"protect the south-east of Ukraine from neo-Nazis\"\", promotes his ideology with the help of public organizations and think tanks under his control. - In early December 2024, Dugin spoke online at the opening of the \"\"Days of Daria Dugina\"\" in Serbia, co-organized and attended by representatives from Italy, France, and the Czech Republic. - Known as the main ideologist of \"\"russian World\"\" and the author of the book \"\"Ukraine. My War. Geopolitical Diary\"\". - Since 2012, he has regularly called for the killing of Ukrainians, the invasion of Ukraine and opposed the existence of Ukraine as an independent state. He had an influence on pro-russian protests in the eastern cities of Ukraine in 2014. He called the annexation of the Ukrainian Crimea by russia \"\"the beginning of land grabbing\"\", and the so-called \"\"SMO\"\" - a challenge to the unipolar world, the results of which will establish a \"\"new world order\"\". - He is the director of the Institute of Constantinople, a russian scientific and expert center specializing in the development of development strategies in key areas and branches of management. - He is the founder and leader of the public organization \"\"International Eurasian Movement\"\", which has branches in 29 countries, including the CIS countries, in the EU countries (Germany, France, Italy, the United Kingdom), in America (USA, Venezuela, Chile), in the Middle East (Lebanon), in Muslim countries (Syria, Egypt, Turkey, Iran, Pakistan), in the Far East (India, Japan, Vietnam). - Systematically supports the armed aggression of the russian federation against Ukraine, the annexation of the Ukrainian Crimea by russia, putin's policy and the kremlin regime. - In March 2025, on the air of the program \"\"Escalation of Alexander Dugin\"\" on Sputnik radio, he called for a \"\"Oreshnik\"\" ballistic missile strike on the center of Kyiv, Kharkiv and Odesa and \"\"destroy everything and everyone!\"\". - He is a permanent member of the Izbor Club, a community of experts studying the foreign and domestic policies of russia, one of whose key tasks is \"\"to promote the formation of a powerful political and ideological coalition of patriot statesmen, an imperial front that opposes the manipulations carried out in russian politics by foreign centers of influence and the \"\"fifth column\"\" from within the country\"\". - Dugin's activities are aimed at creating a Eurasian superpower through the integration of russia with the former Soviet republics into the new Eurasian Union (EAU).\""
       ],
       "url": "https://www.opensanctions.org/entities/Q438839/",
       "score": 100.0
@@ -1981,6 +2144,42 @@
       "wiki_en": "https://en.wikipedia.org/wiki/Alexander_Andreyevich_Ivanov",
       "url": "https://www.wikidata.org/wiki/Q76829",
       "score": 100.0
+     },
+     {
+      "id": "Q111599252",
+      "label": "Alexander Ivanov",
+      "description": "Russian/German church organist",
+      "description_en": "Russian/German church organist",
+      "birth": "1976",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q111599252",
+      "score": 100.0
+     },
+     {
+      "id": "Q102406316",
+      "label": "Alexander Ivanov",
+      "description": "Dr. rer. nat. Ruprecht-Karls-Universität Heidelberg 2013",
+      "description_en": "Dr. rer. nat. Ruprecht-Karls-Universität Heidelberg 2013",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q102406316",
+      "score": 100.0
+     },
+     {
+      "id": "Q138009520",
+      "label": "Alexander Ivanov",
+      "description": "Russian pentecostal pastor (1880–1935)",
+      "description_en": "Russian pentecostal pastor (1880–1935)",
+      "birth": "1880",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q138009520",
+      "score": 100.0
      }
     ]
    },
@@ -1995,8 +2194,7 @@
        "ru"
       ],
       "notes": [
-       "\"He actively supports the kremlin's propaganda and aggression against Ukraine, and is directly involved in the implementation of the kremlin's information warfare aimed at shaping a negative image of Ukraine and strengthening russia's influence on a global scale. - In October 2021, he received a commendation from the National Assembly of the CAR for \"\"assistance in the fight against armed gangs and terrorists.\"\" - He is the spokesman for the wagner group in the Central African Republic (CAR) and the founder and head of the russian \"\"Commonwealth of Officers for International Security\"\", which sent russian military instructors to the CAR. As the head of the COIS, he is the official representative of russian specialists working in the CAR. - He has repeatedly publicly accused Ukrainian advisers in the Sahel of working in the interests of France and thus opposing russia, and stated that \"\"the Kyiv regime acts in this case as a pawn subject to Paris' decisions.\"\"\"",
-       "\"He has repeatedly publicly accused Ukrainian advisers in the Sahel of working in the interests of France and thus opposing russia, and stated that \"\"the Kyiv regime acts in this case as a pawn subject to Paris' decisions.\"\" - In October 2021, he received a commendation from the National Assembly of the CAR for \"\"assistance in the fight against armed gangs and terrorists.\"\" - He actively supports the kremlin's propaganda and aggression against Ukraine, and is directly involved in the implementation of the kremlin's information warfare aimed at shaping a negative image of Ukraine and strengthening russia's influence on a global scale. - He is the spokesman for the wagner group in the Central African Republic (CAR) and the founder and head of the russian \"\"Commonwealth of Officers for International Security\"\", which sent russian military instructors to the CAR. As the head of the COIS, he is the official representative of russian specialists working in the CAR.\""
+       "\"He is the spokesman for the wagner group in the Central African Republic (CAR) and the founder and head of the russian \"\"Commonwealth of Officers for International Security\"\", which sent russian military instructors to the CAR. As the head of the COIS, he is the official representative of russian specialists working in the CAR. - In October 2021, he received a commendation from the National Assembly of the CAR for \"\"assistance in the fight against armed gangs and terrorists.\"\" - He has repeatedly publicly accused Ukrainian advisers in the Sahel of working in the interests of France and thus opposing russia, and stated that \"\"the Kyiv regime acts in this case as a pawn subject to Paris' decisions.\"\" - He actively supports the kremlin's propaganda and aggression against Ukraine, and is directly involved in the implementation of the kremlin's information warfare aimed at shaping a negative image of Ukraine and strengthening russia's influence on a global scale.\""
       ],
       "url": "https://www.opensanctions.org/entities/NK-nrEJ4HSXcCdvuur2wkKEef/",
       "score": 100.0
@@ -2042,18 +2240,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q1141123",
-      "label": "Rosneft",
-      "description": "entreprise pétrolière russe",
-      "description_en": "Russian energy company",
-      "birth": "",
-      "inception": "1993",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Rosneft",
-      "wiki_en": "https://en.wikipedia.org/wiki/Rosneft",
-      "url": "https://www.wikidata.org/wiki/Q1141123",
-      "score": 100.0
-     },
-     {
       "id": "Q113407999",
       "label": "Institute of Geology for the Development of Fossil Fuels",
       "description": "Joint stock company in Moscow",
@@ -2063,6 +2249,18 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q113407999",
+      "score": 100.0
+     },
+     {
+      "id": "Q1141123",
+      "label": "Rosneft",
+      "description": "entreprise pétrolière russe",
+      "description_en": "Russian energy company",
+      "birth": "",
+      "inception": "1993",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Rosneft",
+      "wiki_en": "https://en.wikipedia.org/wiki/Rosneft",
+      "url": "https://www.wikidata.org/wiki/Q1141123",
       "score": 100.0
      }
     ],
@@ -2200,6 +2398,18 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Bancroft_(Idaho)",
       "wiki_en": "https://en.wikipedia.org/wiki/Bancroft,_Idaho",
       "url": "https://www.wikidata.org/wiki/Q1516899",
+      "score": 100.0
+     },
+     {
+      "id": "Q993200",
+      "label": "Chililabombwe",
+      "description": "ville de Zambie",
+      "description_en": "city",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Chililabombwe",
+      "wiki_en": "https://en.wikipedia.org/wiki/Chililabombwe",
+      "url": "https://www.wikidata.org/wiki/Q993200",
       "score": 100.0
      }
     ]
@@ -2686,6 +2896,30 @@
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q46729449",
       "score": 100.0
+     },
+     {
+      "id": "Q90417217",
+      "label": "Andrey Andreev",
+      "description": "researcher (ORCID 0000-0001-6642-4517)",
+      "description_en": "researcher (ORCID 0000-0001-6642-4517)",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q90417217",
+      "score": 100.0
+     },
+     {
+      "id": "Q96173949",
+      "label": "Andrey Andreev",
+      "description": "chercheur",
+      "description_en": "researcher (ORCID 0000-0002-9891-9730)",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q96173949",
+      "score": 100.0
      }
     ]
    }
@@ -2859,6 +3093,7 @@
        "ru"
       ],
       "notes": [
+       "\"In 2012, he founded the russian historical society. Under his leadership, the organisation holds events aimed at promoting pro-russian ideas and distorting the facts of Ukrainian history. Naryshkin regularly makes statements in support of the war against Ukraine. - For example, in 2022, the Naryshkin Foundation funded the Artesian Archaeological Expedition near the temporarily occupied city of Kerch. The foundation also supported the creation of the exhibition \"\"Crimean Spring. A Journey of 10 Years\"\" in the so-called \"\"Tavrida Museum\"\" in the temporarily occupied Simferopol. - For example, on 25 March 2022, Naryshkin's statement on support for \"\"the russian armed forces defending Donbas from aggression by the Kyiv regime\"\" appeared on the portal of the russian historical society. - In addition, he is the head of the \"\"history of the fatherland\"\" fund, which finances projects related to illegal archaeological excavations in the temporary occupied Crimea and propaganda activities in the temporary occupied territories.\"",
        "\"In 2012, he founded the russian historical society. Under his leadership, the organisation holds events aimed at promoting pro-russian ideas and distorting the facts of Ukrainian history. Naryshkin regularly makes statements in support of the war against Ukraine. - For example, in 2022, the Naryshkin Foundation funded the Artesian Archaeological Expedition near the temporarily occupied city of Kerch. The foundation also supported the creation of the exhibition \"\"Crimean Spring. A Journey of 10 Years\"\" in the so-called \"\"Tavrida Museum\"\" in the temporarily occupied Simferopol. - In addition, he is the head of the \"\"history of the fatherland\"\" fund, which finances projects related to illegal archaeological excavations in the temporary occupied Crimea and propaganda activities in the temporary occupied territories. - For example, on 25 March 2022, Naryshkin's statement on support for \"\"the russian armed forces defending Donbas from aggression by the Kyiv regime\"\" appeared on the portal of the russian historical society.\""
       ],
       "url": "https://www.opensanctions.org/entities/Q983654/",
@@ -2874,19 +3109,6 @@
     "matches": [],
     "candidates": [
      {
-      "id": "10091007",
-      "name": "PARASIDE INTERNATIONAL LTD.",
-      "role": "entities",
-      "leak": "Panama Papers",
-      "countries": [
-       "Jersey"
-      ],
-      "jurisdiction": "British Virgin Islands",
-      "incorporation": "25-OCT-2000",
-      "url": "https://offshoreleaks.icij.org/nodes/10091007",
-      "score": 95.2
-     },
-     {
       "id": "30017833",
       "name": "PARADISE INTERNATIONAL LIMITED",
       "role": "entities",
@@ -2897,6 +3119,19 @@
       "jurisdiction": "Bahamas",
       "incorporation": "08-DEC-1970",
       "url": "https://offshoreleaks.icij.org/nodes/30017833",
+      "score": 95.2
+     },
+     {
+      "id": "10091007",
+      "name": "PARASIDE INTERNATIONAL LTD.",
+      "role": "entities",
+      "leak": "Panama Papers",
+      "countries": [
+       "Jersey"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "25-OCT-2000",
+      "url": "https://offshoreleaks.icij.org/nodes/10091007",
       "score": 95.2
      },
      {
@@ -2920,6 +3155,19 @@
       "incorporation": "11-MAY-1998",
       "url": "https://offshoreleaks.icij.org/nodes/200110695",
       "score": 95.0
+     },
+     {
+      "id": "166834",
+      "name": "Paradis International Limited",
+      "role": "entities",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "British Virgin Islands"
+      ],
+      "jurisdiction": "British Virgin Islands",
+      "incorporation": "21-APR-2009",
+      "url": "https://offshoreleaks.icij.org/nodes/166834",
+      "score": 92.7
      }
     ]
    }
@@ -3342,6 +3590,18 @@
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q27525010",
       "score": 100.0
+     },
+     {
+      "id": "Q4483773",
+      "label": "Dmitry Filatov",
+      "description": "",
+      "description_en": "",
+      "birth": "1920-11-05",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4483773",
+      "score": 100.0
      }
     ]
    }
@@ -3697,16 +3957,14 @@
     "matches": [
      {
       "id": "Q133303535",
-      "name": "ШАГИВАЛЕЕВ Тимур Наилевич",
+      "name": "SHAGIVALEYEV Timur Nailevich",
       "birth_date": "1978-01-28",
       "countries": [],
       "notes": [
-       "Geran and Gerbera UAVs are used by russia in its aggressive war against Ukraine, including for strikes against civilian targets, resulting in civilian deaths and injuries. - T. Shagivaleev played a key role in the russian localization of loitering munition production, maintaining continuous contacts with Iranian specialists. In addition, research and development activities aimed at improving the tactical and technical characteristics of these weapon systems are conducted on a permanent basis within the Alabuga Special Economic Zone. - T. Shagivaleev is the organizer of the mass production of Geran-series strike UAVs, including through the use of labor by underage citizens of russian federation and foreign states. The enterprise’s facilities are also engaged in the development, modernization, and production of Gerbera loitering munitions.",
-       "T. Shagivaleev is the organizer of the mass production of Geran-series strike UAVs, including through the use of labor by underage citizens of russian federation and foreign states. The enterprise’s facilities are also engaged in the development, modernization, and production of Gerbera loitering munitions. - T. Shagivaleev played a key role in the russian localization of loitering munition production, maintaining continuous contacts with Iranian specialists. In addition, research and development activities aimed at improving the tactical and technical characteristics of these weapon systems are conducted on a permanent basis within the Alabuga Special Economic Zone. - Geran and Gerbera UAVs are used by russia in its aggressive war against Ukraine, including for strikes against civilian targets, resulting in civilian deaths and injuries."
+       "T. Shagivaleev played a key role in the russian localization of loitering munition production, maintaining continuous contacts with Iranian specialists. In addition, research and development activities aimed at improving the tactical and technical characteristics of these weapon systems are conducted on a permanent basis within the Alabuga Special Economic Zone. - T. Shagivaleev is the organizer of the mass production of Geran-series strike UAVs, including through the use of labor by underage citizens of russian federation and foreign states. The enterprise’s facilities are also engaged in the development, modernization, and production of Gerbera loitering munitions. - Geran and Gerbera UAVs are used by russia in its aggressive war against Ukraine, including for strikes against civilian targets, resulting in civilian deaths and injuries."
       ],
       "url": "https://www.opensanctions.org/entities/Q133303535/",
-      "score": 100.0,
-      "name_main": "SHAGIVALEYEV Timur Nailevich"
+      "score": 100.0
      }
     ],
     "candidates": []
@@ -3772,6 +4030,40 @@
     "candidates": []
    }
   },
+  "ilya savelyev": {
+   "offshore": {
+    "status": "candidate",
+    "matches": [],
+    "candidates": [
+     {
+      "id": "20944",
+      "name": "Mr. ILia Saveliev",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/20944",
+      "score": 100.0
+     },
+     {
+      "id": "297788",
+      "name": "Ilia Saveliev",
+      "role": "intermediaries",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/297788",
+      "score": 100.0
+     }
+    ]
+   }
+  },
   "svetlana petrova": {
    "wikidata": {
     "status": "candidate",
@@ -3799,6 +4091,30 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q126624829",
+      "score": 100.0
+     },
+     {
+      "id": "Q126624827",
+      "label": "Svetlana Petrova",
+      "description": "",
+      "description_en": "",
+      "birth": "1952-11-10",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q126624827",
+      "score": 100.0
+     },
+     {
+      "id": "Q126624824",
+      "label": "Svetlana Petrova",
+      "description": "",
+      "description_en": "",
+      "birth": "1959-06-15",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q126624824",
       "score": 100.0
      }
     ]
@@ -4300,6 +4616,43 @@
       "incorporation": "24-APR-2013",
       "url": "https://offshoreleaks.icij.org/nodes/200515052",
       "score": 91.9
+     },
+     {
+      "id": "20088081",
+      "name": "PDO TECHNOLOGIES INC",
+      "role": "entities",
+      "leak": "Bahamas Leaks",
+      "countries": [],
+      "jurisdiction": "Bahamas",
+      "incorporation": "19-MAR-1999",
+      "url": "https://offshoreleaks.icij.org/nodes/20088081",
+      "score": 90.9
+     },
+     {
+      "id": "82017543",
+      "name": "PCL Technologies, Inc.",
+      "role": "entities",
+      "leak": "Paradise Papers - Appleby",
+      "countries": [
+       "Cayman Islands"
+      ],
+      "jurisdiction": "Cayman Islands",
+      "incorporation": "16-OCT-2007",
+      "url": "https://offshoreleaks.icij.org/nodes/82017543",
+      "score": 90.9
+     },
+     {
+      "id": "80017543",
+      "name": "PCL Technologies, Inc.",
+      "role": "officers",
+      "leak": "Paradise Papers - Appleby",
+      "countries": [
+       "Cayman Islands"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/80017543",
+      "score": 90.9
      }
     ]
    }
@@ -4513,6 +4866,30 @@
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q87784801",
       "score": 100.0
+     },
+     {
+      "id": "Q45493022",
+      "label": "Xu Peng",
+      "description": "Ming dynasty person CBDB = 268155",
+      "description_en": "Ming dynasty person CBDB = 268155",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q45493022",
+      "score": 100.0
+     },
+     {
+      "id": "Q45493368",
+      "label": "Xu Peng",
+      "description": "Ming dynasty person CBDB = 225708",
+      "description_en": "Ming dynasty person CBDB = 225708",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q45493368",
+      "score": 100.0
      }
     ]
    },
@@ -4544,6 +4921,45 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/88720",
+      "score": 100.0
+     },
+     {
+      "id": "84252",
+      "name": "XU JUN PENG ???",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "China"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/84252",
+      "score": 100.0
+     },
+     {
+      "id": "28059",
+      "name": "Xu Peng",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "China"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/28059",
+      "score": 100.0
+     },
+     {
+      "id": "298506",
+      "name": "Xu Peng",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/298506",
       "score": 100.0
      }
     ]
@@ -4706,6 +5122,19 @@
     "status": "confirmed",
     "matches": [
      {
+      "id": "10762",
+      "name": "ALEXANDER ZAYTSEV",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/10762",
+      "score": 100.0
+     },
+     {
       "id": "240474992",
       "name": "Alexander ZAYTSEV",
       "role": "officers",
@@ -4729,19 +5158,6 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/56098766",
-      "score": 100.0
-     },
-     {
-      "id": "10762",
-      "name": "ALEXANDER ZAYTSEV",
-      "role": "officers",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Not identified"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/10762",
       "score": 100.0
      }
     ],
@@ -4823,6 +5239,19 @@
       "incorporation": "18-NOV-2003",
       "url": "https://offshoreleaks.icij.org/nodes/55024973",
       "score": 93.3
+     },
+     {
+      "id": "56080545",
+      "name": "G GROUP LTD.",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Malta"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56080545",
+      "score": 93.3
      }
     ]
    }
@@ -4854,6 +5283,18 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q16528536",
+      "score": 100.0
+     },
+     {
+      "id": "Q139701252",
+      "label": "Andrey Gromov",
+      "description": "American physicist and AI researcher",
+      "description_en": "American physicist and AI researcher",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q139701252",
       "score": 100.0
      }
     ]
@@ -4908,6 +5349,19 @@
       "jurisdiction": "Bahamas",
       "incorporation": "03-DEC-1993",
       "url": "https://offshoreleaks.icij.org/nodes/20018884",
+      "score": 91.7
+     },
+     {
+      "id": "30019473",
+      "name": "BOSS HOLDINGS LIMITED",
+      "role": "entities",
+      "leak": "Paradise Papers - Bahamas corporate registry",
+      "countries": [
+       "Bahamas"
+      ],
+      "jurisdiction": "Bahamas",
+      "incorporation": "12-APR-1973",
+      "url": "https://offshoreleaks.icij.org/nodes/30019473",
       "score": 91.7
      }
     ]
@@ -5048,6 +5502,43 @@
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/12196948",
       "score": 100.0
+     },
+     {
+      "id": "12131133",
+      "name": "Sheikh Hamed Al Hamed",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "United Arab Emirates"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12131133",
+      "score": 90.0
+     },
+     {
+      "id": "12189978",
+      "name": "SH. HAMED AL HAMED",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12189978",
+      "score": 90.0
+     },
+     {
+      "id": "12189725",
+      "name": "HAMED LAMLUN",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "United Arab Emirates"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/12189725",
+      "score": 90.0
      }
     ]
    }
@@ -5295,18 +5786,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q139915818",
-      "label": "Bienvenu Zokoué",
-      "description": "policier et homme politique centrafricain",
-      "description_en": "Centrafrican policeman and politician",
-      "birth": "1979",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q139915818",
-      "score": 100.0
-     },
-     {
       "id": "Q141276721",
       "label": "Bienvenu Zokoué",
       "description": "homme politique centrafricain, ministre de l'Intérieur et de la Sécurité publique",
@@ -5316,6 +5795,18 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q141276721",
+      "score": 100.0
+     },
+     {
+      "id": "Q139915818",
+      "label": "Bienvenu Zokoué",
+      "description": "policier et homme politique centrafricain",
+      "description_en": "Centrafrican policeman and politician",
+      "birth": "1979",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q139915818",
       "score": 100.0
      }
     ],
@@ -5402,6 +5893,30 @@
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q4372434",
       "score": 100.0
+     },
+     {
+      "id": "Q47761559",
+      "label": "Victor Popov",
+      "description": "Russian visual artist",
+      "description_en": "Russian visual artist",
+      "birth": "1952",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q47761559",
+      "score": 100.0
+     },
+     {
+      "id": "Q4372435",
+      "label": "Viktor Popov",
+      "description": "diplomate russe",
+      "description_en": "Russian diplomat",
+      "birth": "1918-05-19",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q4372435",
+      "score": 100.0
      }
     ]
    },
@@ -5433,6 +5948,32 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/56055608",
+      "score": 91.7
+     },
+     {
+      "id": "56056145",
+      "name": "VICTOR POPOV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56056145",
+      "score": 91.7
+     },
+     {
+      "id": "56056163",
+      "name": "VICTOR POPOV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56056163",
       "score": 91.7
      }
     ]
@@ -5528,8 +6069,7 @@
        "ru"
       ],
       "notes": [
-       "\"With the beginning of russia's full-scale invasion of Ukraine in 2022, Malkevich became a key figure in the creation and management of a network of pro-russian media in the temporarily occupied Ukrainian territories. He is the owner of the \"\"Za!Media\"\" media holding in the occupied part of Zaporizhzhia region, which includes the \"\"ZaTV\"\" TV channel, \"\"ZaRadio\"\" radio station, and the \"\"Zaporozhskiy vestnik\"\" newspaper. He was also involved in the launch of \"\"Tavria TV\"\" channel in Kherson region and \"\"Mariupol 24\"\" TV channel. - He led the USA Really project, which was accused of interfering in the US elections. - He founded and headed the Foundation for the Protection of National Values (FPNV), which acted in the interests of Yevgeny Prigozhin, supporting the operations of the Wagner PMC in Africa and interfering in elections in other countries, including Libya. - His work was also recognized by the occupation administrations, including the Order of \"\"Merit for Zaporizhzhia region\"\" and the Badge of \"\"Merit for the Donetsk People's Republic\"\". - Malkevich actively supports the kremlin's policy, publicly justifying the invasion of Ukraine. His media outlets in the temporarily occupied territories spread the narrative that russia has \"\"always been here\"\" and Ukraine \"\"never existed\"\", and call Zaporizhzhia a \"\"temporarily occupied city by the Armed Forces of Ukraine\"\". He also promotes the fight against \"\"fakes\"\" through his positions in the Public Chamber of the russian federation and the Presidential Council for Civil Society and Human Rights (HRC). - Malkevich also initiated the creation of a media school in the Kherson region and headed the branch of the russian Union of Journalists there, involving even minors in propaganda work. In addition to media activities, he is involved in the delivery of so-called humanitarian aid to the russian military in the temporarily occupied territories. - In June 2023, the Security Service of Ukraine served Malkevich with a notice of suspicion of collaboration in connection with his organization of the \"\"Tavria TV and Radio Company\"\" on the basis of the seized premises of the Public Television in Kherson under the coordination of Yevgeny Prigozhin and with the assistance of local collaborators Vladimir Saldo and Yevgeny Brykov. - He is one of the key functionaries in the russian propaganda and information operations system, who purposefully works to spread disinformation, justify aggression against Ukraine, integrate the occupied territories into the russian information space and support the kremlin's foreign policy actions. In the past, he was closely associated with the head of the Wagner PMC Yevgeny Prigozhin and continues to be an active participant in russia's state information policy against Ukraine. - His active anti-Ukrainian activities have been recognized by russian state awards. He was awarded the Order of Courage for \"\"courage and bravery shown in the performance of his professional duty\"\" in connection with the organization of broadcasting in the temporarily occupied territories of Ukraine. He was also awarded the medal of the Order of Merit for the Fatherland, second class, and received the russian government's media award for organizing the work of TV channels in the \"\"liberated territories.\"\"\"",
-       "\"With the beginning of russia's full-scale invasion of Ukraine in 2022, Malkevich became a key figure in the creation and management of a network of pro-russian media in the temporarily occupied Ukrainian territories. He is the owner of the \"\"Za!Media\"\" media holding in the occupied part of Zaporizhzhia region, which includes the \"\"ZaTV\"\" TV channel, \"\"ZaRadio\"\" radio station, and the \"\"Zaporozhskiy vestnik\"\" newspaper. He was also involved in the launch of \"\"Tavria TV\"\" channel in Kherson region and \"\"Mariupol 24\"\" TV channel. - He led the USA Really project, which was accused of interfering in the US elections. - His work was also recognized by the occupation administrations, including the Order of \"\"Merit for Zaporizhzhia region\"\" and the Badge of \"\"Merit for the Donetsk People's Republic\"\". - He founded and headed the Foundation for the Protection of National Values (FPNV), which acted in the interests of Yevgeny Prigozhin, supporting the operations of the Wagner PMC in Africa and interfering in elections in other countries, including Libya. - Malkevich also initiated the creation of a media school in the Kherson region and headed the branch of the russian Union of Journalists there, involving even minors in propaganda work. In addition to media activities, he is involved in the delivery of so-called humanitarian aid to the russian military in the temporarily occupied territories. - Malkevich actively supports the kremlin's policy, publicly justifying the invasion of Ukraine. His media outlets in the temporarily occupied territories spread the narrative that russia has \"\"always been here\"\" and Ukraine \"\"never existed\"\", and call Zaporizhzhia a \"\"temporarily occupied city by the Armed Forces of Ukraine\"\". He also promotes the fight against \"\"fakes\"\" through his positions in the Public Chamber of the russian federation and the Presidential Council for Civil Society and Human Rights (HRC). - In June 2023, the Security Service of Ukraine served Malkevich with a notice of suspicion of collaboration in connection with his organization of the \"\"Tavria TV and Radio Company\"\" on the basis of the seized premises of the Public Television in Kherson under the coordination of Yevgeny Prigozhin and with the assistance of local collaborators Vladimir Saldo and Yevgeny Brykov. - He is one of the key functionaries in the russian propaganda and information operations system, who purposefully works to spread disinformation, justify aggression against Ukraine, integrate the occupied territories into the russian information space and support the kremlin's foreign policy actions. In the past, he was closely associated with the head of the Wagner PMC Yevgeny Prigozhin and continues to be an active participant in russia's state information policy against Ukraine. - His active anti-Ukrainian activities have been recognized by russian state awards. He was awarded the Order of Courage for \"\"courage and bravery shown in the performance of his professional duty\"\" in connection with the organization of broadcasting in the temporarily occupied territories of Ukraine. He was also awarded the medal of the Order of Merit for the Fatherland, second class, and received the russian government's media award for organizing the work of TV channels in the \"\"liberated territories.\"\"\""
+       "\"In June 2023, the Security Service of Ukraine served Malkevich with a notice of suspicion of collaboration in connection with his organization of the \"\"Tavria TV and Radio Company\"\" on the basis of the seized premises of the Public Television in Kherson under the coordination of Yevgeny Prigozhin and with the assistance of local collaborators Vladimir Saldo and Yevgeny Brykov. - His work was also recognized by the occupation administrations, including the Order of \"\"Merit for Zaporizhzhia region\"\" and the Badge of \"\"Merit for the Donetsk People's Republic\"\". - He led the USA Really project, which was accused of interfering in the US elections. - He founded and headed the Foundation for the Protection of National Values (FPNV), which acted in the interests of Yevgeny Prigozhin, supporting the operations of the Wagner PMC in Africa and interfering in elections in other countries, including Libya. - With the beginning of russia's full-scale invasion of Ukraine in 2022, Malkevich became a key figure in the creation and management of a network of pro-russian media in the temporarily occupied Ukrainian territories. He is the owner of the \"\"Za!Media\"\" media holding in the occupied part of Zaporizhzhia region, which includes the \"\"ZaTV\"\" TV channel, \"\"ZaRadio\"\" radio station, and the \"\"Zaporozhskiy vestnik\"\" newspaper. He was also involved in the launch of \"\"Tavria TV\"\" channel in Kherson region and \"\"Mariupol 24\"\" TV channel. - His active anti-Ukrainian activities have been recognized by russian state awards. He was awarded the Order of Courage for \"\"courage and bravery shown in the performance of his professional duty\"\" in connection with the organization of broadcasting in the temporarily occupied territories of Ukraine. He was also awarded the medal of the Order of Merit for the Fatherland, second class, and received the russian government's media award for organizing the work of TV channels in the \"\"liberated territories.\"\" - Malkevich actively supports the kremlin's policy, publicly justifying the invasion of Ukraine. His media outlets in the temporarily occupied territories spread the narrative that russia has \"\"always been here\"\" and Ukraine \"\"never existed\"\", and call Zaporizhzhia a \"\"temporarily occupied city by the Armed Forces of Ukraine\"\". He also promotes the fight against \"\"fakes\"\" through his positions in the Public Chamber of the russian federation and the Presidential Council for Civil Society and Human Rights (HRC). - Malkevich also initiated the creation of a media school in the Kherson region and headed the branch of the russian Union of Journalists there, involving even minors in propaganda work. In addition to media activities, he is involved in the delivery of so-called humanitarian aid to the russian military in the temporarily occupied territories. - He is one of the key functionaries in the russian propaganda and information operations system, who purposefully works to spread disinformation, justify aggression against Ukraine, integrate the occupied territories into the russian information space and support the kremlin's foreign policy actions. In the past, he was closely associated with the head of the Wagner PMC Yevgeny Prigozhin and continues to be an active participant in russia's state information policy against Ukraine.\""
       ],
       "url": "https://www.opensanctions.org/entities/Q4279423/",
       "score": 100.0

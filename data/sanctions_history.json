@@ -487,5 +487,1776 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "changes": [
+   {
+    "type": "lists_added",
+    "key": "wagner group",
+    "name": "Groupe Wagner",
+    "os_id": "Q36597284",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "wagner group",
+    "name": "Groupe Wagner",
+    "os_id": "Q36597284",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "evgeny prigozhin",
+    "name": "Evgueni Prigojine",
+    "os_id": "Q20850503",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "evgeny prigozhin",
+    "name": "Evgueni Prigojine",
+    "os_id": "Q20850503",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "ministere de la defense russe",
+    "name": "Ministère de la Défense (Russie)",
+    "os_id": "NK-jCBHogZtpVVPHwmQRVADPp",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "ministere de la defense russe",
+    "name": "Ministère de la Défense (Russie)",
+    "os_id": "NK-jCBHogZtpVVPHwmQRVADPp",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "vladimir putin",
+    "name": "Vladimir Poutine",
+    "os_id": "Q7747",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "vladimir putin",
+    "name": "Vladimir Poutine",
+    "os_id": "Q7747",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "gru",
+    "name": "GRU (renseignement militaire russe)",
+    "os_id": "NK-NwUUM8xBNfFGFV7wEPWXRA",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "gru",
+    "name": "GRU (renseignement militaire russe)",
+    "os_id": "NK-NwUUM8xBNfFGFV7wEPWXRA",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "africa corps",
+    "name": "Africa Corps",
+    "os_id": "Q36597284",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "africa corps",
+    "name": "Africa Corps",
+    "os_id": "Q36597284",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "africa politology",
+    "name": "Africa Politology",
+    "os_id": "NK-LP3otBFWmLeTBqoAtUYC2u",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "africa politology",
+    "name": "Africa Politology",
+    "os_id": "NK-LP3otBFWmLeTBqoAtUYC2u",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "svr",
+    "name": "SVR (Service des renseignements extérieurs)",
+    "os_id": "NK-djB6yYr6UQPtgLAZwguYYw",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "svr",
+    "name": "SVR (Service des renseignements extérieurs)",
+    "os_id": "NK-djB6yYr6UQPtgLAZwguYYw",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "fsb",
+    "name": "FSB (Service fédéral de sécurité)",
+    "os_id": "NK-SV95ipkZgCiqjoerehGX8a",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "fsb",
+    "name": "FSB (Service fédéral de sécurité)",
+    "os_id": "NK-SV95ipkZgCiqjoerehGX8a",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "dimitri sytyi",
+    "name": "Dmitri Syty",
+    "os_id": "Q120851950",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "dimitri sytyi",
+    "name": "Dmitri Syty",
+    "os_id": "Q120851950",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "yunus bek yevkurov",
+    "name": "Iounous-Bek Ievkourov",
+    "os_id": "Q319464",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "yunus bek yevkurov",
+    "name": "Iounous-Bek Ievkourov",
+    "os_id": "Q319464",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "andrey averyanov",
+    "name": "Andreï Averianov",
+    "os_id": "Q100742758",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "andrey averyanov",
+    "name": "Andreï Averianov",
+    "os_id": "Q100742758",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "lobaye invest",
+    "name": "Lobaye Invest",
+    "os_id": "NK-dorqgUMr4UGrdBxqQym9Uy",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "lobaye invest",
+    "name": "Lobaye Invest",
+    "os_id": "NK-dorqgUMr4UGrdBxqQym9Uy",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "sergey lavrov",
+    "name": "Sergueï Lavrov",
+    "os_id": "Q58217",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "sergey lavrov",
+    "name": "Sergueï Lavrov",
+    "os_id": "Q58217",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "lengo songo",
+    "name": "Lengo Songo",
+    "os_id": "NK-RaGmn2VSDYCdMZ4YxtdSut",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "lengo songo",
+    "name": "Lengo Songo",
+    "os_id": "NK-RaGmn2VSDYCdMZ4YxtdSut",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "maxim shugaley",
+    "name": "Maxime Chougaleï",
+    "os_id": "Q106574308",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "maxim shugaley",
+    "name": "Maxime Chougaleï",
+    "os_id": "Q106574308",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "dmitri utkin",
+    "name": "Dmitri Outkine",
+    "os_id": "Q45666735",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "dmitri utkin",
+    "name": "Dmitri Outkine",
+    "os_id": "Q45666735",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "rossotrudnichestvo",
+    "name": "Rossotrudnichestvo",
+    "os_id": "NK-aTjZ4DY4TEAXKefa3euuCR",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "rossotrudnichestvo",
+    "name": "Rossotrudnichestvo",
+    "os_id": "NK-aTjZ4DY4TEAXKefa3euuCR",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "evro polis",
+    "name": "Evro Polis",
+    "os_id": "NK-NsGS9qdjwtNXVGp86jcbya",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "evro polis",
+    "name": "Evro Polis",
+    "os_id": "NK-NsGS9qdjwtNXVGp86jcbya",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "jnim",
+    "name": "JNIM",
+    "os_id": "NK-mBBzoFiCVSvVraN7iG6JnK",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Listed Terrorist Entities",
+     "Israel Terrorist Organizations and Unauthorized Associations Lists"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "jnim",
+    "name": "JNIM",
+    "os_id": "NK-mBBzoFiCVSvVraN7iG6JnK",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Listed Terrorist Entities",
+     "Israel Terrorists Organizations and Unauthorized Associations lists"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "task force rusich",
+    "name": "Task Force Rusich",
+    "os_id": "NK-SGoKLj97jDeyJGnSyRhJJN",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "task force rusich",
+    "name": "Task Force Rusich",
+    "os_id": "NK-SGoKLj97jDeyJGnSyRhJJN",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "sergei shoigu",
+    "name": "Sergueï Choïgou",
+    "os_id": "Q32024",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "sergei shoigu",
+    "name": "Sergueï Choïgou",
+    "os_id": "Q32024",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "francois bozize",
+    "name": "François Bozizé",
+    "os_id": "Q57452",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "francois bozize",
+    "name": "François Bozizé",
+    "os_id": "Q57452",
+    "lists": [
+     "Australian Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "internet research agency",
+    "name": "Internet Research Agency",
+    "os_id": "NK-Vq4Xq9swNYFFJrbg23R7g2",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "internet research agency",
+    "name": "Internet Research Agency",
+    "os_id": "NK-Vq4Xq9swNYFFJrbg23R7g2",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "redut",
+    "name": "Redut",
+    "os_id": "NK-9iEp7sqxGYKEzvhd2qyeWC",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "redut",
+    "name": "Redut",
+    "os_id": "NK-9iEp7sqxGYKEzvhd2qyeWC",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "valery zakharov",
+    "name": "Valeri Zakharov",
+    "os_id": "Q120851503",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "valery zakharov",
+    "name": "Valeri Zakharov",
+    "os_id": "Q120851503",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "midas resources",
+    "name": "Midas Resources",
+    "os_id": "NK-cfkU2bTQAFc4aXLNS63gR4",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "midas resources",
+    "name": "Midas Resources",
+    "os_id": "NK-cfkU2bTQAFc4aXLNS63gR4",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "diamville",
+    "name": "Diamville",
+    "os_id": "NK-i6EsHE2J4LQFLRH9As8h9R",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "diamville",
+    "name": "Diamville",
+    "os_id": "NK-i6EsHE2J4LQFLRH9As8h9R",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "pavel prigozhin",
+    "name": "Pavel Prigojine",
+    "os_id": "Q117874883",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "pavel prigozhin",
+    "name": "Pavel Prigojine",
+    "os_id": "Q117874883",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "bois rouge",
+    "name": "Bois Rouge (Wood International)",
+    "os_id": "NK-Y2rNkbkf7gkscGgia6k3yi",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "bois rouge",
+    "name": "Bois Rouge (Wood International)",
+    "os_id": "NK-Y2rNkbkf7gkscGgia6k3yi",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "vitali perfilev",
+    "name": "Vitali Perfiliev",
+    "os_id": "Q120852959",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "vitali perfilev",
+    "name": "Vitali Perfiliev",
+    "os_id": "Q120852959",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "mikhail potepkin",
+    "name": "Mikhaïl Potepkine",
+    "os_id": "Q120852793",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "mikhail potepkin",
+    "name": "Mikhaïl Potepkine",
+    "os_id": "Q120852793",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "m-finance",
+    "name": "M-Finance",
+    "os_id": "NK-Di6Ds2Ne6Ve3Ua7XyccKEH",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "m-finance",
+    "name": "M-Finance",
+    "os_id": "NK-Di6Ds2Ne6Ve3Ua7XyccKEH",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "ivan maslov",
+    "name": "Ivan Maslov",
+    "os_id": "Q120853457",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "ivan maslov",
+    "name": "Ivan Maslov",
+    "os_id": "Q120853457",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "lra",
+    "name": "Armée de résistance du Seigneur (LRA)",
+    "os_id": "NK-PvDQVbwc4rjUy9awbAdyAH",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "lra",
+    "name": "Armée de résistance du Seigneur (LRA)",
+    "os_id": "NK-PvDQVbwc4rjUy9awbAdyAH",
+    "lists": [
+     "Australian Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "taliban",
+    "name": "Talibans",
+    "os_id": "NK-oDK6CMPo9wpTDUHvWPw7VJ",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Listed Terrorist Entities",
+     "Israel Terrorist Organizations and Unauthorized Associations Lists"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "taliban",
+    "name": "Talibans",
+    "os_id": "NK-oDK6CMPo9wpTDUHvWPw7VJ",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Listed Terrorist Entities",
+     "Israel Terrorists Organizations and Unauthorized Associations lists"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "bashar al-assad",
+    "name": "Bachar el-Assad",
+    "os_id": "Q44329",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "bashar al-assad",
+    "name": "Bachar el-Assad",
+    "os_id": "Q44329",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "meroe gold",
+    "name": "Meroe Gold",
+    "os_id": "NK-aNhcoGCcsGn66cshpjkao3",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "meroe gold",
+    "name": "Meroe Gold",
+    "os_id": "NK-aNhcoGCcsGn66cshpjkao3",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "m-invest",
+    "name": "M-Invest",
+    "os_id": "NK-e73udRQAFzxfRoqhqd3FRd",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "m-invest",
+    "name": "M-Invest",
+    "os_id": "NK-e73udRQAFzxfRoqhqd3FRd",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "evgeny primakov",
+    "name": "Evgueni Primakov",
+    "os_id": "Q21154033",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "evgeny primakov",
+    "name": "Evgueni Primakov",
+    "os_id": "Q21154033",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "al-qaeda",
+    "name": "Al-Qaïda",
+    "os_id": "NK-ncB6saL459UrpWpopB8bsR",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Listed Terrorist Entities",
+     "Israel Terrorist Organizations and Unauthorized Associations Lists",
+     "Kyrgyzstan National Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "al-qaeda",
+    "name": "Al-Qaïda",
+    "os_id": "NK-ncB6saL459UrpWpopB8bsR",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Listed Terrorist Entities",
+     "Israel Terrorists Organizations and Unauthorized Associations lists",
+     "Kyrgyz National List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "joseph kony",
+    "name": "Joseph Kony",
+    "os_id": "Q104419",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "joseph kony",
+    "name": "Joseph Kony",
+    "os_id": "Q104419",
+    "lists": [
+     "Australian Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "alexander dugin",
+    "name": "Alexandre Douguine",
+    "os_id": "Q438839",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "alexander dugin",
+    "name": "Alexandre Douguine",
+    "os_id": "Q438839",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "rostec",
+    "name": "Rostec",
+    "os_id": "NK-kNULoiM7XfTYeWLtTZ4UHg",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "rostec",
+    "name": "Rostec",
+    "os_id": "NK-kNULoiM7XfTYeWLtTZ4UHg",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "alexander ivanov",
+    "name": "Alexandre Ivanov",
+    "os_id": "NK-nrEJ4HSXcCdvuur2wkKEef",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "alexander ivanov",
+    "name": "Alexandre Ivanov",
+    "os_id": "NK-nrEJ4HSXcCdvuur2wkKEef",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "hemetti",
+    "name": "Hemetti (Mohamed Hamdan Dagalo)",
+    "os_id": "Q63145660",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "hemetti",
+    "name": "Hemetti (Mohamed Hamdan Dagalo)",
+    "os_id": "Q63145660",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "rosneft",
+    "name": "Rosneft",
+    "os_id": "NK-nq68oAyhLJDTxPnYfQq8Vg",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "rosneft",
+    "name": "Rosneft",
+    "os_id": "NK-nq68oAyhLJDTxPnYfQq8Vg",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "psb",
+    "name": "Promsvyazbank (PSB)",
+    "os_id": "NK-Q2UkkGgQpeU7femaMrXgEX",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "psb",
+    "name": "Promsvyazbank (PSB)",
+    "os_id": "NK-Q2UkkGgQpeU7femaMrXgEX",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "alexander lukashenko",
+    "name": "Alexandre Loukachenko",
+    "os_id": "Q2866",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "alexander lukashenko",
+    "name": "Alexandre Loukachenko",
+    "os_id": "Q2866",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "houthis",
+    "name": "Houthis (Ansar Allah)",
+    "os_id": "NK-esY7fRZz5VPXwaZ5p7j7XM",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Listed Terrorist Entities",
+     "Israel Terrorist Organizations and Unauthorized Associations Lists"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "houthis",
+    "name": "Houthis (Ansar Allah)",
+    "os_id": "NK-esY7fRZz5VPXwaZ5p7j7XM",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Listed Terrorist Entities",
+     "Israel Terrorists Organizations and Unauthorized Associations lists"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "concord management consulting llc",
+    "name": "Concord Management & Consulting",
+    "os_id": "NK-TX6GGbek9aSsyvqZwnVAWe",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "concord management consulting llc",
+    "name": "Concord Management & Consulting",
+    "os_id": "NK-TX6GGbek9aSsyvqZwnVAWe",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "lakhta park premium llc",
+    "name": "Lakhta Park Premium LLC",
+    "os_id": "NK-KntAMfvwSkRmyKTZeR5aZB",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "lakhta park premium llc",
+    "name": "Lakhta Park Premium LLC",
+    "os_id": "NK-KntAMfvwSkRmyKTZeR5aZB",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "communauté des officiers pour la sécurité internationale",
+    "name": "Communauté des officiers pour la sécurité internationale (COSI)",
+    "os_id": "NK-dsSFcWjMRKkvB4MxEGfdwE",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "communauté des officiers pour la sécurité internationale",
+    "name": "Communauté des officiers pour la sécurité internationale (COSI)",
+    "os_id": "NK-dsSFcWjMRKkvB4MxEGfdwE",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "sewa sécurité services",
+    "name": "Sewa Sécurité Services",
+    "os_id": "NK-g4YnaxJbdXa7Cd2mpzrg84",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "sewa sécurité services",
+    "name": "Sewa Sécurité Services",
+    "os_id": "NK-g4YnaxJbdXa7Cd2mpzrg84",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "united world international",
+    "name": "United World International",
+    "os_id": "NK-km5B2qqsWY5bfNw28k7B7F",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "united world international",
+    "name": "United World International",
+    "os_id": "NK-km5B2qqsWY5bfNw28k7B7F",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "iyad ag ghali",
+    "name": "Iyad Ag Ghaly",
+    "os_id": "Q25520",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Israel Terrorist Organizations and Unauthorized Associations Lists"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "iyad ag ghali",
+    "name": "Iyad Ag Ghaly",
+    "os_id": "Q25520",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Israel Terrorists Organizations and Unauthorized Associations lists"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "sergey naryshkin",
+    "name": "Sergueï Narychkine",
+    "os_id": "Q983654",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "sergey naryshkin",
+    "name": "Sergueï Narychkine",
+    "os_id": "Q983654",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "oleg deripaska",
+    "name": "Oleg Deripaska",
+    "os_id": "Q315514",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "oleg deripaska",
+    "name": "Oleg Deripaska",
+    "os_id": "Q315514",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "gennady timchenko",
+    "name": "Guennadi Timtchenko",
+    "os_id": "Q1502398",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "gennady timchenko",
+    "name": "Guennadi Timtchenko",
+    "os_id": "Q1502398",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "irgc",
+    "name": "Corps des gardiens de la révolution islamique (CGRI)",
+    "os_id": "NK-ipVrFZf7o3drYzB3jPB6tu",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List",
+     "Canada Listed Terrorist Entities",
+     "Israel Terrorist Organizations and Unauthorized Associations Lists"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "irgc",
+    "name": "Corps des gardiens de la révolution islamique (CGRI)",
+    "os_id": "NK-ipVrFZf7o3drYzB3jPB6tu",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List",
+     "Canadian Listed Terrorist Entities",
+     "Israel Terrorists Organizations and Unauthorized Associations lists"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "ibrahim zolfaghari",
+    "name": "Ibrahim Zolfaghari",
+    "os_id": "Q138779798",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "ibrahim zolfaghari",
+    "name": "Ibrahim Zolfaghari",
+    "os_id": "Q138779798",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "alexander novak",
+    "name": "Alexandre Novak",
+    "os_id": "Q4321847",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "alexander novak",
+    "name": "Alexandre Novak",
+    "os_id": "Q4321847",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "ilan shor",
+    "name": "Ilan Shor",
+    "os_id": "Q4526147",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "ilan shor",
+    "name": "Ilan Shor",
+    "os_id": "Q4526147",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "a7 llc",
+    "name": "A7 LLC",
+    "os_id": "NK-ZoBhzZv7NdLLmjMYu9QXxg",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "a7 llc",
+    "name": "A7 LLC",
+    "os_id": "NK-ZoBhzZv7NdLLmjMYu9QXxg",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "timur shagivaleev",
+    "name": "Timour Chaguivaleïev",
+    "os_id": "Q133303535",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "timur shagivaleev",
+    "name": "Timour Chaguivaleïev",
+    "os_id": "Q133303535",
+    "lists": [
+     "Australian Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "vtb",
+    "name": "VTB",
+    "os_id": "NK-mvzx7uNDj9jZf8EAxaHH2h",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "vtb",
+    "name": "VTB",
+    "os_id": "NK-mvzx7uNDj9jZf8EAxaHH2h",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "mehrabi",
+    "name": "Abdollah Mehrabi",
+    "os_id": "NK-PkWxMZmyJUtAbq42UU4qmt",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "mehrabi",
+    "name": "Abdollah Mehrabi",
+    "os_id": "NK-PkWxMZmyJUtAbq42UU4qmt",
+    "lists": [
+     "Australian Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "ghassem damavandian",
+    "name": "Ghassem Damavandian",
+    "os_id": "NK-UnNsPQciKZvVa5p9iC4ogP",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "ghassem damavandian",
+    "name": "Ghassem Damavandian",
+    "os_id": "NK-UnNsPQciKZvVa5p9iC4ogP",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "qods aviation industries",
+    "name": "Qods Aviation Industries",
+    "os_id": "NK-e2UgHpngivKEyZU4epKYCR",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "qods aviation industries",
+    "name": "Qods Aviation Industries",
+    "os_id": "NK-e2UgHpngivKEyZU4epKYCR",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "oje parvaz mado nafar company",
+    "name": "Oje Parvaz Mado Nafar Company",
+    "os_id": "NK-mhQiuCZKVuCaGFSoNF5Lh4",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "oje parvaz mado nafar company",
+    "name": "Oje Parvaz Mado Nafar Company",
+    "os_id": "NK-mhQiuCZKVuCaGFSoNF5Lh4",
+    "lists": [
+     "Australian Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "konstantin malofeev",
+    "name": "Konstantin Malofeïev",
+    "os_id": "Q4278463",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "konstantin malofeev",
+    "name": "Konstantin Malofeïev",
+    "os_id": "Q4278463",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "dmitry savelyev",
+    "name": "Dmitri Saveliev",
+    "os_id": "Q19818062",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "dmitry savelyev",
+    "name": "Dmitri Saveliev",
+    "os_id": "Q19818062",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "poly technologies inc",
+    "name": "Poly Technologies",
+    "os_id": "NK-jMRTqiJnfZAkef3gWzuWG8",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "poly technologies inc",
+    "name": "Poly Technologies",
+    "os_id": "NK-jMRTqiJnfZAkef3gWzuWG8",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "boris titov",
+    "name": "Boris Titov",
+    "os_id": "Q4458247",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "boris titov",
+    "name": "Boris Titov",
+    "os_id": "Q4458247",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "alexey oleksin",
+    "name": "Alexeï Oleksine",
+    "os_id": "Q64438502",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "alexey oleksin",
+    "name": "Alexeï Oleksine",
+    "os_id": "Q64438502",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "nikolay vorobey",
+    "name": "Nikolaï Vorobeï",
+    "os_id": "Q76009895",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "nikolay vorobey",
+    "name": "Nikolaï Vorobeï",
+    "os_id": "Q76009895",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "alexander zaytsev",
+    "name": "Alexandre Zaïtsev",
+    "os_id": "Q105406312",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "alexander zaytsev",
+    "name": "Alexandre Zaïtsev",
+    "os_id": "Q105406312",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "hezbollah",
+    "name": "Hezbollah",
+    "os_id": "NK-npdZSrDYbpdVnmUndsGzzA",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Listed Terrorist Entities",
+     "Israel Terrorist Organizations and Unauthorized Associations Lists"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "hezbollah",
+    "name": "Hezbollah",
+    "os_id": "NK-npdZSrDYbpdVnmUndsGzzA",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Listed Terrorist Entities",
+     "Israel Terrorists Organizations and Unauthorized Associations lists"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "hamas",
+    "name": "Hamas",
+    "os_id": "NK-mgmfKXHzsq6m7L7XsHFTWT",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Israel Terrorist Organizations and Unauthorized Associations Lists"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "hamas",
+    "name": "Hamas",
+    "os_id": "NK-mgmfKXHzsq6m7L7XsHFTWT",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Israel Terrorists Organizations and Unauthorized Associations lists"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "abdelmalek al-houthi",
+    "name": "Abdelmalek al-Houthi",
+    "os_id": "Q2558262",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "abdelmalek al-houthi",
+    "name": "Abdelmalek al-Houthi",
+    "os_id": "Q2558262",
+    "lists": [
+     "Australian Sanctions Consolidated List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "albert avdolyan",
+    "name": "Albert Avdolian",
+    "os_id": "Q4055562",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "albert avdolyan",
+    "name": "Albert Avdolian",
+    "os_id": "Q4055562",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "timur ivanov",
+    "name": "Timour Ivanov",
+    "os_id": "Q4196341",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "timur ivanov",
+    "name": "Timour Ivanov",
+    "os_id": "Q4196341",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "vladimir alekseev",
+    "name": "Vladimir Alekseïev",
+    "os_id": "Q109491354",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "vladimir alekseev",
+    "name": "Vladimir Alekseïev",
+    "os_id": "Q109491354",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "hamadoun kouffa",
+    "name": "Hamadoun Kouffa",
+    "os_id": "Q24951097",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Israel Terrorist Organizations and Unauthorized Associations Lists"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "hamadoun kouffa",
+    "name": "Hamadoun Kouffa",
+    "os_id": "Q24951097",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Israel Terrorists Organizations and Unauthorized Associations lists"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "moran security group",
+    "name": "Moran Security Group",
+    "os_id": "NK-eQStdcgF763BDUkRNezydV",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "moran security group",
+    "name": "Moran Security Group",
+    "os_id": "NK-eQStdcgF763BDUkRNezydV",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "evgeny khodotov",
+    "name": "Evgueni Khodotov",
+    "os_id": "NK-JaePGE9QGgusBoeF2A6GhQ",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "evgeny khodotov",
+    "name": "Evgueni Khodotov",
+    "os_id": "NK-JaePGE9QGgusBoeF2A6GhQ",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "stroytransgaz",
+    "name": "Stroytransgaz",
+    "os_id": "NK-KqzE6QanuXvUsMrCBNj8f4",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "stroytransgaz",
+    "name": "Stroytransgaz",
+    "os_id": "NK-KqzE6QanuXvUsMrCBNj8f4",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "stroytransgaz",
+    "name": "Stroytransgaz",
+    "os_id": "NK-YHEnUgo9Gce98TK7i7JRAn",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "stroytransgaz",
+    "name": "Stroytransgaz",
+    "os_id": "NK-YHEnUgo9Gce98TK7i7JRAn",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "alexander malkevich",
+    "name": "Alexandre Malkevitch",
+    "os_id": "Q4279423",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "alexander malkevich",
+    "name": "Alexandre Malkevitch",
+    "os_id": "Q4279423",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "sistema",
+    "name": "Sistema",
+    "os_id": "NK-iug77aFLjrD5aszCuhtyhb",
+    "lists": [
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "sistema",
+    "name": "Sistema",
+    "os_id": "NK-iug77aFLjrD5aszCuhtyhb",
+    "lists": [
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "alexey milchakov",
+    "name": "Alexeï Miltchakov",
+    "os_id": "Q114267696",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "alexey milchakov",
+    "name": "Alexeï Miltchakov",
+    "os_id": "Q114267696",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_added",
+    "key": "yan petrovsky",
+    "name": "Yan Petrovsky",
+    "os_id": "Q107586452",
+    "lists": [
+     "Australia DFAT Sanctions Consolidated List",
+     "Canada Consolidated Autonomous Sanctions List"
+    ]
+   },
+   {
+    "type": "lists_removed",
+    "key": "yan petrovsky",
+    "name": "Yan Petrovsky",
+    "os_id": "Q107586452",
+    "lists": [
+     "Australian Sanctions Consolidated List",
+     "Canadian Consolidated Autonomous Sanctions List"
+    ]
+   }
+  ]
  }
 ]

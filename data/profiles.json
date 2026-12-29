@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "generated": "2026-12-23",
+  "generated": "2026-12-29",
   "source": "Wikidata (CC0)",
   "count": 128
  },
@@ -410,11 +410,62 @@
   "kremlin": {
    "kind": "ORG",
    "descr": {
-    "fr": "citadelle de certaines villes anciennes russes",
-    "en": "major fortified central complex found in historic Slavic cities"
+    "fr": "grande forteresse située au cœur de Moscou, Russie",
+    "en": "fortified complex in Moscow, Russia"
    },
-   "native": "кремль",
-   "wikidata": "Q263274"
+   "native": "Московский Кремль",
+   "inception": "1420",
+   "website": "http://kreml.ru",
+   "nature": [
+    {
+     "fr": "kremlin",
+     "en": "kremlin",
+     "id": "Q263274"
+    },
+    {
+     "fr": "secteur historique",
+     "en": "historic district",
+     "id": "Q15243209"
+    },
+    {
+     "fr": "bâtiment gouvernemental",
+     "en": "government building",
+     "id": "Q16831714"
+    },
+    {
+     "fr": "résidence officielle",
+     "en": "official residence",
+     "id": "Q481289"
+    },
+    {
+     "fr": "lieu d'intérêt",
+     "en": "architectural landmark",
+     "id": "Q2319498"
+    }
+   ],
+   "country": [
+    {
+     "fr": "Russie",
+     "en": "Russia",
+     "id": "Q159"
+    },
+    {
+     "fr": "Empire russe",
+     "en": "Russian Empire",
+     "id": "Q34266"
+    },
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
+    {
+     "fr": "tsarat de Moscou",
+     "en": "Tsardom of Russia",
+     "id": "Q186096"
+    }
+   ],
+   "wikidata": "Q133274"
   },
   "haftar": {
    "kind": "PERSON",
@@ -2264,15 +2315,8 @@
   "ibrahim traoré": {
    "kind": "PERSON",
    "descr": {
-    "fr": "militaire et homme d'État burkinabè",
-    "en": "military leader of Burkina Faso since 2022"
-   },
-   "native": "Ибраим Траоре",
-   "born": "1988-03-14",
-   "birth_place": {
-    "fr": "Bondokuy",
-    "en": "Bondokuy",
-    "id": "Q15067510"
+    "fr": "homme politique burkinabé",
+    "en": "Burkinabe politician"
    },
    "citizenship": [
     {
@@ -2283,11 +2327,6 @@
    ],
    "occupation": [
     {
-     "fr": "officier",
-     "en": "military officer",
-     "id": "Q189290"
-    },
-    {
      "fr": "personnalité politique",
      "en": "politician",
      "id": "Q82955"
@@ -2295,21 +2334,12 @@
    ],
    "positions": [
     {
-     "fr": "President of the Alliance of Sahel States",
-     "en": "President of the Alliance of Sahel States",
-     "id": "Q137762783",
-     "start": "2025-12-24",
-     "end": ""
-    },
-    {
-     "fr": "président du Burkina Faso",
-     "en": "president of Burkina Faso",
-     "id": "Q20995488",
-     "start": "2022-09-30",
-     "end": ""
+     "fr": "ministre",
+     "en": "minister",
+     "id": "Q83307"
     }
    ],
-   "wikidata": "Q114341246"
+   "wikidata": "Q134717793"
   },
   "evgeny primakov": {
    "kind": "PERSON",
@@ -2928,85 +2958,36 @@
   "rosneft": {
    "kind": "ORG",
    "descr": {
-    "fr": "entreprise pétrolière russe",
-    "en": "Russian energy company"
+    "fr": "",
+    "en": "Joint stock company in Moscow"
    },
-   "native": "Роснефть",
-   "inception": "1993",
-   "website": "https://www.rosneft.com/",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosneft_201x_logo.svg?width=240",
-   "logo_page": "https://commons.wikimedia.org/wiki/File:Rosneft_201x_logo.svg",
+   "native": "Институт геологии и разработки горючих ископаемых",
+   "inception": "1934",
    "nature": [
     {
-     "fr": "entreprise d'État",
-     "en": "state-owned enterprise",
-     "id": "Q270791"
-    },
-    {
-     "fr": "entreprise",
-     "en": "enterprise",
-     "id": "Q6881511"
-    },
-    {
-     "fr": "société anonyme avec appel public à l'épargne",
-     "en": "public company",
-     "id": "Q891723"
-    },
-    {
-     "fr": "public joint-stock company",
-     "en": "public joint-stock company",
-     "id": "Q65176929"
+     "fr": "organisation",
+     "en": "organization",
+     "id": "Q43229"
     }
    ],
    "hq": {
-    "fr": "Rosneft headquarter",
-    "en": "Rosneft headquarter",
-    "id": "Q70902699"
+    "fr": "Moscou",
+    "en": "Moscow",
+    "id": "Q649"
    },
    "country": [
+    {
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
+    },
     {
      "fr": "Russie",
      "en": "Russia",
      "id": "Q159"
     }
    ],
-   "founders": [
-    {
-     "fr": "gouvernement de la fédération de Russie",
-     "en": "Government of Russia",
-     "id": "Q1140115"
-    }
-   ],
-   "leaders": [
-    {
-     "fr": "Gerhard Schröder",
-     "en": "Gerhard Schröder",
-     "id": "Q2530"
-    },
-    {
-     "fr": "Mohammed Saleh Al Sada",
-     "en": "Mohammed Saleh Al Sada",
-     "id": "Q6893312"
-    },
-    {
-     "fr": "Igor Setchine",
-     "en": "Igor Sechin",
-     "id": "Q525666"
-    }
-   ],
-   "parent": [
-    {
-     "fr": "Federal Agency for State Property Management",
-     "en": "Federal Agency for State Property Management",
-     "id": "Q1659060"
-    },
-    {
-     "fr": "Rosneftegaz",
-     "en": "Rosneftegaz",
-     "id": "Q4397843"
-    }
-   ],
-   "wikidata": "Q1141123"
+   "wikidata": "Q113407999"
   },
   "alexander zingman": {
    "kind": "PERSON",
@@ -3033,15 +3014,8 @@
   "michaël randrianirina": {
    "kind": "PERSON",
    "descr": {
-    "fr": "militaire et homme d'État malgache",
-    "en": "Malagasy military officer and president of Madagascar since 2025"
-   },
-   "native": "Микаэль Рандрианирина",
-   "born": "1973-08-23",
-   "birth_place": {
-    "fr": "Androy",
-    "en": "Androy",
-    "id": "Q218981"
+    "fr": "Président de la Réfondation de la république de Madagascar",
+    "en": "Malagasy politician"
    },
    "citizenship": [
     {
@@ -3052,26 +3026,17 @@
    ],
    "occupation": [
     {
-     "fr": "militaire",
-     "en": "military personnel",
-     "id": "Q47064"
-    }
-   ],
-   "positions": [
-    {
-     "fr": "Président de la république de Madagascar",
-     "en": "President of Madagascar",
-     "id": "Q19161338",
-     "start": "2025-10-14",
-     "end": ""
+     "fr": "armée",
+     "en": "field army",
+     "id": "Q51977"
     },
     {
-     "fr": "commandant",
-     "en": "commanding officer",
-     "id": "Q11247470"
+     "fr": "personnalité politique",
+     "en": "politician",
+     "id": "Q82955"
     }
    ],
-   "wikidata": "Q136500275"
+   "wikidata": "Q138712568"
   },
   "siteny randrianasoloniaiko": {
    "kind": "PERSON",
@@ -4117,29 +4082,19 @@
   "aeroflot": {
    "kind": "ORG",
    "descr": {
-    "fr": "compagnie aérienne nationale russe",
-    "en": "flag carrier of Russia"
+    "fr": "compagnie aérienne nationale de l'URSS",
+    "en": "Soviet national airline predecessor of Aeroflot Russian Airlines"
    },
    "native": "Аэрофлот",
-   "inception": "1923-02-03",
-   "website": "https://www.aeroflot.ru",
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Aeroflot_Russian_Airlines_logo_%28ru%29.svg?width=240",
-   "logo_page": "https://commons.wikimedia.org/wiki/File:Aeroflot_Russian_Airlines_logo_%28ru%29.svg",
+   "inception": "1923",
+   "dissolved": "1992-07-28",
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_of_Aeroflot_Soviet_Airlines.svg?width=240",
+   "logo_page": "https://commons.wikimedia.org/wiki/File:Logo_of_Aeroflot_Soviet_Airlines.svg",
    "nature": [
     {
      "fr": "compagnie aérienne",
      "en": "airline",
      "id": "Q46970"
-    },
-    {
-     "fr": "entreprise d'État",
-     "en": "state-owned enterprise",
-     "id": "Q270791"
-    },
-    {
-     "fr": "société anonyme avec appel public à l'épargne",
-     "en": "public company",
-     "id": "Q891723"
     }
    ],
    "hq": {
@@ -4149,31 +4104,12 @@
    },
    "country": [
     {
-     "fr": "Russie",
-     "en": "Russia",
-     "id": "Q159"
+     "fr": "Union soviétique",
+     "en": "Soviet Union",
+     "id": "Q15180"
     }
    ],
-   "leaders": [
-    {
-     "fr": "Sergei Alexandrovsky",
-     "en": "Sergei Alexandrovsky",
-     "id": "Q4448394"
-    },
-    {
-     "fr": "Mikhail Poluboyarinov",
-     "en": "Mikhail Poluboyarinov",
-     "id": "Q109492715"
-    }
-   ],
-   "parent": [
-    {
-     "fr": "gouvernement de la fédération de Russie",
-     "en": "Government of Russia",
-     "id": "Q1140115"
-    }
-   ],
-   "wikidata": "Q58707"
+   "wikidata": "Q97659094"
   },
   "henri wanzet-linguissara": {
    "kind": "PERSON",
@@ -6258,37 +6194,17 @@
   "bienvenu zokoué": {
    "kind": "PERSON",
    "descr": {
-    "fr": "policier et homme politique centrafricain",
-    "en": "Centrafrican policeman and politician"
-   },
-   "born": "1979",
-   "birth_place": {
-    "fr": "Kaga-Bandoro",
-    "en": "Kaga-Bandoro",
-    "id": "Q1210015"
+    "fr": "homme politique centrafricain, ministre de l'Intérieur et de la Sécurité publique",
+    "en": ""
    },
    "occupation": [
     {
      "fr": "personnalité politique",
      "en": "politician",
      "id": "Q82955"
-    },
-    {
-     "fr": "policier ou policière",
-     "en": "police officer",
-     "id": "Q384593"
     }
    ],
-   "positions": [
-    {
-     "fr": "ministre de l'Intérieur et de la Sécurité publique",
-     "en": "Minister of Interior and Public Security",
-     "id": "Q112062136",
-     "start": "2026-05-21",
-     "end": ""
-    }
-   ],
-   "wikidata": "Q139915818"
+   "wikidata": "Q141276721"
   },
   "léopold mboli-fatran": {
    "kind": "PERSON",

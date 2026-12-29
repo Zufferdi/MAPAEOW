@@ -6455,6 +6455,205 @@
 }
 ]
 }
+},
+"Q113407999": {
+"checked": "2026-12-29",
+"kind": "ORG",
+"label": {
+"ru": "Институт геологии и разработки горючих ископаемых",
+"en": "Institute of Geology for the Development of Fossil Fuels"
+},
+"descr": {
+"fr": "",
+"en": "Joint stock company in Moscow"
+},
+"native": "Институт геологии и разработки горючих ископаемых",
+"inception": "1934",
+"dissolved": "",
+"refs": {
+"nature": [
+{
+"id": "Q43229"
+}
+],
+"hq": [
+{
+"id": "Q649"
+}
+],
+"country": [
+{
+"id": "Q15180"
+},
+{
+"id": "Q159"
+}
+]
+}
+},
+"Q133274": {
+"checked": "2026-12-29",
+"kind": "ORG",
+"label": {
+"ru": "Московский Кремль",
+"fr": "Kremlin",
+"en": "Kremlin"
+},
+"descr": {
+"fr": "grande forteresse située au cœur de Moscou, Russie",
+"en": "fortified complex in Moscow, Russia"
+},
+"native": "Московский Кремль",
+"inception": "1420",
+"dissolved": "",
+"website": "http://kreml.ru",
+"refs": {
+"nature": [
+{
+"id": "Q263274"
+},
+{
+"id": "Q15243209"
+},
+{
+"id": "Q16831714"
+},
+{
+"id": "Q481289"
+},
+{
+"id": "Q2319498"
+}
+],
+"country": [
+{
+"id": "Q159"
+},
+{
+"id": "Q34266"
+},
+{
+"id": "Q15180"
+},
+{
+"id": "Q186096"
+}
+]
+}
+},
+"Q134717793": {
+"checked": "2026-12-29",
+"kind": "PERSON",
+"label": {
+"en": "Ibrahim Traore"
+},
+"descr": {
+"fr": "homme politique burkinabé",
+"en": "Burkinabe politician"
+},
+"born": "",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q965"
+}
+],
+"occupation": [
+{
+"id": "Q82955"
+}
+],
+"positions": [
+{
+"id": "Q83307",
+"start": "",
+"end": ""
+}
+]
+}
+},
+"Q138712568": {
+"checked": "2026-12-29",
+"kind": "PERSON",
+"label": {
+"fr": "Michaêl RANDRIANIRINA"
+},
+"descr": {
+"fr": "Président de la Réfondation de la république de Madagascar",
+"en": "Malagasy politician"
+},
+"born": "",
+"died": "",
+"refs": {
+"citizenship": [
+{
+"id": "Q1019"
+}
+],
+"occupation": [
+{
+"id": "Q51977"
+},
+{
+"id": "Q82955"
+}
+]
+}
+},
+"Q141276721": {
+"checked": "2026-12-29",
+"kind": "PERSON",
+"label": {
+"fr": "Bienvenu Zokoué"
+},
+"descr": {
+"fr": "homme politique centrafricain, ministre de l'Intérieur et de la Sécurité publique",
+"en": ""
+},
+"born": "",
+"died": "",
+"refs": {
+"occupation": [
+{
+"id": "Q82955"
+}
+]
+}
+},
+"Q97659094": {
+"checked": "2026-12-29",
+"kind": "ORG",
+"label": {
+"ru": "Аэрофлот",
+"en": "Aeroflot"
+},
+"descr": {
+"fr": "compagnie aérienne nationale de l'URSS",
+"en": "Soviet national airline predecessor of Aeroflot Russian Airlines"
+},
+"native": "Аэрофлот",
+"inception": "1923",
+"dissolved": "1992-07-28",
+"logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_of_Aeroflot_Soviet_Airlines.svg?width=240",
+"logo_page": "https://commons.wikimedia.org/wiki/File:Logo_of_Aeroflot_Soviet_Airlines.svg",
+"refs": {
+"nature": [
+{
+"id": "Q46970"
+}
+],
+"hq": [
+{
+"id": "Q649"
+}
+],
+"country": [
+{
+"id": "Q15180"
+}
+]
+}
 }
 },
 "labels": {
@@ -8629,6 +8828,34 @@
 "Q98915482": {
 "fr": "ministre malien de la Défense",
 "en": "Minister of Defence of Mali"
+},
+"Q15243209": {
+"fr": "secteur historique",
+"en": "historic district"
+},
+"Q186096": {
+"fr": "tsarat de Moscou",
+"en": "Tsardom of Russia"
+},
+"Q2319498": {
+"fr": "lieu d'intérêt",
+"en": "architectural landmark"
+},
+"Q263274": {
+"fr": "kremlin",
+"en": "kremlin"
+},
+"Q34266": {
+"fr": "Empire russe",
+"en": "Russian Empire"
+},
+"Q481289": {
+"fr": "résidence officielle",
+"en": "official residence"
+},
+"Q51977": {
+"fr": "armée",
+"en": "field army"
 }
 }
 }
