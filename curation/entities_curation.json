@@ -476,7 +476,8 @@
       "Andreï Averianov"
     ],
     "notes": "Général russe du GRU, dirigeant présumé de l'unité 29155 et coordinateur de l'Africa Corps depuis 2023.",
-    "name_en": "Andrey Averyanov"
+    "name_en": "Andrey Averyanov",
+    "verifie": "2026-12-30"
   },
   "denis pavlov": {
     "keep": true,
@@ -793,7 +794,8 @@
     "keep": true,
     "type": "ORG",
     "canonical_name": "MINUSMA",
-    "notes": "Mission multidimensionnelle intégrée des Nations unies pour la stabilisation au Mali, retirée fin 2023 sous pression de la junte malienne."
+    "notes": "Mission multidimensionnelle intégrée des Nations unies pour la stabilisation au Mali, retirée fin 2023 sous pression de la junte malienne.",
+    "verifie": "2026-12-30"
   },
   "minusca": {
     "keep": true,
@@ -910,13 +912,15 @@
     "aliases": [
       "Trump"
     ],
-    "notes": "47e président des États-Unis, investi en janvier 2025 ; cité dans le contexte des relations entre Washington et Moscou."
+    "notes": "47e président des États-Unis, investi en janvier 2025 ; cité dans le contexte des relations entre Washington et Moscou.",
+    "verifie": "2026-12-30"
   },
   "afric": {
     "keep": true,
     "type": "ORG",
     "canonical_name": "AFRIC",
-    "notes": "Association of Free Research and International Cooperation : think tank pro-russe basé à Bruxelles, lié à l'écosystème Prigojine, actif dans la production de discours pseudo-académiques pro-Wagner en Afrique."
+    "notes": "Association of Free Research and International Cooperation : think tank pro-russe basé à Bruxelles, lié à l'écosystème Prigojine, actif dans la production de discours pseudo-académiques pro-Wagner en Afrique.",
+    "verifie": "2026-12-30"
   },
   "yandex": {
     "keep": false
@@ -1167,7 +1171,8 @@
     "keep": true,
     "type": "ORG",
     "canonical_name": "JNIM",
-    "notes": "Jamaat Nusrat al-Islam wal-Muslimin (Groupe de soutien à l'islam et aux musulmans), coalition djihadiste affiliée à Al-Qaïda active au Sahel depuis 2017."
+    "notes": "Jamaat Nusrat al-Islam wal-Muslimin (Groupe de soutien à l'islam et aux musulmans), coalition djihadiste affiliée à Al-Qaïda active au Sahel depuis 2017.",
+    "verifie": "2026-12-30"
   },
   "gatia": {
     "keep": true,
@@ -1186,7 +1191,8 @@
       "forces armées maliennes",
       "Forces armées maliennes (FAMa)",
       "Malian Armed Forces (FAMa)"
-    ]
+    ],
+    "verifie": "2026-12-30"
   },
   "lna": {
     "keep": true,
@@ -1507,7 +1513,8 @@
       "Perfilev",
       "Vitali Perfilev"
     ],
-    "name_en": "Vitaly Perfilev"
+    "name_en": "Vitaly Perfilev",
+    "verifie": "2026-12-30"
   },
   "valery chekalov": {
     "keep": true,
@@ -1594,7 +1601,8 @@
     "aliases": [
       "afrique média",
       "Afrique Média"
-    ]
+    ],
+    "verifie": "2026-12-30"
   },
   "patriot media": {
     "keep": true,
@@ -1789,7 +1797,8 @@
     "notes": "Président de la République centrafricaine de 2003 à 2013, renversé par la Séléka. Chef de la coalition rebelle CPC depuis 2020, il vit en exil.",
     "aliases": [
       "François Bozizé"
-    ]
+    ],
+    "verifie": "2026-12-30"
   },
   "omar bashir": {
     "keep": true,
@@ -2051,7 +2060,8 @@
     "notes": "« Usine à trolls » de Prigojine à Saint-Pétersbourg ; ses réseaux de comptes soutenant les Forces de soutien rapide soudanaises ont été supprimés par Facebook en 2021.",
     "aliases": [
       "Internet Research Agency"
-    ]
+    ],
+    "verifie": "2026-12-30"
   },
   "andrey gromov": {
     "keep": true,
@@ -3337,7 +3347,8 @@
       "People's Liberation Army",
       "Armée Populaire",
       "armée populaire"
-    ]
+    ],
+    "verifie": "2026-12-30"
   },
   "cetc international": {
     "keep": true,
@@ -4765,7 +4776,8 @@
     "type": "PERSON",
     "canonical_name": "Hassan Bouba",
     "name_en": "Hassan Bouba",
-    "notes": "Ancien numéro deux de l'UPC devenu ministre centrafricain, présenté comme agent du groupe Wagner dans l'affaire Figueira."
+    "notes": "Ancien numéro deux de l'UPC devenu ministre centrafricain, présenté comme agent du groupe Wagner dans l'affaire Figueira.",
+    "verifie": "2026-12-30"
   },
   "denis gennadevitch suprunov": {
     "keep": true,
@@ -4993,7 +5005,8 @@
     "detect": [
       "DOSAAF",
       "ДОСААФ"
-    ]
+    ],
+    "verifie": "2026-12-30"
   },
   "mpal": {
     "keep": true,
@@ -5369,7 +5382,8 @@
     "detect": [
       "Shoigu",
       "Choïgou"
-    ]
+    ],
+    "verifie": "2026-12-30"
   },
   "moran security group": {
     "keep": true,
@@ -5399,7 +5413,8 @@
     ],
     "detect": [
       "Slavonic Corps"
-    ]
+    ],
+    "verifie": "2026-12-30"
   },
   "antiterror": {
     "keep": true,
