@@ -869,18 +869,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q1329608",
-      "label": "KGB",
-      "description": "service de renseignement extérieur biélorusse",
-      "description_en": "National intelligence agency of Belarus",
-      "birth": "",
-      "inception": "1991-10-23",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB_(Biélorussie)",
-      "wiki_en": "https://en.wikipedia.org/wiki/State_Security_Committee_of_the_Republic_of_Belarus",
-      "url": "https://www.wikidata.org/wiki/Q1329608",
-      "score": 100.0
-     },
-     {
       "id": "Q80919",
       "label": "KGB",
       "description": "principal service de renseignements de l'URSS post-stalinienne",
@@ -890,6 +878,18 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/KGB",
       "wiki_en": "https://en.wikipedia.org/wiki/KGB",
       "url": "https://www.wikidata.org/wiki/Q80919",
+      "score": 100.0
+     },
+     {
+      "id": "Q1329608",
+      "label": "KGB",
+      "description": "service de renseignement extérieur biélorusse",
+      "description_en": "National intelligence agency of Belarus",
+      "birth": "",
+      "inception": "1991-10-23",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/KGB_(Biélorussie)",
+      "wiki_en": "https://en.wikipedia.org/wiki/State_Security_Committee_of_the_Republic_of_Belarus",
+      "url": "https://www.wikidata.org/wiki/Q1329608",
       "score": 100.0
      }
     ],
@@ -2292,18 +2292,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q138712568",
-      "label": "Michaêl RANDRIANIRINA",
-      "description": "Président de la Réfondation de la république de Madagascar",
-      "description_en": "Malagasy politician",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "",
-      "wiki_en": "",
-      "url": "https://www.wikidata.org/wiki/Q138712568",
-      "score": 100.0
-     },
-     {
       "id": "Q136500275",
       "label": "Michael Randrianirina",
       "description": "militaire et homme d'État malgache",
@@ -2313,6 +2301,18 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Michaël_Randrianirina",
       "wiki_en": "https://en.wikipedia.org/wiki/Michael_Randrianirina",
       "url": "https://www.wikidata.org/wiki/Q136500275",
+      "score": 100.0
+     },
+     {
+      "id": "Q138712568",
+      "label": "Michaêl RANDRIANIRINA",
+      "description": "Président de la Réfondation de la république de Madagascar",
+      "description_en": "Malagasy politician",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "",
+      "wiki_en": "",
+      "url": "https://www.wikidata.org/wiki/Q138712568",
       "score": 100.0
      }
     ],
@@ -2664,18 +2664,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q5205886",
-      "label": "DOSAAF",
-      "description": "Belarusian paramilitary organization",
-      "description_en": "Belarusian paramilitary organization",
-      "birth": "",
-      "inception": "2003",
-      "wiki_fr": "",
-      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF_(Belarus)",
-      "url": "https://www.wikidata.org/wiki/Q5205886",
-      "score": 100.0
-     },
-     {
       "id": "Q1154782",
       "label": "DOSAAF",
       "description": "organisation d'aviation sportive et paramilitaire en Russie",
@@ -2685,6 +2673,18 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/DOSAAF",
       "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF",
       "url": "https://www.wikidata.org/wiki/Q1154782",
+      "score": 100.0
+     },
+     {
+      "id": "Q5205886",
+      "label": "DOSAAF",
+      "description": "Belarusian paramilitary organization",
+      "description_en": "Belarusian paramilitary organization",
+      "birth": "",
+      "inception": "2003",
+      "wiki_fr": "",
+      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF_(Belarus)",
+      "url": "https://www.wikidata.org/wiki/Q5205886",
       "score": 100.0
      }
     ],
@@ -2843,17 +2843,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "240104727",
-      "name": "SBERBANK OF RUSSIA PJSC",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240104727",
-      "score": 100.0
-     },
-     {
       "id": "240104731",
       "name": "SBERBANK OF RUSSIA PJSC",
       "role": "officers",
@@ -2862,6 +2851,17 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/240104731",
+      "score": 100.0
+     },
+     {
+      "id": "240104727",
+      "name": "SBERBANK OF RUSSIA PJSC",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240104727",
       "score": 100.0
      }
     ],
@@ -3215,19 +3215,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "240220468",
-      "name": "OLEG V. DERIPASKA",
-      "role": "officers",
-      "leak": "Pandora Papers - CILTrust International",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240220468",
-      "score": 100.0
-     },
-     {
       "id": "13003657",
       "name": "Oleg Deripaska",
       "role": "officers",
@@ -3238,6 +3225,19 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/13003657",
+      "score": 100.0
+     },
+     {
+      "id": "240220468",
+      "name": "OLEG V. DERIPASKA",
+      "role": "officers",
+      "leak": "Pandora Papers - CILTrust International",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240220468",
       "score": 100.0
      }
     ],
@@ -3398,16 +3398,16 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "12154018",
-      "name": "Guennadi TIMTCHENKO",
+      "id": "240057775",
+      "name": "GUENNADI TIMTCHENKO",
       "role": "officers",
-      "leak": "Panama Papers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
       "countries": [
        "Switzerland"
       ],
       "jurisdiction": "",
       "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/12154018",
+      "url": "https://offshoreleaks.icij.org/nodes/240057775",
       "score": 100.0
      },
      {
@@ -3424,16 +3424,16 @@
       "score": 100.0
      },
      {
-      "id": "240057775",
-      "name": "GUENNADI TIMTCHENKO",
+      "id": "12154018",
+      "name": "Guennadi TIMTCHENKO",
       "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "leak": "Panama Papers",
       "countries": [
        "Switzerland"
       ],
       "jurisdiction": "",
       "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240057775",
+      "url": "https://offshoreleaks.icij.org/nodes/12154018",
       "score": 100.0
      }
     ],
@@ -4532,19 +4532,6 @@
       "score": 100.0
      },
      {
-      "id": "13005652",
-      "name": "POLY TECHNOLOGIES INC",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "China"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/13005652",
-      "score": 100.0
-     },
-     {
       "id": "12158844",
       "name": "POLY TECHNOLOGIES, INC.",
       "role": "officers",
@@ -4555,6 +4542,19 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/12158844",
+      "score": 100.0
+     },
+     {
+      "id": "13005652",
+      "name": "POLY TECHNOLOGIES INC",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "China"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/13005652",
       "score": 100.0
      }
     ],
@@ -5088,6 +5088,19 @@
     "status": "confirmed",
     "matches": [
      {
+      "id": "10762",
+      "name": "ALEXANDER ZAYTSEV",
+      "role": "officers",
+      "leak": "Offshore Leaks",
+      "countries": [
+       "Not identified"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/10762",
+      "score": 100.0
+     },
+     {
       "id": "56098766",
       "name": "ALEXANDER ZAYTSEV",
       "role": "officers",
@@ -5111,19 +5124,6 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/240474992",
-      "score": 100.0
-     },
-     {
-      "id": "10762",
-      "name": "ALEXANDER ZAYTSEV",
-      "role": "officers",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Not identified"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/10762",
       "score": 100.0
      }
     ],
