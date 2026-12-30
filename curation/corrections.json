@@ -16713,7 +16713,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -16735,7 +16735,8 @@
               ],
               "add": "297788"
             }
-          ]
+          ],
+          "decided": "2026-12-30"
         },
         {
           "id": "ext-offshore-ilya savelyev-20944",
@@ -16749,7 +16750,7 @@
             "Même entité",
             "Homonyme"
           ],
-          "status": "proposed",
+          "status": "refused",
           "ops": [
             {
               "file": "curation/external_curation.json",
@@ -16771,7 +16772,8 @@
               ],
               "add": "20944"
             }
-          ]
+          ],
+          "decided": "2026-12-30"
         }
       ]
     }
