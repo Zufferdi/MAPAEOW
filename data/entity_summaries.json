@@ -795,17 +795,20 @@
       "en": "Ivan Maslov, operating under the alias \"Miron,\" served as the military commander of Wagner's operations in Mali following the group's deployment in 2021, reporting directly to Prigozhin and Dmitri Uktin. The investigations document his leadership of the Wagner chain of command in Mali and the group's continued reorganization following Prigozhin's death, with battlefield documents suggesting ongoing Wagner operations in the country."
     },
     "fama": {
-      "fr": "Les Forces armées maliennes apparaissent dans les enquêtes comme partenaires opérationnels de Wagner dans des opérations antiterroristes conjointes au Mali, notamment à Goni-Habé en septembre 2022, où elles ont lancé une offensive décrite par leur DIRPA comme ayant neutralisé des terroristes. Les enquêtes documentent également des critiques des réseaux Wagner accusant les FAMa d'avoir abandonné leurs alliés lors d'une défaite militaire en Azawad, illustrant les tensions au sein de ce partenariat.",
+      "fr": "Les Forces armées maliennes apparaissent dans les enquêtes principalement en lien avec les opérations conjointes avec Wagner et Africa Corps au Mali entre 2021 et 2022, notamment lors d'opérations terrestres documentées par les communiqués officiels de la DIRPA. Elles figurent aussi dans les récits de critiques adressées à Wagner après des revers militaires, et dans les rapports d'incidents civils à Goni-Habé où leurs communiqués décrivent des opérations antiterroristes parallèlement à des accusations de massacres.",
       "meta": {
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-30",
         "articles_count": 11,
-        "input_tokens": 2578,
-        "output_tokens": 109,
+        "input_tokens": 2846,
+        "output_tokens": 142,
         "articles_count_en": 11,
         "generated_legacy": "2026-12-22",
         "generated_en": "2026-12-30",
-        "notes_hash_en": "d2a3603f05aa"
+        "notes_hash_en": "d2a3603f05aa",
+        "generated_fr": "2026-12-30",
+        "articles_count_fr": 11,
+        "notes_hash_fr": "d2a3603f05aa"
       },
       "en": "The Malian Armed Forces (FAMa) appear as Wagner and Africa Corps' primary operational partner in Mali from 2021 onwards, deployed alongside Russian contractors in counter-insurgency operations. Investigations document FAMa units identified by Italian \"Vegetato\" camouflage, their involvement in operations like Hombori and Goni-Habé where civilians were killed, and their subsequent military setbacks against northern rebels, prompting Russian frustration over alleged abandonment of their allies."
     },
@@ -3434,14 +3437,17 @@
         "model": "claude-haiku-4-5-20251001",
         "generated": "2026-12-30",
         "articles_count": 10,
-        "input_tokens": 1832,
-        "output_tokens": 159,
+        "input_tokens": 1564,
+        "output_tokens": 100,
         "articles_count_fr": 10,
         "generated_legacy": "2026-12-22",
         "generated_fr": "2026-12-30",
-        "notes_hash_fr": "bbfe2f88b5bd"
+        "notes_hash_fr": "bbfe2f88b5bd",
+        "generated_en": "2026-12-30",
+        "articles_count_en": 10,
+        "notes_hash_en": "bbfe2f88b5bd"
       },
-      "en": "François Bozizé heads the CPC (Coalition des Patriotes pour le Changement), a rebel armed group created in 2020 from merged Séléka and anti-Balaka factions, documented in investigations tracking Wagner's timber operations in the Central African Republic. The CPC controlled cities in the Lobaye region, including Boda, areas where Wagner group supported the central government against rebel opposition."
+      "en": "François Bozizé appears in investigations on Wagner's timber operations in the Central African Republic, specifically as leader of the CPC (Coalition des Patriotes pour le Changement), a rebel coalition that controls territory including the Lobaye region and city of Boda. UN expert reports on CAR from 2020 to 2026 document his role as an opposition figure in the country's political and security dynamics during the period of Wagner's operations."
     },
     "agat llc": {
       "fr": "AGAT LLC apparaît dans deux enquêtes sur les activités forestières de Wagner en Afrique centrale. La société, dirigée par Lioubov Valentinovna Prigozhina, est identifiée via un numéro de téléphone (+7 812 409-00-81) partagé avec plusieurs entités du réseau logistique de Prigojine, notamment Broker Expert LLC, impliquée dans l'approvisionnement et la réexportation d'équipements vers les opérations de Wagner en République centrafricaine.",

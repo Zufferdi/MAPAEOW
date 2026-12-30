@@ -84,10 +84,6 @@ Rappel ICIJ : figurer dans Offshore Leaks ne signifie pas une activité illégal
 ### Aleksandr Shabalin (navire) (`aleksandr shabalin`, ORG, 2 mentions)
 - `240040246` · ALEXANDER SHABIN · score 94.1 · Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal) · officers · Russian Federation — https://offshoreleaks.icij.org/nodes/240040246
 
-### Ilia Saveliev (`ilya savelyev`, PERSON, 2 mentions)
-- `20944` · Mr. ILia Saveliev · score 100.0 · Offshore Leaks · officers · Russia — https://offshoreleaks.icij.org/nodes/20944
-- `297788` · Ilia Saveliev · score 100.0 · Offshore Leaks · intermediaries · Russia — https://offshoreleaks.icij.org/nodes/297788
-
 ### Rhema Group (`rhema group`, ORG, 2 mentions)
 - `20072549` · RHEMANT GROUP INC · score 91.7 · Bahamas Leaks · Bahamas · entities — https://offshoreleaks.icij.org/nodes/20072549
 

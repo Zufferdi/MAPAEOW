@@ -32,7 +32,7 @@
    },
    "offshore": {
     "confirmed": 13,
-    "candidate": 31
+    "candidate": 30
    }
   },
   "_doc": "Par entité et par base : matches = fiches confirmées (affichées dans l'index) ; candidates = correspondances de nom NON vérifiées (jamais affichées). Validation : curation/external_curation.json."
@@ -178,18 +178,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q263274",
-      "label": "kremlin",
-      "description": "citadelle de certaines villes anciennes russes",
-      "description_en": "major fortified central complex found in historic Slavic cities",
-      "birth": "",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin",
-      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin_(fortification)",
-      "url": "https://www.wikidata.org/wiki/Q263274",
-      "score": 100.0
-     },
-     {
       "id": "Q133274",
       "label": "Kremlin",
       "description": "grande forteresse située au cœur de Moscou, Russie",
@@ -199,6 +187,18 @@
       "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin_de_Moscou",
       "wiki_en": "https://en.wikipedia.org/wiki/Kremlin",
       "url": "https://www.wikidata.org/wiki/Q133274",
+      "score": 100.0
+     },
+     {
+      "id": "Q263274",
+      "label": "kremlin",
+      "description": "citadelle de certaines villes anciennes russes",
+      "description_en": "major fortified central complex found in historic Slavic cities",
+      "birth": "",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Kremlin",
+      "wiki_en": "https://en.wikipedia.org/wiki/Kremlin_(fortification)",
+      "url": "https://www.wikidata.org/wiki/Q263274",
       "score": 100.0
      }
     ],
@@ -2292,18 +2292,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q136500275",
-      "label": "Michael Randrianirina",
-      "description": "militaire et homme d'État malgache",
-      "description_en": "Malagasy military officer and president of Madagascar since 2025",
-      "birth": "1973-08-23",
-      "inception": "",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/Michaël_Randrianirina",
-      "wiki_en": "https://en.wikipedia.org/wiki/Michael_Randrianirina",
-      "url": "https://www.wikidata.org/wiki/Q136500275",
-      "score": 100.0
-     },
-     {
       "id": "Q138712568",
       "label": "Michaêl RANDRIANIRINA",
       "description": "Président de la Réfondation de la république de Madagascar",
@@ -2313,6 +2301,18 @@
       "wiki_fr": "",
       "wiki_en": "",
       "url": "https://www.wikidata.org/wiki/Q138712568",
+      "score": 100.0
+     },
+     {
+      "id": "Q136500275",
+      "label": "Michael Randrianirina",
+      "description": "militaire et homme d'État malgache",
+      "description_en": "Malagasy military officer and president of Madagascar since 2025",
+      "birth": "1973-08-23",
+      "inception": "",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/Michaël_Randrianirina",
+      "wiki_en": "https://en.wikipedia.org/wiki/Michael_Randrianirina",
+      "url": "https://www.wikidata.org/wiki/Q136500275",
       "score": 100.0
      }
     ],
@@ -2664,18 +2664,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "Q1154782",
-      "label": "DOSAAF",
-      "description": "organisation d'aviation sportive et paramilitaire en Russie",
-      "description_en": "paramilitary aviation sport and education organization in the USSR",
-      "birth": "",
-      "inception": "1927-01-23",
-      "wiki_fr": "https://fr.wikipedia.org/wiki/DOSAAF",
-      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF",
-      "url": "https://www.wikidata.org/wiki/Q1154782",
-      "score": 100.0
-     },
-     {
       "id": "Q5205886",
       "label": "DOSAAF",
       "description": "Belarusian paramilitary organization",
@@ -2685,6 +2673,18 @@
       "wiki_fr": "",
       "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF_(Belarus)",
       "url": "https://www.wikidata.org/wiki/Q5205886",
+      "score": 100.0
+     },
+     {
+      "id": "Q1154782",
+      "label": "DOSAAF",
+      "description": "organisation d'aviation sportive et paramilitaire en Russie",
+      "description_en": "paramilitary aviation sport and education organization in the USSR",
+      "birth": "",
+      "inception": "1927-01-23",
+      "wiki_fr": "https://fr.wikipedia.org/wiki/DOSAAF",
+      "wiki_en": "https://en.wikipedia.org/wiki/DOSAAF",
+      "url": "https://www.wikidata.org/wiki/Q1154782",
       "score": 100.0
      }
     ],
@@ -2843,17 +2843,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "240104731",
-      "name": "SBERBANK OF RUSSIA PJSC",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240104731",
-      "score": 100.0
-     },
-     {
       "id": "240104727",
       "name": "SBERBANK OF RUSSIA PJSC",
       "role": "officers",
@@ -2862,6 +2851,17 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/240104727",
+      "score": 100.0
+     },
+     {
+      "id": "240104731",
+      "name": "SBERBANK OF RUSSIA PJSC",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240104731",
       "score": 100.0
      }
     ],
@@ -3215,19 +3215,6 @@
     "status": "confirmed",
     "matches": [
      {
-      "id": "13003657",
-      "name": "Oleg Deripaska",
-      "role": "officers",
-      "leak": "Panama Papers",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/13003657",
-      "score": 100.0
-     },
-     {
       "id": "240220468",
       "name": "OLEG V. DERIPASKA",
       "role": "officers",
@@ -3238,6 +3225,19 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/240220468",
+      "score": 100.0
+     },
+     {
+      "id": "13003657",
+      "name": "Oleg Deripaska",
+      "role": "officers",
+      "leak": "Panama Papers",
+      "countries": [
+       "Russia"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/13003657",
       "score": 100.0
      }
     ],
@@ -3411,19 +3411,6 @@
       "score": 100.0
      },
      {
-      "id": "240057775",
-      "name": "GUENNADI TIMTCHENKO",
-      "role": "officers",
-      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
-      "countries": [
-       "Switzerland"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/240057775",
-      "score": 100.0
-     },
-     {
       "id": "12197690",
       "name": "Mr. Guennadi Timtchenko",
       "role": "officers",
@@ -3434,6 +3421,19 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/12197690",
+      "score": 100.0
+     },
+     {
+      "id": "240057775",
+      "name": "GUENNADI TIMTCHENKO",
+      "role": "officers",
+      "leak": "Pandora Papers - Alemán, Cordero, Galindo & Lee (Alcogal)",
+      "countries": [
+       "Switzerland"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/240057775",
       "score": 100.0
      }
     ],
@@ -4028,40 +4028,6 @@
      }
     ],
     "candidates": []
-   }
-  },
-  "ilya savelyev": {
-   "offshore": {
-    "status": "candidate",
-    "matches": [],
-    "candidates": [
-     {
-      "id": "20944",
-      "name": "Mr. ILia Saveliev",
-      "role": "officers",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/20944",
-      "score": 100.0
-     },
-     {
-      "id": "297788",
-      "name": "Ilia Saveliev",
-      "role": "intermediaries",
-      "leak": "Offshore Leaks",
-      "countries": [
-       "Russia"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/297788",
-      "score": 100.0
-     }
-    ]
    }
   },
   "svetlana petrova": {
@@ -5122,6 +5088,19 @@
     "status": "confirmed",
     "matches": [
      {
+      "id": "56098766",
+      "name": "ALEXANDER ZAYTSEV",
+      "role": "officers",
+      "leak": "Paradise Papers - Malta corporate registry",
+      "countries": [
+       "Belarus"
+      ],
+      "jurisdiction": "",
+      "incorporation": "",
+      "url": "https://offshoreleaks.icij.org/nodes/56098766",
+      "score": 100.0
+     },
+     {
       "id": "240474992",
       "name": "Alexander ZAYTSEV",
       "role": "officers",
@@ -5145,19 +5124,6 @@
       "jurisdiction": "",
       "incorporation": "",
       "url": "https://offshoreleaks.icij.org/nodes/10762",
-      "score": 100.0
-     },
-     {
-      "id": "56098766",
-      "name": "ALEXANDER ZAYTSEV",
-      "role": "officers",
-      "leak": "Paradise Papers - Malta corporate registry",
-      "countries": [
-       "Belarus"
-      ],
-      "jurisdiction": "",
-      "incorporation": "",
-      "url": "https://offshoreleaks.icij.org/nodes/56098766",
       "score": 100.0
      }
     ],
