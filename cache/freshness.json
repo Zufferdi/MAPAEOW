@@ -648,6 +648,33 @@
    "dissolved": "",
    "roles": []
   },
+  "Q1141123": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "2022-05",
+     "id": "Q2530",
+     "label": "Gerhard Schröder",
+     "prop": "P488",
+     "start": "2017-09"
+    },
+    {
+     "end": "",
+     "id": "Q6893312",
+     "label": "Mohammed Saleh Al Sada",
+     "prop": "P488",
+     "start": "2023-07"
+    },
+    {
+     "end": "",
+     "id": "Q525666",
+     "label": "Igor Setchine",
+     "prop": "P169",
+     "start": ""
+    }
+   ]
+  },
   "Q114267696": {
    "death": "",
    "dissolved": "",
@@ -835,6 +862,19 @@
    "dissolved": "",
    "roles": []
   },
+  "Q134717793": {
+   "death": "",
+   "dissolved": "",
+   "roles": [
+    {
+     "end": "",
+     "id": "Q83307",
+     "label": "ministre",
+     "prop": "P39",
+     "start": ""
+    }
+   ]
+  },
   "Q135411147": {
    "death": "",
    "dissolved": "",
@@ -909,6 +949,11 @@
     }
    ]
   },
+  "Q138712568": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
   "Q138779798": {
    "death": "",
    "dissolved": "",
@@ -959,6 +1004,11 @@
    "roles": []
   },
   "Q141178820": {
+   "death": "",
+   "dissolved": "",
+   "roles": []
+  },
+  "Q141276721": {
    "death": "",
    "dissolved": "",
    "roles": []
@@ -1995,7 +2045,15 @@
   "Q4458247": {
    "death": "",
    "dissolved": "",
-   "roles": []
+   "roles": [
+    {
+     "end": "2022-06-22",
+     "id": "Q4476322",
+     "label": "Q4476322",
+     "prop": "P39",
+     "start": "2012-06-22"
+    }
+   ]
   },
   "Q4526147": {
    "death": "",
@@ -2562,6 +2620,11 @@
   "Q96395135": {
    "death": "",
    "dissolved": "",
+   "roles": []
+  },
+  "Q97659094": {
+   "death": "",
+   "dissolved": "1992-07-28",
    "roles": []
   },
   "Q98081326": {

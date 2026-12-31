@@ -16776,6 +16776,322 @@
           "decided": "2026-12-30"
         }
       ]
+    },
+    "suivi-2026-12-31": {
+      "proposals": [
+        {
+          "id": "suivi-wikidata-boris titov",
+          "cat": "Fiches à relire",
+          "title": "Boris Titov",
+          "before": "Ombudsman des entrepreneurs russes auprès du Kremlin de 2012 à 2024, puis représentant spécial ; à la tête du comité d'amitié russo-chinois, il reçoit Xu Niansha en 2015.",
+          "after": "Ombudsman des entrepreneurs russes auprès du Kremlin de 2012 à 2024, puis représentant spécial ; à la tête du comité d'amitié russo-chinois, il reçoit Xu Niansha en 2015.",
+          "why": "Wikidata signale du nouveau : Q4476322 (2012-06-22 – 2022-06-22) (https://www.wikidata.org/wiki/Q4458247)",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "boris titov",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "boris titov",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-wikidata-aeroflot",
+          "cat": "Fiches à relire",
+          "title": "Aeroflot",
+          "before": "Compagnie aérienne russe dont des bureaux à l'étranger ont servi de couverture à des officiers du GRU (The Insider).",
+          "after": "Compagnie aérienne russe dont des bureaux à l'étranger ont servi de couverture à des officiers du GRU (The Insider).",
+          "why": "Wikidata indique une dissolution (1992-07-28) : https://www.wikidata.org/wiki/Q97659094",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "aeroflot",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "aeroflot",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-viktor lukovenko",
+          "cat": "Fiches à relire",
+          "title": "Viktor Loukovenko",
+          "before": "Propagandiste de l'écosystème Prigojine, cadre d'Africa Politology. Ancien détenu (prison de Butyrka, colonie IK-8) ayant opéré sous le nom de Viktor Vasilev ; figure de proue d'African Initiative, il lance en avril 2023 la Central Asian Initiative depuis Bichkek et y est arrêté pour espionnage en 2025.",
+          "after": "Propagandiste de l'écosystème Prigojine, cadre d'Africa Politology. Ancien détenu (prison de Butyrka, colonie IK-8) ayant opéré sous le nom de Viktor Vasilev ; figure de proue d'African Initiative, il lance en avril 2023 la Central Asian Initiative depuis Bichkek et y est arrêté pour espionnage en 2025.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (depuis).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "viktor lukovenko",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "viktor lukovenko",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-rajoelina",
+          "cat": "Fiches à relire",
+          "title": "Andry Rajoelina",
+          "before": "Président de Madagascar (2009-2014, puis de 2019 à octobre 2025), renversé après des semaines de manifestations par l'unité militaire CAPSAT de Michael Randrianirina. L'élection de 2018 a été marquée par l'ingérence de l'écosystème Prigojine.",
+          "after": "Président de Madagascar (2009-2014, puis de 2019 à octobre 2025), renversé après des semaines de manifestations par l'unité militaire CAPSAT de Michael Randrianirina. L'élection de 2018 a été marquée par l'ingérence de l'écosystème Prigojine.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (président).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "rajoelina",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "rajoelina",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-eigs",
+          "cat": "Fiches à relire",
+          "title": "État islamique au Sahel (ex-EIGS)",
+          "before": "Branche sahélienne du groupe État islamique (ancien État islamique au Grand Sahara), active au Niger, au Mali et au Burkina Faso depuis 2015, rivale du JNIM.",
+          "after": "Branche sahélienne du groupe État islamique (ancien État islamique au Grand Sahara), active au Niger, au Mali et au Burkina Faso depuis 2015, rivale du JNIM.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (depuis).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "eigs",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "eigs",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-bashar al-assad",
+          "cat": "Fiches à relire",
+          "title": "Bachar el-Assad",
+          "before": "Président de la République arabe syrienne de 2000 à décembre 2024, allié majeur de la Russie qui est intervenue militairement à ses côtés à partir de 2015 (avec engagement de Wagner).",
+          "after": "Président de la République arabe syrienne de 2000 à décembre 2024, allié majeur de la Russie qui est intervenue militairement à ses côtés à partir de 2015 (avec engagement de Wagner).",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (président).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "bashar al-assad",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "bashar al-assad",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-ibrahim traoré",
+          "cat": "Fiches à relire",
+          "title": "Ibrahim Traoré",
+          "before": "Capitaine, chef de la junte du Burkina Faso depuis le coup d'État de septembre 2022, partenaire de Moscou.",
+          "after": "Capitaine, chef de la junte du Burkina Faso depuis le coup d'État de septembre 2022, partenaire de Moscou.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (chef, depuis).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "ibrahim traoré",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "ibrahim traoré",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-mikhail bogdanov",
+          "cat": "Fiches à relire",
+          "title": "Mikhaïl Bogdanov",
+          "before": "Vice-ministre russe des Affaires étrangères et représentant spécial du président pour le Moyen-Orient et l'Afrique. 'Monsieur Afrique' de la diplomatie russe.",
+          "after": "Vice-ministre russe des Affaires étrangères et représentant spécial du président pour le Moyen-Orient et l'Afrique. 'Monsieur Afrique' de la diplomatie russe.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (ministre, président).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "mikhail bogdanov",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "mikhail bogdanov",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-mouvement pour le salut de lazawad",
+          "cat": "Fiches à relire",
+          "title": "Mouvement pour le salut de l'Azawad (MSA)",
+          "before": "Groupe armé du nord du Mali dirigé par Moussa Ag Acharatoumane, allié de la junte et de l'Africa Corps.",
+          "after": "Groupe armé du nord du Mali dirigé par Moussa Ag Acharatoumane, allié de la junte et de l'Africa Corps.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (dirigé).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "mouvement pour le salut de lazawad",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "mouvement pour le salut de lazawad",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-joseph kony",
+          "cat": "Fiches à relire",
+          "title": "Joseph Kony",
+          "before": "Chef de l'Armée de résistance du Seigneur (LRA), recherché par la Cour pénale internationale.",
+          "after": "Chef de l'Armée de résistance du Seigneur (LRA), recherché par la Cour pénale internationale.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (chef).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "joseph kony",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "joseph kony",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-alghabass ag intallah",
+          "cat": "Fiches à relire",
+          "title": "Alghabass Ag Intallah",
+          "before": "Chef touareg, dirige le Front de libération de l'Azawad (FLA), dont la coalition avec le JNIM mène les attaques d'avril 2026 contre l'armée malienne et Africa Corps.",
+          "after": "Chef touareg, dirige le Front de libération de l'Azawad (FLA), dont la coalition avec le JNIM mène les attaques d'avril 2026 contre l'armée malienne et Africa Corps.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (chef, dirige).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "alghabass ag intallah",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "alghabass ag intallah",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        },
+        {
+          "id": "suivi-ancienne-denis pavlov",
+          "cat": "Fiches à relire",
+          "title": "Denis Pavlov",
+          "before": "Agent du SVR, auparavant en poste en Europe (Genève). Arrivé à Bangui en septembre 2023, il reprend le partenariat de sécurité avec la police centrafricaine et incarne la prise de contrôle par le SVR de l'appareil d'influence de Wagner.",
+          "after": "Agent du SVR, auparavant en poste en Europe (Genève). Arrivé à Bangui en septembre 2023, il reprend le partenariat de sécurité avec la police centrafricaine et incarne la prise de contrôle par le SVR de l'appareil d'influence de Wagner.",
+          "why": "Note jamais relue depuis sa rédaction ; elle parle d'une fonction ou d'une situation qui peut avoir changé (en poste).",
+          "status": "proposed",
+          "edit": {
+            "file": "curation/entities_curation.json",
+            "path": [
+              "denis pavlov",
+              "notes"
+            ]
+          },
+          "ops": [
+            {
+              "file": "curation/entities_curation.json",
+              "path": [
+                "denis pavlov",
+                "verifie"
+              ],
+              "set": "__TODAY__"
+            }
+          ]
+        }
+      ]
     }
   }
 }
